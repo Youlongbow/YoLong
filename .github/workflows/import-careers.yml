@@ -18,6 +18,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Refresh main branch before import
+        run: git pull --ff-only origin main
       - name: Copy and verify public static files
         shell: bash
         run: |
@@ -69,6 +71,59 @@ jobs:
             echo 'No archive changes'
           else
             git commit -m "careers: archive complete original 241-record static site"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Apply already reviewed detailed descriptions
+        run: |
+          node scripts/careers-enrich-import.mjs
+          node --check careers/app.js
+      - name: Install browser for functional validation
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Verify imported site in desktop and mobile browsers
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory careers >/tmp/careers-http.log 2>&1 &
+          node --input-type=module <<'NODE'
+          import { chromium } from 'playwright';
+          import assert from 'node:assert/strict';
+          import fs from 'node:fs';
+          const jobs=JSON.parse(fs.readFileSync('careers/jobs.json','utf8'));
+          assert.equal(jobs.length,241);
+          assert.equal(new Set(jobs.map(j=>j.id)).size,241);
+          const browser=await chromium.launch({headless:true});
+          try{
+            for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+              const page=await browser.newPage({viewport});
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});
+              await page.waitForFunction(()=>document.querySelector('#cat')?.options.length>1);
+              for(const selector of ['#q','#cat','#status','#region','#employerType','#terms'])assert.equal(await page.locator(selector).count(),1,selector);
+              await page.locator('#q').fill('Newmont');
+              await page.waitForFunction(()=>document.body.innerText.includes('Newmont'));
+              const search=await page.locator('#count').innerText();
+              assert.ok(/\d/.test(search));
+              await page.locator('#q').fill('zzzzzz-no-matching-job-zzzzzz');
+              await page.waitForTimeout(200);
+              const zero=await page.locator('#count').innerText();
+              assert.ok(/(^|\D)0(\D|$)/.test(zero),'no-result search: '+zero);
+              await page.locator('#q').fill('');
+              assert.equal(errors.length,0,errors.join('; '));
+              await page.screenshot({path:'/tmp/careers-'+viewport.width+'.png',fullPage:true});
+              console.log('CAREERS_BROWSER_PASS',viewport.width,search,zero);
+              await page.close();
+            }
+          }finally{await browser.close();}
+          NODE
+      - name: Commit verified description updates
+        run: |
+          git add careers/jobs.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'raven-careers-bot'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "careers: publish detailed descriptions after import validation"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
