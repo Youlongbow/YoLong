@@ -171,7 +171,7 @@ let id=Math.max(...old.map(j=>Number(j.id)||0)), added=0,updated=0;
 const fresh=[],used=new Set();
 for(const j of updates){
  const matches=old.filter(o=>!used.has(o.id)&&(norm(o.body).includes(norm(j.url))||(contains(norm(o.title),j.aliases)&&contains(norm(o.title+' '+o.body),j.employer)&&contains(norm(o.title+' '+o.body),j.place))));
- const prior=matches[0],category=j.category==='corp'?choose(cats,/企业安全管理/,'企业安全管理'):choose(cats,/国际组织|人道|NGO/i,'国际组织与人道主义安全');
+ const prior=matches[0],category=j.category==='corp'?choose(cats,/企业安全管理/,'企业安全管理'):choose(cats,/联合国与国际机构|国际组织|人道|NGO/i,'联合国与国际机构');
  const region=prior?.region|| (j.category==='corp'?choose(regions,/中资企业海外/,'中资企业海外'):choose(regions,/国际组织|国际机构|海外国际/,'国际组织／海外'));
  const employerType=prior?.employerType||(j.category==='corp'?choose(types,/中资企业|民营|股份制/,'中资企业'):choose(types,/国际组织|NGO|人道/i,'国际组织／NGO'));
  const row={...prior,id:prior?.id??++id,title:j.title,category,region,employerType,body:j.body,closed:false,...(j.deadline?{closingDate:j.deadline}:{}),updatedDate:'2026-11-30'};
