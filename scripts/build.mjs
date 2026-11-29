@@ -146,4 +146,11 @@ writeFileSync('dist/robots.txt','User-agent: *\nDisallow: /\n');
 // Produce crawlable per-route HTML, canonical URLs, structured data and sitemap.
 execFileSync(process.execPath,['scripts/seo.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['scripts/media-audit.mjs'],{stdio:'inherit'});
+// Isolated static careers preview on the existing Cloudflare site; independent subdomain remains unchanged until cutover.
+const careersJobs=JSON.parse(readFileSync('careers/jobs.json','utf8'));
+if(!Array.isArray(careersJobs)||careersJobs.length<241||new Set(careersJobs.map(j=>j.id)).size!==careersJobs.length)throw Error('Careers archive incomplete');
+mkdirSync('dist/careers',{recursive:true});
+for(const file of ['index.html','style.css','app.js','jobs.json'])copyFileSync(join('careers',file),join('dist/careers',file));
+console.log('CAREERS_STATIC_PREVIEW',careersJobs.length);
+
 console.log(JSON.stringify({status:'preview-built',routes:routes.length,securityRecords:security.zh.events.length,localizedResearchPages:research.zh.articles.length+research.en.articles.length,trainingModules:training.zh.modules.length+training.en.modules.length,legacyRedirects:redirects.length,styleRevision:cssHash}));
