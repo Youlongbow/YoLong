@@ -1,0 +1,74 @@
+name: Import original public RAVEN careers site
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-careers.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: raven-careers-migration
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Copy and verify public static files
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test -e careers/jobs.json; then
+            echo "Careers archive already exists; refusing to overwrite it."
+            exit 0
+          fi
+          mkdir -p "$RUNNER_TEMP/raven-careers"
+          export IMPORT_DIR="$RUNNER_TEMP/raven-careers"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs/promises';
+          import path from 'node:path';
+          import crypto from 'node:crypto';
+          const names=['index.html','style.css','app.js','jobs.json'];
+          const origins=['https://careers.ravenlong.com','https://ravenlong-careers.vercel.app'];
+          let selected=null;
+          for(const origin of origins){
+            try{
+              const files={};
+              for(const name of names){
+                const r=await fetch(origin+'/'+name,{signal:AbortSignal.timeout(30000),redirect:'follow'});
+                if(!r.ok)throw Error(name+' HTTP '+r.status);
+                files[name]=Buffer.from(await r.arrayBuffer());
+              }
+              const jobs=JSON.parse(files['jobs.json'].toString('utf8'));
+              if(!Array.isArray(jobs)||jobs.length!==241||new Set(jobs.map(j=>j.id)).size!==241||jobs.some(j=>!j.title||!j.category||!j.body))throw Error('Expected complete 241 unique careers records');
+              if(!files['index.html'].toString().includes('SECURITY CAREERS')||!files['index.html'].toString().includes('app.js')||!files['app.js'].toString().includes('jobs.json')||files['style.css'].length<300)throw Error('Site files failed identity validation');
+              selected={origin,files,jobs};
+              break;
+            }catch(e){console.log('PUBLIC_ORIGIN_UNAVAILABLE',origin,String(e));}
+          }
+          if(!selected)throw Error('No verified complete public site snapshot; nothing imported');
+          for(const [name,data] of Object.entries(selected.files)){
+            await fs.writeFile(path.join(process.env.IMPORT_DIR,name),data);
+            console.log('CAREERS_FILE',name,data.length,crypto.createHash('sha256').update(data).digest('hex'));
+          }
+          console.log('CAREERS_VERIFIED',selected.origin,selected.jobs.length,new Set(selected.jobs.map(j=>j.category)).size);
+          NODE
+          node --check "$IMPORT_DIR/app.js"
+          mkdir -p careers
+          cp "$IMPORT_DIR"/{index.html,style.css,app.js,jobs.json} careers/
+      - name: Archive original unchanged files
+        run: |
+          git config user.name 'raven-careers-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add careers/index.html careers/style.css careers/app.js careers/jobs.json
+          if git diff --cached --quiet; then
+            echo 'No archive changes'
+          else
+            git commit -m "careers: archive complete original 241-record static site"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
