@@ -27,5 +27,15 @@ def assess(event,scores,evidence_urls,reviewer):
         if not urls or not set(urls)<=set(evidence_urls): errors.append(lang+" sources not in evidence ledger")
         if any(urlsplit(u).scheme!="https" for u in urls): errors.append(lang+" invalid source")
     if len(dates)==2 and dates[0]!=dates[1]: errors.append("Bilingual event date mismatch")
+    chinese=" ".join(str(event.get("zh",{}).get(k,"")) for k in ("title","summary","body"))
+    english=" ".join(str(event.get("en",{}).get(k,"")) for k in ("title","summary","body")).lower()
+    # Deterministic domain glossary detects high-impact translation errors.
+    if "uranium" in english and ("铀" not in chinese or "钨" in chinese):
+        errors.append("Uranium translation mismatch")
+    if "tungsten" in english and ("钨" not in chinese or "铀" in chinese):
+        errors.append("Tungsten translation mismatch")
+    if ("cyberattack" in english or "cybersecurity incident" in english) and "网络" not in chinese:
+        errors.append("Cybersecurity event missing in Chinese")
+
     if total is not None and total<85: errors.append("Quality below threshold")
     return {"passed":not errors,"score":total,"errors":errors,"reviewer":reviewer}
