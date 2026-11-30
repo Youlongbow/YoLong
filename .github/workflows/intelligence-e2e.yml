@@ -19,7 +19,7 @@ jobs:
       RAVEN_CF_ACCOUNT_ID: ${{ secrets.RAVEN_CF_ACCOUNT_ID }}
       RAVEN_CF_AI_TOKEN: ${{ secrets.RAVEN_CF_AI_TOKEN }}
       RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
-      RAVEN_CF_AI_MODEL: '@cf/meta/llama-3.1-8b-instruct'
+      RAVEN_CF_AI_MODEL: '@cf/openai/gpt-oss-20b'
       RAVEN_AI_DAILY_REQUEST_LIMIT: '4'
     steps:
       - uses: actions/checkout@v4
