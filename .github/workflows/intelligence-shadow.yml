@@ -80,3 +80,5 @@ jobs:
       - name: Enforce collection result
         if: always()
         run: test "${{ steps.collect.outcome }}" = success
+
+# Acceptance: expanded regional and sector publisher feed probes.
