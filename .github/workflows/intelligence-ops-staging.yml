@@ -13,7 +13,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Syntax validation
-        run: python3 -m py_compile intelligence-ops/collect.py intelligence-ops/metrics.py
+        run: |
+          python3 -m py_compile intelligence-ops/collect.py intelligence-ops/metrics.py intelligence-ops/state.py
+          python3 -m unittest discover -s intelligence-ops -p 'test_*.py'
       - name: Restore previous staging ledger
         uses: actions/cache@v4
         with:
