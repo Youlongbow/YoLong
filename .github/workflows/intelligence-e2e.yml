@@ -20,7 +20,7 @@ jobs:
       RAVEN_CF_AI_TOKEN: ${{ secrets.RAVEN_CF_AI_TOKEN }}
       RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
       RAVEN_CF_AI_MODEL: '@cf/meta/llama-3.1-8b-instruct'
-      RAVEN_AI_DAILY_REQUEST_LIMIT: '2'
+      RAVEN_AI_DAILY_REQUEST_LIMIT: '4'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,6 +51,15 @@ jobs:
           Path("pilot-output/draft.json").write_text(json.dumps(draft,ensure_ascii=False,indent=2))
           if draft.get("blocked"): raise SystemExit("Analysis blocked")
           audit=ai.review(draft,[record],history)
+          Path("pilot-output/initial-audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2))
+          from review import assess
+          validation=assess(draft,audit.get("scores",{}),[url],"ai-review")
+          if not (audit.get("factual_pass") is True and audit.get("duplicate_pass") is True and validation["passed"]):
+              draft=ai.revise(draft,[record],history,audit.get("issues",[])+validation["errors"])
+              Path("pilot-output/revised-draft.json").write_text(json.dumps(draft,ensure_ascii=False,indent=2))
+              if draft.get("blocked"): raise SystemExit("Revision blocked")
+              audit=ai.review(draft,[record],history)
+          Path("pilot-output/draft.json").write_text(json.dumps(draft,ensure_ascii=False,indent=2))
           Path("pilot-output/audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2))
           path=prepare(draft,audit,[url],Path("pilot-output")/"reviewed")
           print("Reviewed draft:",path.name)
