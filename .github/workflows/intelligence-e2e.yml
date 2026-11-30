@@ -1,0 +1,65 @@
+name: RAVEN real intelligence pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/intelligence-e2e.yml'
+permissions:
+  contents: read
+concurrency:
+  group: raven-ai-pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      RAVEN_CF_ACCOUNT_ID: ${{ secrets.RAVEN_CF_ACCOUNT_ID }}
+      RAVEN_CF_AI_TOKEN: ${{ secrets.RAVEN_CF_AI_TOKEN }}
+      RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
+      RAVEN_CF_AI_MODEL: '@cf/meta/llama-3.1-8b-instruct'
+      RAVEN_AI_DAILY_REQUEST_LIMIT: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch real source, analyse and review
+        working-directory: intelligence-ops
+        run: |
+          mkdir -p pilot-output
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          import ai, archive_index, source_fetch
+          from outbox import prepare
+          url="https://www.techradar.com/pro/security/american-uranium-plant-forced-offline-following-cyberattack-peninsula-energy-shuts-down-mining-operation-to-investigate-incident"
+          record=source_fetch.fetch(url,{"www.techradar.com"})
+          index=archive_index.load()
+          matches=archive_index.suggest(record["title"],[url],index,3)
+          history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
+          draft=ai.analyse([record],history)
+          Path("pilot-output/draft.json").write_text(json.dumps(draft,ensure_ascii=False,indent=2))
+          if draft.get("blocked"): raise SystemExit("Analysis blocked")
+          audit=ai.review(draft,[record],history)
+          Path("pilot-output/audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2))
+          path=prepare(draft,audit,[url],Path("pilot-output")/"reviewed")
+          print("Reviewed draft:",path.name)
+          PY
+      - name: Validate actual publisher in isolated copy
+        run: |
+          tmp=$(mktemp -d)
+          mkdir -p "$tmp/content/inbox" "$tmp/scripts"
+          cp content/security-{zh,en}.json "$tmp/content/"
+          cp scripts/publish-events.mjs "$tmp/scripts/"
+          cp intelligence-ops/pilot-output/reviewed/*.json "$tmp/content/inbox/"
+          (cd "$tmp" && node scripts/publish-events.mjs) | tee intelligence-ops/pilot-output/publisher-result.txt
+        shell: bash
+      - name: Preserve draft and review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raven-real-intelligence-pilot
+          path: intelligence-ops/pilot-output/
+          retention-days: 3
