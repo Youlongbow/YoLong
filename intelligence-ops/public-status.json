@@ -1,14 +1,42 @@
 {
   "slug": "2026-11-20-us-lance-uranium-ot-cyberattack",
   "checks": {
-    "zh": {
-      "error": "HTTP Error 403: Forbidden"
+    "production": {
+      "zh": {
+        "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+      },
+      "en": {
+        "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+      }
     },
-    "en": {
-      "error": "HTTP Error 403: Forbidden"
+    "www": {
+      "zh": {
+        "visible": true,
+        "matching_items": 1,
+        "archive_total": 148
+      },
+      "en": {
+        "visible": true,
+        "matching_items": 1,
+        "archive_total": 148
+      }
+    },
+    "preview": {
+      "zh": {
+        "visible": true,
+        "matching_items": 1,
+        "archive_total": 148
+      },
+      "en": {
+        "visible": true,
+        "matching_items": 1,
+        "archive_total": 148
+      }
     }
   },
-  "published": false,
-  "run_id": "46355517817",
+  "published": true,
+  "production_published": true,
+  "preview_published": true,
+  "run_id": "46355700511",
   "checked_date": "2026-11-30"
 }
