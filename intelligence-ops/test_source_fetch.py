@@ -1,4 +1,8 @@
 import unittest
+from unittest.mock import patch
+from io import BytesIO
+from email.message import Message
+import source_fetch
 from source_fetch import Article,fetch
 class SourceTest(unittest.TestCase):
     def test_parser(self):
@@ -6,6 +10,26 @@ class SourceTest(unittest.TestCase):
         p.feed('<meta property="og:title" content="Example"><p>First paragraph.</p><p>Second paragraph.</p>')
         self.assertEqual(p.meta["og:title"],"Example")
         self.assertEqual(p.parts,["First paragraph.","Second paragraph."])
+    def test_large_page_streaming(self):
+        class Response(BytesIO):
+            def __init__(self, raw):
+                super().__init__(raw)
+                self.headers=Message()
+                self.headers["Content-Type"]="text/html; charset=utf-8"
+        class Opener:
+            def open(self, request, timeout):
+                html=('<meta property="og:title" content="Large publisher page">'
+                      '<meta property="article:published_time" content="2026-11-30T01:02:03Z">'
+                      '<meta property="og:site_name" content="Publisher">'
+                      + "<div>" + "x"*1_400_000 + "</div>"
+                      + "<p>" + "Verified report paragraph. "*20 + "</p>")
+                return Response(html.encode())
+        with patch("source_fetch.socket.getaddrinfo",return_value=[(None,None,None,None,("8.8.8.8",443))]):
+            with patch("source_fetch.urllib.request.build_opener",return_value=Opener()):
+                row=source_fetch.fetch("https://example.org/report",{"example.org"})
+        self.assertEqual(row["title"],"Large publisher page")
+        self.assertEqual(row["reported_date"],"2026-11-30")
+        self.assertIn("Verified report paragraph",row["excerpt"])
     def test_unapproved(self):
         with self.assertRaises(ValueError): fetch("https://example.org/a",{"other.example"})
     def test_insecure(self):
