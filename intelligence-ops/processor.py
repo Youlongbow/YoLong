@@ -51,7 +51,7 @@ def process(db,stage,index):
     return True
 def main():
     import os
-    if not os.environ.get("RAVEN_AI_API_KEY") or not os.environ.get("RAVEN_AI_MODEL"): raise SystemExit("AI credentials not configured")
+    if not ai.configured(): raise SystemExit("Free Cloudflare AI configuration required")
     index=archive_index.load()
     with sqlite3.connect(ROOT/"ledger.sqlite") as db:
         initialize(db)
