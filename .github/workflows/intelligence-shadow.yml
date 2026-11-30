@@ -1,4 +1,5 @@
 name: RAVEN scheduled shadow operations
+# Enforce business outcome and final-answer extraction.
 # Persist reviewed drafts alongside retry ledger.
 on:
   workflow_dispatch:
