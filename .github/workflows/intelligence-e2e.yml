@@ -41,8 +41,8 @@ jobs:
           from pathlib import Path
           import ai, archive_index, source_fetch
           from outbox import prepare
-          url="https://www.techradar.com/pro/security/american-uranium-plant-forced-offline-following-cyberattack-peninsula-energy-shuts-down-mining-operation-to-investigate-incident"
-          record=source_fetch.fetch(url,{"www.techradar.com"})
+          url="https://www.skillings.net/highland-valley-copper-strike-labour-board-replacement-workers/"
+          record=source_fetch.fetch(url,{"www.skillings.net"})
           Path("pilot-output/source.json").write_text(json.dumps(record,ensure_ascii=False,indent=2))
           index=archive_index.load()
           matches=archive_index.suggest(record["title"],[url],index,3)
