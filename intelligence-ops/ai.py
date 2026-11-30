@@ -38,7 +38,7 @@ def invoke(system,payload):
     model=os.environ["RAVEN_CF_AI_MODEL"]
     if not re.fullmatch(r"[a-fA-F0-9]{32}",account) or not re.fullmatch(r"@cf/[A-Za-z0-9._/-]+",model):
         raise ValueError("Invalid Cloudflare account or model")
-    data=json.dumps({"messages":[{"role":"system","content":system},{"role":"user","content":json.dumps(payload,ensure_ascii=False)}],"max_tokens":2500},ensure_ascii=False).encode()
+    data=json.dumps({"messages":[{"role":"system","content":system},{"role":"user","content":json.dumps(payload,ensure_ascii=False)}],"max_completion_tokens":3500,"temperature":0.2},ensure_ascii=False).encode()
     if len(data)>90000: raise ValueError("Evidence payload exceeds local size limit")
     request=urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/"+account+"/ai/run/"+model,data=data,headers={"Authorization":"Bearer "+os.environ["RAVEN_CF_AI_TOKEN"],"Content-Type":"application/json"})
     free_budget.reserve()
@@ -48,7 +48,15 @@ def invoke(system,payload):
     except urllib.error.HTTPError as exc:
         raise RuntimeError("Cloudflare AI HTTP "+str(exc.code)) from None
     if not result.get("success"): raise RuntimeError("Cloudflare AI request unsuccessful")
-    answer=result["result"]["response"]
+    output=result.get("result",{})
+    if isinstance(output,dict) and "response" in output:
+        answer=output["response"]
+    elif isinstance(output,dict) and output.get("choices"):
+        answer=output["choices"][0].get("message",{}).get("content")
+    elif isinstance(output,dict) and output.get("output"):
+        answer=output["output"]
+    else:
+        raise ValueError("Unknown Cloudflare AI response format")
     return parse_model_json(answer)
 
 def analyse(evidence, history):
