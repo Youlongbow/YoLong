@@ -1,5 +1,7 @@
 """Scheduled collection-to-review integration. No production writes."""
-import json, sqlite3, os
+import json, sqlite3, os, time
+from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
 import ai, archive_index, source_fetch, state
@@ -10,15 +12,25 @@ def main():
     db=sqlite3.connect(ROOT/"ledger.sqlite")
     state.initialize(db)
     db.execute("CREATE TABLE IF NOT EXISTS pipeline_receipts(id TEXT PRIMARY KEY, result TEXT)")
+    db.execute('CREATE TABLE IF NOT EXISTS pipeline_retry(id TEXT PRIMARY KEY, attempts INTEGER NOT NULL, next_at REAL NOT NULL)')
     db.commit()
     index=archive_index.load()
     approved=set(json.loads((ROOT/"publisher-hosts.json").read_text()))
     results=[]
     # RSS aggregator URLs are not original evidence; leave them pending.
-    rows=db.execute("SELECT c.id,c.url FROM candidates c JOIN jobs j ON c.id=j.id WHERE j.stage='DISCOVERED' ORDER BY c.discovered DESC").fetchall()
-    for ident,url in rows:
+    rows=db.execute("SELECT c.id,c.url,c.title,c.reported,coalesce(r.attempts,0) FROM candidates c JOIN jobs j ON c.id=j.id LEFT JOIN pipeline_retry r ON c.id=r.id WHERE j.stage='DISCOVERED' AND coalesce(r.next_at,0)<=? AND coalesce(r.attempts,0)<5",(time.time(),)).fetchall()
+    def priority(row):
+        title=row[2].lower()
+        terms=("attack","kidnap","strike","mine","mining","border","security","port","blockade","simandou","chagai","balochistan","chinese","oil","pipeline")
+        return sum(term in title for term in terms)
+    rows.sort(key=priority,reverse=True)
+    for ident,url,title,reported,attempts in rows:
         if urlsplit(url).hostname not in approved: continue
         if len(results)>=2: break
+        if priority((ident,url,title,reported,attempts))==0: continue
+        try:
+            if parsedate_to_datetime(reported).astimezone(timezone.utc)<datetime.now(timezone.utc)-timedelta(days=3): continue
+        except (ValueError,TypeError): pass
         try:
             record=source_fetch.fetch(url,approved)
             matches=archive_index.suggest(record["title"],[url],index,3)
@@ -37,8 +49,13 @@ def main():
             result={"id":ident,"status":"BLOCKED","error":str(exc)[:500]}
         with db:
             db.execute("INSERT OR REPLACE INTO pipeline_receipts VALUES(?,?)",(ident,json.dumps(result)))
+            if result["status"]=="REVIEWED_SHADOW":
+                db.execute("UPDATE jobs SET stage='REVIEWED' WHERE id=?",(ident,))
+                db.execute("UPDATE candidates SET status='REVIEWED' WHERE id=?",(ident,))
+            else:
+                db.execute("INSERT OR REPLACE INTO pipeline_retry VALUES(?,?,?)",(ident,attempts+1,time.time()+min(86400,1800*2**attempts)))
         results.append(result)
-    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u in rows),"results":results,"production_writes":0}
+    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"production_writes":0}
     (ROOT/"pipeline-status.json").write_text(json.dumps(output,ensure_ascii=False,indent=2))
     print(json.dumps(output,ensure_ascii=False))
 if __name__=="__main__": main()
