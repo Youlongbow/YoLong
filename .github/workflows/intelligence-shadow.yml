@@ -57,8 +57,10 @@ jobs:
       - uses: actions/cache/save@v4
         if: always()
         with:
-          path: intelligence-ops/ledger.sqlite
-          key: raven-shadow-${{ github.run_id }}
+          path: |
+            intelligence-ops/ledger.sqlite
+            intelligence-ops/staging-outbox
+          key: raven-shadow-v2-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
