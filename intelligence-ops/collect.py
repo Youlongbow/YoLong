@@ -4,6 +4,7 @@ import hashlib
 import json
 import pathlib
 import sqlite3
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -15,11 +16,19 @@ def now():
 def collect(item):
     key, query = item
     start = now()
+    locale = {"FR":("fr","FR","FR:fr"),"AR":("ar","SA","SA:ar"),"UR":("ur","PK","PK:ur"),"ZH":("zh-CN","CN","CN:zh-Hans")}.get(key[:2],("en-US","US","US:en"))
     try:
-        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": query + " when:3d", "hl":"en-US","gl":"US","ceid":"US:en"})
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": query + " when:3d", "hl":locale[0],"gl":locale[1],"ceid":locale[2]})
         req = urllib.request.Request(url, headers={"User-Agent":"RAVEN-Intelligence/1.0"})
-        with urllib.request.urlopen(req, timeout=25) as response:
-            root = ET.fromstring(response.read(4000000))
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=20) as response:
+                    root = ET.fromstring(response.read(4000000))
+                if root.find("channel") is None: raise ValueError("Missing RSS channel")
+                break
+            except Exception:
+                if attempt == 2: raise
+                time.sleep(2 ** attempt)
         rows = [(x.findtext("title",""), x.findtext("link",""), x.findtext("pubDate",""), x.findtext("source","")) for x in root.findall("./channel/item")]
         return key,start,now(),rows,None
     except Exception as exc:
@@ -31,7 +40,8 @@ def main():
     CREATE TABLE IF NOT EXISTS candidate_groups(id TEXT, group_id TEXT, PRIMARY KEY(id,group_id));""")
     run=now()
     with cf.ThreadPoolExecutor(max_workers=4) as pool:
-        for key,start,end,rows,error in pool.map(collect,CONFIG["groups"].items()):
+        for future in cf.as_completed([pool.submit(collect,item) for item in CONFIG["groups"].items()]):
+            key,start,end,rows,error = future.result()
             with db:
                 db.execute("INSERT INTO scans VALUES(?,?,?,?,?,?)",(run,key,start,end,len(rows),error))
                 for title,url,date,source in rows:
