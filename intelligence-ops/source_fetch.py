@@ -102,7 +102,7 @@ def fetch(url, approved_hosts):
     modified = meta.get("article:modified_time") or meta.get("dateModified") or ""
     updated = modified[:10]
     if not updated:
-        match = re.search(r"\\bUpdated\\s+([A-Za-z]{3,9})\\.?\\s+(\\d{1,2}),?\\s+(20\\d{2})\\b", extracted, re.IGNORECASE)
+        match = re.search(r"\bUpdated\s+([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(20\d{2})\b", extracted, re.IGNORECASE)
         if match:
             month = match.group(1)[:3].title()
             try:
