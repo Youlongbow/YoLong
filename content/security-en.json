@@ -3,9 +3,25 @@
   "lang": "en",
   "source": "RAVEN public Notion Security Monitor",
   "sourcePageId": "40531022-10ef-81a5-ab2d-c4b0dc23025e",
-  "snapshotDate": "2026-11-29",
-  "total": 147,
+  "snapshotDate": "2026-11-30",
+  "total": 148,
   "events": [
+    {
+      "slug": "2026-11-20-us-lance-uranium-ot-cyberattack",
+      "date": "2026-11-30",
+      "region": "United States / Wyoming / Lance uranium project",
+      "category": "security",
+      "title": "Lance uranium cyber incident: Peninsula restores operating software and moves toward staged restart",
+      "summary": "On 30 November, Peninsula Energy reported restoring affected operating software from backups and preparing a staged restart at its Lance uranium project in Wyoming. Wellfield extraction and the ion-exchange circuit are expected to resume within three to five days; CY2027 U₃O₈ guidance remains 500,000–600,000 lb.",
+      "body": "Event and timeline | On 20 November 2026, local US time, Peninsula Energy's wholly owned subsidiary Strata Energy identified a cybersecurity incident affecting operating and control systems at the Lance uranium project's central processing plant and wellfield in Wyoming. The company activated its incident response, isolated affected systems and temporarily suspended operations. It requested a trading halt on 23 November, outlined recovery measures on 25 November and entered a voluntary trading suspension. In its 30 November announcement, Peninsula said the incident was understood to have been contained, affected operating software had been restored from backups, and enhanced monitoring remained in place. It is preparing to recommission the central processing plant and wellfield in stages. Wellfield extraction and the uranium ion-exchange circuit are expected to restart within the next three to five days. The company maintained its CY2027 production guidance of 500,000–600,000 lb U₃O₈ and requested reinstatement of trading; the ASX also issued a reinstatement announcement on 30 November.\n\nAssessment | The incident disrupted operational technology and plant control functions, linking cyber recovery directly to physical production. Restoration of software alone is one milestone: safe return to service also depends on validated instrument and control functions, protective interlocks and a stable staged start-up. Management's decision to retain the 2027 production guidance indicates an expectation that the recovery programme can contain the medium-term output impact. The next operational evidence is whether extraction, the ion-exchange circuit and the broader plant return to stable service on schedule. Attention has moved from containment and shutdown to restart reliability and production ramp-up.\n\nOperational implications | Mining, energy and other continuous-process operators should use this case to review separation between enterprise IT and OT environments, protected backups of control configurations, tested offline restoration and explicit restart authorisation. Site management should connect recovered-system checks to field instrumentation, process safety interlocks, contractor sequencing and revised production or delivery commitments. Procurement and customer-facing teams should monitor supply continuity while technical teams verify the recovered environment.\n\nIndicators to monitor | (1) Confirmed restart dates and the actual wellfield and ion-exchange commissioning sequence in early December; (2) system alarms, further isolation or repeat shutdowns after restoration; (3) production ramp-up and any revision to CY2027 U₃O₈ guidance; and (4) subsequent company disclosures on investigation findings, recovery cost and exchange announcements.",
+      "eventDate": "2026-11-20",
+      "sourceUrls": [
+        "https://www.listcorp.com/asx/pen/peninsula-energy-limited/news/peninsula-to-commence-re-commissioning-of-lance-operations-3444521.html",
+        "https://announcements.asx.com.au/asxpdf/20261125/pdf/07713j5lcmq88h.pdf",
+        "https://www.techradar.com/pro/security/american-uranium-plant-forced-offline-following-cyberattack-peninsula-energy-shuts-down-mining-operation-to-investigate-incident",
+        "https://www.listcorp.com/asx/pen/peninsula-energy-limited/news/reinstatement-to-quotation-3444630.html"
+      ]
+    },
     {
       "slug": "2026-11-19-chagai-los-mining-site-seizure",
       "date": "2026-11-29",
