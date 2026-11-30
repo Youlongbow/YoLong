@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from datetime import datetime,timezone
 import state
 ROOT=Path(__file__).resolve().parent
-FEEDS={"TBP":"https://thebalochistanpost.net/feed/","SKILLINGS":"https://www.skillings.net/feed/","COURTHOUSE":"https://www.courthousenews.com/feed/"}
+FEEDS={"TBP":"https://thebalochistanpost.net/feed/","SKILLINGS":"https://www.skillings.net/feed/","COURTHOUSE":"https://www.courthousenews.com/feed/","MINING":"https://www.mining.com/feed/","OFFSHORE":"https://www.offshore-energy.biz/feed/","DAWN":"https://www.dawn.com/feeds/home","ALJAZEERA":"https://www.aljazeera.com/xml/rss/all.xml","AFRICANEWS":"https://www.africanews.com/feed/rss","MININGTECH":"https://www.mining-technology.com/feed/","HELLENIC":"https://www.hellenicshippingnews.com/feed/"}
 def main():
     approved=set(json.loads((ROOT/"publisher-hosts.json").read_text()))
     db=sqlite3.connect(ROOT/"ledger.sqlite")
