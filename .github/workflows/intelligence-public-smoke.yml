@@ -19,31 +19,50 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
-      - name: Verify current bilingual website, retry CDN propagation
+        with:
+          fetch-depth: 2
+      - name: Verify changed bilingual event on website
         id: verify
         run: |
           python3 - <<'PY'
-          import json,time,sys,os
+          import json,os,subprocess,sys,time
           from pathlib import Path
           sys.path.insert(0,'intelligence-ops')
           from verify_live import verify
-          slug="2026-11-20-us-lance-uranium-ot-cyberattack"
-          rows={}
+          current={}
           for lang in ('zh','en'):
               a=json.loads(Path('content/security-'+lang+'.json').read_text())
-              hits=[x for x in a['events'] if x['slug']==slug]
-              if len(hits)!=1: raise SystemExit('Required bilingual archive item missing')
-              rows[lang]=hits[0]
-          event={'slug':slug,'date':rows['zh']['date'],'zh':rows['zh'],'en':rows['en']}
-          for n in range(2):
-              result=verify(event)
-              if result['published']: break
-              if n<1: time.sleep(15)
-          result['run_id']=os.environ.get('GITHUB_RUN_ID')
-          result['checked_date']=event['date']
-          Path('intelligence-ops/public-status.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
-          print(json.dumps(result,ensure_ascii=False))
-          if not result['published']: raise SystemExit('New event not yet public in both languages')
+              current[lang]={x['slug']:x for x in a['events']}
+          if current['zh'].keys()!=current['en'].keys():
+              raise SystemExit('Bilingual archive slug mismatch')
+          previous=subprocess.run(['git','show','HEAD^:content/security-zh.json'],capture_output=True,text=True)
+          if previous.returncode==0:
+              prior={x['slug']:x for x in json.loads(previous.stdout)['events']}
+              slugs=[slug for slug,row in current['zh'].items()
+                     if prior.get(slug)!=row]
+          else:
+              slugs=[x['slug'] for x in list(current['zh'].values())[:2]]
+          slugs=slugs[:15]
+          if not slugs:
+              slugs=[x['slug'] for x in list(current['zh'].values())[:2]]
+          results=[]
+          for slug in slugs:
+              rows={lang:current[lang][slug] for lang in ('zh','en')}
+              if rows['zh']['date']!=rows['en']['date']:
+                  raise SystemExit('Bilingual date mismatch for '+slug)
+              event={'slug':slug,'date':rows['zh']['date'],**rows}
+              for attempt in range(3):
+                  result=verify(event)
+                  if result.get('production_published') and result.get('preview_published'): break
+                  if attempt<2: time.sleep(15)
+              results.append(result)
+          outcome={'run_id':os.environ.get('GITHUB_RUN_ID'),
+                   'changed_slugs':slugs,'checked':results,
+                   'passed':all(x.get('production_published') and x.get('preview_published')
+                                for x in results)}
+          Path('intelligence-ops/public-status.json').write_text(json.dumps(outcome,ensure_ascii=False,indent=2)+'\\n')
+          print(json.dumps(outcome,ensure_ascii=False))
+          if not outcome['passed']: raise SystemExit('Some changed bilingual articles are not publicly visible')
           PY
       - name: Save public verification receipt
         if: always()
