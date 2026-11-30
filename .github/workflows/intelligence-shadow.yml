@@ -1,6 +1,7 @@
 name: RAVEN scheduled shadow operations
 # Enforce business outcome and final-answer extraction.
 # Persist reviewed drafts alongside retry ledger.
+# Acceptance rerun: verify quota deferral and candidate retry fixes without changing publication gates.
 on:
   workflow_dispatch:
   schedule:
