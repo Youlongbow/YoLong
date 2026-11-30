@@ -72,11 +72,11 @@ def extract_text(response):
     if response.get("output"):
         parts=[]
         for item in response["output"]:
-            if not isinstance(item,dict): continue
+            if not isinstance(item,dict) or item.get("type")=="reasoning": continue
             for chunk in item.get("content",[]):
                 if isinstance(chunk,dict) and isinstance(chunk.get("text"),str):
                     parts.append(chunk["text"])
-        return "\\n".join(parts)
+        return "\n".join(parts)
     raise ValueError("Unsupported model result structure")
 
 def invoke(system,payload,schema=None):
@@ -91,6 +91,8 @@ def invoke(system,payload,schema=None):
         args["response_format"]={"type":"json_schema","json_schema":schema}
     elif model=="@cf/openai/gpt-oss-20b":
         args["response_format"]={"type":"json_object"}
+        args["reasoning_effort"]="low"
+        args["max_tokens"]=4000
     data=json.dumps(args,ensure_ascii=False).encode()
     if len(data)>90000: raise ValueError("Evidence payload exceeds local size limit")
     request=urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/"+account+"/ai/run/"+model,data=data,headers={"Authorization":"Bearer "+os.environ["RAVEN_CF_AI_TOKEN"],"Content-Type":"application/json"})
