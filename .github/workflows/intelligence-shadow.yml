@@ -1,0 +1,66 @@
+name: RAVEN scheduled shadow operations
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0,12 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/intelligence-shadow.yml'
+permissions:
+  contents: read
+concurrency:
+  group: raven-shadow-operations
+  cancel-in-progress: false
+jobs:
+  shadow:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    env:
+      RAVEN_CF_ACCOUNT_ID: ${{ secrets.RAVEN_CF_ACCOUNT_ID }}
+      RAVEN_CF_AI_TOKEN: ${{ secrets.RAVEN_CF_AI_TOKEN }}
+      RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
+      RAVEN_CF_AI_MODEL: '@cf/openai/gpt-oss-20b'
+      RAVEN_AI_DAILY_REQUEST_LIMIT: '4'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regression tests
+        run: |
+          python3 -m compileall -q intelligence-ops
+          python3 -m unittest discover -s intelligence-ops -p 'test_*.py'
+      - uses: actions/cache/restore@v4
+        with:
+          path: intelligence-ops/ledger.sqlite
+          key: raven-shadow-${{ github.run_id }}
+          restore-keys: raven-shadow-
+      - name: Collect real candidates
+        id: collect
+        continue-on-error: true
+        run: python3 intelligence-ops/collect.py
+      - name: Process eligible original sources
+        if: always() && steps.collect.outcome != 'skipped'
+        run: python3 intelligence-ops/pipeline.py
+      - name: Generate measured report
+        if: always()
+        run: |
+          python3 intelligence-ops/brief.py > intelligence-ops/brief.json
+          python3 intelligence-ops/dashboard.py intelligence-ops/brief.json intelligence-ops/dashboard.html
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: intelligence-ops/ledger.sqlite
+          key: raven-shadow-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raven-shadow-${{ github.run_id }}
+          path: |
+            intelligence-ops/ledger.sqlite
+            intelligence-ops/pipeline-status.json
+            intelligence-ops/brief.json
+            intelligence-ops/dashboard.html
+            intelligence-ops/staging-outbox/
+          retention-days: 14
+      - name: Enforce collection result
+        if: always()
+        run: test "${{ steps.collect.outcome }}" = success
