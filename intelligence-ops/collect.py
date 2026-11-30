@@ -1,0 +1,47 @@
+import concurrent.futures as cf
+import datetime as dt
+import hashlib
+import json
+import pathlib
+import sqlite3
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+ROOT = pathlib.Path(__file__).resolve().parent
+CONFIG = json.loads((ROOT / "config.json").read_text())
+def now():
+    return dt.datetime.now(dt.timezone.utc).isoformat()
+def collect(item):
+    key, query = item
+    start = now()
+    try:
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": query + " when:3d", "hl":"en-US","gl":"US","ceid":"US:en"})
+        req = urllib.request.Request(url, headers={"User-Agent":"RAVEN-Intelligence/1.0"})
+        with urllib.request.urlopen(req, timeout=25) as response:
+            root = ET.fromstring(response.read(4000000))
+        rows = [(x.findtext("title",""), x.findtext("link",""), x.findtext("pubDate",""), x.findtext("source","")) for x in root.findall("./channel/item")]
+        return key,start,now(),rows,None
+    except Exception as exc:
+        return key,start,now(),[],str(exc)
+def main():
+    db = sqlite3.connect(ROOT / "ledger.sqlite")
+    db.executescript("""CREATE TABLE IF NOT EXISTS scans(run TEXT, group_id TEXT, started TEXT, ended TEXT, count INTEGER, error TEXT, PRIMARY KEY(run,group_id));
+    CREATE TABLE IF NOT EXISTS candidates(id TEXT PRIMARY KEY, title TEXT, url TEXT, reported TEXT, source TEXT, discovered TEXT, status TEXT);
+    CREATE TABLE IF NOT EXISTS candidate_groups(id TEXT, group_id TEXT, PRIMARY KEY(id,group_id));""")
+    run=now()
+    with cf.ThreadPoolExecutor(max_workers=4) as pool:
+        for key,start,end,rows,error in pool.map(collect,CONFIG["groups"].items()):
+            with db:
+                db.execute("INSERT INTO scans VALUES(?,?,?,?,?,?)",(run,key,start,end,len(rows),error))
+                for title,url,date,source in rows:
+                    if not url.startswith("https://"): continue
+                    ident=hashlib.sha256(url.encode()).hexdigest()
+                    db.execute("INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)",(ident,title,url,date,source,end,"DISCOVERED"))
+                    db.execute("INSERT OR IGNORE INTO candidate_groups VALUES(?,?)",(ident,key))
+    total,ok=db.execute("SELECT count(*),sum(error IS NULL) FROM scans WHERE run=?",(run,)).fetchone()
+    print(json.dumps({"run":run,"planned":len(CONFIG["groups"]),"executed":total,"successful":ok,"coverage":ok/len(CONFIG["groups"]),"verified":None,"published":None}))
+    db.close()
+    return 0 if ok==len(CONFIG["groups"]) else 1
+if __name__=="__main__":
+    raise SystemExit(main())
