@@ -22,13 +22,14 @@ class SourceTest(unittest.TestCase):
                       '<meta property="article:published_time" content="2026-11-30T01:02:03Z">'
                       '<meta property="og:site_name" content="Publisher">'
                       + "<div>" + "x"*1_400_000 + "</div>"
-                      + "<p>" + "Verified report paragraph. "*20 + "</p>")
+                      + "<p>Updated Nov. 29, 2026. " + "Verified report paragraph. "*20 + "</p>")
                 return Response(html.encode())
         with patch("source_fetch.socket.getaddrinfo",return_value=[(None,None,None,None,("8.8.8.8",443))]):
             with patch("source_fetch.urllib.request.build_opener",return_value=Opener()):
                 row=source_fetch.fetch("https://example.org/report",{"example.org"})
         self.assertEqual(row["title"],"Large publisher page")
         self.assertEqual(row["reported_date"],"2026-11-30")
+        self.assertEqual(row["updated_date"],"2026-11-29")
         self.assertIn("Verified report paragraph",row["excerpt"])
     def test_unapproved(self):
         with self.assertRaises(ValueError): fetch("https://example.org/a",{"other.example"})
