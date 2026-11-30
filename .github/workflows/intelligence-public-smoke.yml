@@ -1,4 +1,5 @@
 name: RAVEN bilingual public visibility smoke
+# Read-only browser-style probe of production and preview domains.
 on:
   workflow_dispatch:
   push:
@@ -34,10 +35,10 @@ jobs:
               if len(hits)!=1: raise SystemExit('Required bilingual archive item missing')
               rows[lang]=hits[0]
           event={'slug':slug,'date':rows['zh']['date'],'zh':rows['zh'],'en':rows['en']}
-          for n in range(4):
+          for n in range(2):
               result=verify(event)
               if result['published']: break
-              if n<3: time.sleep(20)
+              if n<1: time.sleep(15)
           result['run_id']=os.environ.get('GITHUB_RUN_ID')
           result['checked_date']=event['date']
           Path('intelligence-ops/public-status.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
