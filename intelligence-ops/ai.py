@@ -38,12 +38,12 @@ def invoke(system,payload):
     model=os.environ["RAVEN_CF_AI_MODEL"]
     if not re.fullmatch(r"[a-fA-F0-9]{32}",account) or not re.fullmatch(r"@cf/[A-Za-z0-9._/-]+",model):
         raise ValueError("Invalid Cloudflare account or model")
-    data=json.dumps({"messages":[{"role":"system","content":system},{"role":"user","content":json.dumps(payload,ensure_ascii=False)}],"max_completion_tokens":3500,"temperature":0.2},ensure_ascii=False).encode()
+    data=json.dumps({"messages":[{"role":"system","content":system},{"role":"user","content":json.dumps(payload,ensure_ascii=False)}],"max_completion_tokens":2200,"temperature":0.15},ensure_ascii=False).encode()
     if len(data)>90000: raise ValueError("Evidence payload exceeds local size limit")
     request=urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/"+account+"/ai/run/"+model,data=data,headers={"Authorization":"Bearer "+os.environ["RAVEN_CF_AI_TOKEN"],"Content-Type":"application/json"})
     free_budget.reserve()
     try:
-        with urllib.request.urlopen(request,timeout=120) as response:
+        with urllib.request.urlopen(request,timeout=75) as response:
             result=json.load(response)
     except urllib.error.HTTPError as exc:
         raise RuntimeError("Cloudflare AI HTTP "+str(exc.code)) from None
