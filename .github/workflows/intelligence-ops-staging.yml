@@ -1,0 +1,36 @@
+name: RAVEN intelligence collection staging
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: raven-intelligence-staging
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax validation
+        run: python3 -m py_compile intelligence-ops/collect.py intelligence-ops/metrics.py
+      - name: Restore previous staging ledger
+        uses: actions/cache@v4
+        with:
+          path: intelligence-ops/ledger.sqlite
+          key: raven-staging-ledger-${{ github.run_id }}
+          restore-keys: raven-staging-ledger-
+      - name: Collect candidates
+        run: python3 intelligence-ops/collect.py
+      - name: Calculate measured coverage
+        if: always()
+        run: python3 intelligence-ops/metrics.py > intelligence-ops/metrics.json
+      - name: Preserve run evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: intelligence-staging-${{ github.run_id }}
+          path: |
+            intelligence-ops/ledger.sqlite
+            intelligence-ops/metrics.json
+          retention-days: 14
