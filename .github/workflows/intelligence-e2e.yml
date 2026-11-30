@@ -25,6 +25,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Regression tests
+        run: |
+          python3 -m compileall -q intelligence-ops
+          python3 -m unittest discover -s intelligence-ops -p 'test_*.py'
       - name: Fetch real source, analyse and review
         working-directory: intelligence-ops
         run: |
@@ -36,6 +40,7 @@ jobs:
           from outbox import prepare
           url="https://www.techradar.com/pro/security/american-uranium-plant-forced-offline-following-cyberattack-peninsula-energy-shuts-down-mining-operation-to-investigate-incident"
           record=source_fetch.fetch(url,{"www.techradar.com"})
+          Path("pilot-output/source.json").write_text(json.dumps(record,ensure_ascii=False,indent=2))
           index=archive_index.load()
           matches=archive_index.suggest(record["title"],[url],index,3)
           history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
