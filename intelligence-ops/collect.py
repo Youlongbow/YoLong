@@ -1,4 +1,5 @@
 import concurrent.futures as cf
+import state
 import datetime as dt
 import hashlib
 import json
@@ -51,6 +52,8 @@ def main():
                     db.execute("INSERT OR IGNORE INTO candidate_groups VALUES(?,?)",(ident,key))
     total,ok=db.execute("SELECT count(*),sum(error IS NULL) FROM scans WHERE run=?",(run,)).fetchone()
     print(json.dumps({"run":run,"planned":len(CONFIG["groups"]),"executed":total,"successful":ok,"coverage":ok/len(CONFIG["groups"]),"verified":None,"published":None}))
+    state.initialize(db)
+    db.commit()
     db.close()
     return 0 if ok==len(CONFIG["groups"]) else 1
 if __name__=="__main__":
