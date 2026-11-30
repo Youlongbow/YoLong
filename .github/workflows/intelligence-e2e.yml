@@ -53,7 +53,8 @@ jobs:
           audit=ai.review(draft,[record],history)
           Path("pilot-output/initial-audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2))
           from review import assess
-          validation=assess(draft,audit.get("scores",{}),[url],"ai-review")
+          expected_date=record.get("updated_date") or record["reported_date"]
+          validation=assess(draft,audit.get("scores",{}),[url],"ai-review",expected_report_date=expected_date)
           if not (audit.get("factual_pass") is True and audit.get("duplicate_pass") is True and validation["passed"]):
               draft=ai.revise(draft,[record],history,audit.get("issues",[])+validation["errors"])
               Path("pilot-output/revised-draft.json").write_text(json.dumps(draft,ensure_ascii=False,indent=2))
@@ -61,7 +62,7 @@ jobs:
               audit=ai.review(draft,[record],history)
           Path("pilot-output/draft.json").write_text(json.dumps(draft,ensure_ascii=False,indent=2))
           Path("pilot-output/audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2))
-          path=prepare(draft,audit,[url],Path("pilot-output")/"reviewed")
+          path=prepare(draft,audit,[url],Path("pilot-output")/"reviewed",expected_report_date=expected_date)
           print("Reviewed draft:",path.name)
           PY
       - name: Validate actual publisher in isolated copy
