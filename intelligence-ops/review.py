@@ -3,7 +3,7 @@ from datetime import date
 from urllib.parse import urlsplit
 WEIGHTS={"facts":25,"strategy":25,"judgment":20,"business":20,"expression":10}
 CATEGORIES={"personnel","energy","maritime","transport","regulatory","security"}
-def assess(event,scores,evidence_urls,reviewer):
+def assess(event,scores,evidence_urls,reviewer,expected_report_date=None):
     errors=[]
     if not reviewer: errors.append("Reviewer identity missing")
     if set(scores)!=set(WEIGHTS) or any(type(scores.get(k)) not in (int,float) or not 0<=scores[k]<=v for k,v in WEIGHTS.items()):
@@ -15,6 +15,8 @@ def assess(event,scores,evidence_urls,reviewer):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",event.get("slug","")): errors.append("Invalid slug")
     try: date.fromisoformat(event["date"])
     except (ValueError,KeyError,TypeError): errors.append("Invalid report date")
+    if expected_report_date is not None and event.get("date") != expected_report_date:
+        errors.append("Top-level date does not match latest source report date "+str(expected_report_date))
     dates=[]
     for lang in ("zh","en"):
         p=event.get(lang,{})
@@ -27,6 +29,10 @@ def assess(event,scores,evidence_urls,reviewer):
         if not urls or not set(urls)<=set(evidence_urls): errors.append(lang+" sources not in evidence ledger")
         if any(urlsplit(u).scheme!="https" for u in urls): errors.append(lang+" invalid source")
     if len(dates)==2 and dates[0]!=dates[1]: errors.append("Bilingual event date mismatch")
+    chinese_title=str(event.get("zh",{}).get("title",""))
+    english_title=str(event.get("en",{}).get("title",""))
+    if len(__import__("re").findall(r"[\u3400-\u9fff]",chinese_title))<4 or chinese_title==english_title:
+        errors.append("Chinese headline is untranslated")
     chinese=" ".join(str(event.get("zh",{}).get(k,"")) for k in ("title","summary","body"))
     english=" ".join(str(event.get("en",{}).get(k,"")) for k in ("title","summary","body")).lower()
     # Deterministic domain glossary detects high-impact translation errors.
