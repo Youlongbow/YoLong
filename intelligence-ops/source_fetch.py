@@ -29,6 +29,9 @@ class Article(HTMLParser):
         self.in_p = False
         self.skip = 0
         self.text_chars = 0
+        self.article_depth = 0
+        self.article_parts = []
+        self.article_chars = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -36,12 +39,16 @@ class Article(HTMLParser):
             self.meta[a.get("property", a.get("name", ""))] = a["content"]
         if tag in ("script", "style", "noscript", "svg"):
             self.skip += 1
+        if tag == "article":
+            self.article_depth += 1
         if tag == "p" and not self.skip:
             self.in_p = True
 
     def handle_endtag(self, tag):
         if tag == "p":
             self.in_p = False
+        if tag == "article" and self.article_depth:
+            self.article_depth -= 1
         if tag in ("script", "style", "noscript", "svg") and self.skip:
             self.skip -= 1
 
@@ -50,6 +57,9 @@ class Article(HTMLParser):
             value = data.strip()
             self.parts.append(value)
             self.text_chars += len(value)
+            if self.article_depth:
+                self.article_parts.append(value)
+                self.article_chars += len(value)
 
 def fetch(url, approved_hosts):
     u = urlsplit(url)
@@ -82,7 +92,8 @@ def fetch(url, approved_hosts):
             parser.feed(decoder.decode(chunk))
             meta = parser.meta
             published = meta.get("article:published_time") or meta.get("datePublished") or meta.get("pubdate")
-            if parser.text_chars >= TARGET_TEXT_CHARS and meta.get("og:title") and published:
+            if (parser.article_chars >= TARGET_TEXT_CHARS or
+                    (not parser.article_depth and parser.text_chars >= 2*TARGET_TEXT_CHARS)) and meta.get("og:title") and published:
                 break
         parser.feed(decoder.decode(b"", final=True))
     meta = parser.meta
@@ -92,7 +103,7 @@ def fetch(url, approved_hosts):
         "title": meta.get("og:title") or meta.get("twitter:title") or "",
         "reported_date": (meta.get("article:published_time") or meta.get("datePublished")
                           or meta.get("pubdate") or "")[:10],
-        "excerpt": " ".join(parser.parts)[:12_000],
+        "excerpt": " ".join(parser.article_parts if parser.article_chars >= 300 else parser.parts)[:12_000],
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
     }
     evidence.validate(record)
