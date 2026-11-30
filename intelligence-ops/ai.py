@@ -4,6 +4,7 @@ import os
 import re
 import urllib.request
 import urllib.error
+import free_budget
 
 def configured():
     return bool(os.environ.get("RAVEN_CF_ACCOUNT_ID") and os.environ.get("RAVEN_CF_AI_TOKEN") and os.environ.get("RAVEN_CF_AI_MODEL") and os.environ.get("RAVEN_CF_FREE_PLAN_CONFIRMED")=="yes")
@@ -18,6 +19,7 @@ def invoke(system,payload):
     data=json.dumps({"messages":[{"role":"system","content":system},{"role":"user","content":json.dumps(payload,ensure_ascii=False)}],"max_tokens":2500},ensure_ascii=False).encode()
     if len(data)>90000: raise ValueError("Evidence payload exceeds local size limit")
     request=urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/"+account+"/ai/run/"+model,data=data,headers={"Authorization":"Bearer "+os.environ["RAVEN_CF_AI_TOKEN"],"Content-Type":"application/json"})
+    free_budget.reserve()
     try:
         with urllib.request.urlopen(request,timeout=120) as response:
             result=json.load(response)
