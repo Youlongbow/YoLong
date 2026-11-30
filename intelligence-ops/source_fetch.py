@@ -5,6 +5,7 @@ have been extracted or when the byte cap is reached; reaching the cap is not its
 a reason to reject otherwise valid evidence.
 """
 import codecs
+import re
 import ipaddress
 import socket
 import urllib.request
@@ -97,13 +98,25 @@ def fetch(url, approved_hosts):
                 break
         parser.feed(decoder.decode(b"", final=True))
     meta = parser.meta
+    extracted = " ".join(parser.article_parts if parser.article_chars >= 300 else parser.parts)[:12_000]
+    modified = meta.get("article:modified_time") or meta.get("dateModified") or ""
+    updated = modified[:10]
+    if not updated:
+        match = re.search(r"\\bUpdated\\s+([A-Za-z]{3,9})\\.?\\s+(\\d{1,2}),?\\s+(20\\d{2})\\b", extracted, re.IGNORECASE)
+        if match:
+            month = match.group(1)[:3].title()
+            try:
+                updated = datetime.strptime(f"{month} {match.group(2)} {match.group(3)}", "%b %d %Y").date().isoformat()
+            except ValueError:
+                pass
     record = {
         "url": url,
         "publisher": meta.get("og:site_name") or u.hostname,
         "title": meta.get("og:title") or meta.get("twitter:title") or "",
         "reported_date": (meta.get("article:published_time") or meta.get("datePublished")
                           or meta.get("pubdate") or "")[:10],
-        "excerpt": " ".join(parser.article_parts if parser.article_chars >= 300 else parser.parts)[:12_000],
+        "excerpt": extracted,
+        "updated_date": updated or None,
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
     }
     evidence.validate(record)
