@@ -1,6 +1,11 @@
 name: RAVEN intelligence collection staging
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'intelligence-ops/**'
+      - '.github/workflows/intelligence-ops-staging.yml'
 permissions:
   contents: read
 concurrency:
@@ -14,19 +19,30 @@ jobs:
       - uses: actions/checkout@v4
       - name: Syntax validation
         run: |
-          python3 -m py_compile intelligence-ops/collect.py intelligence-ops/metrics.py intelligence-ops/state.py
+          python3 -m compileall -q intelligence-ops
           python3 -m unittest discover -s intelligence-ops -p 'test_*.py'
       - name: Restore previous staging ledger
-        uses: actions/cache@v4
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/cache/restore@v4
         with:
           path: intelligence-ops/ledger.sqlite
           key: raven-staging-ledger-${{ github.run_id }}
           restore-keys: raven-staging-ledger-
       - name: Collect candidates
+        if: github.event_name == 'workflow_dispatch'
         run: python3 intelligence-ops/collect.py
       - name: Calculate measured coverage
-        if: always()
+        if: always() && github.event_name == 'workflow_dispatch'
         run: python3 intelligence-ops/metrics.py > intelligence-ops/metrics.json
+      - name: Generate operational brief
+        if: always() && github.event_name == 'workflow_dispatch'
+        run: python3 intelligence-ops/brief.py > intelligence-ops/brief.json
+      - name: Save staging ledger
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/cache/save@v4
+        with:
+          path: intelligence-ops/ledger.sqlite
+          key: raven-staging-ledger-${{ github.run_id }}
       - name: Preserve run evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -35,4 +51,5 @@ jobs:
           path: |
             intelligence-ops/ledger.sqlite
             intelligence-ops/metrics.json
+            intelligence-ops/brief.json
           retention-days: 14
