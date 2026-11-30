@@ -37,6 +37,9 @@ jobs:
         id: collect
         continue-on-error: true
         run: python3 intelligence-ops/collect.py
+      - name: Discover direct publisher links
+        if: always() && steps.collect.outcome != 'skipped'
+        run: python3 intelligence-ops/direct_feeds.py
       - name: Process eligible original sources
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/pipeline.py
