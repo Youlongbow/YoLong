@@ -56,6 +56,29 @@ def parse_model_json(answer):
         raise ValueError("AI response root must be an object")
     return result
 
+def extract_text(response):
+    """Normalize classic /run and Responses API output without logging payloads."""
+    if isinstance(response,str):
+        return response
+    if not isinstance(response,dict):
+        raise ValueError("Unexpected model result container")
+    if response.get("response") is not None:
+        return response["response"]
+    if response.get("output_text"):
+        return response["output_text"]
+    if response.get("choices"):
+        message=response["choices"][0].get("message",{})
+        return message.get("content") or ""
+    if response.get("output"):
+        parts=[]
+        for item in response["output"]:
+            if not isinstance(item,dict): continue
+            for chunk in item.get("content",[]):
+                if isinstance(chunk,dict) and isinstance(chunk.get("text"),str):
+                    parts.append(chunk["text"])
+        return "\\n".join(parts)
+    raise ValueError("Unsupported model result structure")
+
 def invoke(system,payload,schema=None):
     if not configured():
         raise RuntimeError("Free Cloudflare AI configuration required")
@@ -66,6 +89,8 @@ def invoke(system,payload,schema=None):
     args={"messages":[{"role":"system","content":system},{"role":"user","content":json.dumps(payload,ensure_ascii=False)}],"max_tokens":2700,"temperature":0.1}
     if schema and model=="@cf/meta/llama-3.1-8b-instruct":
         args["response_format"]={"type":"json_schema","json_schema":schema}
+    elif model=="@cf/openai/gpt-oss-20b":
+        args["response_format"]={"type":"json_object"}
     data=json.dumps(args,ensure_ascii=False).encode()
     if len(data)>90000: raise ValueError("Evidence payload exceeds local size limit")
     request=urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/"+account+"/ai/run/"+model,data=data,headers={"Authorization":"Bearer "+os.environ["RAVEN_CF_AI_TOKEN"],"Content-Type":"application/json"})
@@ -76,16 +101,7 @@ def invoke(system,payload,schema=None):
     except urllib.error.HTTPError as exc:
         raise RuntimeError("Cloudflare AI HTTP "+str(exc.code)) from None
     if not result.get("success"): raise RuntimeError("Cloudflare AI request unsuccessful")
-    output=result.get("result",{})
-    if isinstance(output,dict) and "response" in output:
-        answer=output["response"]
-    elif isinstance(output,dict) and output.get("choices"):
-        answer=output["choices"][0].get("message",{}).get("content")
-    elif isinstance(output,dict) and output.get("output"):
-        answer=output["output"]
-    else:
-        raise ValueError("Unknown Cloudflare AI response format")
-    return parse_model_json(answer)
+    return parse_model_json(extract_text(result.get("result",{})))
 
 def analyse(evidence, history):
     return invoke("""Return exactly one valid JSON object with keys slug,date,category,zh,en.
