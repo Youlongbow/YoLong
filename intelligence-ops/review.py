@@ -1,0 +1,31 @@
+"""Structural publication gate. Human or independent reviewer supplies factual assessment."""
+from datetime import date
+from urllib.parse import urlsplit
+WEIGHTS={"facts":25,"strategy":25,"judgment":20,"business":20,"expression":10}
+CATEGORIES={"personnel","energy","maritime","transport","regulatory","security"}
+def assess(event,scores,evidence_urls,reviewer):
+    errors=[]
+    if not reviewer: errors.append("Reviewer identity missing")
+    if set(scores)!=set(WEIGHTS) or any(type(scores.get(k)) not in (int,float) or not 0<=scores[k]<=v for k,v in WEIGHTS.items()):
+        errors.append("Invalid score dimensions")
+        total=None
+    else: total=sum(scores.values())
+    if event.get("category") not in CATEGORIES: errors.append("Invalid category")
+    import re
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",event.get("slug","")): errors.append("Invalid slug")
+    try: date.fromisoformat(event["date"])
+    except (ValueError,KeyError,TypeError): errors.append("Invalid report date")
+    dates=[]
+    for lang in ("zh","en"):
+        p=event.get(lang,{})
+        for k in ("title","summary","region","body"):
+            if not isinstance(p.get(k),str) or not p[k].strip(): errors.append(lang+" missing "+k)
+        if len(p.get("title",""))<12 or len(p.get("body",""))<90: errors.append(lang+" insufficient text")
+        try: dates.append(date.fromisoformat(p["eventDate"]))
+        except (ValueError,KeyError,TypeError): errors.append(lang+" invalid event date")
+        urls=p.get("sourceUrls",[])
+        if not urls or not set(urls)<=set(evidence_urls): errors.append(lang+" sources not in evidence ledger")
+        if any(urlsplit(u).scheme!="https" for u in urls): errors.append(lang+" invalid source")
+    if len(dates)==2 and dates[0]!=dates[1]: errors.append("Bilingual event date mismatch")
+    if total is not None and total<85: errors.append("Quality below threshold")
+    return {"passed":not errors,"score":total,"errors":errors,"reviewer":reviewer}
