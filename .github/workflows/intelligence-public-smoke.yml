@@ -61,7 +61,8 @@ jobs:
                    'changed_slugs':slugs,'checked':results,
                    'passed':all(x.get('production_published') and x.get('preview_published')
                                 for x in results)}
-          Path('intelligence-ops/public-status.json').write_text(json.dumps(outcome,ensure_ascii=False,indent=2)+'\\n')
+          Path('intelligence-ops/public-status.json').write_text(json.dumps(outcome,ensure_ascii=False,indent=2))
+          json.loads(Path('intelligence-ops/public-status.json').read_text())
           print(json.dumps(outcome,ensure_ascii=False))
           if not outcome['passed']: raise SystemExit('Some changed bilingual articles are not publicly visible')
           PY
