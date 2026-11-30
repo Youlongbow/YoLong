@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 12
       - name: Verify changed bilingual event on website
         id: verify
         run: |
@@ -35,8 +35,9 @@ jobs:
               current[lang]={x['slug']:x for x in a['events']}
           if current['zh'].keys()!=current['en'].keys():
               raise SystemExit('Bilingual archive slug mismatch')
-          previous=subprocess.run(['git','show','HEAD^:content/security-zh.json'],capture_output=True,text=True)
-          if previous.returncode==0:
+          history=subprocess.run(['git','log','-1','--format=%H','--','content/security-zh.json'],capture_output=True,text=True)
+          previous=subprocess.run(['git','show',history.stdout.strip()+'^:content/security-zh.json'],capture_output=True,text=True) if history.returncode==0 and history.stdout.strip() else None
+          if previous is not None and previous.returncode==0:
               prior={x['slug']:x for x in json.loads(previous.stdout)['events']}
               slugs=[slug for slug,row in current['zh'].items()
                      if prior.get(slug)!=row]
