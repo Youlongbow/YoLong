@@ -36,7 +36,7 @@ def main():
             matches=archive_index.suggest(record["title"],[url],index,3)
             history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
             draft=ai.analyse([record],history)
-            if draft.get("blocked"): raise ValueError("Analysis blocked")
+            if draft.get("blocked"): raise ValueError("Analysis blocked: "+str(draft.get("reason","unspecified"))[:300])
             audit=ai.review(draft,[record],history)
             date=record.get("updated_date") or record["reported_date"]
             check=assess(draft,audit.get("scores",{}),[url],"ai-review",expected_report_date=date)
@@ -58,4 +58,6 @@ def main():
     output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"production_writes":0}
     (ROOT/"pipeline-status.json").write_text(json.dumps(output,ensure_ascii=False,indent=2))
     print(json.dumps(output,ensure_ascii=False))
+    if results and not any(x["status"]=="REVIEWED_SHADOW" for x in results):
+        raise SystemExit("Business gate: all attempted candidates blocked")
 if __name__=="__main__": main()
