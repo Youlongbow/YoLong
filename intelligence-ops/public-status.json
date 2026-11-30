@@ -1,42 +1,49 @@
 {
-  "slug": "2026-11-20-us-lance-uranium-ot-cyberattack",
-  "checks": {
-    "production": {
-      "zh": {
-        "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  "run_id": "46357374477",
+  "changed_slugs": [
+    "highland-valley-copper-strike-court-bars-port-picket"
+  ],
+  "checked": [
+    {
+      "slug": "highland-valley-copper-strike-court-bars-port-picket",
+      "checks": {
+        "production": {
+          "zh": {
+            "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+          },
+          "en": {
+            "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+          }
+        },
+        "www": {
+          "zh": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 149
+          },
+          "en": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 149
+          }
+        },
+        "preview": {
+          "zh": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 149
+          },
+          "en": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 149
+          }
+        }
       },
-      "en": {
-        "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
-      }
-    },
-    "www": {
-      "zh": {
-        "visible": true,
-        "matching_items": 1,
-        "archive_total": 148
-      },
-      "en": {
-        "visible": true,
-        "matching_items": 1,
-        "archive_total": 148
-      }
-    },
-    "preview": {
-      "zh": {
-        "visible": true,
-        "matching_items": 1,
-        "archive_total": 148
-      },
-      "en": {
-        "visible": true,
-        "matching_items": 1,
-        "archive_total": 148
-      }
+      "published": true,
+      "production_published": true,
+      "preview_published": true
     }
-  },
-  "published": true,
-  "production_published": true,
-  "preview_published": true,
-  "run_id": "46355700511",
-  "checked_date": "2026-11-30"
-}
+  ],
+  "passed": true
+}\n
