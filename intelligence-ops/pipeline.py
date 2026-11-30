@@ -4,7 +4,7 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
-import ai, archive_index, source_fetch, state
+import ai, archive_index, source_fetch, state, free_budget
 from outbox import prepare
 from review import assess
 ROOT=Path(__file__).resolve().parent
@@ -17,6 +17,7 @@ def main():
     index=archive_index.load()
     approved=set(json.loads((ROOT/"publisher-hosts.json").read_text()))
     results=[]
+    deferred=0
     # RSS aggregator URLs are not original evidence; leave them pending.
     rows=db.execute("SELECT c.id,c.url,c.title,c.reported,coalesce(r.attempts,0) FROM candidates c JOIN jobs j ON c.id=j.id LEFT JOIN pipeline_retry r ON c.id=r.id WHERE j.stage='DISCOVERED' AND coalesce(r.next_at,0)<=? AND coalesce(r.attempts,0)<5",(time.time(),)).fetchall()
     def priority(row):
@@ -31,6 +32,9 @@ def main():
         try:
             if parsedate_to_datetime(reported).astimezone(timezone.utc)<datetime.now(timezone.utc)-timedelta(days=3): continue
         except (ValueError,TypeError): pass
+        if free_budget.remaining()<2:
+            deferred+=1
+            break
         try:
             record=source_fetch.fetch(url,approved)
             matches=archive_index.suggest(record["title"],[url],index,3)
@@ -40,11 +44,14 @@ def main():
             audit=ai.review(draft,[record],history)
             date=record.get("updated_date") or record["reported_date"]
             check=assess(draft,audit.get("scores",{}),[url],"ai-review",expected_report_date=date)
-            if not (check["passed"] and audit.get("factual_pass") is True and audit.get("duplicate_pass") is True):
+            if free_budget.remaining()>=2 and not (check["passed"] and audit.get("factual_pass") is True and audit.get("duplicate_pass") is True):
                 draft=ai.revise(draft,[record],history,audit.get("issues",[])+check["errors"])
                 audit=ai.review(draft,[record],history)
             path=prepare(draft,audit,[url],ROOT/"staging-outbox",expected_report_date=date)
             result={"id":ident,"status":"REVIEWED_SHADOW","slug":draft["slug"],"file":path.name}
+        except free_budget.BudgetExhausted:
+            deferred+=1
+            break
         except Exception as exc:
             result={"id":ident,"status":"BLOCKED","error":str(exc)[:500]}
         with db:
@@ -55,7 +62,7 @@ def main():
             else:
                 db.execute("INSERT OR REPLACE INTO pipeline_retry VALUES(?,?,?)",(ident,attempts+1,time.time()+min(86400,1800*2**attempts)))
         results.append(result)
-    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"production_writes":0}
+    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"quota_deferred":deferred,"remaining_ai_requests":free_budget.remaining(),"production_writes":0}
     (ROOT/"pipeline-status.json").write_text(json.dumps(output,ensure_ascii=False,indent=2))
     print(json.dumps(output,ensure_ascii=False))
     if results and not any(x["status"]=="REVIEWED_SHADOW" for x in results):
