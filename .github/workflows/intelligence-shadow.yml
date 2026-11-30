@@ -1,4 +1,5 @@
 name: RAVEN scheduled shadow operations
+# Persist reviewed drafts alongside retry ledger.
 on:
   workflow_dispatch:
   schedule:
@@ -30,9 +31,13 @@ jobs:
           python3 -m unittest discover -s intelligence-ops -p 'test_*.py'
       - uses: actions/cache/restore@v4
         with:
-          path: intelligence-ops/ledger.sqlite
-          key: raven-shadow-${{ github.run_id }}
-          restore-keys: raven-shadow-
+          path: |
+            intelligence-ops/ledger.sqlite
+            intelligence-ops/staging-outbox
+          key: raven-shadow-v2-${{ github.run_id }}
+          restore-keys: |
+            raven-shadow-v2-
+            raven-shadow-
       - name: Collect real candidates
         id: collect
         continue-on-error: true
