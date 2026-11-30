@@ -91,7 +91,7 @@ def fetch(url, approved_hosts):
             total += len(chunk)
             parser.feed(decoder.decode(chunk))
             meta = parser.meta
-            published = meta.get("article:published_time") or meta.get("datePublished") or meta.get("pubdate")
+            published = meta.get("article:modified_time") or meta.get("article:published_time") or meta.get("datePublished") or meta.get("pubdate")
             if (parser.article_chars >= TARGET_TEXT_CHARS or
                     (not parser.article_depth and parser.text_chars >= 2*TARGET_TEXT_CHARS)) and meta.get("og:title") and published:
                 break
