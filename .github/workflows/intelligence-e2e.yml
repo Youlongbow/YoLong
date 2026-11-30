@@ -6,7 +6,7 @@ on:
     paths:
       - '.github/workflows/intelligence-e2e.yml'
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: raven-ai-pilot
   cancel-in-progress: false
@@ -26,10 +26,12 @@ jobs:
         with:
           node-version: '22'
       - name: Regression tests
+        id: tests
         run: |
           python3 -m compileall -q intelligence-ops
           python3 -m unittest discover -s intelligence-ops -p 'test_*.py'
       - name: Fetch real source, analyse and review
+        id: analyse
         working-directory: intelligence-ops
         run: |
           mkdir -p pilot-output
@@ -53,6 +55,7 @@ jobs:
           print("Reviewed draft:",path.name)
           PY
       - name: Validate actual publisher in isolated copy
+        id: isolated_archive
         run: |
           tmp=$(mktemp -d)
           mkdir -p "$tmp/content/inbox" "$tmp/scripts"
@@ -61,10 +64,34 @@ jobs:
           cp intelligence-ops/pilot-output/reviewed/*.json "$tmp/content/inbox/"
           (cd "$tmp" && node scripts/publish-events.mjs) | tee intelligence-ops/pilot-output/publisher-result.txt
         shell: bash
+      - name: Generate test receipt
+        if: always()
+        env:
+          PILOT_TESTS: ${{ steps.tests.outcome }}
+          PILOT_ANALYSIS: ${{ steps.analyse.outcome }}
+          PILOT_ARCHIVE: ${{ steps.isolated_archive.outcome }}
+        run: python3 intelligence-ops/pilot_receipt.py
+      - name: Preserve test receipt in repository
+        if: always()
+        continue-on-error: true
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add intelligence-ops/pilot-status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git fetch origin main
+          if [ "$(git rev-parse origin/main)" != "$GITHUB_SHA" ]; then
+            echo "Repository head moved; receipt is available as artifact only"
+            exit 0
+          fi
+          git commit -m "Record isolated intelligence pilot result [skip ci]"
+          git push origin HEAD:main
       - name: Preserve draft and review
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: raven-real-intelligence-pilot
-          path: intelligence-ops/pilot-output/
+          path: |
+            intelligence-ops/pilot-output/
+            intelligence-ops/pilot-status.json
           retention-days: 3
