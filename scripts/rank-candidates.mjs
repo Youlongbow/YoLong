@@ -109,7 +109,23 @@ for(const item of queue){
   similarPairs++;
  }
 }
-const result={...provenance,duplicateHints,similarPairs,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
+// Advisory review batch: urgent candidates first, then weighted age cohorts.
+const reviewBatch=[];
+const selected=new Set();
+function take(items,limit){
+ let n=0;
+ for(const item of items){
+  if(n>=limit||reviewBatch.length>=60)break;
+  if(selected.has(item.id))continue;
+  selected.add(item.id);reviewBatch.push(item.id);n++;
+ }
+}
+take(queue.filter(x=>x.priority==='P0'),20);
+take(queue.filter(x=>x.cohort==='recent'&&x.relevance!=='low'),30);
+take(queue.filter(x=>x.cohort==='rolling'&&x.relevance!=='low'),8);
+take(queue.filter(x=>x.cohort==='backlog'&&x.relevance!=='low'),2);
+take(queue.filter(x=>x.relevance!=='low'),60);
+const result={...provenance,reviewBatch,reviewBatchPolicy:{limit:60,urgent:20,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
