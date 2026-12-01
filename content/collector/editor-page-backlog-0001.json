@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-01T14:57:06.249454+00:00",
   "collectionComplete": false,
-  "generated": "2026-12-01T15:29:16.011Z",
+  "generated": "2026-12-01T15:39:27.086Z",
   "cohort": "backlog",
   "page": 1,
-  "pages": 12,
+  "pages": 13,
   "queue": [
     {
       "id": "d1817a771df801ac5661c812",
@@ -35,7 +35,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.729801828703703,
+        "timeliness": 13.715656365740742,
         "focus": 0,
         "sourceReliability": null
       },
@@ -70,12 +70,133 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.769639791666666,
+        "timeliness": 13.755494328703705,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "1759012ebfc4e7cfc8b2a92c",
+      "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza - Egypt Independent",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1VkeXZISVF6andKbTlIbW9va2NickdoMGhFZVYteFdvNnViRDBieGpsd3FDY3NjWmxPdU9XSE5qY0ZrdjlnRXY3YVR5X0RTcEMwSlg4QnlIMDN5X3F5MllvNmFLam9sSmtobjRlMmRlWWRUTnVjbk9wVER3TG04akxCakdkY2h3RlF5RDNzRmpuOUlQV1RBaktR?oc=5",
+      "source": "Egypt Independent",
+      "published": "2026-11-28T15:31:27.000Z",
+      "query": "global-127",
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 13.988897106481481,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "31e13cbced56e54b9c60a389",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - Audacy",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTWdGSTZrNi1ZM0tyQ0kxbjFlbWdpYXQxNHoxSUtvNTJtdjlVYUo1T2FpNWVYbDdhdzNHRlBhZWp6RGhueDUzZ1ZnYXhrODJCV01tTmc3d2ZJLVpUQXpoSkhxc2tHdlloMjNVbFZPbFdjcHV6bHV6TXJVVWZSOWNxb3Q2d0dReWV6VENHYkNBWnBXMWF3ZlRCaWxseW5lV0ZVdmN2Uk1BMjBlanFZV2dYVkhaRVc2T29TU1NGMVBqdE5yb3NXYnhjTElhSF81djNFdFM0?oc=5",
+      "source": "Audacy",
+      "published": "2026-11-28T15:31:00.000Z",
+      "query": "global-127",
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 13.988272106481482,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ],
+      "possibleDuplicateIds": [
+        "952e1020d28fb8d5d3f3aa14"
+      ],
+      "similarHeadlineIds": [
+        "14ca47140e6ee54f276fe71f",
+        "952e1020d28fb8d5d3f3aa14",
+        "1de6083d84f4b84ae8f34d13"
+      ]
+    },
+    {
+      "id": "952e1020d28fb8d5d3f3aa14",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - Audacy",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEhfbGhDSzFoRGF5T1JhRmFsWlVxeTBhTFUtb1FVb2wydVRyU2U4WWtxUm9rQkJoMTZKekF5QnNVT2hZXzFSNzhrcFkwVmVlSkRVZHVRNWx3aUlQTjAzajVheGt2cFZvUDFHVmVNUFBfUGZUUVRnM2VPYVcwU0d0b1RTX0FrcVpDMjM2bkc5Q3haSk5MYjEyd2ttZ1J3TVdxRms5bVJfMTBudE9BV2JITWZ4OGlxWThVOTNLeXVPYjFFRFFXMEItMVJ0NXNFZ0k3NVUwR0tDMXdydw?oc=5",
+      "source": "Audacy",
+      "published": "2026-11-28T15:31:00.000Z",
+      "query": "global-127",
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 13.988272106481482,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ],
+      "possibleDuplicateIds": [
+        "31e13cbced56e54b9c60a389"
+      ],
+      "similarHeadlineIds": [
+        "14ca47140e6ee54f276fe71f",
+        "31e13cbced56e54b9c60a389",
+        "1de6083d84f4b84ae8f34d13"
       ]
     },
     {
@@ -105,7 +226,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.835449976851852,
+        "timeliness": 13.82130451388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -140,7 +261,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.815149050925925,
+        "timeliness": 13.801003587962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -178,7 +299,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.813250902777778,
+        "timeliness": 13.799105439814817,
         "focus": 0,
         "sourceReliability": null
       },
@@ -216,7 +337,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.810750902777777,
+        "timeliness": 13.796605439814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -256,7 +377,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.798135162037038,
+        "timeliness": 13.783989699074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -291,7 +412,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.784616643518518,
+        "timeliness": 13.770471180555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -326,7 +447,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.771885162037037,
+        "timeliness": 13.757739699074072,
         "focus": 0,
         "sourceReliability": null
       },
@@ -361,7 +482,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.740010162037038,
+        "timeliness": 13.725864699074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -396,7 +517,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.97572775462963,
+        "timeliness": 13.961582291666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -431,7 +552,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.894084236111112,
+        "timeliness": 13.879938773148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -466,7 +587,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.889801828703703,
+        "timeliness": 13.875656365740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -501,7 +622,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.747649050925926,
+        "timeliness": 13.733503587962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -536,7 +657,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.991699976851852,
+        "timeliness": 13.97755451388889,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -571,7 +692,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.991306458333334,
+        "timeliness": 13.977160995370369,
         "focus": 0,
         "sourceReliability": null
       },
@@ -605,109 +726,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.971862013888888,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "ee52db0ea9f525d41fbe05cb",
-      "title": "Petrobras Halts Búzios Output After Lightning Strike as It Lines Up R$2.8 Billion Ethanol Stake - ad-hoc-news.de",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOODgtd3JSR1FjMURVbmk4V2N1SmRaTXFJYjY1LXg5NmtKSlo3b05MeFpOakRjc19INk9Zc0I4cGZQU0lXUmRUaXZtN0cwWTZZWTVHaW5yZk1JRzk3dzdfbE5LOHBkc0duQjhLendSQlZySXhfV1RIeVFNRmszOHVRaTVqeEtTZGhabFdseFBSX0RaZlNsMVZpVDJmdXVDZkVjeDdNUUk0MTdJcDJyRUYzZDZZMVpoeDZ6S3JZbVZ4eVZCcklWZ01IMDNkMkpyOEMxeWF0dWtZamU5Tk5KVjJ4RXduMmN2VkNnQVc0bGtTakllYmVTbUp6MWRyWQ?oc=5",
-      "source": "ad-hoc-news.de",
-      "published": "2026-11-28T15:03:28.000Z",
-      "query": "global-127",
-      "score": 44,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.964176828703703,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "4c420acca03e15454ee4d6fd",
-      "title": "Meloni Warns Zelenskyy Libya Strike Risks Widening War - The Eastern Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjNsb2FiNkFJOFkxNzhBVmtMUmhEazAzeGE4Y1RQVFd6SjhjcVdSaTNZb0xiUHZIWkdtWDFGQS1rMTBZcVQ3R2dkQ3BGTjBCbmZBM0oyUXFXd0g4T19kUGRBb3FZZzU3RW5odnBXNzNwcmpwRE80dWVvMV9KN0Z1NmxNR0luRm9qWUtXVTg1VzFtdw?oc=5",
-      "source": "The Eastern Herald",
-      "published": "2026-11-28T14:42:21.000Z",
-      "query": "global-127",
-      "score": 44,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.934848124999998,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "2f769420b7c715f09e50f145",
-      "title": "Iran War Disruption Beyond 3-4 Months Poses Systemic Risk to Global Economy, Total CEO Says - EnergyNow.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXdETk1PQ1JuNm14X19yVzF5YlVxYVA1WTVRazJhVHNnT2paUnY1cUR6bkZQQ3N4QjN4UUZlYkpONkViS2oxY255OE9HTnNZdzAtNWs2M2hsVXZIZ2E1X1VmcnRhQTk2SDJQTmEtODI2cmhSc01sbFJRWEU1Z1JyVHEwa3MwZ21VNUJKNEZBaUllRjJTNGxXMEV3eDVTb2ZGaDRySFhacTFPQmR6c3pJTWY3WlNfSEY2VXZSN25n?oc=5",
-      "source": "EnergyNow.com",
-      "published": "2026-11-28T14:32:47.000Z",
-      "query": "global-127",
-      "score": 44,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.921561087962964,
+        "timeliness": 13.957716550925927,
         "focus": 0,
         "sourceReliability": null
       },
