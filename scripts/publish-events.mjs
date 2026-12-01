@@ -3,14 +3,17 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync, unlinkSync } from 'node:fs';
 import { join } from 'node:path';
 
+const started=Date.now();
 const inbox='content/inbox';
 const paths={zh:'content/security-zh.json',en:'content/security-en.json'};
 const archives=Object.fromEntries(Object.entries(paths).map(([lang,path])=>[lang,JSON.parse(readFileSync(path,'utf8'))]));
+const oldSlugs=new Set(archives.en.events.map(e=>e.slug));
 const oldCounts=Object.fromEntries(Object.entries(archives).map(([lang,archive])=>[lang,archive.events.length]));
 const filenames=existsSync(inbox)?readdirSync(inbox).filter(x=>/\.json$/i.test(x)).sort():[];
 const seen=new Set();
 let changed=0;
 const accepted=[], rejected=[];
+const acceptedRecords=[];
 const claimed=new Map();
 for(const record of archives.en.events)for(const id of record.candidateIds||[])claimed.set(id,record.slug);
 const donePath='content/collector/processed.json';
@@ -74,6 +77,7 @@ for(const filename of filenames){
  }
  seen.add(id);
  accepted.push(filename);
+ acceptedRecords.push({slug:id,candidateIds:ids,update:archives.en.events.some(e=>e.slug===id)&&oldSlugs.has(id)});
  for(const candidate of ids){done.add(candidate);claimed.set(candidate,id);}
  changed++;
  } catch(error){ rejected.push({filename,error:String(error.message||error)}); console.error('Rejected '+filename+': '+error.message); }
@@ -89,7 +93,7 @@ if(rejected.length){
   writeFileSync(join(quarantine,stamp+'.reason.json'),JSON.stringify({error:item.error,at:new Date().toISOString()},null,2)+'\n');
  }
 }
-if(!accepted.length){console.log(JSON.stringify({processedFiles:0,rejected}));process.exit(0)}
+if(!accepted.length){console.log(JSON.stringify({processedFiles:0,rejected,acceptedRecords,elapsedMs:Date.now()-started,inputFiles:filenames.length}));process.exit(0)}
 for(const lang of ['zh','en']){
  const a=archives[lang];
  a.events.sort((x,y)=>y.date.localeCompare(x.date)||x.slug.localeCompare(y.slug));
@@ -108,4 +112,4 @@ if(zh.length<oldCounts.zh||en.length<oldCounts.en)bad('Archive would lose record
 for(const [lang,path] of Object.entries(paths))writeFileSync(path,JSON.stringify(archives[lang],null,2)+'\n');
 if(existsSync(donePath)||done.size)writeFileSync(donePath,JSON.stringify([...done].sort(),null,2)+'\n');
 for(const filename of accepted)unlinkSync(join(inbox,filename));
-console.log(JSON.stringify({processedFiles:accepted.length,rejected,bilingualEventRecords:zh.length,originalCount:oldCounts.zh,updated:changed}));
+console.log(JSON.stringify({processedFiles:accepted.length,rejected,bilingualEventRecords:zh.length,originalCount:oldCounts.zh,updated:changed,acceptedRecords,elapsedMs:Date.now()-started,inputFiles:filenames.length}));
