@@ -80,7 +80,36 @@ for(const group of groups.values()){
   if(peers.length){item.possibleDuplicateIds=peers.map(p=>p.id);duplicateHints++;}
  }
 }
-const result={...provenance,duplicateHints,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
+// Token overlap provides additional review hints for differently worded headlines.
+const stop=new Set('the a an of in on at to for and with by from as is are was were after over says said le la les de des du un une et en el los las del'.split(' '));
+const index=new Map();
+const tokens=new Map();
+for(const item of queue){
+ const t=new Set(normalizeTitle(item.title).split(' ').filter(w=>w.length>=3&&!stop.has(w)));
+ tokens.set(item.id,t);
+ if(t.size<5)continue;
+ for(const w of t){const list=index.get(w)||[];list.push(item);index.set(w,list);}
+}
+let similarPairs=0;
+for(const item of queue){
+ const t=tokens.get(item.id);
+ if(t.size<5||!Number.isFinite(Date.parse(item.published)))continue;
+ const candidates=new Map();
+ for(const w of t){
+  const list=index.get(w)||[];
+  if(list.length>100)continue;
+  for(const peer of list)if(peer.id>item.id&&Math.abs(Date.parse(peer.published)-Date.parse(item.published))<=172800000)candidates.set(peer.id,peer);
+ }
+ for(const peer of candidates.values()){
+  const p=tokens.get(peer.id);
+  const overlap=[...t].filter(w=>p.has(w)).length;
+  if(overlap<5||overlap/(t.size+p.size-overlap)<0.72)continue;
+  (item.similarHeadlineIds??=[]).push(peer.id);
+  (peer.similarHeadlineIds??=[]).push(item.id);
+  similarPairs++;
+ }
+}
+const result={...provenance,duplicateHints,similarPairs,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
