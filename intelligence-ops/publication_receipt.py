@@ -6,9 +6,12 @@ ROOT=Path(__file__).resolve().parent.parent
 def load(rev,lang):
     return {x["slug"]:x for x in json.loads(subprocess.check_output(["git","show",rev+":content/security-"+lang+".json"],cwd=ROOT))["events"]}
 def main():
-    old={l:load("HEAD^",l) for l in ("zh","en")}
+    import sys
+    baseline=sys.argv[1] if len(sys.argv)>1 else "HEAD^"
+    old={l:load(baseline,l) for l in ("zh","en")}
     new={l:load("HEAD",l) for l in ("zh","en")}
     slugs=sorted({s for l in ("zh","en") for s,r in new[l].items() if old[l].get(s)!=r})
+    # A rolling history baseline recovers missed verification even if the prior runner died.
     pending={s:{"slug":s,"date":new["en"][s]["date"],**{l:new[l][s] for l in ("zh","en")}} for s in slugs}
     results={}
     for attempt in range(3):
@@ -18,7 +21,7 @@ def main():
             if result["production_published"] and result["preview_published"]: del pending[s]
         if not pending: break
         if attempt<2: time.sleep(30)
-    report={"changed":len(slugs),"verified":len(slugs)-len(pending),"pending":sorted(pending),"results":results}
+    report={"baseline":baseline,"changed":len(slugs),"verified":len(slugs)-len(pending),"pending":sorted(pending),"results":results}
     (ROOT/"intelligence-ops/publication-receipt.json").write_text(json.dumps(report,ensure_ascii=False))
     print(json.dumps(report,ensure_ascii=False))
     return int(bool(pending))
