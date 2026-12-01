@@ -18,6 +18,8 @@ def main():
     db.commit()
     index=archive_index.load()
     approved=set(json.loads((ROOT/"publisher-hosts.json").read_text()))
+    db.execute("CREATE TABLE IF NOT EXISTS publisher_feed_dates(url TEXT PRIMARY KEY, published TEXT NOT NULL, feed_url TEXT NOT NULL, observed_at TEXT NOT NULL)")
+    feed_dates={u:{"url":u,"published":d,"feed_url":f} for u,d,f in db.execute("SELECT url,published,feed_url FROM publisher_feed_dates")}
     results=[]
     deferred=0
     # RSS aggregator URLs are not original evidence; leave them pending.
@@ -38,7 +40,7 @@ def main():
             deferred+=1
             break
         try:
-            record=source_fetch.fetch(url,approved)
+            record=source_fetch.fetch(url,approved,feed_dates.get(url))
             with db:
                 db.execute("INSERT OR REPLACE INTO source_evidence VALUES(?,?)",(ident,json.dumps(record,ensure_ascii=False)))
             matches=archive_index.suggest(record["title"],[url],index,3)
