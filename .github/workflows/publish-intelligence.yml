@@ -1,9 +1,5 @@
 name: Publish bilingual RAVEN intelligence
 on:
-  workflow_run:
-    workflows: ['RAVEN scheduled shadow operations']
-    types: [completed]
-    branches: [main]
   push:
     branches: [main]
     paths:
@@ -38,7 +34,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -64,12 +59,12 @@ jobs:
           git fetch origin intelligence-data
           git show FETCH_HEAD:editor-handoff.json > /tmp/editor-handoff.json
           git show FETCH_HEAD:heartbeat.json > /tmp/raven-handoff-heartbeat.json
-          if test "$GITHUB_EVENT_NAME" = workflow_run || test -n "$EXPECTED_COLLECTION_RUN"; then
+          if test -n "$EXPECTED_COLLECTION_RUN"; then
             python3 - <<'PY'
           import json, os
           event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
           heartbeat=json.load(open('/tmp/raven-handoff-heartbeat.json'))
-          expected=os.environ.get('EXPECTED_COLLECTION_RUN') or str(event['workflow_run']['id'])
+          expected=os.environ['EXPECTED_COLLECTION_RUN']
           assert str(heartbeat['run_id']) == expected, 'Handoff run mismatch'
           assert heartbeat['collection_complete'] is True, 'Incomplete collection'
           PY
