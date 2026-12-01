@@ -76,7 +76,7 @@ jobs:
           git add content/security-zh.json content/security-en.json
           git add -A content/inbox
           if test -d content/collector/rejected; then git add content/collector/rejected; fi
-          git add content/collector/editor-queue.json content/collector/pending.json content/collector/editor-manifest.json
+          git add content/collector/editor-queue.json content/collector/pending.json content/collector/editor-manifest.json content/collector/editor-batch.json
           git add -A -- 'content/collector/editor-page-*.json'
           if test -f content/collector/processed.json; then git add content/collector/processed.json; fi
           if git diff --cached --quiet; then
