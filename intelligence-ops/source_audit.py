@@ -23,7 +23,7 @@ def main():
             record=source_fetch.fetch(url,approved)
             return {"url":url,"ok":True,"reported_date":record["reported_date"]}
         except Exception as exc:
-            return {"url":url,"ok":False,"error":str(exc)[:300]}
+            return {"url":url,"ok":False,"error":str(exc)[:2000]}
     with ThreadPoolExecutor(max_workers=4) as pool:
         results=list(pool.map(probe,urls))
     passed=sum(r["ok"] for r in results)
