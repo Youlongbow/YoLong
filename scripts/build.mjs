@@ -47,6 +47,25 @@ const labSource=readFileSync('assets/security-lab.js');
 const labRevision=createHash('sha256').update(labSource).digest('hex').slice(0,12);
 const labFile='security-lab.'+labRevision+'.js';
 writeFileSync(join('dist','assets',labFile),labSource);
+// Optional map resources must never block the daily intelligence release.
+const geoDir=join('dist','assets','geo');
+mkdirSync(geoDir,{recursive:true});
+const mapResources=[
+ ['countries.geojson','https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson'],
+ ['maplibre-gl.js','https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js'],
+ ['maplibre-gl.css','https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css']
+];
+await Promise.all(mapResources.map(async ([name,url])=>{
+ try{
+  const response=await fetch(url,{signal:AbortSignal.timeout(12000)});
+  if(!response.ok)throw Error(String(response.status));
+  const bytes=Buffer.from(await response.arrayBuffer());
+  if(name.endsWith('.geojson')&&JSON.parse(bytes.toString()).type!=='FeatureCollection')throw Error('Invalid boundaries');
+  if(bytes.length<1000||bytes.length>24000000)throw Error('Unexpected resource size');
+  writeFileSync(join(geoDir,name),bytes);
+  console.log('MAP_RESOURCE',name,bytes.length);
+ }catch(err){console.warn('MAP_RESOURCE_FALLBACK',name,err.message)}
+}));
 const mapSource=readFileSync('assets/event-map.js');
 const mapRevision=createHash('sha256').update(mapSource).digest('hex').slice(0,12);
 const mapFile='event-map.'+mapRevision+'.js';
