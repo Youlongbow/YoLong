@@ -34,6 +34,11 @@ jobs:
           git checkout -B main origin/main
       - name: Isolated regression test
         run: node scripts/test-publish-events.mjs
+      - name: Merge global collection handoff
+        run: |
+          git fetch origin intelligence-data
+          git show FETCH_HEAD:editor-handoff.json > /tmp/editor-handoff.json
+          node scripts/merge-editor-handoff.mjs /tmp/editor-handoff.json
       - name: Validate and prepare bilingual records
         run: node scripts/publish-events.mjs
       - name: Refresh editorial priority queue
@@ -51,7 +56,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add content/security-zh.json content/security-en.json
           git add -A content/inbox
-          git add content/collector/editor-queue.json
+          git add content/collector/editor-queue.json content/collector/pending.json
           if test -f content/collector/processed.json; then git add content/collector/processed.json; fi
           if git diff --cached --quiet; then
             echo 'No new material'
