@@ -39,10 +39,13 @@ class Article(HTMLParser):
         self.ld_documents = []
         self.in_title = False
         self.title_parts = []
+        self.published_times = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "title": self.in_title = True
+        if tag == "time" and a.get("datetime") and (a.get("itemprop")=="datePublished" or "published" in a.get("class","").split() or "entry-date" in a.get("class","").split() and "updated" not in a.get("class","").split()):
+            self.published_times.append(a["datetime"])
         if tag == "meta" and a.get("content"):
             self.meta[a.get("property") or a.get("name") or a.get("itemprop","")] = a["content"]
         if tag == "script" and a.get("type","").lower() == "application/ld+json":
@@ -144,12 +147,14 @@ def fetch(url, approved_hosts):
                 updated = datetime.strptime(f"{month} {match.group(2)} {match.group(3)}", "%b %d %Y").date().isoformat()
             except ValueError:
                 pass
+    published = meta.get("article:published_time") or meta.get("datePublished") or meta.get("pubdate") or ld.get("datePublished") or meta.get("DC.date.issued") or meta.get("citation_publication_date") or meta.get("parsely-pub-date")
+    if not published and len(set(parser.published_times))==1:
+        published=parser.published_times[0]
     record = {
         "url": url,
         "publisher": meta.get("og:site_name") or u.hostname,
         "title": meta.get("og:title") or meta.get("twitter:title") or ld.get("headline") or meta.get("headline") or " ".join(parser.title_parts).strip(),
-        "reported_date": (meta.get("article:published_time") or meta.get("datePublished")
-                          or meta.get("pubdate") or ld.get("datePublished") or "")[:10],
+        "reported_date": (published or "")[:10],
         "excerpt": extracted,
         "updated_date": updated or None,
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
