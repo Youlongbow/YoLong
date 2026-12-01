@@ -91,6 +91,9 @@ jobs:
       - name: Recover reviewed outbox from ledger
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/recover_outbox.py
+      - name: Exercise reviewed batch publication in isolation
+        if: always() && steps.collect.outcome != 'skipped'
+        run: python3 intelligence-ops/batch_handoff.py
       - name: Audit rolling 72-hour backlog
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/backcheck.py
@@ -141,6 +144,7 @@ jobs:
             intelligence-ops/ledger-check.json
             intelligence-ops/source-audit.json
             intelligence-ops/pipeline-status.json
+            intelligence-ops/handoff-status.json
             intelligence-ops/brief.json
             intelligence-ops/dashboard.html
           retention-days: 14
