@@ -112,6 +112,7 @@ jobs:
           set -e
           mkdir -p /tmp/raven-index
           python3 intelligence-ops/durable_index.py export /tmp/raven-index/index.json
+          python3 intelligence-ops/editor_handoff.py
           if git ls-remote --exit-code --heads origin intelligence-data > /tmp/raven-branch; then
             git fetch origin intelligence-data
             git worktree add --detach /tmp/raven-data FETCH_HEAD
@@ -122,6 +123,7 @@ jobs:
             git -C /tmp/raven-data switch --orphan intelligence-data
           fi
           cp /tmp/raven-index/index.* /tmp/raven-data/
+          cp intelligence-ops/editor-handoff.json /tmp/raven-data/editor-handoff.json
           if test -s intelligence-ops/heartbeat.json; then
             mkdir -p /tmp/raven-data/heartbeats
             cp intelligence-ops/heartbeat.json /tmp/raven-data/heartbeat.json
@@ -129,7 +131,7 @@ jobs:
           fi
           git -C /tmp/raven-data config user.name raven-index-bot
           git -C /tmp/raven-data config user.email raven-index-bot@users.noreply.github.com
-          git -C /tmp/raven-data add index.json index.sha256
+          git -C /tmp/raven-data add index.json index.sha256 editor-handoff.json
           if test -f /tmp/raven-data/heartbeat.json; then git -C /tmp/raven-data add heartbeat.json heartbeats/; fi
           if ! git -C /tmp/raven-data diff --cached --quiet; then
             git -C /tmp/raven-data commit -m "Persist public intelligence index"
