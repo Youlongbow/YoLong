@@ -17,6 +17,16 @@ on:
   schedule:
     - cron: '9,39 * * * *'
   workflow_dispatch:
+    inputs:
+      recovery_id:
+        description: Watchdog recovery correlation identifier
+        required: false
+        type: string
+      failed_run_id:
+        description: Original failed publisher run
+        required: false
+        type: string
+run-name: ${{ inputs.recovery_id && format('RAVEN recovery {0} failed {1}', inputs.recovery_id, inputs.failed_run_id) || 'Publish bilingual RAVEN intelligence' }}
 permissions:
   contents: write
 concurrency:
