@@ -20,6 +20,22 @@ const {readdirSync}=await import('node:fs');
 for(const name of readdirSync('content/inbox').filter(n=>n.endsWith('.json'))){
  try{for(const id of JSON.parse(readFileSync('content/inbox/'+name,'utf8')).candidateIds||[])inboxIds.add(id)}catch{}
 }
+// Source type is a triage signal, not verification of the underlying claim.
+const sourceRegistry=[
+ {domain:'reuters.com',type:'wire',score:9},
+ {domain:'apnews.com',type:'wire',score:9},
+ {domain:'un.org',type:'institutional',score:8},
+ {domain:'reliefweb.int',type:'aggregator',score:5},
+ {domain:'riotinto.com',type:'company-primary',score:8},
+ {domain:'acleddata.com',type:'research',score:8}
+];
+function gradeSource(raw){
+ try{
+  const host=new URL(raw).hostname.toLowerCase();
+  const entry=sourceRegistry.find(x=>host===x.domain||host.endsWith('.'+x.domain));
+  return entry?{type:entry.type,score:entry.score,domain:host}:{type:'unrated',score:null,domain:host};
+ }catch{return {type:'unknown',score:null,domain:null}}
+}
 const normalizeTitle=t=>String(t||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const hits=rules.filter(([, ,re])=>re.test(x.title||''));
@@ -30,14 +46,14 @@ const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const impact=Math.min(25,(has('operational-disruption')?15:0)+(has('industry')?10:0)+(has('personnel-security')?15:0));
  const timeliness=Number.isFinite(age)&&age>=0?Math.max(0,20-age/12):0;
  const focus=has('priority-project')?15:has('chinese-interest')?10:0;
- // Source reliability remains unscored until a reviewed source registry exists.
- const score=Math.min(100,Math.max(0,Math.round(severity+impact+timeliness+focus-(has('jobs')?30:0)-(has('commentary')?10:0))));
+ const sourceGrade=gradeSource(x.discoveryUrl);
+ const score=Math.min(100,Math.max(0,Math.round(severity+impact+timeliness+focus+(sourceGrade.score??0)-(has('jobs')?30:0)-(has('commentary')?10:0))));
  const operational=severity>0||impact>10;
  const relevance=has('jobs')&&!operational?'low':operational||has('priority-project')||has('industry')?'review':'unclassified';
  const priorityOverride=(has('priority-project')&&operational)||(has('chinese-interest')&&has('personnel-security'));
  const priority=priorityOverride||score>=80?'P0':score>=60?'P1':score>=40?'P2':'P3';
  const cohort=Number.isFinite(age)&&age>=0?(age<=24?'recent':age<=72?'rolling':'backlog'):'unknown';
- return {...x,score,priority,priorityOverride,cohort,relevance,scoreComponents:{severity,impact,timeliness,focus,sourceReliability:null},signals};
+ return {...x,score,priority,priorityOverride,cohort,relevance,sourceGrade,lifecycle:'pending_review',scoreComponents:{severity,impact,timeliness,focus,sourceReliability:sourceGrade.score},signals};
 }).sort((a,b)=>a.priority.localeCompare(b.priority)||b.score-a.score||String(b.published).localeCompare(String(a.published))||a.id.localeCompare(b.id));
 // Exact normalized headline matches within 48 hours are review hints, not automatic event merges.
 const groups=new Map();
@@ -55,7 +71,7 @@ for(const group of groups.values()){
   if(peers.length){item.possibleDuplicateIds=peers.map(p=>p.id);duplicateHints++;}
  }
 }
-const result={...provenance,duplicateHints,relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:3,queue};
+const result={...provenance,duplicateHints,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
