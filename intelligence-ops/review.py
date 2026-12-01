@@ -29,6 +29,12 @@ def assess(event,scores,evidence_urls,reviewer,expected_report_date=None):
         if not urls or not set(urls)<=set(evidence_urls): errors.append(lang+" sources not in evidence ledger")
         if any(urlsplit(u).scheme!="https" for u in urls): errors.append(lang+" invalid source")
     if len(dates)==2 and dates[0]!=dates[1]: errors.append("Bilingual event date mismatch")
+    if set(event.get("zh",{}).get("sourceUrls",[]))!=set(event.get("en",{}).get("sourceUrls",[])):
+        errors.append("Bilingual source set mismatch")
+    try:
+        if any(d>date.fromisoformat(event["date"]) for d in dates):
+            errors.append("Event date later than report date")
+    except (ValueError,KeyError,TypeError): pass
     chinese_title=str(event.get("zh",{}).get("title",""))
     english_title=str(event.get("en",{}).get("title",""))
     if len(__import__("re").findall(r"[\u3400-\u9fff]",chinese_title))<4 or chinese_title==english_title:
@@ -43,5 +49,11 @@ def assess(event,scores,evidence_urls,reviewer,expected_report_date=None):
     if ("cyberattack" in english or "cybersecurity incident" in english) and "网络" not in chinese:
         errors.append("Cybersecurity event missing in Chinese")
 
+    # Compare explicit percentages, avoiding ambiguous currency and unit conversions.
+    from decimal import Decimal
+    def percentages(s):
+        return {Decimal(n.replace(",","")) for n in re.findall(r"(?<![\d.])([0-9][0-9,]*(?:\.[0-9]+)?)\s*[%％]",s)}
+    if percentages(chinese)!=percentages(english):
+        errors.append("Bilingual explicit percentage mismatch")
     if total is not None and total<85: errors.append("Quality below threshold")
     return {"passed":not errors,"score":total,"errors":errors,"reviewer":reviewer}
