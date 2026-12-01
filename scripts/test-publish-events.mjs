@@ -45,5 +45,17 @@ const invalid=spawnSync(process.execPath,[script],{cwd:dir,encoding:'utf8'});
 assert.equal(invalid.status,0,invalid.stderr);
 assert.equal(JSON.parse(invalid.stdout.trim().split('\n').at(-1)).rejected.length,3);
 for(const l of ['zh','en'])assert.equal(get('content/security-'+l+'.json').events.find(x=>x.slug==='fixture-one').date,'2026-01-03');
+// Simulate historical bilingual provenance drift and ensure a follow-up cannot silently preserve it.
+const drift=get('content/security-en.json');
+drift.events.find(x=>x.slug==='fixture-one').candidateIds=[id,other];
+put('content/security-en.json',drift);
+const beforeZh=get('content/security-zh.json'),beforeEn=get('content/security-en.json');
+put('content/inbox/drift.json',{...event,date:'2026-01-05'});
+const driftRun=spawnSync(process.execPath,[script],{cwd:dir,encoding:'utf8'});
+assert.equal(driftRun.status,0,driftRun.stderr);
+assert.match(driftRun.stderr,/bilingual candidate provenance mismatch/);
+assert.deepEqual(get('content/security-zh.json'),beforeZh);
+assert.deepEqual(get('content/security-en.json'),beforeEn);
+assert.deepEqual(get('content/collector/processed.json'),[id,other]);
 console.log('PASS: mixed batch, bilingual atomic validation, candidate provenance and acknowledgment');
 } finally {rmSync(dir,{recursive:true,force:true});}
