@@ -25,3 +25,23 @@ def inspect_publisher(runs,now):
     cooldown=bool(latest and now-datetime.fromisoformat((latest.get("updated_at") or latest["created_at"]).replace("Z","+00:00"))<timedelta(minutes=15))
     attempted=bool(latest and latest.get("event")=="workflow_dispatch")
     return {"active":active,"latest_run_id":latest.get("id") if latest else None,"failed":failed,"cooldown":cooldown,"recovery_attempted":attempted,"recovery_needed":failed and not active and not cooldown and not attempted}
+
+def assess_recovery(record,runs,receipt=None):
+    """Separate dispatch, execution and independently verified delivery."""
+    if not record.get("dispatch_accepted"):
+        return {"status":"not_dispatched","completion_verified":False}
+    failed_id=record.get("failed_run_id")
+    original=next((r for r in runs if r.get("id")==failed_id),None)
+    if not original:
+        return {"status":"original_run_unavailable","completion_verified":False}
+    candidates=[r for r in runs if r.get("event")=="workflow_dispatch" and r["created_at"]>original["created_at"]]
+    if len(candidates)!=1:
+        return {"status":"recovery_run_unresolved","completion_verified":False}
+    run=candidates[0]
+    result={"recovery_run_id":run.get("id"),"completion_verified":False}
+    if run["status"]!="completed":
+        return {**result,"status":"running"}
+    if run.get("conclusion")!="success":
+        return {**result,"status":"recovery_failed"}
+    # A successful workflow is not evidence of live delivery.
+    return {**result,"status":"workflow_success_delivery_unverified"}
