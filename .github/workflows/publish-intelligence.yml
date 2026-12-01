@@ -59,7 +59,11 @@ jobs:
           fi
           node scripts/merge-editor-handoff.mjs /tmp/editor-handoff.json
       - name: Validate and prepare bilingual records
-        run: node scripts/publish-events.mjs
+        run: |
+          set -o pipefail
+          node scripts/publish-events.mjs | tee /tmp/raven-publisher.log
+          tail -n 1 /tmp/raven-publisher.log > intelligence-ops/publisher-metrics.json
+          python3 -m json.tool intelligence-ops/publisher-metrics.json > /dev/null
       - name: Refresh editorial priority queue
         run: node scripts/rank-candidates.mjs /tmp/raven-handoff-heartbeat.json
       - name: Verify static site
@@ -137,4 +141,5 @@ jobs:
           path: |
             intelligence-ops/publication-receipt.json
             intelligence-ops/publisher-outcome.json
+            intelligence-ops/publisher-metrics.json
           retention-days: 14
