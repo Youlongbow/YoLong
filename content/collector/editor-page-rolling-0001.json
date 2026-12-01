@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-01T18:56:32.980975+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-01T18:57:28.691Z",
+  "generated": "2026-12-01T21:03:35.588Z",
   "cohort": "rolling",
   "page": 1,
-  "pages": 133,
+  "pages": 136,
   "queue": [
     {
       "id": "8effb0ca463bb130df684e93",
@@ -42,7 +42,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.885646921296296,
+        "timeliness": 15.710494861111112,
         "focus": 15,
         "sourceReliability": null
       },
@@ -95,7 +95,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.904095995370369,
+        "timeliness": 15.728943935185185,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -133,7 +133,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.834697847222223,
+        "timeliness": 16.659545787037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -184,7 +184,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.831318217592592,
+        "timeliness": 16.65616615740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -237,7 +237,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.920369143518517,
+        "timeliness": 15.745217083333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -294,7 +294,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.116850625000001,
+        "timeliness": 14.941698564814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -312,7 +312,7 @@
       "published": "2026-11-29T02:58:17+00:00",
       "query": "oil gas pipeline sabotage",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -331,7 +331,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.667822847222222,
+        "timeliness": 14.492670787037039,
         "focus": 0,
         "sourceReliability": null
       },
@@ -373,7 +373,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.291896921296296,
+        "timeliness": 17.116744861111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -416,7 +416,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.28909599537037,
+        "timeliness": 17.113943935185183,
         "focus": 0,
         "sourceReliability": null
       },
@@ -454,7 +454,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.470207106481482,
+        "timeliness": 15.295055046296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -497,7 +497,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.258031180555555,
+        "timeliness": 15.082879120370372,
         "focus": 0,
         "sourceReliability": null
       },
@@ -540,7 +540,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 14.197892291666665,
+        "timeliness": 14.022740231481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -548,6 +548,54 @@
         "violent-incident",
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "da015b1416012cf6c04324df",
+      "title": "Gunmen abduct and kill 11 coal miners in Pakistan - Diya TV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42OHJCYUdYWXFJMU1GZFBtNDduQ1EzTkMzcEUxZUpnSzZ2NTNySko2MkJTUTB1T1F0THBlWkhQRDRHa1d5RTVtbkVTc3ZoanBVbjlPang4T215V0VneGloMkNzcm9FMTZfQk5lYnJqTmYxS3FlcEgzUTk2ZE8?oc=5",
+      "source": "Diya TV",
+      "sourceHome": "https://diyatvusa.com",
+      "published": "2026-11-30T19:03:00+00:00",
+      "query": "Pakistan Balochistan security mining",
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "diyatvusa.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.832555046296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
+      ],
+      "crossLanguageReviewIds": [
+        "8effb0ca463bb130df684e93",
+        "3bd0b4d3d07919f2c8769b01",
+        "81a377e44d6b923ce994ee1b",
+        "43ced32b4f6fbaf9a153837b",
+        "4876f7675d65beaf2e6b8455",
+        "f3ade8a28d592b56b57f0077",
+        "b65ea411ef2356783ea4da46",
+        "cc738bd5890584c5bf2037d0",
+        "abc7bf742205b907ecb7a8d5",
+        "03ff2696a8451f1b1d1179e6"
       ]
     },
     {
@@ -583,7 +631,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.870415439814813,
+        "timeliness": 17.69526337962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -600,7 +648,7 @@
       "published": "2026-11-30T13:57:35+00:00",
       "query": "Pakistan Balochistan security mining",
       "aliasIds": [],
-      "score": 63,
+      "score": 62,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -619,7 +667,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.583517291666666,
+        "timeliness": 17.408365231481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -652,7 +700,7 @@
       "published": "2026-11-30T13:29:52+00:00",
       "query": "Middle East shipping security",
       "aliasIds": [],
-      "score": 63,
+      "score": 62,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -671,7 +719,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.545021921296296,
+        "timeliness": 17.369869861111113,
         "focus": 10,
         "sourceReliability": null
       },
@@ -715,7 +763,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.49423488425926,
+        "timeliness": 17.319082824074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -773,7 +821,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.482545069444445,
+        "timeliness": 17.307393009259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -809,7 +857,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.469674699074073,
+        "timeliness": 17.29452263888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -862,7 +910,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.301920069444446,
+        "timeliness": 17.12676800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -879,59 +927,6 @@
         "4876f7675d65beaf2e6b8455",
         "f3ade8a28d592b56b57f0077",
         "b65ea411ef2356783ea4da46",
-        "cc738bd5890584c5bf2037d0",
-        "afc6be61fd2efdcf623d6df9",
-        "abc7bf742205b907ecb7a8d5",
-        "03ff2696a8451f1b1d1179e6"
-      ]
-    },
-    {
-      "id": "b65ea411ef2356783ea4da46",
-      "title": "11 coal miners kidnapped and killed by gunmen in Pakistan’s Balochistan - Social News XYZ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1NzbV9selkxNXNxUzc1SThEZUdVaHIxS2JYbnBuRDRna2FhbzB1YmJxMlVxTW1hU1h5U3lDYWprYmVtLVF6UXZUMmhZcmVYNVphVm4tTUZwNm1iV2N2U2FQSzJ2dlF6ZXVqR2FSYmpLOUhPcmpDTXdYeGc2d2hZcjY2MnlTV2NSczZCc3FlSkw1RDVZMlZoQWtoU1dfN3lwRl8wMGRVSFRoeVltQm9fSlN6b9IBswFBVV95cUxPN1NzbV9selkxNXNxUzc1SThEZUdVaHIxS2JYbnBuRDRna2FhbzB1YmJxMlVxTW1hU1h5U3lDYWprYmVtLVF6UXZUMmhZcmVYNVphVm4tTUZwNm1iV2N2U2FQSzJ2dlF6ZXVqR2FSYmpLOUhPcmpDTXdYeGc2d2hZcjY2MnlTV2NSczZCc3FlSkw1RDVZMlZoQWtoU1dfN3lwRl8wMGRVSFRoeVltQm9fSlN6bw?oc=5",
-      "source": "Social News XYZ",
-      "sourceHome": "https://www.socialnews.xyz",
-      "published": "2026-11-30T09:51:03+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "www.socialnews.xyz",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 17.24110988425926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "8effb0ca463bb130df684e93",
-        "48b217c91e8f970c1fd583fb",
-        "3bd0b4d3d07919f2c8769b01",
-        "c622116b0cd5f44f73465301",
-        "81a377e44d6b923ce994ee1b",
-        "da015b1416012cf6c04324df",
-        "43ced32b4f6fbaf9a153837b",
-        "4876f7675d65beaf2e6b8455",
-        "f3ade8a28d592b56b57f0077",
-        "83efd8017d5668b9267d7c09",
         "cc738bd5890584c5bf2037d0",
         "afc6be61fd2efdcf623d6df9",
         "abc7bf742205b907ecb7a8d5",
