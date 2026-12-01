@@ -34,7 +34,11 @@ def assess_recovery(record,runs,receipt=None):
     original=next((r for r in runs if r.get("id")==failed_id),None)
     if not original:
         return {"status":"original_run_unavailable","completion_verified":False}
-    candidates=[r for r in runs if r.get("event")=="workflow_dispatch" and r["created_at"]>original["created_at"]]
+    recovery_id=record.get("recovery_id")
+    if not recovery_id:
+        return {"status":"recovery_id_missing","completion_verified":False}
+    expected=f"RAVEN recovery {recovery_id} failed {failed_id}"
+    candidates=[r for r in runs if r.get("event")=="workflow_dispatch" and r.get("display_title")==expected and r["created_at"]>original["created_at"]]
     if len(candidates)!=1:
         return {"status":"recovery_run_unresolved","completion_verified":False}
     run=candidates[0]
