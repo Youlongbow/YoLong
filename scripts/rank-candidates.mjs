@@ -55,7 +55,10 @@ const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const impact=Math.min(25,(has('operational-disruption')?15:0)+(has('industry')?10:0)+(has('personnel-security')?15:0));
  const timeliness=Number.isFinite(age)&&age>=0?Math.max(0,20-age/12):0;
  const focus=has('priority-project')?15:has('chinese-interest')?10:0;
- const sourceGrade=gradeSource(x.discoveryUrl);
+ const discoveryGrade=gradeSource(x.discoveryUrl);
+ const declaredGrade=x.sourceHome?gradeSource(x.sourceHome):null;
+ const sourceGrade={...discoveryGrade,discoveryDomain:discoveryGrade.domain,declaredPublisherDomain:declaredGrade?.domain??null,declaredPublisherType:declaredGrade?.type??null,declaredPublisherScore:declaredGrade?.score??null,provenance:discoveryGrade.type==='aggregator'?'aggregated-unverified':'direct-url'};
+ // RSS publisher metadata is a lead, not proof of the article destination.
  const score=Math.min(100,Math.max(0,Math.round(severity+impact+timeliness+focus+(sourceGrade.score??0)-(has('jobs')?30:0)-(has('commentary')?10:0))));
  const operational=severity>0||impact>10;
  const relevance=has('jobs')&&!operational?'low':operational||has('priority-project')||has('industry')?'review':'unclassified';
@@ -125,7 +128,7 @@ take(queue.filter(x=>x.cohort==='recent'&&x.relevance!=='low'),30);
 take(queue.filter(x=>x.cohort==='rolling'&&x.relevance!=='low'),8);
 take(queue.filter(x=>x.cohort==='backlog'&&x.relevance!=='low'),2);
 take(queue.filter(x=>x.relevance!=='low'),60);
-const result={...provenance,reviewBatch,reviewBatchPolicy:{limit:60,urgent:20,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
+const result={...provenance,reviewBatch,reviewBatchPolicy:{limit:60,urgent:20,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,declaredPublisherCoverage:queue.filter(x=>x.sourceGrade.declaredPublisherDomain).length,declaredPublisherRated:queue.filter(x=>x.sourceGrade.declaredPublisherScore!==null).length,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
