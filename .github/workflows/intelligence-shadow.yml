@@ -51,6 +51,8 @@ jobs:
       - name: Discover direct publisher links
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/direct_feeds.py
+      - name: Crosscheck independent discovery
+        run: python3 intelligence-ops/discovery_crosscheck.py
       - name: Audit original source retrieval without AI
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/source_audit.py
@@ -79,6 +81,7 @@ jobs:
           path: |
             intelligence-ops/ledger.sqlite
             intelligence-ops/d1-capability.json
+            intelligence-ops/discovery-crosscheck.json
             intelligence-ops/source-audit.json
             intelligence-ops/pipeline-status.json
             intelligence-ops/brief.json
