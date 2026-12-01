@@ -11,6 +11,7 @@ def main():
     db=sqlite3.connect(ROOT/"ledger.sqlite")
     db.execute("CREATE TABLE IF NOT EXISTS feed_runs(run TEXT,source TEXT,count INTEGER,error TEXT)")
     db.execute("CREATE TABLE IF NOT EXISTS feed_health(source TEXT PRIMARY KEY, failures INTEGER NOT NULL, next_at REAL NOT NULL, last_error TEXT)")
+    db.execute("CREATE TABLE IF NOT EXISTS publisher_feed_dates(url TEXT PRIMARY KEY, published TEXT NOT NULL, feed_url TEXT NOT NULL, observed_at TEXT NOT NULL)")
     import time
     run=datetime.now(timezone.utc).isoformat()
     for name,url in FEEDS.items():
@@ -32,6 +33,8 @@ def main():
                 with db:
                     db.execute("INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)",(ident,item.findtext("title",""),link,item.findtext("pubDate",""),name,run,"DISCOVERED"))
                     db.execute("INSERT OR IGNORE INTO candidate_groups VALUES(?,?)",(ident,"DIRECT-"+name))
+                    if item.findtext("pubDate") and urlsplit(url).hostname==urlsplit(link).hostname:
+                        db.execute("INSERT OR IGNORE INTO publisher_feed_dates VALUES(?,?,?,?)",(link,item.findtext("pubDate"),url,run))
                 count+=1
         except Exception as exc: error=str(exc)[:500]
         if not count and not error: error="No approved article links returned"
