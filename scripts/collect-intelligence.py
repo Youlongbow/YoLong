@@ -12,13 +12,13 @@ def collect(q):
  with urllib.request.urlopen(req,timeout=25) as f: root=ET.fromstring(f.read(4000000))
  out=[]
  for item in root.findall('./channel/item'):
-  title=item.findtext('title',''); link=item.findtext('link',''); date=item.findtext('pubDate',''); source=item.findtext('source','')
+  title=item.findtext('title',''); link=item.findtext('link',''); date=item.findtext('pubDate',''); source=item.findtext('source',''); source_node=item.find('source'); source_home=source_node.get('url','') if source_node is not None else ''
   if not title or not link or not date: continue
   try: dt=email.utils.parsedate_to_datetime(date)
   except ValueError: continue
   if now-dt>datetime.timedelta(days=3): continue
   key=hashlib.sha256(re.sub(r'\W+',' ',title.lower()).encode()).hexdigest()[:24]
-  out.append(dict(id=key,title=title,discoveryUrl=link,source=source,published=dt.isoformat(),query=q))
+  out.append(dict(id=key,title=title,discoveryUrl=link,source=source,sourceHome=source_home,published=dt.isoformat(),query=q))
  return out
 seen={x['id']:x for x in old if x['id'] not in done}; before=len(seen); errors=[]; count=0
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
