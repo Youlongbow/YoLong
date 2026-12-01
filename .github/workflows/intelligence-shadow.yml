@@ -11,7 +11,7 @@ on:
     paths:
       - '.github/workflows/intelligence-shadow.yml'
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: raven-shadow-operations
   cancel-in-progress: false
@@ -40,6 +40,17 @@ jobs:
           restore-keys: |
             raven-shadow-v2-
             raven-shadow-
+      - name: Restore durable public index
+        run: |
+          if git ls-remote --exit-code --heads origin intelligence-data > /tmp/raven-branch; then
+            git fetch origin intelligence-data
+            git show FETCH_HEAD:index.json > /tmp/index.json
+            git show FETCH_HEAD:index.sha256 > /tmp/index.sha256
+            python3 intelligence-ops/durable_index.py restore /tmp/index.json
+          else
+            rc=$?
+            test "$rc" = 2
+          fi
       - name: Check permanent database access
         env:
           RAVEN_CF_D1_TOKEN: ${{ secrets.RAVEN_CF_D1_TOKEN }}
@@ -74,6 +85,29 @@ jobs:
         run: |
           python3 intelligence-ops/brief.py > intelligence-ops/brief.json
           python3 intelligence-ops/dashboard.py intelligence-ops/brief.json intelligence-ops/dashboard.html
+      - name: Persist durable public index
+        if: always() && steps.collect.outcome != 'skipped'
+        run: |
+          set -e
+          mkdir -p /tmp/raven-index
+          python3 intelligence-ops/durable_index.py export /tmp/raven-index/index.json
+          if git ls-remote --exit-code --heads origin intelligence-data > /tmp/raven-branch; then
+            git fetch origin intelligence-data
+            git worktree add --detach /tmp/raven-data FETCH_HEAD
+          else
+            rc=$?
+            test "$rc" = 2
+            git worktree add --detach /tmp/raven-data HEAD
+            git -C /tmp/raven-data switch --orphan intelligence-data
+          fi
+          cp /tmp/raven-index/index.* /tmp/raven-data/
+          git -C /tmp/raven-data config user.name raven-index-bot
+          git -C /tmp/raven-data config user.email raven-index-bot@users.noreply.github.com
+          git -C /tmp/raven-data add index.json index.sha256
+          if ! git -C /tmp/raven-data diff --cached --quiet; then
+            git -C /tmp/raven-data commit -m "Persist public intelligence index"
+            git -C /tmp/raven-data push origin HEAD:refs/heads/intelligence-data
+          fi
       - uses: actions/cache/save@v4
         if: always()
         with:
