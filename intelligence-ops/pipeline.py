@@ -46,7 +46,7 @@ def main():
         try:
             if parsedate_to_datetime(reported).astimezone(timezone.utc)<datetime.now(timezone.utc)-timedelta(days=3): continue
         except (ValueError,TypeError): continue
-        if free_budget.remaining()<2:
+        if free_budget.available_for_run()<2:
             deferred+=1
             break
         try:
@@ -87,7 +87,7 @@ def main():
             except Exception as exc:
                 result={"id":ident,"status":"BLOCKED","error":str(exc)[:500],"audit":audit}
             receipt(ident,attempts,result)
-    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"quota_deferred":deferred,"remaining_ai_requests":free_budget.remaining(),"production_writes":0}
+    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"quota_deferred":deferred,"remaining_ai_requests":free_budget.remaining(),"available_for_run":free_budget.available_for_run(),"production_writes":0}
     (ROOT/"pipeline-status.json").write_text(json.dumps(output,ensure_ascii=False,indent=2))
     print(json.dumps(output,ensure_ascii=False))
     if results and not any(x["status"]=="REVIEWED_SHADOW" for x in results):
