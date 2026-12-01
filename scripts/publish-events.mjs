@@ -70,7 +70,18 @@ for(const filename of filenames){
  changed++;
  } catch(error){ rejected.push({filename,error:String(error.message||error)}); console.error('Rejected '+filename+': '+error.message); }
 }
-if(!accepted.length){console.log(JSON.stringify({processedFiles:0,rejected}));process.exit(rejected.length?1:0)}
+// Preserve rejected drafts for diagnosis while releasing their candidate IDs.
+if(rejected.length){
+ const {mkdirSync,renameSync}=await import('node:fs');
+ const quarantine='content/collector/rejected';
+ mkdirSync(quarantine,{recursive:true});
+ for(const item of rejected){
+  const stamp=Date.now()+'-'+item.filename;
+  renameSync(join(inbox,item.filename),join(quarantine,stamp));
+  writeFileSync(join(quarantine,stamp+'.reason.json'),JSON.stringify({error:item.error,at:new Date().toISOString()},null,2)+'\n');
+ }
+}
+if(!accepted.length){console.log(JSON.stringify({processedFiles:0,rejected}));process.exit(0)}
 for(const lang of ['zh','en']){
  const a=archives[lang];
  a.events.sort((x,y)=>y.date.localeCompare(x.date)||x.slug.localeCompare(y.slug));
