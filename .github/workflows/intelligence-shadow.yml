@@ -53,6 +53,9 @@ jobs:
       - name: Process eligible original sources
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/pipeline.py
+      - name: Recover reviewed outbox from ledger
+        if: always() && steps.collect.outcome != 'skipped'
+        run: python3 intelligence-ops/recover_outbox.py
       - name: Generate measured report
         if: always()
         run: |
