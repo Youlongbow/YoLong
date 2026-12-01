@@ -13,3 +13,15 @@ def inspect(runs,now):
     failures=[{"run_id":r.get("id"),"conclusion":r.get("conclusion")} for r in relevant if r["status"]=="completed" and r.get("conclusion")!="success"]
     diagnosis=("overdue_active" if overdue else "active" if active else "workflow_success" if success else "recovery_exhausted" if recovery_attempted else "collection_failed" if failures else "schedule_missing")
     return {"diagnosis":diagnosis,"failed_runs":failures,"recovery_attempt_count":sum(r.get("event")=="workflow_dispatch" for r in relevant),"overdue_run_ids":overdue,"timeout_detected":bool(overdue),"slot":slot.isoformat(),"active":active,"collection_workflow_success":success,"recovery_attempted":recovery_attempted,"recovery_needed":not active and not success and not recovery_attempted,"delivery_verified":False}
+
+def inspect_publisher(runs,now):
+    """Recommend at most one recovery after a recent failed publication."""
+    now=now.astimezone(timezone.utc)
+    recent=[r for r in runs if timedelta(0)<=now-datetime.fromisoformat(r["created_at"].replace("Z","+00:00"))<=timedelta(hours=6)]
+    recent.sort(key=lambda r:r["created_at"],reverse=True)
+    active=any(r["status"]!="completed" for r in recent)
+    latest=next((r for r in recent if r["status"]=="completed"),None)
+    failed=bool(latest and latest.get("conclusion") in ("failure","timed_out"))
+    cooldown=bool(latest and now-datetime.fromisoformat((latest.get("updated_at") or latest["created_at"]).replace("Z","+00:00"))<timedelta(minutes=15))
+    attempted=bool(latest and latest.get("event")=="workflow_dispatch")
+    return {"active":active,"latest_run_id":latest.get("id") if latest else None,"failed":failed,"cooldown":cooldown,"recovery_attempted":attempted,"recovery_needed":failed and not active and not cooldown and not attempted}
