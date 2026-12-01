@@ -63,38 +63,44 @@ jobs:
           open(p,'w').write(json.dumps(report))
           PY
       - name: Dispatch bounded operational recovery
+        env:
+          PYTHONPATH: intelligence-ops
         run: |
           python3 - <<'PY'
           import json,os,subprocess
           from pathlib import Path
           p=Path('watchdog-status.json')
           report=json.loads(p.read_text())
+          from datetime import datetime,timezone,timedelta
+          from watchdog import inspect_publisher
+          plan_path=Path('content/collector/trial-plan.json')
+          try:
+              plan=json.loads(plan_path.read_text()) if plan_path.exists() else {}
+              start=datetime.fromisoformat(plan["start"].replace("Z","+00:00")) if plan else None
+              protected=bool(start and start<=datetime.now(timezone.utc)<start+timedelta(minutes=plan["duration_minutes"]+5))
+          except (ValueError,KeyError,TypeError):
+              protected=True
           recovery={"status":"not_needed","dispatch_accepted":False,"completion_verified":False}
-          if report["recovery_needed"]:
-              if os.environ["GITHUB_EVENT_NAME"]!="schedule":
-                  recovery["status"]="diagnostic_only"
-              else:
-                  from datetime import datetime,timezone,timedelta
-                  plan_path=Path('content/collector/trial-plan.json')
-                  try:
-                      plan=json.loads(plan_path.read_text()) if plan_path.exists() else {}
-                      start=datetime.fromisoformat(plan["start"].replace("Z","+00:00")) if plan else None
-                      protected=bool(start and start<=datetime.now(timezone.utc)<start+timedelta(minutes=plan["duration_minutes"]+5))
-                  except (ValueError,KeyError,TypeError):
-                      protected=True
-                  if protected:
-                      recovery["status"]="trial_protected"
-                      report["recovery"]=recovery
-                      p.write_text(json.dumps(report))
-                      raise SystemExit(0)
-                  result=subprocess.run(["gh","workflow","run","intelligence-shadow.yml","--ref","main"],capture_output=True,text=True,timeout=60)
-                  recovery["dispatch_accepted"]=result.returncode==0
-                  recovery["status"]="submitted" if result.returncode==0 else "dispatch_failed"
+          publisher={"status":"not_needed","dispatch_accepted":False,"completion_verified":False,"failed_run_id":report.get("publisher",{}).get("latest_run_id")}
+          for target,needed,workflow in [(recovery,report["recovery_needed"],"intelligence-shadow.yml"),(publisher,report.get("publisher",{}).get("recovery_needed",False),"publish-intelligence.yml")]:
+              if not needed: continue
+              if protected: target["status"]="trial_protected"; continue
+              if os.environ["GITHUB_EVENT_NAME"]!="schedule": target["status"]="diagnostic_only"; continue
+              if target is publisher:
+                  fresh=subprocess.run(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/workflows/publish-intelligence.yml/runs?per_page=30"],capture_output=True,text=True,timeout=60)
+                  if fresh.returncode!=0: target["status"]="inspection_failed"; continue
+                  current=inspect_publisher(json.loads(fresh.stdout)["workflow_runs"],datetime.now(timezone.utc))
+                  if not current["recovery_needed"] or current["latest_run_id"]!=target["failed_run_id"]:
+                      target["status"]="state_changed"; continue
+              result=subprocess.run(["gh","workflow","run",workflow,"--ref","main"],capture_output=True,text=True,timeout=60)
+              target["dispatch_accepted"]=result.returncode==0
+              target["status"]="submitted" if result.returncode==0 else "dispatch_failed"
           if report.get("timeout_detected") and recovery["status"]=="not_needed":
               recovery["status"]="overdue_active"
           report["recovery"]=recovery
+          report["publisher_recovery"]=publisher
           p.write_text(json.dumps(report))
-          if recovery["status"]=="dispatch_failed": raise SystemExit(1)
+          if any(t["status"] in ("dispatch_failed","inspection_failed") for t in (recovery,publisher)): raise SystemExit(1)
           PY
       - name: Persist watchdog observation
         if: always()
