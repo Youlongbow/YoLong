@@ -8,6 +8,7 @@ import ai, archive_index, source_fetch, state, free_budget, batch_editor
 from outbox import prepare
 from review import assess
 from editorial_priority import classify
+import update_guard
 ROOT=Path(__file__).resolve().parent
 def main():
     db=sqlite3.connect(ROOT/"ledger.sqlite")
@@ -76,6 +77,7 @@ def main():
             try:
                 if draft.get("blocked"): raise ValueError("Analysis blocked: "+str(draft.get("reason","unspecified"))[:300])
                 date=record.get("updated_date") or record["reported_date"]
+                update_guard.validate(draft,index)
                 path=prepare(draft,audit,[url],ROOT/"staging-outbox",expected_report_date=date)
                 with db:
                     db.execute("INSERT OR REPLACE INTO reviewed_drafts VALUES(?,?,?,?)",(ident,json.dumps(draft,ensure_ascii=False),json.dumps(audit,ensure_ascii=False),url))
