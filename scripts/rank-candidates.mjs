@@ -23,10 +23,20 @@ for(const name of readdirSync('content/inbox').filter(n=>n.endsWith('.json'))){
 const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const hits=rules.filter(([, ,re])=>re.test(x.title||''));
  const age=Math.max(0,(now-Date.parse(x.published))/3600000);
- const score=hits.reduce((a,[,n])=>a+n,0)+(Number.isFinite(age)?Math.max(0,24-age/3):0);
- return {...x,score:Math.round(score),signals:hits.map(([k])=>k)};
-}).sort((a,b)=>b.score-a.score||String(b.published).localeCompare(String(a.published))||a.id.localeCompare(b.id));
-const result={...provenance,generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>x.score>=60).length,queue};
+ const signals=hits.map(([k])=>k);
+ const has=k=>signals.includes(k);
+ const severity=has('personnel-security')?30:has('violent-incident')?25:has('operational-disruption')?15:0;
+ const impact=Math.min(25,(has('operational-disruption')?15:0)+(has('industry')?10:0)+(has('personnel-security')?15:0));
+ const timeliness=Number.isFinite(age)?Math.max(0,20-age/12):0;
+ const focus=has('priority-project')?15:has('chinese-interest')?10:0;
+ // Source reliability remains unscored until a reviewed source registry exists.
+ const score=Math.min(100,Math.max(0,Math.round(severity+impact+timeliness+focus-(has('jobs')?30:0)-(has('commentary')?10:0))));
+ const priorityOverride=has('priority-project')||(has('chinese-interest')&&has('personnel-security'));
+ const priority=priorityOverride||score>=80?'P0':score>=60?'P1':score>=40?'P2':'P3';
+ const cohort=Number.isFinite(age)?(age<=24?'recent':age<=72?'rolling':'backlog'):'unknown';
+ return {...x,score,priority,priorityOverride,cohort,scoreComponents:{severity,impact,timeliness,focus,sourceReliability:null},signals};
+}).sort((a,b)=>a.priority.localeCompare(b.priority)||b.score-a.score||String(b.published).localeCompare(String(a.published))||a.id.localeCompare(b.id));
+const result={...provenance,generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:2,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
