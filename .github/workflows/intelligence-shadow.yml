@@ -40,6 +40,8 @@ jobs:
           restore-keys: |
             raven-shadow-v2-
             raven-shadow-
+      - name: Check permanent database access
+        run: python3 intelligence-ops/d1_probe.py
       - name: Collect real candidates
         id: collect
         continue-on-error: true
@@ -74,6 +76,7 @@ jobs:
           name: raven-shadow-${{ github.run_id }}
           path: |
             intelligence-ops/ledger.sqlite
+            intelligence-ops/d1-capability.json
             intelligence-ops/source-audit.json
             intelligence-ops/pipeline-status.json
             intelligence-ops/brief.json
