@@ -1,19 +1,18 @@
-"""Evaluate actual autonomous delivery receipts; missing evidence is not a pass."""
-from datetime import datetime,timedelta,timezone
+"""Evaluate rolling completed delivery slots using production receipts only."""
+from datetime import timedelta,timezone
 def evaluate(receipts,now,days=30):
+    if not isinstance(days,int) or not 1<=days<=365: raise ValueError("Invalid window")
     now=now.astimezone(timezone.utc)
-    slots=[]
-    for offset in range(days):
-        day=(now-timedelta(days=offset)).date()
-        for hour in (0,12):
-            slot=datetime(day.year,day.month,day.day,hour,tzinfo=timezone.utc)
-            if slot+timedelta(hours=1)<=now: slots.append(slot.isoformat())
-    by_slot={r["slot"]:r for r in receipts}
+    latest=now.replace(hour=12 if now.hour>=12 else 0,minute=0,second=0,microsecond=0)
+    if latest+timedelta(hours=1)>now: latest-=timedelta(hours=12)
+    slots=[(latest-timedelta(hours=12*i)).isoformat() for i in reversed(range(days*2))]
+    by_slot={}
+    for r in receipts:
+        if r.get("mode")!="production" or r.get("trigger") not in ("schedule","recovery"): continue
+        if r.get("slot") in slots: by_slot.setdefault(r["slot"],[]).append(r)
     passed=[]
     missing=[]
-    for slot in sorted(slots):
-        r=by_slot.get(slot)
-        if r and r.get("collection_complete") is True and r.get("editorial_complete") is True and r.get("publication_verified") is True and r.get("zero_incremental_cost_verified") is True:
-            passed.append(slot)
-        else: missing.append(slot)
-    return {"expected_slots":len(slots),"passed_slots":len(passed),"missing_or_failed":missing,"delivery_rate":len(passed)/len(slots) if slots else None,"accepted":len(slots)==days*2 and not missing}
+    for slot in slots:
+        valid=any(all(r.get(k) is True for k in ("collection_complete","editorial_complete","publication_verified","zero_incremental_cost_verified")) for r in by_slot.get(slot,[]))
+        (passed if valid else missing).append(slot)
+    return {"expected_slots":len(slots),"passed_slots":len(passed),"missing_or_failed":missing,"delivery_rate":len(passed)/len(slots),"accepted":not missing}
