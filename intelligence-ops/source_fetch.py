@@ -40,10 +40,14 @@ class Article(HTMLParser):
         self.in_title = False
         self.title_parts = []
         self.published_times = []
+        self.date_diagnostics = {}
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "title": self.in_title = True
+        if tag == "time" or (tag == "meta" and any("date" in str(v).lower() or "publish" in str(v).lower() for v in a.values())):
+            if len(self.date_diagnostics)<30:
+                self.date_diagnostics[str(len(self.date_diagnostics))]={k:str(v)[:160] for k,v in a.items() if k in ("class","itemprop","datetime","property","name","content")}
         if tag == "time" and a.get("datetime") and (a.get("itemprop")=="datePublished" or "published" in a.get("class","").split() or "entry-date" in a.get("class","").split() and "updated" not in a.get("class","").split()):
             self.published_times.append(a["datetime"])
         if tag == "meta" and a.get("content"):
@@ -159,5 +163,7 @@ def fetch(url, approved_hosts):
         "updated_date": updated or None,
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
     }
+    if not record["reported_date"]:
+        raise ValueError("Missing reported_date; date markup="+json.dumps(parser.date_diagnostics,ensure_ascii=True)[:1800])
     evidence.validate(record)
     return record
