@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/intelligence-shadow.yml'
+      - 'content/collector/trial-plan.json'
 permissions:
   contents: write
 concurrency:
@@ -196,3 +197,4 @@ jobs:
 # Stage two: reserve evening AI production capacity.
 
 # Stage two: pre-AI archived source screening regression.
+
