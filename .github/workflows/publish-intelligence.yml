@@ -18,6 +18,10 @@ on:
     - cron: '9,39 * * * *'
   workflow_dispatch:
     inputs:
+      collection_run_id:
+        description: Durable collection run to ingest
+        required: false
+        type: string
       recovery_id:
         description: Watchdog recovery correlation identifier
         required: false
@@ -54,16 +58,19 @@ jobs:
       - name: Editorial queue regression test
         run: node scripts/test-editor-queue.mjs
       - name: Merge global collection handoff
+        env:
+          EXPECTED_COLLECTION_RUN: ${{ inputs.collection_run_id }}
         run: |
           git fetch origin intelligence-data
           git show FETCH_HEAD:editor-handoff.json > /tmp/editor-handoff.json
           git show FETCH_HEAD:heartbeat.json > /tmp/raven-handoff-heartbeat.json
-          if test "$GITHUB_EVENT_NAME" = workflow_run; then
+          if test "$GITHUB_EVENT_NAME" = workflow_run || test -n "$EXPECTED_COLLECTION_RUN"; then
             python3 - <<'PY'
           import json, os
           event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
           heartbeat=json.load(open('/tmp/raven-handoff-heartbeat.json'))
-          assert str(heartbeat['run_id']) == str(event['workflow_run']['id']), 'Handoff run mismatch'
+          expected=os.environ.get('EXPECTED_COLLECTION_RUN') or str(event['workflow_run']['id'])
+          assert str(heartbeat['run_id']) == expected, 'Handoff run mismatch'
           assert heartbeat['collection_complete'] is True, 'Incomplete collection'
           PY
           fi
