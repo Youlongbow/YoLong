@@ -6,6 +6,7 @@ on:
       - 'content/inbox/*.json'
       - 'scripts/publish-events.mjs'
       - 'scripts/test-publish-events.mjs'
+      - 'scripts/rank-candidates.mjs'
       - '.github/workflows/publish-intelligence.yml'
   schedule:
     - cron: '9,39 * * * *'
@@ -35,6 +36,8 @@ jobs:
         run: node scripts/test-publish-events.mjs
       - name: Validate and prepare bilingual records
         run: node scripts/publish-events.mjs
+      - name: Refresh editorial priority queue
+        run: node scripts/rank-candidates.mjs
       - name: Verify static site
         run: |
           node --input-type=module --check < assets/app.js
@@ -47,6 +50,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add content/security-zh.json content/security-en.json
           git add -A content/inbox
+          git add content/collector/editor-queue.json
           if test -f content/collector/processed.json; then git add content/collector/processed.json; fi
           if git diff --cached --quiet; then
             echo 'No new material'
