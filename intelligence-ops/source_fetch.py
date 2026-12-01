@@ -37,11 +37,14 @@ class Article(HTMLParser):
         self.ld_active = False
         self.ld_parts = []
         self.ld_documents = []
+        self.in_title = False
+        self.title_parts = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "title": self.in_title = True
         if tag == "meta" and a.get("content"):
-            self.meta[a.get("property", a.get("name", ""))] = a["content"]
+            self.meta[a.get("property") or a.get("name") or a.get("itemprop","")] = a["content"]
         if tag == "script" and a.get("type","").lower() == "application/ld+json":
             self.ld_active = True
             self.ld_parts = []
@@ -53,6 +56,7 @@ class Article(HTMLParser):
             self.in_p = True
 
     def handle_endtag(self, tag):
+        if tag == "title": self.in_title = False
         if tag == "script" and self.ld_active:
             self.ld_active = False
             try:
@@ -67,6 +71,7 @@ class Article(HTMLParser):
             self.skip -= 1
 
     def handle_data(self, data):
+        if self.in_title: self.title_parts.append(data)
         if self.ld_active:
             self.ld_parts.append(data)
         if self.in_p and not self.skip and data.strip():
@@ -142,7 +147,7 @@ def fetch(url, approved_hosts):
     record = {
         "url": url,
         "publisher": meta.get("og:site_name") or u.hostname,
-        "title": meta.get("og:title") or meta.get("twitter:title") or ld.get("headline") or "",
+        "title": meta.get("og:title") or meta.get("twitter:title") or ld.get("headline") or meta.get("headline") or " ".join(parser.title_parts).strip(),
         "reported_date": (meta.get("article:published_time") or meta.get("datePublished")
                           or meta.get("pubdate") or ld.get("datePublished") or "")[:10],
         "excerpt": extracted,
