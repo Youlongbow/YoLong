@@ -1,5 +1,7 @@
 name: RAVEN 60 minute acceptance
 on:
+  schedule:
+    - cron: '5 1,13 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -26,6 +28,7 @@ jobs:
           test -f content/collector/trial-editor.json || echo '{}' > content/collector/trial-editor.json
           python3 intelligence-ops/acceptance_60.py content/collector/trial-plan.json /tmp/collection.json content/collector/trial-editor.json /tmp/publication.json > acceptance-result.json
           cat acceptance-result.json
+          python3 -c 'import json,sys; sys.exit(int(json.load(open("acceptance-result.json"))["status"]=="FAIL"))'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
