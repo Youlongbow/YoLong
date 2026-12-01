@@ -13,6 +13,8 @@ def main():
     state.initialize(db)
     db.execute("CREATE TABLE IF NOT EXISTS pipeline_receipts(id TEXT PRIMARY KEY, result TEXT)")
     db.execute('CREATE TABLE IF NOT EXISTS pipeline_retry(id TEXT PRIMARY KEY, attempts INTEGER NOT NULL, next_at REAL NOT NULL)')
+    db.execute("CREATE TABLE IF NOT EXISTS source_evidence(id TEXT PRIMARY KEY, payload TEXT NOT NULL)")
+    db.execute("CREATE TABLE IF NOT EXISTS reviewed_drafts(id TEXT PRIMARY KEY, payload TEXT NOT NULL, audit TEXT NOT NULL, source_url TEXT NOT NULL)")
     db.commit()
     index=archive_index.load()
     approved=set(json.loads((ROOT/"publisher-hosts.json").read_text()))
@@ -37,6 +39,8 @@ def main():
             break
         try:
             record=source_fetch.fetch(url,approved)
+            with db:
+                db.execute("INSERT OR REPLACE INTO source_evidence VALUES(?,?)",(ident,json.dumps(record,ensure_ascii=False)))
             matches=archive_index.suggest(record["title"],[url],index,3)
             history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
             draft=ai.analyse([record],history)
@@ -48,6 +52,8 @@ def main():
                 draft=ai.revise(draft,[record],history,audit.get("issues",[])+check["errors"])
                 audit=ai.review(draft,[record],history)
             path=prepare(draft,audit,[url],ROOT/"staging-outbox",expected_report_date=date)
+            with db:
+                db.execute("INSERT OR REPLACE INTO reviewed_drafts VALUES(?,?,?,?)",(ident,json.dumps(draft,ensure_ascii=False),json.dumps(audit,ensure_ascii=False),url))
             result={"id":ident,"status":"REVIEWED_SHADOW","slug":draft["slug"],"file":path.name}
         except free_budget.BudgetExhausted:
             deferred+=1
