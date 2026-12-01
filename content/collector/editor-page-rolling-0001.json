@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-01T14:57:06.249454+00:00",
   "collectionComplete": false,
-  "generated": "2026-12-01T15:03:29.512Z",
+  "generated": "2026-12-01T15:04:16.198Z",
   "cohort": "rolling",
   "page": 1,
   "pages": 122,
@@ -22,7 +22,7 @@
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
         "domain": "news.google.com"
       },
@@ -30,7 +30,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.210592152777778,
+        "timeliness": 16.209511111111112,
         "focus": 15,
         "sourceReliability": null
       },
@@ -40,219 +40,29 @@
       ]
     },
     {
-      "id": "43ced32b4f6fbaf9a153837b",
-      "title": "11 Coal Miners Abducted and Shot Dead by Gunmen in Pakistan’s Balochistan - The Uttam Hindu",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdUFLZjJ3cEZGcHVWbHpwVFBlQlNFUzQydXAteE1pSDh3bUxMandGWnRuMzNZdjhEVjVESU8zXzByNy1ydl9yRllPWUI0dlowdEZGdWMzaUdNcnNaQmNOQmdoWG9CT2VDMDQ5NWs4MXljTks5N2VrYV9iUkxzVWVxN2xpdEI3Q1p6dXQwOTVvMzJqbk1kdzYwN0VfRm8zUkpYajlKVHZ5TUFxY1A1VWllT19LenNKQdIBuwFBVV95cUxQNFFmdVRKZWVEcWJna05UenQ1cjhmeEl4OUhuUEoya3U4amZiYVBnZHV6VFFEYm9TUnZNZmMxT0RaZ3RLZ2VKS0pLSDQwSEFBdWJEblhQLXBPRzQtUE8ybEM4al9hUUE5NDdDVlJST3VKcS1USTlwQk9EZ0F2UjdVNUFDOEpnOTFyWkJJT0IzSXR2V0ZCMjVGR3U0WXBWR2x3djlrT19CbTFGaUFjakI2LWgzSlVVRHZyS19B?oc=5",
-      "source": "The Uttam Hindu",
-      "sourceHome": "https://www.theuttamhindu.com",
-      "published": "2026-11-30T13:57:35+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 73,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 17.90846252314815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "4876f7675d65beaf2e6b8455",
-      "title": "Seven Afghan Nationals Among 11 Coal Miners Abducted and Killed in Pakistan’s Balochistan - KabulNow",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOamNidTNlMHk5MENoMFlGWDJRbk1ha2RvVmhjYmNOOWFmUGlTZDJteXlqcndVY1hSeExKa0NJbVBXa2FEaWhyTzNpdzlBTko1VUwwRXdCdnZuUVZLdXZSZnBQcmR1VlRXMkh6RUVfYjFESEllLXdJZmJ6ZmRmRGFmeXg3bFNWY2NBaFlsQWVUckR6ZHVfY3JvcmtVYkdTdHR3YVI4RGlQbGQtWnJucDN6OFhYT3FzaDYyNnc?oc=5",
-      "source": "KabulNow",
-      "sourceHome": "https://kabulnow.com",
-      "published": "2026-11-30T12:53:18+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 73,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 17.819180115740743,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "f19d5c8b9305b7c1a81fa1ba",
-      "title": "Uganda’s Environmental Defenders Face Arrests, Abductions and Displacement- Report - Nilepost",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFJnWjRLUFFJSHVUTTN5dE9FTXN3R0NEa1VWV1RGVjRkamd6YkNTQ21kOWRLTHozb0pqaVRlcGhlN3BycGNUeGFpMl9CcUZhR0RRa2lZYUF6UGVpTF9ET2Vtc3JiTE1rWms2VmVJbVU4WTkwODNNQWFUSExTSXdVQzA2UVAtMXF4NlNHUEZWTWxoNjRRb1pXOXhBYjUwbEF5VHJkdmNsRHFxYUpwRk9KZHR6aDLSAbwBQVVfeXFMT25Jak1PN2U4bV9mUVducGFQN0NhbTN5a2Ftd29OYmZxTXladEVhZDFrTXhnT29tbGNqQ0g4bUJYb2s4Qm55MDdWUF9FVW9jLWRrTHRRUWpHZHUyaThZVHVXN0VxR1pEeUFZUTRCS3V5MUFKQUE3aVNxZUd4blFKcTdrVjI4OU55Vk9Mb0FLRUtfdFR6VjJUczZIUnhCRFBxb2QwNTJKOHNsSUhiMlE4ZnkwQ2VPcnppQjlLQ18?oc=5",
-      "source": "Nilepost",
-      "published": "2026-11-30T12:44:53.000Z",
+      "id": "3b6f71e010fe93aed882730b",
+      "title": "11 Chamalang Coal Mine Workers Abducted and Killed in Kohlu, Police Say",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/11/11-chamalang-coal-mine-workers-abducted-and-killed-in-kohlu-police-say/",
+      "source": "TBP",
+      "published": "2026-11-29T17:48:24.000Z",
       "query": "global-127",
-      "score": 73,
+      "score": 76,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.807490300925927,
+        "timeliness": 16.227960185185186,
         "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "f3ade8a28d592b56b57f0077",
-      "title": "11 Coal Miners Kidnapped And Killed By Gunmen In Pakistan's Balochistan - ETV Bharat",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcXZXTFVMdmZEVkFvdFZBaHR3cGlHUXVGMHlMRUdYdlZzcTAzejVqaWdCdDdFcHhGWlFjSEFJUkxGLTFhN1E2STdNclNodWh5RUpmUGVBZThRalYtYXBvRktQbWFkSzVWREY3VHdidXpwTDJJY2lZQmppZ3RKdWdENjZ0RkExMW9DMmNFQmlld1gydE1POHE1VU1BbDVsLVVnX0x4ZkdnU3VVRWtEdnN1cWpRQ0FaNVFYTVlESTVlb2tpZTFGZFVEb0RGLXbSAdIBQVVfeXFMTXd6cW9SOXdaN3FLOUNCVlBONEktYkUzaUNrZEFRUHdsaHVMenVCY2o4d241Rkw2S2VjUGp2UHc0WkNKTUx0cnA2dkl0TEtxeTFsa0t0QzZ4b2pITnJtdWdfeGFIMllpdmNHYU1uREdlWGVHclI5MUVmdXZYcWFxR1lXeWs1MmpWS1VRWWNtY0g1aTRHaFlzSEdkSGdYaHJJREh4dk1NNUVHb1hDNE1FZWp3bGR0OG1lX2R5OXJJSnpkbG5LMlFSbjJlN2dsWTdJQkpR?oc=5",
-      "source": "ETV Bharat",
-      "sourceHome": "https://www.etvbharat.com",
-      "published": "2026-11-30T12:35:37+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 73,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 17.794619930555555,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "83efd8017d5668b9267d7c09",
-      "title": "11 Coal Miners Killed After Abduction by Banned BLA in Balochistan’s Kohlu District - Balochistan Pulse",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHZnNldoWjVuSklqaDViMFcwcnY5WlZxbVlTclZDQU5kMFNFY0R5ZTJVRVg1UlFKYV9tWkpCMDBGcWwyYTJibXFLOENGT3BXNU5RWDNjTlozZldPN0Ziamlkd1FVQ19QSm1ZdnVXMTNWcnpZVVRnUlR1ZU5LMGlSenNFOXPSAYQBQVVfeXFMT3B2ZzZXaFo1bkpJamg1YjBXMHJ2OVpWcW1ZU3JWQ0FOZDBTRWNEeWUyVUVYNVJRSmFfbVpKQjAwRnFsMmEyYm1xSzhDRk9wVzVOUVgzY05aM2ZXTzdGYmppZHdRVUNfUEptWXZ1VzEzVnJ6WVVUZ1JUdWVOSzBpUnpzRTlz?oc=5",
-      "source": "Balochistan Pulse",
-      "sourceHome": "https://balochistanpulse.com",
-      "published": "2026-11-30T10:34:50+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 73,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 17.626865300925925,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "b65ea411ef2356783ea4da46",
-      "title": "11 coal miners kidnapped and killed by gunmen in Pakistan’s Balochistan - Social News XYZ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1NzbV9selkxNXNxUzc1SThEZUdVaHIxS2JYbnBuRDRna2FhbzB1YmJxMlVxTW1hU1h5U3lDYWprYmVtLVF6UXZUMmhZcmVYNVphVm4tTUZwNm1iV2N2U2FQSzJ2dlF6ZXVqR2FSYmpLOUhPcmpDTXdYeGc2d2hZcjY2MnlTV2NSczZCc3FlSkw1RDVZMlZoQWtoU1dfN3lwRl8wMGRVSFRoeVltQm9fSlN6b9IBswFBVV95cUxPN1NzbV9selkxNXNxUzc1SThEZUdVaHIxS2JYbnBuRDRna2FhbzB1YmJxMlVxTW1hU1h5U3lDYWprYmVtLVF6UXZUMmhZcmVYNVphVm4tTUZwNm1iV2N2U2FQSzJ2dlF6ZXVqR2FSYmpLOUhPcmpDTXdYeGc2d2hZcjY2MnlTV2NSczZCc3FlSkw1RDVZMlZoQWtoU1dfN3lwRl8wMGRVSFRoeVltQm9fSlN6bw?oc=5",
-      "source": "Social News XYZ",
-      "sourceHome": "https://www.socialnews.xyz",
-      "published": "2026-11-30T09:51:03+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 73,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 17.566055115740742,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "cc738bd5890584c5bf2037d0",
-      "title": "11 miners, including 7 Afghans, killed after being abducted in Balochistan, Pakistan - صوت الإمارات",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVlCSjFfSUJhbC1EeEo0cjdHVjhUbmNHeU55MElFTElSRFNsY2ZFcm9qN3ZkeGs1ZVMwLTUxN3pTamxwQ0VTRnZTOGR0T3pzNDRkRHRhbWJteV96N3FBYVNjdU9tckllRHA0d1J1dGtwemdZeXo0WjJlVVZ6X2pNM09oVTNvdk9oNFNmaUdYTmJoN09tRkhmTzBTQTYyTlZabXpEZGphVk9kMVVIejJidU00SkNOa2d5ZUhjQjZCcTBlUEpMX0xpV18yWGpGeF96c2c?oc=5",
-      "source": "صوت الإمارات",
-      "sourceHome": "https://www.voiceofemirates.com",
-      "published": "2026-11-30T09:47:00+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 73,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 17.56043011574074,
-        "focus": 0,
-        "sourceReliability": null
+        "sourceReliability": 5
       },
       "signals": [
         "personnel-security",
@@ -274,7 +84,7 @@
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
         "domain": "news.google.com"
       },
@@ -282,7 +92,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.159643078703702,
+        "timeliness": 17.158562037037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -305,7 +115,7 @@
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
         "domain": "news.google.com"
       },
@@ -313,104 +123,12 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.156263449074075,
+        "timeliness": 17.15518240740741,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "5b7fb5e4411f9cb7ca356b91",
-      "title": "South Korean kidnapping reports in Cambodia fall 93% - NewsBreak: Local News & Alerts",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHYxNm9QQUwzODFGSUdhZUxTajRCN0FTRk0ta2RQaWlvVlZUUGl5R0pVY1ZadEpJSlpKT2hsLVZFaWNXMU5jMkdLVllYT0NReDdWakgzdF9NVU90QlFYWndVbUJJSmtxRTk1ZTkzOUhIemFnUmFTX2puUVlMdGVNSXpsWUtGalgzM0xvZ0ZCWFFtYTRjNWZoT19iaWRQaWFiWlN1M1lQcHUxVG8?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-11-29T23:38:08.000Z",
-      "query": "global-127",
-      "score": 72,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 16.714781967592593,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "b0ce0bc3cb48bb49c30f5ba1",
-      "title": "South Korean kidnapping reports in Cambodia fall 93% - upi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHFOUnVwT2RWTk5aVU5jVW05RnZRWG1WbTAwZ3VRNm5TSVBmemhZTHVLcG9fMkZLNTBMcjB3X21hRkUxZ1MtZTIzWF9BYkhMUlR3VTdNUEs3LUxGMmpFMDN2VTBEUkVoRnZfN2k5YW94bTlzM3loaU1ORmVHbFNLelZTX0FlSkNRWmZfVUdzMlNjN055bE5xXzM4OG1waGVtRlQwQ0hZdWF0cXdRYUV5QmhzUdIBswFBVV95cUxPMHFOUnVwT2RWTk5aVU5jVW05RnZRWG1WbTAwZ3VRNm5TSVBmemhZTHVLcG9fMkZLNTBMcjB3X21hRkUxZ1MtZTIzWF9BYkhMUlR3VTdNUEs3LUxGMmpFMDN2VTBEUkVoRnZfN2k5YW94bTlzM3loaU1ORmVHbFNLelZTX0FlSkNRWmZfVUdzMlNjN055bE5xXzM4OG1waGVtRlQwQ0hZdWF0cXdRYUV5QmhzUQ?oc=5",
-      "source": "upi",
-      "published": "2026-11-29T23:36:00.000Z",
-      "query": "global-127",
-      "score": 72,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 16.71181900462963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "afc6be61fd2efdcf623d6df9",
-      "title": "Balochistan Attack: 11 Coal Miners Kidnapped, Killed in Kohlu District - times of islamabad",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRXUtcF9pR3dKekt4by05RFpzbHhvejFGSXlpaDdBYVhBd2ZVYlI5bFN5SUlzbXhwd1NEY0l4MjY2T2xiVmU5VWlzUVhrNF9ZaVJjOWZROGNYUU1Xc05PQWNEQWFKVElIQ3VnMGZIM1RvNzJWcHdaSVFKU2VQT1FucGdsSDJmX3lQX3Q0ZHhicm1jb1RPQ1VqVHNnWEt1QWY3SEk1UWJqR0dsY3ZxSmc?oc=5",
-      "source": "times of islamabad",
-      "sourceHome": "https://timesofislamabad.com",
-      "published": "2026-11-29T18:07:57+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 71,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 16.25619400462963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident",
         "industry"
       ]
     },
@@ -428,7 +146,7 @@
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
         "domain": "news.google.com"
       },
@@ -436,7 +154,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.245314375,
+        "timeliness": 16.244233333333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -447,82 +165,19 @@
       ]
     },
     {
-      "id": "abc7bf742205b907ecb7a8d5",
-      "title": "Gunmen kidnap, kill 11 coal miners in Pakistan’s Balochistan - Connected to India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVVYTWJBQS1uVlRwNWdpNFhRYWpTQzUyRk1wbUt6ZlJqcmxCRTJaVkxPLWxlYU9lNW9DcTlyckx5Ym0xc3Vsd2QxV1Z1SzV5V25maEFlbVQwMnhxekw5QldYZ1NuTHJOUWdHMzQ0X0lObndvdDI1c3FReDl3T3M5QVBlRGpTdG1yb1AxaW9ZV3FOMnRnUDFB?oc=5",
-      "source": "Connected to India",
-      "sourceHome": "https://www.connectedtoindia.com",
-      "published": "2026-11-29T17:48:49+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 71,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 16.229619930555558,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "3b6f71e010fe93aed882730b",
-      "title": "11 Chamalang Coal Mine Workers Abducted and Killed in Kohlu, Police Say",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/11/11-chamalang-coal-mine-workers-abducted-and-killed-in-kohlu-police-say/",
-      "source": "TBP",
-      "published": "2026-11-29T17:48:24.000Z",
+      "id": "643d746c964fe11eacbdfff3",
+      "title": "Alleged Russia-directed sabotage in Europe risks mass-casualty event, think tank warns - Egypt Independent",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdk5VbW9mNDdmR1d3Y01JV3cwN1V0djh4UVNfMlJSdDd1TDBVcm1BY3FTWnI3c1VkZVYxc1ViS0ZKQ2NBN3h1MUxpU2pTZUc2U01Jdi1SblpOUko1VE1pdDRIbXhvQWp1OHBiNjN1NkMtcm1RZDB3SDc2TXNLS1JaZ2NiU0N0VHNIWmdZcVdTWlB4WENkQ1prem1CRHB6ZVFFSWxrMm5yYjVFMlVqRm5xYlVwVnZ5YVF4b3Bj?oc=5",
+      "source": "Egypt Independent",
+      "published": "2026-11-29T08:21:35.000Z",
       "query": "global-127",
-      "score": 71,
+      "score": 70,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "thebalochistanpost.net"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 16.22904122685185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "496cb1bded47fb8fba0fb9d5",
-      "title": "Armed Men Abduct, Shoot Eleven Chamalang Coal Miners Dead in Kohlu’s Jandran Tehsil - times of islamabad",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUtDV0tWX1A2dDQ5eTFGYllUZjhseUpXeHlBb1FBdjJaSEdUYkNDV1lwYmxyanV6VFA2enlJRXp2ZTZlTFlySWVCSEl2WklTVmp4eFdfeVZxbUN2Q0t2c2ZfaVBDUlV0aHMtdy1tQWpKRGJZcl9lWEtvOWV3NGhRdkZ2WERjYkdOaHhOclJxWVEwdEtXckVacV9kallZQWEzSW0yRW9TMkJ2Wml5X0hNQUxzWDlVcm9JUS12aWZDWQ?oc=5",
-      "source": "times of islamabad",
-      "sourceHome": "https://timesofislamabad.com",
-      "published": "2026-11-29T15:49:50+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 71,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
         "domain": "news.google.com"
       },
@@ -530,30 +185,30 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.064365300925925,
+        "timeliness": 15.440714814814815,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
-        "industry"
+        "operational-disruption"
       ]
     },
     {
-      "id": "03ff2696a8451f1b1d1179e6",
-      "title": "11 coal miners abducted, killed in armed attack in Balochistan’s Kohlu - Dialogue Pakistan",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMV9DOVdJVXNHcnVPTEROck0xYXdqR1FTcHpISmVXOHpGdWVsN2F3Ulp6cWRTT2hTTEVfa3J3T2xtTTJxUWJoM0pGcVhmZF9qZzYxQVNaZDhLbDkxMWxtcGlsMVdmTHY2ckxGdlhDZmVUYjNVTVpxQnR2ZjBnbmt0NWwtNFgxYnkyTEtQcGxkNnU4ZnpldURiUF84X3I3Mnd0OENseHZCN2RMU0N6ZTdXMXo2MjQ1dw?oc=5",
-      "source": "Dialogue Pakistan",
-      "sourceHome": "https://www.dialoguepakistan.com",
-      "published": "2026-11-29T15:19:09+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "score": 71,
+      "id": "f4bf5473142de059720b3d77",
+      "title": "Croatia blocks extradition of Ukrainian suspect in Nord Stream sabotage to Germany - Laodong.vn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEhaR2pSRGZ0LUF6SmxtT253M0RKMnZ5VlJsNHZFMmxyY3JZc2lWNlFfUUJIc2UwZ1JWdTdVZUhYelFkQXZvMTZ6b2tEb1ZPTTVNOTZ3S1RXNVYxcnItd1JOeDR2b2hYZnNKeERhcEZKcXhoV1dISFJrSWxBMlVqd1lyXzd3M0l5ZlBWczRMQ3NwUGFSLVlhX0pjM3NjbTNjY0d3bHpkQjU5c1JtVHFuTE9B?oc=5",
+      "source": "Laodong.vn",
+      "sourceHome": "https://news.laodong.vn",
+      "published": "2026-11-29T02:58:17+00:00",
+      "query": "oil gas pipeline sabotage",
+      "score": 70,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
         "domain": "news.google.com"
       },
@@ -561,45 +216,13 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.021749560185185,
+        "timeliness": 14.991687037037037,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "f46e94cc4bbba05986386462",
-      "title": "Fourteen civilians were reportedly killed in two drone strikes in Suda - News of Bahrain",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52NVlwbWxKVjZQREEwTHBNS0R6clotTVEwWk1nNGw4YnJHNzhKWnZtY2UwQWZ3NlBCYTJLaHBYUEdiSWdZRnRDWHVua3B3dlZrQU81b25GYWRBT3NzaHY3V2VITHJSVUY1Z29zMTdPMmdPQ2QyeUxOUjIwMA?oc=5",
-      "source": "News of Bahrain",
-      "published": "2026-11-30T12:53:25.000Z",
-      "query": "global-127",
-      "score": 68,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "news.google.com"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 17.81934215277778,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
+        "operational-disruption"
       ]
     },
     {
@@ -615,7 +238,7 @@
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
         "domain": "news.google.com"
       },
@@ -623,7 +246,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.616842152777778,
+        "timeliness": 17.615761111111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -631,6 +254,377 @@
         "violent-incident",
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "58fbd11d5bd333e7e8f3c9a1",
+      "title": "Kazakhstan’s Oil Output Plummets After Drone Attacks Forced Exporting Terminal Closure, Sources Say - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEN3X1RsX3VzbUFYalIxUExOdi1DaVBsNnVkTV9LS0F4dm9XS2xxc0p5UmxzWWVzblYzZzlRMnBHMVNqX1pQeFhmcnFxX0ROQmo2TWRWYUlFZC1xdlcyUzJfT0VOMWhoaUxOZWx3OVc2M2JYQzkxeHZuakxVc2NjZ25GaGNzQjF4aThHR1lydWdXZ2NJM0ZpWERqdTN3VUxNbW01UnVwV3BPd25IZDV4d002U0RyZ0djZFVPSGdUUEZiTDIzaWp3?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-30T10:25:36.000Z",
+      "query": "global-127",
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 17.612960185185184,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "7563fd91791929f63d571f80",
+      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen's Ras Isa Port - Big News Network.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHg0R2swLWFtZ213cVlpR2wtdXQ5ZV96Vmp4MkQ2eTEzWFRYZ2NXazRVdmJfTlhoOG5yOGhoSjFlbnlJZGtrLWVvYWNfdG5hdlU2a19GaGhLNlVRMFNLb3ZheHByUGlTLTA3NTZQSWdRbFRtalloZWlvZkc2QklmeEUzQ1ZlM3VETHIwMjNFclpnUUZyb1B4YWFyc0tsX3ZhZE02T25EUm9rR0V1bDVxRmVicGlnWXhJU3V4OEtnUmRFbVMzcFhkYlV1YjREQQ?oc=5",
+      "source": "Big News Network.com",
+      "sourceHome": "https://www.bignewsnetwork.com",
+      "published": "2026-11-29T12:36:00+00:00",
+      "query": "Red Sea maritime incident",
+      "score": 66,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 15.794071296296297,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "c8a70254c087183c6b94ceec",
+      "title": "Houthis threaten to attack all Saudi Red Sea ports following alleged Ras Isa Port strike - The Economic Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUzNQQWR6ZGp5M3R3RWZ2NFBFVThteGd5TDFZbjkzMWpWUkU5NUNWU2lFX0MtcEM5aVdQU20wdXZUaDZYUkVIZzVBdEJVY0hqbG4tRUJNa3JHLVpWOFlBZVM3M1RxaGEtWW1fcTFLb3BfQURhdVlkVXprQkRHTjIwWktRNHpJY2toaXg5MlBLWlVNZVBSa09tUHl1OW5UcWhNLUU0cU1XQkpPdnZqakc3UWFGUGtwTW81OWVKWFlGQVhnV1B6LTFWV2NiUzU0RWVLZDZnbVBwdlJrUGR0ZGZ0X0tOM3NjNUs2cVlV0gHwAUFVX3lxTFA3di1fcHdEWU1OMkdEM1ZidXlqYVVvTDJMZy1YNXZvSlBSMG9nU01yN0Y1cUpFaU4xTGIyb3dyTVhLZDlmMHVoNDBRXzdUOE5TUS16bkl4U0VPNE1tRWRMTkdNN1VFcGZPRnBrc1ZpLTlROGstUnNhQ3I4OFVIVTdoaXJxVkFNNGNkbzc1c05KaDlYU3JYLTdLOTFOVVNSdkx1dVJtTmZveWFsTm52WkVpVnVPUW4wTzhyTlg4QVZDS2hWaS1sMFRGM3BkWUc0OUVULU9VbW5qNTZ3cno0amFXYmNFbkhiaXRaeXAtTE1rSw?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-11-29T10:03:14.000Z",
+      "query": "global-127",
+      "score": 66,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 15.58189537037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "bf17b9a0a5f667ccfdd175cd",
+      "title": "Iran repeatedly strikes six oil tankers as attacks in the Strait of Hormuz exceed 50 in two months - Beinsure",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UVJBTUF3OTByajQ3T29vd3RjUFlRSFVzLUpqbmw3ZE9OSU1LaW1pTXJsRExJSEREX1R4M1JmRGJoa0k5cE9JMWtyWHBObDFSZWN6X2p5N0w1MXRGSVBrT3lXMXpKTHRycnhjZUlzVUtsS3JpS1F4Ynl3NGRZTEk?oc=5",
+      "source": "Beinsure",
+      "published": "2026-11-28T21:19:56.000Z",
+      "query": "global-127",
+      "score": 65,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 14.521756481481482,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "439f2e6e60d5a8c63b8a0f37",
+      "title": "Novoshakinsk Oil Refinery Attack: Was Ukraine’s Strike Lawful? - Diplomacy and Law",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5",
+      "source": "Diplomacy and Law",
+      "published": "2026-11-28T16:20:54.000Z",
+      "query": "global-127",
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 14.106432407407407,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "43ced32b4f6fbaf9a153837b",
+      "title": "11 Coal Miners Abducted and Shot Dead by Gunmen in Pakistan’s Balochistan - The Uttam Hindu",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdUFLZjJ3cEZGcHVWbHpwVFBlQlNFUzQydXAteE1pSDh3bUxMandGWnRuMzNZdjhEVjVESU8zXzByNy1ydl9yRllPWUI0dlowdEZGdWMzaUdNcnNaQmNOQmdoWG9CT2VDMDQ5NWs4MXljTks5N2VrYV9iUkxzVWVxN2xpdEI3Q1p6dXQwOTVvMzJqbk1kdzYwN0VfRm8zUkpYajlKVHZ5TUFxY1A1VWllT19LenNKQdIBuwFBVV95cUxQNFFmdVRKZWVEcWJna05UenQ1cjhmeEl4OUhuUEoya3U4amZiYVBnZHV6VFFEYm9TUnZNZmMxT0RaZ3RLZ2VKS0pLSDQwSEFBdWJEblhQLXBPRzQtUE8ybEM4al9hUUE5NDdDVlJST3VKcS1USTlwQk9EZ0F2UjdVNUFDOEpnOTFyWkJJT0IzSXR2V0ZCMjVGR3U0WXBWR2x3djlrT19CbTFGaUFjakI2LWgzSlVVRHZyS19B?oc=5",
+      "source": "The Uttam Hindu",
+      "sourceHome": "https://www.theuttamhindu.com",
+      "published": "2026-11-30T13:57:35+00:00",
+      "query": "Pakistan Balochistan security mining",
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.90738148148148,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
+      ]
+    },
+    {
+      "id": "a0163c9341f37e95bac3ec3f",
+      "title": "Strait of Hormuz Shipping Traffic Rises Despite Iranian Attacks, Raising New China–US Energy Trade Concerns - Business Upturn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcHFpWEdpZGF4OTA4SHo0V3lTWVJFR3VGLWI3LVB3c3pFTHNuMHBkMzJwV3F6RGtscGJYUDhxUjBmV1VLejZYTUQzZFMySm0takxLQWhVNVFNT0thR09pNTJPQ3R4dzJVWFNZMS1NSENET1hySDBkcE5laTV1OG9NTnZaS25LVW1CQWxmTldGcW13eDRDU1RFSnpCSEdGVjNNNXM0SWVNZEFGcTdhNlhtanhIUVRIUzUtczFPaXQtV1FGYnptTEk0SjBJeTByQzlpOURVVmtNNWZGSzlkamo4SkY0VUhZbGd4b1lYanIwdEg?oc=5",
+      "source": "Business Upturn",
+      "sourceHome": "https://businessupturn.com",
+      "published": "2026-11-30T13:29:52+00:00",
+      "query": "Middle East shipping security",
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.86888611111111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "4876f7675d65beaf2e6b8455",
+      "title": "Seven Afghan Nationals Among 11 Coal Miners Abducted and Killed in Pakistan’s Balochistan - KabulNow",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOamNidTNlMHk5MENoMFlGWDJRbk1ha2RvVmhjYmNOOWFmUGlTZDJteXlqcndVY1hSeExKa0NJbVBXa2FEaWhyTzNpdzlBTko1VUwwRXdCdnZuUVZLdXZSZnBQcmR1VlRXMkh6RUVfYjFESEllLXdJZmJ6ZmRmRGFmeXg3bFNWY2NBaFlsQWVUckR6ZHVfY3JvcmtVYkdTdHR3YVI4RGlQbGQtWnJucDN6OFhYT3FzaDYyNnc?oc=5",
+      "source": "KabulNow",
+      "sourceHome": "https://kabulnow.com",
+      "published": "2026-11-30T12:53:18+00:00",
+      "query": "Pakistan Balochistan security mining",
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.818099074074073,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "f19d5c8b9305b7c1a81fa1ba",
+      "title": "Uganda’s Environmental Defenders Face Arrests, Abductions and Displacement- Report - Nilepost",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFJnWjRLUFFJSHVUTTN5dE9FTXN3R0NEa1VWV1RGVjRkamd6YkNTQ21kOWRLTHozb0pqaVRlcGhlN3BycGNUeGFpMl9CcUZhR0RRa2lZYUF6UGVpTF9ET2Vtc3JiTE1rWms2VmVJbVU4WTkwODNNQWFUSExTSXdVQzA2UVAtMXF4NlNHUEZWTWxoNjRRb1pXOXhBYjUwbEF5VHJkdmNsRHFxYUpwRk9KZHR6aDLSAbwBQVVfeXFMT25Jak1PN2U4bV9mUVducGFQN0NhbTN5a2Ftd29OYmZxTXladEVhZDFrTXhnT29tbGNqQ0g4bUJYb2s4Qm55MDdWUF9FVW9jLWRrTHRRUWpHZHUyaThZVHVXN0VxR1pEeUFZUTRCS3V5MUFKQUE3aVNxZUd4blFKcTdrVjI4OU55Vk9Mb0FLRUtfdFR6VjJUczZIUnhCRFBxb2QwNTJKOHNsSUhiMlE4ZnkwQ2VPcnppQjlLQ18?oc=5",
+      "source": "Nilepost",
+      "published": "2026-11-30T12:44:53.000Z",
+      "query": "global-127",
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.806409259259258,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
+      ]
+    },
+    {
+      "id": "f3ade8a28d592b56b57f0077",
+      "title": "11 Coal Miners Kidnapped And Killed By Gunmen In Pakistan's Balochistan - ETV Bharat",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcXZXTFVMdmZEVkFvdFZBaHR3cGlHUXVGMHlMRUdYdlZzcTAzejVqaWdCdDdFcHhGWlFjSEFJUkxGLTFhN1E2STdNclNodWh5RUpmUGVBZThRalYtYXBvRktQbWFkSzVWREY3VHdidXpwTDJJY2lZQmppZ3RKdWdENjZ0RkExMW9DMmNFQmlld1gydE1POHE1VU1BbDVsLVVnX0x4ZkdnU3VVRWtEdnN1cWpRQ0FaNVFYTVlESTVlb2tpZTFGZFVEb0RGLXbSAdIBQVVfeXFMTXd6cW9SOXdaN3FLOUNCVlBONEktYkUzaUNrZEFRUHdsaHVMenVCY2o4d241Rkw2S2VjUGp2UHc0WkNKTUx0cnA2dkl0TEtxeTFsa0t0QzZ4b2pITnJtdWdfeGFIMllpdmNHYU1uREdlWGVHclI5MUVmdXZYcWFxR1lXeWs1MmpWS1VRWWNtY0g1aTRHaFlzSEdkSGdYaHJJREh4dk1NNUVHb1hDNE1FZWp3bGR0OG1lX2R5OXJJSnpkbG5LMlFSbjJlN2dsWTdJQkpR?oc=5",
+      "source": "ETV Bharat",
+      "sourceHome": "https://www.etvbharat.com",
+      "published": "2026-11-30T12:35:37+00:00",
+      "query": "Pakistan Balochistan security mining",
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.79353888888889,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "83efd8017d5668b9267d7c09",
+      "title": "11 Coal Miners Killed After Abduction by Banned BLA in Balochistan’s Kohlu District - Balochistan Pulse",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHZnNldoWjVuSklqaDViMFcwcnY5WlZxbVlTclZDQU5kMFNFY0R5ZTJVRVg1UlFKYV9tWkpCMDBGcWwyYTJibXFLOENGT3BXNU5RWDNjTlozZldPN0Ziamlkd1FVQ19QSm1ZdnVXMTNWcnpZVVRnUlR1ZU5LMGlSenNFOXPSAYQBQVVfeXFMT3B2ZzZXaFo1bkpJamg1YjBXMHJ2OVpWcW1ZU3JWQ0FOZDBTRWNEeWUyVUVYNVJRSmFfbVpKQjAwRnFsMmEyYm1xSzhDRk9wVzVOUVgzY05aM2ZXTzdGYmppZHdRVUNfUEptWXZ1VzEzVnJ6WVVUZ1JUdWVOSzBpUnpzRTlz?oc=5",
+      "source": "Balochistan Pulse",
+      "sourceHome": "https://balochistanpulse.com",
+      "published": "2026-11-30T10:34:50+00:00",
+      "query": "Pakistan Balochistan security mining",
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.62578425925926,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "b65ea411ef2356783ea4da46",
+      "title": "11 coal miners kidnapped and killed by gunmen in Pakistan’s Balochistan - Social News XYZ",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1NzbV9selkxNXNxUzc1SThEZUdVaHIxS2JYbnBuRDRna2FhbzB1YmJxMlVxTW1hU1h5U3lDYWprYmVtLVF6UXZUMmhZcmVYNVphVm4tTUZwNm1iV2N2U2FQSzJ2dlF6ZXVqR2FSYmpLOUhPcmpDTXdYeGc2d2hZcjY2MnlTV2NSczZCc3FlSkw1RDVZMlZoQWtoU1dfN3lwRl8wMGRVSFRoeVltQm9fSlN6b9IBswFBVV95cUxPN1NzbV9selkxNXNxUzc1SThEZUdVaHIxS2JYbnBuRDRna2FhbzB1YmJxMlVxTW1hU1h5U3lDYWprYmVtLVF6UXZUMmhZcmVYNVphVm4tTUZwNm1iV2N2U2FQSzJ2dlF6ZXVqR2FSYmpLOUhPcmpDTXdYeGc2d2hZcjY2MnlTV2NSczZCc3FlSkw1RDVZMlZoQWtoU1dfN3lwRl8wMGRVSFRoeVltQm9fSlN6bw?oc=5",
+      "source": "Social News XYZ",
+      "sourceHome": "https://www.socialnews.xyz",
+      "published": "2026-11-30T09:51:03+00:00",
+      "query": "Pakistan Balochistan security mining",
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.564974074074073,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident"
       ]
     }
   ]
