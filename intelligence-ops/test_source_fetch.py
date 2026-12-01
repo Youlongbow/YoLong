@@ -38,6 +38,10 @@ class SourceTest(unittest.TestCase):
         self.assertEqual(p.parts,[])
     def test_ambiguous_jsonld(self):
         self.assertEqual(source_fetch.article_metadata([{"@type":"NewsArticle"},{"@type":"NewsArticle"}]),{})
+    def test_explicit_published_time(self):
+        p=Article()
+        p.feed('<time class="entry-date published" datetime="2026-12-01T08:00:00Z">Dec 1</time><time class="updated" datetime="2026-12-02">Dec 2</time><time datetime="2020-01-01">Other</time>')
+        self.assertEqual(p.published_times,["2026-12-01T08:00:00Z"])
     def test_unapproved(self):
         with self.assertRaises(ValueError): fetch("https://example.org/a",{"other.example"})
     def test_insecure(self):
