@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Acceptance regression
         run: python3 -m unittest discover -s intelligence-ops -p 'test_acceptance_60.py'
       - name: Evaluate configured trial
