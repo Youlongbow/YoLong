@@ -13,6 +13,7 @@ on:
     - cron: '0 0,12 * * *'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: raven-shadow-operations
   cancel-in-progress: false
@@ -164,6 +165,18 @@ jobs:
             git -C /tmp/raven-data commit -m "Persist public intelligence index"
             git -C /tmp/raven-data push origin HEAD:refs/heads/intelligence-data
           fi
+      - name: Dispatch editorial handoff after durable collection
+        if: success() && steps.collect.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json,os
+          h=json.load(open('intelligence-ops/heartbeat.json'))
+          assert h['collection_complete'] is True
+          assert str(h['run_id']) == os.environ['GITHUB_RUN_ID']
+          PY
+          gh workflow run publish-intelligence.yml --ref main -f collection_run_id="$GITHUB_RUN_ID"
       - uses: actions/cache/save@v4
         if: always()
         with:
