@@ -7,4 +7,6 @@ def inspect(runs,now):
     relevant=[r for r in runs if r.get("event") in ("schedule","workflow_dispatch") and slot<=datetime.fromisoformat(r["created_at"].replace("Z","+00:00"))<slot+timedelta(hours=12)]
     active=any(r["status"] in ("queued","in_progress","waiting","requested","pending") for r in relevant)
     success=any(r["status"]=="completed" and r.get("conclusion")=="success" for r in relevant)
-    return {"slot":slot.isoformat(),"active":active,"collection_workflow_success":success,"recovery_needed":not active and not success,"delivery_verified":False}
+    active_runs=[r for r in relevant if r["status"] in ("queued","in_progress","waiting","requested","pending")]
+    overdue=[r.get("id") for r in active_runs if now-datetime.fromisoformat(r["created_at"].replace("Z","+00:00"))>=timedelta(minutes=90)]
+    return {"overdue_run_ids":overdue,"timeout_detected":bool(overdue),"slot":slot.isoformat(),"active":active,"collection_workflow_success":success,"recovery_needed":not active and not success,"delivery_verified":False}
