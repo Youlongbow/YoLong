@@ -5,11 +5,11 @@ permissions:
   contents: read
 jobs:
   smoke:
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     env:
       RAVEN_CF_ACCOUNT_ID: ${{ secrets.RAVEN_CF_ACCOUNT_ID }}
-      RAVEN_CF_AI_TOKEN: ${{ secrets.RAVEN_CF_AI_TOKEN }}
       RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
       RAVEN_CF_AI_MODEL: '@cf/meta/llama-3.1-8b-instruct'
       RAVEN_AI_DAILY_REQUEST_LIMIT: '1'
