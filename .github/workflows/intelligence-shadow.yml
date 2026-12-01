@@ -104,6 +104,8 @@ jobs:
           python3 intelligence-ops/dashboard.py intelligence-ops/brief.json intelligence-ops/dashboard.html
       - name: Record operational heartbeat
         if: always() && steps.collect.outcome != 'skipped'
+        env:
+          RAVEN_COLLECT_OUTCOME: ${{ steps.collect.outcome }}
         run: python3 intelligence-ops/heartbeat.py
       - name: Persist durable public index
         if: always() && steps.collect.outcome != 'skipped'
@@ -121,11 +123,15 @@ jobs:
             git -C /tmp/raven-data switch --orphan intelligence-data
           fi
           cp /tmp/raven-index/index.* /tmp/raven-data/
-          if test -s intelligence-ops/heartbeat.json; then cp intelligence-ops/heartbeat.json /tmp/raven-data/heartbeat.json; fi
+          if test -s intelligence-ops/heartbeat.json; then
+            mkdir -p /tmp/raven-data/heartbeats
+            cp intelligence-ops/heartbeat.json /tmp/raven-data/heartbeat.json
+            cp intelligence-ops/heartbeat.json "/tmp/raven-data/heartbeats/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          fi
           git -C /tmp/raven-data config user.name raven-index-bot
           git -C /tmp/raven-data config user.email raven-index-bot@users.noreply.github.com
           git -C /tmp/raven-data add index.json index.sha256
-          if test -f /tmp/raven-data/heartbeat.json; then git -C /tmp/raven-data add heartbeat.json; fi
+          if test -f /tmp/raven-data/heartbeat.json; then git -C /tmp/raven-data add heartbeat.json heartbeats/; fi
           if ! git -C /tmp/raven-data diff --cached --quiet; then
             git -C /tmp/raven-data commit -m "Persist public intelligence index"
             git -C /tmp/raven-data push origin HEAD:refs/heads/intelligence-data
