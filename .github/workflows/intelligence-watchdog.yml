@@ -50,6 +50,18 @@ jobs:
           open('watchdog-status.json','w').write(json.dumps(report))
           PY
           fi
+      - name: Inspect publisher recovery eligibility
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish-intelligence.yml/runs?per_page=30" > /tmp/publisher-runs.json
+          PYTHONPATH=intelligence-ops python3 - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          from watchdog import inspect_publisher
+          p='watchdog-status.json'
+          report=json.load(open(p))
+          report['publisher']=inspect_publisher(json.load(open('/tmp/publisher-runs.json'))['workflow_runs'],datetime.now(timezone.utc))
+          open(p,'w').write(json.dumps(report))
+          PY
       - name: Dispatch bounded operational recovery
         run: |
           python3 - <<'PY'
