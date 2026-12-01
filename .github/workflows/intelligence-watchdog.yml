@@ -21,6 +21,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - name: Test operational scoring and watchdog
+        run: PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_operations_score.py'
       - name: Inspect scheduled execution
         run: |
           gh api "repos/$GITHUB_REPOSITORY/actions/workflows/intelligence-shadow.yml/runs?per_page=30" > /tmp/runs.json
@@ -31,6 +33,20 @@ jobs:
           report=inspect(json.load(open('/tmp/runs.json'))['workflow_runs'],datetime.now(timezone.utc))
           open('watchdog-status.json','w').write(json.dumps(report))
           print(json.dumps(report))
+          PY
+          if gh api "repos/$GITHUB_REPOSITORY/contents/heartbeat.json?ref=intelligence-data" --jq .content | base64 -d > /tmp/heartbeat.json; then
+            PYTHONPATH=intelligence-ops python3 - <<'PY'
+          import json
+          from operations_score import from_heartbeat
+          report=json.load(open('watchdog-status.json'))
+          heartbeat=json.load(open('/tmp/heartbeat.json'))
+          report['latest_heartbeat_score']=from_heartbeat(heartbeat)
+          report['heartbeat_run_id']=heartbeat.get('run_id')
+          report['heartbeat_observed_at']=heartbeat.get('observed_at')
+          open('watchdog-status.json','w').write(json.dumps(report))
+          PY
+          fi
+          : <<'PY'
           PY
       - name: Dispatch bounded operational recovery
         if: github.event_name == 'schedule'
