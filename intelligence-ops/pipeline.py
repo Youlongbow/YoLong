@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 import ai, archive_index, source_fetch, state, free_budget
 from outbox import prepare
 from review import assess
+from editorial_priority import classify
 ROOT=Path(__file__).resolve().parent
 def main():
     db=sqlite3.connect(ROOT/"ledger.sqlite")
@@ -25,9 +26,7 @@ def main():
     # RSS aggregator URLs are not original evidence; leave them pending.
     rows=db.execute("SELECT c.id,c.url,c.title,c.reported,coalesce(r.attempts,0) FROM candidates c JOIN jobs j ON c.id=j.id LEFT JOIN pipeline_retry r ON c.id=r.id WHERE j.stage='DISCOVERED' AND coalesce(r.next_at,0)<=? AND coalesce(r.attempts,0)<5",(time.time(),)).fetchall()
     def priority(row):
-        title=row[2].lower()
-        terms=("attack","kidnap","strike","mine","mining","border","security","port","blockade","simandou","chagai","balochistan","chinese","oil","pipeline")
-        return sum(term in title for term in terms)
+        return classify(row[2])["score"]
     rows.sort(key=priority,reverse=True)
     for ident,url,title,reported,attempts in rows:
         if urlsplit(url).hostname not in approved: continue
@@ -40,7 +39,9 @@ def main():
             deferred+=1
             break
         try:
-            record=source_fetch.fetch(url,approved,feed_dates.get(url))
+            cached=db.execute("SELECT payload FROM source_evidence WHERE id=?",(ident,)).fetchone()
+            record=json.loads(cached[0]) if cached else source_fetch.fetch(url,approved,feed_dates.get(url))
+            if record.get("url")!=url: raise ValueError("Evidence URL mismatch")
             with db:
                 db.execute("INSERT OR REPLACE INTO source_evidence VALUES(?,?)",(ident,json.dumps(record,ensure_ascii=False)))
             matches=archive_index.suggest(record["title"],[url],index,3)
