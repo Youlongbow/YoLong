@@ -34,6 +34,22 @@ def collect(item):
         return key,start,now(),rows,None
     except Exception as exc:
         return key,start,now(),[],str(exc)
+def recover_failed(db,run,groups,collector):
+    failed=[row[0] for row in db.execute("SELECT group_id FROM scans WHERE run=? AND error IS NOT NULL",(run,))]
+    recovered=0
+    for key in failed:
+        _,start,end,rows,error=collector((key,groups[key]))
+        with db:
+            db.execute("UPDATE scans SET started=?,ended=?,count=?,error=? WHERE run=? AND group_id=?",(start,end,len(rows),error,run,key))
+            for title,url,date,source in rows:
+                if not url.startswith("https://"): continue
+                ident=hashlib.sha256(url.encode()).hexdigest()
+                db.execute("INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)",(ident,title,url,date,source,end,"DISCOVERED"))
+                db.execute("INSERT OR IGNORE INTO candidate_groups VALUES(?,?)",(ident,key))
+        recovered+=int(error is None)
+    print(json.dumps({"failed_initial":len(failed),"recovered":recovered,"recovery_rate":recovered/len(failed) if failed else None}))
+    return len(failed),recovered
+
 def main():
     db = sqlite3.connect(ROOT / "ledger.sqlite")
     db.executescript("""CREATE TABLE IF NOT EXISTS scans(run TEXT, group_id TEXT, started TEXT, ended TEXT, count INTEGER, error TEXT, PRIMARY KEY(run,group_id));
@@ -50,19 +66,7 @@ def main():
                     ident=hashlib.sha256(url.encode()).hexdigest()
                     db.execute("INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)",(ident,title,url,date,source,end,"DISCOVERED"))
                     db.execute("INSERT OR IGNORE INTO candidate_groups VALUES(?,?)",(ident,key))
-    failed=[row[0] for row in db.execute("SELECT group_id FROM scans WHERE run=? AND error IS NOT NULL",(run,))]
-    recovered=0
-    for key in failed:
-        _,start,end,rows,error=collect((key,CONFIG["groups"][key]))
-        with db:
-            db.execute("UPDATE scans SET started=?,ended=?,count=?,error=? WHERE run=? AND group_id=?",(start,end,len(rows),error,run,key))
-            for title,url,date,source in rows:
-                if not url.startswith("https://"): continue
-                ident=hashlib.sha256(url.encode()).hexdigest()
-                db.execute("INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)",(ident,title,url,date,source,end,"DISCOVERED"))
-                db.execute("INSERT OR IGNORE INTO candidate_groups VALUES(?,?)",(ident,key))
-        recovered+=int(error is None)
-    print(json.dumps({"failed_initial":len(failed),"recovered":recovered,"recovery_rate":recovered/len(failed) if failed else None}))
+    recover_failed(db,run,CONFIG["groups"],collect)
     total,ok=db.execute("SELECT count(*),sum(error IS NULL) FROM scans WHERE run=?",(run,)).fetchone()
     print(json.dumps({"run":run,"planned":len(CONFIG["groups"]),"executed":total,"successful":ok,"coverage":ok/len(CONFIG["groups"]),"verified":None,"published":None}))
     state.initialize(db)
