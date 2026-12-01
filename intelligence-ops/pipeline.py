@@ -8,7 +8,7 @@ import ai, archive_index, source_fetch, state, free_budget, batch_editor
 from outbox import prepare
 from review import assess
 from editorial_priority import classify
-import update_guard
+import update_guard,corroboration
 ROOT=Path(__file__).resolve().parent
 def main():
     db=sqlite3.connect(ROOT/"ledger.sqlite")
@@ -57,7 +57,8 @@ def main():
                 db.execute("INSERT OR REPLACE INTO source_evidence VALUES(?,?)",(ident,json.dumps(record,ensure_ascii=False)))
             matches=archive_index.suggest(record["title"],[url],index,3)
             history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
-            batch.append({"id":ident,"evidence":[record],"history":history})
+            leads=corroboration.suggest(db,ident,title,reported,url,approved)
+            batch.append({"id":ident,"evidence":[record],"history":history,"corroboration_leads":leads})
             metadata[ident]=(url,attempts,record)
         except Exception as exc:
             receipt(ident,attempts,{"id":ident,"status":"BLOCKED","error":str(exc)[:500]})
