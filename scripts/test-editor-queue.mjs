@@ -38,6 +38,12 @@ try{
  assert.ok(q.find(x=>x.id==='a').similarHeadlineIds.includes('b'));
  assert.ok(q.every(x=>x.score>=0&&x.score<=100));
  assert.equal(new Set(m.reviewBatch).size,m.reviewBatch.length);
+ const batch=get('editor-batch.json');
+ assert.equal(batch.generated,m.generated);
+ assert.deepEqual(batch.queue.map(x=>x.id),m.reviewBatch);
+ assert.ok(batch.queue.length<=60);
+ assert.ok(batch.reviewGroups.find(x=>x.anchorId==='a').related.some(x=>x.id==='b'));
+ assert.ok(batch.reviewGroups.every(x=>x.related.length<=8));
  assert.ok(!existsSync(join(root,'editor-page-9999.json')));
  assert.equal(get('editor-page-recent-0001.json').queue.length,4);
  console.log('PASS editorial queue regression fixtures');
