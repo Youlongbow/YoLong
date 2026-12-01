@@ -1,4 +1,4 @@
-import {existsSync,mkdtempSync,mkdirSync,copyFileSync,writeFileSync,readFileSync,rmSync} from 'node:fs';
+import {existsSync,mkdtempSync,mkdirSync,copyFileSync,writeFileSync,readFileSync,rmSync,readdirSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join,resolve} from 'node:path';
 import {spawnSync} from 'node:child_process';
@@ -33,8 +33,12 @@ try{
  const invalid=structuredClone(template);invalid.en.body='';
  writeFileSync(join(cwd,'content','inbox','test.json'),JSON.stringify(invalid));
  const bad=spawnSync(process.execPath,[script],{cwd,encoding:'utf8'});
- assert(bad.status!==0,'Malformed event unexpectedly accepted');
- assert(existsSync(join(cwd,'content','inbox','test.json')),'Invalid input must stay available for correction');
+ assert(bad.status===0,'Quarantine transaction failed: '+bad.stderr);
+ const outcome=JSON.parse(bad.stdout.trim().split('\n').at(-1));
+ assert(outcome.processedFiles===0&&outcome.rejected.length===1,'Malformed event unexpectedly accepted');
+ const quarantine=join(cwd,'content','collector','rejected');
+ const files=readdirSync(quarantine);
+ assert(!existsSync(join(cwd,'content','inbox','test.json'))&&files.some(n=>n.endsWith('-test.json'))&&files.some(n=>n.endsWith('-test.json.reason.json')),'Invalid input must be quarantined with reason');
  const unchanged=JSON.parse(readFileSync(join(cwd,'content','security-zh.json'),'utf8'));
  assert(unchanged.events.length===before,'Invalid event modified production-archive copy');
  console.log('PASS invalid bilingual event rejection');
