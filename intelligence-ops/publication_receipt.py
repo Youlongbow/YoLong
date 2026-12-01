@@ -1,5 +1,6 @@
 """Verify changed archive entries against live production; read-only."""
 import json,subprocess,time
+from datetime import datetime,timezone
 from pathlib import Path
 import verify_live
 ROOT=Path(__file__).resolve().parent.parent
@@ -28,7 +29,7 @@ def main():
     report={"baseline":baseline,"changed":len(slugs),"verified":len(slugs)-len(pending),"pending":sorted(pending),"results":results}
     (ROOT/"intelligence-ops/publication-receipt.json").write_text(json.dumps(report,ensure_ascii=False))
     if state_path:
-        state_path.write_text(json.dumps({"pending":sorted(pending),"verified":sorted(set(slugs)-set(pending)),"archive_revision":subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()},sort_keys=True))
+        state_path.write_text(json.dumps({"observed_at":datetime.now(timezone.utc).isoformat(),"pending":sorted(pending),"verified":sorted(set(slugs)-set(pending)),"archive_revision":subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()},sort_keys=True))
     print(json.dumps(report,ensure_ascii=False))
     return int(bool(pending))
 if __name__=="__main__": raise SystemExit(main())
