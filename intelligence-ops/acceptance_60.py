@@ -22,4 +22,35 @@ def evaluate(plan,collection,editor,receipt,now):
 if __name__=="__main__":
     from pathlib import Path
     inputs=[json.loads(Path(p).read_text()) for p in sys.argv[1:5]]
-    print(json.dumps(evaluate(*inputs,datetime.now().astimezone()),indent=2))
+    import subprocess
+    plan,collection,editor,receipt=inputs
+    result=evaluate(*inputs,datetime.now().astimezone())
+    def git(*args):return subprocess.check_output(["git",*args],text=True).strip()
+    verified=False
+    try:
+        commits=editor["submission_commits"]
+        slugs=editor["submitted_slugs"]
+        revision=receipt["archive_revision"]
+        start=datetime.fromisoformat(plan["start"].replace("Z","+00:00"))
+        end=start+timedelta(minutes=60)
+        assert isinstance(commits,list) and len(commits)==len(slugs) and bool(slugs)
+        import re
+        for slug,sha in zip(slugs,commits):
+            assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",slug)
+            assert re.fullmatch(r"[a-f0-9]{40}",sha)
+            assert subprocess.run(["git","merge-base","--is-ancestor",sha,revision]).returncode==0
+            stamp=datetime.fromisoformat(git("show","-s","--format=%cI",sha))
+            assert start<=stamp<=end
+            draft=json.loads(git("show",sha+":content/inbox/"+slug+".json"))
+            assert draft["slug"]==slug
+            assert "content/inbox/"+slug+".json" in git("diff-tree","--no-commit-id","--name-only","-r",sha).splitlines()
+            for lang in ("zh","en"):
+                records=json.loads(git("show",revision+":content/security-"+lang+".json"))["events"]
+                matches=[r for r in records if r["slug"]==slug]
+                assert len(matches)==1 and matches[0]["date"]==draft["date"] and matches[0]["title"]==draft[lang]["title"]
+        verified=True
+    except (KeyError,ValueError,TypeError,AssertionError,subprocess.CalledProcessError):pass
+    result["checks"]["independent_commit_evidence"]=verified
+    if not verified:
+        result["status"]="FAIL" if datetime.now().astimezone()>=datetime.fromisoformat(result["deadline"]) else "PENDING"
+    print(json.dumps(result,indent=2))
