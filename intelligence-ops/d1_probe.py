@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 def main():
     account=os.environ.get("RAVEN_CF_ACCOUNT_ID","")
-    token=os.environ.get("RAVEN_CF_AI_TOKEN","")
+    token=os.environ.get("RAVEN_CF_D1_TOKEN","")
     result={"read_access":False,"database_found":False,"database_count":None}
     if not account or not token:
         result["reason"]="Missing credentials"
