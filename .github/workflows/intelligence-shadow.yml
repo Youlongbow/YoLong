@@ -4,6 +4,11 @@ name: RAVEN scheduled shadow operations
 # Acceptance rerun: verify quota deferral and candidate retry fixes without changing publication gates.
 on:
   workflow_dispatch:
+    inputs:
+      trial_id:
+        description: 'Active production trial ID (empty for routine collection)'
+        required: false
+        type: string
   schedule:
     - cron: '0 0,12 * * *'
 permissions:
@@ -22,6 +27,24 @@ jobs:
       RAVEN_AI_DAILY_REQUEST_LIMIT: '0'
     steps:
       - uses: actions/checkout@v4
+      - name: Validate requested trial window
+        env:
+          REQUESTED_TRIAL: ${{ inputs.trial_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone, timedelta
+          requested = os.environ.get('REQUESTED_TRIAL', '')
+          if requested:
+              plan = json.load(open('content/collector/trial-plan.json'))
+              start = datetime.fromisoformat(plan['start'].replace('Z', '+00:00'))
+              end = start + timedelta(minutes=plan['duration_minutes'])
+              assert requested == plan['trial_id'] and plan['mode'] == 'production', 'Trial mismatch'
+              assert start <= datetime.now(timezone.utc) < end, 'Outside trial window'
+              with open(os.environ['GITHUB_ENV'], 'a') as f:
+                  f.write('RAVEN_TRIAL_ID=' + requested + '\n')
+                  f.write('RAVEN_TRIAL_END=' + end.isoformat() + '\n')
+          PY
       - name: Regression tests
         run: |
           python3 -m compileall -q intelligence-ops
@@ -67,7 +90,15 @@ jobs:
       - name: Collect real candidates
         id: collect
         continue-on-error: true
-        run: python3 intelligence-ops/collect.py
+        run: |
+          python3 - <<'PY'
+          import os
+          from datetime import datetime, timezone
+          end = os.environ.get('RAVEN_TRIAL_END')
+          if end and datetime.now(timezone.utc) >= datetime.fromisoformat(end):
+              raise SystemExit('Trial expired before collection')
+          PY
+          python3 intelligence-ops/collect.py
       - name: Discover direct publisher links
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/direct_feeds.py
