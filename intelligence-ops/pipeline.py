@@ -8,7 +8,7 @@ import ai, archive_index, source_fetch, state, free_budget, batch_editor
 from outbox import prepare
 from review import assess
 from editorial_priority import classify
-import update_guard,corroboration
+import update_guard,corroboration,preflight
 ROOT=Path(__file__).resolve().parent
 def main():
     db=sqlite3.connect(ROOT/"ledger.sqlite")
@@ -24,6 +24,7 @@ def main():
     feed_dates={u:{"url":u,"published":d,"feed_url":f} for u,d,f in db.execute("SELECT url,published,feed_url FROM publisher_feed_dates")}
     results=[]
     deferred=0
+    archived_skips=0
     # RSS aggregator URLs are not original evidence; leave them pending.
     rows=db.execute("SELECT c.id,c.url,c.title,c.reported,coalesce(r.attempts,0) FROM candidates c JOIN jobs j ON c.id=j.id LEFT JOIN pipeline_retry r ON c.id=r.id WHERE j.stage='DISCOVERED' AND coalesce(r.next_at,0)<=? AND coalesce(r.attempts,0)<5",(time.time(),)).fetchall()
     def priority(row):
@@ -55,6 +56,10 @@ def main():
             if record.get("url")!=url: raise ValueError("Evidence URL mismatch")
             with db:
                 db.execute("INSERT OR REPLACE INTO source_evidence VALUES(?,?)",(ident,json.dumps(record,ensure_ascii=False)))
+            existing=preflight.archived_source(record,index)
+            if existing:
+                archived_skips+=1
+                continue
             matches=archive_index.suggest(record["title"],[url],index,3)
             history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
             leads=corroboration.suggest(db,ident,title,reported,url,approved)
@@ -87,7 +92,7 @@ def main():
             except Exception as exc:
                 result={"id":ident,"status":"BLOCKED","error":str(exc)[:500],"audit":audit}
             receipt(ident,attempts,result)
-    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"quota_deferred":deferred,"remaining_ai_requests":free_budget.remaining(),"available_for_run":free_budget.available_for_run(),"production_writes":0}
+    output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"quota_deferred":deferred,"archived_source_skips":archived_skips,"remaining_ai_requests":free_budget.remaining(),"available_for_run":free_budget.available_for_run(),"production_writes":0}
     (ROOT/"pipeline-status.json").write_text(json.dumps(output,ensure_ascii=False,indent=2))
     print(json.dumps(output,ensure_ascii=False))
     if results and not any(x["status"]=="REVIEWED_SHADOW" for x in results):
