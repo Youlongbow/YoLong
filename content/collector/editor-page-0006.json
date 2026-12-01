@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-01T21:03:53.496691+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-01T21:04:26.543Z",
+  "generated": "2026-12-01T22:43:16.759Z",
   "page": 6,
   "pages": 245,
   "queue": [
@@ -24,7 +24,7 @@
       "score": 58,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.026714259259258,
+        "timeliness": 17.88944523148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.987871666666667,
+        "timeliness": 17.850602638888887,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.80845037037037,
+        "timeliness": 17.671181342592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -166,7 +166,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.763728148148147,
+        "timeliness": 17.62645912037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -208,7 +208,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.75717722222222,
+        "timeliness": 17.619908194444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -250,7 +250,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.741089259259258,
+        "timeliness": 17.603820231481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -292,7 +292,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.691089259259257,
+        "timeliness": 17.55382023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -329,13 +329,48 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.677269814814814,
+        "timeliness": 17.540000787037037,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "ffe0fdff27647d38383aa3df",
+      "title": "Middle East LNG Industry Remains Hostage of Iran War: Bousso - EnergyNow",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU5zelFHc2N1SFJheF9YZFM0aGJKNzZYTTF0dk5kRzhYX1NfZ1djQ3B3Sk0wcTlQRVg5ZVdLd3JMdVpFZTNFUG9wSmpVb1RoM2tId2dxdUg1U2pNSzFfQWp5cFVtRUFfRjZBV04xSVNTV0Y2OWJzODJ2VEZxR1FKOFJFdzZxZjJuaHI2RnlOSlpfM2s?oc=5",
+      "source": "EnergyNow",
+      "published": "2026-11-28T12:43:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 13.166875787037036,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
       ]
     },
     {
@@ -353,7 +388,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRklHNGQyLVQ1cHJZSE9KeFBxeGZUZVoxSzUxTHI5ZUR5UlZ1aXhQb0YxcnBuWlcydDNScEVnZUk3Q0dBZG1TNDZzLWM3NWJ4aERGczRDYVRPd1dRT1l6U2NBX1BROGluWTB5Tmx3Y0dmWnZhem9kQzdHX2NwZnJzMWR6RG5CLWh5STFsdVdzYw?oc=5"
       },
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -372,7 +407,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.636274444444446,
+        "timeliness": 17.499005416666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -395,7 +430,7 @@
       "published": "2026-11-30T16:23:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -414,7 +449,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.609144814814815,
+        "timeliness": 17.471875787037035,
         "focus": 0,
         "sourceReliability": null
       },
@@ -466,7 +501,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42RnlmdGl3ZHM5a2c5Q0lZWDJmT19LN2pCengxRm1ac01fZHFudl85RDlCTmI2SmlvRnBnU2xLSkFhYTRaSlRiU2ZWb3N3djZGMFNOVk9MNVlYSS1Ld0RwWFBwOVVhWFR0cXdkYm85NXpUMVh0d3Z2LTIxTQ?oc=5"
       },
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -485,48 +520,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.566853148148148,
+        "timeliness": 17.42958412037037,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "ffe0fdff27647d38383aa3df",
-      "title": "Middle East LNG Industry Remains Hostage of Iran War: Bousso - EnergyNow",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU5zelFHc2N1SFJheF9YZFM0aGJKNzZYTTF0dk5kRzhYX1NfZ1djQ3B3Sk0wcTlQRVg5ZVdLd3JMdVpFZTNFUG9wSmpVb1RoM2tId2dxdUg1U2pNSzFfQWp5cFVtRUFfRjZBV04xSVNTV0Y2OWJzODJ2VEZxR1FKOFJFdzZxZjJuaHI2RnlOSlpfM2s?oc=5",
-      "source": "EnergyNow",
-      "published": "2026-11-28T12:43:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 13.304144814814816,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
       ]
     },
     {
@@ -562,7 +562,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.466737407407408,
+        "timeliness": 17.32946837962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -599,7 +599,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.375649444444445,
+        "timeliness": 17.238380416666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -641,7 +641,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.326158703703705,
+        "timeliness": 17.188889675925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -683,7 +683,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.31805685185185,
+        "timeliness": 17.180787824074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -725,7 +725,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.31071888888889,
+        "timeliness": 17.17344986111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -771,7 +771,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.30081148148148,
+        "timeliness": 17.163542453703705,
         "focus": 0,
         "sourceReliability": null
       },
@@ -817,7 +817,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.30081148148148,
+        "timeliness": 17.163542453703705,
         "focus": 0,
         "sourceReliability": null
       },
@@ -863,7 +863,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.290140185185187,
+        "timeliness": 17.152871157407407,
         "focus": 0,
         "sourceReliability": null
       },

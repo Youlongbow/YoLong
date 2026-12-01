@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-01T21:03:53.496691+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-01T21:04:26.543Z",
+  "generated": "2026-12-01T22:43:16.759Z",
   "cohort": "rolling",
   "page": 1,
-  "pages": 138,
+  "pages": 140,
   "queue": [
     {
       "id": "8effb0ca463bb130df684e93",
@@ -42,7 +42,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.709306851851853,
+        "timeliness": 15.572037824074073,
         "focus": 15,
         "sourceReliability": null
       },
@@ -95,13 +95,55 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.727755925925926,
+        "timeliness": 15.590486898148148,
         "focus": 0,
         "sourceReliability": 5
       },
       "signals": [
         "personnel-security",
         "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "cd32bc4636a829de13653e6a",
+      "title": "Kuwait Oil CEO Says Iran is ‘Holding the World’s Economy Hostage’ - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdTl6Qk80aDNVNndoYVZxcVY1ejlIT20xdEpCRjZmVEJrM3FPTUpZV0JWZWFUXzBYYUJxX2pZLXVOSnozdWdvOGlhbjBMSHl1cFZUNXRqREkta0dIUkI2LVVON2pKdUo0M05XbG9PS1ZzZzhTSWxLcXZWVENVM1gtWWdlSU1EVHVGbmlfNmV0OW5YanM1OHV2dw?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-30T22:11:48.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdTl6Qk80aDNVNndoYVZxcVY1ejlIT20xdEpCRjZmVEJrM3FPTUpZV0JWZWFUXzBYYUJxX2pZLXVOSnozdWdvOGlhbjBMSHl1cFZUNXRqREkta0dIUkI2LVVON2pKdUo0M05XbG9PS1ZzZzhTSWxLcXZWVENVM1gtWWdlSU1EVHVGbmlfNmV0OW5YanM1OHV2dw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 73,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 17.95632023148148,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
         "industry"
       ]
     },
@@ -133,7 +175,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.658357777777777,
+        "timeliness": 16.52108875,
         "focus": 0,
         "sourceReliability": null
       },
@@ -184,7 +226,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.65497814814815,
+        "timeliness": 16.51770912037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -237,7 +279,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.744029074074074,
+        "timeliness": 15.606760046296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -294,7 +336,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.940510555555555,
+        "timeliness": 14.803241527777779,
         "focus": 0,
         "sourceReliability": null
       },
@@ -331,13 +373,105 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.49148277777778,
+        "timeliness": 14.35421375,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "b1bb791d72949b8bc4c70b4d",
+      "title": "The Big Issue: 2.75 Tonnes of Cocaine at Tema Port & Cyber Attacks and Banking Disruptions - Modern Ghana",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKcXR3UmQ1ajE3dE5HVVZfSmFGREJxdUxOMU1jUW9FVnF6SXhjUjQxV3JOX01ndzRsVER0Q0Y0NzZmc0ItUXBBbk9sTHczS3RoNmx1S05NQjFoM2d6MDlF0gFcQVVfeXFMTXpiRWticmpBX3VHZ1pRU0kxTi1BNDhwVzJPSkhtZDdEQU1iMHppWUtLa1BmZEcteWRVWmJ2dXU0YU5HY0pMbzBWVTBWWl9QWDRkbzY2UHVITm5JaU0?oc=5",
+      "source": "Modern Ghana",
+      "published": "2026-11-30T21:30:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKcXR3UmQ1ajE3dE5HVVZfSmFGREJxdUxOMU1jUW9FVnF6SXhjUjQxV3JOX01ndzRsVER0Q0Y0NzZmc0ItUXBBbk9sTHczS3RoNmx1S05NQjFoM2d6MDlF0gFcQVVfeXFMTXpiRWticmpBX3VHZ1pRU0kxTi1BNDhwVzJPSkhtZDdEQU1iMHppWUtLa1BmZEcteWRVWmJ2dXU0YU5HY0pMbzBWVTBWWl9QWDRkbzY2UHVITm5JaU0?oc=5"
+      },
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 17.898264675925926,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "06b9d4436f13ba1866b40fdd"
+      ]
+    },
+    {
+      "id": "06b9d4436f13ba1866b40fdd",
+      "title": "The Big Issue: 2.75 Tonnes of Cocaine at Tema Port & Cyber Attacks and Banking Disruptions - 3News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EeGFUbzA0dlVMQnc1MF9Mdkh3RmJ2RmFDX2x3WkJhNl9KTjhLWEMtbGN3ZTkxM2pSZGZrQkhJQzZ6M3RDMFR2NUNQWUZnd1d0RFlLck05bHRIaTRSOUtwclFOQWlNRUZmaVNTVTNad2k?oc=5",
+      "source": "3News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EeGFUbzA0dlVMQnc1MF9Mdkh3RmJ2RmFDX2x3WkJhNl9KTjhLWEMtbGN3ZTkxM2pSZGZrQkhJQzZ6M3RDMFR2NUNQWUZnd1d0RFlLck05bHRIaTRSOUtwclFOQWlNRUZmaVNTVTNad2k?oc=5"
+      },
+      "published": "2026-11-30T21:11:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 17.872037824074074,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "b1bb791d72949b8bc4c70b4d"
       ]
     },
     {
@@ -373,7 +507,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.115556851851853,
+        "timeliness": 16.978287824074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -416,7 +550,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.112755925925924,
+        "timeliness": 16.975486898148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -454,7 +588,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.293867037037037,
+        "timeliness": 15.156598009259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -497,7 +631,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.081691111111112,
+        "timeliness": 14.944422083333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -508,20 +642,20 @@
       ]
     },
     {
-      "id": "bf17b9a0a5f667ccfdd175cd",
-      "title": "Iran repeatedly strikes six oil tankers as attacks in the Strait of Hormuz exceed 50 in two months - Beinsure",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UVJBTUF3OTByajQ3T29vd3RjUFlRSFVzLUpqbmw3ZE9OSU1LaW1pTXJsRExJSEREX1R4M1JmRGJoa0k5cE9JMWtyWHBObDFSZWN6X2p5N0w1MXRGSVBrT3lXMXpKTHRycnhjZUlzVUtsS3JpS1F4Ynl3NGRZTEk?oc=5",
-      "source": "Beinsure",
-      "published": "2026-11-28T21:19:56.000Z",
-      "query": "global-127",
+      "id": "2586797e01cd560666cb7182",
+      "title": "Middle East LNG Industry Remains Hostage of Iran War: Bousso - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3IwT2k1SnNjVVd5NkI0RWMwQXIyVE1EUnRRdlNSd3JVUXN2OXpnWHAwLTRZVjh1cjdpbmdYRm9hdXQzWFlrb0JtQXNoWXRuVXFYODk2SDJpblNFV3hNNlBBb2tYZ1hQSW44VnNvZXVPYy1mUmZxb3NOb1JiNV9WYV9kS0s1azMtd3hKUFdZa2Q1c0Mw?oc=5",
+      "source": "EnergyNow.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UVJBTUF3OTByajQ3T29vd3RjUFlRSFVzLUpqbmw3ZE9OSU1LaW1pTXJsRExJSEREX1R4M1JmRGJoa0k5cE9JMWtyWHBObDFSZWN6X2p5N0w1MXRGSVBrT3lXMXpKTHRycnhjZUlzVUtsS3JpS1F4Ynl3NGRZTEk?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3IwT2k1SnNjVVd5NkI0RWMwQXIyVE1EUnRRdlNSd3JVUXN2OXpnWHAwLTRZVjh1cjdpbmdYRm9hdXQzWFlrb0JtQXNoWXRuVXFYODk2SDJpblNFV3hNNlBBb2tYZ1hQSW44VnNvZXVPYy1mUmZxb3NOb1JiNV9WYV9kS0s1azMtd3hKUFdZa2Q1c0Mw?oc=5"
       },
+      "published": "2026-11-30T22:17:59.000Z",
+      "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 63,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -538,16 +672,56 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 14.021552222222223,
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.964908194444444,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
+        "personnel-security"
+      ]
+    },
+    {
+      "id": "01579d1a8f79db5a7d38e6e5",
+      "title": "Haitian police attack gang stronghold, kidnapping lair while Jamaica issues warning - Miami Herald",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGN2QjA3Yjc5Ry1Ld1o3Y3lKbjQ5WVVYVXVLNHE5RUlnZm05S0ZNb01jeUtRZnp6eWVORDVxVHZPV1lrMV82ODJlNk5renNtRXZpenZKeEFfdjB2MUtVTjFCSFNCNjhRV1hSLW1RMDN0NzRIc2dUU2VwaURTMHNQMlJQdjhKT2Y5RjZtTlBUSWhvQdIBkgFBVV95cUxNeHJsN3V1TnBWWm1SaGw3N2tkYkl4XzVETGVhSTZJRWlsZktGTW5NZjNPeHhlNnRfNUVYcmU4b0lWNE5VSFJGbzN0eFU1bjBwRlFiZkdVeTViTHJYOUdkVURtcWFyM1k2M1JpM3N1YkRxcjBjYmUwcHpzdjlkUWJhVUhmVUE4bm8xQzdTTVhMQndUZw?oc=5",
+      "source": "Miami Herald",
+      "published": "2026-11-30T21:40:21.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGN2QjA3Yjc5Ry1Ld1o3Y3lKbjQ5WVVYVXVLNHE5RUlnZm05S0ZNb01jeUtRZnp6eWVORDVxVHZPV1lrMV82ODJlNk5renNtRXZpenZKeEFfdjB2MUtVTjFCSFNCNjhRV1hSLW1RMDN0NzRIc2dUU2VwaURTMHNQMlJQdjhKT2Y5RjZtTlBUSWhvQdIBkgFBVV95cUxNeHJsN3V1TnBWWm1SaGw3N2tkYkl4XzVETGVhSTZJRWlsZktGTW5NZjNPeHhlNnRfNUVYcmU4b0lWNE5VSFJGbzN0eFU1bjBwRlFiZkdVeTViTHJYOUdkVURtcWFyM1k2M1JpM3N1YkRxcjBjYmUwcHpzdjlkUWJhVUhmVUE4bm8xQzdTTVhMQndUZw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.912639675925927,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident"
       ]
     },
     {
@@ -578,7 +752,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.831367037037037,
+        "timeliness": 17.69409800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -631,7 +805,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.69407537037037,
+        "timeliness": 17.556806342592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -667,7 +841,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.407177222222224,
+        "timeliness": 17.269908194444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -719,7 +893,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.368681851851854,
+        "timeliness": 17.231412824074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -727,210 +901,6 @@
         "violent-incident",
         "industry",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "4876f7675d65beaf2e6b8455",
-      "title": "Seven Afghan Nationals Among 11 Coal Miners Abducted and Killed in Pakistan’s Balochistan - KabulNow",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOamNidTNlMHk5MENoMFlGWDJRbk1ha2RvVmhjYmNOOWFmUGlTZDJteXlqcndVY1hSeExKa0NJbVBXa2FEaWhyTzNpdzlBTko1VUwwRXdCdnZuUVZLdXZSZnBQcmR1VlRXMkh6RUVfYjFESEllLXdJZmJ6ZmRmRGFmeXg3bFNWY2NBaFlsQWVUckR6ZHVfY3JvcmtVYkdTdHR3YVI4RGlQbGQtWnJucDN6OFhYT3FzaDYyNnc?oc=5",
-      "source": "KabulNow",
-      "sourceHome": "https://kabulnow.com",
-      "published": "2026-11-30T12:53:18+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOamNidTNlMHk5MENoMFlGWDJRbk1ha2RvVmhjYmNOOWFmUGlTZDJteXlqcndVY1hSeExKa0NJbVBXa2FEaWhyTzNpdzlBTko1VUwwRXdCdnZuUVZLdXZSZnBQcmR1VlRXMkh6RUVfYjFESEllLXdJZmJ6ZmRmRGFmeXg3bFNWY2NBaFlsQWVUckR6ZHVfY3JvcmtVYkdTdHR3YVI4RGlQbGQtWnJucDN6OFhYT3FzaDYyNnc?oc=5"
-      },
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "kabulnow.com",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 17.317894814814814,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "8effb0ca463bb130df684e93",
-        "48b217c91e8f970c1fd583fb",
-        "3bd0b4d3d07919f2c8769b01",
-        "c622116b0cd5f44f73465301",
-        "81a377e44d6b923ce994ee1b",
-        "da015b1416012cf6c04324df",
-        "43ced32b4f6fbaf9a153837b",
-        "f3ade8a28d592b56b57f0077",
-        "83efd8017d5668b9267d7c09",
-        "b65ea411ef2356783ea4da46",
-        "cc738bd5890584c5bf2037d0",
-        "afc6be61fd2efdcf623d6df9",
-        "abc7bf742205b907ecb7a8d5",
-        "03ff2696a8451f1b1d1179e6"
-      ]
-    },
-    {
-      "id": "f19d5c8b9305b7c1a81fa1ba",
-      "title": "Uganda’s Environmental Defenders Face Arrests, Abductions and Displacement- Report - Nilepost",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFJnWjRLUFFJSHVUTTN5dE9FTXN3R0NEa1VWV1RGVjRkamd6YkNTQ21kOWRLTHozb0pqaVRlcGhlN3BycGNUeGFpMl9CcUZhR0RRa2lZYUF6UGVpTF9ET2Vtc3JiTE1rWms2VmVJbVU4WTkwODNNQWFUSExTSXdVQzA2UVAtMXF4NlNHUEZWTWxoNjRRb1pXOXhBYjUwbEF5VHJkdmNsRHFxYUpwRk9KZHR6aDLSAbwBQVVfeXFMT25Jak1PN2U4bV9mUVducGFQN0NhbTN5a2Ftd29OYmZxTXladEVhZDFrTXhnT29tbGNqQ0g4bUJYb2s4Qm55MDdWUF9FVW9jLWRrTHRRUWpHZHUyaThZVHVXN0VxR1pEeUFZUTRCS3V5MUFKQUE3aVNxZUd4blFKcTdrVjI4OU55Vk9Mb0FLRUtfdFR6VjJUczZIUnhCRFBxb2QwNTJKOHNsSUhiMlE4ZnkwQ2VPcnppQjlLQ18?oc=5",
-      "source": "Nilepost",
-      "published": "2026-11-30T12:44:53.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFJnWjRLUFFJSHVUTTN5dE9FTXN3R0NEa1VWV1RGVjRkamd6YkNTQ21kOWRLTHozb0pqaVRlcGhlN3BycGNUeGFpMl9CcUZhR0RRa2lZYUF6UGVpTF9ET2Vtc3JiTE1rWms2VmVJbVU4WTkwODNNQWFUSExTSXdVQzA2UVAtMXF4NlNHUEZWTWxoNjRRb1pXOXhBYjUwbEF5VHJkdmNsRHFxYUpwRk9KZHR6aDLSAbwBQVVfeXFMT25Jak1PN2U4bV9mUVducGFQN0NhbTN5a2Ftd29OYmZxTXladEVhZDFrTXhnT29tbGNqQ0g4bUJYb2s4Qm55MDdWUF9FVW9jLWRrTHRRUWpHZHUyaThZVHVXN0VxR1pEeUFZUTRCS3V5MUFKQUE3aVNxZUd4blFKcTdrVjI4OU55Vk9Mb0FLRUtfdFR6VjJUczZIUnhCRFBxb2QwNTJKOHNsSUhiMlE4ZnkwQ2VPcnppQjlLQ18?oc=5"
-      },
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 17.306205,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
-      ]
-    },
-    {
-      "id": "f3ade8a28d592b56b57f0077",
-      "title": "11 Coal Miners Kidnapped And Killed By Gunmen In Pakistan's Balochistan - ETV Bharat",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcXZXTFVMdmZEVkFvdFZBaHR3cGlHUXVGMHlMRUdYdlZzcTAzejVqaWdCdDdFcHhGWlFjSEFJUkxGLTFhN1E2STdNclNodWh5RUpmUGVBZThRalYtYXBvRktQbWFkSzVWREY3VHdidXpwTDJJY2lZQmppZ3RKdWdENjZ0RkExMW9DMmNFQmlld1gydE1POHE1VU1BbDVsLVVnX0x4ZkdnU3VVRWtEdnN1cWpRQ0FaNVFYTVlESTVlb2tpZTFGZFVEb0RGLXbSAdIBQVVfeXFMTXd6cW9SOXdaN3FLOUNCVlBONEktYkUzaUNrZEFRUHdsaHVMenVCY2o4d241Rkw2S2VjUGp2UHc0WkNKTUx0cnA2dkl0TEtxeTFsa0t0QzZ4b2pITnJtdWdfeGFIMllpdmNHYU1uREdlWGVHclI5MUVmdXZYcWFxR1lXeWs1MmpWS1VRWWNtY0g1aTRHaFlzSEdkSGdYaHJJREh4dk1NNUVHb1hDNE1FZWp3bGR0OG1lX2R5OXJJSnpkbG5LMlFSbjJlN2dsWTdJQkpR?oc=5",
-      "source": "ETV Bharat",
-      "sourceHome": "https://www.etvbharat.com",
-      "published": "2026-11-30T12:35:37+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "www.etvbharat.com",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 17.29333462962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "8effb0ca463bb130df684e93",
-        "48b217c91e8f970c1fd583fb",
-        "3bd0b4d3d07919f2c8769b01",
-        "c622116b0cd5f44f73465301",
-        "81a377e44d6b923ce994ee1b",
-        "da015b1416012cf6c04324df",
-        "43ced32b4f6fbaf9a153837b",
-        "4876f7675d65beaf2e6b8455",
-        "83efd8017d5668b9267d7c09",
-        "b65ea411ef2356783ea4da46",
-        "cc738bd5890584c5bf2037d0",
-        "afc6be61fd2efdcf623d6df9",
-        "abc7bf742205b907ecb7a8d5",
-        "03ff2696a8451f1b1d1179e6"
-      ]
-    },
-    {
-      "id": "83efd8017d5668b9267d7c09",
-      "title": "11 Coal Miners Killed After Abduction by Banned BLA in Balochistan’s Kohlu District - Balochistan Pulse",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHZnNldoWjVuSklqaDViMFcwcnY5WlZxbVlTclZDQU5kMFNFY0R5ZTJVRVg1UlFKYV9tWkpCMDBGcWwyYTJibXFLOENGT3BXNU5RWDNjTlozZldPN0Ziamlkd1FVQ19QSm1ZdnVXMTNWcnpZVVRnUlR1ZU5LMGlSenNFOXPSAYQBQVVfeXFMT3B2ZzZXaFo1bkpJamg1YjBXMHJ2OVpWcW1ZU3JWQ0FOZDBTRWNEeWUyVUVYNVJRSmFfbVpKQjAwRnFsMmEyYm1xSzhDRk9wVzVOUVgzY05aM2ZXTzdGYmppZHdRVUNfUEptWXZ1VzEzVnJ6WVVUZ1JUdWVOSzBpUnpzRTlz?oc=5",
-      "source": "Balochistan Pulse",
-      "sourceHome": "https://balochistanpulse.com",
-      "published": "2026-11-30T10:34:50+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "balochistanpulse.com",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 17.12558,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "48b217c91e8f970c1fd583fb",
-        "3bd0b4d3d07919f2c8769b01",
-        "c622116b0cd5f44f73465301",
-        "81a377e44d6b923ce994ee1b",
-        "43ced32b4f6fbaf9a153837b",
-        "4876f7675d65beaf2e6b8455",
-        "f3ade8a28d592b56b57f0077",
-        "b65ea411ef2356783ea4da46",
-        "cc738bd5890584c5bf2037d0",
-        "afc6be61fd2efdcf623d6df9",
-        "abc7bf742205b907ecb7a8d5",
-        "03ff2696a8451f1b1d1179e6"
       ]
     }
   ]

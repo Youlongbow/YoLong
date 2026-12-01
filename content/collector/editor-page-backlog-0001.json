@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-01T21:03:53.496691+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-01T21:04:26.543Z",
+  "generated": "2026-12-01T22:43:16.759Z",
   "cohort": "backlog",
   "page": 1,
-  "pages": 24,
+  "pages": 27,
   "queue": [
     {
       "id": "d1817a771df801ac5661c812",
@@ -36,7 +36,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.264306851851853,
+        "timeliness": 13.127037824074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -46,17 +46,17 @@
       ]
     },
     {
-      "id": "439f2e6e60d5a8c63b8a0f37",
-      "title": "Novoshakinsk Oil Refinery Attack: Was Ukraine’s Strike Lawful? - Diplomacy and Law",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5",
-      "source": "Diplomacy and Law",
-      "published": "2026-11-28T16:20:54.000Z",
+      "id": "bf17b9a0a5f667ccfdd175cd",
+      "title": "Iran repeatedly strikes six oil tankers as attacks in the Strait of Hormuz exceed 50 in two months - Beinsure",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UVJBTUF3OTByajQ3T29vd3RjUFlRSFVzLUpqbmw3ZE9OSU1LaW1pTXJsRExJSEREX1R4M1JmRGJoa0k5cE9JMWtyWHBObDFSZWN6X2p5N0w1MXRGSVBrT3lXMXpKTHRycnhjZUlzVUtsS3JpS1F4Ynl3NGRZTEk?oc=5",
+      "source": "Beinsure",
+      "published": "2026-11-28T21:19:56.000Z",
       "query": "global-127",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UVJBTUF3OTByajQ3T29vd3RjUFlRSFVzLUpqbmw3ZE9OSU1LaW1pTXJsRExJSEREX1R4M1JmRGJoa0k5cE9JMWtyWHBObDFSZWN6X2p5N0w1MXRGSVBrT3lXMXpKTHRycnhjZUlzVUtsS3JpS1F4Ynl3NGRZTEk?oc=5"
       },
       "aliasIds": [],
       "score": 64,
@@ -78,7 +78,50 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 13.606228148148148,
+        "timeliness": 13.884283194444443,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "439f2e6e60d5a8c63b8a0f37",
+      "title": "Novoshakinsk Oil Refinery Attack: Was Ukraine’s Strike Lawful? - Diplomacy and Law",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5",
+      "source": "Diplomacy and Law",
+      "published": "2026-11-28T16:20:54.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5"
+      },
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 13.468959120370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -162,12 +205,96 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.304144814814816,
+        "timeliness": 13.166875787037036,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "cb96dd04e4ce5db52775bbec",
+      "title": "U.S. denies Iranian claims over oil tankers, aircraft carrier strike - upi",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGJXejZoYWdBcmF6SjRpZWxieHhRXzZOSERaZWZlbWVRaVd3cTJrZ1J6VDJmNUg3MzdSVVQ5UndXRVZNTHk1ak1QLTdTMG5oRm1iblZwTnZzTG01UV9MSl8xOGV6Y3pVblo1QWZraUVwZEhoLXRmbHdFbWxMYVV2TmE1dGd4d1RRVUp30gGQAUFVX3lxTE9ZUmFQU01OOHZweWtJWGs0LTJ3eUtDdUl2ZUpSQTZlMHlTVFlIcFdNaTdnNDk1c3F2TlF1V0lTM0ZSaV81bzBFR0loNkM3NXBzYWFBMWVWZWUzN2R3SUVrX2Q0Y3IwOF9BRXM3OUd5NVFadGVqaUsxUldaS2NaNVRfSDU0UTNrVlFIQmF1ZkZNQg?oc=5",
+      "source": "upi",
+      "published": "2026-11-28T21:38:47.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGJXejZoYWdBcmF6SjRpZWxieHhRXzZOSERaZWZlbWVRaVd3cTJrZ1J6VDJmNUg3MzdSVVQ5UndXRVZNTHk1ak1QLTdTMG5oRm1iblZwTnZzTG01UV9MSl8xOGV6Y3pVblo1QWZraUVwZEhoLXRmbHdFbWxMYVV2TmE1dGd4d1RRVUp30gGQAUFVX3lxTE9ZUmFQU01OOHZweWtJWGs0LTJ3eUtDdUl2ZUpSQTZlMHlTVFlIcFdNaTdnNDk1c3F2TlF1V0lTM0ZSaV81bzBFR0loNkM3NXBzYWFBMWVWZWUzN2R3SUVrX2Q0Y3IwOF9BRXM3OUd5NVFadGVqaUsxUldaS2NaNVRfSDU0UTNrVlFIQmF1ZkZNQg?oc=5"
+      },
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 13.910463750000002,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "e4d8eae62cc7ff9f1a54be3c",
+      "title": "Ukraine strikes three oil facilities across Russia, including key export hub — General Staff - The New Voice of Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSTc3V0lYeWFTNlhqb1lsQVBBNkZFelFhZkRaZEtkdFF3Z1I2Z0ktTnNRSEFJMVdVYXRNaFF2MHg2ZmVIcXNKNy1sMVFPc1Vkb2l0UHgxZ3h4azRqTW10VXg3MXhlY01uYmJMc3pIQldQcmhVZ01QTTcwUElzNHlyNTRRZ3M2N2VDRVY1TEd4eWxieXhxaGZ4M1pObU9GODBuY1HSAZcBQVVfeXFMTmdWTVJ6bTdST3N6NEotck9MOUJBSmRfdHBTTXByeExLM0lfaEtwUHZtdjdYYWROTExfN2lJVDVzYTdUTm1TZmswMTFfdGhKVmZwWVUxOGI3bG5FMmVBM2V0VWF1TW9IT1RTLXhnU3lUM2J1Qng2bVNDSlduSDZLMW5TODJGZFlGZzNMWkliTmtrZERSdUNUYw?oc=5",
+      "source": "The New Voice of Ukraine",
+      "published": "2026-11-28T21:15:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSTc3V0lYeWFTNlhqb1lsQVBBNkZFelFhZkRaZEtkdFF3Z1I2Z0ktTnNRSEFJMVdVYXRNaFF2MHg2ZmVIcXNKNy1sMVFPc1Vkb2l0UHgxZ3h4azRqTW10VXg3MXhlY01uYmJMc3pIQldQcmhVZ01QTTcwUElzNHlyNTRRZ3M2N2VDRVY1TEd4eWxieXhxaGZ4M1pObU9GODBuY1HSAZcBQVVfeXFMTmdWTVJ6bTdST3N6NEotck9MOUJBSmRfdHBTTXByeExLM0lfaEtwUHZtdjdYYWROTExfN2lJVDVzYTdUTm1TZmswMTFfdGhKVmZwWVUxOGI3bG5FMmVBM2V0VWF1TW9IT1RTLXhnU3lUM2J1Qng2bVNDSlduSDZLMW5TODJGZFlGZzNMWkliTmtrZERSdUNUYw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 13.877431342592594,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -203,7 +330,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.940302222222222,
+        "timeliness": 13.803033194444446,
         "focus": 0,
         "sourceReliability": null
       },
@@ -275,7 +402,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.910533703703702,
+        "timeliness": 13.773264675925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -347,7 +474,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.903427222222223,
+        "timeliness": 13.766158194444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -389,7 +516,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.815742037037037,
+        "timeliness": 13.67847300925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -437,7 +564,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.774978148148147,
+        "timeliness": 13.63770912037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -527,7 +654,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.741089259259258,
+        "timeliness": 13.603820231481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -564,7 +691,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.690556851851852,
+        "timeliness": 13.553287824074076,
         "focus": 0,
         "sourceReliability": null
       },
@@ -606,7 +733,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.678334629629628,
+        "timeliness": 13.541065601851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -648,7 +775,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.651482777777776,
+        "timeliness": 13.51421375,
         "focus": 0,
         "sourceReliability": null
       },
@@ -671,7 +798,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeFA3eExpQmNvTUpWZzc0V2stWU5CSkxtY3BXOVhRTWpUZmJ5Rm9NWjVPZWI3MkVCRy1WdC1fNHJKYlpXdzhfU3hGTUJ4OXZIZjhEaVlHTl9yLTVxNFRneDhQSlVaSTlhRk0zekRQV1NsUFdVYm9uZVJVNGFSaFVaUUFoR1B5cklHWXJ4YUthTzU0UQ?oc=5"
       },
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -690,7 +817,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.632755925925927,
+        "timeliness": 13.495486898148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -735,7 +862,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGl2MTJUS1l6bjZqLVRZbDVEYjJiNjRncGkxa2M1UXdLdDBWRXZvT3R3b1Mydm9ST20tTHpocmkwS1JRT3FMLUpMZkJtbzEtTkR1RVpyTWlpTERwM0xQOHB2anl1dmxxbDN2OXhqcnpYVVZrNTVyOC1ZMWc0X2dnUEI5MEd2VHlVSFZ3SzFyNVVRdmd3Q2FwS1FtUklOT0J3Uks4ZkxYOV9HeDcxT0paODlXZGE3WlRWSF8xbWtQdW90N3BlUnJB?oc=5"
       },
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -754,7 +881,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.624052222222222,
+        "timeliness": 13.486783194444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -777,7 +904,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMkFMdzBUOWVNR3ZJMnB5NFl4OXJpT0hDMjVtRUc1dFFlQTRVSkRXOFJxNkY4bjRoeUQwZ1pybTBaUjA5S1hjSTVkS2ZySlg0QlhpNGtuSnVzVkpSY2licUNjOWxMZFJrN2o2VXZrMDFWVzNHcVBNUldJaEdCSnh6S1NvQ0w0bFpRUE5RVk40akZXOUd4UGJUYjBrU1pSSmYxNm5ZMV94d3hxVnZkeDJJZ1MyaXB3eXEweDExY1RiRG9QbUxWcDVSUmFmMEJ6QXNNcE5SaUxheThiTERM?oc=5"
       },
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -796,7 +923,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.606135555555557,
+        "timeliness": 13.468866527777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -819,7 +946,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWpZNTI2aWxzd19lZlg4WFY0bE5UWFJGbC01OHgwMHhwWWI0MXNfdUNSNXR6c1NmZnZqU3l2Q2JvNl9OR05nRjk0SWExQVJzNWVpcHMwUW00RnFPM0dSOE54djBGMGl1Z05fbGQ1MHZqbURLcU52dzBQMVpuTzNtSldWVFQ5d3lTSzdYVnU4Z0tWNGRWRzM3SlJHLXk0V2ZuOEsyeF83OWJuMTM10gGyAUFVX3lxTE1jWVJ0SXhBLXFEWXkwSzJjQ1EyMDQyTzRPc3FULXJIM2pKcUJXaWUyWHkzZW04V09BaG5ZTEdTendQQVNxY1kzcWpiNER5Qzc1Y2N3Y2ExTExOZTZ2dVVDcjNCdkVzY1h2alBQaE1LcU9pUWNNMWRqVXNYRmdtYWpkaldrSTZyLVNoM2VEX3BXSkt5MHlMYkNXR2pZRkpMT2VKd01oel80YTA4bERRSFBpY3c?oc=5"
       },
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -838,7 +965,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.595255925925926,
+        "timeliness": 13.45798689814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -855,7 +982,7 @@
       "published": "2026-11-28T15:53:36.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -874,137 +1001,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.56831148148148,
+        "timeliness": 13.431042453703704,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "1759012ebfc4e7cfc8b2a92c",
-      "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza - Egypt Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1VkeXZISVF6andKbTlIbW9va2NickdoMGhFZVYteFdvNnViRDBieGpsd3FDY3NjWmxPdU9XSE5qY0ZrdjlnRXY3YVR5X0RTcEMwSlg4QnlIMDN5X3F5MllvNmFLam9sSmtobjRlMmRlWWRUTnVjbk9wVER3TG04akxCakdkY2h3RlF5RDNzRmpuOUlQV1RBaktR?oc=5",
-      "source": "Egypt Independent",
-      "published": "2026-11-28T15:31:27.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 13.537547592592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "31e13cbced56e54b9c60a389",
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - Audacy",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTWdGSTZrNi1ZM0tyQ0kxbjFlbWdpYXQxNHoxSUtvNTJtdjlVYUo1T2FpNWVYbDdhdzNHRlBhZWp6RGhueDUzZ1ZnYXhrODJCV01tTmc3d2ZJLVpUQXpoSkhxc2tHdlloMjNVbFZPbFdjcHV6bHV6TXJVVWZSOWNxb3Q2d0dReWV6VENHYkNBWnBXMWF3ZlRCaWxseW5lV0ZVdmN2Uk1BMjBlanFZV2dYVkhaRVc2T29TU1NGMVBqdE5yb3NXYnhjTElhSF81djNFdFM0?oc=5",
-      "source": "Audacy",
-      "published": "2026-11-28T15:31:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 13.536922592592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "952e1020d28fb8d5d3f3aa14"
-      ],
-      "similarHeadlineIds": [
-        "14ca47140e6ee54f276fe71f",
-        "952e1020d28fb8d5d3f3aa14",
-        "1de6083d84f4b84ae8f34d13"
-      ]
-    },
-    {
-      "id": "952e1020d28fb8d5d3f3aa14",
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - Audacy",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEhfbGhDSzFoRGF5T1JhRmFsWlVxeTBhTFUtb1FVb2wydVRyU2U4WWtxUm9rQkJoMTZKekF5QnNVT2hZXzFSNzhrcFkwVmVlSkRVZHVRNWx3aUlQTjAzajVheGt2cFZvUDFHVmVNUFBfUGZUUVRnM2VPYVcwU0d0b1RTX0FrcVpDMjM2bkc5Q3haSk5MYjEyd2ttZ1J3TVdxRms5bVJfMTBudE9BV2JITWZ4OGlxWThVOTNLeXVPYjFFRFFXMEItMVJ0NXNFZ0k3NVUwR0tDMXdydw?oc=5",
-      "source": "Audacy",
-      "published": "2026-11-28T15:31:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 13.536922592592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "31e13cbced56e54b9c60a389"
-      ],
-      "similarHeadlineIds": [
-        "14ca47140e6ee54f276fe71f",
-        "31e13cbced56e54b9c60a389",
-        "1de6083d84f4b84ae8f34d13"
       ]
     }
   ]
