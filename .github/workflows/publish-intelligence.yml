@@ -69,7 +69,26 @@ jobs:
         run: |
           baseline=$(git rev-list -1 --before='72 hours ago' HEAD)
           if test -z "$baseline"; then baseline=$(git rev-list --max-parents=0 HEAD | tail -1); fi
-          python3 intelligence-ops/publication_receipt.py "$baseline"
+          if git ls-remote --exit-code --heads origin intelligence-receipts > /tmp/receipt-branch; then
+            git fetch origin intelligence-receipts
+            git worktree add --detach /tmp/raven-receipts FETCH_HEAD
+          else
+            rc=$?
+            test "$rc" = 2
+            git worktree add --detach /tmp/raven-receipts HEAD
+            git -C /tmp/raven-receipts switch --orphan intelligence-receipts
+          fi
+          result=0
+          python3 intelligence-ops/publication_receipt.py "$baseline" /tmp/raven-receipts/state.json || result=$?
+          test -s /tmp/raven-receipts/state.json
+          git -C /tmp/raven-receipts config user.name raven-receipt-bot
+          git -C /tmp/raven-receipts config user.email raven-receipt-bot@users.noreply.github.com
+          git -C /tmp/raven-receipts add state.json
+          if ! git -C /tmp/raven-receipts diff --cached --quiet; then
+            git -C /tmp/raven-receipts commit -m "Persist publication verification state"
+            git -C /tmp/raven-receipts push origin HEAD:refs/heads/intelligence-receipts
+          fi
+          exit "$result"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
