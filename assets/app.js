@@ -275,7 +275,7 @@ function securityList(s,compact=false){
   :'This archive contains '+records.length+' security event records in both languages. Latest record date: '+latest+'.'+(site.preview?' This is a migration preview; the original site remains the monitoring publication channel.':'');
  const stamp=(lang==='zh'?'事件归档 / 最新记录 ':'EVENT ARCHIVE / LATEST RECORD ')+latest;
  return '<section class="sec shell" id="monitor">'+blockTitle(s,s.monitoringTitle)+'<p class="sec-intro">'+esc(compact?s.monitoringLead:archiveDescription)+'</p>'+
- '<div class="archive-label">'+esc(stamp)+'</div>'+extra+
+ '<div class="archive-label">'+esc(stamp)+'</div>'+(!compact?'<section id="raven-event-map"></section>':'')+extra+
  '<div class="events" id="events">'+shown.map(eventCard).join('')+'</div>'+
  (!compact&&records.length>18?'<div class="archive-extra"><button id="load-more" class="btn">'+txt.more+' ↓</button></div>':'')+
  '</section>';
@@ -542,6 +542,7 @@ try{
  $('#app').innerHTML=header()+'<main class="'+(section==='home'?'home-layout':'interior-layout')+' section-'+section+'">'+content+'</main>'+footer(s);
  if(mediaMap.branding?.mark){const legacy=$('.hero-art .giant-r');if(legacy){const img=document.createElement('img');img.src=mediaMap.branding.mark;img.alt='';img.className='hero-brand-mark';img.setAttribute('aria-hidden','true');legacy.replaceWith(img)}}
  bind();
+ if(section==='security'&&!slug)import('./event-map.js').then(m=>m.initEventMap({lang,events:securityData.events,categories:txt.category})).catch(console.error);
  if(section==='lab')initLab(lang);
  initSharing({lang,events:securityData?.events||[]});
  initGoogleAnalytics(site.analytics, {lang, section});
