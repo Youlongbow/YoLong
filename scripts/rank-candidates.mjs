@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync} from 'node:fs';
+import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 const root='content/collector/';
 const pending=JSON.parse(readFileSync(root+'pending.json','utf8'));
 const done=new Set(JSON.parse(readFileSync(root+'processed.json','utf8')));
@@ -12,6 +12,12 @@ const rules=[
  ['commentary',-15,/opinion|editorial|analysis|forecast|outlook/i],
  ['jobs',-30,/vacancy|job opening|careers|recruitment/i]
 ];
+const archiveLinks=new Map();
+const archivePath='content/security-en.json';
+if(existsSync(archivePath)){
+ const archive=JSON.parse(readFileSync(archivePath,'utf8'));
+ for(const event of archive.events||[])for(const id of event.candidateIds||[])archiveLinks.set(id,{slug:event.slug,date:event.date});
+}
 const now=Date.now();
 const handoff=process.argv[2]?JSON.parse(readFileSync(process.argv[2],'utf8')):null;
 const provenance={collectionRunId:handoff?.run_id??null,trialId:handoff?.trial_id??null,collectionObservedAt:handoff?.observed_at??null,collectionComplete:handoff?.collection_complete??null};
@@ -128,7 +134,8 @@ take(queue.filter(x=>x.cohort==='recent'&&x.relevance!=='low'),30);
 take(queue.filter(x=>x.cohort==='rolling'&&x.relevance!=='low'),8);
 take(queue.filter(x=>x.cohort==='backlog'&&x.relevance!=='low'),2);
 take(queue.filter(x=>x.relevance!=='low'),60);
-const result={...provenance,reviewBatch,reviewBatchPolicy:{limit:60,urgent:20,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,declaredPublisherCoverage:queue.filter(x=>x.sourceGrade.declaredPublisherDomain).length,declaredPublisherRated:queue.filter(x=>x.sourceGrade.declaredPublisherScore!==null).length,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
+const archiveTrace={processedIds:done.size,linkedProcessedIds:[...done].filter(id=>archiveLinks.has(id)).length,unlinkedProcessedIds:[...done].filter(id=>!archiveLinks.has(id)).length,linkedCandidateIds:archiveLinks.size,livePublicationVerified:null};
+const result={...provenance,archiveTrace,reviewBatch,reviewBatchPolicy:{limit:60,urgent:20,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,declaredPublisherCoverage:queue.filter(x=>x.sourceGrade.declaredPublisherDomain).length,declaredPublisherRated:queue.filter(x=>x.sourceGrade.declaredPublisherScore!==null).length,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
