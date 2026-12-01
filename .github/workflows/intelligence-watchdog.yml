@@ -1,13 +1,14 @@
 name: RAVEN operational watchdog
 on:
   schedule:
-    - cron: '40 1,13 * * *'
-    - cron: '40 2,14 * * *'
+    - cron: '10,40 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/intelligence-watchdog.yml'
+      - 'intelligence-ops/recovery_ledger.py'
+      - 'intelligence-ops/operations_watchdog.py'
 permissions:
   contents: write
   actions: write
@@ -17,131 +18,19 @@ concurrency:
 jobs:
   inspect:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 8
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - name: Test operational scoring and watchdog
-        run: |
-          PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_operations_score.py'
-          PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_watchdog.py'
-          PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_autonomy_acceptance.py'
-      - name: Inspect scheduled execution
-        run: |
-          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/intelligence-shadow.yml/runs?per_page=30" > /tmp/runs.json
-          PYTHONPATH=intelligence-ops python3 - <<'PY'
-          import json
-          from datetime import datetime,timezone
-          from watchdog import inspect
-          report=inspect(json.load(open('/tmp/runs.json'))['workflow_runs'],datetime.now(timezone.utc))
-          open('watchdog-status.json','w').write(json.dumps(report))
-          print(json.dumps(report))
-          PY
-          if gh api "repos/$GITHUB_REPOSITORY/contents/heartbeat.json?ref=intelligence-data" --jq .content | base64 -d > /tmp/heartbeat.json; then
-            PYTHONPATH=intelligence-ops python3 - <<'PY'
-          import json
-          from operations_score import from_heartbeat
-          report=json.load(open('watchdog-status.json'))
-          heartbeat=json.load(open('/tmp/heartbeat.json'))
-          report['latest_heartbeat_score']=from_heartbeat(heartbeat)
-          report['heartbeat_run_id']=heartbeat.get('run_id')
-          report['heartbeat_observed_at']=heartbeat.get('observed_at')
-          open('watchdog-status.json','w').write(json.dumps(report))
-          PY
-          fi
-      - name: Inspect publisher recovery eligibility
-        run: |
-          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish-intelligence.yml/runs?per_page=30" > /tmp/publisher-runs.json
-          PYTHONPATH=intelligence-ops python3 - <<'PY'
-          import json
-          from datetime import datetime,timezone
-          from watchdog import inspect_publisher
-          p='watchdog-status.json'
-          report=json.load(open(p))
-          report['publisher']=inspect_publisher(json.load(open('/tmp/publisher-runs.json'))['workflow_runs'],datetime.now(timezone.utc))
-          open(p,'w').write(json.dumps(report))
-          PY
-      - name: Dispatch bounded operational recovery
-        env:
-          PYTHONPATH: intelligence-ops
-        run: |
-          python3 - <<'PY'
-          import json,os,subprocess
-          from pathlib import Path
-          p=Path('watchdog-status.json')
-          report=json.loads(p.read_text())
-          from datetime import datetime,timezone,timedelta
-          from watchdog import inspect_publisher
-          plan_path=Path('content/collector/trial-plan.json')
-          try:
-              plan=json.loads(plan_path.read_text()) if plan_path.exists() else {}
-              start=datetime.fromisoformat(plan["start"].replace("Z","+00:00")) if plan else None
-              protected=bool(start and start<=datetime.now(timezone.utc)<start+timedelta(minutes=plan["duration_minutes"]+5))
-          except (ValueError,KeyError,TypeError):
-              protected=True
-          recovery={"status":"not_needed","dispatch_accepted":False,"completion_verified":False}
-          publisher={"status":"not_needed","dispatch_accepted":False,"completion_verified":False,"failed_run_id":report.get("publisher",{}).get("latest_run_id")}
-          for target,needed,workflow in [(recovery,report["recovery_needed"],"intelligence-shadow.yml"),(publisher,report.get("publisher",{}).get("recovery_needed",False),"publish-intelligence.yml")]:
-              if not needed: continue
-              if protected: target["status"]="trial_protected"; continue
-              if os.environ["GITHUB_EVENT_NAME"]!="schedule": target["status"]="diagnostic_only"; continue
-              if target is publisher:
-                  fresh=subprocess.run(["gh","api","repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/workflows/publish-intelligence.yml/runs?per_page=30"],capture_output=True,text=True,timeout=60)
-                  if fresh.returncode!=0: target["status"]="inspection_failed"; continue
-                  current=inspect_publisher(json.loads(fresh.stdout)["workflow_runs"],datetime.now(timezone.utc))
-                  if not current["recovery_needed"] or current["latest_run_id"]!=target["failed_run_id"]:
-                      target["status"]="state_changed"; continue
-              command=["gh","workflow","run",workflow,"--ref","main"]
-              if target is publisher:
-                  target["recovery_id"]="watchdog-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ.get("GITHUB_RUN_ATTEMPT","1")
-                  target["requested_at"]=datetime.now(timezone.utc).isoformat()
-                  command+=["-f","recovery_id="+target["recovery_id"],"-f","failed_run_id="+str(target["failed_run_id"])]
-              result=subprocess.run(command,capture_output=True,text=True,timeout=60)
-              target["dispatch_accepted"]=result.returncode==0
-              target["status"]="submitted" if result.returncode==0 else "dispatch_failed"
-          if report.get("timeout_detected") and recovery["status"]=="not_needed":
-              recovery["status"]="overdue_active"
-          report["recovery"]=recovery
-          report["publisher_recovery"]=publisher
-          p.write_text(json.dumps(report))
-          if any(t["status"] in ("dispatch_failed","inspection_failed") for t in (recovery,publisher)): raise SystemExit(1)
-          PY
-      - name: Persist watchdog observation
-        if: always()
-        run: |
-          set -e
-          test -s watchdog-status.json
-          if git ls-remote --exit-code --heads origin intelligence-operations > /tmp/ops-branch; then
-            git fetch origin intelligence-operations
-            git worktree add --detach /tmp/raven-ops FETCH_HEAD
-          else
-            rc=$?
-            test "$rc" = 2
-            git worktree add --detach /tmp/raven-ops HEAD
-            git -C /tmp/raven-ops switch --orphan intelligence-operations
-          fi
-          mkdir -p /tmp/raven-ops/watchdog
-          python3 - <<'PY'
-          import json,os
-          from datetime import datetime,timezone
-          from pathlib import Path
-          report=json.load(open('watchdog-status.json'))
-          report.update(run_id=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_EVENT_NAME'],observed_at=datetime.now(timezone.utc).isoformat())
-          Path('/tmp/raven-ops/watchdog',os.environ['GITHUB_RUN_ID']+'.json').write_text(json.dumps(report,sort_keys=True))
-          PY
-          git -C /tmp/raven-ops config user.name raven-operations-bot
-          git -C /tmp/raven-ops config user.email raven-operations-bot@users.noreply.github.com
-          git -C /tmp/raven-ops add watchdog/
-          if ! git -C /tmp/raven-ops diff --cached --quiet; then
-            git -C /tmp/raven-ops commit -m "Record watchdog observation"
-            git -C /tmp/raven-ops push origin HEAD:refs/heads/intelligence-operations
-          fi
+        with:
+          fetch-depth: 0
+      - run: python3 -m unittest discover -s intelligence-ops -p 'test_recovery_ledger.py'
+      - name: Reconcile durable recovery and dispatch bounded retries
+        run: python3 intelligence-ops/operations_watchdog.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: watchdog-${{ github.run_id }}
           path: watchdog-status.json
           retention-days: 14
-
-# Stage three: overdue active run detection.

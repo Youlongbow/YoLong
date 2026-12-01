@@ -9,6 +9,10 @@ on:
       - 'scripts/rank-candidates.mjs'
       - 'scripts/merge-editor-handoff.mjs'
       - 'scripts/test-editor-queue.mjs'
+      - 'scripts/candidate-identity.mjs'
+      - 'intelligence-ops/editor_gate.py'
+      - 'intelligence-ops/publication_receipt.py'
+      - 'intelligence-ops/verify_live.py'
       - '.github/workflows/publish-intelligence.yml'
   schedule:
     - cron: '9,39 * * * *'
@@ -16,6 +20,10 @@ on:
     inputs:
       collection_run_id:
         description: Durable collection run to ingest
+        required: false
+        type: string
+      collection_revision:
+        description: Immutable intelligence-data commit SHA
         required: false
         type: string
       recovery_id:
@@ -55,22 +63,26 @@ jobs:
       - name: Merge global collection handoff
         env:
           EXPECTED_COLLECTION_RUN: ${{ inputs.collection_run_id }}
+          COLLECTION_REVISION: ${{ inputs.collection_revision }}
         run: |
           git fetch origin intelligence-data
-          git show FETCH_HEAD:editor-handoff.json > /tmp/editor-handoff.json
-          git show FETCH_HEAD:heartbeat.json > /tmp/raven-handoff-heartbeat.json
+          ref=$(git rev-parse FETCH_HEAD)
           if test -n "$EXPECTED_COLLECTION_RUN"; then
-            python3 - <<'PY'
-          import json, os
-          event=json.load(open(os.environ['GITHUB_EVENT_PATH']))
-          heartbeat=json.load(open('/tmp/raven-handoff-heartbeat.json'))
-          expected=os.environ['EXPECTED_COLLECTION_RUN']
-          assert str(heartbeat['run_id']) == expected, 'Handoff run mismatch'
-          assert heartbeat['collection_complete'] is True, 'Incomplete collection'
-          PY
+            [[ "$EXPECTED_COLLECTION_RUN" =~ ^[0-9]+$ ]]
+            [[ "$COLLECTION_REVISION" =~ ^[a-f0-9]{40}$ ]]
+            git merge-base --is-ancestor "$COLLECTION_REVISION" "$ref"
+            ref="$COLLECTION_REVISION"
           fi
+          git show "$ref:editor-handoff.json" > /tmp/editor-handoff.json
+          git show "$ref:heartbeat.json" > /tmp/raven-handoff-heartbeat.json
+          git show "$ref:handoff-manifest.json" > /tmp/handoff-manifest.json
+          python3 intelligence-ops/handoff_contract.py /tmp/raven-handoff-heartbeat.json /tmp/handoff-manifest.json /tmp/editor-handoff.json "$EXPECTED_COLLECTION_RUN"
           node scripts/merge-editor-handoff.mjs /tmp/editor-handoff.json
+      - name: Verify editorial provenance and submission lease
+        run: python3 intelligence-ops/editor_gate.py
       - name: Validate and prepare bilingual records
+        env:
+          RAVEN_EDITOR_GATE: /tmp/raven-editor-gate.json
         run: |
           set -o pipefail
           node scripts/publish-events.mjs | tee /tmp/raven-publisher.log
@@ -107,6 +119,9 @@ jobs:
             exit 1
           fi
       - name: Verify live bilingual archive
+        env:
+          RECOVERY_ID: ${{ inputs.recovery_id }}
+          FAILED_RUN_ID: ${{ inputs.failed_run_id }}
         if: success()
         run: |
           baseline=$(git rev-list -1 --before='72 hours ago' HEAD)
@@ -125,7 +140,7 @@ jobs:
           test -s /tmp/raven-receipts/state.json
           git -C /tmp/raven-receipts config user.name raven-receipt-bot
           git -C /tmp/raven-receipts config user.email raven-receipt-bot@users.noreply.github.com
-          git -C /tmp/raven-receipts add state.json
+          git -C /tmp/raven-receipts add state.json runs/
           if ! git -C /tmp/raven-receipts diff --cached --quiet; then
             git -C /tmp/raven-receipts commit -m "Persist publication verification state"
             git -C /tmp/raven-receipts push origin HEAD:refs/heads/intelligence-receipts
@@ -135,6 +150,8 @@ jobs:
         if: always()
         env:
           JOB_STATUS: ${{ job.status }}
+          RECOVERY_ID: ${{ inputs.recovery_id }}
+          FAILED_RUN_ID: ${{ inputs.failed_run_id }}
           PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
         run: |
           python3 - <<'PY'
@@ -143,7 +160,7 @@ jobs:
           from pathlib import Path
           p=Path('/tmp/raven-handoff-heartbeat.json')
           h=json.loads(p.read_text()) if p.exists() else {}
-          report={'run_id':os.environ.get('GITHUB_RUN_ID'),'attempt':os.environ.get('GITHUB_RUN_ATTEMPT'),'trial_id':h.get('trial_id'),'collection_run_id':h.get('run_id'),'job_status':os.environ.get('JOB_STATUS'),'publish_outcome':os.environ.get('PUBLISH_OUTCOME'),'observed_at':datetime.now(timezone.utc).isoformat()}
+          report={'run_id':os.environ.get('GITHUB_RUN_ID'),'attempt':os.environ.get('GITHUB_RUN_ATTEMPT'),'trial_id':h.get('trial_id'),'collection_run_id':h.get('run_id'),'recovery_id':os.environ.get('RECOVERY_ID'),'failed_run_id':os.environ.get('FAILED_RUN_ID'),'job_status':os.environ.get('JOB_STATUS'),'publish_outcome':os.environ.get('PUBLISH_OUTCOME'),'observed_at':datetime.now(timezone.utc).isoformat()}
           Path('intelligence-ops/publisher-outcome.json').write_text(json.dumps(report))
           PY
       - uses: actions/upload-artifact@v4

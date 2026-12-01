@@ -18,6 +18,13 @@ def evaluate(plan,collection,editor,receipt,now):
     }
     try:checks["chronology"]=start<=dt(collection["observed_at"])<=dt(editor["started_at"])<=dt(editor["completed_at"])<=dt(receipt["observed_at"])<=end
     except (KeyError,ValueError,TypeError,AttributeError):pass
+    # New formal trials must also satisfy the user's business targets. Legacy
+    # plans remain historical records, never qualification for a new trial.
+    if plan.get('schemaVersion')==2:
+        from production_metrics import evaluate_targets
+        checks.update(evaluate_targets(editor.get('measured',{}),editor.get('independentAudit',{})))
+        checks['prerequisites']=all(plan.get('prerequisites',{}).get(k,{}).get('status')=='PASS' and plan['prerequisites'][k].get('evidence') for k in ('T01','T02','T03','T04'))
+        checks['frozen_configuration']=bool(plan.get('frozenRevision')) and editor.get('frozenRevision')==plan['frozenRevision'] and editor.get('configurationUnchanged') is True
     return {"trial_id":plan["trial_id"],"deadline":end.isoformat(),"checks":checks,"status":"PASS" if all(checks.values()) else ("FAIL" if now>=end else "PENDING")}
 if __name__=="__main__":
     from pathlib import Path

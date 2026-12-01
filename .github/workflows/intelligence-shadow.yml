@@ -9,8 +9,21 @@ on:
         description: 'Active production trial ID (empty for routine collection)'
         required: false
         type: string
+      recovery_id:
+        description: Watchdog correlation identifier
+        required: false
+        type: string
+      failed_run_id:
+        description: Original failed collection
+        required: false
+        type: string
   schedule:
-    - cron: '0 0,12 * * *'
+    - cron: '0 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/intelligence-shadow.yml'
+run-name: ${{ inputs.recovery_id && format('RAVEN recovery {0} failed {1}', inputs.recovery_id, inputs.failed_run_id) || 'RAVEN hourly collection' }}
 permissions:
   contents: write
   actions: write
@@ -20,11 +33,10 @@ concurrency:
 jobs:
   shadow:
     runs-on: ubuntu-24.04
-    timeout-minutes: 65
+    timeout-minutes: 25
     env:
       RAVEN_CF_ACCOUNT_ID: ${{ secrets.RAVEN_CF_ACCOUNT_ID }}
       RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
-      RAVEN_CF_AI_MODEL: '@cf/openai/gpt-oss-20b'
       RAVEN_AI_DAILY_REQUEST_LIMIT: '0'
     steps:
       - uses: actions/checkout@v4
@@ -135,6 +147,7 @@ jobs:
           RAVEN_COLLECT_OUTCOME: ${{ steps.collect.outcome }}
         run: python3 intelligence-ops/heartbeat.py
       - name: Persist durable public index
+        id: durable
         if: always() && steps.collect.outcome != 'skipped'
         run: |
           set -e
@@ -151,7 +164,7 @@ jobs:
             git -C /tmp/raven-data switch --orphan intelligence-data
           fi
           cp /tmp/raven-index/index.* /tmp/raven-data/
-          cp intelligence-ops/editor-handoff.json /tmp/raven-data/editor-handoff.json
+          cp intelligence-ops/editor-handoff.json intelligence-ops/handoff-manifest.json /tmp/raven-data/
           if test -s intelligence-ops/heartbeat.json; then
             mkdir -p /tmp/raven-data/heartbeats
             cp intelligence-ops/heartbeat.json /tmp/raven-data/heartbeat.json
@@ -159,16 +172,18 @@ jobs:
           fi
           git -C /tmp/raven-data config user.name raven-index-bot
           git -C /tmp/raven-data config user.email raven-index-bot@users.noreply.github.com
-          git -C /tmp/raven-data add index.json index.sha256 editor-handoff.json
+          git -C /tmp/raven-data add index.json index.sha256 editor-handoff.json handoff-manifest.json
           if test -f /tmp/raven-data/heartbeat.json; then git -C /tmp/raven-data add heartbeat.json heartbeats/; fi
           if ! git -C /tmp/raven-data diff --cached --quiet; then
             git -C /tmp/raven-data commit -m "Persist public intelligence index"
             git -C /tmp/raven-data push origin HEAD:refs/heads/intelligence-data
           fi
+          echo "revision=$(git -C /tmp/raven-data rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Dispatch editorial handoff after durable collection
         if: success() && steps.collect.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
+          COLLECTION_REVISION: ${{ steps.durable.outputs.revision }}
         run: |
           python3 - <<'PY'
           import json,os
@@ -176,7 +191,7 @@ jobs:
           assert h['collection_complete'] is True
           assert str(h['run_id']) == os.environ['GITHUB_RUN_ID']
           PY
-          gh workflow run publish-intelligence.yml --ref main -f collection_run_id="$GITHUB_RUN_ID"
+          gh workflow run publish-intelligence.yml --ref main -f collection_run_id="$GITHUB_RUN_ID" -f collection_revision="$COLLECTION_REVISION"
       - uses: actions/cache/save@v4
         if: always()
         with:

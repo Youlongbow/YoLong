@@ -46,5 +46,17 @@ try{
  assert.ok(batch.reviewGroups.every(x=>x.related.length<=8));
  assert.ok(!existsSync(join(root,'editor-page-9999.json')));
  assert.equal(get('editor-page-recent-0001.json').queue.length,4);
- console.log('PASS editorial queue regression fixtures');
+ // Same article from different collectors gets one review slot and preserves aliases.
+ const pending=get('pending.json');pending.push({...pending[0],id:'alias',discoveryUrl:pending[0].discoveryUrl+'?utm_source=other'});
+ pending.push(item('fr','Grève en Guinée sur le chemin de fer de Simandou','https://example.com/fr'));
+ pending.push(item('zh','几内亚西芒杜铁路工人罢工导致运输受阻','https://example.com/zh'));
+ put('pending.json',pending);run('rank-candidates.mjs');
+ const enriched=get('editor-batch.json');
+ assert.ok(enriched.queue.find(x=>x.id===pending[0].id).aliasIds.includes('alias'));
+ assert.ok(!enriched.queue.some(x=>x.id==='alias'));
+ assert.ok(enriched.queue.find(x=>x.id==='fr').crossLanguageReviewIds.includes('zh'));
+ const many=Array.from({length:65},(_,i)=>item('urgent'+i,'Simandou mine attack '+i,'https://example.com/urgent/'+i));
+ put('pending.json',many);run('rank-candidates.mjs');
+ const urgent=get('editor-batch.json');assert.equal(urgent.queue.length,60);assert.equal(urgent.urgentOverflow.length,5);
+ console.log('PASS editorial queue regression fixtures including canonical aliases, multilingual hints and urgent overflow');
 }finally{rmSync(dir,{recursive:true,force:true});}

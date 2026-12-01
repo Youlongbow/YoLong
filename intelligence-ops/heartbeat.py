@@ -18,6 +18,22 @@ def main():
     if not current:
         executed,ok=0,0
     report={"collect_outcome":os.environ.get("RAVEN_COLLECT_OUTCOME"),"observed_at":now.isoformat(),"run_id":os.environ.get("GITHUB_RUN_ID"),"trigger":os.environ.get("GITHUB_EVENT_NAME"),"collection_complete":current and executed==planned and ok==planned,"scan_run":run,"planned":planned,"executed":executed,"successful":ok,"reviewed":sum(x.get("status")=="REVIEWED_SHADOW" for x in pipeline.get("results",[])),"quota_deferred":pipeline.get("quota_deferred"),"isolated_verified":handoff.get("verified"),"editorial_complete":False,"publication_verified":False,"zero_incremental_cost_verified":None,"mode":"shadow"}
+    with sqlite3.connect(ROOT/"ledger.sqlite") as db:
+        new_rows=db.execute("SELECT id,url,reported FROM candidates WHERE discovered>=?",(run,)).fetchall() if current else []
+    from source_resolver import canonical
+    valid={}
+    from email.utils import parsedate_to_datetime
+    for ident,url,reported in new_rows:
+        try:
+            try:published=datetime.fromisoformat(reported.replace('Z','+00:00'))
+            except ValueError:published=parsedate_to_datetime(reported)
+            if published.tzinfo is None:continue
+            if 0<=(now-published).total_seconds()<=72*3600:valid[canonical(url)]=ident[:24]
+        except (ValueError,TypeError):continue
+    report['new_candidate_ids']=sorted(valid.values())
+    report['new_candidate_count']=len(valid)
+    report['effective_candidate_count']=None
+    report['effective_candidate_note']='Relevance requires editorial triage; new valid RSS candidates are counted separately.'
     trial_id=os.environ.get("RAVEN_TRIAL_ID")
     end=os.environ.get("RAVEN_TRIAL_END")
     report["trial_id"]=trial_id

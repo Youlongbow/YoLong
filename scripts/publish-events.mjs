@@ -2,8 +2,10 @@
 // RAVEN bilingual security event ingest. Intended to run in GitHub Actions.
 import { existsSync, readFileSync, readdirSync, writeFileSync, unlinkSync } from 'node:fs';
 import { join } from 'node:path';
+import {canonicalUrl} from './candidate-identity.mjs';
 
 const started=Date.now();
+const gate=process.env.RAVEN_EDITOR_GATE?JSON.parse(readFileSync(process.env.RAVEN_EDITOR_GATE,'utf8')):null;
 const inbox='content/inbox';
 const paths={zh:'content/security-zh.json',en:'content/security-en.json'};
 const archives=Object.fromEntries(Object.entries(paths).map(([lang,path])=>[lang,JSON.parse(readFileSync(path,'utf8'))]));
@@ -31,6 +33,7 @@ for(const filename of filenames){
  try {
  const staged={};
  const event=JSON.parse(readFileSync(join(inbox,filename),'utf8'));
+ if(gate&&gate[filename]?.allowed!==true)bad(filename+': '+(gate[filename]?.reason||'Missing editorial gate result'));
  const id=clean(event.slug);
  const ids=event.candidateIds??[];
  if(!Array.isArray(ids)||ids.some(x=>typeof x!=='string'||!(/^[a-f0-9]{24}$/).test(x)||(!pending.has(x)&&!done.has(x))))bad(filename+': invalid or unknown candidateIds');
@@ -58,6 +61,12 @@ for(const filename of filenames){
   staged[lang]=body;
  }
  if((staged.zh.eventDate||'')!==(staged.en.eventDate||''))bad(id+': eventDate mismatch');
+ if(event.editorial&&JSON.stringify([...staged.zh.sourceUrls].sort())!==JSON.stringify([...staged.en.sourceUrls].sort()))bad(id+': bilingual source mismatch');
+ if(event.editorial){
+  for(const prior of archives.en.events){
+   if(prior.slug!==id&&prior.date===event.date&&(prior.sourceUrls||[]).some(u=>staged.en.sourceUrls.some(v=>canonicalUrl(u)===canonicalUrl(v))))bad(id+': source already published under '+prior.slug);
+  }
+ }
  for(const lang of ['zh','en']){
   const body=staged[lang];
   const prior=archives[lang].events.find(e=>e.slug===id);
@@ -81,7 +90,7 @@ for(const filename of filenames){
  }
  seen.add(id);
  accepted.push(filename);
- acceptedRecords.push({slug:id,candidateIds:ids,update:archives.en.events.some(e=>e.slug===id)&&oldSlugs.has(id)});
+ acceptedRecords.push({slug:id,candidateIds:ids,editorial:event.editorial??null,submission:gate?.[filename]??null,update:archives.en.events.some(e=>e.slug===id)&&oldSlugs.has(id)});
  for(const candidate of ids){done.add(candidate);claimed.set(candidate,id);}
  changed++;
  } catch(error){ rejected.push({filename,error:String(error.message||error)}); console.error('Rejected '+filename+': '+error.message); }

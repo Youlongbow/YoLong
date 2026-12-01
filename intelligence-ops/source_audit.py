@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parent
 def main():
     approved=set(json.loads((ROOT/"publisher-hosts.json").read_text()))
     db=sqlite3.connect(ROOT/"ledger.sqlite")
-    rows=db.execute("SELECT DISTINCT url FROM candidates ORDER BY url").fetchall()
+    rows=db.execute("SELECT url FROM candidates ORDER BY discovered DESC, id").fetchall()
     groups={}
     for (url,) in rows:
         host=urlsplit(url).hostname

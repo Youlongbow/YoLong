@@ -34,7 +34,7 @@ def collect(q):
   if dt.tzinfo is None: dt=dt.replace(tzinfo=datetime.timezone.utc)
   dt=dt.astimezone(datetime.timezone.utc)
   if now-dt>datetime.timedelta(days=3) or dt>now+datetime.timedelta(hours=2): continue
-  key=hashlib.sha256(re.sub(r'\W+',' ',title.lower()).encode()).hexdigest()[:24]
+  key=hashlib.sha256(link.encode()).hexdigest()[:24]
   out.append(dict(id=key,title=title,discoveryUrl=link,source=source,sourceHome=source_home,published=dt.isoformat(),query=q))
  return out
 seen={x['id']:x for x in old if x['id'] not in done}; before=len(seen); errors=[]; count=0; successes=[]; sources=set()

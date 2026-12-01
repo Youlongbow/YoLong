@@ -38,6 +38,6 @@ Accepted categories: `personnel`, `energy`, `maritime`, `transport`, `regulatory
 
 To revise an existing event, submit the same slug with the updated bilingual text. Avoid silently replacing a verified record with a shorter version.
 
-**Workflow operations:** successful runs write both archives and remove the input. Failed validation leaves the input file in GitHub for correction. The separate site-build and live HTTP checks verify that Cloudflare accepted the updated content.
+**Workflow operations:** successful runs write both archives and remove the input. Failed validation moves the draft and its reason to content/collector/rejected for correction. The separate site-build and live HTTP checks verify that Cloudflare accepted the updated content.
 
-**Current migration state:** the ongoing ChatGPT global safety monitor still writes to Notion. Its production publishing destination must be changed only after the new GitHub pipeline has been tested and explicitly approved for cutover.
+**Production:** the unique ChatGPT editor follows [the editorial contract](../../docs/intelligence-editor-contract.md). Candidate-linked submissions require the version 2 editorial evidence object and a valid lease at their actual commit. The publisher alone updates the bilingual archive and processed candidate IDs.
