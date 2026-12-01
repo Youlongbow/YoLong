@@ -58,7 +58,8 @@ def main():
             matches=archive_index.suggest(record["title"],[url],index,3)
             history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
             leads=corroboration.suggest(db,ident,title,reported,url,approved)
-            batch.append({"id":ident,"evidence":[record],"history":history,"corroboration_leads":leads})
+            comparisons,comparison_failures=corroboration.fetch_leads(leads,approved,feed_dates)
+            batch.append({"id":ident,"evidence":[record],"history":history,"corroboration_leads":leads,"comparison_articles":comparisons,"comparison_failures":comparison_failures})
             metadata[ident]=(url,attempts,record)
         except Exception as exc:
             receipt(ident,attempts,{"id":ident,"status":"BLOCKED","error":str(exc)[:500]})
