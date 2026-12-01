@@ -10,6 +10,7 @@ const oldCounts=Object.fromEntries(Object.entries(archives).map(([lang,archive])
 const filenames=existsSync(inbox)?readdirSync(inbox).filter(x=>/\.json$/i.test(x)).sort():[];
 const seen=new Set();
 let changed=0;
+const accepted=[], rejected=[];
 const bad=(message)=>{throw new Error(message)};
 const allowedCategories=new Set(['personnel','energy','maritime','transport','regulatory','security']);
 const dateOK=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(Date.parse(v+'T00:00:00Z'));
@@ -17,11 +18,12 @@ const clean=v=>String(v??'').trim();
 const sourcePattern=/https?:\/\/[^\s\])>]+/g;
 
 for(const filename of filenames){
+ try {
+ const staged={};
  const event=JSON.parse(readFileSync(join(inbox,filename),'utf8'));
  const id=clean(event.slug);
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))bad(filename+': slug must be lowercase URL-safe');
  if(seen.has(id))bad('Duplicate incoming slug: '+id);
- seen.add(id);
  if(!dateOK(event.date))bad(id+': publication date must be YYYY-MM-DD');
  if(!allowedCategories.has(event.category))bad(id+': category invalid');
  if(!event.zh||!event.en)bad(id+': bilingual content required');
@@ -37,14 +39,27 @@ for(const filename of filenames){
   const body={slug:id,date:event.date,region:clean(payload.region),category:event.category,title:clean(payload.title),summary:clean(payload.summary),body:clean(payload.body)};
   if(payload.eventDate)body.eventDate=payload.eventDate;
   if(payload.sourceUrls)body.sourceUrls=payload.sourceUrls.filter(x=>/^https:\/\//.test(x));
+  staged[lang]=body;
+ }
+ if((staged.zh.eventDate||'')!==(staged.en.eventDate||''))bad(id+': eventDate mismatch');
+ for(const lang of ['zh','en']){
+  const body=staged[lang];
+  const prior=archives[lang].events.find(e=>e.slug===id);
+  if(prior && prior.date>event.date)bad(id+': stale update');
+ }
+ for(const lang of ['zh','en']){
+  const body=staged[lang];
   const list=archives[lang].events;
   const index=list.findIndex(e=>e.slug===id);
   if(index>=0)list[index]={...list[index],...body};
   else list.push(body);
  }
+ seen.add(id);
+ accepted.push(filename);
  changed++;
+ } catch(error){ rejected.push({filename,error:String(error.message||error)}); console.error('Rejected '+filename+': '+error.message); }
 }
-if(!filenames.length){console.log('No incoming event files. No archive changes.');process.exit(0)}
+if(!accepted.length){console.log('No incoming event files. No archive changes.');process.exit(rejected.length?1:0)}
 for(const lang of ['zh','en']){
  const a=archives[lang];
  a.events.sort((x,y)=>y.date.localeCompare(x.date)||x.slug.localeCompare(y.slug));
@@ -61,5 +76,5 @@ if(zh.length!==en.length)bad('Bilingual archive size mismatch');
 for(let i=0;i<zh.length;i++)if(zh[i].slug!==en[i].slug||zh[i].date!==en[i].date)bad('Bilingual order/date mismatch '+i);
 if(zh.length<oldCounts.zh||en.length<oldCounts.en)bad('Archive would lose records');
 for(const [lang,path] of Object.entries(paths))writeFileSync(path,JSON.stringify(archives[lang],null,2)+'\n');
-for(const filename of filenames)unlinkSync(join(inbox,filename));
-console.log(JSON.stringify({processedFiles:filenames.length,bilingualEventRecords:zh.length,originalCount:oldCounts.zh,updated:changed}));
+for(const filename of accepted)unlinkSync(join(inbox,filename));
+console.log(JSON.stringify({processedFiles:accepted.length,rejected,bilingualEventRecords:zh.length,originalCount:oldCounts.zh,updated:changed}));
