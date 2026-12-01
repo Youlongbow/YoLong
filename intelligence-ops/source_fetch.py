@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
 import evidence
+from email.utils import parsedate_to_datetime
 
 MAX_PAGE_BYTES = 8_000_000
 CHUNK_BYTES = 65_536
@@ -103,7 +104,7 @@ def article_metadata(documents):
     if len(articles)!=1: return {}
     return articles[0]
 
-def fetch(url, approved_hosts):
+def fetch(url, approved_hosts, feed_date=None):
     u = urlsplit(url)
     if (u.scheme != "https" or u.hostname not in approved_hosts
             or u.username or u.password or u.port not in (None, 443)):
@@ -154,11 +155,19 @@ def fetch(url, approved_hosts):
     published = meta.get("article:published_time") or meta.get("datePublished") or meta.get("pubdate") or ld.get("datePublished") or meta.get("DC.date.issued") or meta.get("citation_publication_date") or meta.get("parsely-pub-date")
     if not published and len(set(parser.published_times))==1:
         published=parser.published_times[0]
+    date_source="article"
+    if not published and feed_date and feed_date.get("url")==url and urlsplit(feed_date.get("feed_url","")).hostname==u.hostname and urlsplit(feed_date.get("feed_url","")).scheme=="https":
+        try:
+            published=parsedate_to_datetime(feed_date["published"]).date().isoformat()
+            date_source=feed_date["feed_url"]
+        except (ValueError,TypeError,KeyError,OverflowError):
+            pass
     record = {
         "url": url,
         "publisher": meta.get("og:site_name") or u.hostname,
         "title": meta.get("og:title") or meta.get("twitter:title") or ld.get("headline") or meta.get("headline") or " ".join(parser.title_parts).strip(),
         "reported_date": (published or "")[:10],
+        "reported_date_source": date_source,
         "excerpt": extracted,
         "updated_date": updated or None,
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
