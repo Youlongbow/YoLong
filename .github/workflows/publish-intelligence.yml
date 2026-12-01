@@ -45,6 +45,7 @@ jobs:
           test -s dist/security/zh/index.html
           test -s dist/security/en/index.html
       - name: Publish both languages in one commit
+        id: publish
         run: |
           git config user.name 'raven-publishing-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -57,9 +58,18 @@ jobs:
           else
             git commit -m "content: publish validated bilingual security update"
             for attempt in 1 2 3; do
-              git push origin HEAD:main && exit 0
+              git push origin HEAD:main && { echo 'changed=true' >> "$GITHUB_OUTPUT"; exit 0; }
               git pull --rebase origin main || { git rebase --abort; exit 1; }
               sleep 5
             done
             exit 1
           fi
+      - name: Verify live bilingual archive
+        if: steps.publish.outputs.changed == 'true'
+        run: python3 intelligence-ops/publication_receipt.py
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.publish.outputs.changed == 'true'
+        with:
+          name: publication-receipt-${{ github.run_id }}
+          path: intelligence-ops/publication-receipt.json
+          retention-days: 14
