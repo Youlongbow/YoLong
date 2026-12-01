@@ -1,0 +1,34 @@
+name: RAVEN 60 minute acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'intelligence-ops/acceptance_60.py'
+      - 'intelligence-ops/test_acceptance_60.py'
+      - '.github/workflows/intelligence-acceptance.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acceptance regression
+        run: python3 -m unittest discover -s intelligence-ops -p 'test_acceptance_60.py'
+      - name: Evaluate configured trial
+        run: |
+          if test ! -f content/collector/trial-plan.json; then echo 'No active trial'; exit 0; fi
+          git fetch origin intelligence-data intelligence-receipts
+          git show origin/intelligence-data:heartbeat.json > /tmp/collection.json
+          git show origin/intelligence-receipts:state.json > /tmp/publication.json
+          test -f content/collector/trial-editor.json || echo '{}' > content/collector/trial-editor.json
+          python3 intelligence-ops/acceptance_60.py content/collector/trial-plan.json /tmp/collection.json content/collector/trial-editor.json /tmp/publication.json > acceptance-result.json
+          cat acceptance-result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acceptance-result
+          path: acceptance-result.json
+          if-no-files-found: ignore
