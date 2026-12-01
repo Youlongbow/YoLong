@@ -58,7 +58,13 @@ for(const filename of filenames){
   const body=staged[lang];
   const prior=archives[lang].events.find(e=>e.slug===id);
   if(prior && prior.date>event.date)bad(id+': stale update');
+  if(prior?.eventDate){
+   if(body.eventDate&&body.eventDate!==prior.eventDate)bad(id+': original eventDate changed');
+   body.eventDate=prior.eventDate;
+  }
+  if(prior?.sourceUrls||body.sourceUrls)body.sourceUrls=[...new Set([...(prior?.sourceUrls||[]),...(body.sourceUrls||[])])];
  }
+ if((staged.zh.eventDate||'')!==(staged.en.eventDate||''))bad(id+': historical eventDate mismatch');
  for(const lang of ['zh','en']){
   const body=staged[lang];
   const list=archives[lang].events;
