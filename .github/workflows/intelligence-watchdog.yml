@@ -1,0 +1,46 @@
+name: RAVEN operational watchdog
+on:
+  schedule:
+    - cron: '40 1,13 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/intelligence-watchdog.yml'
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: raven-operational-watchdog
+  cancel-in-progress: false
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect scheduled execution
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/intelligence-shadow.yml/runs?per_page=30" > /tmp/runs.json
+          PYTHONPATH=intelligence-ops python3 - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          from watchdog import inspect
+          report=inspect(json.load(open('/tmp/runs.json'))['workflow_runs'],datetime.now(timezone.utc))
+          open('watchdog-status.json','w').write(json.dumps(report))
+          print(json.dumps(report))
+          PY
+      - name: Dispatch bounded operational recovery
+        if: github.event_name == 'schedule'
+        run: |
+          if python3 -c 'import json,sys; sys.exit(not json.load(open("watchdog-status.json"))["recovery_needed"])'; then
+            gh workflow run intelligence-shadow.yml --ref main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: watchdog-${{ github.run_id }}
+          path: watchdog-status.json
+          retention-days: 14
