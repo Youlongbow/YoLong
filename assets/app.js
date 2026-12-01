@@ -471,16 +471,17 @@ function bind(){
  });
  const search=$('#search'),type=$('#type'),list=$('#events');
  if(!list||!search||!type)return;
- let matches=[...(securityData?.events||[])];
+ let matches=[...(securityData?.events||[])], mapSelection=null;
  const render=()=>{
   matches=(securityData?.events||[]).filter(e=>{
    const q=search.value.toLocaleLowerCase().trim();
-   return (!type.value||e.category===type.value)&&(!q||[e.title,e.summary,e.region,e.date,e.body].join(' ').toLocaleLowerCase().includes(q));
+   return (!mapSelection||mapSelection.has(e.slug))&&(!type.value||e.category===type.value)&&(!q||[e.title,e.summary,e.region,e.date,e.body].join(' ').toLocaleLowerCase().includes(q));
   });
   list.innerHTML=matches.length?matches.slice(0,visible).map(eventCard).join(''):'<div class="empty">'+txt.noResults+'</div>';
   const counter=$('#match-count');if(counter)counter.textContent=txt.count+': '+matches.length+' / '+securityData.events.length;
   const more=$('#load-more');if(more)more.hidden=visible>=matches.length;
  };
+ document.addEventListener('raven-map-filter',ev=>{mapSelection=new Set(ev.detail);visible=18;render()});
  search.addEventListener('input',()=>{visible=18;render()});
  type.addEventListener('change',()=>{visible=18;render()});
  $('#load-more')?.addEventListener('click',()=>{visible+=18;render()});
@@ -542,7 +543,7 @@ try{
  $('#app').innerHTML=header()+'<main class="'+(section==='home'?'home-layout':'interior-layout')+' section-'+section+'">'+content+'</main>'+footer(s);
  if(mediaMap.branding?.mark){const legacy=$('.hero-art .giant-r');if(legacy){const img=document.createElement('img');img.src=mediaMap.branding.mark;img.alt='';img.className='hero-brand-mark';img.setAttribute('aria-hidden','true');legacy.replaceWith(img)}}
  bind();
- if(section==='security'&&!slug)import('./event-map.js').then(m=>m.initEventMap({lang,events:securityData.events,categories:txt.category})).catch(console.error);
+ if(section==='security'&&!slug)import('./event-map.js').then(m=>m.initEventMap({lang,events:securityData.events,categories:txt.category,onFilter:ids=>document.dispatchEvent(new CustomEvent('raven-map-filter',{detail:ids}))})).catch(console.error);
  if(section==='lab')initLab(lang);
  initSharing({lang,events:securityData?.events||[]});
  initGoogleAnalytics(site.analytics, {lang, section});
