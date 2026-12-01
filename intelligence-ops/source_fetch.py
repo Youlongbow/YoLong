@@ -5,6 +5,7 @@ have been extracted or when the byte cap is reached; reaching the cap is not its
 a reason to reject otherwise valid evidence.
 """
 import codecs
+import json
 import re
 import ipaddress
 import socket
@@ -33,11 +34,17 @@ class Article(HTMLParser):
         self.article_depth = 0
         self.article_parts = []
         self.article_chars = 0
+        self.ld_active = False
+        self.ld_parts = []
+        self.ld_documents = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "meta" and a.get("content"):
             self.meta[a.get("property", a.get("name", ""))] = a["content"]
+        if tag == "script" and a.get("type","").lower() == "application/ld+json":
+            self.ld_active = True
+            self.ld_parts = []
         if tag in ("script", "style", "noscript", "svg"):
             self.skip += 1
         if tag == "article":
@@ -46,6 +53,12 @@ class Article(HTMLParser):
             self.in_p = True
 
     def handle_endtag(self, tag):
+        if tag == "script" and self.ld_active:
+            self.ld_active = False
+            try:
+                self.ld_documents.append(json.loads("".join(self.ld_parts)))
+            except ValueError:
+                pass
         if tag == "p":
             self.in_p = False
         if tag == "article" and self.article_depth:
@@ -54,6 +67,8 @@ class Article(HTMLParser):
             self.skip -= 1
 
     def handle_data(self, data):
+        if self.ld_active:
+            self.ld_parts.append(data)
         if self.in_p and not self.skip and data.strip():
             value = data.strip()
             self.parts.append(value)
@@ -61,6 +76,20 @@ class Article(HTMLParser):
             if self.article_depth:
                 self.article_parts.append(value)
                 self.article_chars += len(value)
+
+def article_metadata(documents):
+    def walk(node):
+        if isinstance(node,list):
+            for child in node: yield from walk(child)
+        elif isinstance(node,dict):
+            kinds=node.get("@type",[])
+            if isinstance(kinds,str): kinds=[kinds]
+            if any(k in ("NewsArticle","Article","ReportageNewsArticle","BlogPosting") for k in kinds):
+                yield node
+            yield from walk(node.get("@graph",[]))
+    articles=list(walk(documents))
+    if len(articles)!=1: return {}
+    return articles[0]
 
 def fetch(url, approved_hosts):
     u = urlsplit(url)
@@ -98,8 +127,9 @@ def fetch(url, approved_hosts):
                 break
         parser.feed(decoder.decode(b"", final=True))
     meta = parser.meta
+    ld = article_metadata(parser.ld_documents)
     extracted = " ".join(parser.article_parts if parser.article_chars >= 300 else parser.parts)[:12_000]
-    modified = meta.get("article:modified_time") or meta.get("dateModified") or ""
+    modified = meta.get("article:modified_time") or meta.get("dateModified") or ld.get("dateModified") or ""
     updated = modified[:10]
     if not updated:
         match = re.search(r"\bUpdated\s+([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(20\d{2})\b", extracted, re.IGNORECASE)
@@ -112,9 +142,9 @@ def fetch(url, approved_hosts):
     record = {
         "url": url,
         "publisher": meta.get("og:site_name") or u.hostname,
-        "title": meta.get("og:title") or meta.get("twitter:title") or "",
+        "title": meta.get("og:title") or meta.get("twitter:title") or ld.get("headline") or "",
         "reported_date": (meta.get("article:published_time") or meta.get("datePublished")
-                          or meta.get("pubdate") or "")[:10],
+                          or meta.get("pubdate") or ld.get("datePublished") or "")[:10],
         "excerpt": extracted,
         "updated_date": updated or None,
         "retrieved_at": datetime.now(timezone.utc).isoformat(),
