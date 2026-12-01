@@ -21,3 +21,20 @@ class WatchdogTests(unittest.TestCase):
         self.assertTrue(result["timeout_detected"])
         self.assertEqual(result["overdue_run_ids"],[123])
         self.assertFalse(result["recovery_needed"])
+
+    def test_fault_classification_and_retry_limit(self):
+        now=datetime(2026,12,1,13,40,tzinfo=timezone.utc)
+        self.assertEqual(inspect([],now)["diagnosis"],"schedule_missing")
+        row={"id":101,"event":"schedule","created_at":"2026-12-01T12:01:00Z","status":"completed","conclusion":"failure"}
+        result=inspect([row],now)
+        self.assertEqual(result["diagnosis"],"collection_failed")
+        self.assertEqual(result["failed_runs"],[{"run_id":101,"conclusion":"failure"}])
+        retry={**row,"id":102,"event":"workflow_dispatch","created_at":"2026-12-01T13:10:00Z"}
+        result=inspect([row,retry],now)
+        self.assertEqual(result["diagnosis"],"recovery_exhausted")
+        self.assertEqual(result["recovery_attempt_count"],1)
+        self.assertFalse(result["recovery_needed"])
+        retry["conclusion"]="success"
+        result=inspect([row,retry],now)
+        self.assertEqual(result["diagnosis"],"workflow_success")
+        self.assertFalse(result["delivery_verified"])
