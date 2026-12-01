@@ -77,8 +77,8 @@ def main():
             try:
                 if draft.get("blocked"): raise ValueError("Analysis blocked: "+str(draft.get("reason","unspecified"))[:300])
                 date=record.get("updated_date") or record["reported_date"]
-                update_guard.validate(draft,index)
-                path=prepare(draft,audit,[url],ROOT/"staging-outbox",expected_report_date=date)
+                draft,allowed_urls=update_guard.merge_sources(draft,index,[url])
+                path=prepare(draft,audit,allowed_urls,ROOT/"staging-outbox",expected_report_date=date)
                 with db:
                     db.execute("INSERT OR REPLACE INTO reviewed_drafts VALUES(?,?,?,?)",(ident,json.dumps(draft,ensure_ascii=False),json.dumps(audit,ensure_ascii=False),url))
                 result={"id":ident,"status":"REVIEWED_SHADOW","slug":draft["slug"],"file":path.name}
