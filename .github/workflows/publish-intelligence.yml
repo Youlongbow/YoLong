@@ -65,10 +65,13 @@ jobs:
             exit 1
           fi
       - name: Verify live bilingual archive
-        if: steps.publish.outputs.changed == 'true'
-        run: python3 intelligence-ops/publication_receipt.py
+        if: success()
+        run: |
+          baseline=$(git rev-list -1 --before='72 hours ago' HEAD)
+          if test -z "$baseline"; then baseline=$(git rev-list --max-parents=0 HEAD | tail -1); fi
+          python3 intelligence-ops/publication_receipt.py "$baseline"
       - uses: actions/upload-artifact@v4
-        if: always() && steps.publish.outputs.changed == 'true'
+        if: always()
         with:
           name: publication-receipt-${{ github.run_id }}
           path: intelligence-ops/publication-receipt.json
