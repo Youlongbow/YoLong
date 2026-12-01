@@ -11,6 +11,8 @@ on:
       - 'scripts/publish-events.mjs'
       - 'scripts/test-publish-events.mjs'
       - 'scripts/rank-candidates.mjs'
+      - 'scripts/merge-editor-handoff.mjs'
+      - 'scripts/test-editor-queue.mjs'
       - '.github/workflows/publish-intelligence.yml'
   schedule:
     - cron: '9,39 * * * *'
@@ -39,6 +41,8 @@ jobs:
           git checkout -B main origin/main
       - name: Isolated regression test
         run: node scripts/test-publish-events.mjs
+      - name: Editorial queue regression test
+        run: node scripts/test-editor-queue.mjs
       - name: Merge global collection handoff
         run: |
           git fetch origin intelligence-data
