@@ -4,10 +4,10 @@ const pending=JSON.parse(readFileSync(root+'pending.json','utf8'));
 const done=new Set(JSON.parse(readFileSync(root+'processed.json','utf8')));
 const rules=[
  ['priority-project',45,/simandou|simfer|bwcs|chagai|nok kundi|saindak|reko diq/i],
- ['personnel-security',35,/kidnap|abduct|hostage|enlèvement|绑架|劫持/i],
+ ['personnel-security',35,/kidnap|abduct|hostage|enlèvement|otage|secuestro|绑架|劫持|拘禁/i],
  ['violent-incident',30,/attack|ambush|explosion|killed|袭击|爆炸/i],
- ['operational-disruption',25,/strike|blockade|shutdown|sabotage|closure|disruption|grève|manifestation/i],
- ['industry',12,/mining|mine|pipeline|oil|port|railway|shipping|矿业/i],
+ ['operational-disruption',25,/strike|blockade|shutdown|sabotage|closure|disruption|grève|manifestation|bloqueo|huelga|封路|停工|罢工|停产/i],
+ ['industry',12,/\b(mining|mines?|pipeline|oil|gas|ports?|railway|shipping|construction|solar|power plant|refinery|raffinerie|pétrole|gaz|chantier)\b|矿业|油气|港口|铁路|光伏|施工/iu],
  ['chinese-interest',25,/chinese|china|中国|中资/i],
  ['commentary',-15,/opinion|editorial|analysis|forecast|outlook/i],
  ['jobs',-30,/vacancy|job opening|careers|recruitment/i]
@@ -27,7 +27,16 @@ const sourceRegistry=[
  {domain:'un.org',type:'institutional',score:8},
  {domain:'reliefweb.int',type:'aggregator',score:5},
  {domain:'riotinto.com',type:'company-primary',score:8},
- {domain:'acleddata.com',type:'research',score:8}
+ {domain:'acleddata.com',type:'research',score:8},
+ {domain:'who.int',type:'institutional',score:8},
+ {domain:'imo.org',type:'institutional',score:8},
+ {domain:'worldbank.org',type:'institutional',score:8},
+ {domain:'gov.uk',type:'government-primary',score:8},
+ {domain:'state.gov',type:'government-primary',score:8},
+ {domain:'dawn.com',type:'local-media',score:6},
+ {domain:'thebalochistanpost.net',type:'local-media',score:5},
+ {domain:'mining.com',type:'industry-media',score:6},
+ {domain:'news.google.com',type:'aggregator',score:null}
 ];
 function gradeSource(raw){
  try{
