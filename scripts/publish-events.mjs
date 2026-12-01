@@ -68,6 +68,9 @@ for(const filename of filenames){
   if(prior?.sourceUrls||body.sourceUrls)body.sourceUrls=[...new Set([...(prior?.sourceUrls||[]),...(body.sourceUrls||[])])];
  }
  if((staged.zh.eventDate||'')!==(staged.en.eventDate||''))bad(id+': historical eventDate mismatch');
+ const zhIds=[...new Set(staged.zh.candidateIds||archives.zh.events.find(e=>e.slug===id)?.candidateIds||[])].sort();
+ const enIds=[...new Set(staged.en.candidateIds||archives.en.events.find(e=>e.slug===id)?.candidateIds||[])].sort();
+ if(JSON.stringify(zhIds)!==JSON.stringify(enIds))bad(id+': bilingual candidate provenance mismatch');
  for(const lang of ['zh','en']){
   const body=staged[lang];
   const list=archives[lang].events;
