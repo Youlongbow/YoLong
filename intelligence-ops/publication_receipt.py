@@ -26,10 +26,16 @@ def main():
             if result["production_published"] and result["preview_published"]: del pending[s]
         if not pending: break
         if attempt<2: time.sleep(30)
-    report={"baseline":baseline,"changed":len(slugs),"verified":len(slugs)-len(pending),"pending":sorted(pending),"results":results}
+    candidate_trace={}
+    for s in slugs:
+        zh_ids=set(new["zh"][s].get("candidateIds",[]))
+        en_ids=set(new["en"][s].get("candidateIds",[]))
+        candidate_trace[s]={"candidate_ids":sorted(zh_ids & en_ids),"bilingual_ids_match":zh_ids==en_ids,"publication_verified":s not in pending}
+    mismatches=sorted(s for s,v in candidate_trace.items() if not v["bilingual_ids_match"])
+    report={"candidate_trace":candidate_trace,"candidate_mismatches":mismatches,"baseline":baseline,"changed":len(slugs),"verified":len(slugs)-len(pending),"pending":sorted(pending),"results":results}
     (ROOT/"intelligence-ops/publication-receipt.json").write_text(json.dumps(report,ensure_ascii=False))
     if state_path:
-        state_path.write_text(json.dumps({"observed_at":datetime.now(timezone.utc).isoformat(),"pending":sorted(pending),"verified":sorted(set(slugs)-set(pending)),"archive_revision":subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()},sort_keys=True))
+        state_path.write_text(json.dumps({"observed_at":datetime.now(timezone.utc).isoformat(),"pending":sorted(pending),"candidate_trace":candidate_trace,"candidate_mismatches":mismatches,"verified":sorted(set(slugs)-set(pending)),"archive_revision":subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()},sort_keys=True))
     print(json.dumps(report,ensure_ascii=False))
-    return int(bool(pending))
+    return int(bool(pending or mismatches))
 if __name__=="__main__": raise SystemExit(main())
