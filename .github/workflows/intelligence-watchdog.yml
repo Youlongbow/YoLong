@@ -64,6 +64,8 @@ jobs:
                   result=subprocess.run(["gh","workflow","run","intelligence-shadow.yml","--ref","main"],capture_output=True,text=True,timeout=60)
                   recovery["dispatch_accepted"]=result.returncode==0
                   recovery["status"]="submitted" if result.returncode==0 else "dispatch_failed"
+          if report.get("timeout_detected") and recovery["status"]=="not_needed":
+              recovery["status"]="overdue_active"
           report["recovery"]=recovery
           p.write_text(json.dumps(report))
           if recovery["status"]=="dispatch_failed": raise SystemExit(1)
@@ -104,3 +106,5 @@ jobs:
           name: watchdog-${{ github.run_id }}
           path: watchdog-status.json
           retention-days: 14
+
+# Stage three: overdue active run detection.
