@@ -16,7 +16,7 @@ const now=Date.now();
 const handoff=process.argv[2]?JSON.parse(readFileSync(process.argv[2],'utf8')):null;
 const provenance={collectionRunId:handoff?.run_id??null,trialId:handoff?.trial_id??null,collectionObservedAt:handoff?.observed_at??null,collectionComplete:handoff?.collection_complete??null};
 const inboxIds=new Set();
-const {readdirSync}=await import('node:fs');
+const {readdirSync,unlinkSync}=await import('node:fs');
 for(const name of readdirSync('content/inbox').filter(n=>n.endsWith('.json'))){
  try{for(const id of JSON.parse(readFileSync('content/inbox/'+name,'utf8')).candidateIds||[])inboxIds.add(id)}catch{}
 }
@@ -79,11 +79,15 @@ const pageSize=20;
 const pages=Math.ceil(queue.length/pageSize);
 const cohortOrder=['recent','rolling','backlog','unknown'];
 const cohortPages={};
+const expectedPages=new Set();
 for(const cohort of cohortOrder){
  const items=queue.filter(x=>x.cohort===cohort);
  const count=Math.ceil(items.length/pageSize);
  cohortPages[cohort]=count;
- for(let i=0;i<count;i++)writeFileSync(root+'editor-page-'+cohort+'-'+String(i+1).padStart(4,'0')+'.json',JSON.stringify({...provenance,generated:result.generated,cohort,page:i+1,pages:count,queue:items.slice(i*pageSize,(i+1)*pageSize)},null,2)+'\n');
+ for(let i=0;i<count;i++){
+ const filename='editor-page-'+cohort+'-'+String(i+1).padStart(4,'0')+'.json';expectedPages.add(filename);writeFileSync(root+filename,JSON.stringify({...provenance,generated:result.generated,cohort,page:i+1,pages:count,queue:items.slice(i*pageSize,(i+1)*pageSize)},null,2)+'\n');}
 }
-for(let i=0;i<pages;i++)writeFileSync(root+'editor-page-'+String(i+1).padStart(4,'0')+'.json',JSON.stringify({...provenance,generated:result.generated,page:i+1,pages,queue:queue.slice(i*pageSize,(i+1)*pageSize)},null,2)+'\n');
+for(let i=0;i<pages;i++){
+ const filename='editor-page-'+String(i+1).padStart(4,'0')+'.json';expectedPages.add(filename);writeFileSync(root+filename,JSON.stringify({...provenance,generated:result.generated,page:i+1,pages,queue:queue.slice(i*pageSize,(i+1)*pageSize)},null,2)+'\n');}
+for(const name of readdirSync(root))if(/^editor-page-(?:(?:recent|rolling|backlog|unknown)-)?\d{4,}\.json$/.test(name)&&!expectedPages.has(name))unlinkSync(root+name);
 writeFileSync(root+'editor-manifest.json',JSON.stringify({...result,queue:undefined,pageSize,pages,cohortPages},null,2)+'\n');
