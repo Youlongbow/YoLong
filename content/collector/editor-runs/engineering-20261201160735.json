@@ -9,8 +9,43 @@
   "leaseConfirmed": true,
   "mode": "engineering-production-test",
   "urgentCandidateIds": [],
-  "verifications": [],
-  "submissions": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "80791375f5150ea597c44e13"
+      ],
+      "sources": [
+        {
+          "url": "https://www.opec.org/pr-detail/623-29-november-2026.html",
+          "publisher": "OPEC",
+          "title": "Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, and Oman reaffirm commitment to market stability",
+          "reportedDate": "2026-11-29",
+          "finding": "Official seven-country statement identifies infrastructure damage, maritime disruption and elevated transport/insurance costs.",
+          "checkedAt": "2026-12-01T16:08:49.286Z"
+        },
+        {
+          "url": "https://timeskuwait.com/opec-warns-shipping-crisis-as-energy-attacks-threaten-oil-supplies/",
+          "publisher": "Times Kuwait",
+          "title": "OPEC+ warns shipping crisis as energy attacks threaten oil supplies",
+          "reportedDate": "2026-11-30",
+          "finding": "Report reproduces the same statement; treated as reporting corroboration, not an independent incident confirmation.",
+          "checkedAt": "2026-12-01T16:08:49.286Z"
+        }
+      ],
+      "outcome": "qualified",
+      "checkedAt": "2026-12-01T16:08:49.286Z"
+    }
+  ],
+  "submissions": [
+    {
+      "slug": "2026-11-29-opec-energy-infrastructure-shipping-warning",
+      "candidateIds": [
+        "80791375f5150ea597c44e13"
+      ],
+      "commit": "1bdd759f15711a20a68fab2f9a343727ace4b7b8",
+      "submittedAt": "2026-12-01T16:09:03.941Z"
+    }
+  ],
   "deferredIds": [
     "336097b951d93ab2fd4f7b2a"
   ],
