@@ -19,9 +19,10 @@ const done=new Set(existsSync(donePath)?JSON.parse(readFileSync(donePath,'utf8')
 const pending=new Set(existsSync(pendingPath)?JSON.parse(readFileSync(pendingPath,'utf8')).map(x=>x.id):[]);
 const bad=(message)=>{throw new Error(message)};
 const allowedCategories=new Set(['personnel','energy','maritime','transport','regulatory','security']);
-const dateOK=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(Date.parse(v+'T00:00:00Z'));
+const dateOK=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(Date.parse(v+'T00:00:00Z'))&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;
 const clean=v=>String(v??'').trim();
 const sourcePattern=/https?:\/\/[^\s\])>]+/g;
+function validSource(raw){try{const u=new URL(raw);return u.protocol==='https:'&&!u.username&&!u.password&&u.hostname.includes('.')&&u.pathname!=='/';}catch{return false;}}
 
 for(const filename of filenames){
  try {
@@ -42,9 +43,10 @@ for(const filename of filenames){
    if(!clean(payload[key]))bad(id+': '+lang+'.'+key+' required');
   }
   if(clean(payload.title).length<12||clean(payload.body).length<90)bad(id+': '+lang+' content too short');
+  if(payload.sourceUrls!==undefined&&(!Array.isArray(payload.sourceUrls)||payload.sourceUrls.some(u=>typeof u!=='string'||!validSource(u))))bad(id+': '+lang+' invalid sourceUrls');
   const urls=[...(clean(payload.body).match(sourcePattern)||[]),...(payload.sourceUrls||[])];
-  if(!urls.some(u=>/^https:\/\/[^/]+\./.test(u)))bad(id+': '+lang+' at least one HTTPS source required');
-  if(payload.eventDate && !dateOK(payload.eventDate))bad(id+': '+lang+' invalid eventDate');
+  if(!urls.some(validSource))bad(id+': '+lang+' at least one HTTPS source required');
+  if(payload.eventDate && (!dateOK(payload.eventDate)||payload.eventDate>event.date))bad(id+': '+lang+' invalid eventDate');
   const body={slug:id,date:event.date,region:clean(payload.region),category:event.category,title:clean(payload.title),summary:clean(payload.summary),body:clean(payload.body)};
   if(payload.eventDate)body.eventDate=payload.eventDate;
   if(payload.sourceUrls)body.sourceUrls=payload.sourceUrls.filter(x=>/^https:\/\//.test(x));
