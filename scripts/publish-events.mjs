@@ -11,6 +11,10 @@ const filenames=existsSync(inbox)?readdirSync(inbox).filter(x=>/\.json$/i.test(x
 const seen=new Set();
 let changed=0;
 const accepted=[], rejected=[];
+const donePath='content/collector/processed.json';
+const pendingPath='content/collector/pending.json';
+const done=new Set(existsSync(donePath)?JSON.parse(readFileSync(donePath,'utf8')):[]);
+const pending=new Set(existsSync(pendingPath)?JSON.parse(readFileSync(pendingPath,'utf8')).map(x=>x.id):[]);
 const bad=(message)=>{throw new Error(message)};
 const allowedCategories=new Set(['personnel','energy','maritime','transport','regulatory','security']);
 const dateOK=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&!Number.isNaN(Date.parse(v+'T00:00:00Z'));
@@ -22,6 +26,8 @@ for(const filename of filenames){
  const staged={};
  const event=JSON.parse(readFileSync(join(inbox,filename),'utf8'));
  const id=clean(event.slug);
+ const ids=event.candidateIds??[];
+ if(!Array.isArray(ids)||ids.some(x=>typeof x!=='string'||!(/^[a-f0-9]{24}$/).test(x)||(!pending.has(x)&&!done.has(x))))bad(filename+': invalid or unknown candidateIds');
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))bad(filename+': slug must be lowercase URL-safe');
  if(seen.has(id))bad('Duplicate incoming slug: '+id);
  if(!dateOK(event.date))bad(id+': publication date must be YYYY-MM-DD');
@@ -56,6 +62,7 @@ for(const filename of filenames){
  }
  seen.add(id);
  accepted.push(filename);
+ for(const candidate of ids)done.add(candidate);
  changed++;
  } catch(error){ rejected.push({filename,error:String(error.message||error)}); console.error('Rejected '+filename+': '+error.message); }
 }
@@ -76,5 +83,6 @@ if(zh.length!==en.length)bad('Bilingual archive size mismatch');
 for(let i=0;i<zh.length;i++)if(zh[i].slug!==en[i].slug||zh[i].date!==en[i].date)bad('Bilingual order/date mismatch '+i);
 if(zh.length<oldCounts.zh||en.length<oldCounts.en)bad('Archive would lose records');
 for(const [lang,path] of Object.entries(paths))writeFileSync(path,JSON.stringify(archives[lang],null,2)+'\n');
+if(existsSync(donePath)||done.size)writeFileSync(donePath,JSON.stringify([...done].sort(),null,2)+'\n');
 for(const filename of accepted)unlinkSync(join(inbox,filename));
 console.log(JSON.stringify({processedFiles:accepted.length,rejected,bilingualEventRecords:zh.length,originalCount:oldCounts.zh,updated:changed}));
