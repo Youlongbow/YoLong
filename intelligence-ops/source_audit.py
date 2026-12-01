@@ -18,10 +18,11 @@ def main():
         for host in sorted(groups):
             if groups[host] and len(urls)<100:
                 urls.append(groups[host].pop(0))
+    feed_dates={u:{'url':u,'published':d,'feed_url':f} for u,d,f in db.execute('SELECT url,published,feed_url FROM publisher_feed_dates')}
     def probe(url):
         try:
-            record=source_fetch.fetch(url,approved)
-            return {"url":url,"ok":True,"reported_date":record["reported_date"]}
+            record=source_fetch.fetch(url,approved,feed_dates.get(url))
+            return {"url":url,"ok":True,"reported_date":record["reported_date"],"date_source":record.get("reported_date_source")}
         except Exception as exc:
             return {"url":url,"ok":False,"error":str(exc)[:2000]}
     with ThreadPoolExecutor(max_workers=4) as pool:
