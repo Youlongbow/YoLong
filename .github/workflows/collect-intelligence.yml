@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: raven-collector
+  group: raven-intelligence-publication
   cancel-in-progress: false
 jobs:
   collect:
@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "raven-collector[bot]"
           git config user.email "raven-collector@users.noreply.github.com"
-          git add content/collector/
+          git add content/collector/pending.json content/collector/status.json
           if ! git diff --cached --quiet; then
             git commit -m "Update intelligence candidate queue"
             for i in 1 2 3; do
