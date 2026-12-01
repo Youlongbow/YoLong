@@ -57,7 +57,7 @@ jobs:
       - name: Validate and prepare bilingual records
         run: node scripts/publish-events.mjs
       - name: Refresh editorial priority queue
-        run: node scripts/rank-candidates.mjs
+        run: node scripts/rank-candidates.mjs /tmp/raven-handoff-heartbeat.json
       - name: Verify static site
         run: |
           node --input-type=module --check < assets/app.js
