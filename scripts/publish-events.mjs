@@ -11,6 +11,8 @@ const filenames=existsSync(inbox)?readdirSync(inbox).filter(x=>/\.json$/i.test(x
 const seen=new Set();
 let changed=0;
 const accepted=[], rejected=[];
+const claimed=new Map();
+for(const record of archives.en.events)for(const id of record.candidateIds||[])claimed.set(id,record.slug);
 const donePath='content/collector/processed.json';
 const pendingPath='content/collector/pending.json';
 const done=new Set(existsSync(donePath)?JSON.parse(readFileSync(donePath,'utf8')):[]);
@@ -28,6 +30,7 @@ for(const filename of filenames){
  const id=clean(event.slug);
  const ids=event.candidateIds??[];
  if(!Array.isArray(ids)||ids.some(x=>typeof x!=='string'||!(/^[a-f0-9]{24}$/).test(x)||(!pending.has(x)&&!done.has(x))))bad(filename+': invalid or unknown candidateIds');
+ if(ids.some(x=>claimed.has(x)&&claimed.get(x)!==id))bad(filename+': candidate already linked to another event');
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id))bad(filename+': slug must be lowercase URL-safe');
  if(seen.has(id))bad('Duplicate incoming slug: '+id);
  if(!dateOK(event.date))bad(id+': publication date must be YYYY-MM-DD');
@@ -45,6 +48,7 @@ for(const filename of filenames){
   const body={slug:id,date:event.date,region:clean(payload.region),category:event.category,title:clean(payload.title),summary:clean(payload.summary),body:clean(payload.body)};
   if(payload.eventDate)body.eventDate=payload.eventDate;
   if(payload.sourceUrls)body.sourceUrls=payload.sourceUrls.filter(x=>/^https:\/\//.test(x));
+  if(ids.length)body.candidateIds=[...new Set([...(archives[lang].events.find(e=>e.slug===id)?.candidateIds||[]),...ids])];
   staged[lang]=body;
  }
  if((staged.zh.eventDate||'')!==(staged.en.eventDate||''))bad(id+': eventDate mismatch');
@@ -62,11 +66,11 @@ for(const filename of filenames){
  }
  seen.add(id);
  accepted.push(filename);
- for(const candidate of ids)done.add(candidate);
+ for(const candidate of ids){done.add(candidate);claimed.set(candidate,id);}
  changed++;
  } catch(error){ rejected.push({filename,error:String(error.message||error)}); console.error('Rejected '+filename+': '+error.message); }
 }
-if(!accepted.length){console.log('No incoming event files. No archive changes.');process.exit(rejected.length?1:0)}
+if(!accepted.length){console.log(JSON.stringify({processedFiles:0,rejected}));process.exit(rejected.length?1:0)}
 for(const lang of ['zh','en']){
  const a=archives[lang];
  a.events.sort((x,y)=>y.date.localeCompare(x.date)||x.slug.localeCompare(y.slug));
