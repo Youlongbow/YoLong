@@ -26,3 +26,11 @@ def reserve():
         if count>=limit: raise BudgetExhausted("Local daily AI request ceiling reached")
         db.execute("UPDATE ai_budget SET requests=requests+1 WHERE day=?",(day,))
         return count+1
+
+def available_for_run():
+    """Reserve half the daily ceiling for the second UTC half-day."""
+    limit=int(os.environ.get("RAVEN_AI_DAILY_REQUEST_LIMIT","0"))
+    left=remaining()
+    if datetime.now(timezone.utc).hour<12:
+        return max(0,left-(limit-limit//2))
+    return left
