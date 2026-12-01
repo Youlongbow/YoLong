@@ -25,6 +25,7 @@ jobs:
         run: |
           PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_operations_score.py'
           PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_watchdog.py'
+          PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_autonomy_acceptance.py'
       - name: Inspect scheduled execution
         run: |
           gh api "repos/$GITHUB_REPOSITORY/actions/workflows/intelligence-shadow.yml/runs?per_page=30" > /tmp/runs.json
