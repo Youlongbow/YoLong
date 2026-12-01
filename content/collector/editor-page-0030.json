@@ -3,46 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-01T18:56:32.980975+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-01T18:57:02.906Z",
+  "generated": "2026-12-01T18:57:28.691Z",
   "page": 30,
   "pages": 237,
   "queue": [
-    {
-      "id": "e699780e2643f54dae704068",
-      "title": "Critical infrastructure facility hit in Kyiv, mayor reports possible power and water supply disruptions - Українська правда",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ScU9FTGlNd3R0ZTZUaFVUUzdhM3N3ekphZUthN29DYjVDOXdpdldtLVF3UldsazV2UVNETFFlRjdnUW1qMVhDVjBzeUlvMnI1ZXVQZVlheGlzTVZhcl9maWhaeFPSAXBBVV95cUxPY2VHcTY1aVdCakg5bDlJYmh4Nk9Ec2V4b0M4djJRalo1SkJJVmIxelN1QXd3VU80WU9IellzNzlXUHFZZkZPWF9JNlJ1aF9waVhDSWs0SnNFYUwzWGZUV3VBdVNCY3JEWVlMdkY3d3RI?oc=5",
-      "source": "Українська правда",
-      "sourceHome": "https://www.pravda.com.ua",
-      "published": "2026-11-28T12:06:00+00:00",
-      "query": "Ukraine infrastructure disruption",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "www.pravda.com.ua",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.429134976851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
     {
       "id": "5eefddde0fee8a82d5ac24b1",
       "title": "Zelensky limits reporting on Russian strike damage to critical infrastructure - France 24",
@@ -71,12 +35,83 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.020801643518517,
+        "timeliness": 13.020207106481482,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "a5a62061541f420c87dacb3f",
+      "title": "Russia attacks Ukraine energy infrastructure in six regions as winter pressure mounts - Open Magazine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEtoT2JraG5BTHZVRG9DUVo1dHBLTGRycXh2dG03RXRJdmZhYk00YVY5N21uZF9FT0JmZzBydlRLSFZuT1NOTkdJWXJjVnFIUUQ5V3ladWd3WFhfczg5MnBwRnZVZFktcmdoTVJWX1lBMXBtMnZNRmdYMFk0bDFxOUJ2Ry00cldNcGx3NUd2OUUwS3VQSEdvR3BUYUxlN2FFNDFfTnFtdVFRN0pZSG55U2tZMnk2REt5Rjhv?oc=5",
+      "source": "Open Magazine",
+      "sourceHome": "https://openthemagazine.com",
+      "published": "2026-11-30T12:57:12+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEtoT2JraG5BTHZVRG9DUVo1dHBLTGRycXh2dG03RXRJdmZhYk00YVY5N21uZF9FT0JmZzBydlRLSFZuT1NOTkdJWXJjVnFIUUQ5V3ladWd3WFhfczg5MnBwRnZVZFktcmdoTVJWX1lBMXBtMnZNRmdYMFk0bDFxOUJ2Ry00cldNcGx3NUd2OUUwS3VQSEdvR3BUYUxlN2FFNDFfTnFtdVFRN0pZSG55U2tZMnk2REt5Rjhv?oc=5"
+      },
+      "aliasIds": [],
+      "score": 42,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "openthemagazine.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.499651550925925,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "439f2e6e60d5a8c63b8a0f37",
+        "21d28ae8dbb31fadee22a9dc",
+        "0eccfa1f424984daacdcf3ac",
+        "ad0fbe331ee6bb31657c1ec1",
+        "ab95b4364cb543700cb8d898",
+        "9de3dfd9601abbfb4d0974a8",
+        "52eebb84e7cef9a29e7046e0",
+        "829e77c6d499d1a53f0df4d8",
+        "2a06a34569cc0fa73756c487",
+        "a2649f1046a1dba02e5a967d",
+        "e45090f9264fe86cbf83415c",
+        "cbb21e4e2c69af520ad0c49b",
+        "2adfca9cd8ec9ce599f32505",
+        "4430de606617ea87e00bb9b2",
+        "9504afebe626e7122ab2cccb",
+        "e57e38c8916c07928255c1da",
+        "457281bfeed85655eb777af9",
+        "8d5d18337e846c02aebeb277",
+        "f888a2307f4583ef74f84131",
+        "dc5ac47ca5f460a204887616",
+        "5ffb9b9cfd9133e7cbf8e070",
+        "35815b061267cf91df09f82a",
+        "8df9dbf840c12044e9afe1bb",
+        "957d5f52f65b4e8c1ee0b638",
+        "195152f6d951ef973b212cc4",
+        "a20235dd03fafe02ca01f6e0",
+        "003daa1e60879f1a481601f3"
       ]
     },
     {
@@ -112,7 +147,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.486125717592593,
+        "timeliness": 17.485531180555554,
         "focus": 0,
         "sourceReliability": null
       },
@@ -159,7 +194,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.486079421296296,
+        "timeliness": 17.485484884259257,
         "focus": 0,
         "sourceReliability": null
       },
@@ -200,7 +235,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.475709050925925,
+        "timeliness": 17.47511451388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -241,7 +276,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.447190532407408,
+        "timeliness": 17.44659599537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -289,7 +324,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.412699791666668,
+        "timeliness": 17.41210525462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -330,7 +365,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.37913497685185,
+        "timeliness": 17.378540439814813,
         "focus": 0,
         "sourceReliability": null
       },
@@ -371,7 +406,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.373347939814813,
+        "timeliness": 17.37275340277778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -412,7 +447,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.352051643518518,
+        "timeliness": 17.351457106481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -453,7 +488,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.334088680555556,
+        "timeliness": 17.333494143518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -496,7 +531,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.328000717592595,
+        "timeliness": 17.327406180555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -540,7 +575,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.24890349537037,
+        "timeliness": 17.248308958333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -581,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.107630347222223,
+        "timeliness": 17.107035810185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -622,7 +657,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.097190532407406,
+        "timeliness": 17.09659599537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -692,7 +727,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.096959050925925,
+        "timeliness": 17.09636451388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -733,7 +768,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.058718310185185,
+        "timeliness": 17.058123773148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -774,7 +809,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.01288497685185,
+        "timeliness": 17.012290439814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -815,7 +850,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.003857199074073,
+        "timeliness": 17.003262662037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -851,7 +886,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.978509976851853,
+        "timeliness": 16.977915439814815,
         "focus": 0,
         "sourceReliability": null
       },
