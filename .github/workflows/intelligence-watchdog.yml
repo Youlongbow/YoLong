@@ -22,7 +22,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Test operational scoring and watchdog
-        run: PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_operations_score.py'
+        run: |
+          PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_operations_score.py'
+          PYTHONPATH=intelligence-ops python3 -m unittest discover -s intelligence-ops -p 'test_watchdog.py'
       - name: Inspect scheduled execution
         run: |
           gh api "repos/$GITHUB_REPOSITORY/actions/workflows/intelligence-shadow.yml/runs?per_page=30" > /tmp/runs.json
@@ -46,14 +48,25 @@ jobs:
           open('watchdog-status.json','w').write(json.dumps(report))
           PY
           fi
-          : <<'PY'
-          PY
       - name: Dispatch bounded operational recovery
-        if: github.event_name == 'schedule'
         run: |
-          if python3 -c 'import json,sys; sys.exit(not json.load(open("watchdog-status.json"))["recovery_needed"])'; then
-            gh workflow run intelligence-shadow.yml --ref main
-          fi
+          python3 - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          p=Path('watchdog-status.json')
+          report=json.loads(p.read_text())
+          recovery={"status":"not_needed","dispatch_accepted":False,"completion_verified":False}
+          if report["recovery_needed"]:
+              if os.environ["GITHUB_EVENT_NAME"]!="schedule":
+                  recovery["status"]="diagnostic_only"
+              else:
+                  result=subprocess.run(["gh","workflow","run","intelligence-shadow.yml","--ref","main"],capture_output=True,text=True,timeout=60)
+                  recovery["dispatch_accepted"]=result.returncode==0
+                  recovery["status"]="submitted" if result.returncode==0 else "dispatch_failed"
+          report["recovery"]=recovery
+          p.write_text(json.dumps(report))
+          if recovery["status"]=="dispatch_failed": raise SystemExit(1)
+          PY
       - name: Persist watchdog observation
         if: always()
         run: |
