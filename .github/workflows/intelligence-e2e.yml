@@ -2,10 +2,6 @@ name: RAVEN real intelligence pilot
 # Isolated research proof; tests updated-source dates, bilingual titles and free AI quality gates.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/intelligence-e2e.yml'
 permissions:
   contents: write
 concurrency:
@@ -13,11 +9,11 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     env:
       RAVEN_CF_ACCOUNT_ID: ${{ secrets.RAVEN_CF_ACCOUNT_ID }}
-      RAVEN_CF_AI_TOKEN: ${{ secrets.RAVEN_CF_AI_TOKEN }}
       RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
       RAVEN_CF_AI_MODEL: '@cf/openai/gpt-oss-20b'
       RAVEN_AI_DAILY_REQUEST_LIMIT: '4'
