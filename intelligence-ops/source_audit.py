@@ -19,14 +19,21 @@ def main():
             if groups[host] and len(urls)<100:
                 urls.append(groups[host].pop(0))
     feed_dates={u:{'url':u,'published':d,'feed_url':f} for u,d,f in db.execute('SELECT url,published,feed_url FROM publisher_feed_dates')}
+    db.execute("CREATE TABLE IF NOT EXISTS source_evidence(id TEXT PRIMARY KEY, payload TEXT NOT NULL)")
+    ids=dict(db.execute("SELECT url,id FROM candidates"))
     def probe(url):
         try:
             record=source_fetch.fetch(url,approved,feed_dates.get(url))
-            return {"url":url,"ok":True,"reported_date":record["reported_date"],"date_source":record.get("reported_date_source")}
+            return {"url":url,"ok":True,"reported_date":record["reported_date"],"date_source":record.get("reported_date_source"),"_record":record}
         except Exception as exc:
             return {"url":url,"ok":False,"error":str(exc)[:2000]}
     with ThreadPoolExecutor(max_workers=4) as pool:
         results=list(pool.map(probe,urls))
+    with db:
+        for result in results:
+            record=result.pop("_record",None)
+            if record:
+                db.execute("INSERT OR REPLACE INTO source_evidence VALUES(?,?)",(ids[result["url"]],json.dumps(record,ensure_ascii=False)))
     passed=sum(r["ok"] for r in results)
     by_host={}
     for result in results:
