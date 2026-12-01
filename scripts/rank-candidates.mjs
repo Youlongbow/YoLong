@@ -27,3 +27,8 @@ const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
 const result={generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>x.score>=60).length,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
+
+const pageSize=20;
+const pages=Math.ceil(queue.length/pageSize);
+for(let i=0;i<pages;i++)writeFileSync(root+'editor-page-'+String(i+1).padStart(4,'0')+'.json',JSON.stringify({generated:result.generated,page:i+1,pages,queue:queue.slice(i*pageSize,(i+1)*pageSize)},null,2)+'\n');
+writeFileSync(root+'editor-manifest.json',JSON.stringify({...result,queue:undefined,pageSize,pages},null,2)+'\n');
