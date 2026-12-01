@@ -92,7 +92,12 @@ jobs:
                   current=inspect_publisher(json.loads(fresh.stdout)["workflow_runs"],datetime.now(timezone.utc))
                   if not current["recovery_needed"] or current["latest_run_id"]!=target["failed_run_id"]:
                       target["status"]="state_changed"; continue
-              result=subprocess.run(["gh","workflow","run",workflow,"--ref","main"],capture_output=True,text=True,timeout=60)
+              command=["gh","workflow","run",workflow,"--ref","main"]
+              if target is publisher:
+                  target["recovery_id"]="watchdog-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ.get("GITHUB_RUN_ATTEMPT","1")
+                  target["requested_at"]=datetime.now(timezone.utc).isoformat()
+                  command+=["-f","recovery_id="+target["recovery_id"],"-f","failed_run_id="+str(target["failed_run_id"])]
+              result=subprocess.run(command,capture_output=True,text=True,timeout=60)
               target["dispatch_accepted"]=result.returncode==0
               target["status"]="submitted" if result.returncode==0 else "dispatch_failed"
           if report.get("timeout_detected") and recovery["status"]=="not_needed":
