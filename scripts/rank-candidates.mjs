@@ -20,6 +20,7 @@ const {readdirSync}=await import('node:fs');
 for(const name of readdirSync('content/inbox').filter(n=>n.endsWith('.json'))){
  try{for(const id of JSON.parse(readFileSync('content/inbox/'+name,'utf8')).candidateIds||[])inboxIds.add(id)}catch{}
 }
+const normalizeTitle=t=>String(t||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const hits=rules.filter(([, ,re])=>re.test(x.title||''));
  const age=Math.max(0,(now-Date.parse(x.published))/3600000);
@@ -31,12 +32,30 @@ const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const focus=has('priority-project')?15:has('chinese-interest')?10:0;
  // Source reliability remains unscored until a reviewed source registry exists.
  const score=Math.min(100,Math.max(0,Math.round(severity+impact+timeliness+focus-(has('jobs')?30:0)-(has('commentary')?10:0))));
- const priorityOverride=has('priority-project')||(has('chinese-interest')&&has('personnel-security'));
+ const operational=severity>0||impact>10;
+ const relevance=has('jobs')&&!operational?'low':operational||has('priority-project')||has('industry')?'review':'unclassified';
+ const priorityOverride=(has('priority-project')&&operational)||(has('chinese-interest')&&has('personnel-security'));
  const priority=priorityOverride||score>=80?'P0':score>=60?'P1':score>=40?'P2':'P3';
  const cohort=Number.isFinite(age)?(age<=24?'recent':age<=72?'rolling':'backlog'):'unknown';
- return {...x,score,priority,priorityOverride,cohort,scoreComponents:{severity,impact,timeliness,focus,sourceReliability:null},signals};
+ return {...x,score,priority,priorityOverride,cohort,relevance,scoreComponents:{severity,impact,timeliness,focus,sourceReliability:null},signals};
 }).sort((a,b)=>a.priority.localeCompare(b.priority)||b.score-a.score||String(b.published).localeCompare(String(a.published))||a.id.localeCompare(b.id));
-const result={...provenance,generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:2,queue};
+// Exact normalized headline matches within 48 hours are review hints, not automatic event merges.
+const groups=new Map();
+for(const item of queue){
+ const key=normalizeTitle(item.title);
+ if(key.length<35||!Number.isFinite(Date.parse(item.published)))continue;
+ const group=groups.get(key)||[];
+ group.push(item);groups.set(key,group);
+}
+let duplicateHints=0;
+for(const group of groups.values()){
+ if(group.length<2)continue;
+ for(const item of group){
+  const peers=group.filter(p=>p.id!==item.id&&Math.abs(Date.parse(p.published)-Date.parse(item.published))<=172800000);
+  if(peers.length){item.possibleDuplicateIds=peers.map(p=>p.id);duplicateHints++;}
+ }
+}
+const result={...provenance,duplicateHints,relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:2,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
