@@ -21,10 +21,9 @@ jobs:
     timeout-minutes: 65
     env:
       RAVEN_CF_ACCOUNT_ID: ${{ secrets.RAVEN_CF_ACCOUNT_ID }}
-      RAVEN_CF_AI_TOKEN: ${{ secrets.RAVEN_CF_AI_TOKEN }}
       RAVEN_CF_FREE_PLAN_CONFIRMED: ${{ vars.RAVEN_CF_FREE_PLAN_CONFIRMED }}
       RAVEN_CF_AI_MODEL: '@cf/openai/gpt-oss-20b'
-      RAVEN_AI_DAILY_REQUEST_LIMIT: '4'
+      RAVEN_AI_DAILY_REQUEST_LIMIT: '0'
     steps:
       - uses: actions/checkout@v4
       - name: Regression tests
@@ -85,14 +84,14 @@ jobs:
       - name: Audit original source retrieval without AI
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/source_audit.py
-      - name: Process eligible original sources
-        if: always() && steps.collect.outcome != 'skipped'
+      - name: Process eligible original sources (retired external AI)
+        if: ${{ false }}
         run: python3 intelligence-ops/pipeline.py
-      - name: Recover reviewed outbox from ledger
-        if: always() && steps.collect.outcome != 'skipped'
+      - name: Recover reviewed outbox from ledger (retired external AI)
+        if: ${{ false }}
         run: python3 intelligence-ops/recover_outbox.py
-      - name: Exercise reviewed batch publication in isolation
-        if: always() && steps.collect.outcome != 'skipped'
+      - name: Exercise reviewed batch publication in isolation (retired external AI)
+        if: ${{ false }}
         run: python3 intelligence-ops/batch_handoff.py
       - name: Audit rolling 72-hour backlog
         if: always() && steps.collect.outcome != 'skipped'
