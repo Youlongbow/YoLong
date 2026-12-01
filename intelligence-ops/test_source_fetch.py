@@ -31,6 +31,13 @@ class SourceTest(unittest.TestCase):
         self.assertEqual(row["reported_date"],"2026-11-30")
         self.assertEqual(row["updated_date"],"2026-11-29")
         self.assertIn("Verified report paragraph",row["excerpt"])
+    def test_jsonld_article_date(self):
+        p=Article()
+        p.feed('<script type="application/ld+json">{"@graph":[{"@type":"WebSite","datePublished":"2020-01-01"},{"@type":"NewsArticle","datePublished":"2026-12-01T10:00:00Z","headline":"Report"}]}</script>')
+        self.assertEqual(source_fetch.article_metadata(p.ld_documents)["datePublished"],"2026-12-01T10:00:00Z")
+        self.assertEqual(p.parts,[])
+    def test_ambiguous_jsonld(self):
+        self.assertEqual(source_fetch.article_metadata([{"@type":"NewsArticle"},{"@type":"NewsArticle"}]),{})
     def test_unapproved(self):
         with self.assertRaises(ValueError): fetch("https://example.org/a",{"other.example"})
     def test_insecure(self):
