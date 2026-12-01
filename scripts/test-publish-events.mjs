@@ -23,6 +23,12 @@ assert.equal(run.status,0,run.stderr);
 for(const l of ['zh','en'])assert.deepEqual(get('content/security-'+l+'.json').events.map(x=>x.slug),['fixture-one']);
 assert.deepEqual(get('content/collector/processed.json'),[id]);
 assert.equal(existsSync(join(dir,'content/inbox/a.json')),false);
-for(const n of ['b','c'])assert.equal(existsSync(join(dir,'content/inbox/'+n+'.json')),true);
+for(const n of ['b','c'])assert.equal(existsSync(join(dir,'content/inbox/'+n+'.json')),false);
+assert.equal(get('content/collector/processed.json').includes(other),false);
+assert.equal(existsSync(join(dir,'content/collector/rejected')),true);
+put('content/inbox/retry.json',{...event,slug:'fixture-two',candidateIds:[other]});
+const retry=spawnSync(process.execPath,[script],{cwd:dir,encoding:'utf8'});
+assert.equal(retry.status,0,retry.stderr);
+assert.deepEqual(get('content/collector/processed.json'),[id,other]);
 console.log('PASS: mixed batch, bilingual atomic validation, candidate provenance and acknowledgment');
 } finally {rmSync(dir,{recursive:true,force:true});}
