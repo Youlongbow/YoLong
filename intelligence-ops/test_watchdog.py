@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime,timezone
-from watchdog import inspect
+from watchdog import inspect, inspect_publisher
 class WatchdogTests(unittest.TestCase):
     def test_missing_active_success(self):
         now=datetime(2026,12,1,13,40,tzinfo=timezone.utc)
@@ -38,3 +38,12 @@ class WatchdogTests(unittest.TestCase):
         result=inspect([row,retry],now)
         self.assertEqual(result["diagnosis"],"workflow_success")
         self.assertFalse(result["delivery_verified"])
+
+    def test_publisher_recovery_guards(self):
+        now=datetime(2026,12,1,13,40,tzinfo=timezone.utc)
+        row={"id":201,"event":"schedule","created_at":"2026-12-01T13:00:00Z","updated_at":"2026-12-01T13:10:00Z","status":"completed","conclusion":"failure"}
+        self.assertTrue(inspect_publisher([row],now)["recovery_needed"])
+        self.assertFalse(inspect_publisher([{**row,"updated_at":"2026-12-01T13:35:00Z"}],now)["recovery_needed"])
+        self.assertFalse(inspect_publisher([{**row,"event":"workflow_dispatch"}],now)["recovery_needed"])
+        self.assertFalse(inspect_publisher([row,{**row,"id":202,"status":"in_progress"}],now)["recovery_needed"])
+        self.assertFalse(inspect_publisher([{**row,"conclusion":"success"}],now)["recovery_needed"])
