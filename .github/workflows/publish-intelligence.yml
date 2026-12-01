@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths:
       - 'content/inbox/*.json'
+      - 'scripts/publish-events.mjs'
+      - '.github/workflows/publish-intelligence.yml'
+  schedule:
+    - cron: '9,39 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,6 +17,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,7 +50,7 @@ jobs:
             git commit -m "content: publish validated bilingual security update"
             for attempt in 1 2 3; do
               git push origin HEAD:main && exit 0
-              git pull --rebase origin main || exit 1
+              git pull --rebase origin main || { git rebase --abort; exit 1; }
               sleep 5
             done
             exit 1
