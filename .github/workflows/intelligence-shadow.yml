@@ -66,6 +66,9 @@ jobs:
       - name: Recover reviewed outbox from ledger
         if: always() && steps.collect.outcome != 'skipped'
         run: python3 intelligence-ops/recover_outbox.py
+      - name: Audit rolling 72-hour backlog
+        if: always() && steps.collect.outcome != 'skipped'
+        run: python3 intelligence-ops/backcheck.py
       - name: Generate measured report
         if: always()
         run: |
@@ -87,6 +90,7 @@ jobs:
             intelligence-ops/d1-capability.json
             intelligence-ops/discovery-crosscheck.json
             intelligence-ops/candidate-matches.json
+            intelligence-ops/backcheck.json
             intelligence-ops/ledger-check.json
             intelligence-ops/source-audit.json
             intelligence-ops/pipeline-status.json
