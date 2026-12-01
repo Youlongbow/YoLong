@@ -8,7 +8,7 @@ on:
     paths:
       - '.github/workflows/intelligence-watchdog.yml'
 permissions:
-  contents: read
+  contents: write
   actions: write
 concurrency:
   group: raven-operational-watchdog
@@ -37,6 +37,36 @@ jobs:
         run: |
           if python3 -c 'import json,sys; sys.exit(not json.load(open("watchdog-status.json"))["recovery_needed"])'; then
             gh workflow run intelligence-shadow.yml --ref main
+          fi
+      - name: Persist watchdog observation
+        if: always()
+        run: |
+          set -e
+          test -s watchdog-status.json
+          if git ls-remote --exit-code --heads origin intelligence-operations > /tmp/ops-branch; then
+            git fetch origin intelligence-operations
+            git worktree add --detach /tmp/raven-ops FETCH_HEAD
+          else
+            rc=$?
+            test "$rc" = 2
+            git worktree add --detach /tmp/raven-ops HEAD
+            git -C /tmp/raven-ops switch --orphan intelligence-operations
+          fi
+          mkdir -p /tmp/raven-ops/watchdog
+          python3 - <<'PY'
+          import json,os
+          from datetime import datetime,timezone
+          from pathlib import Path
+          report=json.load(open('watchdog-status.json'))
+          report.update(run_id=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_EVENT_NAME'],observed_at=datetime.now(timezone.utc).isoformat())
+          Path('/tmp/raven-ops/watchdog',os.environ['GITHUB_RUN_ID']+'.json').write_text(json.dumps(report,sort_keys=True))
+          PY
+          git -C /tmp/raven-ops config user.name raven-operations-bot
+          git -C /tmp/raven-ops config user.email raven-operations-bot@users.noreply.github.com
+          git -C /tmp/raven-ops add watchdog/
+          if ! git -C /tmp/raven-ops diff --cached --quiet; then
+            git -C /tmp/raven-ops commit -m "Record watchdog observation"
+            git -C /tmp/raven-ops push origin HEAD:refs/heads/intelligence-operations
           fi
       - uses: actions/upload-artifact@v4
         if: always()
