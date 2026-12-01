@@ -49,10 +49,11 @@ for(const filename of filenames){
   if(payload.sourceUrls!==undefined&&(!Array.isArray(payload.sourceUrls)||payload.sourceUrls.some(u=>typeof u!=='string'||!validSource(u))))bad(id+': '+lang+' invalid sourceUrls');
   const urls=[...(clean(payload.body).match(sourcePattern)||[]),...(payload.sourceUrls||[])];
   if(!urls.some(validSource))bad(id+': '+lang+' at least one HTTPS source required');
+  const articleUrls=[...new Set(urls.filter(validSource))];
   if(payload.eventDate && (!dateOK(payload.eventDate)||payload.eventDate>event.date))bad(id+': '+lang+' invalid eventDate');
   const body={slug:id,date:event.date,region:clean(payload.region),category:event.category,title:clean(payload.title),summary:clean(payload.summary),body:clean(payload.body)};
   if(payload.eventDate)body.eventDate=payload.eventDate;
-  if(payload.sourceUrls)body.sourceUrls=payload.sourceUrls.filter(x=>/^https:\/\//.test(x));
+  body.sourceUrls=articleUrls;
   if(ids.length)body.candidateIds=[...new Set([...(archives[lang].events.find(e=>e.slug===id)?.candidateIds||[]),...ids])];
   staged[lang]=body;
  }
