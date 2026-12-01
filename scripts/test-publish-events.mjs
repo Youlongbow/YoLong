@@ -30,5 +30,20 @@ put('content/inbox/retry.json',{...event,slug:'fixture-two',candidateIds:[other]
 const retry=spawnSync(process.execPath,[script],{cwd:dir,encoding:'utf8'});
 assert.equal(retry.status,0,retry.stderr);
 assert.deepEqual(get('content/collector/processed.json'),[id,other]);
+put('content/inbox/update.json',{...event,date:'2026-01-03',zh:{...payload,sourceUrls:['https://example.org/new']},en:{...payload,sourceUrls:['https://example.org/new']}});
+let update=spawnSync(process.execPath,[script],{cwd:dir,encoding:'utf8'});
+assert.equal(update.status,0,update.stderr);
+for(const l of ['zh','en']){
+ const record=get('content/security-'+l+'.json').events.find(x=>x.slug==='fixture-one');
+ assert.equal(record.date,'2026-01-03');assert.equal(record.eventDate,'2026-01-01');
+ assert.ok(record.sourceUrls.includes('https://example.org/new'));
+}
+put('content/inbox/invalid-date.json',{...event,date:'2026-02-30'});
+put('content/inbox/invalid-source.json',{...event,date:'2026-01-04',en:{...payload,sourceUrls:['https://example.org/']}});
+put('content/inbox/changed-event-date.json',{...event,date:'2026-01-04',zh:{...payload,eventDate:'2026-01-02'},en:{...payload,eventDate:'2026-01-02'}});
+const invalid=spawnSync(process.execPath,[script],{cwd:dir,encoding:'utf8'});
+assert.equal(invalid.status,0,invalid.stderr);
+assert.equal(JSON.parse(invalid.stdout.trim().split('\n').at(-1)).rejected.length,3);
+for(const l of ['zh','en'])assert.equal(get('content/security-'+l+'.json').events.find(x=>x.slug==='fixture-one').date,'2026-01-03');
 console.log('PASS: mixed batch, bilingual atomic validation, candidate provenance and acknowledgment');
 } finally {rmSync(dir,{recursive:true,force:true});}
