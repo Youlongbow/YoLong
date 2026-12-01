@@ -1,7 +1,7 @@
 {
-  "collectionRunId": "46683931792",
+  "collectionRunId": "46686782116",
   "trialId": null,
-  "collectionObservedAt": "2026-12-01T15:51:05.206173+00:00",
+  "collectionObservedAt": "2026-12-01T16:05:13.231674+00:00",
   "collectionComplete": true,
   "archiveTrace": {
     "processedIds": 0,
@@ -11,7 +11,7 @@
     "livePublicationVerified": null
   },
   "reviewBatchFile": "editor-batch.json",
-  "reviewBatchGenerated": "2026-12-01T15:53:37.003Z",
+  "reviewBatchGenerated": "2026-12-01T16:05:34.834Z",
   "reviewBatch": [
     "0850c0bcbd45fe2b067b7559",
     "8effb0ca463bb130df684e93",
@@ -23,6 +23,7 @@
     "b1bb791d72949b8bc4c70b4d",
     "0ca46b7ae89f4c7b02dc1055",
     "81a377e44d6b923ce994ee1b",
+    "2586797e01cd560666cb7182",
     "01579d1a8f79db5a7d38e6e5",
     "da015b1416012cf6c04324df",
     "824c520e38c5c5b745d3e511",
@@ -34,8 +35,6 @@
     "7b7432b36a36961ece216376",
     "6074e6fcf347f3c6436c404b",
     "009fe159a1c16f20a8273801",
-    "b29f05ebb477a5de286462a0",
-    "95ca1f7eff2bedc0cced574c",
     "6261f3a491f9386f89e90560",
     "a2a1d5e715222da116e7a7c7",
     "f04a38d7926bb4aa67685fe6",
@@ -45,6 +44,7 @@
     "6267a3332bc22ba0055cfa75",
     "e829cddf21c94a2e87aa8a22",
     "2147980c56255138c9d33a64",
+    "d0bdaf7a025ccdc5b9845dc9",
     "3b6f71e010fe93aed882730b",
     "48b217c91e8f970c1fd583fb",
     "3bd0b4d3d07919f2c8769b01",
@@ -76,50 +76,52 @@
   ],
   "reviewBatchPolicy": {
     "limit": 60,
-    "urgent": 20,
+    "urgent": 60,
     "recent": 30,
     "rolling": 8,
     "backlog": 2,
     "advisory": true
   },
-  "duplicateHints": 366,
-  "similarPairs": 449,
-  "declaredPublisherCoverage": 531,
-  "declaredPublisherRated": 38,
+  "duplicateHints": 358,
+  "similarPairs": 461,
+  "crossLanguagePairs": 1144,
+  "canonicalDuplicates": 26,
+  "declaredPublisherCoverage": 534,
+  "declaredPublisherRated": 39,
   "sourceCounts": {
-    "aggregator": 4077,
+    "aggregator": 4138,
     "local-media": 95,
-    "unrated": 126
+    "unrated": 239
   },
   "lifecycleCounts": {
-    "pending_review": 4298,
+    "pending_review": 4472,
     "submitted": 0,
     "archived": 0
   },
   "relevanceCounts": {
     "low": 3,
-    "review": 1544,
-    "unclassified": 2751
+    "review": 1577,
+    "unclassified": 2892
   },
-  "generated": "2026-12-01T15:53:37.003Z",
-  "total": 4298,
+  "generated": "2026-12-01T16:05:34.834Z",
+  "total": 4498,
   "confirmed": 0,
   "submitted": 0,
-  "remaining": 4298,
-  "highPriority": 58,
+  "remaining": 4472,
+  "highPriority": 57,
   "cohorts": {
-    "recent": 1551,
-    "rolling": 2487,
-    "backlog": 260,
+    "recent": 1667,
+    "rolling": 2531,
+    "backlog": 274,
     "unknown": 0
   },
   "scoringVersion": 4,
   "pageSize": 20,
-  "pages": 215,
+  "pages": 224,
   "cohortPages": {
-    "recent": 78,
-    "rolling": 125,
-    "backlog": 13,
+    "recent": 84,
+    "rolling": 127,
+    "backlog": 14,
     "unknown": 0
   }
 }

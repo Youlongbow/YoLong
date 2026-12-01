@@ -1,13 +1,92 @@
 {
-  "collectionRunId": "46683931792",
+  "collectionRunId": "46686782116",
   "trialId": null,
-  "collectionObservedAt": "2026-12-01T15:51:05.206173+00:00",
+  "collectionObservedAt": "2026-12-01T16:05:13.231674+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-01T15:53:37.003Z",
+  "generated": "2026-12-01T16:05:34.834Z",
   "cohort": "recent",
   "page": 6,
-  "pages": 78,
+  "pages": 84,
   "queue": [
+    {
+      "id": "98a40e90d37f909cecdae989",
+      "title": "Live: Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Middle East Eye",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTVOenBCR1FOb2kzejFRdXNYVFFINGtfUHNKUzhpUlJ6eWFNZ1JuWWVGdXk0cWxDMVVNdV9OdjFaSXJxT0FjaXludXFWZW5nSGFWakdxZnh2bzRsMHIwc21qNDRmSU5CSW8xMWJUOGVFZUdFVVhqcUE1Y1VQeFdFaFJwT2VJbjVhMGJlNzRFNzFsd0VKQzNJNXR1V2RweUdq?oc=5",
+      "source": "Middle East Eye",
+      "published": "2026-11-30T17:45:51.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTVOenBCR1FOb2kzejFRdXNYVFFINGtfUHNKUzhpUlJ6eWFNZ1JuWWVGdXk0cWxDMVVNdV9OdjFaSXJxT0FjaXludXFWZW5nSGFWakdxZnh2bzRsMHIwc21qNDRmSU5CSW8xMWJUOGVFZUdFVVhqcUE1Y1VQeFdFaFJwT2VJbjVhMGJlNzRFNzFsd0VKQzNJNXR1V2RweUdq?oc=5"
+      },
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 18.13929976851852,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "d00ea74dafe501c6e00eac00",
+      "title": "Suspected Iranian cyberattacks expose vulnerabilities in global energy shipping - National Security News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcW8yNG9aem91Tlk5bFJoTGthU3VaT1BoSHkxeHFzYnZOV3d4TzBsdHcxeDJBeDdZTjJQdEJBQURFT0Z2Yk01STJjTXI1bHM4M3dfRmZnMEZNVDJBeFVDNjNCcWxUTmRkZWhwczZ0Vmgtbk9sUzRVaW9zZjAyd09US3Z5TlhPTUlocVlMTnk3NHZaNXNtWi1rYmlQUG9FZDdRbTlFVFBMUy1fUy1HOGJVNFBTb0FXRGtoOUtBVUZR?oc=5",
+      "source": "National Security News",
+      "sourceHome": "https://nationalsecuritynews.com",
+      "published": "2026-11-30T17:25:13+00:00",
+      "query": "Middle East shipping security",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "nationalsecuritynews.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 18.11064236111111,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "150022a7141ed895152453fa",
       "title": "Pakistan sees 12pc decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
@@ -15,6 +94,12 @@
       "source": "DAWN",
       "published": "2026-12-01T12:50:48.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
       "score": 51,
       "priority": "P2",
       "priorityOverride": false,
@@ -34,22 +119,44 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.74610185185185,
+        "timeliness": 19.729508101851852,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "3ae60a5be4f70ca46d6cfbef",
+        "4b33adb4e10c0ef8dde4ac47",
+        "cb8933291fda0450ef29ec9c",
+        "40bb7e4e0acc8a4b8453cabb",
+        "b08271ed3d71d0a4280f74e1",
+        "0a29eff3cf836cb4d63da4ed",
+        "75fe774f8457b66d72af2129",
+        "5236f3f04b6ab71d09e2327f",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "eac76b505887b742c479520c",
+        "8f0c5de4fd2a7125c3b17c6c",
+        "ec506f90f26e1d8feb951f33"
       ]
     },
     {
-      "id": "7aa9b5dd15129862528f9957",
-      "title": "Netanyahu readied IDF and Mossad for Iran strike as Eisenkot fears bid to block new government, NYT reports - Ynetnews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V2tRc3NkTkpQYm0yTnNqM2Y4eFU3YTIzdWUwN2M4UGJHVUxTdDFJdmdXYXpjNlRabEdoTlAyai1YNkZVeGVDWjBiTGM5SUxmZmJObTY5cw?oc=5",
-      "source": "Ynetnews",
-      "sourceHome": null,
-      "published": "2026-12-01T15:06:26.000Z",
+      "id": "4fbafd642db2dffcbeb922a8",
+      "title": "ASUU Benin Zone Threatens Strike Over Unpaid Salaries, Unimplemented 2025 Agreement - The Trumpet Newspaper",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUjJOcHRXSEJrMHlXVlZjUlJXQXRSX0R1akEzT2ZOYS1xckxWaFE2WXFhQmVtSVpaYUp3Z2pnY1BnNHIwTTFOVzhlQXlOWk12YUFRMVowWnlhNkFhblJaQlhlaUkyd2pRdFFfeHJCR19Rd3c3SXlYNXBzQTNOQVd0cmJLWTBPRmFPU0FVVlZGWmJ2TTlKSURBeThMOG83TXAweEJuUEhlNzA?oc=5",
+      "source": "The Trumpet Newspaper",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUjJOcHRXSEJrMHlXVlZjUlJXQXRSX0R1akEzT2ZOYS1xckxWaFE2WXFhQmVtSVpaYUp3Z2pnY1BnNHIwTTFOVzhlQXlOWk12YUFRMVowWnlhNkFhblJaQlhlaUkyd2pRdFFfeHJCR19Rd3c3SXlYNXBzQTNOQVd0cmJLWTBPRmFPU0FVVlZGWmJ2TTlKSURBeThMOG83TXAweEJuUEhlNzA?oc=5"
+      },
+      "published": "2026-12-01T15:58:49.000Z",
       "query": "global-127",
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -69,7 +176,48 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.93448148148148,
+        "timeliness": 19.99064236111111,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "7aa9b5dd15129862528f9957",
+      "title": "Netanyahu readied IDF and Mossad for Iran strike as Eisenkot fears bid to block new government, NYT reports - Ynetnews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V2tRc3NkTkpQYm0yTnNqM2Y4eFU3YTIzdWUwN2M4UGJHVUxTdDFJdmdXYXpjNlRabEdoTlAyai1YNkZVeGVDWjBiTGM5SUxmZmJObTY5cw?oc=5",
+      "source": "Ynetnews",
+      "published": "2026-12-01T15:06:26.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V2tRc3NkTkpQYm0yTnNqM2Y4eFU3YTIzdWUwN2M4UGJHVUxTdDFJdmdXYXpjNlRabEdoTlAyai1YNkZVeGVDWjBiTGM5SUxmZmJObTY5cw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.917887731481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,9 +230,15 @@
       "title": "Oman economy to grow 3.3% amid Gulf disruption - Oman Observer",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0VwUS1yb3JmNW9FQ2gxSk5lZHJnaWtVc1N0b2laZ1lad2lSQzY0dUxiTFBkUFF3VVUxbzBWM3h0Nm5SNmFCV2l6NnpOTGpfZUdFaWlid3p1RTd5VWo3MnhIZ0F6cXZ6NURLVWhoUWpMalBWbGtqaEp4UTlaRUJzdDhqM2V5UVdrZnJMYXRRSlhKX3N6S3oxZ0N5UmlReU5yWDNGR1ZfOVrSAVpBVV95cUxQM2NvaGxWTTN0MV9lNEhfTzJaLWRFU0NnRF93Smd3ZzE1ZWdZSW9RcUNxemZvTDY4Q2s5U2hWekZXTEphYlV5RUdBeWx4LVNMU1JocHVNUUpIV3c?oc=5",
       "source": "Oman Observer",
-      "sourceHome": null,
       "published": "2026-12-01T15:00:00.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0VwUS1yb3JmNW9FQ2gxSk5lZHJnaWtVc1N0b2laZ1lad2lSQzY0dUxiTFBkUFF3VVUxbzBWM3h0Nm5SNmFCV2l6NnpOTGpfZUdFaWlid3p1RTd5VWo3MnhIZ0F6cXZ6NURLVWhoUWpMalBWbGtqaEp4UTlaRUJzdDhqM2V5UVdrZnJMYXRRSlhKX3N6S3oxZ0N5UmlReU5yWDNGR1ZfOVrSAVpBVV95cUxQM2NvaGxWTTN0MV9lNEhfTzJaLWRFU0NnRF93Smd3ZzE1ZWdZSW9RcUNxemZvTDY4Q2s5U2hWekZXTEphYlV5RUdBeWx4LVNMU1JocHVNUUpIV3c?oc=5"
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -104,7 +258,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.925546296296297,
+        "timeliness": 19.908952546296295,
         "focus": 0,
         "sourceReliability": null
       },
@@ -113,13 +267,19 @@
       ]
     },
     {
-      "id": "cc132c624c5c6e766410a243",
-      "title": "Papua New Guinea PM links Taiwan office closure to Bougainville vote - Antigua News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaVBZUzBxbUItNlg1VXVNSWIyVFQxSGJoYS1CRUcyOUsxMzJxLUVON0xDM19RMU00dVpBcFB2SmpHTjl5TWlxZzc2Y01LWndpdlljSVR3UDd1WVRxd3NKdFdSa1VjOVVTTUpTdFNVLXl1UEgzOWRZcUF4enpJZzh5R25PX1I3SE5IQVd0Y0xHRVh5cHo2dWI0?oc=5",
-      "source": "Antigua News",
-      "sourceHome": null,
-      "published": "2026-12-01T14:00:00.000Z",
+      "id": "7c17812bcc2d61ff58edf7d7",
+      "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says - Reuters",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
+      "source": "Reuters",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5"
+      },
+      "published": "2026-12-01T14:45:01.000Z",
       "query": "global-127",
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -139,7 +299,194 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.842212962962964,
+        "timeliness": 19.88814236111111,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "7189957a2082a188096fbda3",
+      "title": "Collective resilience: Is your supply chain ready for the next systemic disruption? - Supply Chain Management Review",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNW9RQWJ5Zm9EY1pRLU5kWUFqSlItN3d5YmJSSjJtSFRpb1dEWVpfNWtfeGI5S1J6SEhXcWVZdU80NDdVcENGX2MxcGlKLVRuY0lUVTBGMHNZaXFfeWpyWnlXQ1lDMnoydm5fekdSQjRjTXlOMlN5M0loTFJZOVllTXlEdlRDeTJFMVVz?oc=5",
+      "source": "Supply Chain Management Review",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNW9RQWJ5Zm9EY1pRLU5kWUFqSlItN3d5YmJSSjJtSFRpb1dEWVpfNWtfeGI5S1J6SEhXcWVZdU80NDdVcENGX2MxcGlKLVRuY0lUVTBGMHNZaXFfeWpyWnlXQ1lDMnoydm5fekdSQjRjTXlOMlN5M0loTFJZOVllTXlEdlRDeTJFMVVz?oc=5"
+      },
+      "published": "2026-12-01T14:42:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.883952546296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "76ff2069979ba1da42e92c58",
+      "title": "NATO's Rutte tells Ukraine to consider regional security after strike on Russian ship in Libya - Reuters",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzVuRjZua0YwWENNdlZNdjNZbHZieDIzc3RvbmtPSFBFX3dRWkNFSHU1TDF2QU1sOWdOYzFFbmx5U3Bsb0dMaTVJSGNQQkZ2VmtOOTlFdjNRMzhtUjlrMW1MRUFmRmM4Z0ZwN1ZpYl9wXzRmcVk1SExtd0lsYnpEcVc0U1J1TWpuZnRwQ3Vmb0Y2dVBPaTZnSDZvV2tDUHBMQWQ3bjNUWmV5WFN3VmpUeV9uYjVRR0lrY3kyVQ?oc=5",
+      "source": "Reuters",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzVuRjZua0YwWENNdlZNdjNZbHZieDIzc3RvbmtPSFBFX3dRWkNFSHU1TDF2QU1sOWdOYzFFbmx5U3Bsb0dMaTVJSGNQQkZ2VmtOOTlFdjNRMzhtUjlrMW1MRUFmRmM4Z0ZwN1ZpYl9wXzRmcVk1SExtd0lsYnpEcVc0U1J1TWpuZnRwQ3Vmb0Y2dVBPaTZnSDZvV2tDUHBMQWQ3bjNUWmV5WFN3VmpUeV9uYjVRR0lrY3kyVQ?oc=5"
+      },
+      "published": "2026-12-01T14:10:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.84043402777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "crossLanguageReviewIds": [
+        "4a1a1a546c0c1de2f22ecfd9",
+        "4007f36266595b926e6a75f8",
+        "bc86702c40fb361473c8815e",
+        "53d8ef3304ea6c7ae55c5e60",
+        "e1aef05d975cfff77799b3fd",
+        "904c45e031ebb2526707525a",
+        "29fd1d1daed17bc83e496929",
+        "98540e5b97641ee2f2aa6eb4",
+        "07526fef1d2a96a686d10f07",
+        "5272f44a8bb2965561c266ee",
+        "9028b522a867fc15177bd14a",
+        "303c4489d9a26b785c1e60e2",
+        "3f768dcf7ab991ba96cf825c",
+        "8f0cd012a561cb6b883779f2",
+        "0659951d37f10aa984d85614",
+        "35781133f28b7cf304e80798",
+        "e77e6c9a7c56a97c3fb3ac9e",
+        "933cb7bbb31de26b1012551c"
+      ]
+    },
+    {
+      "id": "cc132c624c5c6e766410a243",
+      "title": "Papua New Guinea PM links Taiwan office closure to Bougainville vote - Antigua News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaVBZUzBxbUItNlg1VXVNSWIyVFQxSGJoYS1CRUcyOUsxMzJxLUVON0xDM19RMU00dVpBcFB2SmpHTjl5TWlxZzc2Y01LWndpdlljSVR3UDd1WVRxd3NKdFdSa1VjOVVTTUpTdFNVLXl1UEgzOWRZcUF4enpJZzh5R25PX1I3SE5IQVd0Y0xHRVh5cHo2dWI0?oc=5",
+      "source": "Antigua News",
+      "published": "2026-12-01T14:00:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaVBZUzBxbUItNlg1VXVNSWIyVFQxSGJoYS1CRUcyOUsxMzJxLUVON0xDM19RMU00dVpBcFB2SmpHTjl5TWlxZzc2Y01LWndpdlljSVR3UDd1WVRxd3NKdFdSa1VjOVVTTUpTdFNVLXl1UEgzOWRZcUF4enpJZzh5R25PX1I3SE5IQVd0Y0xHRVh5cHo2dWI0?oc=5"
+      },
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.825619212962962,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "crossLanguageReviewIds": [
+        "b1fd4f537873c37bca65716a"
+      ]
+    },
+    {
+      "id": "790930d3a82663a53c926c53",
+      "title": "Russian Strikes Kill Six Across Ukraine and Damage Key Infrastructure - SuaraGarut.ID",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UaktTaHRJNFV2Mm0yZUdYT0k3bDBSNXlHOW9USFVrQ0hzUERUSl9ra1A1ejd0b2FwSEw3N3B4RlJYcHYzSTRlTHhZN1lCWmdiWC1yYlFjTzE5WUpMUmt2WEdEM1BUN193?oc=5",
+      "source": "SuaraGarut.ID",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UaktTaHRJNFV2Mm0yZUdYT0k3bDBSNXlHOW9USFVrQ0hzUERUSl9ra1A1ejd0b2FwSEw3N3B4RlJYcHYzSTRlTHhZN1lCWmdiWC1yYlFjTzE5WUpMUmt2WEdEM1BUN193?oc=5"
+      },
+      "published": "2026-12-01T13:26:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.779554398148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -154,6 +501,12 @@
       "source": "TBP",
       "published": "2026-12-01T13:07:15.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/six-anf-personnel-killed-in-washuk-attack/",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -173,7 +526,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.768949074074072,
+        "timeliness": 19.752355324074074,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -188,6 +541,13 @@
       "source": "Цензор.НЕТ",
       "published": "2026-12-01T12:50:00.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2lySks2dzZOS2pvWjNVX1VNTVYwcVZUb25GSXJQbFlETG5uR25MQzlFTDQwaEhiM1FtallQaHJFN3JuVENCNWVSaDJxZDBxTkRVYWZERG9wbnl0V2RNc2liYWV3TTdNcjVHa3RfRG9IdzFzVXJBaXd0N3IzSzJVR2lRUGF0YldVakpOXzJ6cndNRTMtVll6cmQ3dzU1a1lnSXl0REotRHBYQklhRzdOR3k1Qk1La2wwVXhnZzhB?oc=5"
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -207,7 +567,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.74499074074074,
+        "timeliness": 19.72839699074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -222,6 +582,13 @@
       "source": "Wisevoter",
       "published": "2026-12-01T12:44:27.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2NucTZqOVliZkNXd0lsTm43MnJEdDAwQTVuWDJUWTZsb2ZwRlBqekx1LWNFN0kwc3RPa0JtUDVOZGM1WnVkaHNWdG8xdS1uZ0xucHlheS1ZbXpCdnJNWW41bndwaXoxWEphcmE3TlFDVEtOSTRWcFFvRzRuSkVXa0lwRjZWaF9o?oc=5"
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -241,7 +608,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.737282407407406,
+        "timeliness": 19.720688657407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -257,6 +624,7 @@
       "sourceHome": "https://energynow.ca",
       "published": "2026-12-01T12:33:11+00:00",
       "query": "global port strike disruption",
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -276,7 +644,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.721634259259258,
+        "timeliness": 19.70504050925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -291,6 +659,12 @@
       "source": "TBP",
       "published": "2026-12-01T12:32:39.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/bla-claims-over-22-pakistani-troops-killed-in-20-attacks/",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -310,12 +684,28 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.72089351851852,
+        "timeliness": 19.704299768518517,
         "focus": 0,
         "sourceReliability": 5
       },
       "signals": [
         "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "3ae60a5be4f70ca46d6cfbef",
+        "150022a7141ed895152453fa",
+        "cb8933291fda0450ef29ec9c",
+        "40bb7e4e0acc8a4b8453cabb",
+        "b08271ed3d71d0a4280f74e1",
+        "0a29eff3cf836cb4d63da4ed",
+        "75fe774f8457b66d72af2129",
+        "5236f3f04b6ab71d09e2327f",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "eac76b505887b742c479520c",
+        "8f0c5de4fd2a7125c3b17c6c",
+        "ec506f90f26e1d8feb951f33"
       ]
     },
     {
@@ -323,9 +713,15 @@
       "title": "Deadly Russian Missile and Drone Strikes Hit Kyiv and Cherkasy, Causing Infrastructure Damage - Inkorr",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0VlSy1HbUNja3hQSnRlNUJIV2tadFVjOTcwSXM4U1Ywc3QyNlhfRVNxZjV1eWs1eUNfdkZLVmdJNkJ5Qjc1ODhaZ09YN1ZnU0MyR3VmcFY1SjFiUnNvZlhyVXlLYl9JTXBMQnA4d2p4MG5nUTlEZUxtNGNlbzJTMlVLZjJ5WU1fRkdjUzljTkhWMnpubEc1ejMyUFJGT2xyOFl2RmRuQkdNLXE1WmVaUkJ0WGRhZ09vQVQ0MGpvX1BXNXUyZjlwMFJtSmU0QdIB0wFBVV95cUxQd3A1dkNyWmtvMmZyUnh1X3F2NUJXdlE3RkptenBJLUVSUF8xejRnQkU0bE51WmZMU3l6R1BBS1FOT01LZWJlZ0lxdDUtVFlrYUt5ZEllUV9iRkFKbjRXSjdwUG9Pa3JvQ2MzSWhBTG1ZeVU1SEdkVDFfV3FnVEMySzAtS0ItQy1KVXgtWTdUWGFScjYybFhMdDBaQlI5a3pBNW5Wek9fRjVVZkd1WkZmaWFtenpLdHB6S1VSd0o3VUpBVm9Ob3RvWll1T2RnMnFXOUtV?oc=5",
       "source": "Inkorr",
-      "sourceHome": null,
       "published": "2026-12-01T12:24:52.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0VlSy1HbUNja3hQSnRlNUJIV2tadFVjOTcwSXM4U1Ywc3QyNlhfRVNxZjV1eWs1eUNfdkZLVmdJNkJ5Qjc1ODhaZ09YN1ZnU0MyR3VmcFY1SjFiUnNvZlhyVXlLYl9JTXBMQnA4d2p4MG5nUTlEZUxtNGNlbzJTMlVLZjJ5WU1fRkdjUzljTkhWMnpubEc1ejMyUFJGT2xyOFl2RmRuQkdNLXE1WmVaUkJ0WGRhZ09vQVQ0MGpvX1BXNXUyZjlwMFJtSmU0QdIB0wFBVV95cUxQd3A1dkNyWmtvMmZyUnh1X3F2NUJXdlE3RkptenBJLUVSUF8xejRnQkU0bE51WmZMU3l6R1BBS1FOT01LZWJlZ0lxdDUtVFlrYUt5ZEllUV9iRkFKbjRXSjdwUG9Pa3JvQ2MzSWhBTG1ZeVU1SEdkVDFfV3FnVEMySzAtS0ItQy1KVXgtWTdUWGFScjYybFhMdDBaQlI5a3pBNW5Wek9fRjVVZkd1WkZmaWFtenpLdHB6S1VSd0o3VUpBVm9Ob3RvWll1T2RnMnFXOUtV?oc=5"
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -345,7 +741,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.710083333333333,
+        "timeliness": 19.693489583333335,
         "focus": 0,
         "sourceReliability": null
       },
@@ -361,6 +757,7 @@
       "sourceHome": "https://suaragarut.id",
       "published": "2026-12-01T11:55:47+00:00",
       "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -380,7 +777,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.669689814814816,
+        "timeliness": 19.653096064814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -395,6 +792,13 @@
       "source": "Курс України",
       "published": "2026-12-01T11:06:00.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmo2RkpGYUZVQWFHY3pIc2ZyLWFSX1pvcFJJV1FmMFo0QTFLNVhUeWRWZ0VIUlAtOHBXejRiMlhxWm9aT3BOMkwtcko5S0RqdndWNVppLU95OTk4VEZoQW1HUENMU19GMkVrcXBIekRHUlBTZVl1X1FHWmdtMkpwRmZJaU5FOHI1eHpEUjVjUkFXcXJ5Uzc3RVBvYjk2MmswRWRTRFF2UmdWVkF4cW1TbnhRczhseDFZ?oc=5"
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -414,7 +818,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.600546296296297,
+        "timeliness": 19.583952546296295,
         "focus": 0,
         "sourceReliability": null
       },
@@ -429,6 +833,13 @@
       "source": "AIT LIVE",
       "published": "2026-12-01T10:34:23.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGRnk0c2dqTEdTSHVqTDNjdEc3cDJuN2FXTU1kMzN3ZFFWbnRSUFZkMXJmM1ZnUmFmdVd4Y1ZXMWpGOUZsaVk5YTZ6bjZNRGxJallVOVJvcllIbkZ5WFVlTEdJbjlhVkpmOVJN?oc=5"
+      },
+      "aliasIds": [],
       "score": 50,
       "priority": "P2",
       "priorityOverride": false,
@@ -448,245 +859,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.55663425925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "49b0a41e18917b2b15b0c004",
-      "title": "Putin's Baltic Fleet Under Threat: Svitan Reports Hundreds of Drones and New Strikes - 24 Канал",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEpiWXpXNFpfd3JKYVo2dnd1Vm83Qk81UjVRUXpmNlNQcXlFU2ltaUxreS1Ed29VS2xQR1NGQnc1ZWprWGpmakhwbEhNMnJ0cUJjVGRERko3RWZtYjJiYVZ2LVpJcnJ5akgwRXV4T0ozbE4xTUtCbE1qS0dmOHZtaHpzbjVHSUlROWl0ZkF1aC1sUXU0bEE?oc=5",
-      "source": "24 Канал",
-      "published": "2026-12-01T10:01:00.000Z",
-      "query": "global-127",
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.51026851851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "67a72ccce3c6caf7f9f4c2a6",
-      "title": "Russia Strikes Kyiv With Missiles and Drones as Bridges Close - cwibc.co.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFU3JNb2QzU3psbjVXbnE2YjBJQ3BNcmVZenU0cEpIbnBpbG1DeDAzX0VyeFdnY0VPU2w4dFNRaG5MNnJwRXV1Uk1kZVkyMFRtMlgtSkZyMmtXNVJZVjNLRnJHbm5Ra2U1eXc?oc=5",
-      "source": "cwibc.co.id",
-      "published": "2026-12-01T09:52:12.000Z",
-      "query": "global-127",
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.498046296296295,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "904c45e031ebb2526707525a",
-      "title": "Ukraine rejects Iranian claim it was behind deadly Kuwait drone strike - TradingView",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2tTNVFxWnZxV0o2NEl2eXFDSHpzSkZNOXh0SDJfRGE5OXZMdXB5YU1NVGRITHdCcVlSblM4ZFZkSWJlcXlKLV80SGVSczNMRWRyNU5tQlpBWndyR2dVWXRFQkt1Q3RhZlZTZWFLNklOQXFxZ00za1RZQmEwQnF3eGRkZXpjNzByTGJnd3NzUDgxRmdVZ0lxMlFFd2s4NzNtZEFSSjNiQ3RQWVM2MmFXRlRPaE1LRnlOczcwUTh2VG1TYzlFYmc?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-01T09:29:18.000Z",
-      "query": "global-127",
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.46624074074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "d2bc5e87df48f8c0f4d0fe8b",
-      "title": "Israel committed war crimes in Lebanon, UN investigation finds; cites drone strikes on rescuers - The Times of India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObWI2N2d6cnk3TkczR2lmYUE3ZlJkYVpFYW9Cdzh4T01HdzFQR3pBaW1YVkRMQUI3eFJEY0tuaFVwdF9tcmQ3d0xudnhkcjVwZW0tQnBZbDdvRmNueUxLN0lCY3FQTFF1QllnWDJlRThUazIyNzBrSWJKbFduNmpCbDQxdmNnaUU4TktSQXFqTVU0OXRCc3YxVGo3TlQtclFfeko5M0lfYXBlUkZrMXZxNkxCVF9PZUVXQkpLaS1VUWJGNHBMcUlTbWtCdFJmQ2FmN3NSNGw5WnB1bXpmYkxpNXdxZ0hNRWI4UWF4dHM4aGd2SnoxS3hfWDE4MC1zYl9sU1JV0gGIAkFVX3lxTE1FeTNtdDdJdnRlVmsySWMwTkc4THd4b0RUaVRSLW5iLXRDdUd1bENTbEpGZGZpVEVUNERTN2ZqN3BFckthb19wWDZZMVhzYlJrUzZJbjdWbUIxZHFkZUc0eXVfQnJOeGRZMWNFOU9EUllSQlpLZmU4T3V4R2NVOEpCOUVnVkx6VjUxM1JNLV90a3FFcVdfcWxlLVRheUYxek9WajJXY04yWjhTU01wMXdpRzVpV2ZDMjBqeG5BNURIaG9zRXB0RjdKVHJxM3RHYnhkSk5ETTFpUS1XTDJCVlpGUlZRSEJUcFdwdGQ5UVhOQkJXYkhHaGV1bDVINDZEdUJIdXZJeGhZdg?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-01T09:26:00.000Z",
-      "query": "global-127",
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.461657407407408,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "f9bf9e6178dd0cbb46e73abe",
-      "title": "Banking disruptions should trigger cybersecurity overhaul, says US Defence analyst - Asaase Radio",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHJ5YWRhTmNMOGpuSVdMMGhDRGxvMl83VlE1bE5DR0lMVDJMN05uaUM4Rk9JWl9XWFBMUjVJZ1RqMHZQMmJCUnRLUVpYQk5YTThrWExaSzNueXBDS0NkaW1IZzF4WnlvS2lzWVQyT1Rxa3F1dmJUMm9yMEdDb3pfcVNGYXhWeVBJUmh0REYycjhuQVloTWVXQnZVVmxsOVdfNEtERUxleXJiQQ?oc=5",
-      "source": "Asaase Radio",
-      "published": "2026-12-01T09:14:00.000Z",
-      "query": "global-127",
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.444990740740742,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "9516a819bbd7b76cecbcc0da",
-      "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border - Naharnet",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGl1UUhUbm5DYWd5YTFBR2gxeUF4YnFFU20temhDamFTOF80bWF3TlM0aVVvV1VBbVRMZ3VTUE9kZ01nSENTM3B6blRKNWw0MVh6WWpqSzBIN2RoQ2hfaEdWdXJ5NWJtSDZ6R2QxY3JFcXNvUG52VUxxek5DaFluUUpvd2RacGtINlV1NVBlNVZ6TmdFQmRJRlJlSkZLcUdJMjM4?oc=5",
-      "source": "Naharnet",
-      "published": "2026-12-01T08:45:00.000Z",
-      "query": "global-127",
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.404712962962964,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "0a7e985212df1de9df6d521a",
-      "title": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies - CyberSecurityNews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsSVd1eVdaOGpLbjVERVlqMFJZZndZbktmYi1wQ1dPNzZCYXkyT3V3d0lVMkRRa3NveTBLZDZaazgwT1Q0c1pLckozMmdCT195SXhDb090MDJxbi1wWngwbFMzME11R2xCbndCSTA2LUY3dlRl0gF0QVVfeXFMUGxJV3V5V1o4aktuNURFWWowUllmd1luS2ZiLXBDV083NkJheTJPdXd3SVUyRFFrc295MEtkNlprODBPVDRzWktySjMyZ0JPX3lJeENvT3QwMnFuLXBaeDBsUzMwTXVHbEJud0JJMDYtRjd2VGU?oc=5",
-      "source": "CyberSecurityNews",
-      "published": "2026-12-01T07:44:50.000Z",
-      "query": "global-127",
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.321148148148147,
+        "timeliness": 19.54004050925926,
         "focus": 0,
         "sourceReliability": null
       },

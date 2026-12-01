@@ -1,23 +1,70 @@
 {
-  "collectionRunId": "46683931792",
+  "collectionRunId": "46686782116",
   "trialId": null,
-  "collectionObservedAt": "2026-12-01T15:51:05.206173+00:00",
+  "collectionObservedAt": "2026-12-01T16:05:13.231674+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-01T15:53:37.003Z",
+  "generated": "2026-12-01T16:05:34.834Z",
   "page": 16,
-  "pages": 215,
+  "pages": 224,
   "queue": [
     {
-      "id": "6ff2238cfb2cdc27f4755507",
-      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones - South China Morning Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXY2dWJFTmd0SkIzU1loNDFjdnllSjR4R3g4SE5pV09oSEdVVlBMeTlNUFJUTzh4WFA0NkV1NTJWVGFBbU10Yk1VcTg3dkVtbU13bGRjNnRSYkl6ZjFYZHhwdnhEX21WMm93d282Y2poTkVpdlNEajFrNFlkSnh6c19oYUxqczZJT1ZTcWVDUkUyRFg4OU9GWGRfbU9qYWlOcVN1UGNEcElPXzF6OG9GYWtIY2JEcVljbnR3THRwVjBPU1FHQlNvT2ppbllrbDDSAc8BQVVfeXFMUGl2NnViRU5ndEpCM1NZaDQxY3Z5ZUo0eEd4OEhOaVdPaEhHVVZQTHk5TVBSVE84eFhQNDZFdTUyVlRhQW1NdGJNVXE4N3ZFbW1Nd2xkYzZ0UmJJemYxWGR4cHZ4RF9tVjJvd3dvNmNqaE5FaXZTRGoxazRZZEp4enNfaGFManM2SU9WU3FlQ1JFMkRYODlPRlhkX21PamFpTnFTdVBjRHBJT18xejhvRmFrSGNiRHFZY250d0x0cFYwT1NRR0JTb09qaW5Za2ww?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-11-28T14:09:55.000Z",
+      "id": "0eeae6798984e17c3507bbee",
+      "title": "26 killed, 12 injured as truck overturns onto bus in India",
+      "discoveryUrl": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
+      "source": "DAWN",
+      "published": "2026-11-30T10:29:06.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
       "score": 49,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "backlog",
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.532702546296296,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "43dcba9c4bb10f44f208ddfc",
+      "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-28T21:29:48.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -32,23 +79,150 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 0,
-        "timeliness": 13.855986111111111,
-        "focus": 10,
+        "impact": 10,
+        "timeliness": 14.450341435185184,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "chinese-interest"
+        "industry"
       ]
     },
     {
-      "id": "bbfc61fdd511abcbefcb5c1c",
-      "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+      "id": "140100b357fac6393c96c3c8",
+      "title": "UAE Says Iranian Missiles Struck Oil Tankers in Strait of Hormuz, One Sailor Killed - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHI2dnA4RFFBdm9PemRsSGZPVE91QWpZRUprX084RjNiZmh4LUxUZ3RKRFZxRS1nTTkyemlUbmxJUjZocVl0Um5pWFZvN1R2Q2NIcThHQ2ZOalFRc21LQ3AyWVV4amMtal9pbmdySTdjcUxNRVlDQWlyc1RyVjA3RlpEN1F6VEEwU3VkTEhMR2ZqQmlwVHVOeFMwSkkyZmdINFp4bm9SX3ZSd1dMY0lmRi0tQQ?oc=5",
       "source": "EnergyNow.com",
-      "published": "2026-11-28T12:27:34.000Z",
+      "published": "2026-11-28T21:12:58.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHI2dnA4RFFBdm9PemRsSGZPVE91QWpZRUprX084RjNiZmh4LUxUZ3RKRFZxRS1nTTkyemlUbmxJUjZocVl0Um5pWFZvN1R2Q2NIcThHQ2ZOalFRc21LQ3AyWVV4amMtal9pbmdySTdjcUxNRVlDQWlyc1RyVjA3RlpEN1F6VEEwU3VkTEhMR2ZqQmlwVHVOeFMwSkkyZmdINFp4bm9SX3ZSd1dMY0lmRi0tQQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.426961805555557,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "0c7ffe7828edb1abbec3e123",
+      "title": "Meloni criticises Zelensky over Libyan port attack - The Telegraph",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNTJVYXRsLVpTSldYdHE5QnJnazlBdE1TZ0hTSVZRY3RzbXV3QllTc0JHMGMwQ2NyMnE3dzQ0UlFqSUcwZmp2Rk1FcXBuNFZPM296TmlVcWRuWnJkN1k3VEotLVZpRzNUZi0yeUd4eDlkY05QOXpXQUpUbDc5Qm1YSzB0WWltVXJjMXU3WUp0Y2RkTkJXY0E0MnlwczlMYTVjUk1B?oc=5",
+      "source": "The Telegraph",
+      "published": "2026-11-28T17:23:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNTJVYXRsLVpTSldYdHE5QnJnazlBdE1TZ0hTSVZRY3RzbXV3QllTc0JHMGMwQ2NyMnE3dzQ0UlFqSUcwZmp2Rk1FcXBuNFZPM296TmlVcWRuWnJkN1k3VEotLVZpRzNUZi0yeUd4eDlkY05QOXpXQUpUbDc5Qm1YSzB0WWltVXJjMXU3WUp0Y2RkTkJXY0E0MnlwczlMYTVjUk1B?oc=5"
+      },
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.107563657407407,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "3ffa5a4fbc71fcae75f78299",
+      "title": "At Least 10 Dead, 110 Injured After Mining Explosion Near School Leaves Children ‘Drenched in Blood’ - People.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTlKSmhrMngyRGNrMkE0VW82SGdpeVFzWjFXRDY3TUNQeUxoMjhNQjB3R3I4V21tc1lOS3VUNFRsRi1lSE9hZm8xd25uTTRlN0VtZ01WSlRDVW4zcEhuVGZzdFdNNUUxVmFWRG1Vb1ZiSlBMcGtZZFJMUXd0ZlRFMlVvcFlZekZqdEh1N3FfSmlqSlV1dHc?oc=5",
+      "source": "People.com",
+      "published": "2026-11-28T16:41:31.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTlKSmhrMngyRGNrMkE0VW82SGdpeVFzWjFXRDY3TUNQeUxoMjhNQjB3R3I4V21tc1lOS3VUNFRsRi1lSE9hZm8xd25uTTRlN0VtZ01WSlRDVW4zcEhuVGZzdFdNNUUxVmFWRG1Vb1ZiSlBMcGtZZFJMUXd0ZlRFMlVvcFlZekZqdEh1N3FfSmlqSlV1dHc?oc=5"
+      },
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.049947916666667,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "c38f0dd0a91a51ddbecd40e0",
+      "title": "Attacks Cut Saudi Oil Output and East-West Pipeline Flow, State News Agency Says - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVc4TmVyYlFMNUNfM0FiaXgyREtWcUtCQnNmWlVYMEJUYWZoVXBGMVMxS2lkZmNnN2d3NUp4VW9HUlZTTmlKUmpacFZmNzE3YmFqV21aeEtPQVVocTMxZGtQdnlJOEowZjdKQVFlTHdxckJHM3FZenRUTXN0Q0p0ZG1fR2N2eTAtN0pWTk0zbnhCeHAzZjhVWGQxd0hUWDBwaTlWaVQxRVlSRm9jY0RV?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-28T15:11:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
       "score": 49,
       "priority": "P2",
       "priorityOverride": false,
@@ -68,7 +242,115 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.713833333333334,
+        "timeliness": 13.925318287037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "2af862cdba002e1b5fd941b3",
+      "title": "In russia, oil refinery in Novoshakhtinsk and \"Samara\" oil terminal attacked and are on fire - social media - Ukranews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWdBVnRrYWt2NGhWSnhxTFpPWDBKbFJOUlZKTFN0azVjUGJockJFUWxDWlNHVWJ1dnZZYjU2Qm0tanhFeHlvUVZTSkpwaVRSTGoxejJkMnpYVUNXZ3dPS0RaX0JSclIzMlhXQngyREhmV3FjZXhFSWlBdTdtcWFQSVBiRXRXTElNTV9XbXhXYlBfNWg2VUhSUWZocE00NnVMcUtnQm1wc0VNWWFGcFBqU2pLdGQzLVJQMzFTQTY4bl9obHYyeGgxbkZtNE54QV9vRGfSAdcBQVVfeXFMT1lkN3ZNanFDZDl0QXNxTk5oMHhkOHlMRzk3dlYyQ2VOVUwzUXdySWNlbHVQVUNOVnRoR2dISXlGTkNVZ2lHTFNvSVBDM2djcElJcnNQZWpWYUVaeXlTb2JsWFhqcjR4MnhvTGRrMHZZaDBFa2pXdE5TRHk1SUc3Sjl5R2ZpUFVhSVFfX2dYOXpxN3pOdVZKZ0Nmank3TXdnMFpoWHZBZ2I3SjdwZVVrQTAweEgyamZRM25BTjhwR3RlcHdYZWplMXlOSVVTLUM0S3JuYzMySXM?oc=5",
+      "source": "Ukranews",
+      "published": "2026-11-28T14:13:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.843674768518518,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "6ff2238cfb2cdc27f4755507",
+      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones - South China Morning Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXY2dWJFTmd0SkIzU1loNDFjdnllSjR4R3g4SE5pV09oSEdVVlBMeTlNUFJUTzh4WFA0NkV1NTJWVGFBbU10Yk1VcTg3dkVtbU13bGRjNnRSYkl6ZjFYZHhwdnhEX21WMm93d282Y2poTkVpdlNEajFrNFlkSnh6c19oYUxqczZJT1ZTcWVDUkUyRFg4OU9GWGRfbU9qYWlOcVN1UGNEcElPXzF6OG9GYWtIY2JEcVljbnR3THRwVjBPU1FHQlNvT2ppbllrbDDSAc8BQVVfeXFMUGl2NnViRU5ndEpCM1NZaDQxY3Z5ZUo0eEd4OEhOaVdPaEhHVVZQTHk5TVBSVE84eFhQNDZFdTUyVlRhQW1NdGJNVXE4N3ZFbW1Nd2xkYzZ0UmJJemYxWGR4cHZ4RF9tVjJvd3dvNmNqaE5FaXZTRGoxazRZZEp4enNfaGFManM2SU9WU3FlQ1JFMkRYODlPRlhkX21PamFpTnFTdVBjRHBJT18xejhvRmFrSGNiRHFZY250d0x0cFYwT1NRR0JTb09qaW5Za2ww?oc=5",
+      "source": "South China Morning Post",
+      "published": "2026-11-28T14:09:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.839392361111113,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "bbfc61fdd511abcbefcb5c1c",
+      "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-28T12:27:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.697239583333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -84,6 +366,13 @@
       "source": "Around Prague",
       "published": "2026-11-30T20:50:25.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0NZQkRnZEJPYk5kd0VHSFluT3prUFp3VkREZW5PandxNS1pNkJXN3RvSnA0eEE5SUxCVTYxck1BekllRVJPZnozOGV4MmkyeEVjc2NNeWF1b1VCZlpHRU9LYld0cG1jZG0yWFhYOG5Bd3FoREtMQm1wamVYTzhjcHUxUnRGX1JwQXcweVdfbXY2dHRpWWJmaENlSGpxQnNBWndhYXVVS0JzM0ZkUFE?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -103,7 +392,47 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.41223611111111,
+        "timeliness": 18.39564236111111,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "b78cefb797e9e36902bae2ce",
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-11-30T19:50:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 48,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 18.312424768518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -118,6 +447,13 @@
       "source": "Latest news from Azerbaijan",
       "published": "2026-11-30T19:20:31.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGJWbEw0R1JSNDlHODJjZHpRc2ZzeDlXclFGeDFYaFRSdk8yZGRFeVZOZ1hfT0M0SUdoeFU4ZnVlVi12WGxXcDdxR184VlFob19ycGEwTFF5UUJBVkRaYWZQdk1zTHRocmJyNzRON0Zvc2k4S1ZRYnRPLUZqQlZvUFY0RjZ2bWVsVjFLbHIzX09SVjZHTVdWOXVwWndFa2N2SmNaZ0ZlZWY?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -137,7 +473,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.287375,
+        "timeliness": 18.27078125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -152,6 +488,13 @@
       "source": "Daily Beirut",
       "published": "2026-11-30T19:09:33.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUG4xYk5PZnRpOTJqTlBBRkp4V3ZTY0RVTlhHcm8tc3Y5ZWVYU1BlN0RvZ1gxeXRHcDBtMHlFdzZmbllXMFUtbHZHMlhGeS1ha0ZlbXlpY2ZRMl9PcDRCWllqYnk1aUNMWHNSbmo5SVNrMVdsVENIdGpGNnFTS0ZWZVFpb1lwMnZDOXpDWGoxaTgwY0xaN0VNVA?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -171,7 +514,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.27214351851852,
+        "timeliness": 18.25554976851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -186,6 +529,13 @@
       "source": "TradeWinds News",
       "published": "2026-11-30T19:05:09.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlNKeDR3Q1pYbG9QVVZ4dkpseExKRm84NHR4QkFkZkFHbWJwSVVVVzhHWi1Nb25pTEF5OWtvbDdiR29LcEpoNUQza1JQX1p6VHJDVEtKd19uVm5SWU1lcjRrMU9kckdUVTFLZXlQVzdqMGotV2g5QklFSE1nckpGZ2xPN2g4YTUyY25LeVpXNEpBVnp2UGVkYVRoWFZWblp1clJaNjBUbkluR2NBWS0xSGRScU9MeElNQWliSUdHbGhVX0phdGtveWFB?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -205,7 +555,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.26603240740741,
+        "timeliness": 18.249438657407406,
         "focus": 0,
         "sourceReliability": null
       },
@@ -220,6 +570,13 @@
       "source": "DD News",
       "published": "2026-11-30T18:58:55.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3B5eGJteG80MVlIS2pnMy1TVF8wdGlyT0tfOU1JdTNqSGFxYm1tWWkzSXBMR0VEajlhOEhza21ONGU2WGxJUnFMUEtxOEtka294LVNwRWJKOVhzdnhkUC1GczFCQkYwbjE0ZVdiZ0VqWlAxTXFuSXZpQTFQNGJnQ0N0TzRobXdqQ1BjdFBydTg0b2ZuWFpILWZELW9RRE9NempGeXZsMTRQZFNqMno0VVNrUjVBVXM?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -239,7 +596,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.257375,
+        "timeliness": 18.24078125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -254,6 +611,12 @@
       "source": "TBP",
       "published": "2026-11-30T18:57:12.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/11/police-station-military-targets-attacked-in-balochistan/",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -273,7 +636,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.25499074074074,
+        "timeliness": 18.23839699074074,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -282,6 +645,19 @@
       ],
       "similarHeadlineIds": [
         "8874d2b69faa0bb5d66b68d4"
+      ],
+      "crossLanguageReviewIds": [
+        "afc6be61fd2efdcf623d6df9",
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "5a8fd819cb41ba5f58de652a",
+        "40bb7e4e0acc8a4b8453cabb",
+        "0a29eff3cf836cb4d63da4ed",
+        "8874d2b69faa0bb5d66b68d4",
+        "75fe774f8457b66d72af2129",
+        "9a12354eb6d3934d9e38b103",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "eac76b505887b742c479520c"
       ]
     },
     {
@@ -291,6 +667,13 @@
       "source": "Antiwar.com",
       "published": "2026-11-30T18:37:00.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTBER0JjUU5hM3l5ODFfVkZueTZaUzE2ODNHa1JXUWJmeTNwVTlNQ3U2TXFTX004ZFEtenZWamprU1lrc0dLUWExbkR4cVpsR2xzempmUWNqd1FtNVRFdmVQTEtlbE5MQms5amRPUUF5MzJmdWZpTFlMMTdtOVo3Y21mNm0tNzJrUndXSmVCOUFnb0VHdVV5Rk5pOFNQTDNiNjJsbHczdWlTWFQ0dzNWZzlPbw?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -310,7 +693,47 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.226935185185184,
+        "timeliness": 18.210341435185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "c697aae91b10b0e2b1ca4b2b",
+      "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-11-30T18:30:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 48,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 18.201475694444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -325,6 +748,13 @@
       "source": "The New Arab",
       "published": "2026-11-30T18:05:16.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGpGX3d6a2lvc0U1eE1qU2djc0M0LXpVX3MtQVZsWEZSOUIzSXlhQUk0U21JX3JmNUMyWVZ6QmhtRlFJamhRaXMzbk9QUnlSdm5VbFdWNUlZNF84UW1YaGdUSDY5VjNtWnpyVUJQVUdIM2c4dmd5VDVhNmFUNDRzZWpxTEFIQVJqX2djbHdRUdIBjwFBVV95cUxQdGpGX3d6a2lvc0U1eE1qU2djc0M0LXpVX3MtQVZsWEZSOUIzSXlhQUk0U21JX3JmNUMyWVZ6QmhtRlFJamhRaXMzbk9QUnlSdm5VbFdWNUlZNF84UW1YaGdUSDY5VjNtWnpyVUJQVUdIM2c4dmd5VDVhNmFUNDRzZWpxTEFIQVJqX2djbHdRUQ?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -344,7 +774,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.182861111111112,
+        "timeliness": 18.16626736111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -359,6 +789,13 @@
       "source": "https://houseofsaud.com/",
       "published": "2026-11-30T17:56:29.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Gb25UNHhXWG9adzdNRzRNUE5wUjRVWTJ0Uy13dk1lUkhtWHF4WjZSYmMwQ3NqZm9Qd2ZXVWYzd0VaS2FjbEV1UlVmdk5DeWRuZlE4NFl4STBmX3Ff?oc=5"
+      },
+      "aliasIds": [],
       "score": 48,
       "priority": "P2",
       "priorityOverride": false,
@@ -378,313 +815,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.170662037037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "d8c1ea57f7b023b3c0faa1ff",
-      "title": "Flames, blasts, blockades grip 22 districts - Dhaka Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdEZ4Z25DT2Z6SWlQZE1Vd0g3dVFjNUh6QW1aNzJ1Q25YYlAwR1U5c0xfZFNPdGxVWldvR2ktbDJWZDlYQ2M5aVdoSnpCcHJ3UWExYi1MV1U5dTIxWXdYbjlDaGEwTTdKekZRZlRXaEs5cTZtbU9VM0ppS2g3Unl6SjlBZy1SbWpOdHYwU0hDakpOZHh6UURN0gGXAUFVX3lxTFB0RnhnbkNPZnpJaVBkTVV3SDd1UWM1SHpBbVo3MnVDblhiUDBHVTlzTF9kU090bFVaV29HaS1sMlZkOVhDYzlpV2hKekJwcndRYTFiLUxXVTl1MjFZd1huOUNoYTBNN0p6RlFmVFdoSzlxNm1tT1UzSmlLaDdSeXpKOUFnLVJtak50djBTSENqSk5keHpRRE0?oc=5",
-      "source": "Dhaka Tribune",
-      "published": "2026-11-30T17:30:00.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.13387962962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "0b97f329aabda537de990c42",
-      "title": "G4S files application for disclosure of more evidence related to Namdia heist Slams “information fishing expedition” claims Staff Reporter THE G4S Secure Solutions Namibia (Pty) Ltd security company has brought forth an application in the High Court seeking - Instagram",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yVEFuRzdDZ3lLdXF2RHRPaDdkUlY4dkhiU2lnS2NmanBONnYyUEZNZlZyRFNFYlVDb052NXpFZEx1U0hUV1dNN1BNN01pQ0lremc?oc=5",
-      "source": "Instagram",
-      "published": "2026-11-30T17:00:23.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.09274537037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "def2b70e9f033b525d15d8d3",
-      "title": "Magnitude-6.8 earthquake strikes southern Mexico - upi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjdtZjdUNkctZVM0MVk4N25EeFVQUFZxd2tYLTdtRERmdTc4akdkaEhYb1pzcFBtRWVIWmdzZHJEMDNMeXlHbzNmUEFTNTR5TXBxbDQ0X084MTFScUtCeFI5MGhVdFZrNDFkY3FRd0NjcjY5QUt1WDVTekhzY1Vnb2ZpNWVqLXFnVENjVTJvZ2NUNHN2RzFKdmpud0dkZml2QjNZ0gGjAUFVX3lxTE9SN21mN1Q2Ry1lUzQxWTg3bkR4VVBQVnF3a1gtN21ERGZ1NzhqR2RoSFhvWnNwUG1FZUhaZ3NkckQwM0x5eUdvM2ZQQVM1NHlNcHFsNDRfTzgxMVJxS0J4UjkwaFV0Vms0MWRjcVF3Q2NyNjlBS3VYNVN6SHNjVWdvZmk1ZWotcWdUQ2NVMm9nY1Q0c3ZHMUp2am53R2RmaXZCM1k?oc=5",
-      "source": "upi",
-      "published": "2026-11-30T16:43:00.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.068601851851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "707d8ff5d977f889038aeb5d",
-      "title": "Undeclared UAE drone strikes kill civilians in Somalia: report - Somalia Today",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMS1CWEF3c3ZXa1pROUVMVnBOemRaUlQyS1NOUzFBY2ZBd0ZSQUE2T1QxdGE0VGVHNU9wcXdNNGpYNHE4cko0SXpUdVR3OGI0c0tSRDh2U1FEeXRVUmJrMVU0c0R6V0tGMXJ5R1VkWE9QQlVNODZMU2xRMk0yTndzWjlUTkV6LWp2QWJSTDRpNnR5XzBjTGYxSG95d21TSjdhVXdkQmhCQ3JSeDQ?oc=5",
-      "source": "Somalia Today",
-      "published": "2026-11-30T16:34:20.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.056564814814816,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "60bd76ef91aa52061de69503",
-      "title": "Defense forces strike infrastructure of Yeysk airfield and destroy air defense system supposed to protect it - Ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdk5SSVkwZU9mVUZNM3ZSV1RmMS1nQUZsSkpCRng4elRVUXFJWnJiOXpETERURFVJS1pxdFdDZ3FKQXRkemhYdjdVbFdGX01mZng4MmttSkpqTXBKdWo4TTYta3o4Vkc4S0V4Zi1BUTcyQ0x2bUJEOFZRdEJvYlptaG44Vi1FUlpRQU9EYVRseHBIT2Q4dVpsckViZmw2dFl6eDVQVFp6dS15WXdFcnZBWW52dWFOR1J2cEtacTF6cU1BT0VYNno5QVc3eFFDb0FEaWfSAdcBQVVfeXFMTWNzak9GZm5CNkg5T3pZeFdFQUZkSE5ZQllINmhDOUF5N2JyNXBpa3N1RmdUcmRxcEZrSFpsVnJyWU1wUDQzQktvME9icEFEYXZWVnB6eW5KNWRUUGpJa05pZEs0cWdnY0tudzNVN3IzSXVJTzFWOHV4c2tnTlF0N3M3bGIyYXNSOF9GSHNzLXBZSTl2bWtXalVsVGd1bG52RWZTV25qVW40UnMwS091VU5rX2dycm9DY2taUDVUZXZHODY3N3k1ZXhlcXVrUF9vUW1DbjF6UFk?oc=5",
-      "source": "Ukranews",
-      "published": "2026-11-30T15:19:18.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.95235185185185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "43378878a62aec169a09c081",
-      "title": "Russia Launches Overnight Drone Strikes on Ukrainian Energy Facilities, Defence Sites and Black Sea Vessel - Aviamost",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzVkcHRXNk5pZ1FGR1RDSDZWNWdvbldMZktndENNM2Z0ejl4UTdUYUFnZ25UQjdkdlAwbXpteEVqQUtwQTU0QUhEbHctdlBqR04xUXZldW05dW5hZ3hGdkFDOEVJS28wb3F6UG84TDZoam5maGRadUdhaXlPR0w3aE9LaF9yOTU0Tmo0bUVEejVUNDhSWGdRX01WTGJvUGE2WHFVandHRC13WG1admxPejdFaFdVVW9oUmVsaEZMejJ2eEFN?oc=5",
-      "source": "Aviamost",
-      "published": "2026-11-30T15:03:57.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.931032407407407,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "fdda0d06ac41a90a9e260328",
-      "title": "Saudi airstrikes kill two women and child in Yemen's Saada - Howl.Link",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05MkZnQnRUbk0yMG9ibFI3VHFTUXpGTF9XNDF0RXZYRllyWGQyTFNmcExHdFl1N1BkOUhj?oc=5",
-      "source": "Howl.Link",
-      "published": "2026-11-30T14:47:28.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.90813888888889,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "5272f44a8bb2965561c266ee",
-      "title": "Ukraine’s strike-reporting restrictions draw press freedom criticism - Operativ Məlumat Mərkəzi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVloblM3Z3NxTXk3Ym91eUdWYUsxbFVxdWdRSkZhMVhMaGg5azdkYU45T1ZjV0w3RWxZUlVWOXdGTjRlVmRNLUplcC1FN3VscXBPcmFQei1qOGhQN0xfVVZWUXZ0aTlhVGdNUlkwZkJXU0VMUVhURlNPVF9wMlloeWJKQWMxSGdaa19Hc29yMjZuNDgzekhlRHZUcTkzYW5OSk5IY0ln?oc=5",
-      "source": "Operativ Məlumat Mərkəzi",
-      "published": "2026-11-30T14:36:41.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.893162037037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "6ab3956d28ec227709e83f3a",
-      "title": "Magnitude 6.8 earthquake strikes southern Mexico's Chiapas state - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWG8ySEhDSjByRmw4dVloR1k5YmlXajNtTk44anEyR1N5RjBtanNqbk5VVXVXZll3UXdab1RqdUpDRUowX0h4eWlFX2pseXBjUWllSHNsU0cwYnV4Z3FRRjgtNzVPdFlrcGxVN1cwMVRCMEp5LWdZR2MyUVI5Y2pVQWN0enZQVDNiZUJYODIzWUZqbkh1M2N3czNHc2dOSGFQWHNSSg?oc=5",
-      "source": "Anadolu Ajansı",
-      "published": "2026-11-30T14:30:51.000Z",
-      "query": "global-127",
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.885060185185186,
+        "timeliness": 18.15406828703704,
         "focus": 0,
         "sourceReliability": null
       },
