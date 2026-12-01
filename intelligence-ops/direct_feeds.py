@@ -10,10 +10,16 @@ def main():
     approved=set(json.loads((ROOT/"publisher-hosts.json").read_text()))
     db=sqlite3.connect(ROOT/"ledger.sqlite")
     db.execute("CREATE TABLE IF NOT EXISTS feed_runs(run TEXT,source TEXT,count INTEGER,error TEXT)")
+    db.execute("CREATE TABLE IF NOT EXISTS feed_health(source TEXT PRIMARY KEY, failures INTEGER NOT NULL, next_at REAL NOT NULL, last_error TEXT)")
+    import time
     run=datetime.now(timezone.utc).isoformat()
     for name,url in FEEDS.items():
         count=0
         error=None
+        previous=db.execute("SELECT failures,next_at FROM feed_health WHERE source=?",(name,)).fetchone()
+        if previous and previous[1]>time.time():
+            print(json.dumps({"source":name,"count":0,"deferred":True,"next_at":previous[1]}))
+            continue
         try:
             req=urllib.request.Request(url,headers={"User-Agent":"RAVEN-Intelligence/1.0"})
             with urllib.request.urlopen(req,timeout=20) as response:
@@ -28,7 +34,12 @@ def main():
                     db.execute("INSERT OR IGNORE INTO candidate_groups VALUES(?,?)",(ident,"DIRECT-"+name))
                 count+=1
         except Exception as exc: error=str(exc)[:500]
-        with db: db.execute("INSERT INTO feed_runs VALUES(?,?,?,?)",(run,name,count,error))
+        if not count and not error: error="No approved article links returned"
+        failures=(previous[0] if previous else 0)+1 if error else 0
+        next_at=time.time()+min(86400,1800*2**min(failures,6)) if error else 0
+        with db:
+            db.execute("INSERT INTO feed_runs VALUES(?,?,?,?)",(run,name,count,error))
+            db.execute("INSERT OR REPLACE INTO feed_health VALUES(?,?,?,?)",(name,failures,next_at,error))
         print(json.dumps({"source":name,"count":count,"error":error}))
     state.initialize(db)
     db.commit()
