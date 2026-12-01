@@ -5,6 +5,7 @@ on:
     paths:
       - 'content/inbox/*.json'
       - 'scripts/publish-events.mjs'
+      - 'scripts/test-publish-events.mjs'
       - '.github/workflows/publish-intelligence.yml'
   schedule:
     - cron: '9,39 * * * *'
@@ -30,6 +31,8 @@ jobs:
         run: |
           git fetch origin main
           git checkout -B main origin/main
+      - name: Isolated regression test
+        run: node scripts/test-publish-events.mjs
       - name: Validate and prepare bilingual records
         run: node scripts/publish-events.mjs
       - name: Verify static site
