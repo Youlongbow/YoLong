@@ -47,7 +47,12 @@ const labSource=readFileSync('assets/security-lab.js');
 const labRevision=createHash('sha256').update(labSource).digest('hex').slice(0,12);
 const labFile='security-lab.'+labRevision+'.js';
 writeFileSync(join('dist','assets',labFile),labSource);
-const appContent=appSource.replace(marker,'const CONTENT_DATA_REVISIONS='+JSON.stringify(revisions)+';').replace('./security-lab.js','./'+labFile);
+const mapSource=readFileSync('assets/event-map.js');
+const mapRevision=createHash('sha256').update(mapSource).digest('hex').slice(0,12);
+const mapFile='event-map.'+mapRevision+'.js';
+writeFileSync(join('dist','assets',mapFile),mapSource);
+execFileSync(process.execPath,['--input-type=module','--check'],{input:mapSource,stdio:['pipe','inherit','inherit']});
+const appContent=appSource.replace(marker,'const CONTENT_DATA_REVISIONS='+JSON.stringify(revisions)+';').replace('./security-lab.js','./'+labFile).replace('./event-map.js','./'+mapFile);
 const appRevision=createHash('sha256').update(appContent)
  .update(readFileSync('content/site.json'))
  .update(readFileSync('content/research-zh.json'))
