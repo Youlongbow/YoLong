@@ -23,12 +23,12 @@ for(const name of readdirSync('content/inbox').filter(n=>n.endsWith('.json'))){
 const normalizeTitle=t=>String(t||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const hits=rules.filter(([, ,re])=>re.test(x.title||''));
- const age=Math.max(0,(now-Date.parse(x.published))/3600000);
+ const age=(now-Date.parse(x.published))/3600000;
  const signals=hits.map(([k])=>k);
  const has=k=>signals.includes(k);
  const severity=has('personnel-security')?30:has('violent-incident')?25:has('operational-disruption')?15:0;
  const impact=Math.min(25,(has('operational-disruption')?15:0)+(has('industry')?10:0)+(has('personnel-security')?15:0));
- const timeliness=Number.isFinite(age)?Math.max(0,20-age/12):0;
+ const timeliness=Number.isFinite(age)&&age>=0?Math.max(0,20-age/12):0;
  const focus=has('priority-project')?15:has('chinese-interest')?10:0;
  // Source reliability remains unscored until a reviewed source registry exists.
  const score=Math.min(100,Math.max(0,Math.round(severity+impact+timeliness+focus-(has('jobs')?30:0)-(has('commentary')?10:0))));
@@ -36,7 +36,7 @@ const queue=pending.filter(x=>!done.has(x.id)&&!inboxIds.has(x.id)).map(x=>{
  const relevance=has('jobs')&&!operational?'low':operational||has('priority-project')||has('industry')?'review':'unclassified';
  const priorityOverride=(has('priority-project')&&operational)||(has('chinese-interest')&&has('personnel-security'));
  const priority=priorityOverride||score>=80?'P0':score>=60?'P1':score>=40?'P2':'P3';
- const cohort=Number.isFinite(age)?(age<=24?'recent':age<=72?'rolling':'backlog'):'unknown';
+ const cohort=Number.isFinite(age)&&age>=0?(age<=24?'recent':age<=72?'rolling':'backlog'):'unknown';
  return {...x,score,priority,priorityOverride,cohort,relevance,scoreComponents:{severity,impact,timeliness,focus,sourceReliability:null},signals};
 }).sort((a,b)=>a.priority.localeCompare(b.priority)||b.score-a.score||String(b.published).localeCompare(String(a.published))||a.id.localeCompare(b.id));
 // Exact normalized headline matches within 48 hours are review hints, not automatic event merges.
@@ -55,11 +55,19 @@ for(const group of groups.values()){
   if(peers.length){item.possibleDuplicateIds=peers.map(p=>p.id);duplicateHints++;}
  }
 }
-const result={...provenance,duplicateHints,relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:2,queue};
+const result={...provenance,duplicateHints,relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:new Date().toISOString(),total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:3,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
 const pageSize=20;
 const pages=Math.ceil(queue.length/pageSize);
+const cohortOrder=['recent','rolling','backlog','unknown'];
+const cohortPages={};
+for(const cohort of cohortOrder){
+ const items=queue.filter(x=>x.cohort===cohort);
+ const count=Math.ceil(items.length/pageSize);
+ cohortPages[cohort]=count;
+ for(let i=0;i<count;i++)writeFileSync(root+'editor-page-'+cohort+'-'+String(i+1).padStart(4,'0')+'.json',JSON.stringify({...provenance,generated:result.generated,cohort,page:i+1,pages:count,queue:items.slice(i*pageSize,(i+1)*pageSize)},null,2)+'\n');
+}
 for(let i=0;i<pages;i++)writeFileSync(root+'editor-page-'+String(i+1).padStart(4,'0')+'.json',JSON.stringify({...provenance,generated:result.generated,page:i+1,pages,queue:queue.slice(i*pageSize,(i+1)*pageSize)},null,2)+'\n');
-writeFileSync(root+'editor-manifest.json',JSON.stringify({...result,queue:undefined,pageSize,pages},null,2)+'\n');
+writeFileSync(root+'editor-manifest.json',JSON.stringify({...result,queue:undefined,pageSize,pages,cohortPages},null,2)+'\n');
