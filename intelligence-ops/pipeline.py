@@ -4,7 +4,7 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
-import ai, archive_index, source_fetch, state, free_budget
+import ai, archive_index, source_fetch, state, free_budget, batch_editor
 from outbox import prepare
 from review import assess
 from editorial_priority import classify
@@ -28,13 +28,23 @@ def main():
     def priority(row):
         return classify(row[2])["score"]
     rows.sort(key=priority,reverse=True)
+    batch=[]
+    metadata={}
+    def receipt(ident,attempts,result):
+        with db:
+            db.execute("INSERT OR REPLACE INTO pipeline_receipts VALUES(?,?)",(ident,json.dumps(result)))
+            if result["status"]=="REVIEWED_SHADOW":
+                db.execute("UPDATE jobs SET stage='REVIEWED' WHERE id=?",(ident,))
+                db.execute("UPDATE candidates SET status='REVIEWED' WHERE id=?",(ident,))
+            else:
+                db.execute("INSERT OR REPLACE INTO pipeline_retry VALUES(?,?,?)",(ident,attempts+1,time.time()+min(86400,1800*2**attempts)))
+        results.append(result)
     for ident,url,title,reported,attempts in rows:
-        if urlsplit(url).hostname not in approved: continue
-        if len(results)>=2: break
-        if priority((ident,url,title,reported,attempts))==0: continue
+        if urlsplit(url).hostname not in approved or priority((ident,url,title,reported,attempts))==0: continue
+        if len(batch)>=2 or len(results)>=5: break
         try:
             if parsedate_to_datetime(reported).astimezone(timezone.utc)<datetime.now(timezone.utc)-timedelta(days=3): continue
-        except (ValueError,TypeError): pass
+        except (ValueError,TypeError): continue
         if free_budget.remaining()<2:
             deferred+=1
             break
@@ -46,31 +56,33 @@ def main():
                 db.execute("INSERT OR REPLACE INTO source_evidence VALUES(?,?)",(ident,json.dumps(record,ensure_ascii=False)))
             matches=archive_index.suggest(record["title"],[url],index,3)
             history=[{lang:index[lang][m["slug"]] for lang in ("zh","en")} for m in matches]
-            draft=ai.analyse([record],history)
-            if draft.get("blocked"): raise ValueError("Analysis blocked: "+str(draft.get("reason","unspecified"))[:300])
-            audit=ai.review(draft,[record],history)
-            date=record.get("updated_date") or record["reported_date"]
-            check=assess(draft,audit.get("scores",{}),[url],"ai-review",expected_report_date=date)
-            if free_budget.remaining()>=2 and not (check["passed"] and audit.get("factual_pass") is True and audit.get("duplicate_pass") is True):
-                draft=ai.revise(draft,[record],history,audit.get("issues",[])+check["errors"])
-                audit=ai.review(draft,[record],history)
-            path=prepare(draft,audit,[url],ROOT/"staging-outbox",expected_report_date=date)
-            with db:
-                db.execute("INSERT OR REPLACE INTO reviewed_drafts VALUES(?,?,?,?)",(ident,json.dumps(draft,ensure_ascii=False),json.dumps(audit,ensure_ascii=False),url))
-            result={"id":ident,"status":"REVIEWED_SHADOW","slug":draft["slug"],"file":path.name}
-        except free_budget.BudgetExhausted:
-            deferred+=1
-            break
+            batch.append({"id":ident,"evidence":[record],"history":history})
+            metadata[ident]=(url,attempts,record)
         except Exception as exc:
-            result={"id":ident,"status":"BLOCKED","error":str(exc)[:500]}
-        with db:
-            db.execute("INSERT OR REPLACE INTO pipeline_receipts VALUES(?,?)",(ident,json.dumps(result)))
-            if result["status"]=="REVIEWED_SHADOW":
-                db.execute("UPDATE jobs SET stage='REVIEWED' WHERE id=?",(ident,))
-                db.execute("UPDATE candidates SET status='REVIEWED' WHERE id=?",(ident,))
-            else:
-                db.execute("INSERT OR REPLACE INTO pipeline_retry VALUES(?,?,?)",(ident,attempts+1,time.time()+min(86400,1800*2**attempts)))
-        results.append(result)
+            receipt(ident,attempts,{"id":ident,"status":"BLOCKED","error":str(exc)[:500]})
+    if batch:
+        try:
+            processed=batch_editor.process(batch)
+        except free_budget.BudgetExhausted:
+            deferred+=len(batch)
+            processed={}
+        except Exception as exc:
+            processed={}
+            for ident,(url,attempts,record) in metadata.items():
+                receipt(ident,attempts,{"id":ident,"status":"BLOCKED","error":str(exc)[:500]})
+        for ident,item in processed.items():
+            url,attempts,record=metadata[ident]
+            draft,audit=item["event"],item["audit"]
+            try:
+                if draft.get("blocked"): raise ValueError("Analysis blocked: "+str(draft.get("reason","unspecified"))[:300])
+                date=record.get("updated_date") or record["reported_date"]
+                path=prepare(draft,audit,[url],ROOT/"staging-outbox",expected_report_date=date)
+                with db:
+                    db.execute("INSERT OR REPLACE INTO reviewed_drafts VALUES(?,?,?,?)",(ident,json.dumps(draft,ensure_ascii=False),json.dumps(audit,ensure_ascii=False),url))
+                result={"id":ident,"status":"REVIEWED_SHADOW","slug":draft["slug"],"file":path.name}
+            except Exception as exc:
+                result={"id":ident,"status":"BLOCKED","error":str(exc)[:500],"audit":audit}
+            receipt(ident,attempts,result)
     output={"candidates":len(rows),"eligible_original_urls":sum(urlsplit(u).hostname in approved for _,u,_,_,_ in rows),"results":results,"quota_deferred":deferred,"remaining_ai_requests":free_budget.remaining(),"production_writes":0}
     (ROOT/"pipeline-status.json").write_text(json.dumps(output,ensure_ascii=False,indent=2))
     print(json.dumps(output,ensure_ascii=False))
