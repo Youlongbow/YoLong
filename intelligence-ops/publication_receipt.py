@@ -13,7 +13,7 @@ def main():
     new={l:load("HEAD",l) for l in ("zh","en")}
     state_path=Path(sys.argv[2]) if len(sys.argv)>2 else None
     previous=json.loads(state_path.read_text()) if state_path and state_path.exists() else {"pending":[]}
-    slugs=sorted({s for l in ("zh","en") for s,r in new[l].items() if old[l].get(s)!=r}|set(previous["pending"]))
+    slugs=sorted({s for l in ("zh","en") for s,r in new[l].items() if old[l].get(s)!=r}|set(previous["pending"])|set(previous.get("candidate_mismatches",[])))
     if any(s not in new["en"] or s not in new["zh"] for s in slugs):
         raise ValueError("Pending publication missing from bilingual archive")
     # A rolling history baseline recovers missed verification even if the prior runner died.
