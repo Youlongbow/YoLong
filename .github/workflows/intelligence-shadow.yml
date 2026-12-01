@@ -41,6 +41,8 @@ jobs:
             raven-shadow-v2-
             raven-shadow-
       - name: Check permanent database access
+        env:
+          RAVEN_CF_D1_TOKEN: ${{ secrets.RAVEN_CF_D1_TOKEN }}
         run: python3 intelligence-ops/d1_probe.py
       - name: Collect real candidates
         id: collect
