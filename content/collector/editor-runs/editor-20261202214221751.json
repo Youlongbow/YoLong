@@ -10,7 +10,35 @@
   "mode": "scheduled",
   "urgentCandidateIds": [],
   "urgentOverflow": [],
-  "verifications": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "3a0fbdcd744c2222f8fec09d"
+      ],
+      "outcome": "qualified",
+      "deeplyChecked": true,
+      "checkedAt": "2026-12-02T21:43:19.193Z",
+      "reason": "Original OMM article and Ukrainska Pravda opened; December2 enterprise strike distinct from overnight Odesa warehouse event. Prosecutor update3dead supersedes2dead1injured. Teplodar location relies on social media and omitted.",
+      "sources": [
+        {
+          "url": "https://operativmm.az/en/post/three-killed-in-drone-strike-on-odesa-region-enterprise/90020",
+          "publisher": "OMM",
+          "title": "Three killed in drone strike on Odesa region enterprise",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T21:43:19.193Z",
+          "finding": "Reports prosecutor statement: jet-powered drones heavily damaged industrial building and truck;3men died."
+        },
+        {
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065705/",
+          "publisher": "Ukrainska Pravda",
+          "title": "Russian forces strike private company in Odesa Oblast, killing three",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T21:43:19.193Z",
+          "finding": "Prosecutor updated toll3men aged36,61,66; damaged business and lorry."
+        }
+      ]
+    }
+  ],
   "submissions": [],
   "deferredIds": [],
   "failures": [],
