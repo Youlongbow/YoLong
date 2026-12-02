@@ -41,3 +41,5 @@ To revise an existing event, submit the same slug with the updated bilingual tex
 **Workflow operations:** successful runs write both archives and remove the input. Failed validation moves the draft and its reason to content/collector/rejected for correction. The separate site-build and live HTTP checks verify that Cloudflare accepted the updated content.
 
 **Production:** the unique ChatGPT editor follows [the editorial contract](../../docs/intelligence-editor-contract.md). Candidate-linked submissions require the version 2 editorial evidence object and a valid lease at their actual commit. The publisher alone updates the bilingual archive and processed candidate IDs.
+
+Aerial-drone attack reporting additionally uses top-level `incidentTypes: ["drone-attack"]`. Retain the sector category; this separate topic is available in the event list and map. See the editorial contract for scope and verification.

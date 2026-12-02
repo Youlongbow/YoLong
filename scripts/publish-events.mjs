@@ -42,6 +42,7 @@ for(const filename of filenames){
  if(seen.has(id))bad('Duplicate incoming slug: '+id);
  if(!dateOK(event.date))bad(id+': publication date must be YYYY-MM-DD');
  if(!allowedCategories.has(event.category))bad(id+': category invalid');
+ if(event.incidentTypes!==undefined&&(!Array.isArray(event.incidentTypes)||event.incidentTypes.some(t=>t!=='drone-attack')))bad(id+': invalid incidentTypes');
  if(!event.zh||!event.en)bad(id+': bilingual content required');
  for(const lang of ['zh','en']){
   const payload=event[lang];
@@ -56,6 +57,7 @@ for(const filename of filenames){
   if(payload.eventDate && (!dateOK(payload.eventDate)||payload.eventDate>event.date))bad(id+': '+lang+' invalid eventDate');
   const body={slug:id,date:event.date,region:clean(payload.region),category:event.category,title:clean(payload.title),summary:clean(payload.summary),body:clean(payload.body)};
   if(payload.eventDate)body.eventDate=payload.eventDate;
+  if(event.incidentTypes)body.incidentTypes=[...new Set(event.incidentTypes)];
   body.sourceUrls=articleUrls;
   if(ids.length)body.candidateIds=[...new Set([...(archives[lang].events.find(e=>e.slug===id)?.candidateIds||[]),...ids])];
   staged[lang]=body;

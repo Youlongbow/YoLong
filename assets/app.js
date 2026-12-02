@@ -1,3 +1,4 @@
+import {isDroneAttack,matchesEventCategory} from './security-topics.mjs';
 import { labMarkup, initLab } from './security-lab.js';
 import { initSharing } from './share.js';
 import { initGoogleAnalytics } from './analytics.js';
@@ -19,7 +20,7 @@ const apps={careers:'https://careers.ravenlong.com/',ops:'https://ops.ravenlong.
 const phrases={
  zh:{
   journal:'研究与观点',security:'安全动态',capabilities:'专业领域',platform:'业务平台',contact:'联系',
-  category:{personnel:'人员安全',energy:'能源与油气',maritime:'航运与港口',transport:'交通与物流',regulatory:'监管与社区',security:'地区安全'},
+  category:{drone:'无人机袭击',personnel:'人员安全',energy:'能源与油气',maritime:'航运与港口',transport:'交通与物流',regulatory:'监管与社区',security:'地区安全'},
   all:'全部类别',search:'搜索事件、国家、地区、来源或关键词',detail:'阅读完整分析',source:'原始来源',
   noResults:'没有找到符合条件的事件',archive:'已迁移 125 条中英文历史事件，内容来自原 RAVEN 安全动态栏目。最新入库事件日期为 2026 年 11 月 17 日。监测任务尚在向旧站发布，迁移期间请以原站为准。',
   snapshot:'历史档案 / 截至 2026-11-17', count:'事件总数',more:'加载更多',back:'返回事件档案',read:'阅读报告',
@@ -30,7 +31,7 @@ const phrases={
  },
  en:{
   journal:'Journal',security:'Security updates',capabilities:'Expertise',platform:'Platforms',contact:'Contact',
-  category:{personnel:'Personnel safety',energy:'Energy & oil and gas',maritime:'Maritime & ports',transport:'Transport & logistics',regulatory:'Regulatory & community',security:'Regional security'},
+  category:{drone:'Drone attacks',personnel:'Personnel safety',energy:'Energy & oil and gas',maritime:'Maritime & ports',transport:'Transport & logistics',regulatory:'Regulatory & community',security:'Regional security'},
   all:'All categories',search:'Search incidents, countries, regions and sources',detail:'Read full assessment',source:'Original sources',
   noResults:'No matching events',archive:'125 historical incidents have been migrated in Chinese and English from the original RAVEN monitor. The latest event in this archive is dated 17 November 2026. Monitoring continues on the original site during migration.',
   snapshot:'Historical archive / through 17 Nov 2026',count:'Total events',more:'Load more',back:'Back to event archive',read:'Read research',
@@ -261,7 +262,7 @@ function researchList(s,compact=false){
 function eventHref(e){return '/security/'+lang+'/'+e.slug+'/'}
 function eventCard(e){
  const summary=String(e.summary||'').slice(0,350);
- return '<article class="event"><div class="date">'+esc(e.date)+'<div>'+esc(e.region)+'</div></div><div><div class="meta">'+esc(txt.category[e.category]||txt.category.security)+' / RAVEN ARCHIVE</div><h3><a class="detail-link" href="'+eventHref(e)+'">'+esc(e.title)+'</a></h3><p>'+esc(summary)+'</p><a class="source detail-link" href="'+eventHref(e)+'">'+txt.detail+' ↗</a><button class="event-share" data-share-event="'+esc(e.slug)+'">'+(lang==='zh'?'分享':'Share')+'</button></div></article>';
+ return '<article class="event"><div class="date">'+esc(e.date)+'<div>'+esc(e.region)+'</div></div><div><div class="meta">'+esc((isDroneAttack(e)?txt.category.drone+' · ':'')+(txt.category[e.category]||txt.category.security))+' / RAVEN ARCHIVE</div><h3><a class="detail-link" href="'+eventHref(e)+'">'+esc(e.title)+'</a></h3><p>'+esc(summary)+'</p><a class="source detail-link" href="'+eventHref(e)+'">'+txt.detail+' ↗</a><button class="event-share" data-share-event="'+esc(e.slug)+'">'+(lang==='zh'?'分享':'Share')+'</button></div></article>';
 }
 function securityList(s,compact=false){
  const records=securityData?.events || [];
@@ -287,7 +288,7 @@ function securityDetail(){
  const record=securityData?.events.find(e=>e.slug===slug);
  if(!record)return '<section class="sec shell"><h2>404</h2><a href="/security/'+lang+'/">'+txt.back+'</a></section>';
  document.title=record.title+' · RAVEN';
- return articleHero(record.date+' / '+(txt.category[record.category]||txt.category.security),record.title,'/security/'+lang+'/',txt.back)+
+ return articleHero(record.date+' / '+((isDroneAttack(record)?txt.category.drone+' · ':'')+(txt.category[record.category]||txt.category.security)),record.title,'/security/'+lang+'/',txt.back)+
  '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / SECURITY INTELLIGENCE</p><div>'+esc(record.date)+'</div><div>'+esc(record.region)+'</div><div>'+txt.update+'</div></div>'+
  '<div class="article-content"><div class="article-intro">'+esc(txt.fullText)+'</div>'+richBody(record.body,oldHome[lang])+
  '<div class="article-end"><a href="/security/'+lang+'/">'+txt.back+' ←</a></div></div></article>';
@@ -475,7 +476,7 @@ function bind(){
  const render=()=>{
   matches=(securityData?.events||[]).filter(e=>{
    const q=search.value.toLocaleLowerCase().trim();
-   return (!mapSelection||mapSelection.has(e.slug))&&(!type.value||e.category===type.value)&&(!q||[e.title,e.summary,e.region,e.date,e.body].join(' ').toLocaleLowerCase().includes(q));
+   return (!mapSelection||mapSelection.has(e.slug))&&matchesEventCategory(e,type.value)&&(!q||[e.title,e.summary,e.region,e.date,e.body].join(' ').toLocaleLowerCase().includes(q));
   });
   list.innerHTML=matches.length?matches.slice(0,visible).map(eventCard).join(''):'<div class="empty">'+txt.noResults+'</div>';
   const counter=$('#match-count');if(counter)counter.textContent=txt.count+': '+matches.length+' / '+securityData.events.length;
@@ -484,6 +485,8 @@ function bind(){
  document.addEventListener('raven-map-filter',ev=>{mapSelection=new Set(ev.detail);visible=18;render()});
  search.addEventListener('input',()=>{visible=18;render()});
  type.addEventListener('change',()=>{visible=18;render()});
+ const initialCategory=new URLSearchParams(location.search).get('category');
+ if(initialCategory&&Object.hasOwn(txt.category,initialCategory)){type.value=initialCategory;render()}
  $('#load-more')?.addEventListener('click',()=>{visible+=18;render()});
 }
 function finishBrandTransition(){

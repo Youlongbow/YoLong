@@ -66,12 +66,15 @@ await Promise.all(mapResources.map(async ([name,url])=>{
   console.log('MAP_RESOURCE',name,bytes.length);
  }catch(err){console.warn('MAP_RESOURCE_FALLBACK',name,err.message)}
 }));
-const mapSource=readFileSync('assets/event-map.js');
+const topicSource=readFileSync('assets/security-topics.mjs');
+const topicFile='security-topics.'+createHash('sha256').update(topicSource).digest('hex').slice(0,12)+'.mjs';
+writeFileSync(join('dist','assets',topicFile),topicSource);
+const mapSource=Buffer.from(readFileSync('assets/event-map.js','utf8').replace('./security-topics.mjs','./'+topicFile));
 const mapRevision=createHash('sha256').update(mapSource).digest('hex').slice(0,12);
 const mapFile='event-map.'+mapRevision+'.js';
 writeFileSync(join('dist','assets',mapFile),mapSource);
 execFileSync(process.execPath,['--input-type=module','--check'],{input:mapSource,stdio:['pipe','inherit','inherit']});
-const appContent=appSource.replace(marker,'const CONTENT_DATA_REVISIONS='+JSON.stringify(revisions)+';').replace('./security-lab.js','./'+labFile).replace('./event-map.js','./'+mapFile);
+const appContent=appSource.replace('./security-topics.mjs','./'+topicFile).replace(marker,'const CONTENT_DATA_REVISIONS='+JSON.stringify(revisions)+';').replace('./security-lab.js','./'+labFile).replace('./event-map.js','./'+mapFile);
 const appRevision=createHash('sha256').update(appContent)
  .update(readFileSync('content/site.json'))
  .update(readFileSync('content/research-zh.json'))

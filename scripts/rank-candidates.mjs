@@ -1,3 +1,4 @@
+import {droneAttackLead} from '../assets/security-topics.mjs';
 import {canonicalUrl,eventSignals} from './candidate-identity.mjs';
 import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 const root='content/collector/';
@@ -81,11 +82,12 @@ const queue=uniquePending.map(x=>{
  const hits=rules.filter(([key, ,re])=>re.test(title)&&!(key==='operational-disruption'&&figurativeStrike)&&!(key==='personnel-security'&&figurativeHostage));
  const age=(now-Date.parse(x.published))/3600000;
  const signals=hits.map(([k])=>k);
+ if(droneAttackLead(title))signals.push('drone-attack-lead');
  const has=k=>signals.includes(k);
  const severity=has('personnel-security')?30:has('violent-incident')?25:has('operational-disruption')?15:0;
  const impact=Math.min(25,(has('operational-disruption')?15:0)+(has('industry')?10:0)+(has('personnel-security')?15:0));
  const timeliness=Number.isFinite(age)&&age>=0?Math.max(0,20-age/12):0;
- const focus=has('priority-project')?15:has('chinese-interest')?10:0;
+ const focus=has('priority-project')?15:has('chinese-interest')?10:has('drone-attack-lead')?10:0;
  const discoveryGrade=gradeSource(x.discoveryUrl);
  const declaredGrade=x.sourceHome?gradeSource(x.sourceHome):null;
  const sourceGrade={...discoveryGrade,discoveryDomain:discoveryGrade.domain,declaredPublisherDomain:declaredGrade?.domain??null,declaredPublisherType:declaredGrade?.type??null,declaredPublisherScore:declaredGrade?.score??null,provenance:discoveryGrade.type==='aggregator'?'aggregated-unverified':'direct-url'};
@@ -166,6 +168,8 @@ function take(items,limit){
  }
 }
 take(queue.filter(x=>x.priority==='P0'),60);
+// Reserve early review capacity for fresh drone-attack leads after all P0 items.
+take(queue.filter(x=>x.cohort==='recent'&&x.signals.includes('drone-attack-lead')),12);
 take(queue.filter(x=>x.cohort==='recent'&&x.relevance!=='low'),30);
 take(queue.filter(x=>x.cohort==='rolling'&&x.relevance!=='low'),8);
 take(queue.filter(x=>x.cohort==='backlog'&&x.relevance!=='low'),2);

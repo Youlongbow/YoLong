@@ -46,6 +46,15 @@ try{
  assert.ok(batch.reviewGroups.every(x=>x.related.length<=8));
  assert.ok(!existsSync(join(root,'editor-page-9999.json')));
  assert.equal(get('editor-page-recent-0001.json').queue.length,4);
+ // Isolated drone leads must follow P0 and retain ordinary coverage.
+ const original=get('pending.json');
+ put('pending.json',[...original,item('drone','Drone attack hits oil depot','https://reuters.com/drone')]);
+ run('rank-candidates.mjs');
+ const focused=get('editor-batch.json').queue;
+ assert.ok(focused.findIndex(x=>x.id==='c')<focused.findIndex(x=>x.id==='drone'));
+ assert.ok(focused.findIndex(x=>x.id==='drone')<focused.findIndex(x=>x.id==='a'));
+ put('pending.json',original);
+ run('rank-candidates.mjs');
  // Same article from different collectors gets one review slot and preserves aliases.
  const pending=get('pending.json');pending.push({...pending[0],id:'alias',discoveryUrl:pending[0].discoveryUrl+'?utm_source=other'});
  pending.push(item('fr','Grève en Guinée sur le chemin de fer de Simandou','https://example.com/fr'));

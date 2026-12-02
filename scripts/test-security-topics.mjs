@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {isDroneAttack,matchesEventCategory,droneAttackLead} from '../assets/security-topics.mjs';
+import {readFileSync} from 'node:fs';
+for(const title of ['Drone attack hits oil terminal','Russia strikes Ukraine with 77 attack drones','无人机袭击矿场','attaque de drones au Soudan'])assert.equal(droneAttackLead(title),true,title);
+for(const title of ['Company purchases surveillance drones','Drone flight training','New drone factory opens','Missile strike hits bus station'])assert.equal(droneAttackLead(title),false,title);
+assert.equal(isDroneAttack({title:'Drone attack headline',slug:'unreviewed'}),false);
+assert.equal(matchesEventCategory({category:'energy',incidentTypes:['drone-attack']},'drone'),true);
+assert.equal(matchesEventCategory({category:'energy',incidentTypes:['drone-attack']},'energy'),true);
+assert.equal(matchesEventCategory({category:'energy'},'drone'),false);
+const zh=JSON.parse(readFileSync('content/security-zh.json')).events,en=JSON.parse(readFileSync('content/security-en.json')).events;
+const ids=rows=>rows.filter(isDroneAttack).map(e=>e.slug).sort();
+assert.deepEqual(ids(zh),ids(en));
+assert.equal(ids(en).length,19);
+assert.equal(isDroneAttack({slug:'2026-11-23-libya-benghazi-russian-corvette-drone-strike'}),false);
+assert.equal(isDroneAttack({slug:'2026-12-02-ukraine-kharkiv-bus-station-strike'}),false);
+console.log('PASS: topic filtering, preserved sectors, bilingual historical assignments and discovery exclusions');
