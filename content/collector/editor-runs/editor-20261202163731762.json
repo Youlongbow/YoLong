@@ -90,6 +90,25 @@
           }
         }
       ]
+    },
+    {
+      "candidateIds": [
+        "e70593bc0cb59910fb10644d"
+      ],
+      "outcome": "excluded",
+      "deeplyChecked": true,
+      "checkedAt": "2026-12-02T16:48:19.285Z",
+      "reason": "DD News returned503. Underlying Reuters original opened:9August2026 Jazan refinery story with exactly matching headline and defence-pact context. Stale recirculation, not a new December2 drone strike; no submission.",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/energy/fire-extinguished-aramco-facility-jizan-saudi-arabia-says-2026-08-09/",
+          "publisher": "Reuters",
+          "title": "Yemen's Houthis attack Saudi refinery after kingdom signs defence pact",
+          "reportedDate": "2026-08-09",
+          "checkedAt": "2026-12-02T16:48:19.285Z",
+          "finding": "Original dated9August(updated10August); Houthis claimed drone attack and ministry reported extinguished fire. Historical story."
+        }
+      ]
     }
   ],
   "submissions": [
@@ -139,6 +158,13 @@
       "httpStatus": null,
       "response": "fatal: could not read Username for 'https://github.com': No such device or address",
       "alternative": "GitHub connector atomic tree/commit/ref"
+    },
+    {
+      "interface": "Python urllib",
+      "url": "https://ddnews.gov.in/en/yemens-houthis-attack-saudi-refinery-after-kingdom-signs-defence-pact/",
+      "httpStatus": 503,
+      "response": "Service Unavailable",
+      "alternative": "Reuters originating article opened via web.open"
     }
   ],
   "manualInterventions": 1,
