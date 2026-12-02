@@ -45,7 +45,7 @@
       "outcome": "qualified",
       "deeplyChecked": true,
       "checkedAt": "2026-12-02T21:43:19.193Z",
-      "reason": "Nationwide original opened. Recover previously rejected Kyiv event under current pinned candidate, same event slug; archive confirms no existing KyivDecember2record. Further sources retained only if their URLs are included identically in both payloads.",
+      "reason": "Nationwide original opened. Recover previously rejected Kyiv event under current pinned candidate, same event slug; archive confirms no existing KyivDecember2record. Further sources retained only if their URLs are included identically in both payloads. Latest actual original retrieved HTTP200: toll10,morethan50injured supersedes early8.",
       "sources": [
         {
           "url": "https://nationwideradiojm.com/german-embassy-in-kyiv-damaged-in-russian-drone-strike/",
@@ -54,6 +54,14 @@
           "reportedDate": "2026-12-02",
           "checkedAt": "2026-12-02T21:43:19.193Z",
           "finding": "Cites BBC:8killedanddozensinjured in Kyiv, embassy damage; previousdayBritishresidence distinct."
+        },
+        {
+          "url": "https://www.ukrinform.net/rubric-ato/4191073-kyiv-attack-death-toll-rises-to-10.html",
+          "publisher": "Ukrinform",
+          "title": "Kyiv attack death toll rises to 10",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T21:48:21.562Z",
+          "finding": "20:49 update cites State Emergency Service:10dead,morethan50injured,allfiresextinguished; Kyivcity distinct from surroundingregion."
         }
       ]
     },
@@ -106,6 +114,14 @@
       "httpStatus": 404,
       "response": "Not Found",
       "resolution": "Read authoritative docs/intelligence-editor-contract.md and inbox README instead; no code edits."
+    },
+    {
+      "at": "2026-12-02T21:48:21.562Z",
+      "interface": "source HTTP via urllib",
+      "url": "https://www.ngkoil.com/blog/povtorna-ataka-na-nizhynskyi-zhyrkombinat-2-hrudnia-2026",
+      "httpStatus": 403,
+      "response": "Forbidden",
+      "resolution": "Used actually retrieved Ukrinform company-statement report; did not assert direct company-page access."
     }
   ],
   "manualInterventions": 0,
