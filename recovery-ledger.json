@@ -1,6 +1,74 @@
 {
   "schemaVersion": 1,
   "tasks": {},
-  "observed_at": "2026-12-02T02:06:51.381550+00:00",
-  "watchdog_run_id": "46792510739"
+  "observed_at": "2026-12-02T02:38:39.994709+00:00",
+  "watchdog_run_id": "46796571163",
+  "observations": {
+    "publish-intelligence.yml:46687727076": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "46687727076",
+      "recovery_id": "observed-46687727076",
+      "failed_at": "2026-12-01T16:09:20Z",
+      "status": "delivery_verified",
+      "completion_verified": true,
+      "failed_archive_revision": "00b857bbed8af8676495a57f2f79490d76a6dfd8",
+      "pending_slugs": [
+        "2026-11-29-opec-energy-infrastructure-shipping-warning",
+        "2026-11-30-france-le-havre-port-towage-strikes"
+      ],
+      "recovery_method": "later-publication-run",
+      "recovery_run_id": "46697278099",
+      "archive_revision": "8f42985595b4cccd692ccf067caa0ffbe29c87f4",
+      "receipt_observed_at": "2026-12-01T16:57:15.597257+00:00",
+      "verified_slugs": [
+        "2026-11-29-opec-energy-infrastructure-shipping-warning",
+        "2026-11-30-france-le-havre-port-towage-strikes"
+      ]
+    },
+    "publish-intelligence.yml:46687677718": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "46687677718",
+      "recovery_id": "observed-46687677718",
+      "failed_at": "2026-12-01T16:09:05Z",
+      "status": "delivery_verified",
+      "completion_verified": true,
+      "failed_archive_revision": "9c5dae88d40ce298d61121844946a50240ceea25",
+      "pending_slugs": [
+        "2026-11-29-opec-energy-infrastructure-shipping-warning",
+        "2026-11-30-france-le-havre-port-towage-strikes"
+      ],
+      "recovery_method": "later-publication-run",
+      "recovery_run_id": "46697278099",
+      "archive_revision": "8f42985595b4cccd692ccf067caa0ffbe29c87f4",
+      "receipt_observed_at": "2026-12-01T16:57:15.597257+00:00",
+      "verified_slugs": [
+        "2026-11-29-opec-energy-infrastructure-shipping-warning",
+        "2026-11-30-france-le-havre-port-towage-strikes"
+      ]
+    },
+    "publish-intelligence.yml:46686782105": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "46686782105",
+      "recovery_id": "observed-46686782105",
+      "failed_at": "2026-12-01T16:04:36Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:46647890512": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "46647890512",
+      "recovery_id": "observed-46647890512",
+      "failed_at": "2026-12-01T12:36:59Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:46647881809": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "46647881809",
+      "recovery_id": "observed-46647881809",
+      "failed_at": "2026-12-01T12:36:56Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    }
+  }
 }
