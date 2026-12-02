@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 2,
+  "owner": "editor-20261202163731762",
+  "batchRevision": "298eca16cce7907a67f1b772b41681dfdede3234",
+  "collectionRunId": "46924076023",
+  "batchGenerated": "2026-12-02T16:18:00.767Z",
+  "startedAt": "2026-12-02T16:37:31.762Z",
+  "completedAt": null,
+  "leaseConfirmed": true,
+  "mode": "engineering-production-test",
+  "focus": "Global drone attacks; preserve all existing coverage; user requested independent drone-attack classification",
+  "urgentCandidateIds": [
+    "f9ecc5da8999991003e81870"
+  ],
+  "urgentOverflow": [],
+  "verifications": [],
+  "submissions": [],
+  "deferredIds": [],
+  "failures": [
+    {
+      "interface": "github.fetch_file",
+      "path": "content/collector/manifest.json",
+      "httpStatus": 404,
+      "response": "Not Found",
+      "alternative": "Read actual content/collector/editor-manifest.json successfully"
+    }
+  ],
+  "manualInterventions": 1,
+  "interventionEvidence": "User requested interactive continuation and drone classification; previous trial window already ended. No trial changes.",
+  "incrementalServiceCost": 0,
+  "costEvidence": "Existing ChatGPT/GitHub tools; no new paid APIs/models.",
+  "priorRunReconciliation": {
+    "owner": "editor-20261202105056235",
+    "receiptRun": "46924205961",
+    "records": [
+      {
+        "slug": "2026-12-02-ukraine-kharkiv-bus-station-strike",
+        "candidateIds": [
+          "b3614dcd86f49ee71854cb26"
+        ],
+        "commit": "d7ed29ba8f1f2f64e41d11525cf871f6202cc4d3",
+        "submittedAt": "2026-12-02T10:52:54.233Z",
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-12-02-russia-azov-anchorage-vessels-damaged",
+        "candidateIds": [
+          "0eb73e49bc3bf34396210d31"
+        ],
+        "commit": "5230b155017df51b535daa10e5714299d97cea57",
+        "submittedAt": "2026-12-02T10:53:34.334Z",
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-12-01-hormuz-mt-leader-crew-safety",
+        "candidateIds": [
+          "e745215befc089030972fc5b"
+        ],
+        "commit": "2dd3fd41f04e13f62a5bcb453dd642b7fc86c302",
+        "submittedAt": "2026-12-02T10:55:42.521Z",
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-12-02-iran-iif-contraction-operating-costs",
+        "candidateIds": [
+          "9d98a17d6a7684c3dc06027a",
+          "f0bc030f3ea82eb5c2242b82"
+        ],
+        "commit": "cd4f278f4997814ef96bafc65ec8bd612ad655d6",
+        "submittedAt": "2026-12-02T10:55:45.570Z",
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-11-29-cambodia-korea-desk-detention-reports",
+        "candidateIds": [
+          "b1e3f029b80c293075ca3936",
+          "b0ce0bc3cb48bb49c30f5ba1"
+        ],
+        "commit": "1eb5ffbcc644d67f1e015b1d1872a56f59602344",
+        "submittedAt": "2026-12-02T10:58:32.772Z",
+        "update": false,
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-11-30-haiti-grand-ravine-operation-movement-risk",
+        "candidateIds": [
+          "01579d1a8f79db5a7d38e6e5"
+        ],
+        "commit": "7a25e5c66d295bcfc639e916981e60d7d1327b80",
+        "submittedAt": "2026-12-02T10:58:36.197Z",
+        "update": false,
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-11-30-canada-nexcol-cyber-breach-restoration",
+        "candidateIds": [
+          "83ec82a812f3a17681df5097"
+        ],
+        "commit": "280a3f9e1d24b10aa15b72c45d6e60efb2d5fb22",
+        "submittedAt": "2026-12-02T10:58:39.536Z",
+        "update": true,
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-12-02-kuwait-shuaiba-inquiry-preparedness",
+        "candidateIds": [
+          "bba3898b1855d5e27b05e5cd"
+        ],
+        "commit": "b13f3f614078c21d9016fef3d68165e4dadd51f5",
+        "submittedAt": "2026-12-02T11:05:26.157Z",
+        "update": false,
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-11-29-ghana-tema-cocaine-cargo-integrity",
+        "candidateIds": [
+          "b1bb791d72949b8bc4c70b4d",
+          "06b9d4436f13ba1866b40fdd"
+        ],
+        "commit": "d77ee3004a0e6322ff76cbd0a0ece66e9830b984",
+        "submittedAt": "2026-12-02T11:05:29.409Z",
+        "update": false,
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-12-02-israel-iran-escalation-travel-contingency",
+        "candidateIds": [
+          "f780b6d548e0366c352c79c0"
+        ],
+        "commit": "226d31945c624ca55e169df45d918e392ce4baa0",
+        "submittedAt": "2026-12-02T11:05:32.109Z",
+        "update": false,
+        "verified": true,
+        "accepted": true
+      },
+      {
+        "slug": "2026-11-29-pakistan-kohlu-coal-miners-killed",
+        "candidateIds": [
+          "4876f7675d65beaf2e6b8455"
+        ],
+        "commit": "2b2dfdafc92d4a93c86c6d48a0ec2dddc2c8d13d",
+        "submittedAt": "2026-12-02T11:09:43.956Z",
+        "update": true,
+        "verified": true,
+        "accepted": true
+      }
+    ]
+  }
+}
