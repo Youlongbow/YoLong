@@ -13,7 +13,31 @@
     "f9ecc5da8999991003e81870"
   ],
   "urgentOverflow": [],
-  "verifications": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "f9ecc5da8999991003e81870"
+      ],
+      "sources": [
+        {
+          "url": "https://thebalochistanpost.net/2026/12/hrcp-calls-for-immediate-release-of-abducted-gwadar-port-employee/",
+          "publisher": "The Balochistan Post",
+          "title": "HRCP Calls for Immediate Release of Abducted Gwadar Port Employee",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T16:42:06.567Z",
+          "finding": "TBP reports HRCP appeal regarding Darakhan Saeed, Gwadar Port Authority employee, reportedly abducted in Surab on 1 December; family/local reports say driver also taken near Gidar at 10:30. Attributed report; no perpetrator established.",
+          "retrieval": {
+            "method": "Python urllib original HTML",
+            "httpStatus": 200
+          }
+        }
+      ],
+      "outcome": "qualified",
+      "deeplyChecked": true,
+      "reason": "P0 original opened through direct HTTP fallback. Incident date 1 December; reporting date 2 December. Archive checked for Gwadar/Surab/Darakhan.",
+      "checkedAt": "2026-12-02T16:42:06.567Z"
+    }
+  ],
   "submissions": [],
   "deferredIds": [],
   "failures": [
@@ -23,6 +47,14 @@
       "httpStatus": 404,
       "response": "Not Found",
       "alternative": "Read actual content/collector/editor-manifest.json successfully"
+    },
+    {
+      "interface": "web.open",
+      "url": "https://thebalochistanpost.net/2026/12/hrcp-calls-for-immediate-release-of-abducted-gwadar-port-employee/",
+      "httpStatus": null,
+      "response": "URL is not accessible via this tool",
+      "alternative": "Python urllib",
+      "alternativeHttpStatus": 200
     }
   ],
   "manualInterventions": 1,
