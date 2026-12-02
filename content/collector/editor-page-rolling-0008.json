@@ -1,13 +1,138 @@
 {
-  "collectionRunId": "46830997092",
+  "collectionRunId": "46861992860",
   "trialId": null,
-  "collectionObservedAt": "2026-12-02T07:14:46.569698+00:00",
+  "collectionObservedAt": "2026-12-02T10:32:04.046263+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-02T08:23:53.302Z",
+  "generated": "2026-12-02T10:32:37.137Z",
   "cohort": "rolling",
   "page": 8,
-  "pages": 160,
+  "pages": 168,
   "queue": [
+    {
+      "id": "c5810507a1d63be4258914d9",
+      "title": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+      "discoveryUrl": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-01T00:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.121416180555556,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "d780fafcf80696b310591b9f",
+      "title": "PERSPECTIVE: Oil Prices Unlikely to Fall as Houthi Attacks Threaten Saudi Export Routes, Middle East Expert Warns - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYno4ZG1kRXdsN1E5STFFZHFnZHZENl9helRxQ2JzT0F1dlQyYks1cTRsM1RwM29PaGF3WlJ6VDd3cm5WcWlmQldKMlpKdlNHR2RLMG9CYXBLdEFQRzA4YmRQUWVUTVluMEhLSVpyU09id3VYeGp3Ni1qMlVGY20zdjZkQnRKN3dzcFRGMkRIRGw4YjI0clUwaFNfMXFRQU9EUk1DSVljZ0VtcFFCYW9mR2ZmQXBkeldBYTU1RUxVREFPRDNLNHlmRFVn?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-30T22:47:57.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYno4ZG1kRXdsN1E5STFFZHFnZHZENl9helRxQ2JzT0F1dlQyYks1cTRsM1RwM29PaGF3WlJ6VDd3cm5WcWlmQldKMlpKdlNHR2RLMG9CYXBLdEFQRzA4YmRQUWVUTVluMEhLSVpyU09id3VYeGp3Ni1qMlVGY20zdjZkQnRKN3dzcFRGMkRIRGw4YjI0clUwaFNfMXFRQU9EUk1DSVljZ0VtcFFCYW9mR2ZmQXBkeldBYTU1RUxVREFPRDNLNHlmRFVn?oc=5"
+      },
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.021346736111113,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "93fa5f90d07f5462c5e900bf",
+      "title": "Houthis Attack Saudi Port of Jeddah and Two Gas Plants Amid Escalating Tensions - Data Portuaria",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3ozZFgtQUMwOUxMelZzUFc5MmpUSTg0T0ZrekdWS2NXc1FVb1dXVkxFZHMyS1BqUEZfT0o5TDgwQWZlLXNmNVVObG1jaWo5c0JSdFM5NW9CalNvZ080NWpEUXZUMzFaeWNUc1NVOXUwWXJuQ2JPUFhpRDRMUGxXejhtUnp6Yk9ZMk5lNWFPVlZid3FvS2RCbFVHOFBuMi1KZDB4V0thQ2VPN2JrSVJaMEd2eTJIaFg1Z1pwai10dm90emp2?oc=5",
+      "source": "Data Portuaria",
+      "published": "2026-11-30T21:25:20.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3ozZFgtQUMwOUxMelZzUFc5MmpUSTg0T0ZrekdWS2NXc1FVb1dXVkxFZHMyS1BqUEZfT0o5TDgwQWZlLXNmNVVObG1jaWo5c0JSdFM5NW9CalNvZ080NWpEUXZUMzFaeWNUc1NVOXUwWXJuQ2JPUFhpRDRMUGxXejhtUnp6Yk9ZMk5lNWFPVlZid3FvS2RCbFVHOFBuMi1KZDB4V0thQ2VPN2JrSVJaMEd2eTJIaFg1Z1pwai10dm90emp2?oc=5"
+      },
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.90660136574074,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "46c157076806554e653ffa88",
       "title": "Strait of Hormuz oil tanker explosion raises concerns over marine war risks - Beinsure",
@@ -42,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.05817659722222,
+        "timeliness": 16.87937914351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -79,7 +204,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.016880300925926,
+        "timeliness": 16.83808284722222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -121,7 +246,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.966880300925926,
+        "timeliness": 16.78808284722222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -163,7 +288,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.87898678240741,
+        "timeliness": 16.700189328703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -205,7 +330,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.82581548611111,
+        "timeliness": 16.64701803240741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -247,7 +372,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.780560856481483,
+        "timeliness": 16.601763402777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -284,7 +409,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.751903449074074,
+        "timeliness": 16.57310599537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -302,7 +427,7 @@
       "published": "2026-11-30T15:29:57+00:00",
       "query": "global port strike disruption",
       "aliasIds": [],
-      "score": 52,
+      "score": 51,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -321,7 +446,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.59181085648148,
+        "timeliness": 16.41301340277778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -363,7 +488,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.491880300925928,
+        "timeliness": 16.313082847222223,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "5581fd20ef3357a229e01f15",
+      "title": "Can WTI oil find direction near $83.00 despite continued attacks in Hormuz? - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXIxZkoxeEg2UEVvWFFpejBHd2hSSUs2VXo5YmNiblR3WU11UlhqNmw1T3ZZM09teUd0THZweEt2eVNtQ1pRLVFINUdId0xIZWRLNmRtcEFyNTQxaktrbkV3Y1k5OERWaVdxX3BPNl9hMFJ5MWdSTWhnakluZm5RZGdNSVJwY1BJVVZCVC0wX3VPSHFrOFBYNmtjcHJrRTVZX0YxcGpOWjJ1bTlmbklWOGhBSTg1aURkWnloNjVHR01oTmdJYk1lcEVwYUdoU21ERzY0RUI2dkE2al8zZnVQMw?oc=5",
+      "source": "www.tmgm.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXIxZkoxeEg2UEVvWFFpejBHd2hSSUs2VXo5YmNiblR3WU11UlhqNmw1T3ZZM09teUd0THZweEt2eVNtQ1pRLVFINUdId0xIZWRLNmRtcEFyNTQxaktrbkV3Y1k5OERWaVdxX3BPNl9hMFJ5MWdSTWhnakluZm5RZGdNSVJwY1BJVVZCVC0wX3VPSHFrOFBYNmtjcHJrRTVZX0YxcGpOWjJ1bTlmbklWOGhBSTg1aURkWnloNjVHR01oTmdJYk1lcEVwYUdoU21ERzY0RUI2dkE2al8zZnVQMw?oc=5"
+      },
+      "published": "2026-11-30T13:28:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.243893032407406,
         "focus": 0,
         "sourceReliability": null
       },
@@ -405,7 +572,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.369241412037038,
+        "timeliness": 16.190443958333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -447,7 +614,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.16410252314815,
+        "timeliness": 15.985305069444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -524,7 +691,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.065537708333334,
+        "timeliness": 15.886740254629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -566,7 +733,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.854033078703704,
+        "timeliness": 15.675235625,
         "focus": 0,
         "sourceReliability": null
       },
@@ -643,7 +810,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.839357152777778,
+        "timeliness": 15.660559699074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -685,7 +852,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.827991412037036,
+        "timeliness": 15.649193958333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -727,7 +894,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.789102523148149,
+        "timeliness": 15.610305069444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -769,179 +936,6 @@
         "a20235dd03fafe02ca01f6e0",
         "ab95b4364cb543700cb8d898",
         "003daa1e60879f1a481601f3"
-      ]
-    },
-    {
-      "id": "44d119cbe7181f3213bdfa2a",
-      "title": "Bangkok oil refinery closed until early January as firm reveals a failed heat exchanger caused explosion - Thai Examiner",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREtLQ2NvYkxhci1qQzlfa0VVRmJEZkdKdVA0N053U284VE95eVFlMzB3eHlLQktoTm5GLXF3VGxXUjhSMFlzVmh4WmNFVExrQVV3czI2NXdYWE5JdGdIWkxldjJKMlFXanNUUms3Tk9IM2l0ODJQOFQ5VjRoUXh2VEwxc081MW5takdoQ3JtYk9YdU5qZklNdENERlFhYWtfT3VoVk9uN1lwQXVfMjJadVJPdzQ4ZWxubVg5U2k3cFFuVUo4NXFhbVRZc0FBc2xSTEdsWi1pUHBlOEdZb3dkRXhsT090bFhSTTg0SU5kVERqeEp0LXRHdEln?oc=5",
-      "source": "Thai Examiner",
-      "published": "2026-11-30T05:12:04.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREtLQ2NvYkxhci1qQzlfa0VVRmJEZkdKdVA0N053U284VE95eVFlMzB3eHlLQktoTm5GLXF3VGxXUjhSMFlzVmh4WmNFVExrQVV3czI2NXdYWE5JdGdIWkxldjJKMlFXanNUUms3Tk9IM2l0ODJQOFQ5VjRoUXh2VEwxc081MW5takdoQ3JtYk9YdU5qZklNdENERlFhYWtfT3VoVk9uN1lwQXVfMjJadVJPdzQ4ZWxubVg5U2k3cFFuVUo4NXFhbVRZc0FBc2xSTEdsWi1pUHBlOEdZb3dkRXhsT090bFhSTTg0SU5kVERqeEp0LXRHdEln?oc=5"
-      },
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.733639560185186,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "2954730e77dc9334966cd124",
-      "title": "Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites - The National",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5",
-      "source": "The National",
-      "published": "2026-11-30T04:34:14.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.68109326388889,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "c5dae1c7c5c5b420729eb97e",
-      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Business Recorder",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OZmhwSDRlY3Yzb1F6S1NRZ1c3b2U0TjVlVWk5OVVHSUo2OXRwczQyQlpXdXRsRzUtdG1RSFc4WDlKNV93TWtzSnhQNjFuNGxo0gFWQVVfeXFMTjBlSFpweXVsVHEzR0xVdnpDSENhTTFlVDBJYktwX3MwRzczcDdLMXZ0Q1NYM09PLUtqaFZDcFZjVTV0UnZWQnJWOEpEZlNORVZBdmp2YXc?oc=5",
-      "source": "Business Recorder",
-      "published": "2026-11-30T03:30:39.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OZmhwSDRlY3Yzb1F6S1NRZ1c3b2U0TjVlVWk5OVVHSUo2OXRwczQyQlpXdXRsRzUtdG1RSFc4WDlKNV93TWtzSnhQNjFuNGxo0gFWQVVfeXFMTjBlSFpweXVsVHEzR0xVdnpDSENhTTFlVDBJYktwX3MwRzczcDdLMXZ0Q1NYM09PLUtqaFZDcFZjVTV0UnZWQnJWOEpEZlNORVZBdmp2YXc?oc=5"
-      },
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.592783078703704,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "cf9b6d26a67b296ba1708247",
-        "5fccdd89fe0cc231c1b65c94",
-        "24f55aa783e77b8ecfe42d6b"
-      ]
-    },
-    {
-      "id": "122d5218c0dcca5042f5fb0c",
-      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port, Asia News - AsiaOne.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVVHQ0U5WE1yWVQyeWdjRlgwM0VCT3U2LURvc0stUndiSTdkNi1McmlRQkJsTi05SGxGeERZOXVETkVsR2o5VDRBWmVfMUM0N1AwbDFXVnVHa010RnNjSVgtTWNMS3pmVmdQMlJvWnMxQ1dyNmE3N3pNTmJuYWhJeHFoUkJtY3JKaXM5ODFJbV8?oc=5",
-      "source": "AsiaOne.com",
-      "published": "2026-11-30T03:00:18.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVVHQ0U5WE1yWVQyeWdjRlgwM0VCT3U2LURvc0stUndiSTdkNi1McmlRQkJsTi05SGxGeERZOXVETkVsR2o5VDRBWmVfMUM0N1AwbDFXVnVHa010RnNjSVgtTWNMS3pmVmdQMlJvWnMxQ1dyNmE3N3pNTmJuYWhJeHFoUkJtY3JKaXM5ODFJbV8?oc=5"
-      },
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.550630300925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]
