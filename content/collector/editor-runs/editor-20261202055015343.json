@@ -45,6 +45,24 @@
       "outcome": "qualified",
       "reason": "New disclosure concerning mining-security contractor with former military service; original Russian investigation and English report opened; no archive match. Use explicit allegation attribution and historical incident date.",
       "checkedAt": "2026-12-02T05:51:16.923Z"
+    },
+    {
+      "candidateIds": [
+        "bfaaee9ae335331756314488"
+      ],
+      "sources": [
+        {
+          "url": "https://www.myjoyonline.com/sam-george-assures-parliament-of-full-disclosure-on-banking-cyberattacks/",
+          "publisher": "MyJoyOnline",
+          "title": "Sam George assures Parliament of full disclosure on banking cyberattacks",
+          "reportedDate": "2026-12-01",
+          "checkedAt": "2026-12-02T05:52:06.466Z",
+          "finding": "Reports late-November mobile/online banking disruption and temporary transaction limits; Sam George promised parliamentary briefing and said a preliminary report was requested within seven days. Article inconsistently identifies his role; omit role."
+        }
+      ],
+      "outcome": "qualified",
+      "reason": "Original report read; no Ghana banking incident in archive. Keep bank restrictions attributed to article; official BoG page timed out.",
+      "checkedAt": "2026-12-02T05:52:06.466Z"
     }
   ],
   "submissions": [
@@ -69,6 +87,15 @@
       "response": "Forbidden",
       "alternative": "IISS primary report opened; this candidate concerns Espreso commentary and cannot be treated as same report.",
       "at": "2026-12-02T05:50:57.626Z"
+    },
+    {
+      "candidateId": "bfaaee9ae335331756314488",
+      "interface": "web.open",
+      "url": "https://www.bog.gov.gh/news/press-release-recent-cyber-attacks-and-service-disruptions-measures-to-safeguard-the-financial-system-and-protect-customers-funds/",
+      "httpStatus": 400,
+      "response": "Timeout fetching (retrieval service response; origin status unknown)",
+      "alternative": "Opened MyJoyOnline original reporting; avoid claiming primary notice independently verified.",
+      "at": "2026-12-02T05:52:06.466Z"
     }
   ],
   "manualInterventions": 1,
