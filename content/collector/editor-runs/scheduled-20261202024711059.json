@@ -12,7 +12,45 @@
     "0850c0bcbd45fe2b067b7559",
     "8effb0ca463bb130df684e93"
   ],
-  "verifications": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "0850c0bcbd45fe2b067b7559"
+      ],
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+          "publisher": "Global Affairs Canada",
+          "title": "Statement by Minister of Foreign Affairs on cyber security breach",
+          "reportedDate": "2026-11-30",
+          "checkedAt": "2026-12-02T02:48:59.055Z",
+          "finding": "Official statement: breach discovered 25 November, NEXCOL temporarily offline, all services restored 28 November; affected-user notification directed 30 November. AI involvement described as apparent, no actor attribution."
+        }
+      ],
+      "outcome": "qualified",
+      "reason": "Original government statement confirms operational interruption and restoration; archive search found no existing NEXCOL event.",
+      "checkedAt": "2026-12-02T02:48:59.055Z"
+    },
+    {
+      "candidateIds": [
+        "8effb0ca463bb130df684e93"
+      ],
+      "sources": [
+        {
+          "url": "https://organiser.org/2026/11/29/429743/international/six-men-including-former-pakistan-army-personnel-abducted-shot-dead-by-bla-in-chagai-district/amp/",
+          "publisher": "Organiser",
+          "title": "Six men, including former Pakistan Army personnel, abducted & shot dead by BLA in Chagai district",
+          "reportedDate": "2026-11-29",
+          "checkedAt": "2026-12-02T02:48:59.055Z",
+          "finding": "Reprints BLA claim about six mining-site captives; matches existing Chagai record, which already includes later police body-recovery report."
+        }
+      ],
+      "outcome": "duplicate",
+      "reason": "Same six victims, mining-site abduction and BLA claim already covered under 2026-11-19-chagai-los-mining-site-seizure; older claim adds no verified later development.",
+      "existingSlug": "2026-11-19-chagai-los-mining-site-seizure",
+      "checkedAt": "2026-12-02T02:48:59.055Z"
+    }
+  ],
   "submissions": [],
   "deferredIds": [],
   "failures": [],
