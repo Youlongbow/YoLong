@@ -67,6 +67,29 @@
           "finding": "Corroborates Air Force77/57 overnight figures. Aggregate10dead107injured spans Dec1–2 and mixed weapons; excluded from drone-only tally."
         }
       ]
+    },
+    {
+      "candidateIds": [
+        "4b64ea7bbe252366bc3eed9d"
+      ],
+      "outcome": "qualified",
+      "deeplyChecked": true,
+      "checkedAt": "2026-12-02T16:46:12.493Z",
+      "reason": "France24 inaccessible (direct HTTP403). Opened original Al Jazeera/AFP reporting by direct HTTP200. Bryansk civilian vehicle strike is a different location/impact from previously archived Azov vessels. Russian official casualty and interception claims remain attributed.",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+          "publisher": "Al Jazeera / AFP",
+          "title": "Russian attacks across Ukraine kill at least 14, including eight in Kyiv",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T16:46:12.493Z",
+          "finding": "Governor Yegor Kovalchuk reports three killed when an explosive drone hit a civilian vehicle in Bryansk. Russia's MoD separately claims852 drones downed across many regions. Azov damage already archived.",
+          "retrieval": {
+            "method": "Python urllib",
+            "httpStatus": 200
+          }
+        }
+      ]
     }
   ],
   "submissions": [
@@ -95,6 +118,19 @@
       "response": "URL is not accessible via this tool",
       "alternative": "Python urllib",
       "alternativeHttpStatus": 200
+    },
+    {
+      "interface": "Python urllib",
+      "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
+      "httpStatus": 403,
+      "response": "Forbidden",
+      "alternative": "Al Jazeera/AFP original HTTP200"
+    },
+    {
+      "interface": "git push origin HEAD:main",
+      "httpStatus": null,
+      "response": "fatal: could not read Username for 'https://github.com': No such device or address",
+      "alternative": "GitHub connector atomic tree/commit/ref"
     }
   ],
   "manualInterventions": 1,
