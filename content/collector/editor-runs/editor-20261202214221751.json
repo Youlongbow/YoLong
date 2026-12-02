@@ -127,6 +127,23 @@
           "response": "Forbidden"
         }
       ]
+    },
+    {
+      "candidateIds": [
+        "b53700e3102b236fdc79b79d"
+      ],
+      "outcome": "deferred-source-unavailable",
+      "deeplyChecked": false,
+      "checkedAt": "2026-12-02T21:51:31.142Z",
+      "reason": "web.open failedHTTPunspecified; direct originalHTTP403. Fullsource notread, witness and group claims remain unverified.",
+      "sources": [],
+      "attempts": [
+        {
+          "url": "https://eastleighvoice.co.ke/headlines/430435/fighter-jet-among-military-equipment-damaged-in-drone-strike-on-ethiopias-bahir-dar-air-base",
+          "httpStatus": 403,
+          "response": "Forbidden"
+        }
+      ]
     }
   ],
   "submissions": [
@@ -169,7 +186,8 @@
     }
   ],
   "deferredIds": [
-    "069624dc3ca3d966f686424a"
+    "069624dc3ca3d966f686424a",
+    "b53700e3102b236fdc79b79d"
   ],
   "failures": [
     {
