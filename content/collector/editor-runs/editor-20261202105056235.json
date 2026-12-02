@@ -5,7 +5,7 @@
   "collectionRunId": "46861992860",
   "batchGenerated": "2026-12-02T10:32:37.137Z",
   "startedAt": "2026-12-02T10:50:56.235Z",
-  "completedAt": null,
+  "completedAt": "2026-12-02T16:48:00.913Z",
   "leaseConfirmed": true,
   "mode": "engineering-production-test",
   "urgentCandidateIds": [],
@@ -803,5 +803,105 @@
     ],
     "sampleArticle": "https://www.ravenlong.com/security/zh/2026-12-02-ukraine-kharkiv-bus-station-strike/",
     "note": "Actual browser content rendered successfully after search-tool inaccessible responses and shell HTTP 403. Initial Kohlu archive remained old version; not counted yet."
+  },
+  "completionStatus": "interrupted-run-reconciled",
+  "reconciledAt": "2026-12-02T16:48:00.913Z",
+  "reconciliationNote": "Editorial work stopped after last recorded checkpoint; this completion timestamp is the later reconciliation time, not fabricated earlier completion. Expired prior lease was superseded; no attempt to release a different owner's lease.",
+  "counts": {
+    "reviewRecords": 24,
+    "deeplyCheckedUniqueCandidates": 19,
+    "submittedEvents": 11,
+    "newEvents": 9,
+    "updates": 2,
+    "verifiedPublications": 11
+  },
+  "targetAssessment": {
+    "deepCheckTargetPerHour": 30,
+    "met": false,
+    "reason": "21 original-source reviews completed; three original sources unreadable. No formal uninterrupted sixty-minute trial was run."
+  },
+  "publicationReceipts": {
+    "observedAt": "2026-12-02T16:18:09.968356+00:00",
+    "receiptRunId": "46924205961",
+    "archiveRevision": "298eca16cce7907a67f1b772b41681dfdede3234",
+    "submissions": [
+      {
+        "slug": "2026-12-02-ukraine-kharkiv-bus-station-strike",
+        "submissionCommit": "d7ed29ba8f1f2f64e41d11525cf871f6202cc4d3",
+        "acceptedRunId": "46865634014",
+        "acceptedAt": "2026-12-02T10:55:56.991761+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-12-02-russia-azov-anchorage-vessels-damaged",
+        "submissionCommit": "5230b155017df51b535daa10e5714299d97cea57",
+        "acceptedRunId": "46866109937",
+        "acceptedAt": "2026-12-02T10:59:10.426501+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-12-01-hormuz-mt-leader-crew-safety",
+        "submissionCommit": "2dd3fd41f04e13f62a5bcb453dd642b7fc86c302",
+        "acceptedRunId": "46866109937",
+        "acceptedAt": "2026-12-02T10:59:10.426501+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-12-02-iran-iif-contraction-operating-costs",
+        "submissionCommit": "cd4f278f4997814ef96bafc65ec8bd612ad655d6",
+        "acceptedRunId": "46866109937",
+        "acceptedAt": "2026-12-02T10:59:10.426501+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-11-29-cambodia-korea-desk-detention-reports",
+        "submissionCommit": "1eb5ffbcc644d67f1e015b1d1872a56f59602344",
+        "acceptedRunId": "46866583243",
+        "acceptedAt": "2026-12-02T11:02:16.540960+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-11-30-haiti-grand-ravine-operation-movement-risk",
+        "submissionCommit": "7a25e5c66d295bcfc639e916981e60d7d1327b80",
+        "acceptedRunId": "46866583243",
+        "acceptedAt": "2026-12-02T11:02:16.540960+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-11-30-canada-nexcol-cyber-breach-restoration",
+        "submissionCommit": "280a3f9e1d24b10aa15b72c45d6e60efb2d5fb22",
+        "acceptedRunId": "46866583243",
+        "acceptedAt": "2026-12-02T11:02:16.540960+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-12-02-kuwait-shuaiba-inquiry-preparedness",
+        "submissionCommit": "b13f3f614078c21d9016fef3d68165e4dadd51f5",
+        "acceptedRunId": "46867722121",
+        "acceptedAt": "2026-12-02T11:09:28.761483+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-11-29-ghana-tema-cocaine-cargo-integrity",
+        "submissionCommit": "d77ee3004a0e6322ff76cbd0a0ece66e9830b984",
+        "acceptedRunId": "46867722121",
+        "acceptedAt": "2026-12-02T11:09:28.761483+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-12-02-israel-iran-escalation-travel-contingency",
+        "submissionCommit": "226d31945c624ca55e169df45d918e392ce4baa0",
+        "acceptedRunId": "46867722121",
+        "acceptedAt": "2026-12-02T11:09:28.761483+00:00",
+        "verified": true
+      },
+      {
+        "slug": "2026-11-29-pakistan-kohlu-coal-miners-killed",
+        "submissionCommit": "2b2dfdafc92d4a93c86c6d48a0ec2dddc2c8d13d",
+        "acceptedRunId": "46867738709",
+        "acceptedAt": "2026-12-02T11:12:40.598922+00:00",
+        "verified": true
+      }
+    ]
   }
 }
