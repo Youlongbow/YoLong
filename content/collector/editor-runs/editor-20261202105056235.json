@@ -809,11 +809,12 @@
   "reconciliationNote": "Editorial work stopped after last recorded checkpoint; this completion timestamp is the later reconciliation time, not fabricated earlier completion. Expired prior lease was superseded; no attempt to release a different owner's lease.",
   "counts": {
     "reviewRecords": 24,
-    "deeplyCheckedUniqueCandidates": 19,
+    "deeplyCheckedUniqueCandidates": 21,
     "submittedEvents": 11,
     "newEvents": 9,
     "updates": 2,
-    "verifiedPublications": 11
+    "verifiedPublications": 11,
+    "basis": "24 unique review records minus three explicitly unreadable originals (NilePost, UATV, Upstream); aliases counted once. Remaining records document original or alternate-originating reports actually opened. This reconciliation adds no new checks."
   },
   "targetAssessment": {
     "deepCheckTargetPerHour": 30,
