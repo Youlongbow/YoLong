@@ -137,5 +137,14 @@
   "manualInterventions": 0,
   "interventionEvidence": "No user actions during this scheduled run; continuing previously authorized production.",
   "incrementalServiceCost": 0,
-  "costEvidence": "Only existing connectors and search tools; no purchased services or external models."
+  "costEvidence": "Only existing connectors and search tools; no purchased services or external models.",
+  "coverageChecks": [
+    {
+      "scope": "Simandou and Chinese-linked projects",
+      "checkedAt": "2026-12-02T21:49:29.380Z",
+      "url": "https://simfer-sa.com/en/media-centre/press-releases/",
+      "finding": "Actual official index opened; latest listed release November18; no December2release on index. Discovery check only, not deep candidate verification or proof no incidents.",
+      "deeplyChecked": false
+    }
+  ]
 }
