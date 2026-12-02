@@ -100,6 +100,14 @@
       ],
       "commit": "b809e49455cb1dc026a1d84b6055f4f16ed04eab",
       "submittedAt": "2026-12-02T16:42:43.863Z"
+    },
+    {
+      "slug": "2026-12-02-ukraine-overnight-drone-wave",
+      "candidateIds": [
+        "38189e259428fc284c518cc7"
+      ],
+      "commit": "92dc51e4623ec52c0ff54b3bee51f44772e9a039",
+      "submittedAt": "2026-12-02T16:47:17.242Z"
     }
   ],
   "deferredIds": [],
@@ -262,5 +270,30 @@
         "accepted": true
       }
     ]
+  },
+  "engineering": {
+    "commit": "468b6bcc6c4b6dacbcd45effec2c6211ee4a599d",
+    "tests": [
+      "test-security-topics PASS",
+      "test-editor-queue PASS after test ordering correction",
+      "test-publish-events PASS",
+      "test-publish PASS",
+      "build PASS"
+    ],
+    "files": [
+      "assets/app.js",
+      "assets/event-map.js",
+      "assets/security-topics.mjs",
+      "content/inbox/README.md",
+      "docs/intelligence-editor-contract.md",
+      "intelligence-ops/config.json",
+      "scripts/build.mjs",
+      "scripts/publish-events.mjs",
+      "scripts/rank-candidates.mjs",
+      "scripts/test-editor-queue.mjs",
+      "scripts/test-publish-events.mjs",
+      "scripts/test-security-topics.mjs"
+    ],
+    "formalTrialChanged": false
   }
 }
