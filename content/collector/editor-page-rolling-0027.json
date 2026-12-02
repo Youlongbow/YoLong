@@ -1,68 +1,632 @@
 {
-  "collectionRunId": "46924076023",
+  "collectionRunId": "46945373702",
   "trialId": null,
-  "collectionObservedAt": "2026-12-02T16:17:30.488628+00:00",
+  "collectionObservedAt": "2026-12-02T18:56:50.052147+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-02T17:31:09.584Z",
+  "generated": "2026-12-02T18:57:25.981Z",
   "cohort": "rolling",
   "page": 27,
-  "pages": 190,
+  "pages": 200,
   "queue": [
     {
-      "id": "6ac310bd10938d3c9afa5fb9",
-      "title": "Xi Jinping tells North Korea's Kim Jong Un he has China's 'steadfast support'",
-      "discoveryUrl": "https://www.dawn.com/news/2048311/xi-jinping-tells-north-koreas-kim-jong-un-he-has-chinas-steadfast-support",
-      "source": "DAWN",
-      "published": "2026-12-01T13:10:37.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048311/xi-jinping-tells-north-koreas-kim-jong-un-he-has-chinas-steadfast-support",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 34,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 17.638202916666668,
-        "focus": 10,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "22f04ad8d42e4690d9bd9ce7",
-      "title": "Thailand to Ban Export of Chemicals Used in Myanmar Rare Earth Mining: How Much Will It Affect China's Supply? - XenoSpectrum",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VTzJGRU9Eb0QzX0FFdlNhSUdrZHNlRUkycWJKdkFhZ1AwMW1uRXoxRkMzT2RydWREZHpYZUVsd29RZmpnMktPTVNhbkdCLUhhWGRIT3BkYWg5S3J1ZldsZHZCM0hqcWw3M3hXNk1ldWgxaHp0ZTFTZ0x3?oc=5",
-      "source": "XenoSpectrum",
-      "published": "2026-11-29T23:31:00.000Z",
+      "id": "5ffb9b9cfd9133e7cbf8e070",
+      "title": "Russian Attacks on Ukraine’s Food Infrastructure Surge as Canada Invokes Stalin’s Legacy. - Ukraine Business News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGxTTHFoM082OVZ3Y3FhRC1nTVRLMDkxTndpZFoxSW1VT2Q1b256SUVuM2J4RW5TUUNKZFZsXzUwVUhSSHViNlRVUlFONzduaTVEaFRUb3pBUWFsSFlaU1hsREc3b0NsbHUyYjI4WkF2eVhVSll5dTE1S3EyR2hIMnFzR0F4aUR5YTFkMkQwWGZZYWFJamEtZk1HRV9EaHlhRnVLdXZPSdIBrwFBVV95cUxONFdGV1l0SHZ2dHRyQTBObWktWU5qNWEtZm4xcWVicTVBQnM3Qm91eWtDaXBySTNwalZPX1k2ZkVvNVprWjNxZ0kzMFltTXB1ZFhrV0F3c0V0SDJTb0NsUmlsZlVVQ0VoWG5DTmcwLTZnTUF6bEpWcUpfeEFGSVMxem9LN1lLRjZ2djVYejRiT3AweGhLZXBjcWxISWlaaUpTSUE1ODJfNzN6QkJ3M2ZN?oc=5",
+      "source": "Ukraine Business News",
+      "published": "2026-11-29T23:16:28.000Z",
       "query": "global-127",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VTzJGRU9Eb0QzX0FFdlNhSUdrZHNlRUkycWJKdkFhZ1AwMW1uRXoxRkMzT2RydWREZHpYZUVsd29RZmpnMktPTVNhbkdCLUhhWGRIT3BkYWg5S3J1ZldsZHZCM0hqcWw3M3hXNk1ldWgxaHp0ZTFTZ0x3?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGxTTHFoM082OVZ3Y3FhRC1nTVRLMDkxTndpZFoxSW1VT2Q1b256SUVuM2J4RW5TUUNKZFZsXzUwVUhSSHViNlRVUlFONzduaTVEaFRUb3pBUWFsSFlaU1hsREc3b0NsbHUyYjI4WkF2eVhVSll5dTE1S3EyR2hIMnFzR0F4aUR5YTFkMkQwWGZZYWFJamEtZk1HRV9EaHlhRnVLdXZPSdIBrwFBVV95cUxONFdGV1l0SHZ2dHRyQTBObWktWU5qNWEtZm4xcWVicTVBQnM3Qm91eWtDaXBySTNwalZPX1k2ZkVvNVprWjNxZ0kzMFltTXB1ZFhrV0F3c0V0SDJTb0NsUmlsZlVVQ0VoWG5DTmcwLTZnTUF6bEpWcUpfeEFGSVMxem9LN1lLRjZ2djVYejRiT3AweGhLZXBjcWxISWlaaUpTSUE1ODJfNzN6QkJ3M2ZN?oc=5"
       },
       "aliasIds": [],
-      "score": 34,
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.359828749999998,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "439f2e6e60d5a8c63b8a0f37",
+        "829e77c6d499d1a53f0df4d8",
+        "21d28ae8dbb31fadee22a9dc",
+        "0eccfa1f424984daacdcf3ac",
+        "96d592704c449672dd3588dd",
+        "c499fccc8d2a398bfeaf8ebd",
+        "c2c5fb479a87ce018af6d5cc",
+        "01654779a4eb0de6a054f91d",
+        "e57e38c8916c07928255c1da",
+        "457281bfeed85655eb777af9",
+        "8d5d18337e846c02aebeb277",
+        "9de3dfd9601abbfb4d0974a8",
+        "be201d363daef55d8c9bfbf0",
+        "da2d88944e491a57ae6c4a1c",
+        "52eebb84e7cef9a29e7046e0",
+        "2a06a34569cc0fa73756c487",
+        "8cb5bd5b065d959c4e65dc52",
+        "b6d4556a530ec9fc3f58789d",
+        "a2649f1046a1dba02e5a967d",
+        "e45090f9264fe86cbf83415c",
+        "cbb21e4e2c69af520ad0c49b",
+        "957d5f52f65b4e8c1ee0b638",
+        "a20235dd03fafe02ca01f6e0",
+        "984f00b05e1713a103a74544",
+        "1c32f57b9cba69bdbf84ccc1",
+        "2adfca9cd8ec9ce599f32505",
+        "4430de606617ea87e00bb9b2",
+        "64985ca22627a63cfc5c77c8",
+        "9504afebe626e7122ab2cccb",
+        "4bc803393bb52b701fa52727",
+        "522d4f356c785aa01806806b",
+        "002af245f0fda7cdf18f9014",
+        "f888a2307f4583ef74f84131",
+        "a5a62061541f420c87dacb3f",
+        "dc5ac47ca5f460a204887616",
+        "35815b061267cf91df09f82a",
+        "8df9dbf840c12044e9afe1bb",
+        "e2de83f207cc111081bf75ce",
+        "ad0fbe331ee6bb31657c1ec1",
+        "195152f6d951ef973b212cc4",
+        "ab95b4364cb543700cb8d898",
+        "003daa1e60879f1a481601f3",
+        "191e00949b0099f798f74555",
+        "12b0e3eee350c43bcb9a8f33"
+      ]
+    },
+    {
+      "id": "aa40ef4b9ba77da6a813df8c",
+      "title": "Cyber Security Authority warns banks over payment system attacks - NewsGhana",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGFuTVdSWGc2Q3VUN2ptaV9IbWRNQUlQTVR2MWZyMUhOWmc4MTVhMFdUTUo2dndocjJOdkhmOHVpTHI4S0ZNNXJPQ2dRaVNMb0RrUkN6aEpNTkVrV21WemFFaEhFWUdHazBUa09uQzJyOXREeUJlOEszVC1lYVpIZ3Y0a0sxb29ZNzN1alA2dHRZdU5M?oc=5",
+      "source": "NewsGhana",
+      "published": "2026-11-29T22:23:53.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGFuTVdSWGc2Q3VUN2ptaV9IbWRNQUlQTVR2MWZyMUhOWmc4MTVhMFdUTUo2dndocjJOdkhmOHVpTHI4S0ZNNXJPQ2dRaVNMb0RrUkN6aEpNTkVrV21WemFFaEhFWUdHazBUa09uQzJyOXREeUJlOEszVC1lYVpIZ3Y0a0sxb29ZNzN1alA2dHRZdU5M?oc=5"
+      },
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.286796342592591,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "eaa149008cd41986b62f2ab7",
+      "title": "Crises escalate in Afghanistan between the Badakhshan attack and the Kunar explosion - صوت الإمارات",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ19kWko1Z0VSQ2xRczRDUnlId2VwTjZiTFV3VG1fVWdTN1dnd0ZhM1JwN0JNdzBvdHdtdjBLM2tDTlBjRG9xUkp2X1dTNXA3NFVTeWR3bjY1QTVMdThvdHVDdHAzY3RHYmQ1M1VMb2g3V3Rfc3Ntelpial95UjlteVYyaE1CRWd0TmFTazI0VF9XVzNRWktxdngtclNocnllYkJCc3FmQ01sYUlySEhHMng4blY2bC1lTnJuc0VNSU02YTc4R1BINHd6QlBhTzBYOEo1M0loNVBGM1lOdkJ6Z2pEYXQzTjJUTnJ4Zmo3NG5MWFRJektBVGhxeVZndnAtRXVzUTBQc2VXLVE?oc=5",
+      "source": "صوت الإمارات",
+      "published": "2026-11-29T21:45:03.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ19kWko1Z0VSQ2xRczRDUnlId2VwTjZiTFV3VG1fVWdTN1dnd0ZhM1JwN0JNdzBvdHdtdjBLM2tDTlBjRG9xUkp2X1dTNXA3NFVTeWR3bjY1QTVMdThvdHVDdHAzY3RHYmQ1M1VMb2g3V3Rfc3Ntelpial95UjlteVYyaE1CRWd0TmFTazI0VF9XVzNRWktxdngtclNocnllYkJCc3FmQ01sYUlySEhHMng4blY2bC1lTnJuc0VNSU02YTc4R1BINHd6QlBhTzBYOEo1M0loNVBGM1lOdkJ6Z2pEYXQzTjJUTnJ4Zmo3NG5MWFRJektBVGhxeVZndnAtRXVzUTBQc2VXLVE?oc=5"
+      },
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.232861157407406,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "368d0190939aec86977babd0",
+      "title": "SEC Deputy Director-General speaks on recent cyberattacks - GhanaWeb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUx6eTR6VHlNd3RTTDZBVkRFZDJocFlHVlRKYWtoam0yRHl2M3Y5cUZzVldIMWZyT2UxNEVGQ0YzYVdqUVZUX3dfY3FuRDgtMnZGakgwc25WWXVoVjZwRVUyU3FYQVhRVHZyejBZQzl1VER3cFRvbnQyVi1vX3dfcE1uTWNyX0ZieFVlQ1VTRU5pd3djTEJCRmY0ZWtOSHd5eFVxR1pyRkRWTVNOZk5aMktTMA?oc=5",
+      "source": "GhanaWeb",
+      "published": "2026-11-29T21:26:24.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUx6eTR6VHlNd3RTTDZBVkRFZDJocFlHVlRKYWtoam0yRHl2M3Y5cUZzVldIMWZyT2UxNEVGQ0YzYVdqUVZUX3dfY3FuRDgtMnZGakgwc25WWXVoVjZwRVUyU3FYQVhRVHZyejBZQzl1VER3cFRvbnQyVi1vX3dfcE1uTWNyX0ZieFVlQ1VTRU5pd3djTEJCRmY0ZWtOSHd5eFVxR1pyRkRWTVNOZk5aMktTMA?oc=5"
+      },
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.20695837962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "e9e184d53c0d837d86ed6afc",
+      "title": "Russian attacks kill three and injure 16 across four Ukrainian regions - Новини про права людини",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlV4TFo2b0R1R2IyVE1iOXQxVjRBSE5VRHFTUjUtc0I4N0tLbU5RbWhQdFA2bU1TTUJNZUdXMmY1blhPVUNfYWNPTzFFRVh4ZFp0cVk1d1JqM3ZtWWcwczVvekFXY1dDV1JzSVg2bWV2R0JVNFFlaGlzWk5VX1FIMWIzeFNxVGx3N2FrRmcwa0FLa2RMTFJjU1dpX1hMYUt1WTNj?oc=5",
+      "source": "Новини про права людини",
+      "sourceHome": "https://zmina.info",
+      "published": "2026-11-29T21:19:15+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "zmina.info",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.197027824074073,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "b3ead569ce1604f0a76586e2",
+      "title": "Cyber Security Authority warns of action over attacks on bank payment systems - 3News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41R2hPSnhLeXV2R0JXb3F0VUxhV0NNd3hkdEtaTUpUZDZVcHc3aGVsb3ZLQ1BrZEtHR1lnMlBDQ2xlUy1rWHlXR3lJRVlkMHFGczh2NFd2bWkxSlJNeHh1cmdEdFpsSEYzY1JmdFowQTZKT1R2aUE?oc=5",
+      "source": "3News",
+      "published": "2026-11-29T20:53:20.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41R2hPSnhLeXV2R0JXb3F0VUxhV0NNd3hkdEtaTUpUZDZVcHc3aGVsb3ZLQ1BrZEtHR1lnMlBDQ2xlUy1rWHlXR3lJRVlkMHFGczh2NFd2bWkxSlJNeHh1cmdEdFpsSEYzY1JmdFowQTZKT1R2aUE?oc=5"
+      },
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.161032453703704,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "eac76b505887b742c479520c",
+      "title": "Pakistan: 11 coal miners killed in armed attack in Balochistan - سانا",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ERFlKc25WSVlpd3J3eFQ0bDFDLURaMUY0MEtjQUNLQ1AxMmhGNjB1cmFxWUhDV1Azd29YVzBGdmNaRlhPWmFwclBubWNKUG90LXRn?oc=5",
+      "source": "سانا",
+      "sourceHome": "https://sana.sy",
+      "published": "2026-11-29T20:43:11+00:00",
+      "query": "Pakistan Balochistan security mining",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "sana.sy",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.146935231481482,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "afc6be61fd2efdcf623d6df9",
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "3ae60a5be4f70ca46d6cfbef",
+        "150022a7141ed895152453fa",
+        "4b33adb4e10c0ef8dde4ac47",
+        "bc67cdcb47ad58d4646bb2b7",
+        "5a8fd819cb41ba5f58de652a",
+        "f4eb8a2cd7186b308b9881a5",
+        "cb8933291fda0450ef29ec9c",
+        "40bb7e4e0acc8a4b8453cabb",
+        "b08271ed3d71d0a4280f74e1",
+        "0a29eff3cf836cb4d63da4ed",
+        "8874d2b69faa0bb5d66b68d4",
+        "75fe774f8457b66d72af2129",
+        "9a12354eb6d3934d9e38b103",
+        "5236f3f04b6ab71d09e2327f",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "b81110acd079da80e251b5cc",
+        "8f0c5de4fd2a7125c3b17c6c",
+        "ec506f90f26e1d8feb951f33",
+        "e0a091beebdca0deb177058e",
+        "7bfeac5fa7f6ebc8baaf4b2c",
+        "e0c0e66f667a26ed6ec7362c",
+        "eb052713fbd6ee4af99b3eae",
+        "c737586c4e3f46409df4383a",
+        "2173dd9f3161d422e74606d3",
+        "8e7e291b07ee638ed184961f",
+        "68889fcfaf1b73f1c3eaf827"
+      ]
+    },
+    {
+      "id": "35815b061267cf91df09f82a",
+      "title": "Zelenskyy addresses Libya after Ukraine's attack on Russian vessels in Benghazi - RBC-Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzlIR1JKc3FGd1FXazUyUmxzcUdiSU1zQUJKbXduMTdiel9NR01NaWVsbzRTd3hRUy1NQTM2OE12Q2JVZlVuWmZBOERZN1hmXzdpb19FZzFEQ2V0emg0WUh5OGl3ZVdGVzNSMEZHcjBUMmN4OHRVQVM3MnFXVExiaEV6ajRWX3c1b3BLUWpwcDhDVVU?oc=5",
+      "source": "RBC-Ukraine",
+      "published": "2026-11-29T20:35:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzlIR1JKc3FGd1FXazUyUmxzcUdiSU1zQUJKbXduMTdiel9NR01NaWVsbzRTd3hRUy1NQTM2OE12Q2JVZlVuWmZBOERZN1hmXzdpb19FZzFEQ2V0emg0WUh5OGl3ZVdGVzNSMEZHcjBUMmN4OHRVQVM3MnFXVExiaEV6ajRWX3c1b3BLUWpwcDhDVVU?oc=5"
+      },
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.135569490740739,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "439f2e6e60d5a8c63b8a0f37",
+        "829e77c6d499d1a53f0df4d8",
+        "21d28ae8dbb31fadee22a9dc",
+        "0eccfa1f424984daacdcf3ac",
+        "96d592704c449672dd3588dd",
+        "c499fccc8d2a398bfeaf8ebd",
+        "c2c5fb479a87ce018af6d5cc",
+        "01654779a4eb0de6a054f91d",
+        "e57e38c8916c07928255c1da",
+        "457281bfeed85655eb777af9",
+        "8d5d18337e846c02aebeb277",
+        "9de3dfd9601abbfb4d0974a8",
+        "be201d363daef55d8c9bfbf0",
+        "da2d88944e491a57ae6c4a1c",
+        "52eebb84e7cef9a29e7046e0",
+        "2a06a34569cc0fa73756c487",
+        "8cb5bd5b065d959c4e65dc52",
+        "b6d4556a530ec9fc3f58789d",
+        "a2649f1046a1dba02e5a967d",
+        "e45090f9264fe86cbf83415c",
+        "cbb21e4e2c69af520ad0c49b",
+        "957d5f52f65b4e8c1ee0b638",
+        "a20235dd03fafe02ca01f6e0",
+        "1c32f57b9cba69bdbf84ccc1",
+        "2adfca9cd8ec9ce599f32505",
+        "4430de606617ea87e00bb9b2",
+        "64985ca22627a63cfc5c77c8",
+        "9504afebe626e7122ab2cccb",
+        "4bc803393bb52b701fa52727",
+        "522d4f356c785aa01806806b",
+        "002af245f0fda7cdf18f9014",
+        "f888a2307f4583ef74f84131",
+        "a5a62061541f420c87dacb3f",
+        "dc5ac47ca5f460a204887616",
+        "5ffb9b9cfd9133e7cbf8e070",
+        "8df9dbf840c12044e9afe1bb",
+        "e2de83f207cc111081bf75ce",
+        "ad0fbe331ee6bb31657c1ec1",
+        "195152f6d951ef973b212cc4",
+        "ab95b4364cb543700cb8d898",
+        "003daa1e60879f1a481601f3",
+        "191e00949b0099f798f74555",
+        "12b0e3eee350c43bcb9a8f33"
+      ]
+    },
+    {
+      "id": "3bcf8f981d3bcb2a498614be",
+      "title": "IRGC reports third tanker explosion in Hormuz in a single day - Iran International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UR1ZMaEM1OENxbDRvM0t5V1Y5aEc2MF9GNFB4TTBrRjBWN21YVUxEX3JGNzZLU2ZVTXBER1prS0owVzhkbldBVmE4TGRmejVuclE?oc=5",
+      "source": "Iran International",
+      "published": "2026-11-29T20:32:06.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UR1ZMaEM1OENxbDRvM0t5V1Y5aEc2MF9GNFB4TTBrRjBWN21YVUxEX3JGNzZLU2ZVTXBER1prS0owVzhkbldBVmE4TGRmejVuclE?oc=5"
+      },
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.131541712962964,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "a48fd56942e20354032d6bb8",
+      "title": "Pentagon identifies all 6 American troops killed in Kuwait amid Iran war - ABC News - Breaking News, Latest News and Videos",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmp2d20zWUowWS1zZzhIR2hIaC1VLVdzYXgwMDFaMzB3ZHI0YzlyUUpTQmtLeGJDVTJuZnBsaVJvdFp5bUZxbXg5RkxpV1B3LU0weGpvU2FnOW90aE9sYW1CTEhZR3RITEtEUXVCZDQwVjlVZXhVc0hhckFnOVZoeV9nOVh4czlXNFg00gGQAUFVX3lxTE4zYk5MNVJ5RTh3OWEzSjUzTlZuLXh1Z1ptMVY2cVgwSVpBRDlYUWZQdzdFNWFvbDdITk5XWTk0WVhYYld3ZUhoWGo2UjBRbk5lTFJKM0NuZXpfVEQ3UkdfWmtmSmdMU2dDRmFYWC1nSGZNYVVOV3ptdzRPY19BaHJubWVvNzcyR1RGcFJkN0pKYg?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmp2d20zWUowWS1zZzhIR2hIaC1VLVdzYXgwMDFaMzB3ZHI0YzlyUUpTQmtLeGJDVTJuZnBsaVJvdFp5bUZxbXg5RkxpV1B3LU0weGpvU2FnOW90aE9sYW1CTEhZR3RITEtEUXVCZDQwVjlVZXhVc0hhckFnOVZoeV9nOVh4czlXNFg00gGQAUFVX3lxTE4zYk5MNVJ5RTh3OWEzSjUzTlZuLXh1Z1ptMVY2cVgwSVpBRDlYUWZQdzdFNWFvbDdITk5XWTk0WVhYYld3ZUhoWGo2UjBRbk5lTFJKM0NuZXpfVEQ3UkdfWmtmSmdMU2dDRmFYWC1nSGZNYVVOV3ptdzRPY19BaHJubWVvNzcyR1RGcFJkN0pKYg?oc=5"
+      },
+      "published": "2026-11-29T19:53:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.078046342592593,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "1306e084c036e268851e6e4f",
+      "title": "Florida service member killed in Kuwait was the 'life of the party,' family says - ABC News - Breaking News, Latest News and Videos",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1NWRGdjMElpTTFZTk5jMGRfdjZBSFpHb3FtYVJkLWxmaVVlUk1Sb3RUQXQzbW0yUTNyQkRfcEJRTHBaRlB4Wmo2ajQ4am8zckdjV3NjbE5sZHJFXzZKSWdJUmZrVjBtQzhjOGIzWFhQbDFaMEYxc1QwSVU2ZDNqRmZyRDF2M09aRWpCUUlhS1libnNJODJxYzBoNzjSAaIBQVVfeXFMUDk0TmtOaDFFVVFsUHgwcFd3QmZSQTRvUFR4VVJOMTlnV1B2c2hRSUxIcE5sQXVyVmw0dnQzTlRWNGtTR1ZYekxHSF9hQW1ySUtPWmdHZDNEcXM4M3hkbmlMeERyY0Jnd0d6cW53NEViVVpOa3pEaUlSanZPMzJnMGI1UzZzT1BqVFhYSHRNU2E5N2pHOXRxYW9LWGp4UzRjUnFB?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1NWRGdjMElpTTFZTk5jMGRfdjZBSFpHb3FtYVJkLWxmaVVlUk1Sb3RUQXQzbW0yUTNyQkRfcEJRTHBaRlB4Wmo2ajQ4am8zckdjV3NjbE5sZHJFXzZKSWdJUmZrVjBtQzhjOGIzWFhQbDFaMEYxc1QwSVU2ZDNqRmZyRDF2M09aRWpCUUlhS1libnNJODJxYzBoNzjSAaIBQVVfeXFMUDk0TmtOaDFFVVFsUHgwcFd3QmZSQTRvUFR4VVJOMTlnV1B2c2hRSUxIcE5sQXVyVmw0dnQzTlRWNGtTR1ZYekxHSF9hQW1ySUtPWmdHZDNEcXM4M3hkbmlMeERyY0Jnd0d6cW53NEViVVpOa3pEaUlSanZPMzJnMGI1UzZzT1BqVFhYSHRNU2E5N2pHOXRxYW9LWGp4UzRjUnFB?oc=5"
+      },
+      "published": "2026-11-29T19:52:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.076657453703703,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "5a33d18adb89cd3938b1ab03",
+      "title": "Syrian Security Forces Neutralize Attacker in Tartus - Global Arab Network",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbnR5T0FVb3FVU2dDdlh0NDZLODVMSDJIbWprUy1aZVo4NjRfX0NrclVLRzhpdXRFV1BrUm43N0lQT1F4MkhYQnJ3ZWo3dFZGTkhEYUNLNjAtVmVYSkFDNjhoWUJXbVQwQmJBcVR2TjQ4eGJtdXFiSFV4QmhmdGN1NE9OY3lFX2gwbklTOEJSZ2htdmtiT0JFSlk1cjBYNGFXbmNYRQ?oc=5",
+      "source": "Global Arab Network",
+      "published": "2026-11-29T19:26:38.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbnR5T0FVb3FVU2dDdlh0NDZLODVMSDJIbWprUy1aZVo4NjRfX0NrclVLRzhpdXRFV1BrUm43N0lQT1F4MkhYQnJ3ZWo3dFZGTkhEYUNLNjAtVmVYSkFDNjhoWUJXbVQwQmJBcVR2TjQ4eGJtdXFiSFV4QmhmdGN1NE9OY3lFX2gwbklTOEJSZ2htdmtiT0JFSlk1cjBYNGFXbmNYRQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.040615787037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "713921ea772b20442dc169ea",
+      "title": "Beyond Infrastructure: How the China–Kyrgyzstan–Uzbekistan Railway Could Reshape Eurasian Geopolitics - The Geopolitics",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXdQa3M3NEt1ZzFXZllmSU52cmlqQk1oQmtBTWpleUxMRDd1eXg5QVUyY1VWV0RKb2pnaTY4MUdKNGozejUzYTdoTFlINV9BMXpBeEU5cU04bGhtYjJjNnVJMkk0RW1BTGJmaEhfQWdBWFlOSnoydGlaUG42RVRTS21rLVNGVWxyTTRhREt6aGxybWxaajN1aDdvblBqTktKRzBLUlFzWVBKcWRwejhsZTFmRm5yckt2SXlmLWdyVTRWVTRkcllZ?oc=5",
+      "source": "The Geopolitics",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXdQa3M3NEt1ZzFXZllmSU52cmlqQk1oQmtBTWpleUxMRDd1eXg5QVUyY1VWV0RKb2pnaTY4MUdKNGozejUzYTdoTFlINV9BMXpBeEU5cU04bGhtYjJjNnVJMkk0RW1BTGJmaEhfQWdBWFlOSnoydGlaUG42RVRTS21rLVNGVWxyTTRhREt6aGxybWxaajN1aDdvblBqTktKRzBLUlFzWVBKcWRwejhsZTFmRm5yckt2SXlmLWdyVTRWVTRkcllZ?oc=5"
+      },
+      "published": "2026-12-01T17:17:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -81,7 +645,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.499846435185184,
+        "timeliness": 17.861379675925924,
         "focus": 10,
         "sourceReliability": null
       },
@@ -91,62 +655,20 @@
       ]
     },
     {
-      "id": "80d2cb1ca1e538eef623a05d",
-      "title": "Opinion: Ghana’s banking disruptions: Rethinking digital financial resilience amid growing global cybersecurity threats - Asaase Radio",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0t4c2NhLTBMbXExcHd0cjAwcV83dkdWUDlXUDd2NDdubF9faHphaGpUdTRicDlaNDg2eEIxVER5R1NzbkY2SlUyYjB3QlNibG1oeERWdHBKT004aDF2RHRTcTFmMjBhSmpjM3owUzlOUG5SX3FtcHBCejB2YmcwejlhLVZaSm9HeTdmRC1udUZkNEJRQ3JNOEc5RlhITTBCbHJTZC1ydmdZc2dBLTE0eG9faDg2ckhqb0xfY1JVYjIzaUs5RWN5cGVISzBveEUzeWJsR3FUdkM?oc=5",
-      "source": "Asaase Radio",
-      "published": "2026-11-29T21:04:46.000Z",
-      "query": "global-127",
+      "id": "8080c86509fb43e7fcdf7ed2",
+      "title": "MP Materials and USA Rare Earth Climb 6% as Thailand's Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12% - 24/7 Wall St.",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMEJDR0Y1emdPWGs5QmVQUTRoZ0ZoQ3pwR0M0U0I5UGNEb21TNHRSUmRMTjdFNUU5emZBdTB1WVNQcVduZ00zbmJWU1lVR1BnTldjQUxXbHNBWXBjSnItTmY2eE04blc4RW5sVjRZVHRKeWZ0bUVpaW5oaDJrOXN1aEZVc0l3YU96dFlQLVR0NFNZc1FNMnRBX3NUOVVDdWVwaFhzbDhwamI2RXVhT0wxR25pb29WUFUycjZlcjhUMTFvSjVFX1NwWTF4eVhzS21YVnNXckVIVWJ4Qnc5c3BkcHp1OHVZOXFPdGdJdUVCZW1mRjhmNGlpUG1UVmhHYktQeFJnczVqVUVrdm85a3Z2SlU2TmNZQjJs?oc=5",
+      "source": "24/7 Wall St.",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0t4c2NhLTBMbXExcHd0cjAwcV83dkdWUDlXUDd2NDdubF9faHphaGpUdTRicDlaNDg2eEIxVER5R1NzbkY2SlUyYjB3QlNibG1oeERWdHBKT004aDF2RHRTcTFmMjBhSmpjM3owUzlOUG5SX3FtcHBCejB2YmcwejlhLVZaSm9HeTdmRC1udUZkNEJRQ3JNOEc5RlhITTBCbHJTZC1ydmdZc2dBLTE0eG9faDg2ckhqb0xfY1JVYjIzaUs5RWN5cGVISzBveEUzeWJsR3FUdkM?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMEJDR0Y1emdPWGs5QmVQUTRoZ0ZoQ3pwR0M0U0I5UGNEb21TNHRSUmRMTjdFNUU5emZBdTB1WVNQcVduZ00zbmJWU1lVR1BnTldjQUxXbHNBWXBjSnItTmY2eE04blc4RW5sVjRZVHRKeWZ0bUVpaW5oaDJrOXN1aEZVc0l3YU96dFlQLVR0NFNZc1FNMnRBX3NUOVVDdWVwaFhzbDhwamI2RXVhT0wxR25pb29WUFUycjZlcjhUMTFvSjVFX1NwWTF4eVhzS21YVnNXckVIVWJ4Qnc5c3BkcHp1OHVZOXFPdGdJdUVCZW1mRjhmNGlpUG1UVmhHYktQeFJnczVqVUVrdm85a3Z2SlU2TmNZQjJs?oc=5"
       },
-      "aliasIds": [],
-      "score": 34,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.296744583333332,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "commentary"
-      ]
-    },
-    {
-      "id": "95199f820c8e7f2de52429ab",
-      "title": "Niger sanctions Chinese oil giant for failing to meet production commitments - TRT Afrika",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoaE5yb0t6U0lnRHNQY0RvVkJsWG93MlZPSU1zTXZUWWctWW5TaHpVZnBvV0gxb01IMF9ubXl4TW12NHE4YlctcFlnLU81SS1kbEdjM1QxV1BaRGlFMkpXald3Zm0?oc=5",
-      "source": "TRT Afrika",
-      "published": "2026-11-29T17:34:11.000Z",
+      "published": "2026-12-01T15:58:00.000Z",
       "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoaE5yb0t6U0lnRHNQY0RvVkJsWG93MlZPSU1zTXZUWWctWW5TaHpVZnBvV0gxb01IMF9ubXl4TW12NHE4YlctcFlnLU81SS1kbEdjM1QxV1BaRGlFMkpXald3Zm0?oc=5"
-      },
       "aliasIds": [],
-      "score": 34,
+      "score": 38,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -165,7 +687,170 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.00426773148148,
+        "timeliness": 17.75084726851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "592017705dfa37c9ed5f919e",
+      "title": "AI boom opens new front in US-China critical minerals race - Mining.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdDJwclFIRF9BQ1JtRzh4eHp3RkxWdFQzY3l4VHJiZnlDZmFfbjVXZVJPWXNkLWJSTUdCdnMyREl6WFdNV1B6N2Q5cUJFUzlkQV9aOFVzV3R4RXpSNWF2Z1l6S3hqNVd1NDJaZ3hZMjBZNXFqb0JYWVM0MzZOZ0dRdlp4djdtWnVNS0E?oc=5",
+      "source": "Mining.com",
+      "sourceHome": "https://www.mining.com",
+      "published": "2026-12-01T13:53:53+00:00",
+      "query": "mining security site:mining.com",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "www.mining.com",
+        "declaredPublisherType": "industry-media",
+        "declaredPublisherScore": 6,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 17.57846300925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "7d8c179005246cdf232e18e2",
+      "title": "Confirmed | United States will invest $4.5 million in this Latin American country's port to counter China's megaport - El Cronista",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ2t0SWFBZ01tRFJ6bVpMeHVld1AwS3lLZGpoOVhQX2JnUHpHc1p1dFdpbFZZLUdEeHVvbmV6YWc3TE9QZUtMUERjbWVqYXozZEthZmx4VkZDWjVhd3ZxeDZqT1JVY3BpRG5XQXB4Ny1VLU1yOEhIak5kTDB1TmNCTkhJVFR6ODJFVmMzVGVIQm4zQjFONGZlZ0RMYTZqS3F6Y1JKeHh3RVFWbEQtMHV4dkIxT05PWC1FeFRsbEd6NlY4QnVXQTRkVVZDVjgxWmZhR1dUaEJxWTZEczJ1dkE?oc=5",
+      "source": "El Cronista",
+      "published": "2026-12-01T12:35:01.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ2t0SWFBZ01tRFJ6bVpMeHVld1AwS3lLZGpoOVhQX2JnUHpHc1p1dFdpbFZZLUdEeHVvbmV6YWc3TE9QZUtMUERjbWVqYXozZEthZmx4VkZDWjVhd3ZxeDZqT1JVY3BpRG5XQXB4Ny1VLU1yOEhIak5kTDB1TmNCTkhJVFR6ODJFVmMzVGVIQm4zQjFONGZlZ0RMYTZqS3F6Y1JKeHh3RVFWbEQtMHV4dkIxT05PWC1FeFRsbEd6NlY4QnVXQTRkVVZDVjgxWmZhR1dUaEJxWTZEczJ1dkE?oc=5"
+      },
+      "aliasIds": [],
+      "score": 37,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 17.468925972222223,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "1edbe2385522fb7994bd1829",
+      "title": "China invests $600 million in gold mining projects in Africa. - Vietnam.vn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNGtnOHI4R2VKTTd4b1RkNTlsalhCZXZtUUFyODlxaENGZzZMSk0zSDJ2Y1dnXzRQNGNLcHhFNjh1YThRSDBmVmhPbzQxclg3STYtM3E5YWlPdWdRY1hkWG9TM3k5ZUVCdHBkMld0d1pTMnQyRmtIOUxsdllmM1Mzb2hucmpTbGdPb2hzeENVaDEyTmdjQ2QtZUpiblQ?oc=5",
+      "source": "Vietnam.vn",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNGtnOHI4R2VKTTd4b1RkNTlsalhCZXZtUUFyODlxaENGZzZMSk0zSDJ2Y1dnXzRQNGNLcHhFNjh1YThRSDBmVmhPbzQxclg3STYtM3E5YWlPdWdRY1hkWG9TM3k5ZUVCdHBkMld0d1pTMnQyRmtIOUxsdllmM1Mzb2hucmpTbGdPb2hzeENVaDEyTmdjQ2QtZUpiblQ?oc=5"
+      },
+      "published": "2026-12-01T12:01:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 37,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 17.42253708333333,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "07498b7b6df89ed84cd4fee6",
+      "title": "Gulf turmoil pushes a Saudi-led revival of Afghan-Pakistan gas plans - South China Morning Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVRsZGE3T21QWUhVekZaX3BFQkZtM2hMcWhybVJJMDVoZG9XWlFxWFFWZzhjUTcwWDh1c0Q1N3IyWS1fUDgwNW8xY190bGZzRWNpZ2phOWw0b1NaVFVIQnNLeFF3b2Zva2xkRkdoVjBOMm5Od2dBWXpwVVBueUpSRWdMdkI4a1JudzRIVHRNWThERThnQnVCN2VfSzhfUUJFWTdFY2kybExJb0xsaGQwYXphUHpyVS1NMGp3Y1pHXzZsUdIBwgFBVV95cUxOdVRsZGE3T21QWUhVekZaX3BFQkZtM2hMcWhybVJJMDVoZG9XWlFxWFFWZzhjUTcwWDh1c0Q1N3IyWS1fUDgwNW8xY190bGZzRWNpZ2phOWw0b1NaVFVIQnNLeFF3b2Zva2xkRkdoVjBOMm5Od2dBWXpwVVBueUpSRWdMdkI4a1JudzRIVHRNWThERThnQnVCN2VfSzhfUUJFWTdFY2kybExJb0xsaGQwYXphUHpyVS1NMGp3Y1pHXzZsUQ?oc=5",
+      "source": "South China Morning Post",
+      "published": "2026-12-01T11:00:13.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVRsZGE3T21QWUhVekZaX3BFQkZtM2hMcWhybVJJMDVoZG9XWlFxWFFWZzhjUTcwWDh1c0Q1N3IyWS1fUDgwNW8xY190bGZzRWNpZ2phOWw0b1NaVFVIQnNLeFF3b2Zva2xkRkdoVjBOMm5Od2dBWXpwVVBueUpSRWdMdkI4a1JudzRIVHRNWThERThnQnVCN2VfSzhfUUJFWTdFY2kybExJb0xsaGQwYXphUHpyVS1NMGp3Y1pHXzZsUdIBwgFBVV95cUxOdVRsZGE3T21QWUhVekZaX3BFQkZtM2hMcWhybVJJMDVoZG9XWlFxWFFWZzhjUTcwWDh1c0Q1N3IyWS1fUDgwNW8xY190bGZzRWNpZ2phOWw0b1NaVFVIQnNLeFF3b2Zva2xkRkdoVjBOMm5Od2dBWXpwVVBueUpSRWdMdkI4a1JudzRIVHRNWThERThnQnVCN2VfSzhfUUJFWTdFY2kybExJb0xsaGQwYXphUHpyVS1NMGp3Y1pHXzZsUQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 37,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 17.337259305555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -173,202 +858,30 @@
         "industry",
         "chinese-interest"
       ],
-      "similarHeadlineIds": [
-        "69ef6653289eff7ca228ccaf"
-      ]
-    },
-    {
-      "id": "a472e3929eac0eceb3e82554",
-      "title": "‘Magnificent experience’: Pakistan’s Zeeshan Ali returns to Earth after historic visit to China’s space station",
-      "discoveryUrl": "https://www.dawn.com/news/2048098/magnificent-experience-pakistans-zeeshan-ali-returns-to-earth-after-historic-visit-to-chinas-space-station",
-      "source": "DAWN",
-      "published": "2026-11-30T11:32:48.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048098/magnificent-experience-pakistans-zeeshan-ali-returns-to-earth-after-historic-visit-to-chinas-space-station",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 32,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.502346435185185,
-        "focus": 10,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "6cd2ef30e18eaf6a3a9d8594",
-      "title": "Guinea’s Simandou Iron Ore Reaches Europe for First Time, Raising Questions Over China’s Grip on Global Steel Trade - Business Upturn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdzU2Tk9KOW1XRVdlTFJ5eEJGRmxoTFNjQXVNUTZNSWMzenZLWGFuZWNtVUIxSlhxSUNPaUdfV25yeE1MaHBucW1oQ3JKc2ZzdWU2Mml0ZjFodkJlaWpYZ0FZN3Bvcl9pRk4xM01COHd2Ul9CdHJZYWVOcDY0aUVGMlhkZmx2VV9odzZiU2VhM0d5WnpJYkdQelc1SVQzT3VYaWZtRExBVl9CTzFQMlJsYjRRX21MVUYzMlZtdWpKOW1nbGx5NUYyMEttOXRiXy1KZi02MDJGdnFQOURUMGVsWEp4d0MxdVNKQnltLUFZZTdlSHhiSEE?oc=5",
-      "source": "Business Upturn",
-      "published": "2026-11-30T13:19:52.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdzU2Tk9KOW1XRVdlTFJ5eEJGRmxoTFNjQXVNUTZNSWMzenZLWGFuZWNtVUIxSlhxSUNPaUdfV25yeE1MaHBucW1oQ3JKc2ZzdWU2Mml0ZjFodkJlaWpYZ0FZN3Bvcl9pRk4xM01COHd2Ul9CdHJZYWVOcDY0aUVGMlhkZmx2VV9odzZiU2VhM0d5WnpJYkdQelc1SVQzT3VYaWZtRExBVl9CTzFQMlJsYjRRX21MVUYzMlZtdWpKOW1nbGx5NUYyMEttOXRiXy1KZi02MDJGdnFQOURUMGVsWEp4d0MxdVNKQnltLUFZZTdlSHhiSEE?oc=5"
-      },
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.651050138888888,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "chinese-interest"
-      ],
       "possibleDuplicateIds": [
-        "9d5b53d06d916300e59b44b7"
+        "138524b98df526d97e52b0b7",
+        "d084c7fd0a7032f2af995eb6"
       ],
       "similarHeadlineIds": [
-        "9d5b53d06d916300e59b44b7"
+        "138524b98df526d97e52b0b7",
+        "d084c7fd0a7032f2af995eb6"
       ]
     },
     {
-      "id": "9d5b53d06d916300e59b44b7",
-      "title": "Guinea’s Simandou Iron Ore Reaches Europe for First Time, Raising Questions Over China’s Grip on Global Steel Trade - Business Upturn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSHJJMmxNQUhoQ2V6c3pYQVFnZFdjQXBCNVpZeHQxaDhtNTF0N1JKWWVrN1B0U3FXdS1FYXFlUi1zemRoVWlpSVV3dVU5endkUW9ncy1xSThwUnhFSlJxLUQ5TWVzWlpDZXg5ZHhVX3VkaGxDNEl5N291UXZHZDh0UU0tOXRUUHFYUW1hNFEzMGUtVVhndmFod3gxR1dYX1FiSWNhRHA3c1FTdHA3WlNUenRubUJsWnQ1MVFOQXFWQjNFM2xBMDdiZzlub0RSS0tkSmZyak1iNzJOSFJjYTUxQ2llbmpidEg5UmtGenZiakg?oc=5",
-      "source": "Business Upturn",
+      "id": "138524b98df526d97e52b0b7",
+      "title": "Gulf turmoil pushes a Saudi-led revival of Afghan-Pakistan gas plans - South China Morning Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTURGTGpDcUw3cXppTEwzNm9RU1Y2cGdla29Uc21pYURtVVgwcGVQNDUxUkNWdUkxU1JsR2s3dXdzcklPak1OUkVwMDFBV3dXRnUtQ2laekRXdDlHeDU5MVJHN0JOSU5YczlCSnFpSjZUSDZhS0wyYm45dWRVOTNZbmdYZGgxamRJcWtnMHRxZ2pfbzVOMHRMV1M0R2lZeHJXRjhYRUJfMEZPb24xU3ZLM3BueHVkbTdpdTJ6RE9fUXo1d9IBwgFBVV95cUxOdVRsZGE3T21QWUhVekZaX3BFQkZtM2hMcWhybVJJMDVoZG9XWlFxWFFWZzhjUTcwWDh1c0Q1N3IyWS1fUDgwNW8xY190bGZzRWNpZ2phOWw0b1NaVFVIQnNLeFF3b2Zva2xkRkdoVjBOMm5Od2dBWXpwVVBueUpSRWdMdkI4a1JudzRIVHRNWThERThnQnVCN2VfSzhfUUJFWTdFY2kybExJb0xsaGQwYXphUHpyVS1NMGp3Y1pHXzZsUQ?oc=5",
+      "source": "South China Morning Post",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSHJJMmxNQUhoQ2V6c3pYQVFnZFdjQXBCNVpZeHQxaDhtNTF0N1JKWWVrN1B0U3FXdS1FYXFlUi1zemRoVWlpSVV3dVU5endkUW9ncy1xSThwUnhFSlJxLUQ5TWVzWlpDZXg5ZHhVX3VkaGxDNEl5N291UXZHZDh0UU0tOXRUUHFYUW1hNFEzMGUtVVhndmFod3gxR1dYX1FiSWNhRHA3c1FTdHA3WlNUenRubUJsWnQ1MVFOQXFWQjNFM2xBMDdiZzlub0RSS0tkSmZyak1iNzJOSFJjYTUxQ2llbmpidEg5UmtGenZiakg?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTURGTGpDcUw3cXppTEwzNm9RU1Y2cGdla29Uc21pYURtVVgwcGVQNDUxUkNWdUkxU1JsR2s3dXdzcklPak1OUkVwMDFBV3dXRnUtQ2laekRXdDlHeDU5MVJHN0JOSU5YczlCSnFpSjZUSDZhS0wyYm45dWRVOTNZbmdYZGgxamRJcWtnMHRxZ2pfbzVOMHRMV1M0R2lZeHJXRjhYRUJfMEZPb24xU3ZLM3BueHVkbTdpdTJ6RE9fUXo1d9IBwgFBVV95cUxOdVRsZGE3T21QWUhVekZaX3BFQkZtM2hMcWhybVJJMDVoZG9XWlFxWFFWZzhjUTcwWDh1c0Q1N3IyWS1fUDgwNW8xY190bGZzRWNpZ2phOWw0b1NaVFVIQnNLeFF3b2Zva2xkRkdoVjBOMm5Od2dBWXpwVVBueUpSRWdMdkI4a1JudzRIVHRNWThERThnQnVCN2VfSzhfUUJFWTdFY2kybExJb0xsaGQwYXphUHpyVS1NMGp3Y1pHXzZsUQ?oc=5"
       },
-      "published": "2026-11-30T13:19:52.000Z",
+      "published": "2026-12-01T11:00:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.651050138888888,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "chinese-interest"
-      ],
-      "possibleDuplicateIds": [
-        "6cd2ef30e18eaf6a3a9d8594"
-      ],
-      "similarHeadlineIds": [
-        "6cd2ef30e18eaf6a3a9d8594"
-      ]
-    },
-    {
-      "id": "0e79664b9e7cc9039d485455",
-      "title": "Six bodies recovered near Dalbandin in Chagai - ARYnews.tv",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQa0ZscGl6NkFNY0lQa3ExODBOelgwQ25UeTlwODJOVDY3NUF5REs2WTZkRFZsRk9QYkkwT1pPakNaVEdzX2hoU0pUM3Fjb2c4ZXBUd3I4QXk5d0pYRFp3UUtjaXpaNUZ0WjJjYUNJb0FEUQ?oc=5",
-      "source": "ARYnews.tv",
-      "published": "2026-11-30T12:58:16.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQa0ZscGl6NkFNY0lQa3ExODBOelgwQ25UeTlwODJOVDY3NUF5REs2WTZkRFZsRk9QYkkwT1pPakNaVEdzX2hoU0pUM3Fjb2c4ZXBUd3I4QXk5d0pYRFp3UUtjaXpaNUZ0WjJjYUNJb0FEUQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.62105013888889,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project"
-      ]
-    },
-    {
-      "id": "fe5bf59a646f1321258c286f",
-      "title": "Delek’s Canadian oil assets bought for $860m, valued at $1.6b - Globes - Israel Business News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDMzOGlqY3FjeGVJd1N6TXNNcUdNTHBET2xiUW1XbUlFUFVTSFI5Zk44RUJGRXltMExoVXNrQTF1N29Hb2pqOE5COUtqdURqdmRQRjJybEpfRG85V0laZmhTdDZNZnVDU18ybWtmX1h1S0JpRG90Sk4tbDNrY1lDR29XU0RKTFFkZE1GbVRRZ05GV3NmdkE2U19OYVdwYV9lUWpjWXp3YXJ6ZDNpekdYTQ?oc=5",
-      "source": "Globes - Israel Business News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDMzOGlqY3FjeGVJd1N6TXNNcUdNTHBET2xiUW1XbUlFUFVTSFI5Zk44RUJGRXltMExoVXNrQTF1N29Hb2pqOE5COUtqdURqdmRQRjJybEpfRG85V0laZmhTdDZNZnVDU18ybWtmX1h1S0JpRG90Sk4tbDNrY1lDR29XU0RKTFFkZE1GbVRRZ05GV3NmdkE2U19OYVdwYV9lUWpjWXp3YXJ6ZDNpekdYTQ?oc=5"
-      },
-      "published": "2026-12-01T17:29:23.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
+      "score": 37,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -387,74 +900,42 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.997601064814816,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "078f440d31c08b985157ebc4",
-      "title": "East Africa’s biggest pension fund joins Chinese investors to finance $1.2 billion highway linking Uganda’s capital to industrial hub - Business Insider Africa",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHpqa2VxYlUwNThQZ2RIaktMRlZGbFk0STZCZUVlWnI4RWZPTFJjN0ZvTndwbjJmWjJHam5lb1hkZVk2bU9MRWs4Z25PazlBLXEweXZRa0RUVVdwSDFvOEJ4Vjk5ZWNoUXBPMjk3NTVGNXVQajF2V2RzZWQtYmRNQ29Zd09hRVJtNEtNbkFRbW5XTWNDQ1ZQY1ktek1mX1dpZ01HaVdRVzFiYUdYSFpPUzlmdGpISEo5ck5SQVRRcEtYQlNTT1BjV3ZPZjc2T2lqYUxJTElJWGxfZw?oc=5",
-      "source": "Business Insider Africa",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHpqa2VxYlUwNThQZ2RIaktMRlZGbFk0STZCZUVlWnI4RWZPTFJjN0ZvTndwbjJmWjJHam5lb1hkZVk2bU9MRWs4Z25PazlBLXEweXZRa0RUVVdwSDFvOEJ4Vjk5ZWNoUXBPMjk3NTVGNXVQajF2V2RzZWQtYmRNQ29Zd09hRVJtNEtNbkFRbW5XTWNDQ1ZQY1ktek1mX1dpZ01HaVdRVzFiYUdYSFpPUzlmdGpISEo5ck5SQVRRcEtYQlNTT1BjV3ZPZjc2T2lqYUxJTElJWGxfZw?oc=5"
-      },
-      "published": "2026-12-01T17:22:10.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 17.987577916666666,
+        "timeliness": 17.337259305555555,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
+        "industry",
         "chinese-interest"
+      ],
+      "possibleDuplicateIds": [
+        "07498b7b6df89ed84cd4fee6",
+        "d084c7fd0a7032f2af995eb6"
+      ],
+      "similarHeadlineIds": [
+        "07498b7b6df89ed84cd4fee6",
+        "d084c7fd0a7032f2af995eb6"
       ]
     },
     {
-      "id": "6eb6b212a30510046e480bc2",
-      "title": "China Visa-Free Travel Until 2028: Who Qualifies and What Are the Rules? - Diplomacy and Law",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mbl9SRzUxT2NHQzBtR2QwajJkUUYzR1dUNDFPVGZtY2dtRDJYa0s1bmsybUt1Tlo1aU5YUkFueVl3S0o3dURtaUhRSC1rcDctN2F1WmNucjV3S3NkS1FON1Z2OVdaWEFGVDBR?oc=5",
-      "source": "Diplomacy and Law",
+      "id": "d084c7fd0a7032f2af995eb6",
+      "title": "Gulf turmoil pushes a Saudi-led revival of Afghan-Pakistan gas plans - South China Morning Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTURGTGpDcUw3cXppTEwzNm9RU1Y2cGdla29Uc21pYURtVVgwcGVQNDUxUkNWdUkxU1JsR2s3dXdzcklPak1OUkVwMDFBV3dXRnUtQ2laekRXdDlHeDU5MVJHN0JOSU5YczlCSnFpSjZUSDZhS0wyYm45dWRVOTNZbmdYZGgxamRJcWtnMHRxZ2pfbzVOMHRMV1M0R2lZeHJXRjhYRUJfMEZPb24xU3ZLM3BueHVkbTdpdTJ6RE9fUXo1dw?oc=5",
+      "source": "South China Morning Post",
+      "published": "2026-12-01T11:00:13.000Z",
+      "query": "global-127",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mbl9SRzUxT2NHQzBtR2QwajJkUUYzR1dUNDFPVGZtY2dtRDJYa0s1bmsybUt1Tlo1aU5YUkFueVl3S0o3dURtaUhRSC1rcDctN2F1WmNucjV3S3NkS1FON1Z2OVdaWEFGVDBR?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTURGTGpDcUw3cXppTEwzNm9RU1Y2cGdla29Uc21pYURtVVgwcGVQNDUxUkNWdUkxU1JsR2s3dXdzcklPak1OUkVwMDFBV3dXRnUtQ2laekRXdDlHeDU5MVJHN0JOSU5YczlCSnFpSjZUSDZhS0wyYm45dWRVOTNZbmdYZGgxamRJcWtnMHRxZ2pfbzVOMHRMV1M0R2lZeHJXRjhYRUJfMEZPb24xU3ZLM3BueHVkbTdpdTJ6RE9fUXo1dw?oc=5"
       },
-      "published": "2026-12-01T17:13:36.000Z",
-      "query": "global-127",
       "aliasIds": [],
-      "score": 28,
+      "score": 37,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
-      "relevance": "unclassified",
+      "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
         "score": null,
@@ -468,403 +949,22 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
-        "impact": 0,
-        "timeliness": 17.975679768518518,
+        "impact": 10,
+        "timeliness": 17.337259305555555,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "c2d42949facada95865b6f2c",
-      "title": "Oil prices jump nearly 5% as Hormuz tanker incidents fuel supply fears - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3o3SjVRX3h2RDV0ME1DbFM4N2FBSkZnTVFZaG5wcXFIS0M2Y0tJZTlfVFBEa2l1V283RnQtamhNS1ZjTVVSTVo1WTJoOHRHaHpjRXc0cjJrRndnRUJlSDI4S0RoT1hsOERPSnJGdDhaQzV5eVZiQnpaRnFIZUFhb05tM3d5N0I5d0t5Y0lLU2huR212VlJDam5tdEdpZ09fSzdxZENBeUJKNThsZjBv?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3o3SjVRX3h2RDV0ME1DbFM4N2FBSkZnTVFZaG5wcXFIS0M2Y0tJZTlfVFBEa2l1V283RnQtamhNS1ZjTVVSTVo1WTJoOHRHaHpjRXc0cjJrRndnRUJlSDI4S0RoT1hsOERPSnJGdDhaQzV5eVZiQnpaRnFIZUFhb05tM3d5N0I5d0t5Y0lLU2huR212VlJDam5tdEdpZ09fSzdxZENBeUJKNThsZjBv?oc=5"
-      },
-      "published": "2026-12-01T17:13:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.97526310185185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "04abe7eb89f94444e056ac4f",
-      "title": "4 oil tankers expected at Mombasa Port in next 14 days ahead of EPRA fuel review - People Daily",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFRGWllnWEpHeVFKZUVKdmY2MURrbHg2VFVZTWhITS1uREFwY0RNbDJKckgzNF9KWlpwUV9kZ0NkV1RVc0ZTYXRLMjZsdkNoRmtJRU5qb0lGUUJURkd0cmVkQzZaS1dtRDVBM3J5Q0pSeTFmRTJXSVk4c1V4eldqOElyWEJENE9JSWRzYlFCODFMYXdydzJvQmZQa1JiMjJFZjB3RkZ4bHFhQWxjRUhTUGt2WmJCMnBY?oc=5",
-      "source": "People Daily",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFRGWllnWEpHeVFKZUVKdmY2MURrbHg2VFVZTWhITS1uREFwY0RNbDJKckgzNF9KWlpwUV9kZ0NkV1RVc0ZTYXRLMjZsdkNoRmtJRU5qb0lGUUJURkd0cmVkQzZaS1dtRDVBM3J5Q0pSeTFmRTJXSVk4c1V4eldqOElyWEJENE9JSWRzYlFCODFMYXdydzJvQmZQa1JiMjJFZjB3RkZ4bHFhQWxjRUhTUGt2WmJCMnBY?oc=5"
-      },
-      "published": "2026-12-01T17:07:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.96662884259259,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "e06d11a4d1640fe60ffa3050",
-      "title": "Nvidia CEO under questioning on Capitol Hill over relationship with alleged Chinese spy - ABC23",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQd0h5Z096ODA3RFNEV0dUZU1KRHNUMnlvanpLY2thUWRUZDNLS2VMY0g5ZHBZdnBSZnBOVlNsOGMxS2ZNYVh4enR0LXN3SFNyTXhsSEtIWWNDVnMxNGNhQTZIcWk3XzJyWGtwMnZFQ05XeXBRb19aVWdtRTcxOUMyM3EzOWJlUFZWb01tRzBMWTNWQ2RHSThQbHY5UGlSUXpxY2ZIaWJSY091QjNGbHdkUGhBaTMtYlFHWDdEV05HMC1QUDczR0JQNFQyaHNXelVYN1dDUXUxRlNkM2I0WHprankzSmFobEpraU5PekRLNUE1dU9KMzJvQVpTbXJyYVdZYlJfeEVUM1lCNzA4c3pvRW1zRnFmVk05RGtIM0ZtLXViN2RiYmN5LWlEQVhUUW5LUUhldnhNUTZ1QUtxMVZmME45QUJoa1VwZDR0THVQSU5nTV9fVDVubk1BdTZMTVpFdW5JeUVwd0lNS2w0MTZnTg?oc=5",
-      "source": "ABC23",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQd0h5Z096ODA3RFNEV0dUZU1KRHNUMnlvanpLY2thUWRUZDNLS2VMY0g5ZHBZdnBSZnBOVlNsOGMxS2ZNYVh4enR0LXN3SFNyTXhsSEtIWWNDVnMxNGNhQTZIcWk3XzJyWGtwMnZFQ05XeXBRb19aVWdtRTcxOUMyM3EzOWJlUFZWb01tRzBMWTNWQ2RHSThQbHY5UGlSUXpxY2ZIaWJSY091QjNGbHdkUGhBaTMtYlFHWDdEV05HMC1QUDczR0JQNFQyaHNXelVYN1dDUXUxRlNkM2I0WHprankzSmFobEpraU5PekRLNUE1dU9KMzJvQVpTbXJyYVdZYlJfeEVUM1lCNzA4c3pvRW1zRnFmVk05RGtIM0ZtLXViN2RiYmN5LWlEQVhUUW5LUUhldnhNUTZ1QUtxMVZmME45QUJoa1VwZDR0THVQSU5nTV9fVDVubk1BdTZMTVpFdW5JeUVwd0lNS2w0MTZnTg?oc=5"
-      },
-      "published": "2026-12-01T17:01:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 17.959267731481482,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
+        "industry",
         "chinese-interest"
       ],
-      "similarHeadlineIds": [
-        "c3a3e9673affcd0e75e4be6c",
-        "85d849d64289301c94a1dbe4"
-      ]
-    },
-    {
-      "id": "8f7b3c3c1f9a0ca5529bb2cf",
-      "title": "Marhaba 2026: Morocco’s Ports Handled 3.1 Million Passengers, 730,000 Vehicles - Morocco World News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0lNbHhlV1ZCRlNpRFNndnZGMjVyUUpGbW5BT3c3SEVfX0kwUGFtUU9NSTBMNXVmWVpKdm9xTDg2S3ZTMEtDYWU2WllPaW1zUTNYaWJKUXhSSEktOEpPcUZqMGZHanBtaF9CeUtUTnI4Z1pHakZZWDdUQ1EwTndjaEdTY01NVTRVN0Q3dElheWprUWtveGcta25pVVZIUVpkTlYwdnlIb2JvcTFVcUdzVE16WkVfLWwzX0JlVVBqbjU?oc=5",
-      "source": "Morocco World News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0lNbHhlV1ZCRlNpRFNndnZGMjVyUUpGbW5BT3c3SEVfX0kwUGFtUU9NSTBMNXVmWVpKdm9xTDg2S3ZTMEtDYWU2WllPaW1zUTNYaWJKUXhSSEktOEpPcUZqMGZHanBtaF9CeUtUTnI4Z1pHakZZWDdUQ1EwTndjaEdTY01NVTRVN0Q3dElheWprUWtveGcta25pVVZIUVpkTlYwdnlIb2JvcTFVcUdzVE16WkVfLWwzX0JlVVBqbjU?oc=5"
-      },
-      "published": "2026-12-01T17:01:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.959082546296298,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "9453933fa9b934dd94ae4e05",
-      "title": "Russia Targets Ukraine's Energy Grid as Ceasefire Diplomacy Continues - Crude Oil Prices Today | OilPrice.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUJpYnVxQUJMb3o3M1pHcjAzQW43LTY5bGpXZU40QXB0Q0dvTUkwcElkc1ROeHN4MVNFU0NSMWRibXViYnMxS0dCVXkzT1ZsajFsakhvMExnSHlVSEI4MGo0UjNIa2E0YmZod3JHdUZTaWxVaTlJRmt4R1JYcUUyM29KWS1EZEM4Y2F6czRJUFZFVlYtb0xEb2FVcmhSLTlhQVFOaGdhTXZxM3dtQ3ViV1c4TF9vYnpO0gG4AUFVX3lxTE0xQmlidXFBQkxvejczWkdyMDNBbjctNjlsaldlTjRBcHRDR29NSTBwSWRzVE54c3gxU0VTQ1IxZGJtdWJiczFLR0JVeTNPVmxqMWxqSG8wTGdIeVVIQjgwajRSM0hrYTRiZmh3ckd1RlNpbFVpOUlGa3hHUlhxRTIzb0pZLURkQzhjYXpzNElQVkVWVi1vTERvYVVyaFItOWFBUU5oZ2FNdnEzd21DdWJXVzhMX29iek4?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUJpYnVxQUJMb3o3M1pHcjAzQW43LTY5bGpXZU40QXB0Q0dvTUkwcElkc1ROeHN4MVNFU0NSMWRibXViYnMxS0dCVXkzT1ZsajFsakhvMExnSHlVSEI4MGo0UjNIa2E0YmZod3JHdUZTaWxVaTlJRmt4R1JYcUUyM29KWS1EZEM4Y2F6czRJUFZFVlYtb0xEb2FVcmhSLTlhQVFOaGdhTXZxM3dtQ3ViV1c4TF9vYnpO0gG4AUFVX3lxTE0xQmlidXFBQkxvejczWkdyMDNBbjctNjlsaldlTjRBcHRDR29NSTBwSWRzVE54c3gxU0VTQ1IxZGJtdWJiczFLR0JVeTNPVmxqMWxqSG8wTGdIeVVIQjgwajRSM0hrYTRiZmh3ckd1RlNpbFVpOUlGa3hHUlhxRTIzb0pZLURkQzhjYXpzNElQVkVWVi1vTERvYVVyaFItOWFBUU5oZ2FNdnEzd21DdWJXVzhMX29iek4?oc=5"
-      },
-      "published": "2026-12-01T17:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.95679087962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ],
       "possibleDuplicateIds": [
-        "b26002a0fa78f3f1670ee970"
+        "07498b7b6df89ed84cd4fee6",
+        "138524b98df526d97e52b0b7"
       ],
       "similarHeadlineIds": [
-        "b26002a0fa78f3f1670ee970"
-      ]
-    },
-    {
-      "id": "b26002a0fa78f3f1670ee970",
-      "title": "Russia Targets Ukraine's Energy Grid as Ceasefire Diplomacy Continues - Crude Oil Prices Today | OilPrice.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGhPSjhEYkFNQTVrQTVidlI1S0wyVG56anZJVFpJSW1DTm1XeGMzamlPYkZ2QzZiempVWDVwaWlwS1Z4eWVnNlVSWVRnMFo0cFFkTmh5Q0JKUy05SjFVaGdLYk14Z3k3R2wzUlVMVTI2Y01xX3BUbHBnNUttdDh6cXZJa3YtSlZYNDVGU0l0ZXlBVEJWUUhvZ196ZFAwa0tEY2RsZnlSWHZrMGVuVHBfZmc2c9IBuAFBVV95cUxNMUJpYnVxQUJMb3o3M1pHcjAzQW43LTY5bGpXZU40QXB0Q0dvTUkwcElkc1ROeHN4MVNFU0NSMWRibXViYnMxS0dCVXkzT1ZsajFsakhvMExnSHlVSEI4MGo0UjNIa2E0YmZod3JHdUZTaWxVaTlJRmt4R1JYcUUyM29KWS1EZEM4Y2F6czRJUFZFVlYtb0xEb2FVcmhSLTlhQVFOaGdhTXZxM3dtQ3ViV1c4TF9vYnpO?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGhPSjhEYkFNQTVrQTVidlI1S0wyVG56anZJVFpJSW1DTm1XeGMzamlPYkZ2QzZiempVWDVwaWlwS1Z4eWVnNlVSWVRnMFo0cFFkTmh5Q0JKUy05SjFVaGdLYk14Z3k3R2wzUlVMVTI2Y01xX3BUbHBnNUttdDh6cXZJa3YtSlZYNDVGU0l0ZXlBVEJWUUhvZ196ZFAwa0tEY2RsZnlSWHZrMGVuVHBfZmc2c9IBuAFBVV95cUxNMUJpYnVxQUJMb3o3M1pHcjAzQW43LTY5bGpXZU40QXB0Q0dvTUkwcElkc1ROeHN4MVNFU0NSMWRibXViYnMxS0dCVXkzT1ZsajFsakhvMExnSHlVSEI4MGo0UjNIa2E0YmZod3JHdUZTaWxVaTlJRmt4R1JYcUUyM29KWS1EZEM4Y2F6czRJUFZFVlYtb0xEb2FVcmhSLTlhQVFOaGdhTXZxM3dtQ3ViV1c4TF9vYnpO?oc=5"
-      },
-      "published": "2026-12-01T17:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.95679087962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "9453933fa9b934dd94ae4e05"
-      ],
-      "similarHeadlineIds": [
-        "9453933fa9b934dd94ae4e05"
-      ]
-    },
-    {
-      "id": "21e0984b4578ca2b9e94a208",
-      "title": "Kenya’s VAT from Oil Imports Jumps to Ksh100B - Business Today Kenya",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FQXlHNE5uQUlVVXpCazFqZFZWTWwyWHlTaEpnSm5SeXBZVXJrZFZnX18tYi11QkhvZGc4UnhtWC1qaWpVbWJIM3Naa2hyTWVzUE1xYlBON1NOUWdmWjBZZmY0STE3c1RCSmppa2gtNWt0THl2MVNoZVBDa2VsUQ?oc=5",
-      "source": "Business Today Kenya",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FQXlHNE5uQUlVVXpCazFqZFZWTWwyWHlTaEpnSm5SeXBZVXJrZFZnX18tYi11QkhvZGc4UnhtWC1qaWpVbWJIM3Naa2hyTWVzUE1xYlBON1NOUWdmWjBZZmY0STE3c1RCSmppa2gtNWt0THl2MVNoZVBDa2VsUQ?oc=5"
-      },
-      "published": "2026-12-01T16:58:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.95480013888889,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "6b931a1ba9d91445f3c93070",
-      "title": "If we can’t export oil, no one else can, Iran’s chief negotiator Qalibaf threatens - The Times of Israel",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSWZYRmRKNXhJeUllaWZrc2ZRbGRsSHhZanBIdWI2Ti01S0JUanI3ZjRaWHFiZHdwYVAxQTYtUWhKNVZod2IwdlB5cXhJcS0tLVdtVVdLY2tvOWc1M2RwT3hPN1pXdVJYSXNqdTE4TWROTUtPbmd0VXpjeWp1ZDBrXzhjdVQtSTRiMEtObW1BZldzOUZiaUxzcV9fVzlad2V4bTVKOGhCRExqXy03eDh5Smhja2lMZ29tX2Q1QUlCMFdsQQ?oc=5",
-      "source": "The Times of Israel",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSWZYRmRKNXhJeUllaWZrc2ZRbGRsSHhZanBIdWI2Ti01S0JUanI3ZjRaWHFiZHdwYVAxQTYtUWhKNVZod2IwdlB5cXhJcS0tLVdtVVdLY2tvOWc1M2RwT3hPN1pXdVJYSXNqdTE4TWROTUtPbmd0VXpjeWp1ZDBrXzhjdVQtSTRiMEtObW1BZldzOUZiaUxzcV9fVzlad2V4bTVKOGhCRExqXy03eDh5Smhja2lMZ29tX2Q1QUlCMFdsQQ?oc=5"
-      },
-      "published": "2026-12-01T16:46:23.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.937878842592593,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "429f24445f693a70ca97835e",
-      "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US By Reuters - Investing.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaS1xcDA0Z1hlYWVqTjBScUQ3ei1Pd01ZMXNRZEpRR20yRGJSNFlfRzZyMTUtenVGZDViY3pNOHRfekhyejJWdjNUUjNIb1NvZlBtN2F1WWhCUnR0b18waTJjNXBYMmNYZFhvakozeC1oMEVjQ0NEUWhMbTh1NWxLU296Tk92MTk2RkhQV211T2tJamRsSnM2M0VMWG16dnQ0RF9manNTRk94aGF5YWVKOEhvTUhDOHBmbzNUcFN0ZHRTdmh6Q083M19OSldjYlk?oc=5",
-      "source": "Investing.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaS1xcDA0Z1hlYWVqTjBScUQ3ei1Pd01ZMXNRZEpRR20yRGJSNFlfRzZyMTUtenVGZDViY3pNOHRfekhyejJWdjNUUjNIb1NvZlBtN2F1WWhCUnR0b18waTJjNXBYMmNYZFhvakozeC1oMEVjQ0NEUWhMbTh1NWxLU296Tk92MTk2RkhQV211T2tJamRsSnM2M0VMWG16dnQ0RF9manNTRk94aGF5YWVKOEhvTUhDOHBmbzNUcFN0ZHRTdmh6Q083M19OSldjYlk?oc=5"
-      },
-      "published": "2026-12-01T16:43:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.933966805555556,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "9e98d7a2ed2550779af6f273",
-        "dd1235041ed1fb7da6289dcd",
-        "16fe03c6e800c2d8e6d52b4e"
+        "07498b7b6df89ed84cd4fee6",
+        "138524b98df526d97e52b0b7"
       ]
     }
   ]
