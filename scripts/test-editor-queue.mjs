@@ -58,5 +58,17 @@ try{
  const many=Array.from({length:65},(_,i)=>item('urgent'+i,'Simandou mine attack '+i,'https://example.com/urgent/'+i));
  put('pending.json',many);run('rank-candidates.mjs');
  const urgent=get('editor-batch.json');assert.equal(urgent.queue.length,60);assert.equal(urgent.urgentOverflow.length,5);
+ // Editorial exclusions survive later ranking; unread/failed records do not.
+ mkdirSync(join(root,'editor-runs'));
+ put('editor-runs/checked.json',{schemaVersion:2,leaseConfirmed:true,verifications:[
+  {candidateIds:['urgent0'],outcome:'excluded',reason:'Different business subject after source review',sources:[{url:'https://example.com/urgent/0'}],checkedAt:date(0)},
+  {candidateIds:['urgent1'],outcome:'excluded',reason:'Unread',sources:[]}]});
+ run('rank-candidates.mjs');
+ assert.ok(!get('editor-queue.json').queue.some(x=>x.id==='urgent0'));
+ assert.ok(get('editor-queue.json').queue.some(x=>x.id==='urgent1'));
+ put('pending.json',[item('pact','China and Guinea strike mining pact','https://example.com/pact'),item('real','Simandou workers strike closes rail line','https://example.com/strike')]);
+ run('rank-candidates.mjs');
+ assert.ok(!get('editor-queue.json').queue.find(x=>x.id==='pact').signals.includes('operational-disruption'));
+ assert.ok(get('editor-queue.json').queue.find(x=>x.id==='real').signals.includes('operational-disruption'));
  console.log('PASS editorial queue regression fixtures including canonical aliases, multilingual hints and urgent overflow');
 }finally{rmSync(dir,{recursive:true,force:true});}

@@ -28,7 +28,7 @@ def measured(editor_runs,receipts,collection_ids=None):
 
 def evaluate_targets(metrics,independent_audit):
     return {
-        'candidate_throughput':metrics.get('new_candidate_count') is not None and metrics['new_candidate_count']>=150,
+        'candidate_throughput':metrics.get('effective_candidate_count') is not None and metrics['effective_candidate_count']>=150,
         'deep_checks':metrics.get('deeply_checked',0)>=30,
         'bilingual_output':10<=metrics.get('published',0)<=20,
         'urgent_priority':independent_audit.get('urgent_priority_rate')==1,

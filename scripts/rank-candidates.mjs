@@ -58,15 +58,27 @@ for(const x of pending){
  const key=canonicalUrl(x.discoveryUrl)||x.id;
  const group=identities.get(key)||[];group.push(x);identities.set(key,group);
 }
+const reviewed=new Map();
+if(existsSync(root+'editor-runs'))for(const name of readdirSync(root+'editor-runs').filter(x=>x.endsWith('.json'))){
+ try{const run=JSON.parse(readFileSync(root+'editor-runs/'+name,'utf8'));
+  if(run.schemaVersion!==2||run.leaseConfirmed!==true)continue;
+  for(const v of run.verifications||[])if(['duplicate','excluded'].includes(v.outcome)&&v.reason&&v.sources?.length&&v.checkedAt){
+   for(const id of v.candidateIds||[])reviewed.set(id,{outcome:v.outcome,reason:v.reason,run:name});
+  }
+ }catch{}
+}
 const uniquePending=[];
 for(const group of identities.values()){
- if(group.some(x=>done.has(x.id)||inboxIds.has(x.id)))continue;
+ if(group.some(x=>done.has(x.id)||inboxIds.has(x.id)||reviewed.has(x.id)))continue;
  const anchor={...group[0],aliasIds:group.slice(1).map(x=>x.id)};
  anchor.sourceHome ||= group.find(x=>x.sourceHome)?.sourceHome;
  uniquePending.push(anchor);
 }
 const queue=uniquePending.map(x=>{
- const hits=rules.filter(([, ,re])=>re.test(x.title||''));
+ const title=x.title||'';
+ const figurativeStrike=/strikes? (?:(?:a|rare earths|mining|trade|energy|cooperation|security) ){0,3}(?:deal|pact|agreement)|strike energy|达成.*协议/i.test(title);
+ const figurativeHostage=/economy hostage|industry remains hostage/i.test(title);
+ const hits=rules.filter(([key, ,re])=>re.test(title)&&!(key==='operational-disruption'&&figurativeStrike)&&!(key==='personnel-security'&&figurativeHostage));
  const age=(now-Date.parse(x.published))/3600000;
  const signals=hits.map(([k])=>k);
  const has=k=>signals.includes(k);
@@ -169,7 +181,7 @@ const reviewGroups=batchItems.map(item=>{
 const batchGenerated=new Date().toISOString();
 writeFileSync(root+'editor-batch.json',JSON.stringify({...provenance,generated:batchGenerated,advisory:true,limit:60,urgentOverflow:queue.filter(x=>x.priority==='P0'&&!selected.has(x.id)).map(x=>x.id),reviewGroups,queue:batchItems},null,2)+'\n');
 const archiveTrace={processedIds:done.size,linkedProcessedIds:[...done].filter(id=>archiveLinks.has(id)).length,unlinkedProcessedIds:[...done].filter(id=>!archiveLinks.has(id)).length,linkedCandidateIds:archiveLinks.size,livePublicationVerified:null};
-const result={...provenance,archiveTrace,reviewBatchFile:'editor-batch.json',reviewBatchGenerated:batchGenerated,reviewBatch,reviewBatchPolicy:{limit:60,urgent:60,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,crossLanguagePairs,canonicalDuplicates:pending.length-identities.size,declaredPublisherCoverage:queue.filter(x=>x.sourceGrade.declaredPublisherDomain).length,declaredPublisherRated:queue.filter(x=>x.sourceGrade.declaredPublisherScore!==null).length,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:batchGenerated,total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
+const result={...provenance,archiveTrace,reviewBatchFile:'editor-batch.json',reviewBatchGenerated:batchGenerated,reviewBatch,reviewBatchPolicy:{limit:60,urgent:60,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,crossLanguagePairs,canonicalDuplicates:pending.length-identities.size,declaredPublisherCoverage:queue.filter(x=>x.sourceGrade.declaredPublisherDomain).length,declaredPublisherRated:queue.filter(x=>x.sourceGrade.declaredPublisherScore!==null).length,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),dispositionCount:reviewed.size,lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:batchGenerated,total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 

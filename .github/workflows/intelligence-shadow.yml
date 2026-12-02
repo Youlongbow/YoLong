@@ -23,6 +23,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/intelligence-shadow.yml'
+      - 'intelligence-ops/durable_index.py'
 run-name: ${{ inputs.recovery_id && format('RAVEN recovery {0} failed {1}', inputs.recovery_id, inputs.failed_run_id) || 'RAVEN hourly collection' }}
 permissions:
   contents: write

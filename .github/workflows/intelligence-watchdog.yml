@@ -9,6 +9,8 @@ on:
       - '.github/workflows/intelligence-watchdog.yml'
       - 'intelligence-ops/recovery_ledger.py'
       - 'intelligence-ops/operations_watchdog.py'
+      - 'intelligence-ops/health_report.py'
+      - 'intelligence-ops/production_metrics.py'
 permissions:
   contents: write
   actions: write

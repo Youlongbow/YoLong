@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime,timezone
-from recovery_ledger import plan_recovery,reconcile
+from recovery_ledger import plan_recovery,reconcile,observe_failures
 class RecoveryLedgerTests(unittest.TestCase):
  def setUp(self):
   self.now=datetime(2026,1,1,1,tzinfo=timezone.utc)
@@ -10,6 +10,15 @@ class RecoveryLedgerTests(unittest.TestCase):
   key,r=plan_recovery(self.ledger,'publish-intelligence.yml',[self.failed],self.now)
   self.ledger['tasks'][key]=r
   self.assertIsNone(plan_recovery(self.ledger,'publish-intelligence.yml',[self.failed],self.now))
+ def test_delayed_scheduled_publication_requires_matching_content(self):
+  receipts=[{'run_id':'100','observed_at':'2026-01-01T00:10:00Z','archive_revision':'a','pending':['s']},
+            {'run_id':'101','observed_at':'2026-01-01T00:20:00Z','archive_revision':'b','verified':['s'],'pending':[]}]
+  result=observe_failures({},'publish-intelligence.yml',[self.failed],receipts,self.now,lambda a,b,s:True)
+  record=result['publish-intelligence.yml:100']
+  self.assertEqual(record['recovery_run_id'],'101');self.assertTrue(record['completion_verified'])
+  self.assertEqual(record['failed_archive_revision'],'a')
+  wrong=observe_failures({},'publish-intelligence.yml',[self.failed],receipts,self.now,lambda a,b,s:False)
+  self.assertFalse(wrong['publish-intelligence.yml:100']['completion_verified'])
   self.assertIsNone(plan_recovery({'tasks':{}},'publish-intelligence.yml',[{**self.failed,'status':'queued'}],self.now))
  def test_cross_cycle_receipt_correlation(self):
   key,r=plan_recovery(self.ledger,'publish-intelligence.yml',[self.failed],self.now)

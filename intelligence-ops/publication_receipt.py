@@ -1,11 +1,33 @@
 """Verify changed archive entries against live production; read-only."""
-import json,subprocess,time,os
+import json,subprocess,time,os,hashlib
 from datetime import datetime,timezone
 from pathlib import Path
 import verify_live
 ROOT=Path(__file__).resolve().parent.parent
 def load(rev,lang):
     return {x["slug"]:x for x in json.loads(subprocess.check_output(["git","show",rev+":content/security-"+lang+".json"],cwd=ROOT))["events"]}
+def content_digest(archives,slug):
+    return hashlib.sha256(json.dumps({l:archives[l].get(slug) for l in ('zh','en')},sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
+
+def carry_evidence(history,current,archives,revision_loader,run_id,observed_at):
+    """Carry evidence only while the exact bilingual archive content is unchanged."""
+    records={};versions={}
+    for receipt in sorted(history,key=lambda r:r.get('observed_at','')):
+        for original in receipt.get('accepted_records',[]):
+            row=dict(original);slug=row.get('slug')
+            if not slug or any(slug not in archives[l] for l in ('zh','en')):continue
+            digest=row.get('content_digest')
+            if not digest:
+                revision=receipt.get('archive_revision')
+                if not revision:continue
+                if revision not in versions:versions[revision]=revision_loader(revision)
+                digest=content_digest(versions[revision],slug)
+            if digest==content_digest(archives,slug):
+                records[slug]={**row,'content_digest':digest,'accepted_run_id':row.get('accepted_run_id') or receipt.get('run_id'),'accepted_at':row.get('accepted_at') or receipt.get('observed_at')}
+    for row in current:
+        slug=row['slug']
+        records[slug]={**row,'content_digest':content_digest(archives,slug),'accepted_run_id':run_id,'accepted_at':observed_at}
+    return list(records.values())
 def main():
     import sys
     baseline=sys.argv[1] if len(sys.argv)>1 else "HEAD^"
@@ -19,14 +41,15 @@ def main():
     # A rolling history baseline recovers missed verification even if the prior runner died.
     pending={s:{"slug":s,"date":new["en"][s]["date"],**{l:new[l][s] for l in ("zh","en")}} for s in slugs}
     results={}
-    for attempt in range(3):
+    deadline=time.monotonic()+420
+    while True:
         archives={}
         for s,event in list(pending.items()):
             result=verify_live.verify(event,archives)
             results[s]=result
             if result["production_published"] and result["preview_published"]: del pending[s]
-        if not pending: break
-        if attempt<2: time.sleep(30)
+        if not pending or time.monotonic()>=deadline: break
+        time.sleep(min(30,max(0,deadline-time.monotonic())))
     candidate_trace={}
     for s in slugs:
         zh_ids=set(new["zh"][s].get("candidateIds",[]))
@@ -39,7 +62,10 @@ def main():
     metrics_path=ROOT/'intelligence-ops/publisher-metrics.json'
     metrics=json.loads(metrics_path.read_text()) if metrics_path.exists() else {}
     report.update(metadata)
-    report['accepted_records']=metrics.get('acceptedRecords',[])
+    history=[previous]
+    if state_path and (state_path.parent/'runs').exists():
+        history.extend(json.loads(p.read_text()) for p in (state_path.parent/'runs').glob('*.json'))
+    report['accepted_records']=carry_evidence(history,metrics.get('acceptedRecords',[]),new,lambda rev:{l:load(rev,l) for l in ('zh','en')},metadata['run_id'],metadata['observed_at'])
     (ROOT/"intelligence-ops/publication-receipt.json").write_text(json.dumps(report,ensure_ascii=False))
     if state_path:
         state={**metadata,"pending":sorted(pending),"candidate_trace":candidate_trace,"candidate_mismatches":mismatches,"verified":sorted(set(slugs)-set(pending)),"accepted_records":report['accepted_records']}

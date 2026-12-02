@@ -1,13 +1,15 @@
 """Public-safe durable index. No article bodies, drafts, tokens or error payloads."""
 import json,sqlite3,hashlib,sys
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit,parse_qsl
 ROOT=Path(__file__).resolve().parent
 def export(db):
     rows=[]
     for ident,title,url,reported,source,discovered,status in db.execute("SELECT id,title,url,reported,source,discovered,status FROM candidates ORDER BY id"):
         u=urlsplit(url)
-        if u.scheme!="https" or not u.hostname or u.username or u.password or u.query or u.fragment: continue
+        if u.scheme!="https" or not u.hostname or u.username or u.password or u.fragment: continue
+        allowed={'oc','id','p','article','story','date','page','lang'}
+        if any(k.lower() not in allowed and not k.lower().startswith('utm_') for k,v in parse_qsl(u.query)):continue
         rows.append([ident,title[:500],url,reported,source[:200],discovered,status])
     budget=[]
     if db.execute("SELECT 1 FROM sqlite_master WHERE name='ai_budget'").fetchone():

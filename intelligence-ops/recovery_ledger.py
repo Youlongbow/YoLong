@@ -1,6 +1,29 @@
 """Cross-cycle recovery ledger. Dispatch intent is persisted before API mutation."""
 from datetime import datetime,timezone,timedelta
 
+def observe_failures(previous,workflow,runs,receipts,now,same_content):
+    """Track failures even when a later scheduled run has already succeeded."""
+    observations=dict(previous)
+    for run in runs:
+        if run.get('conclusion') not in ('failure','timed_out'):continue
+        stamp=datetime.fromisoformat(run['created_at'].replace('Z','+00:00'))
+        if now-stamp>timedelta(hours=24):continue
+        ident=str(run['id']);key=workflow+':'+ident
+        old=observations.get(key,{})
+        record={**old,'workflow':workflow,'failed_run_id':ident,'recovery_id':old.get('recovery_id','observed-'+ident),'failed_at':run['created_at'],'status':'failure_observed','completion_verified':False}
+        failed=[r for r in receipts if str(r.get('run_id'))==ident and (r.get('pending') or r.get('candidate_mismatches'))]
+        if failed:
+            original=max(failed,key=lambda r:r.get('observed_at',''))
+            pending=set(original.get('pending',[]))|set(original.get('candidate_mismatches',[]))
+            record.update({'failed_archive_revision':original.get('archive_revision'),'pending_slugs':sorted(pending)})
+            later=sorted((r for r in receipts if r.get('observed_at','')>original.get('observed_at','')),key=lambda r:r['observed_at'])
+            for receipt in later:
+                if pending<=set(receipt.get('verified',[])) and not pending&(set(receipt.get('pending',[]))|set(receipt.get('candidate_mismatches',[]))) and same_content(original.get('archive_revision'),receipt.get('archive_revision'),pending):
+                    record.update({'status':'delivery_verified','completion_verified':True,'recovery_method':'later-publication-run','recovery_run_id':str(receipt['run_id']),'archive_revision':receipt['archive_revision'],'receipt_observed_at':receipt['observed_at'],'verified_slugs':sorted(pending)})
+                    break
+        observations[key]=record
+    return observations
+
 def reconcile(record,runs,receipts):
     expected=f"RAVEN recovery {record['recovery_id']} failed {record['failed_run_id']}"
     matches=[r for r in runs if r.get('event')=='workflow_dispatch' and r.get('display_title')==expected]

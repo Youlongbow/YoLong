@@ -1,0 +1,72 @@
+name: RAVEN isolated recovery drill
+run-name: ${{ inputs.recovery_id && format('RAVEN recovery {0} failed {1}', inputs.recovery_id, inputs.failed_run_id) || 'RAVEN isolated fault injection' }}
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/intelligence-fault-drill.yml'
+  workflow_dispatch:
+    inputs:
+      phase:
+        type: choice
+        options: [inject, recover]
+        default: inject
+      recovery_id:
+        type: string
+      failed_run_id:
+        type: string
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: raven-isolated-fault-drill
+  cancel-in-progress: false
+jobs:
+  drill:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Isolated failure and lease regression
+        run: |
+          python3 -m unittest discover -s intelligence-ops -p 'test_delivery_contracts.py'
+          python3 -m unittest discover -s intelligence-ops -p 'test_recovery_ledger.py'
+          node scripts/test-publish-events.mjs
+      - name: Inject isolated runner failure
+        id: injection
+        if: inputs.phase != 'recover'
+        run: |
+          echo 'Intentional T04 fixture failure. No production inbox or archive is modified.'
+          exit 42
+      - name: Automatically dispatch correlated recovery
+        if: failure() && steps.injection.outcome == 'failure'
+        run: |
+          gh workflow run intelligence-fault-drill.yml --ref main -f phase=recover -f recovery_id="drill-$GITHUB_RUN_ID" -f failed_run_id="$GITHUB_RUN_ID"
+      - name: Verify actual failed execution and recovery identity
+        if: inputs.phase == 'recover'
+        env:
+          RECOVERY_ID: ${{ inputs.recovery_id }}
+          FAILED_RUN_ID: ${{ inputs.failed_run_id }}
+        run: |
+          [[ "$FAILED_RUN_ID" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$FAILED_RUN_ID" > /tmp/original.json
+          python3 - <<'PY'
+          import json,os
+          from pathlib import Path
+          from datetime import datetime,timezone
+          original=json.load(open('/tmp/original.json'))
+          assert original['conclusion']=='failure'
+          assert original['path']=='.github/workflows/intelligence-fault-drill.yml'
+          assert os.environ['RECOVERY_ID']=='drill-'+str(original['id'])
+          report={'test':'T04','mode':'isolated-fault-drill','observed_at':datetime.now(timezone.utc).isoformat(),'failed_run_id':original['id'],'recovery_id':os.environ['RECOVERY_ID'],'recovery_run_id':os.environ['GITHUB_RUN_ID'],'original_failure_verified':True,'production_modified':False,'production_publication_verified':False}
+          Path('fault-drill.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fault-drill-${{ github.run_id }}
+          path: fault-drill.json
+          if-no-files-found: ignore

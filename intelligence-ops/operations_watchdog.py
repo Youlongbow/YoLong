@@ -2,7 +2,9 @@
 import json,os,subprocess
 from pathlib import Path
 from datetime import datetime,timezone
-from recovery_ledger import reconcile,plan_recovery
+from recovery_ledger import reconcile,plan_recovery,observe_failures
+from health_report import health
+from publication_receipt import load,content_digest
 ROOT=Path(__file__).resolve().parent.parent
 OPS=Path('/tmp/raven-operations')
 
@@ -11,12 +13,13 @@ def api(path):return json.loads(run('gh','api','repos/'+os.environ['GITHUB_REPOS
 def persist(ledger):
     (OPS/'recovery-ledger.json').write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+'\n')
     run('git','-C',str(OPS),'add','recovery-ledger.json')
+    if (OPS/'health-report.json').exists():run('git','-C',str(OPS),'add','health-report.json','health')
     if subprocess.run(['git','-C',str(OPS),'diff','--cached','--quiet']).returncode:
         run('git','-C',str(OPS),'commit','-m','Persist recovery intent and outcome')
         run('git','-C',str(OPS),'push','origin','HEAD:refs/heads/intelligence-operations')
 
 def main():
-    run('git','fetch','origin','intelligence-operations','intelligence-receipts')
+    run('git','fetch','origin','main','intelligence-data','intelligence-operations','intelligence-receipts')
     run('git','worktree','add','--detach',str(OPS),'origin/intelligence-operations')
     run('git','-C',str(OPS),'config','user.name','raven-operations-bot')
     run('git','-C',str(OPS),'config','user.email','raven-operations-bot@users.noreply.github.com')
@@ -36,6 +39,24 @@ def main():
                 historical.append(api('actions/runs/'+record['recovery_run_id']))
             ledger['tasks'][key]=reconcile(record,historical,receipts)
     now=datetime.now(timezone.utc)
+    archive_cache={}
+    def same_content(before,after,slugs):
+        try:
+            for rev in (before,after):
+                if not rev:return False
+                if rev not in archive_cache:archive_cache[rev]={l:load(rev,l) for l in ('zh','en')}
+            return all(all(s in archive_cache[r][l] for r in (before,after) for l in ('zh','en')) and content_digest(archive_cache[before],s)==content_digest(archive_cache[after],s) for s in slugs)
+        except (ValueError,subprocess.CalledProcessError):return False
+    for workflow in workflows:
+        ledger['observations']=observe_failures(ledger.get('observations',{}),workflow,runs[workflow],receipts,now,same_content)
+    def branch_records(branch,prefix):
+        names=run('git','ls-tree','-r','--name-only',branch).splitlines()
+        return [json.loads(run('git','show',branch+':'+p)) for p in names if p.startswith(prefix) and p.endswith('.json')]
+    report=health(branch_records('origin/main','content/collector/editor-runs/'),receipts,branch_records('origin/intelligence-data','heartbeats/'),runs,now)
+    report['watchdog_run_id']=os.environ.get('GITHUB_RUN_ID')
+    (OPS/'health-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    (OPS/'health').mkdir(exist_ok=True)
+    (OPS/'health'/(str(os.environ.get('GITHUB_RUN_ID','local'))+'.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     ledger['observed_at']=now.isoformat()
     ledger['watchdog_run_id']=os.environ.get('GITHUB_RUN_ID')
     persist(ledger)
