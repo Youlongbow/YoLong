@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-02T13:05:08.322399+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-02T13:07:42.121Z",
+  "generated": "2026-12-02T15:21:08.638Z",
   "page": 2,
   "pages": 304,
   "queue": [
@@ -35,7 +35,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.726923912037037,
+        "timeliness": 15.541581944444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -85,7 +85,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.721298912037037,
+        "timeliness": 15.535956944444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -140,7 +140,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.966021134259258,
+        "timeliness": 19.780679166666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -201,7 +201,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.948451689814814,
+        "timeliness": 19.76310972222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -262,7 +262,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.897479467592593,
+        "timeliness": 19.7121375,
         "focus": 0,
         "sourceReliability": null
       },
@@ -340,13 +340,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.772317430555557,
+        "timeliness": 19.586975462962965,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "5b7fb5e4411f9cb7ca356b91",
+      "title": "South Korean kidnapping reports in Cambodia fall 93% - NewsBreak: Local News & Alerts",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHYxNm9QQUwzODFGSUdhZUxTajRCN0FTRk0ta2RQaWlvVlZUUGl5R0pVY1ZadEpJSlpKT2hsLVZFaWNXMU5jMkdLVllYT0NReDdWakgzdF9NVU90QlFYWndVbUJJSmtxRTk1ZTkzOUhIemFnUmFTX2puUVlMdGVNSXpsWUtGalgzM0xvZ0ZCWFFtYTRjNWZoT19iaWRQaWFiWlN1M1lQcHUxVG8?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-11-29T23:38:08.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHYxNm9QQUwzODFGSUdhZUxTajRCN0FTRk0ta2RQaWlvVlZUUGl5R0pVY1ZadEpJSlpKT2hsLVZFaWNXMU5jMkdLVllYT0NReDdWakgzdF9NVU90QlFYWndVbUJJSmtxRTk1ZTkzOUhIemFnUmFTX2puUVlMdGVNSXpsWUtGalgzM0xvZ0ZCWFFtYTRjNWZoT19iaWRQaWFiWlN1M1lQcHUxVG8?oc=5"
+      },
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 14.690308796296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
       ]
     },
     {
@@ -363,8 +404,8 @@
       "published": "2026-12-02T08:36:56.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -382,7 +423,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.623984097222223,
+        "timeliness": 19.43864212962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -426,8 +467,8 @@
       "published": "2026-12-02T08:30:47.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -445,54 +486,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.615442430555557,
+        "timeliness": 19.43010046296296,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "5b7fb5e4411f9cb7ca356b91",
-      "title": "South Korean kidnapping reports in Cambodia fall 93% - NewsBreak: Local News & Alerts",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHYxNm9QQUwzODFGSUdhZUxTajRCN0FTRk0ta2RQaWlvVlZUUGl5R0pVY1ZadEpJSlpKT2hsLVZFaWNXMU5jMkdLVllYT0NReDdWakgzdF9NVU90QlFYWndVbUJJSmtxRTk1ZTkzOUhIemFnUmFTX2puUVlMdGVNSXpsWUtGalgzM0xvZ0ZCWFFtYTRjNWZoT19iaWRQaWFiWlN1M1lQcHUxVG8?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-11-29T23:38:08.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHYxNm9QQUwzODFGSUdhZUxTajRCN0FTRk0ta2RQaWlvVlZUUGl5R0pVY1ZadEpJSlpKT2hsLVZFaWNXMU5jMkdLVllYT0NReDdWakgzdF9NVU90QlFYWndVbUJJSmtxRTk1ZTkzOUhIemFnUmFTX2puUVlMdGVNSXpsWUtGalgzM0xvZ0ZCWFFtYTRjNWZoT19iaWRQaWFiWlN1M1lQcHUxVG8?oc=5"
-      },
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 14.875650763888888,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
       ]
     },
     {
@@ -528,7 +528,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.991414652777777,
+        "timeliness": 18.806072685185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -570,55 +570,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.81310446759259,
+        "timeliness": 18.6277625,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "356873339c69233cadf1a4c8",
-      "title": "Day 278 | Iran warns US as Hormuz attacks intensify, 'Israel' weighs renewed strikes - Roya News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoMEpBTnIweUljUTdxQThoVDQ2UWE5djJud3FLTzJqT0RuaUFsaUNfZHdPckpTVmVqLWFNSGJoNTI0REdWZXdldQ?oc=5",
-      "source": "Roya News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoMEpBTnIweUljUTdxQThoVDQ2UWE5djJud3FLTzJqT0RuaUFsaUNfZHdPckpTVmVqLWFNSGJoNTI0REdWZXdldQ?oc=5"
-      },
-      "published": "2026-12-01T21:08:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 18.668081319444443,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
       ]
     },
     {
@@ -649,7 +607,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.417062800925926,
+        "timeliness": 14.231720833333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -708,7 +666,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.390488726851853,
+        "timeliness": 14.20514675925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -763,7 +721,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.247386875,
+        "timeliness": 14.062044907407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -799,7 +757,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.225234097222224,
+        "timeliness": 14.039892129629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -819,7 +777,7 @@
       "score": 59,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -835,7 +793,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.18261835648148,
+        "timeliness": 13.997276388888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -917,7 +875,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.811322060185184,
+        "timeliness": 13.625980092592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -926,17 +884,17 @@
       ]
     },
     {
-      "id": "d537c6662a150cb890ddda90",
-      "title": "Strike By The Armed Forces Of Ukraine On Russian Vessels In Benghazi Port Has Affected Russia's Presence In Africa - uatv.ua",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM2hnNTBodFZrU09aYXk3M2ZKbTBtZHgyY0JZb3F1MnFaa01sVXc1RUx6TlYxdU5ockJfNzhHNHVpVGlyR2hoWENaMHNBdXduNEx2Yi1FVVpnWU1XVHFkajdhWjRscjRnb0lPdUx3bm92NDl6bmQtaHVKSVI0SkswNkRqV3J1a1BzWk1KT2NiU3pNRFI1bURmUDE5ZVdua0dBYllWemRIeUtubk5ZY1JxNWlmbDl2S2hzNmVzOWxvRjhHVHNfZTVmYlBQYk9XVEU?oc=5",
-      "source": "uatv.ua",
+      "id": "356873339c69233cadf1a4c8",
+      "title": "Day 278 | Iran warns US as Hormuz attacks intensify, 'Israel' weighs renewed strikes - Roya News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoMEpBTnIweUljUTdxQThoVDQ2UWE5djJud3FLTzJqT0RuaUFsaUNfZHdPckpTVmVqLWFNSGJoNTI0REdWZXdldQ?oc=5",
+      "source": "Roya News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM2hnNTBodFZrU09aYXk3M2ZKbTBtZHgyY0JZb3F1MnFaa01sVXc1RUx6TlYxdU5ockJfNzhHNHVpVGlyR2hoWENaMHNBdXduNEx2Yi1FVVpnWU1XVHFkajdhWjRscjRnb0lPdUx3bm92NDl6bmQtaHVKSVI0SkswNkRqV3J1a1BzWk1KT2NiU3pNRFI1bURmUDE5ZVdua0dBYllWemRIeUtubk5ZY1JxNWlmbDl2S2hzNmVzOWxvRjhHVHNfZTVmYlBQYk9XVEU?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoMEpBTnIweUljUTdxQThoVDQ2UWE5djJud3FLTzJqT0RuaUFsaUNfZHdPckpTVmVqLWFNSGJoNTI0REdWZXdldQ?oc=5"
       },
-      "published": "2026-12-01T15:00:00.000Z",
+      "published": "2026-12-01T21:08:41.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 58,
@@ -956,9 +914,51 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 18.48273935185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "d537c6662a150cb890ddda90",
+      "title": "Strike By The Armed Forces Of Ukraine On Russian Vessels In Benghazi Port Has Affected Russia's Presence In Africa - uatv.ua",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM2hnNTBodFZrU09aYXk3M2ZKbTBtZHgyY0JZb3F1MnFaa01sVXc1RUx6TlYxdU5ockJfNzhHNHVpVGlyR2hoWENaMHNBdXduNEx2Yi1FVVpnWU1XVHFkajdhWjRscjRnb0lPdUx3bm92NDl6bmQtaHVKSVI0SkswNkRqV3J1a1BzWk1KT2NiU3pNRFI1bURmUDE5ZVdua0dBYllWemRIeUtubk5ZY1JxNWlmbDl2S2hzNmVzOWxvRjhHVHNfZTVmYlBQYk9XVEU?oc=5",
+      "source": "uatv.ua",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM2hnNTBodFZrU09aYXk3M2ZKbTBtZHgyY0JZb3F1MnFaa01sVXc1RUx6TlYxdU5ockJfNzhHNHVpVGlyR2hoWENaMHNBdXduNEx2Yi1FVVpnWU1XVHFkajdhWjRscjRnb0lPdUx3bm92NDl6bmQtaHVKSVI0SkswNkRqV3J1a1BzWk1KT2NiU3pNRFI1bURmUDE5ZVdua0dBYllWemRIeUtubk5ZY1JxNWlmbDl2S2hzNmVzOWxvRjhHVHNfZTVmYlBQYk9XVEU?oc=5"
+      },
+      "published": "2026-12-01T15:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.15602113425926,
+        "timeliness": 17.970679166666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1015,7 +1015,7 @@
       "score": 58,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -1031,7 +1031,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.015164652777777,
+        "timeliness": 17.829822685185185,
         "focus": 0,
         "sourceReliability": null
       },
