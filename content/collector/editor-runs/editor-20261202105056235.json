@@ -72,6 +72,24 @@
       "outcome": "excluded",
       "reason": "Routine exploration results; no new safety incident, interruption, access restriction or material operational-risk change. P1 appears driven by ambiguous word 'strike'.",
       "checkedAt": "2026-12-02T10:53:55.613Z"
+    },
+    {
+      "candidateIds": [
+        "cb945f495c649433566a0a58"
+      ],
+      "sources": [
+        {
+          "url": "https://energiesmedia.com/houthis-attack-saudi-energy-infrastructure/",
+          "publisher": "Energies Media",
+          "title": "Houthis strike Saudi Red Sea ports and target Ras Tanura oil refinery in escalating attacks on kingdom’s energy infrastructure",
+          "reportedDate": "2026-12-01",
+          "checkedAt": "2026-12-02T10:53:55.613Z",
+          "finding": "Article dated Tuesday 1 December describes 'Wednesday' attacks with no calendar date; repeats Jeddah/Jazan/Ras Tanura claims and later contradicts broad opening confirmation. Existing 25 November Ras Tanura and 29 November Red Sea entries cover closely related developments."
+        }
+      ],
+      "outcome": "deferred",
+      "reason": "Original read but incident chronology and new development not established; avoid recasting undated recap as 2 December attack.",
+      "checkedAt": "2026-12-02T10:53:55.613Z"
     }
   ],
   "submissions": [
@@ -92,7 +110,9 @@
       "submittedAt": "2026-12-02T10:53:34.334Z"
     }
   ],
-  "deferredIds": [],
+  "deferredIds": [
+    "cb945f495c649433566a0a58"
+  ],
   "failures": [
     {
       "interface": "publisher-validation",
