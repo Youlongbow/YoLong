@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-02T21:03:19.646615+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-02T21:53:12.814Z",
+  "generated": "2026-12-02T23:24:21.680Z",
   "page": 263,
   "pages": 352,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.637683356481482,
+        "timeliness": 15.511110717592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -78,7 +78,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.637289837962964,
+        "timeliness": 15.510717199074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -117,7 +117,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.634488912037037,
+        "timeliness": 15.507916273148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -156,7 +156,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.631757430555556,
+        "timeliness": 15.505184791666668,
         "focus": 0,
         "sourceReliability": null
       },
@@ -195,7 +195,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.631479652777777,
+        "timeliness": 15.50490701388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -234,7 +234,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.631456504629629,
+        "timeliness": 15.50488386574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -273,7 +273,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.628632430555555,
+        "timeliness": 15.502059791666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -312,11 +312,133 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.62844724537037,
+        "timeliness": 15.501874606481483,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": []
+    },
+    {
+      "id": "8a83951745ba1e821fd2893d",
+      "title": "Kech: Four Men Allegedly Forcibly Disappeared by Pakistani Forces",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/11/kech-four-men-allegedly-forcibly-disappeared-by-pakistani-forces/",
+      "source": "TBP",
+      "published": "2026-11-28T15:02:41.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 16,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 11.303309791666667,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [],
+      "similarHeadlineIds": [
+        "1467d76eb33fc1b18031543b"
+      ]
+    },
+    {
+      "id": "f14b281e81bbf5b812999293",
+      "title": "PMD forecasts rain, thunderstorms in upper parts of country till week's end",
+      "discoveryUrl": "https://www.dawn.com/news/2048552/pmd-forecasts-rain-thunderstorms-in-upper-parts-of-country-till-weeks-end",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048552/pmd-forecasts-rain-thunderstorms-in-upper-parts-of-country-till-weeks-end",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T13:12:14.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 15,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 19.14990701388889,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "commentary"
+      ],
+      "similarHeadlineIds": [
+        "d765683a0ea0dae0cfc6b7df"
+      ]
+    },
+    {
+      "id": "d765683a0ea0dae0cfc6b7df",
+      "title": "PMD forecasts rain, thunderstorms in upper parts of country between till week's end",
+      "discoveryUrl": "https://www.dawn.com/news/2048552/pmd-forecasts-rain-thunderstorms-in-upper-parts-of-country-between-till-weeks-end",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048552/pmd-forecasts-rain-thunderstorms-in-upper-parts-of-country-between-till-weeks-end",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T13:01:13.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 15,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 19.134606087962965,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "commentary"
+      ],
+      "similarHeadlineIds": [
+        "f14b281e81bbf5b812999293"
+      ]
     },
     {
       "id": "32915bf663fa700f766dd346",
@@ -332,7 +454,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1VydW8yT2h2WUpiR0VtcFlzQ2IxNl8zdlNCazdubjNRN0hEcU5LU0J2TlNBQTVCNXlod01fUWR0NnFPRl9UT1lNbF9wakhrdG0yM0tWbnZ4bzkwemtJQkpYOGNhem1WRl9seEZDQW1tX2lWeUlKNy1WeG4xUl9xYUxEWkttNHJ2THdhTGFyaFgtZGFiZTkwNVNIZUxOZmfSAZ8BQVVfeXFMTldVcnVvMk9odllKYkdFbXBZc0NiMTZfM3ZTQms3bm4zUTdIRHFOS1NCdk5TQUE1QjV5aHdNX1FkdDZxT0ZfVE9ZTWxfcGpIa3RtMjNLVm52eG85MHprSUJKWDhjYXptVkZfbHhGQ0FtbV9pVnlJSjctVnhuMVJfcWFMRFpLbTRydkx3YUxhcmhYLWRhYmU5MDVTSGVMTmZn?oc=5"
       },
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -351,7 +473,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.62546113425926,
+        "timeliness": 15.49888849537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -371,7 +493,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMnlTTHJnTFNYUUhRdG05QkZDNTJvOFFkcEJzR0VENHMweGlTTDNhanVWekRUY2VTYjNyTDUza2d4eHE1WkVCd1ZTbFg4eVdHY0VjWVBlWkMtcnVJT3JqT1EwMVhsQUJRWUplREVSSzBubllDOU14ZEZiTEhUeDJrcWRRRGZrOWRsQ2pXWFg4TFR6TlIxRXBDNUVsN1RHVWxkTWtHSDEyMklpNFQ2Ym9wajdDUHgzc1BCZ2xrRWZtSVpoa21jOHpWY2F0QTd1TWlBVmZGdWJTUlIxN3RTajRNb3Vvc0M?oc=5"
       },
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -390,7 +512,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.623794467592592,
+        "timeliness": 15.497221828703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -410,7 +532,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNLU12cTRCdFgwcDBZZll2bXY2T1lCTG51NFQ3emVENkhOdFBaUndlWnZpQWVjZHlLRUo2Si0wZ0VsUV9lT0hXVTlnQ1ZTb2drWU5JcVpacVZ4MFhGSTA4d3lBY2JJSGdlcEl1SU1sXy1RN1J3blMxSzR1aDZHYzZCbWhGOGtJMzFoTkhaZTlrdXUwSWZkN1QzWk00NVJIbmdTZ2paaE0wRmIxQk9rRDZCVjVEUkZDRTkwVzU2YkpPLWlxVVc5YjUwdlRoTjZELVl3b2I5c004a3hFeVhnZHNpYlIxN0Q4ZUVUUlpYbVk4MndXVjRfVWpPMVZVLXAxWF9rYTNLSGFMT09manc?oc=5"
       },
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -429,7 +551,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.622243541666666,
+        "timeliness": 15.495670902777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -449,7 +571,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbW5qc2M2aFNfX1VTLURQTl83SVRYZ2ZBUHMxejhWUTlLRkdrWnhxMG4yQlZ2dWtLV1k3Yk5DRmtjVUlBbDZFVGpKTGlTbnNpRmZqMUtmQnlmQVFHMkRyVFhzNXcxMUx1OTM5bEtMT1JDZVN2bEJxNjU2Tmtld2NrTTNwMmNNTUZGNWNJTkdpVVdOaHFuWlNrZlRCTW1QSENUM0Q5ag?oc=5"
       },
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -468,7 +590,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.62171113425926,
+        "timeliness": 15.49513849537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -487,7 +609,7 @@
       "published": "2026-11-30T17:19:48.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -506,7 +628,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.620322245370371,
+        "timeliness": 15.493749606481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -525,7 +647,7 @@
       "published": "2026-11-30T17:19:22.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -544,7 +666,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.619720393518518,
+        "timeliness": 15.493147754629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -561,7 +683,7 @@
         "ebd3aca1729c4e4ca0523e88"
       ],
       "sourceHome": "https://blogs.timesofisrael.com",
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -580,7 +702,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.61782224537037,
+        "timeliness": 15.491249606481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -599,7 +721,7 @@
       "published": "2026-11-30T17:14:24.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -618,7 +740,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.61282224537037,
+        "timeliness": 15.486249606481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -638,7 +760,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zek9QdVRUOTN5REh4NnBKSEs2TFdvd0VZVWxzQldvMHRFV0l2bVF5aWZhYjRtTUtXbHk3ckVfb0tKUkxJYWVCQXZSbFBweEV0V21wYk9xU05vNGNud2loWk94NzBFXy1zbW5R?oc=5"
       },
       "aliasIds": [],
-      "score": 16,
+      "score": 15,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -657,134 +779,11 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.61205835648148,
+        "timeliness": 15.485485717592592,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": []
-    },
-    {
-      "id": "cc064b8824b7a182ecab5635",
-      "title": "Nvidia to deploy 200,000 GPUs in Israel by 2030 for AI infrastructure expansion - Crypto Briefing",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOW8zaUJKNlJJVF9QMGM2azJOajVZTFJBNlBqTDJhd1VOV1JSRm96YlJHSWJpOXA2X2NtNjBubmdhQzMtLWdNbmJJaXFGVHdxXzRhbk5kcmYwUy13RzNsZHBnMGx3bjdRcUp1enVKd2lPZzB2dkFRV1VwTkRFbUtUTjFQcGl2dzg5ZjRsNnpUSUw1ajJLUVZKUGZUZlBQZk01bTBzc2lkVVpsdw?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-11-30T17:11:42.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOW8zaUJKNlJJVF9QMGM2azJOajVZTFJBNlBqTDJhd1VOV1JSRm96YlJHSWJpOXA2X2NtNjBubmdhQzMtLWdNbmJJaXFGVHdxXzRhbk5kcmYwUy13RzNsZHBnMGx3bjdRcUp1enVKd2lPZzB2dkFRV1VwTkRFbUtUTjFQcGl2dzg5ZjRsNnpUSUw1ajJLUVZKUGZUZlBQZk01bTBzc2lkVVpsdw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 16,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.60907224537037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": []
-    },
-    {
-      "id": "d1729791c6e84bb95aaaffa9",
-      "title": "Shettima To Benue Citizens: We Won’t Back Down Until Nigeria Is Safe - THISDAYLIVE",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTlWdkw3TXlmLWY3bDVLS05FSVVuUW5pY2RTQVJoWlBOSno4Qi1nT2ExTVZXMllzUEtnTHJqTXV1UElUbFMzdW1idVg2QWtnSHNRZVZhMHlNU0J6S3Z2S3p4LTVoc0l0VGdVQi0wY2xwMlQwNFlWX2pFWERDTVhWVEtYNDRiaWVkNjRPWHB2Q2NHLUFKVE9rSGJBRUl5eHNlOG1ieGdNUDB2dw?oc=5",
-      "source": "THISDAYLIVE",
-      "published": "2026-11-30T17:10:24.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTlWdkw3TXlmLWY3bDVLS05FSVVuUW5pY2RTQVJoWlBOSno4Qi1nT2ExTVZXMllzUEtnTHJqTXV1UElUbFMzdW1idVg2QWtnSHNRZVZhMHlNU0J6S3Z2S3p4LTVoc0l0VGdVQi0wY2xwMlQwNFlWX2pFWERDTVhWVEtYNDRiaWVkNjRPWHB2Q2NHLUFKVE9rSGJBRUl5eHNlOG1ieGdNUDB2dw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 16,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.607266689814814,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": []
-    },
-    {
-      "id": "703d159e3f06b7df4c5d1995",
-      "title": "We won’t back down until Nigeria is safe – Shettima, assures Benue citizens - Vanguard News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUF4blR0YU92aEQ1RnNpZ3ZZc3hpVUJ1UjNYZ3BKTXZvLW44VFBjVjRua0hCaUFmcXZJdHBZdzlUZU9ZNGo1RXo2Vk9LWkI0RUE1UFVXT0FvaTlueFhycmRyYy1MWUFYOXpycDZtNkpOVFJUeHJ6bmlrcjB4cHhlYkVOV1ZPUDdxVTRVY0Mzck55MTlUWDMwX2hNa1RMTURZSlpkVlFQeExCbFA40gGyAUFVX3lxTE1MQlhpWWplQ1AtQ2lBWm8wT243TEtPeUUtTkk3RllXRGVyaDd6UndpRkJVQ1g5cU1uVFY2S0M4cy1peXp1YXlVZ2poaVp3T1dJYnhYWXd4dm1JZVMwT0RBSzRkclNLaFBuWGt4aG5vWG5wRS16eUl0YV9JMWd1N1JRZFNjOVk0aGVYLWxSUm8yN0VTWGNGMHZlUFV2a3I0ZW1jUXVDMGlJZWRwY0llWFpXV3c?oc=5",
-      "source": "Vanguard News",
-      "published": "2026-11-30T17:09:39.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUF4blR0YU92aEQ1RnNpZ3ZZc3hpVUJ1UjNYZ3BKTXZvLW44VFBjVjRua0hCaUFmcXZJdHBZdzlUZU9ZNGo1RXo2Vk9LWkI0RUE1UFVXT0FvaTlueFhycmRyYy1MWUFYOXpycDZtNkpOVFJUeHJ6bmlrcjB4cHhlYkVOV1ZPUDdxVTRVY0Mzck55MTlUWDMwX2hNa1RMTURZSlpkVlFQeExCbFA40gGyAUFVX3lxTE1MQlhpWWplQ1AtQ2lBWm8wT243TEtPeUUtTkk3RllXRGVyaDd6UndpRkJVQ1g5cU1uVFY2S0M4cy1peXp1YXlVZ2poaVp3T1dJYnhYWXd4dm1JZVMwT0RBSzRkclNLaFBuWGt4aG5vWG5wRS16eUl0YV9JMWd1N1JRZFNjOVk0aGVYLWxSUm8yN0VTWGNGMHZlUFV2a3I0ZW1jUXVDMGlJZWRwY0llWFpXV3c?oc=5"
-      },
-      "aliasIds": [],
-      "score": 16,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.606225023148149,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [],
-      "possibleDuplicateIds": [
-        "d4f820ce9d314e34eb6f895d"
-      ],
-      "similarHeadlineIds": [
-        "d4f820ce9d314e34eb6f895d"
-      ]
     }
   ]
 }
