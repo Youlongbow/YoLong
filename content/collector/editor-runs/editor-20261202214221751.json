@@ -5,7 +5,7 @@
   "collectionRunId": "46969981613",
   "batchGenerated": "2026-12-02T21:34:39.886Z",
   "startedAt": "2026-12-02T21:42:21.751Z",
-  "completedAt": null,
+  "completedAt": "2026-12-02T21:53:19.309Z",
   "leaseConfirmed": true,
   "mode": "scheduled",
   "urgentCandidateIds": [],
@@ -173,7 +173,18 @@
       ],
       "commit": "97cd445a5b65d911d9f703ffe8029c3cac9b1e60",
       "submittedAt": "2026-12-02T21:46:51.320Z",
-      "publicationStatus": "pending"
+      "publicationStatus": "publisher-live-verified",
+      "publicationReceipt": {
+        "runId": "46978404750",
+        "acceptedRunId": "46978032898",
+        "observedAt": "2026-12-02T21:52:25.628543+00:00",
+        "archiveRevision": "d758b14a143009b25c8b875424e3884846b4653f",
+        "submissionCommit": "97cd445a5b65d911d9f703ffe8029c3cac9b1e60",
+        "publicationVerified": true,
+        "bilingualArchivePresent": true,
+        "topicMetadataAligned": true,
+        "candidateIdsAligned": true
+      }
     },
     {
       "slug": "2026-12-02-ukraine-nizhyn-food-plant-repeat-drone-strike",
@@ -182,7 +193,18 @@
       ],
       "commit": "059703fec2d5a26b3d1e014b305c2b1be96ae9a7",
       "submittedAt": "2026-12-02T21:47:41.829Z",
-      "publicationStatus": "pending"
+      "publicationStatus": "publisher-live-verified",
+      "publicationReceipt": {
+        "runId": "46978404750",
+        "acceptedRunId": "46978404750",
+        "observedAt": "2026-12-02T21:52:25.628543+00:00",
+        "archiveRevision": "d758b14a143009b25c8b875424e3884846b4653f",
+        "submissionCommit": "059703fec2d5a26b3d1e014b305c2b1be96ae9a7",
+        "publicationVerified": true,
+        "bilingualArchivePresent": true,
+        "topicMetadataAligned": true,
+        "candidateIdsAligned": true
+      }
     },
     {
       "slug": "2026-12-02-ukraine-kyiv-daytime-drone-attacks",
@@ -191,8 +213,19 @@
       ],
       "commit": "1dcd06669bccb5f043e07447ad8e6f00b5907a51",
       "submittedAt": "2026-12-02T21:48:55.635Z",
-      "publicationStatus": "pending",
-      "recoveryOf": "9ba8551120abe897446fa699b5b6cf25cf0f0520"
+      "publicationStatus": "publisher-live-verified",
+      "recoveryOf": "9ba8551120abe897446fa699b5b6cf25cf0f0520",
+      "publicationReceipt": {
+        "runId": "46978404750",
+        "acceptedRunId": "46978404750",
+        "observedAt": "2026-12-02T21:52:25.628543+00:00",
+        "archiveRevision": "d758b14a143009b25c8b875424e3884846b4653f",
+        "submissionCommit": "1dcd06669bccb5f043e07447ad8e6f00b5907a51",
+        "publicationVerified": true,
+        "bilingualArchivePresent": true,
+        "topicMetadataAligned": true,
+        "candidateIdsAligned": true
+      }
     },
     {
       "slug": "2026-11-08-iraq-khor-mor-attack-gas-recovery",
@@ -201,7 +234,8 @@
       ],
       "commit": "11862abe83b96260d1e711c9473c23c6453d0fb7",
       "submittedAt": "2026-12-02T21:50:37.647Z",
-      "publicationStatus": "pending"
+      "publicationStatus": "pending",
+      "publicationReceipt": null
     }
   ],
   "deferredIds": [
@@ -224,6 +258,13 @@
       "httpStatus": 403,
       "response": "Forbidden",
       "resolution": "Used actually retrieved Ukrinform company-statement report; did not assert direct company-page access."
+    },
+    {
+      "at": "2026-12-02T21:53:19.308Z",
+      "interface": "cloud browser website verification",
+      "httpStatus": null,
+      "response": "Prior automatic approval review rejected browser action: usage limit exhausted.",
+      "resolution": "No browser workaround attempted. Publication reported from exact-SHA GitHub publisher live verification receipts; independent UI verification not performed."
     }
   ],
   "manualInterventions": 0,
@@ -238,5 +279,41 @@
       "finding": "Actual official index opened; latest listed release November18; no December2release on index. Discovery check only, not deep candidate verification or proof no incidents.",
       "deeplyChecked": false
     }
-  ]
+  ],
+  "metrics": {
+    "deeplyCheckedUniqueCandidates": 5,
+    "verificationRecords": 7,
+    "qualifiedEvents": 4,
+    "submitted": 4,
+    "publisherVerified": 3,
+    "pending": 1,
+    "excludedStale": 1,
+    "deferredSourceUnavailable": 2,
+    "p0InPinnedBatch": 0
+  },
+  "targetAssessment": {
+    "hourlyTargets": {
+      "deeplyChecked": 30,
+      "qualifiedBilingualMin": 10,
+      "qualifiedBilingualMax": 20
+    },
+    "status": "not-demonstrated",
+    "reason": "This short production cycle is not a formal60minute acceptance window. Actual5deepverifications/4submissions; retrieval failures required web-to-HTTPfallback and stalealert screening. No extrapolation into claimed hourly success.",
+    "coverageGaps": [
+      "No newly qualified Chinese-linked event in this cycle.",
+      "Simandou official index checked, not a deep candidate review.",
+      "Ethiopiaoriginal403;Somaliaoriginalnotresolved;noAfricanpublicationthiscycle."
+    ]
+  },
+  "pendingReconciliation": [
+    {
+      "slug": "2026-11-08-iraq-khor-mor-attack-gas-recovery",
+      "submissionCommit": "11862abe83b96260d1e711c9473c23c6453d0fb7",
+      "reason": "Inbox submitted; awaiting publisher acceptance and live verification receipt."
+    }
+  ],
+  "status": "completed-with-shortfall-and-pending-publication",
+  "leaseRelease": {
+    "status": "pending-own-token-release"
+  }
 }
