@@ -5,7 +5,7 @@
   "collectionRunId": "46924076023",
   "batchGenerated": "2026-12-02T16:18:00.767Z",
   "startedAt": "2026-12-02T16:37:31.762Z",
-  "completedAt": null,
+  "completedAt": "2026-12-02T21:42:42.859Z",
   "leaseConfirmed": true,
   "mode": "engineering-production-test",
   "focus": "Global drone attacks; preserve all existing coverage; user requested independent drone-attack classification",
@@ -267,6 +267,19 @@
       "httpStatus": 503,
       "response": "Service Unavailable",
       "alternative": "Reuters originating article opened via web.open"
+    },
+    {
+      "interface": "cloud browser",
+      "httpStatus": null,
+      "response": "Automatic approval review denied website navigation: usage limit exhausted; action not executed.",
+      "resolved": false
+    },
+    {
+      "interface": "publisher editorial source gate",
+      "httpStatus": null,
+      "response": "Source review coverage mismatch",
+      "slug": "2026-12-02-ukraine-kyiv-daytime-drone-attacks",
+      "recoveryOwner": "editor-20261202214221751"
     }
   ],
   "manualInterventions": 1,
@@ -423,5 +436,55 @@
       "scripts/test-security-topics.mjs"
     ],
     "formalTrialChanged": false
-  }
+  },
+  "completionStatus": "interrupted-reconciled",
+  "counts": {
+    "deeplyCheckedUniqueCandidates": 6,
+    "submissions": 5,
+    "verifiedPublications": 4,
+    "rejectedSubmissions": 1,
+    "excludedStale": 1
+  },
+  "targetAssessment": {
+    "met": false,
+    "reason": "Run interrupted during website verification after6checksand5submissions; one rejected for source review coverage mismatch. Does not meet30deepchecks/10–20qualifiedevents per hour."
+  },
+  "publicationReceipts": {
+    "observedAt": "2026-12-02T21:34:52.467536+00:00",
+    "runId": "46975739129",
+    "archiveRevision": "35e61edd1f03cab463a450b2b97107b33b150c90",
+    "records": [
+      {
+        "slug": "2026-12-01-pakistan-surab-gwadar-port-employee-abduction",
+        "submissionCommit": "b809e49455cb1dc026a1d84b6055f4f16ed04eab",
+        "verified": true,
+        "status": "verified"
+      },
+      {
+        "slug": "2026-12-02-ukraine-overnight-drone-wave",
+        "submissionCommit": "92dc51e4623ec52c0ff54b3bee51f44772e9a039",
+        "verified": true,
+        "status": "verified"
+      },
+      {
+        "slug": "2026-12-02-russia-bryansk-drone-vehicle-strike",
+        "submissionCommit": "8d25da4d9565710cc307e0feec8cbe6156db6e07",
+        "verified": true,
+        "status": "verified"
+      },
+      {
+        "slug": "2026-12-02-ukraine-kyiv-daytime-drone-attacks",
+        "submissionCommit": "9ba8551120abe897446fa699b5b6cf25cf0f0520",
+        "verified": false,
+        "status": "rejected-source-review-coverage-mismatch"
+      },
+      {
+        "slug": "2026-12-02-russia-refinery-drone-campaign-fuel-supply",
+        "submissionCommit": "dc5d9c680cb3cc377e99a6e9d1d5035188d3f3e5",
+        "verified": true,
+        "status": "verified"
+      }
+    ]
+  },
+  "leaseDisposition": "Expired lease superseded by later atomic claim; no other owner's lease released."
 }
