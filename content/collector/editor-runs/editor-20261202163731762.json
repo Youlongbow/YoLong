@@ -36,6 +36,37 @@
       "deeplyChecked": true,
       "reason": "P0 original opened through direct HTTP fallback. Incident date 1 December; reporting date 2 December. Archive checked for Gwadar/Surab/Darakhan.",
       "checkedAt": "2026-12-02T16:42:06.567Z"
+    },
+    {
+      "candidateIds": [
+        "38189e259428fc284c518cc7"
+      ],
+      "outcome": "qualified",
+      "deeplyChecked": true,
+      "checkedAt": "2026-12-02T16:45:04.469Z",
+      "reason": "Overnight 1–2 December drone wave is distinct from existing Kharkiv bus-station missile incident and from Kyiv afternoon attack. Opened original Ukrinform via HTTP200 and Kyiv Independent report; same Air Force statement is not independent confirmation.",
+      "sources": [
+        {
+          "url": "https://www.ukrinform.net/rubric-ato/4190732-air-defenses-down-57-of-77-drones-launched-by-russia-at-ukraine-overnight.html",
+          "publisher": "Ukrinform",
+          "title": "Air defenses down 57 of 77 drones launched by Russia at Ukraine overnight",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T16:45:04.469Z",
+          "finding": "Air Force says wave began 18:00 December1,77drones incl52jetpowered;57 neutralized by08:30 Dec2;hits12locations,debris4; ongoing at report time.",
+          "retrieval": {
+            "method": "Python urllib",
+            "httpStatus": 200
+          }
+        },
+        {
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-107-across-ukraine-over-past-day-as-massive-daytime-attack-hit-kyiv/",
+          "publisher": "The Kyiv Independent",
+          "title": "Russian attacks kill 10, injure 107, across Ukraine over past day, after massive daytime attack on Kyiv",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T16:45:04.469Z",
+          "finding": "Corroborates Air Force77/57 overnight figures. Aggregate10dead107injured spans Dec1–2 and mixed weapons; excluded from drone-only tally."
+        }
+      ]
     }
   ],
   "submissions": [
