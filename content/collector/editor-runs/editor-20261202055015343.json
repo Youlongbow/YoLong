@@ -9,10 +9,41 @@
   "leaseConfirmed": true,
   "mode": "engineering-production-test",
   "urgentCandidateIds": [],
-  "verifications": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "1e92e9d3e964bc4a6871c943"
+      ],
+      "sources": [
+        {
+          "url": "https://ddnews.gov.in/en/attacks-on-uaes-fujairah-port-and-shah-gas-field-add-to-energy-disruption/",
+          "publisher": "DD News / Reuters",
+          "title": "Attacks on UAE’s Fujairah port and Shah gas field add to energy disruption",
+          "reportedDate": "2026-03-17",
+          "checkedAt": "2026-12-02T05:50:57.626Z",
+          "finding": "Article dateline is 17 March 2026; December discovery timestamp is not a new incident."
+        }
+      ],
+      "outcome": "excluded",
+      "reason": "Stale March report misdated as December candidate; not current news.",
+      "checkedAt": "2026-12-02T05:50:57.626Z"
+    }
+  ],
   "submissions": [],
-  "deferredIds": [],
-  "failures": [],
+  "deferredIds": [
+    "a77c6c0801f042fad54fc4ac"
+  ],
+  "failures": [
+    {
+      "candidateId": "a77c6c0801f042fad54fc4ac",
+      "interface": "web.open",
+      "url": "https://112.ua/en/rosia-posilue-diversii-proti-kriticnoi-infrastrukturi-polsi-nimeccini-ta-baltii-201810",
+      "httpStatus": 403,
+      "response": "Forbidden",
+      "alternative": "IISS primary report opened; this candidate concerns Espreso commentary and cannot be treated as same report.",
+      "at": "2026-12-02T05:50:57.626Z"
+    }
+  ],
   "manualInterventions": 1,
   "interventionEvidence": "User explicitly initiated this interactive production run; not an unattended trial.",
   "incrementalServiceCost": 0,
