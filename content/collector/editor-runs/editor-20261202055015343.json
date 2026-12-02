@@ -234,6 +234,32 @@
       "outcome": "qualified",
       "reason": "Opened Economic Times candidate and Reuters source; compared archive Jazan refinery and earlier pipeline events, this is distinct 29 November ports threat. Preserve claims attribution.",
       "checkedAt": "2026-12-02T05:58:05.106Z"
+    },
+    {
+      "candidateIds": [
+        "6cd2ef30e18eaf6a3a9d8594"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kpler.com/blog/simandou-iron-ore-heads-to-europe-for-the-first-time",
+          "publisher": "Kpler",
+          "title": "Simandou iron ore heads to Europe for the first time",
+          "reportedDate": "2026-11-27",
+          "checkedAt": "2026-12-02T05:59:49.665Z",
+          "finding": "Primary analyst report identifies Tower Point departure 23 November carrying 79.1kt SimFer fines, expected Dunkerque 4 December; True Caspian loading for Gijon, ETA 8 December. Forecast arrivals are not completed deliveries."
+        },
+        {
+          "url": "https://en.portnews.ru/news/400317/",
+          "publisher": "IAA PortNews, citing Kpler",
+          "title": "Guinea’s Simandou ships first iron ore cargoes to Europe on two bulkers",
+          "reportedDate": "2026-12-01",
+          "checkedAt": "2026-12-02T05:59:49.665Z",
+          "finding": "Later report says True Caspian left Guinean waters 28 November with 176,000 tonnes; buyers not officially identified. Same source chain, not independent corroboration."
+        }
+      ],
+      "outcome": "qualified",
+      "reason": "Pinned associated pending page 0042 read; original candidate and Kpler primary report opened. No matching European cargo event in archive. Correct 'reaches Europe' headline to en-route/expected arrival, keep reported dates distinct.",
+      "checkedAt": "2026-12-02T05:59:49.665Z"
     }
   ],
   "submissions": [
@@ -363,5 +389,11 @@
       "commit": "e0496f89efc83d935e01986e42ca284f8db5ed89",
       "submittedAt": "2026-12-02T02:50:31.144Z"
     }
-  ]
+  ],
+  "coverage": {
+    "globalNonChina": "Produced: Europe, Caribbean, Ghana, Mexico, Kazakhstan",
+    "chinaRelated": "Simandou project / SimFer China-linked ownership; European cargo monitoring",
+    "priorityRegions": "Burkina Faso, Nigeria, Ukraine, Saudi Red Sea; Kohlu duplicate checked",
+    "permanentProject": "Simandou checked against Kpler original and PortNews; no new community/rail incident asserted."
+  }
 }
