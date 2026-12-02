@@ -1,7 +1,7 @@
 {
-  "collectionRunId": "46808965455",
+  "collectionRunId": "46830997092",
   "trialId": null,
-  "collectionObservedAt": "2026-12-02T04:19:31.721658+00:00",
+  "collectionObservedAt": "2026-12-02T07:14:46.569698+00:00",
   "collectionComplete": true,
   "archiveTrace": {
     "processedIds": 14,
@@ -11,11 +11,13 @@
     "livePublicationVerified": null
   },
   "reviewBatchFile": "editor-batch.json",
-  "reviewBatchGenerated": "2026-12-02T06:00:58.054Z",
+  "reviewBatchGenerated": "2026-12-02T07:15:15.325Z",
   "reviewBatch": [
     "a77c6c0801f042fad54fc4ac",
-    "9423ffd3064917185266a406",
+    "cb945f495c649433566a0a58",
     "0ca46b7ae89f4c7b02dc1055",
+    "52e987ab6530e6908e4f0fa7",
+    "f0bc030f3ea82eb5c2242b82",
     "5272ca398b6751cdffa226a7",
     "77723492b428eb1c57bbca0b",
     "51ae9a421399a1d911f3c380",
@@ -33,16 +35,14 @@
     "6267a3332bc22ba0055cfa75",
     "e829cddf21c94a2e87aa8a22",
     "2147980c56255138c9d33a64",
-    "11887f2304932e76b7562fa3",
     "5b77bce0ea0b4aba048525b3",
     "84532b8ba188f5e8574291b9",
     "459c8d2254ec8d483af6acb5",
     "92ba4dc01ac38b6e094816ec",
     "c709fb661e21c7cd485f9364",
-    "7231f845dcda97ba51203d52",
-    "e941d044f20eec2a76d8843a",
-    "80473fa4722ecf31750067fe",
-    "94de38194ff2274391c4413c",
+    "42a3502299860e47a84823f2",
+    "83ec82a812f3a17681df5097",
+    "e7e6d953295b936814e8099d",
     "48b217c91e8f970c1fd583fb",
     "3bd0b4d3d07919f2c8769b01",
     "c622116b0cd5f44f73465301",
@@ -70,9 +70,9 @@
     "cc738bd5890584c5bf2037d0",
     "9da9784459584ae7e361adbc",
     "5b7fb5e4411f9cb7ca356b91",
+    "b1e3f029b80c293075ca3936",
     "b0ce0bc3cb48bb49c30f5ba1",
-    "afc6be61fd2efdcf623d6df9",
-    "abc7bf742205b907ecb7a8d5"
+    "afc6be61fd2efdcf623d6df9"
   ],
   "reviewBatchPolicy": {
     "limit": 60,
@@ -82,47 +82,47 @@
     "backlog": 2,
     "advisory": true
   },
-  "duplicateHints": 452,
-  "similarPairs": 651,
-  "crossLanguagePairs": 1495,
+  "duplicateHints": 470,
+  "similarPairs": 688,
+  "crossLanguagePairs": 1559,
   "canonicalDuplicates": 26,
   "declaredPublisherCoverage": 532,
   "declaredPublisherRated": 39,
   "sourceCounts": {
-    "aggregator": 4957,
-    "unrated": 353,
-    "local-media": 101
+    "aggregator": 5135,
+    "unrated": 369,
+    "local-media": 118
   },
-  "dispositionCount": 4,
+  "dispositionCount": 6,
   "lifecycleCounts": {
-    "pending_review": 5411,
+    "pending_review": 5622,
     "submitted": 0,
     "archived": 14
   },
   "relevanceCounts": {
     "low": 5,
-    "review": 1860,
-    "unclassified": 3546
+    "review": 1932,
+    "unclassified": 3685
   },
-  "generated": "2026-12-02T06:00:58.054Z",
-  "total": 5455,
+  "generated": "2026-12-02T07:15:15.325Z",
+  "total": 5668,
   "confirmed": 14,
   "submitted": 0,
-  "remaining": 5411,
-  "highPriority": 37,
+  "remaining": 5622,
+  "highPriority": 39,
   "cohorts": {
-    "recent": 1575,
-    "rolling": 3094,
-    "backlog": 742,
+    "recent": 1642,
+    "rolling": 3182,
+    "backlog": 798,
     "unknown": 0
   },
   "scoringVersion": 4,
   "pageSize": 20,
-  "pages": 271,
+  "pages": 282,
   "cohortPages": {
-    "recent": 79,
-    "rolling": 155,
-    "backlog": 38,
+    "recent": 83,
+    "rolling": 160,
+    "backlog": 40,
     "unknown": 0
   }
 }
