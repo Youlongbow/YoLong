@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-02T16:17:30.488628+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-02T16:18:00.767Z",
+  "generated": "2026-12-02T16:43:14.571Z",
   "cohort": "backlog",
   "page": 5,
-  "pages": 66,
+  "pages": 67,
   "queue": [
     {
       "id": "43dcba9c4bb10f44f208ddfc",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.433094953703705,
+        "timeliness": 12.398044768518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.409715324074075,
+        "timeliness": 12.37466513888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.090317175925925,
+        "timeliness": 12.05526699074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.032701435185185,
+        "timeliness": 11.99765125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -203,7 +203,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.908071805555556,
+        "timeliness": 11.87302162037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -239,7 +239,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.826428287037038,
+        "timeliness": 11.791378101851851,
         "focus": 0,
         "sourceReliability": null
       },
@@ -275,7 +275,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 11.822145879629629,
+        "timeliness": 11.787095694444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -311,13 +311,54 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.679993101851851,
+        "timeliness": 11.644942916666666,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry"
+      ]
+    },
+    {
+      "id": "9afa1086acbd386857dd049b",
+      "title": "Ukraine restricts reporting on impact of Russian strikes - Oman Observer",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamd4WGFyRUU5OU5iaEdiRGQtd3BtTE51NnlrZ0pTQVVKenQ1WVZOWXJSMW5kNkxwZjdCX3FnRFNNWmUzQUpZRGpMa2F3WThkeHltc3lCRl9VUDUwUEdmby14blVIWW1mb052bnlNNVlVcVhUcDdoMThGcjhjWUZuZUY4MC1LUGFhYjdoZ2h1Q0tFSm13V0JKNkxOVmdFUnYzRjlqSXE2SVQ3NDQ0TDlGT2lia9IBWkFVX3lxTE9xdDdJV2thQ3ZzSklmZlVxMDJ5eGRwQzctVnNrM1dnVTdXRXhOUnpkWTc3eEdKdVdYSlNXMk40Q0diNDlDVXA4OUd4cHVtODJCRFE0b0VYQnEyQQ?oc=5",
+      "source": "Oman Observer",
+      "published": "2026-11-29T16:42:16.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamd4WGFyRUU5OU5iaEdiRGQtd3BtTE51NnlrZ0pTQVVKenQ1WVZOWXJSMW5kNkxwZjdCX3FnRFNNWmUzQUpZRGpMa2F3WThkeHltc3lCRl9VUDUwUEdmby14blVIWW1mb052bnlNNVlVcVhUcDdoMThGcjhjWUZuZUY4MC1LUGFhYjdoZ2h1Q0tFSm13V0JKNkxOVmdFUnYzRjlqSXE2SVQ3NDQ0TDlGT2lia9IBWkFVX3lxTE9xdDdJV2thQ3ZzSklmZlVxMDJ5eGRwQzctVnNrM1dnVTdXRXhOUnpkWTc3eEdKdVdYSlNXMk40Q0diNDlDVXA4OUd4cHVtODJCRFE0b0VYQnEyQQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 44,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 13.998692916666666,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -354,7 +395,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.903835694444446,
+        "timeliness": 13.868785509259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -401,7 +442,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.894460694444444,
+        "timeliness": 13.85941050925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -448,7 +489,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.858511620370372,
+        "timeliness": 13.823461435185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -489,7 +530,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.853604212962964,
+        "timeliness": 13.818554027777779,
         "focus": 0,
         "sourceReliability": null
       },
@@ -536,7 +577,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.824321805555556,
+        "timeliness": 13.789271620370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -577,7 +618,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.82277087962963,
+        "timeliness": 13.787720694444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -618,7 +659,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.81927550925926,
+        "timeliness": 13.784225324074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -659,7 +700,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.812006990740741,
+        "timeliness": 13.776956805555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -700,7 +741,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.767817175925927,
+        "timeliness": 13.732766990740739,
         "focus": 0,
         "sourceReliability": null
       },
@@ -744,7 +785,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.764182916666666,
+        "timeliness": 13.729132731481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -785,59 +826,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.761173657407408,
+        "timeliness": 13.726123472222223,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "a3f17c770319ccb4aefe7026",
-      "title": "Drone Strike Kills Eight Civilians in Sudan's West Kordofan - SuaraGarut.ID",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92LTJERzJ6NHEtM0NlMkRZOEVub3hGZkdyZjdqdWVFMkpxRHk4ajVPVHZIVHVuWGhNYXlUWHdvRGNhN3VpS2RqMU5GLTJQNlhXdlRNcmhlczZxWWtETzdqRw?oc=5",
-      "source": "SuaraGarut.ID",
-      "published": "2026-11-29T13:08:41.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92LTJERzJ6NHEtM0NlMkRZOEVub3hGZkdyZjdqdWVFMkpxRHk4ajVPVHZIVHVuWGhNYXlUWHdvRGNhN3VpS2RqMU5GLTJQNlhXdlRNcmhlczZxWWtETzdqRw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 44,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.737099583333332,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "crossLanguageReviewIds": [
-        "53f8e104ae570f8295a6c12c",
-        "19d3ce7d45dc7be927d83579",
-        "d7d5803cf6f2920de3996f9c",
-        "c74bc095059499c9cf21c40e"
       ]
     }
   ]
