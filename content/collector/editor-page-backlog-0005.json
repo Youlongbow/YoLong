@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-02T16:17:30.488628+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-02T16:56:08.801Z",
+  "generated": "2026-12-02T17:31:09.584Z",
   "cohort": "backlog",
   "page": 5,
-  "pages": 67,
+  "pages": 68,
   "queue": [
     {
       "id": "1acf2efa65afae4466d0ab5c",
@@ -35,7 +35,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.651258217592593,
+        "timeliness": 11.602647361111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -101,12 +101,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.619383217592594,
+        "timeliness": 11.57077236111111,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "4e01cabb8f25af5c2df6cf01",
+      "title": "Saudi Coalition's Yemen Port Evacuation Warning Prompts Houthi Attack Threats - NDTV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUJaZnMydGs0MG1DTHhUQllfRWRlcTFHSDhBMkk5T1ZwQVREenYzelpuNEt3R0FrZGZnQTdPZjZFMm96V0lhbVVjSVJMWExpR0dmWmlZOXF6VUNOQlZCV0hvZjFEOXpxWnY0OTRwSEhGZ01XVU9vWHRiM19acnIxcG1HUnVOLVZEMnpuMkxjbkgzNkNIU3h3SUdtNkg3ZlhtU2RqOXRqYWJnUzVXaThBQkFrOUg2MDlW0gHAAUFVX3lxTFBmbHdHeldlSGdCdGcyYjR0bHVuLUdJV0NEbE9uT185YTZ4U2pwWXM4Mko1YUhMUHBjRUh2Vi1OZ29DVTVVMkdod1p3WXRXcnluaGw2YUVWYzRHcUFHWGp6Rm1xRy1ETXNEUUJGSXVGLXl0X0FVWVFKNDlzczNjQ0k1MjE3Unh2WnZNQVV3cGlxREE0d2lhdjh0eHZQRDBrd2FxSVU2Wm41N0JLN184R1J6VFFHX0F0dmNBeWFPNURZRQ?oc=5",
+      "source": "NDTV",
+      "published": "2026-11-29T17:06:44.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUJaZnMydGs0MG1DTHhUQllfRWRlcTFHSDhBMkk5T1ZwQVREenYzelpuNEt3R0FrZGZnQTdPZjZFMm96V0lhbVVjSVJMWExpR0dmWmlZOXF6VUNOQlZCV0hvZjFEOXpxWnY0OTRwSEhGZ01XVU9vWHRiM19acnIxcG1HUnVOLVZEMnpuMkxjbkgzNkNIU3h3SUdtNkg3ZlhtU2RqOXRqYWJnUzVXaThBQkFrOUg2MDlW0gHAAUFVX3lxTFBmbHdHeldlSGdCdGcyYjR0bHVuLUdJV0NEbE9uT185YTZ4U2pwWXM4Mko1YUhMUHBjRUh2Vi1OZ29DVTVVMkdod1p3WXRXcnluaGw2YUVWYzRHcUFHWGp6Rm1xRy1ETXNEUUJGSXVGLXl0X0FVWVFKNDlzczNjQ0k1MjE3Unh2WnZNQVV3cGlxREE0d2lhdjh0eHZQRDBrd2FxSVU2Wm41N0JLN184R1J6VFFHX0F0dmNBeWFPNURZRQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.966142731481483,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "industry"
       ]
     },
@@ -143,7 +185,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.937809143518518,
+        "timeliness": 13.889198287037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -191,7 +233,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.824869328703702,
+        "timeliness": 13.77625847222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -233,7 +275,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.755887847222223,
+        "timeliness": 13.707276990740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -281,7 +323,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.754614699074075,
+        "timeliness": 13.706003842592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -329,7 +371,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.676026736111112,
+        "timeliness": 13.62741587962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -371,7 +413,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.577971180555554,
+        "timeliness": 13.529360324074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -394,7 +436,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMklVazM4bEk1aDBiUmM1SWw1YVhQelpSZlVEa3YxYVE4eGZNa0RJZTE2d3oxWFFvMWpzeE1NYTNpQUx6Rll3MjdfMVZoS0ZnbGEwNW1nRU9NY0VxZEtCQ0lNc2QyRkR6RWU2M083bm5TQ3FRRVZ4TWtvdTQ3VEFZSVBzcTVEMzBIR0l4WlAxQ1MycFF6LUowel80b2R3cWRFLWIyMzRScw?oc=5"
       },
       "aliasIds": [],
-      "score": 49,
+      "score": 48,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -413,7 +455,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.539846180555557,
+        "timeliness": 13.491235324074076,
         "focus": 0,
         "sourceReliability": null
       },
@@ -436,7 +478,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY19TRE5KMzRleUZpb3BrLUVIb1Y4NEZfeEJjbWhMNjcway0wOV9lczlaemtlRWlmY3hQQjJsZmthcnF6amg3cE81OEp6cHk2WjBjaGVjNG1RenhYd2pYTXFLdlBfRlprV1I1aElhVVhsd0RQYXpjajZycU9uajJOdmJfZURBTGdNLVl0NzdIdmFxc0E3YS1UQmNyYV9SVVI3RENkX2p1dWxDZDFKOFR2TEhqMl9nZ1FGaXZyd0FvODJBUjR0dXByWkFpXzZxdTBobEMzZ2t0bFl3cEJHSGY2WFJaaDB4RmxGVkE?oc=5"
       },
       "aliasIds": [],
-      "score": 49,
+      "score": 48,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -455,7 +497,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.535077662037036,
+        "timeliness": 13.486466805555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -526,7 +568,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.480216550925928,
+        "timeliness": 13.431605694444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -574,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.444290625,
+        "timeliness": 13.39567976851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -622,7 +664,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.420934143518519,
+        "timeliness": 13.372323287037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -669,7 +711,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.417901736111112,
+        "timeliness": 13.36929087962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -711,7 +753,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.411952662037038,
+        "timeliness": 13.363341805555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -753,7 +795,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.25540173611111,
+        "timeliness": 13.20679087962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -795,7 +837,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.24692951388889,
+        "timeliness": 13.198318657407409,
         "focus": 0,
         "sourceReliability": null
       },
@@ -862,7 +904,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.231790624999999,
+        "timeliness": 13.183179768518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -899,7 +941,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.104730439814816,
+        "timeliness": 13.056119583333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -931,48 +973,6 @@
         "195152f6d951ef973b212cc4",
         "ab95b4364cb543700cb8d898",
         "003daa1e60879f1a481601f3"
-      ]
-    },
-    {
-      "id": "a3b8572435e59bf5ade3276f",
-      "title": "Russia reports massive Ukrainian attack involving 1,246 drones ᐉ News from Fakti.bg - World - Fakti.bg",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczJ2ejNWZl9OTXMyY3lXcUcza3RCUkZqN0pDOEg4enFQa3J5dHF1Z1ZEX256dUEtZ2l5RTRDRXdnSzdsYTVtdkRvZEhtZTV6ZFh0c3p5ZkRIWm1obmhVakxPLXJzc0JpbW9yYmR1ZXd5cUsxcDRTWkFpRTc3Q0pHN2JuWmR4MElwMUZUUWMySDM2TV8tRFd4VDBrazNxMHQ2?oc=5",
-      "source": "Fakti.bg",
-      "published": "2026-11-29T04:10:00.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczJ2ejNWZl9OTXMyY3lXcUcza3RCUkZqN0pDOEg4enFQa3J5dHF1Z1ZEX256dUEtZ2l5RTRDRXdnSzdsYTVtdkRvZEhtZTV6ZFh0c3p5ZkRIWm1obmhVakxPLXJzc0JpbW9yYmR1ZXd5cUsxcDRTWkFpRTc3Q0pHN2JuWmR4MElwMUZUUWMySDM2TV8tRFd4VDBrazNxMHQ2?oc=5"
-      },
-      "aliasIds": [],
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 12.935957291666668,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
