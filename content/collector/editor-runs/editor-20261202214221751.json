@@ -56,11 +56,39 @@
           "finding": "Cites BBC:8killedanddozensinjured in Kyiv, embassy damage; previousdayBritishresidence distinct."
         }
       ]
+    },
+    {
+      "candidateIds": [
+        "6c267856bf5c1b15acd7d4e1"
+      ],
+      "outcome": "qualified",
+      "deeplyChecked": true,
+      "checkedAt": "2026-12-02T21:46:20.147Z",
+      "reason": "Ukrinform full article retrieved HTTP200 using urllib after web.open failed. Plant already closed after November10 attack; December2 damages recovery infrastructure, injuries unspecified. No matching archive event.",
+      "sources": [
+        {
+          "url": "https://www.ukrinform.net/rubric-ato/4190883-russian-drone-strike-hits-nizhyn-oil-and-fat-plant-again-injuring-people.html",
+          "publisher": "Ukrinform",
+          "title": "Russian drone strike hits Nizhyn oil and fat plant again, injuring people",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-02T21:46:20.147Z",
+          "finding": "Company reports December2 repeat drone strike and injured people; production had ceased after November10 attack."
+        }
+      ]
     }
   ],
   "submissions": [],
   "deferredIds": [],
-  "failures": [],
+  "failures": [
+    {
+      "at": "2026-12-02T21:46:20.147Z",
+      "interface": "github.fetch_file",
+      "path": "scripts/editorial-contract.mjs",
+      "httpStatus": 404,
+      "response": "Not Found",
+      "resolution": "Read authoritative docs/intelligence-editor-contract.md and inbox README instead; no code edits."
+    }
+  ],
   "manualInterventions": 0,
   "interventionEvidence": "No user actions during this scheduled run; continuing previously authorized production.",
   "incrementalServiceCost": 0,
