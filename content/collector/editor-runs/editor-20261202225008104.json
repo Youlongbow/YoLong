@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "owner": "editor-20261202225008104",
+  "batchRevision": "e2a4652a98d3a2b839e525f1bebb855b9f06efa8",
+  "collectionRunId": "46969981613",
+  "batchGenerated": "2026-12-02T21:53:12.814Z",
+  "startedAt": "2026-12-02T22:50:08.104Z",
+  "completedAt": null,
+  "leaseConfirmed": true,
+  "mode": "scheduled",
+  "verifications": [],
+  "submissions": [],
+  "deferredIds": [],
+  "failures": [
+    {
+      "interface": "github.fetch_file",
+      "path": "content/collector/manifest.json",
+      "httpStatus": 404,
+      "response": "Not Found",
+      "resolution": "Read actual editor-manifest.json."
+    }
+  ],
+  "manualInterventions": 0,
+  "interventionEvidence": "No user intervention during this scheduled production cycle.",
+  "incrementalServiceCost": 0,
+  "costEvidence": "Existing tools only; no paid API or other model introduced.",
+  "urgentCandidateIds": []
+}
