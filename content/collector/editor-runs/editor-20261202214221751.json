@@ -110,6 +110,23 @@
           "finding": "Background original identifies November8,2026 drone attack inSulaimani,shutdownandno casualties; distinguishes attackdatefromDecember2restorationreport."
         }
       ]
+    },
+    {
+      "candidateIds": [
+        "069624dc3ca3d966f686424a"
+      ],
+      "outcome": "deferred-source-unavailable",
+      "deeplyChecked": false,
+      "checkedAt": "2026-12-02T21:51:29.751Z",
+      "reason": "Original and AMP returned403; alternatePoltavaWaveandUATV originals also403. Search snippets have differing injury counts; no full original verified.",
+      "sources": [],
+      "attempts": [
+        {
+          "url": "https://en.interfax.com.ua/news/general/1245805.html",
+          "httpStatus": 403,
+          "response": "Forbidden"
+        }
+      ]
     }
   ],
   "submissions": [
@@ -151,7 +168,9 @@
       "publicationStatus": "pending"
     }
   ],
-  "deferredIds": [],
+  "deferredIds": [
+    "069624dc3ca3d966f686424a"
+  ],
   "failures": [
     {
       "at": "2026-12-02T21:46:20.147Z",
