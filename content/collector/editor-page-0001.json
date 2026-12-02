@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "46796571306",
+  "collectionRunId": "46808965455",
   "trialId": null,
-  "collectionObservedAt": "2026-12-02T02:38:53.428997+00:00",
+  "collectionObservedAt": "2026-12-02T04:19:31.721658+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-02T03:22:19.058Z",
+  "generated": "2026-12-02T04:20:02.732Z",
   "page": 1,
-  "pages": 266,
+  "pages": 272,
   "queue": [
     {
       "id": "3b6f71e010fe93aed882730b",
@@ -39,7 +39,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.202932662037037,
+        "timeliness": 15.12275625,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.678488217592594,
+        "timeliness": 18.598311805555554,
         "focus": 0,
         "sourceReliability": null
       },
@@ -119,7 +119,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.13353451388889,
+        "timeliness": 16.053358101851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -170,7 +170,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.13015488425926,
+        "timeliness": 16.04997847222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -222,7 +222,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.219205810185185,
+        "timeliness": 15.139029398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -279,7 +279,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.415687291666668,
+        "timeliness": 14.33551087962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -316,13 +316,56 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.966659513888889,
+        "timeliness": 13.886483101851852,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "1e92e9d3e964bc4a6871c943",
+      "title": "Attacks on UAE’s Fujairah port and Shah gas field add to energy disruption - DD News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMEdodnhsZDhENmw1YkpxQ3llU2JOak94TktUZU5zWVdQanpqVU5SdGtoRGNZYUc3WVlKWFlmcXRILTZ4bVhaNEQybnhCQ2gtUmlQSDZkWGxKVnBQMXM1aS1GODYtbFBiNm9iM0ZlZHp5R3M5N1RIc0R5SVdITFY2elhqODVOM3pZVGdwbHFmUVpUS2dqZWhvYnk4TS1HU1hK?oc=5",
+      "source": "DD News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMEdodnhsZDhENmw1YkpxQ3llU2JOak94TktUZU5zWVdQanpqVU5SdGtoRGNZYUc3WVlKWFlmcXRILTZ4bVhaNEQybnhCQ2gtUmlQSDZkWGxKVnBQMXM1aS1GODYtbFBiNm9iM0ZlZHp5R3M5N1RIc0R5SVdITFY2elhqODVOM3pZVGdwbHFmUVpUS2dqZWhvYnk4TS1HU1hK?oc=5"
+      },
+      "published": "2026-12-01T09:29:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 18.430441435185184,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -358,7 +401,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.923974328703704,
+        "timeliness": 17.843797916666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -366,52 +409,6 @@
         "violent-incident",
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "b1bb791d72949b8bc4c70b4d",
-      "title": "The Big Issue: 2.75 Tonnes of Cocaine at Tema Port & Cyber Attacks and Banking Disruptions - Modern Ghana",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKcXR3UmQ1ajE3dE5HVVZfSmFGREJxdUxOMU1jUW9FVnF6SXhjUjQxV3JOX01ndzRsVER0Q0Y0NzZmc0ItUXBBbk9sTHczS3RoNmx1S05NQjFoM2d6MDlF0gFcQVVfeXFMTXpiRWticmpBX3VHZ1pRU0kxTi1BNDhwVzJPSkhtZDdEQU1iMHppWUtLa1BmZEcteWRVWmJ2dXU0YU5HY0pMbzBWVTBWWl9QWDRkbzY2UHVITm5JaU0?oc=5",
-      "source": "Modern Ghana",
-      "published": "2026-11-30T21:30:00.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKcXR3UmQ1ajE3dE5HVVZfSmFGREJxdUxOMU1jUW9FVnF6SXhjUjQxV3JOX01ndzRsVER0Q0Y0NzZmc0ItUXBBbk9sTHczS3RoNmx1S05NQjFoM2d6MDlF0gFcQVVfeXFMTXpiRWticmpBX3VHZ1pRU0kxTi1BNDhwVzJPSkhtZDdEQU1iMHppWUtLa1BmZEcteWRVWmJ2dXU0YU5HY0pMbzBWVTBWWl9QWDRkbzY2UHVITm5JaU0?oc=5"
-      },
-      "aliasIds": [],
-      "score": 68,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 17.510710439814815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "06b9d4436f13ba1866b40fdd"
       ]
     },
     {
@@ -442,13 +439,59 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 12.739483587962962,
+        "timeliness": 12.659307175925925,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "b1bb791d72949b8bc4c70b4d",
+      "title": "The Big Issue: 2.75 Tonnes of Cocaine at Tema Port & Cyber Attacks and Banking Disruptions - Modern Ghana",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKcXR3UmQ1ajE3dE5HVVZfSmFGREJxdUxOMU1jUW9FVnF6SXhjUjQxV3JOX01ndzRsVER0Q0Y0NzZmc0ItUXBBbk9sTHczS3RoNmx1S05NQjFoM2d6MDlF0gFcQVVfeXFMTXpiRWticmpBX3VHZ1pRU0kxTi1BNDhwVzJPSkhtZDdEQU1iMHppWUtLa1BmZEcteWRVWmJ2dXU0YU5HY0pMbzBWVTBWWl9QWDRkbzY2UHVITm5JaU0?oc=5",
+      "source": "Modern Ghana",
+      "published": "2026-11-30T21:30:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKcXR3UmQ1ajE3dE5HVVZfSmFGREJxdUxOMU1jUW9FVnF6SXhjUjQxV3JOX01ndzRsVER0Q0Y0NzZmc0ItUXBBbk9sTHczS3RoNmx1S05NQjFoM2d6MDlF0gFcQVVfeXFMTXpiRWticmpBX3VHZ1pRU0kxTi1BNDhwVzJPSkhtZDdEQU1iMHppWUtLa1BmZEcteWRVWmJ2dXU0YU5HY0pMbzBWVTBWWl9QWDRkbzY2UHVITm5JaU0?oc=5"
+      },
+      "aliasIds": [],
+      "score": 67,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 17.430534027777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "06b9d4436f13ba1866b40fdd"
       ]
     },
     {
@@ -484,7 +527,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.484483587962963,
+        "timeliness": 17.404307175925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -530,7 +573,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 16.590733587962962,
+        "timeliness": 16.510557175925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -573,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 16.587932662037037,
+        "timeliness": 16.50775625,
         "focus": 0,
         "sourceReliability": null
       },
@@ -611,50 +654,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 14.769043773148148,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "c8a70254c087183c6b94ceec",
-      "title": "Houthis threaten to attack all Saudi Red Sea ports following alleged Ras Isa Port strike - The Economic Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUzNQQWR6ZGp5M3R3RWZ2NFBFVThteGd5TDFZbjkzMWpWUkU5NUNWU2lFX0MtcEM5aVdQU20wdXZUaDZYUkVIZzVBdEJVY0hqbG4tRUJNa3JHLVpWOFlBZVM3M1RxaGEtWW1fcTFLb3BfQURhdVlkVXprQkRHTjIwWktRNHpJY2toaXg5MlBLWlVNZVBSa09tUHl1OW5UcWhNLUU0cU1XQkpPdnZqakc3UWFGUGtwTW81OWVKWFlGQVhnV1B6LTFWV2NiUzU0RWVLZDZnbVBwdlJrUGR0ZGZ0X0tOM3NjNUs2cVlV0gHwAUFVX3lxTFA3di1fcHdEWU1OMkdEM1ZidXlqYVVvTDJMZy1YNXZvSlBSMG9nU01yN0Y1cUpFaU4xTGIyb3dyTVhLZDlmMHVoNDBRXzdUOE5TUS16bkl4U0VPNE1tRWRMTkdNN1VFcGZPRnBrc1ZpLTlROGstUnNhQ3I4OFVIVTdoaXJxVkFNNGNkbzc1c05KaDlYU3JYLTdLOTFOVVNSdkx1dVJtTmZveWFsTm52WkVpVnVPUW4wTzhyTlg4QVZDS2hWaS1sMFRGM3BkWUc0OUVULU9VbW5qNTZ3cno0amFXYmNFbkhiaXRaeXAtTE1rSw?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-11-29T10:03:14.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUzNQQWR6ZGp5M3R3RWZ2NFBFVThteGd5TDFZbjkzMWpWUkU5NUNWU2lFX0MtcEM5aVdQU20wdXZUaDZYUkVIZzVBdEJVY0hqbG4tRUJNa3JHLVpWOFlBZVM3M1RxaGEtWW1fcTFLb3BfQURhdVlkVXprQkRHTjIwWktRNHpJY2toaXg5MlBLWlVNZVBSa09tUHl1OW5UcWhNLUU0cU1XQkpPdnZqakc3UWFGUGtwTW81OWVKWFlGQVhnV1B6LTFWV2NiUzU0RWVLZDZnbVBwdlJrUGR0ZGZ0X0tOM3NjNUs2cVlV0gHwAUFVX3lxTFA3di1fcHdEWU1OMkdEM1ZidXlqYVVvTDJMZy1YNXZvSlBSMG9nU01yN0Y1cUpFaU4xTGIyb3dyTVhLZDlmMHVoNDBRXzdUOE5TUS16bkl4U0VPNE1tRWRMTkdNN1VFcGZPRnBrc1ZpLTlROGstUnNhQ3I4OFVIVTdoaXJxVkFNNGNkbzc1c05KaDlYU3JYLTdLOTFOVVNSdkx1dVJtTmZveWFsTm52WkVpVnVPUW4wTzhyTlg4QVZDS2hWaS1sMFRGM3BkWUc0OUVULU9VbW5qNTZ3cno0amFXYmNFbkhiaXRaeXAtTE1rSw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 65,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 14.556867847222222,
+        "timeliness": 14.688867361111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -697,7 +697,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.398210439814815,
+        "timeliness": 19.318034027777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -741,7 +741,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.343951180555557,
+        "timeliness": 19.26377476851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -785,7 +785,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.848997476851853,
+        "timeliness": 18.768821064814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -793,6 +793,49 @@
         "violent-incident",
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "c8a70254c087183c6b94ceec",
+      "title": "Houthis threaten to attack all Saudi Red Sea ports following alleged Ras Isa Port strike - The Economic Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUzNQQWR6ZGp5M3R3RWZ2NFBFVThteGd5TDFZbjkzMWpWUkU5NUNWU2lFX0MtcEM5aVdQU20wdXZUaDZYUkVIZzVBdEJVY0hqbG4tRUJNa3JHLVpWOFlBZVM3M1RxaGEtWW1fcTFLb3BfQURhdVlkVXprQkRHTjIwWktRNHpJY2toaXg5MlBLWlVNZVBSa09tUHl1OW5UcWhNLUU0cU1XQkpPdnZqakc3UWFGUGtwTW81OWVKWFlGQVhnV1B6LTFWV2NiUzU0RWVLZDZnbVBwdlJrUGR0ZGZ0X0tOM3NjNUs2cVlV0gHwAUFVX3lxTFA3di1fcHdEWU1OMkdEM1ZidXlqYVVvTDJMZy1YNXZvSlBSMG9nU01yN0Y1cUpFaU4xTGIyb3dyTVhLZDlmMHVoNDBRXzdUOE5TUS16bkl4U0VPNE1tRWRMTkdNN1VFcGZPRnBrc1ZpLTlROGstUnNhQ3I4OFVIVTdoaXJxVkFNNGNkbzc1c05KaDlYU3JYLTdLOTFOVVNSdkx1dVJtTmZveWFsTm52WkVpVnVPUW4wTzhyTlg4QVZDS2hWaS1sMFRGM3BkWUc0OUVULU9VbW5qNTZ3cno0amFXYmNFbkhiaXRaeXAtTE1rSw?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-11-29T10:03:14.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUzNQQWR6ZGp5M3R3RWZ2NFBFVThteGd5TDFZbjkzMWpWUkU5NUNWU2lFX0MtcEM5aVdQU20wdXZUaDZYUkVIZzVBdEJVY0hqbG4tRUJNa3JHLVpWOFlBZVM3M1RxaGEtWW1fcTFLb3BfQURhdVlkVXprQkRHTjIwWktRNHpJY2toaXg5MlBLWlVNZVBSa09tUHl1OW5UcWhNLUU0cU1XQkpPdnZqakc3UWFGUGtwTW81OWVKWFlGQVhnV1B6LTFWV2NiUzU0RWVLZDZnbVBwdlJrUGR0ZGZ0X0tOM3NjNUs2cVlV0gHwAUFVX3lxTFA3di1fcHdEWU1OMkdEM1ZidXlqYVVvTDJMZy1YNXZvSlBSMG9nU01yN0Y1cUpFaU4xTGIyb3dyTVhLZDlmMHVoNDBRXzdUOE5TUS16bkl4U0VPNE1tRWRMTkdNN1VFcGZPRnBrc1ZpLTlROGstUnNhQ3I4OFVIVTdoaXJxVkFNNGNkbzc1c05KaDlYU3JYLTdLOTFOVVNSdkx1dVJtTmZveWFsTm52WkVpVnVPUW4wTzhyTlg4QVZDS2hWaS1sMFRGM3BkWUc0OUVULU9VbW5qNTZ3cno0amFXYmNFbkhiaXRaeXAtTE1rSw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 14.476691435185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -828,7 +871,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.385710439814815,
+        "timeliness": 14.305534027777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -836,58 +879,6 @@
         "operational-disruption",
         "industry",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "81a377e44d6b923ce994ee1b",
-      "title": "Pakistan Coal Miners Killed: Gunmen Abduct and Shoot Dead 11 Workers in Balochistan - theopenpress.in",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMmxHbDQ0WnhVYzlIYl80VG9ycEpkaGlwQzNLTEFNTmJ2YVhxREhYSWZwTHBPUGttbW1zVVkzOU4yVEUxeWFyNlNtU2pkblFTUGQ2N3liSF9mbkU4Rkdsb0w5djlnT2FKa1BSTG54eXU0Wi05OUtxaWxxYjEzT1NFSjVIdw?oc=5",
-      "source": "theopenpress.in",
-      "sourceHome": "https://theopenpress.in",
-      "published": "2026-12-01T03:11:50+00:00",
-      "query": "Pakistan Balochistan security mining",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "theopenpress.in",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 17.98547895833333,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "48b217c91e8f970c1fd583fb",
-        "3bd0b4d3d07919f2c8769b01",
-        "c622116b0cd5f44f73465301",
-        "da015b1416012cf6c04324df",
-        "43ced32b4f6fbaf9a153837b",
-        "4876f7675d65beaf2e6b8455",
-        "f3ade8a28d592b56b57f0077",
-        "83efd8017d5668b9267d7c09",
-        "b65ea411ef2356783ea4da46",
-        "cc738bd5890584c5bf2037d0",
-        "afc6be61fd2efdcf623d6df9",
-        "abc7bf742205b907ecb7a8d5",
-        "03ff2696a8451f1b1d1179e6"
       ]
     }
   ]
