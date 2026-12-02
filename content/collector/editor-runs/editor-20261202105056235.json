@@ -13,7 +13,41 @@
   "verifications": [],
   "submissions": [],
   "deferredIds": [],
-  "failures": [],
+  "failures": [
+    {
+      "interface": "publisher-validation",
+      "candidateId": "6cd2ef30e18eaf6a3a9d8594",
+      "httpStatus": null,
+      "response": "Candidates absent from pinned batch",
+      "at": "2026-12-02T06:00:56.252Z",
+      "originalSubmission": "5d03280f512815ee3f10bbb9742a3f1b4fd71165",
+      "alternative": "Current pinned batch checked: candidate still absent; preserve rejected draft for a future eligible batch. No batch or code changes."
+    },
+    {
+      "interface": "web.open",
+      "url": "https://unn.ua/en/news/russian-strike-on-kharkiv-bus-station-six-killed-13-injured",
+      "httpStatus": null,
+      "response": "URL is not accessible via this tool",
+      "at": "2026-12-02T10:51:44.917Z",
+      "alternative": "Retry retrieved search ref and alternate original outlet."
+    },
+    {
+      "interface": "web.open",
+      "url": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc",
+      "httpStatus": null,
+      "response": "URL is not accessible via this tool",
+      "at": "2026-12-02T10:51:44.917Z",
+      "alternative": "Retry retrieved search ref and alternate original outlet."
+    },
+    {
+      "interface": "web.open",
+      "url": "https://militarnyi.com/en/news/drones-strike-two-vessels-at-russia-s-port-of-azov/",
+      "httpStatus": null,
+      "response": "URL is not accessible via this tool",
+      "at": "2026-12-02T10:51:44.917Z",
+      "alternative": "Retry retrieved search ref and alternate original outlet."
+    }
+  ],
   "manualInterventions": 1,
   "interventionEvidence": "User explicitly resumed interactive production; not a frozen unattended trial.",
   "incrementalServiceCost": 0,
