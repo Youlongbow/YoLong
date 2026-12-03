@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-03T08:25:42.997892+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-03T08:26:25.442Z",
+  "generated": "2026-12-03T09:45:06.917Z",
   "cohort": "backlog",
   "page": 2,
-  "pages": 115,
+  "pages": 122,
   "queue": [
     {
       "id": "8e4c323cd8b808b27bcf5162",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.299522407407409,
+        "timeliness": 12.190196157407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.202045555555557,
+        "timeliness": 12.092719305555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.471721481481481,
+        "timeliness": 11.36239523148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -161,7 +161,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.252300185185186,
+        "timeliness": 11.142973935185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -196,13 +196,56 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 10.335031666666668,
+        "timeliness": 10.225705416666667,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "c51d3f45d164b123ff8410c7",
+      "title": "Russia Strikes Ukrainian Power Substations, Weapons and Drone Facilities - Defense Mirror",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXhKMTdrdGFjajhlcW4tZzlZUnltWnlQMnFQREVpeXktWjN4MnhXZUp0OHFoc3c0MzlBZURKUV9PM21aV0lSeFJ3cGY5c2ExYkE2WGxycW1NMUNHZFV0SElRN2NFQTRUOGhRUXZLVi1tS2JfaWp4QWxURmoyVi1JLWQwZEdocnBxdEQ3YU9LOGw0Qmc2VGlsYlhPeU43VFlUWVZRTkh5QVgyZGpNZWc?oc=5",
+      "source": "Defense Mirror",
+      "sourceHome": "https://defensemirror.com",
+      "published": "2026-11-30T08:42:40+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXhKMTdrdGFjajhlcW4tZzlZUnltWnlQMnFQREVpeXktWjN4MnhXZUp0OHFoc3c0MzlBZURKUV9PM21aV0lSeFJ3cGY5c2ExYkE2WGxycW1NMUNHZFV0SElRN2NFQTRUOGhRUXZLVi1tS2JfaWp4QWxURmoyVi1JLWQwZEdocnBxdEQ3YU9LOGw0Qmc2VGlsYlhPeU43VFlUWVZRTkh5QVgyZGpNZWc?oc=5"
+      },
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "defensemirror.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 13.913344305555555,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -239,7 +282,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.982855740740742,
+        "timeliness": 13.87352949074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -281,7 +324,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.892577962962964,
+        "timeliness": 13.783251712962961,
         "focus": 10,
         "sourceReliability": null
       },
@@ -323,7 +366,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.84551777777778,
+        "timeliness": 13.736191527777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -365,7 +408,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.801698333333334,
+        "timeliness": 13.692372083333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -407,7 +450,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.749777037037038,
+        "timeliness": 13.640450787037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -452,7 +495,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.72873537037037,
+        "timeliness": 13.61940912037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -494,7 +537,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.713480740740742,
+        "timeliness": 13.60415449074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -539,7 +582,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.713411296296297,
+        "timeliness": 13.604085046296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -585,7 +628,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.697670555555554,
+        "timeliness": 13.588344305555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -675,7 +718,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.636929814814813,
+        "timeliness": 13.527603564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -723,7 +766,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.61688351851852,
+        "timeliness": 13.507557268518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -752,7 +795,7 @@
       "published": "2026-11-30T03:39:11.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -771,7 +814,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.601165925925926,
+        "timeliness": 13.491839675925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -842,7 +885,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYzgwMFB2SmhBX2diWDl6QkRxZkNjOF90Q0JGZ0Q0NWFJcjIyQVRtMGRZZW1xTmk1TUQ3dTR2MVZqNVBPOXVCWi1uQXF1dWRuWVVMM2pUdllocUhpUjR0em5hWUZqSDAzaDNGMC1JODdoTUtjM3lyVW5Yd1JmN2VrRFJEV0pMOW1SR1dYRXFRbWxOdEhFOGxmRGZOT1YzTzJNTTZSQ1lLUGp2RVVLS2tmUmlRVW9yXzTSAbcBQVVfeXFMTmM4MDBQdkpoQV9nYlg5ekJEcWZDYzhfdENCRmdENDVhSXIyMkFUbTBkWWVtcU5pNU1EN3U0djFWajVQTzl1QlotbkFxdXVkbllVTDNqVHZZaHFIaVI0dHpuYVlGakgwM2gzRjAtSTg3aE1LYzN5clVuWHdSZjdla0RSRFdKTDltUkdXWEVxUW1sTnRIRThsZkRmTk9WM08yTU02UkNZS1BqdkVVS0trZlJpUVVvcl80?oc=5"
       },
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -861,7 +904,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.600911296296296,
+        "timeliness": 13.491585046296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -890,7 +933,7 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTGJfOEx0Tms0V1VQeWUtRjF2c2RQZXY2WmpvanNPb3oxTlNoUlB6NzhwenRibEZ5UzdPRVR6a0hWczVkc2V1U3k5UFNEb1EwTWdrZWdiVmhOM3FRb2JqX2tjb1Y0QzFCWUtwWVhyUmdlVDJqajJRSVFRQU5TSGFvZ1dBVklnZlRMN2FvTVZYSXA5UWZnZDB1WWtUNUNnWHpiZVJ5OGFNLThpOEZRYnRCYzdxOTFkaHNhd3FlSVdKV2RtVGpOWlVJWS1IQTFKVEgzTHlkZUEtTFR4Z01sQW81aVkyQ2hCc3Z0UzQtY2JjWDlLY2NxZnBaMWhn0gH6AUFVX3lxTFBMYl84THROazRXVVB5ZS1GMXZzZFBldjZaam9qc09vejFOU2hSUHo3OHB6dGJsRnlTN09FVHprSFZzNWRzZXVTeTlQU0RvUTBNZ2tlZ2JWaE4zcVFvYmpfa2NvVjRDMUJZS3BZWHJSZ2VUMmpqMlFJUVFBTlNIYW9nV0FWSWdmVEw3YW9NVlhJcDlRZmdkMHVZa1Q1Q2dYemJlUnk4YU0tOGk4RlFidEJjN3E5MWRoc2F3cWVJV0pXZG1Uak5aVUlZLUhBMUpUSDNMeWRlQS1MVHhnTWxBbzVpWTJDaEJzdnRTNC1jYmNYOUtjY3FmcFoxaGc?oc=5"
       },
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -909,58 +952,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.598434444444443,
+        "timeliness": 13.489108194444444,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "b1fd4f537873c37bca65716a",
-      "title": "Papua New Guinea prime minister: Closure of Taiwan office aimed at securing China’s support on UN Security Council - 联合早报",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVl3Z1hzQnF6NnNCRHktM1p6cUJLRHdyOF9jcVFNWVdmdzZkY3czaW5XV0RzN0lXcWhjeHdfZnA0MDZ1MU52VjZ5Z2xQQ1dxYnk3ZDRFc3dPNVhMdEk4LUprcnJzYVlHdWNJVS1pcUlnZFZzblZTSmFrMWc5RzNpa2RRcExQWkJlVXFpOF9VWnN0X1JwbTkwazdGQTkycGJiVngwZ2pvRVlFeExmMWtsRXB5UWNNb1J1c3VHSWJ0bVpRQ0hPaVlUTEROT0l5aERf?oc=5",
-      "source": "联合早报",
-      "published": "2026-11-30T03:06:14.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVl3Z1hzQnF6NnNCRHktM1p6cUJLRHdyOF9jcVFNWVdmdzZkY3czaW5XV0RzN0lXcWhjeHdfZnA0MDZ1MU52VjZ5Z2xQQ1dxYnk3ZDRFc3dPNVhMdEk4LUprcnJzYVlHdWNJVS1pcUlnZFZzblZTSmFrMWc5RzNpa2RRcExQWkJlVXFpOF9VWnN0X1JwbTkwazdGQTkycGJiVngwZ2pvRVlFeExmMWtsRXB5UWNNb1J1c3VHSWJ0bVpRQ0hPaVlUTEROT0l5aERf?oc=5"
-      },
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.555402037037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "chinese-interest"
-      ],
-      "crossLanguageReviewIds": [
-        "cc132c624c5c6e766410a243"
       ]
     }
   ]
