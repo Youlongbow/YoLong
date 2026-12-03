@@ -8,8 +8,37 @@
   "completedAt": null,
   "leaseConfirmed": true,
   "mode": "engineering-production-test",
-  "verifications": [],
-  "submissions": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "ca5e211d8c31e3a23ef17984"
+      ],
+      "sources": [
+        {
+          "url": "https://www.iraqinews.com/iraq/iraqs-khor-mor-gas-field-to-restart-operations-after-drone-attack/"
+        },
+        {
+          "url": "https://www.shafaq.com/en/Kurdistan/Kurdistan-Electricity-Khor-Mor-gas-won-t-extend-power-hours"
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/iraq-khor-mor-gas-field-to-partly-restart-after-drone-attack-halted-output-for-three-weeks-101796264853646.html"
+        }
+      ],
+      "outcome": "submitted",
+      "reason": "Existing incident updated with new attributed reporting",
+      "checkedAt": "2026-12-03T08:04:34Z"
+    }
+  ],
+  "submissions": [
+    {
+      "slug": "2026-11-08-iraq-khor-mor-attack-gas-recovery",
+      "candidateIds": [
+        "ca5e211d8c31e3a23ef17984"
+      ],
+      "commit": "df00f149ed903b5b5ee92c2adbaa3106891b4a64",
+      "submittedAt": "2026-12-03T08:04:34Z"
+    }
+  ],
   "deferredIds": [],
   "failureDetails": [],
   "manualInterventions": null,
