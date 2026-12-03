@@ -65,6 +65,29 @@
           "finding": "Poltava paragraph: regionalhead VitaliiDiakivnych reports1killed6injured in droneattackonpetrolstation; do not conflate othercities'casualties."
         }
       ]
+    },
+    {
+      "candidateIds": [
+        "7df9372bdc697c93bcb2f1e7"
+      ],
+      "outcome": "deferred-source-unavailable",
+      "deeplyChecked": false,
+      "checkedAt": "2026-12-03T03:44:34.933Z",
+      "reason": "Exact headline search found AP syndicated report at EverythingGP; web.open failed and direct HTTP returned403. Existing archive contains preliminary Kuwait inquiry report; formal-report update requires full-source review before replacement.",
+      "sources": [],
+      "attempts": [
+        {
+          "url": "https://everythinggp.com/2026/12/02/every-effort-was-made-to-prevent-casualties-from-undetected-iranian-drone-in-kuwait-army-says/",
+          "interface": "web.open",
+          "httpStatus": null,
+          "response": "not accessible via this tool"
+        },
+        {
+          "interface": "urllib",
+          "httpStatus": 403,
+          "response": "Forbidden"
+        }
+      ]
     }
   ],
   "submissions": [
@@ -87,11 +110,37 @@
       "publicationStatus": "pending"
     }
   ],
-  "deferredIds": [],
-  "failures": [],
+  "deferredIds": [
+    "7df9372bdc697c93bcb2f1e7"
+  ],
+  "failures": [
+    {
+      "interface": "web.open",
+      "url": "https://www.ukrinform.net/rubric-ato/4191122-russian-drone-strike-on-kharkiv-injures-four-sets-house-ablaze.html",
+      "httpStatus": null,
+      "response": "not accessible",
+      "resolution": "urllib HTTP200 original article read"
+    },
+    {
+      "interface": "web.open",
+      "url": "https://apnews.com/article/5f9fcd99992f6305a0a738c6a37637cc",
+      "httpStatus": null,
+      "response": "not accessible",
+      "resolution": "urllib HTTP200 and Poltava paragraph read"
+    }
+  ],
   "manualInterventions": 0,
   "interventionEvidence": "No user intervention in this cycle.",
   "incrementalServiceCost": 0,
   "costEvidence": "Existing tools only, no new services.",
-  "urgentCandidateIds": []
+  "urgentCandidateIds": [],
+  "coverageChecks": [
+    {
+      "scope": "Simandou / Chinese-linked projects",
+      "checkedAt": "2026-12-03T03:44:34.933Z",
+      "url": "https://www.simandou2040.gn/en/guinea-news",
+      "outcome": "unreadable",
+      "reason": "Page opened but returned no readable lines. Search discoveries not counted as verification; no new eligible Simandou event established."
+    }
+  ]
 }
