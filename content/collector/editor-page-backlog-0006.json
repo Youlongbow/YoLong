@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-03T02:15:18.219727+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-03T04:17:40.935Z",
+  "generated": "2026-12-03T04:46:08.426Z",
   "cohort": "backlog",
   "page": 6,
-  "pages": 95,
+  "pages": 97,
   "queue": [
     {
       "id": "31e13cbced56e54b9c60a389",
@@ -35,7 +35,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.935259444444444,
+        "timeliness": 10.895730833333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -79,7 +79,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.935259444444444,
+        "timeliness": 10.895730833333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -123,7 +123,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.90470388888889,
+        "timeliness": 10.865175277777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -160,7 +160,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.838731666666666,
+        "timeliness": 10.799203055555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -197,7 +197,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.768291851851851,
+        "timeliness": 10.728763240740742,
         "focus": 0,
         "sourceReliability": null
       },
@@ -233,7 +233,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.747990925925926,
+        "timeliness": 10.708462314814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -272,7 +272,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.746092777777777,
+        "timeliness": 10.706564166666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -311,7 +311,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.743592777777778,
+        "timeliness": 10.704064166666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -352,7 +352,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.730977037037038,
+        "timeliness": 10.691448425925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -420,7 +420,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.704727037037037,
+        "timeliness": 10.665198425925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -488,12 +488,96 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.672852037037037,
+        "timeliness": 10.633323425925926,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "ed2cf74ebd0ce7895be754db",
+      "title": "俄方称542架无人机夜间飞向莫斯科地区,前一晚曾称遭遇逾460架无人机袭击 - Avi-Go",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95LUNzTGJxUmNMMXk5cjhraHdqUjZvMXkzellVTW8walBpM0NXSFpydG9MMldHRjRKdW1DRk5SQXhYTXl3blJQM21HQ3paREZGSWE3bkVzZ1E2NkNPd2ZGdkV5NzJqb1FXV2NSay1GV2x5YWF1MC1RRXVLQUFPZw?oc=5",
+      "source": "Avi-Go",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95LUNzTGJxUmNMMXk5cjhraHdqUjZvMXkzellVTW8walBpM0NXSFpydG9MMldHRjRKdW1DRk5SQXhYTXl3blJQM21HQ3paREZGSWE3bkVzZ1E2NkNPd2ZGdkV5NzJqb1FXV2NSay1GV2x5YWF1MC1RRXVLQUFPZw?oc=5"
+      },
+      "published": "2026-11-30T04:36:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.987166018518518,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "2954730e77dc9334966cd124",
+      "title": "Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites - The National",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5",
+      "source": "The National",
+      "published": "2026-11-30T04:34:14.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.983554907407406,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "industry"
       ]
     },
@@ -530,7 +614,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.934773333333332,
+        "timeliness": 13.895244722222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -581,7 +665,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.934773333333332,
+        "timeliness": 13.895244722222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -632,7 +716,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.921370555555555,
+        "timeliness": 13.881841944444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -674,7 +758,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.892620555555556,
+        "timeliness": 13.853091944444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -716,7 +800,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.88942611111111,
+        "timeliness": 13.8498975,
         "focus": 0,
         "sourceReliability": null
       },
@@ -758,7 +842,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.772620555555555,
+        "timeliness": 13.733091944444446,
         "focus": 0,
         "sourceReliability": null
       },
@@ -827,7 +911,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.726926111111112,
+        "timeliness": 13.6873975,
         "focus": 10,
         "sourceReliability": null
       },
@@ -886,98 +970,6 @@
         "003daa1e60879f1a481601f3",
         "191e00949b0099f798f74555",
         "12b0e3eee350c43bcb9a8f33"
-      ]
-    },
-    {
-      "id": "09087401932f62d54064a57d",
-      "title": "埃及也遭遇无人机袭击…是否会演变成中东大战 - 朝鮮日報中文版",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWliX3BvYTZLRWttc2ZFazVpWWlMUVFfUGl6bGhaU2k0bGg4bkllbEg5WVpnenpJY2V5ZmI0S19SZC1OczNmSTZOcjAyWkc4MXJZVU1QaVZuSlM5VkVqVjdUZjEyRG14ZG5UbTZFcGU5YVZOaWd1OF8xZ1ltWEl4Zk9WUV9Tek9zQmlWUG9zX0habU1hZW84ZEdDZ3BwUmRV?oc=5",
-      "source": "朝鮮日報中文版",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWliX3BvYTZLRWttc2ZFazVpWWlMUVFfUGl6bGhaU2k0bGg4bkllbEg5WVpnenpJY2V5ZmI0S19SZC1OczNmSTZOcjAyWkc4MXJZVU1QaVZuSlM5VkVqVjdUZjEyRG14ZG5UbTZFcGU5YVZOaWd1OF8xZ1ltWEl4Zk9WUV9Tek9zQmlWUG9zX0habU1hZW84ZEdDZ3BwUmRV?oc=5"
-      },
-      "published": "2026-11-30T00:52:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.715352037037036,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b5e842b34d428a78f4e90d7e",
-      "title": "苏丹西部遭无人机袭击 致14人死亡 - 中安在线",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDb2JlRW85VjFBUGs3eHlyby1pY3ZKVUdfM05jM0lzS0UwZGZJZDMtV3VEOUFJcjF6R3pUWWFKYzdtS2VMeDRGM2RyaUN2NmNpTGNUSkNmdXJBWjBRUGc?oc=5",
-      "source": "中安在线",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDb2JlRW85VjFBUGs3eHlyby1pY3ZKVUdfM05jM0lzS0UwZGZJZDMtV3VEOUFJcjF6R3pUWWFKYzdtS2VMeDRGM2RyaUN2NmNpTGNUSkNmdXJBWjBRUGc?oc=5"
-      },
-      "published": "2026-11-30T00:02:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.644981666666666,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "37ed408a45e88468219d4b71",
-        "5a7f729dab76d41a4d07cebe",
-        "2d51f8665cd671c71535fce8",
-        "ebed974e44f0c00dbacfe57c",
-        "34654d8d4974fc7e9bf8e89b",
-        "67b2c69beeb238356e43037d"
       ]
     }
   ]
