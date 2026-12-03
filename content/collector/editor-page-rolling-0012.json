@@ -1,13 +1,96 @@
 {
-  "collectionRunId": "47018117701",
+  "collectionRunId": "47040286686",
   "trialId": null,
-  "collectionObservedAt": "2026-12-03T02:15:18.219727+00:00",
+  "collectionObservedAt": "2026-12-03T05:08:23.842335+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-03T04:49:01.262Z",
+  "generated": "2026-12-03T05:09:00.806Z",
   "cohort": "rolling",
   "page": 12,
-  "pages": 205,
+  "pages": 206,
   "queue": [
+    {
+      "id": "22b4cc24e5bb992a4717a106",
+      "title": "At least 5 dead, British ambassador's residence damaged in rare daytime Russian missile, drone attack - The Kyiv Independent",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0UzWDVzRlhkaG1iT3hqbTZuSkxycUFGekRiMjhkem9La0dQUnRIOUlwY2NGSEo3QXBGcV83eUxqWHEyY0ZtcmstaWlSTkt0MG5KSVF2bWk2SjZhcVRfdmZZOXBKSnA1NWpjSTZFQVNMNHdib1pKTGhqMTN6Q2dnenlKeHFXT09xQU83SFZud1BZX05hNEpmSjlFRVAwZHRPd09qcm9OWEtMUGhtMjlYLVlsSEtqY2t2d1RR?oc=5",
+      "source": "The Kyiv Independent",
+      "sourceHome": "https://kyivindependent.com",
+      "published": "2026-12-01T05:12:18+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [
+        "75a7dca5bdc230b1ac1ef1f4",
+        "9aefbf4153616c74c7415681",
+        "ea10531c4001d8f3d6671458"
+      ],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "kyivindependent.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 16.00463789351852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "71949e997d268ae5eaa35c0c",
+      "title": "Russia's Leningrad Oblast comes under large-scale drone attack – videos - Українська правда",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtYnlKNWNwd0hhb2JyTEVJalpDdWNpT3VFLUpVQjBXOVRqVm1HcG5UMkJpVDdkZlpZeU1FWFZWakRQR092amlBTW1qOTM3dUhvNWFudF9JV2IzZWJ1VEJDSnVWNzLSAXBBVV95cUxQQ3A2cFlKczBhWFFoYklseUtPdFdCYUh5ZVgzemItV3NReFJwUGoycldQODBWRG94SFcxeUQtTndPOERGVko2cHdBVWJGYkYtWU5NZXpfaTRKTHRXYkhIdVUyZ0dyY3QxMFIzZnlWOEhC?oc=5",
+      "source": "Українська правда",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtYnlKNWNwd0hhb2JyTEVJalpDdWNpT3VFLUpVQjBXOVRqVm1HcG5UMkJpVDdkZlpZeU1FWFZWakRQR092amlBTW1qOTM3dUhvNWFudF9JV2IzZWJ1VEJDSnVWNzLSAXBBVV95cUxQQ3A2cFlKczBhWFFoYklseUtPdFdCYUh5ZVgzemItV3NReFJwUGoycldQODBWRG94SFcxeUQtTndPOERGVko2cHdBVWJGYkYtWU5NZXpfaTRKTHRXYkhIdVUyZ0dyY3QxMFIzZnlWOEhC?oc=5"
+      },
+      "published": "2026-12-01T03:51:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.891721226851853,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "f0fdd1909f496b2387725356",
       "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
@@ -40,7 +123,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.914115486111111,
+        "timeliness": 15.886350856481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -86,7 +169,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.908768263888888,
+        "timeliness": 15.881003634259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -128,7 +211,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.841708078703704,
+        "timeliness": 15.813943449074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -171,7 +254,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.735851597222222,
+        "timeliness": 15.708086967592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -243,7 +326,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.717865486111112,
+        "timeliness": 15.690100856481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -284,7 +367,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.598652523148148,
+        "timeliness": 15.570887893518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -326,7 +409,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.572263634259258,
+        "timeliness": 15.544499004629628,
         "focus": 10,
         "sourceReliability": null
       },
@@ -368,7 +451,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.498583078703703,
+        "timeliness": 15.470818449074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -410,7 +493,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.462055300925925,
+        "timeliness": 15.434290671296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -452,7 +535,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.42365252314815,
+        "timeliness": 15.39588789351852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -494,7 +577,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.416823819444446,
+        "timeliness": 15.389059189814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -589,7 +672,8 @@
         "191e00949b0099f798f74555",
         "12b0e3eee350c43bcb9a8f33",
         "5798ae8d70b12910549ffcf1",
-        "ba02ebad31f872728ed028b9"
+        "ba02ebad31f872728ed028b9",
+        "cecda02e03768427f2825ff0"
       ]
     },
     {
@@ -625,7 +709,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.383837708333333,
+        "timeliness": 15.356073078703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -668,7 +752,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.35661548611111,
+        "timeliness": 15.32885085648148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -710,7 +794,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.316939560185185,
+        "timeliness": 15.289174930555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -747,7 +831,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.315319189814815,
+        "timeliness": 15.287554560185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -789,7 +873,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.286152523148148,
+        "timeliness": 15.258387893518519,
         "focus": 10,
         "sourceReliability": null
       },
@@ -831,7 +915,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.265319189814814,
+        "timeliness": 15.237554560185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -873,91 +957,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.177425671296296,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "bd3c89f8be0264b24375fc32",
-      "title": "What Double-tap Attacks In Hormuz Actually Mean For Shipping - ИФЗ РАН",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2ZUFad1BhMG9faENjb3l3VWgxd0VpdFpwNTlTd3FhQlE5RTJGUV9fbjctY00wX25xcWloVHNvSnBESjN1NEszT0xvcy0yN2xPSlEyRU9lX1BGeTJtY3pmeXB5bnVxU0RKZ01OMFhKQ0xWTFFoeVpwT3p5Q0hGUQ?oc=5",
-      "source": "ИФЗ РАН",
-      "published": "2026-11-30T18:18:26.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2ZUFad1BhMG9faENjb3l3VWgxd0VpdFpwNTlTd3FhQlE5RTJGUV9fbjctY00wX25xcWloVHNvSnBESjN1NEszT0xvcy0yN2xPSlEyRU9lX1BGeTJtY3pmeXB5bnVxU0RKZ01OMFhKQ0xWTFFoeVpwT3p5Q0hGUQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.124254375,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "98a40e90d37f909cecdae989",
-      "title": "Live: Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Middle East Eye",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTVOenBCR1FOb2kzejFRdXNYVFFINGtfUHNKUzhpUlJ6eWFNZ1JuWWVGdXk0cWxDMVVNdV9OdjFaSXJxT0FjaXludXFWZW5nSGFWakdxZnh2bzRsMHIwc21qNDRmSU5CSW8xMWJUOGVFZUdFVVhqcUE1Y1VQeFdFaFJwT2VJbjVhMGJlNzRFNzFsd0VKQzNJNXR1V2RweUdq?oc=5",
-      "source": "Middle East Eye",
-      "published": "2026-11-30T17:45:51.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTVOenBCR1FOb2kzejFRdXNYVFFINGtfUHNKUzhpUlJ6eWFNZ1JuWWVGdXk0cWxDMVVNdV9OdjFaSXJxT0FjaXludXFWZW5nSGFWakdxZnh2bzRsMHIwc21qNDRmSU5CSW8xMWJUOGVFZUdFVVhqcUE1Y1VQeFdFaFJwT2VJbjVhMGJlNzRFNzFsd0VKQzNJNXR1V2RweUdq?oc=5"
-      },
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.078999745370371,
+        "timeliness": 15.149661041666667,
         "focus": 0,
         "sourceReliability": null
       },
