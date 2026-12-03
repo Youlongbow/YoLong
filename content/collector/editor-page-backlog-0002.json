@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-03T05:08:23.842335+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-03T07:02:37.526Z",
+  "generated": "2026-12-03T07:58:54.774Z",
   "cohort": "backlog",
   "page": 2,
-  "pages": 107,
+  "pages": 111,
   "queue": [
     {
       "id": "8e4c323cd8b808b27bcf5162",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.415871967592594,
+        "timeliness": 12.337694236111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.318395115740742,
+        "timeliness": 12.24021738425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.588071041666668,
+        "timeliness": 11.509893310185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -161,7 +161,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.368649745370371,
+        "timeliness": 11.29047201388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -196,13 +196,55 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 10.451381226851852,
+        "timeliness": 10.37320349537037,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ce61d1962f3b24bff7356313",
+      "title": "Ukrainian drones strike industrial facility in Russian city of Kaluga, killing one person, governor says - Meduza",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYzZ4NGk3X3k0NUttcl85VTRkdkc3Z3BNOHhLeHBJclkzVlBLbVZ0bHdBVm5qaVJHVTlOR3gzUUNuWUVfQWdFcTRRUFN3ZzY3QU9hYmRqdTRveHFwZDY1Nnd2bnNLV1U5akhyLVA2bVRzX3FoTXZ2QmV2VENsblFoTXFpMXNWOURRM0NuLUhfa2YwTHlDX0pURDhfODRSLXJzSFJBZVF1aE9admdKUm52M3ZDaVQ5TGhfbUZ4OTZhU3BoWEZHazFXMUZlVWcwR21FR1JYMXpLMnR3WjjSAdsBQVVfeXFMT2M2eDRpN195NDVLbXJfOVU0ZHZHN2dwTTh4S3hwSXJZM1ZQS21WdGx3QVZuamlSR1U5Tkd4M1FDbllFX0FnRXE0UVBTd2c2N0FPYWJkanU0b3hxcGQ2NTZ3dm5zS1dVOWpIci1QNm1Uc19xaE12dkJldlRDbG5RaE1xaTFzVjlEUTNDbi1IX2tmMEx5Q19KVEQ4Xzg0Ui1yc0hSQWVRdWhPWnZnSlJudjN2Q2lUOUxoX21GeDk2YVNwaFhGR2sxVzFGZVVnMEdtRUdSWDF6SzJ0d1o4?oc=5",
+      "source": "Meduza",
+      "published": "2026-11-30T07:09:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYzZ4NGk3X3k0NUttcl85VTRkdkc3Z3BNOHhLeHBJclkzVlBLbVZ0bHdBVm5qaVJHVTlOR3gzUUNuWUVfQWdFcTRRUFN3ZzY3QU9hYmRqdTRveHFwZDY1Nnd2bnNLV1U5akhyLVA2bVRzX3FoTXZ2QmV2VENsblFoTXFpMXNWOURRM0NuLUhfa2YwTHlDX0pURDhfODRSLXJzSFJBZVF1aE9admdKUm52M3ZDaVQ5TGhfbUZ4OTZhU3BoWEZHazFXMUZlVWcwR21FR1JYMXpLMnR3WjjSAdsBQVVfeXFMT2M2eDRpN195NDVLbXJfOVU0ZHZHN2dwTTh4S3hwSXJZM1ZQS21WdGx3QVZuamlSR1U5Tkd4M1FDbllFX0FnRXE0UVBTd2c2N0FPYWJkanU0b3hxcGQ2NTZ3dm5zS1dVOWpIci1QNm1Uc19xaE12dkJldlRDbG5RaE1xaTFzVjlEUTNDbi1IX2tmMEx5Q19KVEQ4Xzg0Ui1yc0hSQWVRdWhPWnZnSlJudjN2Q2lUOUxoX21GeDk2YVNwaFhGR2sxVzFGZVVnMEdtRUdSWDF6SzJ0d1o4?oc=5"
+      },
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 13.930749791666667,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -239,7 +281,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.961867337962964,
+        "timeliness": 13.883689606481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -281,7 +323,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.91804789351852,
+        "timeliness": 13.839870162037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -323,7 +365,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.866126597222223,
+        "timeliness": 13.787948865740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -368,7 +410,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.845084930555554,
+        "timeliness": 13.766907199074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -410,7 +452,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.829830300925927,
+        "timeliness": 13.751652569444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -455,7 +497,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.829760856481482,
+        "timeliness": 13.751583125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -501,7 +543,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.814020115740743,
+        "timeliness": 13.73584238425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -591,7 +633,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.753279375000002,
+        "timeliness": 13.67510164351852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -639,7 +681,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.733233078703705,
+        "timeliness": 13.655055347222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -687,7 +729,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.717515486111111,
+        "timeliness": 13.63933775462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -777,7 +819,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.71726085648148,
+        "timeliness": 13.639083124999999,
         "focus": 0,
         "sourceReliability": null
       },
@@ -825,7 +867,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.714784004629628,
+        "timeliness": 13.63660627314815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -867,7 +909,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.671751597222222,
+        "timeliness": 13.59357386574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -912,7 +954,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.665177523148149,
+        "timeliness": 13.586999791666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -925,54 +967,6 @@
       ],
       "similarHeadlineIds": [
         "62bb53202e3931e0231b9352"
-      ]
-    },
-    {
-      "id": "62bb53202e3931e0231b9352",
-      "title": "Houthis strike Jeddah port, Riyadh military site - Inshorts",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOel90alBnaVZCa3dnMFJYYUotNVBWMm9velY4WXFkMlBvMjFqaDE4VGw1aEl2ZXdtTjc1WTJWXzU5TndwZ1AzUFZ3WUhBcEpyTm1yZVlyaGhKVUg2QVFxVkVidk9JZUY3UUZ4WlNhenVVa25vb0wzblZrbFNUcVRTM19yMkJYajBpamxucjB2cEkwM2ZaY0FrWmJLVGtFa0d5ajdad3lETTNPZ2RoYWFwTExn?oc=5",
-      "source": "Inshorts",
-      "published": "2026-11-30T03:01:30.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOel90alBnaVZCa3dnMFJYYUotNVBWMm9velY4WXFkMlBvMjFqaDE4VGw1aEl2ZXdtTjc1WTJWXzU5TndwZ1AzUFZ3WUhBcEpyTm1yZVlyaGhKVUg2QVFxVkVidk9JZUY3UUZ4WlNhenVVa25vb0wzblZrbFNUcVRTM19yMkJYajBpamxucjB2cEkwM2ZaY0FrWmJLVGtFa0d5ajdad3lETTNPZ2RoYWFwTExn?oc=5"
-      },
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 13.665177523148149,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "564b1e74902517516781f5aa"
-      ],
-      "similarHeadlineIds": [
-        "564b1e74902517516781f5aa"
       ]
     }
   ]

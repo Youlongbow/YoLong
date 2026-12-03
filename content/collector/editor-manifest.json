@@ -11,7 +11,7 @@
     "livePublicationVerified": null
   },
   "reviewBatchFile": "editor-batch.json",
-  "reviewBatchGenerated": "2026-12-03T07:02:37.526Z",
+  "reviewBatchGenerated": "2026-12-03T07:58:54.774Z",
   "reviewBatch": [
     "48e973ad56ba7372633fc6e7",
     "fadfd79963e7265095c55bd2",
@@ -63,8 +63,6 @@
     "2147980c56255138c9d33a64",
     "80473fa4722ecf31750067fe",
     "94de38194ff2274391c4413c",
-    "3bd0b4d3d07919f2c8769b01",
-    "c622116b0cd5f44f73465301",
     "9b9a41058edb5b6d8e393c86",
     "bb13c2b2516aa72474ffa95a",
     "509a226034362474daaabfa2",
@@ -72,14 +70,16 @@
     "a96f7efada226661b5ced3a7",
     "f46e94cc4bbba05986386462",
     "1ba8abc13d572a854b9b293e",
-    "4deb8721ea33f9327575445f"
+    "4deb8721ea33f9327575445f",
+    "b102e7cc61f2ffc45a8da696",
+    "2aae294c7749680b3fb3402c"
   ],
   "reviewBatchPolicy": {
     "limit": 60,
     "urgent": 60,
     "recent": 30,
-    "rolling": 8,
-    "backlog": 2,
+    "rolling": 20,
+    "backlog": 0,
     "advisory": true
   },
   "duplicateHints": 665,
@@ -104,25 +104,25 @@
     "review": 2691,
     "unclassified": 4973
   },
-  "generated": "2026-12-03T07:02:37.526Z",
+  "generated": "2026-12-03T07:58:54.774Z",
   "total": 7750,
   "confirmed": 40,
   "submitted": 0,
   "remaining": 7669,
-  "highPriority": 72,
+  "highPriority": 70,
   "cohorts": {
-    "recent": 1459,
-    "rolling": 4074,
-    "backlog": 2136,
+    "recent": 1389,
+    "rolling": 4060,
+    "backlog": 2220,
     "unknown": 0
   },
   "scoringVersion": 4,
   "pageSize": 20,
   "pages": 384,
   "cohortPages": {
-    "recent": 73,
-    "rolling": 204,
-    "backlog": 107,
+    "recent": 70,
+    "rolling": 203,
+    "backlog": 111,
     "unknown": 0
   }
 }
