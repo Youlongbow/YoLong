@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: pip install trafilatura argostranslate gnewsdecoder
+      - run: pip install trafilatura argostranslate googlenewsdecoder
       - run: python scripts/auto-news.py
       - run: node scripts/build.mjs
       - name: Publish
