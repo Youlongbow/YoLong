@@ -1,0 +1,27 @@
+name: RAVEN independent translation test
+on:
+  push:
+    branches: [test/independent-translation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install feedparser==6.0.11 deep-translator==1.11.4
+      - name: Fetch and translate
+        run: python scripts/fetch_translate.py
+      - name: Verify repeat-run deduplication
+        run: python scripts/fetch_translate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-translation-results
+          path: tests/output/
+          if-no-files-found: error
