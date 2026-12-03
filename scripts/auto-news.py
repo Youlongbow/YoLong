@@ -1,6 +1,8 @@
 import json, re, hashlib, datetime, pathlib, subprocess, sys
 from urllib.parse import urlsplit
 from difflib import SequenceMatcher
+from concurrent.futures import ThreadPoolExecutor
+import time
 import trafilatura
 from googlenewsdecoder import gnewsdecoder
 import argostranslate.package as pkg
@@ -22,7 +24,9 @@ titles=[norm(e['title']) for e in archives['en']['events'][:300]]
 ids={i for e in archives['en']['events'] for i in e.get('candidateIds',[])}
 today=datetime.datetime.now(datetime.timezone.utc).date()
 count=0
+started=time.monotonic()
 for item in json.loads((P/'collector/pending.json').read_text()):
+    if time.monotonic()-started>2400: break
     if count>=40: break
     if item['id'] in ids or item['published'][:10]<str(today-datetime.timedelta(days=3)): continue
     try:
@@ -51,7 +55,9 @@ for item in json.loads((P/'collector/pending.json').read_text()):
         signal=(en+' '+(excerpt if lang=='en' else translated)).lower()
         if not re.search(r'attack|strike|kidnap|abduct|protest|clash|security|robbery|disrupt|suspend|shutdown|sanction|blockade|explosion|militant|mine|mining|pipeline|drone|conflict|violence|closure',signal): continue
         category=next((c for c,p in [('personnel','kidnap|abduct|robbery'),('energy','pipeline|oilfield|gas field|power plant'),('maritime','vessel|shipping|port|maritime'),('transport','railway|road closure|airport'),('regulatory','permit|license|sanction')] if re.search(p,signal)),'security')
-        region=item.get('query','Global')
+        query=item.get('query','')
+        regions={'Pakistan':'Pakistan','Chagai':'Pakistan / Balochistan','Guinea':'Guinea','Guinée':'Guinea','Simandou':'Guinea / Simandou','DR Congo':'DR Congo','Nigeria':'Nigeria','Somalia':'Somalia','Sahel':'Sahel','Middle East':'Middle East','Red Sea':'Red Sea','Ukraine':'Ukraine','Central Asia':'Central Asia','Southeast Asia':'Southeast Asia','Latin America':'Latin America'}
+        region=next((v for k,v in regions.items() if query.startswith(k)),'Global')
         common=dict(slug='auto-'+item['id'],date=str(today),category=category,sourceUrls=[url],candidateIds=[item['id']])
         if re.search(r'drone.{0,30}(attack|strike)|(?:attack|strike).{0,30}drone',signal): common['incidentTypes']=['drone-attack']
         for l,t,b in [(lang,title,excerpt),(other,tt,translated)]:
