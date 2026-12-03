@@ -59,7 +59,14 @@ for item in json.loads((P/'collector/pending.json').read_text()):
         regions={'Pakistan':'Pakistan','Chagai':'Pakistan / Balochistan','Guinea':'Guinea','Guinée':'Guinea','Simandou':'Guinea / Simandou','DR Congo':'DR Congo','Nigeria':'Nigeria','Somalia':'Somalia','Sahel':'Sahel','Middle East':'Middle East','Red Sea':'Red Sea','Ukraine':'Ukraine','Central Asia':'Central Asia','Southeast Asia':'Southeast Asia','Latin America':'Latin America'}
         region=next((v for k,v in regions.items() if query.startswith(k)),'Global')
         common=dict(slug='auto-'+item['id'],date=str(today),category=category,sourceUrls=[url],candidateIds=[item['id']])
-        if re.search(r'drone.{0,30}(attack|strike)|(?:attack|strike).{0,30}drone',signal): common['incidentTypes']=['drone-attack']
+        if re.search(r'\b(drone|uav|uas|unmanned aircraft)s?\b',signal):
+            method='other'
+            if re.search(r'attack|strike|explosion',signal): method='attack'
+            elif re.search(r'contraband|smuggl',signal): method='payload'
+            elif re.search(r'flight suspension|airport closure|disruption|cancelled flights',signal): method='disruption'
+            elif re.search(r'unauthorized|unauthorised|airspace violation',signal): method='intrusion'
+            common['uasCategory']=method
+            common['incidentTypes']=['drone-attack'] if method=='attack' else ['uas-security']
         for l,t,b in [(lang,title,excerpt),(other,tt,translated)]:
             rg=region if l=='en' else tr.translate(region,'en','zh')
             archives[l]['events'].append(dict(common,title=t,summary=b,body=b,region=rg))
