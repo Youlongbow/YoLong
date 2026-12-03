@@ -1,0 +1,40 @@
+name: RAVEN hybrid validation
+on:
+  push:
+    branches: [test/independent-translation]
+    paths: ['tests/output/hybrid-news.json', '.github/workflows/hybrid-validation.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and deduplicate
+        run: |
+          python3 - <<'PY'
+          import json, re, datetime
+          from urllib.parse import urlsplit
+          from pathlib import Path
+          p=Path('tests/output/hybrid-news.json')
+          rows=json.loads(p.read_text())
+          assert rows
+          def dedup(items):
+              return list({r['link']:r for r in items}.values())
+          assert len(dedup(rows))==len(rows)
+          assert dedup(rows+rows)==rows
+          for r in rows:
+              assert urlsplit(r['link']).scheme=='https'
+              datetime.date.fromisoformat(r['published'])
+              for lang in ('en','zh'):
+                  assert all(r[lang][k].strip() for k in ('title','summary'))
+              assert re.search('[\\u3400-\\u9fff]',r['zh']['summary'])
+          assert {r['origin'] for r in rows}=={'github-collector','chatgpt-mining-fallback'}
+          report={'records':len(rows),'duplicate_replay_removed':len(rows),'schema_valid':True}
+          Path('tests/output/hybrid-report.json').write_text(json.dumps(report))
+          print(report)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-validated
+          path: tests/output/hybrid-*.json
