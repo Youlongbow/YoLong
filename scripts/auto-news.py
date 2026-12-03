@@ -2,7 +2,7 @@ import json, re, hashlib, datetime, pathlib, subprocess, sys
 from urllib.parse import urlsplit
 from difflib import SequenceMatcher
 import trafilatura
-from gnewsdecoder import gnewsdecoder
+from googlenewsdecoder import gnewsdecoder
 import argostranslate.package as pkg
 import argostranslate.translate as tr
 
@@ -28,7 +28,7 @@ for item in json.loads((P/'collector/pending.json').read_text()):
     try:
         title=item['title'].removesuffix(' - '+item.get('source',''))
         if any(SequenceMatcher(None,norm(title),t).ratio()>.88 for t in titles): continue
-        url=item.get('sourceResolution',{}).get('url') or item['discoveryUrl']
+        url=(item.get('sourceResolution') or {}).get('url') or item['discoveryUrl']
         if urlsplit(url).hostname=='news.google.com':
             resolved=gnewsdecoder(url,interval=0)
             if not resolved.get('status'): raise ValueError('unresolved source')
@@ -62,7 +62,8 @@ for item in json.loads((P/'collector/pending.json').read_text()):
     except Exception as exc: print('Skipped',item['id'],str(exc)[:200],flush=True)
 if not count: raise SystemExit('No new publishable records')
 for l,a in archives.items():
-    a['events'].sort(key=lambda e:(e['date'],e['slug']),reverse=True)
+    a['events'].sort(key=lambda e:e['slug'])
+    a['events'].sort(key=lambda e:e['date'],reverse=True)
     a['total']=len(a['events']); a['snapshotDate']=str(today)
     (P/f'security-{l}.json').write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
 print('New bilingual records:',count)
