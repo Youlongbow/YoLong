@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-03T14:08:44.511975+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-03T14:10:33.537Z",
+  "generated": "2026-12-03T14:58:04.337Z",
   "page": 10,
   "pages": 429,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.76394849537037,
+        "timeliness": 17.69795236111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -119,7 +119,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.70783738425926,
+        "timeliness": 17.64184125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -199,7 +199,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.68505960648148,
+        "timeliness": 17.619063472222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -241,7 +241,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.667235532407407,
+        "timeliness": 17.60123939814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -283,7 +283,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.634642939814814,
+        "timeliness": 17.568646805555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -325,7 +325,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.58959664351852,
+        "timeliness": 17.52360050925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -367,55 +367,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.574642939814815,
+        "timeliness": 17.508646805555557,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "ee3c88b116f3c9f150128fa0",
-      "title": "Iran Oil Evasion of US Blockade Detailed - Times of Islamabad",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeExIMmFPdUY0My1pNExUNERld2NWNWM5LVZtUWxVSTVJX2ZtX0psQkw5LU8zempWZ1p1ZGFSMVlhdXFOT2NvcmVZSERzeC1hQ1lobG95Z2ZlN1I3Qms3cHZJM0x0YzNXc2VpSFktWF9JMHFVZnNzWS05Y2pZT29ReFktVnhpRnJM?oc=5",
-      "source": "Times of Islamabad",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeExIMmFPdUY0My1pNExUNERld2NWNWM5LVZtUWxVSTVJX2ZtX0psQkw5LU8zempWZ1p1ZGFSMVlhdXFOT2NvcmVZSERzeC1hQ1lobG95Z2ZlN1I3Qms3cHZJM0x0YzNXc2VpSFktWF9JMHFVZnNzWS05Y2pZT29ReFktVnhpRnJM?oc=5"
-      },
-      "published": "2026-12-02T08:30:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.52818460648148,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     },
     {
@@ -451,7 +409,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.37258275462963,
+        "timeliness": 13.306586620370371,
         "focus": 10,
         "sourceReliability": null
       },
@@ -552,12 +510,54 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.788392939814816,
+        "timeliness": 12.722396805555555,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "ee3c88b116f3c9f150128fa0",
+      "title": "Iran Oil Evasion of US Blockade Detailed - Times of Islamabad",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeExIMmFPdUY0My1pNExUNERld2NWNWM5LVZtUWxVSTVJX2ZtX0psQkw5LU8zempWZ1p1ZGFSMVlhdXFOT2NvcmVZSERzeC1hQ1lobG95Z2ZlN1I3Qms3cHZJM0x0YzNXc2VpSFktWF9JMHFVZnNzWS05Y2pZT29ReFktVnhpRnJM?oc=5",
+      "source": "Times of Islamabad",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeExIMmFPdUY0My1pNExUNERld2NWNWM5LVZtUWxVSTVJX2ZtX0psQkw5LU8zempWZ1p1ZGFSMVlhdXFOT2NvcmVZSERzeC1hQ1lobG95Z2ZlN1I3Qms3cHZJM0x0YzNXc2VpSFktWF9JMHFVZnNzWS05Y2pZT29ReFktVnhpRnJM?oc=5"
+      },
+      "published": "2026-12-02T08:30:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.462188472222223,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -593,7 +593,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.464272569444443,
+        "timeliness": 17.398276435185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -635,7 +635,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.443578125,
+        "timeliness": 17.37758199074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -677,7 +677,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.38119386574074,
+        "timeliness": 17.315197731481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -719,7 +719,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.36119386574074,
+        "timeliness": 17.29519773148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -764,7 +764,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.904156828703705,
+        "timeliness": 16.838160694444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -806,7 +806,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.72584664351852,
+        "timeliness": 16.659850509259257,
         "focus": 0,
         "sourceReliability": null
       },
@@ -848,7 +848,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.690754050925925,
+        "timeliness": 16.624757916666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -890,7 +890,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.635429976851853,
+        "timeliness": 16.56943384259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -932,7 +932,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.59570775462963,
+        "timeliness": 16.52971162037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -980,7 +980,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.58082349537037,
+        "timeliness": 16.51482736111111,
         "focus": 0,
         "sourceReliability": null
       },
