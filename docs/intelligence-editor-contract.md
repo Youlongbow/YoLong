@@ -1,6 +1,6 @@
 # RAVEN single-editor operating contract, version 2
 
-GitHub collects and publishes. Only the designated ChatGPT automation verifies original reporting, writes bilingual analysis and submits candidate-linked drafts. No external model or paid API is used. Read this document at the start of every run.
+GitHub collects and publishes. Only the designated ChatGPT automation verifies original reporting, writes bilingual factual news and submits candidate-linked drafts. No external model or paid API is used. Read this document at the start of every run.
 
 ## Snapshot and lease
 
@@ -33,7 +33,7 @@ Each accepted event follows `content/inbox/README.md`, with top-level candidateI
 }
 ```
 
-Use the same original sourceUrls in both languages. Write coherent factual summary, assessment, operational implications and practical preparations. Compare every name, location, date and number across languages before setting factsAligned. These flags are the editor's recorded checks; mechanical validation alone does not establish semantic accuracy. Preserve previously attributed sources and factual history on updates.
+Use the same original sourceUrls in both languages. Write factual news only in titles, summaries and bodies. Remove editorial analysis, risk judgments, operational implications inferred by the editor, recommendations, preparedness advice and editorial process commentary. Retain attributed statements, forecasts, actual consequences, official measures, dates and sources. The legacy operationalAnalysis check remains a compatibility field and means the factual-only editorial review has passed. Compare every name, location, date and number across languages before setting factsAligned. These flags are the editor's recorded checks; mechanical validation alone does not establish semantic accuracy. Preserve previously attributed sources and factual history on updates.
 
 ## Durable progress
 
