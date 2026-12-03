@@ -87,6 +87,25 @@
       "checkedAt": "2026-12-03T04:46:18.422Z",
       "outcome": "qualified-new",
       "reason": "Same statement matched by date, speaker and conditional targets across candidate original and Iranian state broadcaster. Existing archive escalation item concerns Israeli deliberations, a distinct development. No drone-attack label: warning specifies no attack method."
+    },
+    {
+      "candidateIds": [
+        "c622116b0cd5f44f73465301"
+      ],
+      "checkedAt": "2026-12-03T04:47:12.828Z",
+      "outcome": "excluded-duplicate",
+      "archiveSlug": "2026-11-29-pakistan-kohlu-coal-miners-killed",
+      "reason": "Same incident date/location/victims already archived; no later development.",
+      "sources": [
+        {
+          "url": "https://www.indiatoday.in/world/story/balochistan-coal-miners-11-abducted-killed-by-gunmen-in-kohlu-pakistan-3049920-2026-11-29",
+          "publisher": "India Today",
+          "title": "Balochistan coal miners report",
+          "reportedDate": "2026-11-29",
+          "checkedAt": "2026-12-03T04:47:12.828Z",
+          "finding": "Kohlu, November 29: eleven miners killed."
+        }
+      ]
     }
   ],
   "submissions": [
@@ -142,5 +161,19 @@
     ],
     "publicationVerified": true,
     "notCountedInCurrentRun": true
+  },
+  "coverage": {
+    "simandou": {
+      "checkedAt": "2026-12-03T04:47:12.828Z",
+      "url": "https://simfer-sa.com/en/media-centre/press-releases/",
+      "finding": "Opened official release index; newest listed release November 18. No current eligible pinned-batch Simandou event verified.",
+      "deepCheckCount": 0
+    },
+    "overseasChinese": {
+      "checkedAt": "2026-12-03T04:47:12.828Z",
+      "search": "Chinese workers Pakistan Africa security December 2 2026",
+      "finding": "Search completed; no new candidate-linked original verified this cycle.",
+      "deepCheckCount": 0
+    }
   }
 }
