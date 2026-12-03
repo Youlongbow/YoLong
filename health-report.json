@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "observed_at": "2026-12-03T11:58:36.347864+00:00",
-  "window_start": "2026-12-03T10:58:36.347864+00:00",
-  "window_end": "2026-12-03T11:58:36.347864+00:00",
+  "observed_at": "2026-12-03T14:15:15.954435+00:00",
+  "window_start": "2026-12-03T13:15:15.954435+00:00",
+  "window_end": "2026-12-03T14:15:15.954435+00:00",
   "mode": "rolling-observation-not-formal-trial",
   "metric_scope": "Submissions and reviews timestamped within the last hour; separate first-live verification count.",
   "metrics": {
-    "new_candidate_count": 324,
+    "new_candidate_count": 351,
     "deeply_checked": 0,
-    "submitted": 0,
-    "published": 0,
+    "submitted": 3,
+    "published": 1,
     "urgent_total": 0,
     "urgent_handled": 0,
     "urgent_rate": null,
-    "bilingual_editor_attestation_rate": null,
-    "source_record_rate": null,
-    "publication_success_rate": null,
+    "bilingual_editor_attestation_rate": 1.0,
+    "source_record_rate": 1.0,
+    "publication_success_rate": 0.3333333333333333,
     "duplicate_publication_rate": null,
     "effective_candidate_count": null,
     "effective_candidates_confirmed_lower_bound": 0,
-    "candidate_relevance_unreviewed": 324,
-    "first_verified_in_window": 0
+    "candidate_relevance_unreviewed": 351,
+    "first_verified_in_window": 41
   },
   "independentAudit": {},
   "targets": {
@@ -38,30 +38,30 @@
   "status": "DEGRADED",
   "issues": [
     "no_persisted_editor_verification_in_last_hour",
-    "no_verified_publication_from_hourly_submission_cohort",
     "unfinished_editor_runs"
   ],
   "unfinished_editor_runs": [
     "editor-20261202055015343",
     "editor-20261203044402031",
+    "editor-202612031305-evening",
     "engineering-20261201160735",
     "scheduled-20261201182736710",
     "scheduled-20261202024711059"
   ],
   "workflows": {
     "intelligence-shadow.yml": {
-      "id": 47095143435,
+      "id": 47123207281,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-03T11:21:30Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47095143435"
+      "created_at": "2026-12-03T14:08:00Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47123207281"
     },
     "publish-intelligence.yml": {
-      "id": 47095276458,
+      "id": 47123363400,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-03T11:22:20Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47095276458"
+      "created_at": "2026-12-03T14:08:51Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47123363400"
     }
   },
   "remediation": {
@@ -69,5 +69,5 @@
     "publication_failure": "Reconcile per-run receipts and dispatch a bounded correlated retry.",
     "unknown_quality": "Require source and bilingual semantic audit before formal acceptance."
   },
-  "watchdog_run_id": "47100967450"
+  "watchdog_run_id": "47124465538"
 }
