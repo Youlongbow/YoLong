@@ -8,7 +8,27 @@
   "completedAt": null,
   "leaseConfirmed": true,
   "mode": "scheduled",
-  "verifications": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "15267ade439eb43f6910fb54"
+      ],
+      "outcome": "qualified",
+      "deeplyChecked": true,
+      "checkedAt": "2026-12-03T03:42:05.993Z",
+      "reason": "Opened full original via HTTP200 after web.open failed. Evening house strike distinct from archived morning bus-station incident in same district; no archive match.",
+      "sources": [
+        {
+          "url": "https://www.ukrinform.net/rubric-ato/4191122-russian-drone-strike-on-kharkiv-injures-four-sets-house-ablaze.html",
+          "publisher": "Ukrinform",
+          "title": "Russian drone strike on Kharkiv injures four, sets house ablaze",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-03T03:42:05.993Z",
+          "finding": "Evening December2 Osnovianskyi house drone strike:4injured,4rescued,5housesdamaged,firecontained; separate morning missile strike."
+        }
+      ]
+    }
+  ],
   "submissions": [],
   "deferredIds": [],
   "failures": [],
