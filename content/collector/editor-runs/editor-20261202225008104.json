@@ -5,7 +5,7 @@
   "collectionRunId": "46969981613",
   "batchGenerated": "2026-12-02T21:53:12.814Z",
   "startedAt": "2026-12-02T22:50:08.104Z",
-  "completedAt": null,
+  "completedAt": "2026-12-03T03:43:01.945Z",
   "leaseConfirmed": true,
   "mode": "scheduled",
   "verifications": [],
@@ -18,11 +18,32 @@
       "httpStatus": 404,
       "response": "Not Found",
       "resolution": "Read actual editor-manifest.json."
+    },
+    {
+      "interface": "execution",
+      "httpStatus": null,
+      "response": "Execution gap exceeded45minutelease; no completed deep verification or submission persisted before interruption.",
+      "recordedAt": "2026-12-03T03:43:01.945Z"
+    },
+    {
+      "interface": "original source HTTP",
+      "httpStatus": 403,
+      "urls": [
+        "https://en.interfax.com.ua/news/general/1245805-amp.html",
+        "https://app.newsofbahrain.com/en/article/14-dead-in-sudan-drone-attacks"
+      ],
+      "response": "Forbidden"
     }
   ],
   "manualInterventions": 0,
   "interventionEvidence": "No user intervention during this scheduled production cycle.",
   "incrementalServiceCost": 0,
   "costEvidence": "Existing tools only; no paid API or other model introduced.",
-  "urgentCandidateIds": []
+  "urgentCandidateIds": [],
+  "status": "interrupted-before-production",
+  "metrics": {
+    "deeplyChecked": 0,
+    "submitted": 0
+  },
+  "recoveryOwner": "editor-20261203034129353"
 }
