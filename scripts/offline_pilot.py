@@ -1,6 +1,7 @@
 import json, re, hashlib, datetime, pathlib
 from urllib.parse import urlparse
 import trafilatura
+from collections import Counter
 import argostranslate.package as pkg
 import argostranslate.translate as tr
 
@@ -42,6 +43,19 @@ def main():
             row['reason']=str(e)
         results.append(row)
     pathlib.Path('offline-pilot-report.json').write_text(json.dumps({'batch':batch['collectionRunId'],'results':results},ensure_ascii=False,indent=2))
+    print('Deferred reasons:',json.dumps(Counter(r.get('reason') for r in results if r['status']=='deferred'),ensure_ascii=False))
     print('Preview:',sum(r['status']=='preview' for r in results),'of',len(results))
-    if not any(r['status']=='preview' for r in results): raise SystemExit(1)
+    drafts=pathlib.Path('offline-drafts')
+    drafts.mkdir(exist_ok=True)
+    for row in results:
+        if row['status']!='preview': continue
+        original=row['originalLanguage']
+        other='zh' if original=='en' else 'en'
+        payload={original:{'title':row['title'],'summary':row['excerpt'],'body':row['excerpt'],'region':'Global' if original=='en' else '全球','sourceUrls':[row['source']]},other:{'title':row['translatedTitle'],'summary':row['translation'],'body':row['translation'],'region':'Global' if other=='en' else '全球','sourceUrls':[row['source']]}}
+        if any(len(p['body'])<90 or len(p['title'])<12 for p in payload.values()): continue
+        slug='offline-'+row['id']
+        event=dict(slug=slug,date=datetime.datetime.now(datetime.timezone.utc).date().isoformat(),category='security',candidateIds=[row['id']],**payload)
+        (drafts/(slug+'.json')).write_text(json.dumps(event,ensure_ascii=False,indent=2))
+    print('Publisher-compatible drafts:',len(list(drafts.glob('*.json'))))
+    if not any(drafts.glob('*.json')): raise SystemExit(1)
 if __name__=='__main__': main()
