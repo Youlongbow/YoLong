@@ -5,7 +5,7 @@
   "collectionRunId": "47040286686",
   "batchGenerated": "2026-12-03T07:58:54.774Z",
   "startedAt": "2026-12-03T08:04:34.000Z",
-  "completedAt": null,
+  "completedAt": "2026-12-03T08:13:19.391938+00:00",
   "leaseConfirmed": true,
   "mode": "engineering-production-test",
   "verifications": [
@@ -37,10 +37,23 @@
       ],
       "commit": "df00f149ed903b5b5ee92c2adbaa3106891b4a64",
       "submittedAt": "2026-12-03T08:04:34Z"
+    },
+    {
+      "slug": "2026-11-08-iraq-khor-mor-attack-gas-recovery",
+      "candidateIds": [
+        "ca5e211d8c31e3a23ef17984"
+      ],
+      "commit": "f270c472162f6b3f758f4fcb7e53406ce40fe62d",
+      "submittedAt": "2026-12-03T08:10:15Z"
     }
   ],
   "deferredIds": [],
-  "failureDetails": [],
+  "failureDetails": [
+    {
+      "reason": "Initial source review coverage mismatch",
+      "resolved": true
+    }
+  ],
   "manualInterventions": null,
   "incrementalServiceCost": null
 }
