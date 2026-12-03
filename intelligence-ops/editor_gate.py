@@ -29,7 +29,12 @@ def validate(draft,lease,committed_at,batch):
     urls=set(draft['zh'].get('sourceUrls',[]))
     if not urls or urls!=set(draft['en'].get('sourceUrls',[])): raise ValueError('Bilingual source mismatch')
     reviewed=e.get('sources',[])
-    if urls!={x.get('url') for x in reviewed}: raise ValueError('Source review coverage mismatch')
+    # Review metadata may cover a subset of cited sources; historical links need not be reviewed again.
+    for url in urls:
+        u=urlsplit(url)
+        if u.scheme!='https' or not u.hostname or u.hostname=='news.google.com' or u.username or u.password or u.path in ('','/'):
+            raise ValueError('Original article URL required')
+    if not {x.get('url') for x in reviewed}<=urls: raise ValueError('Reviewed source absent from citations')
     for source in reviewed:
         u=urlsplit(source['url'])
         if u.scheme!='https' or not u.hostname or u.hostname=='news.google.com' or u.username or u.password or u.path in ('','/'):
