@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "47095143435",
+  "collectionRunId": "47123207281",
   "trialId": null,
-  "collectionObservedAt": "2026-12-03T11:22:13.927569+00:00",
+  "collectionObservedAt": "2026-12-03T14:08:44.511975+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-03T13:19:10.269Z",
+  "generated": "2026-12-03T14:10:33.537Z",
   "cohort": "rolling",
   "page": 1,
-  "pages": 203,
+  "pages": 204,
   "queue": [
     {
       "id": "8beff24f87aa07be1c25a072",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.62626851851852,
+        "timeliness": 17.554874421296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.93138425925926,
+        "timeliness": 16.859990162037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,13 +125,56 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.849601851851851,
+        "timeliness": 15.77820775462963,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "97f74d67f9abb48138312a54",
+      "title": "Three killed in drone strike on infrastructure site in Dnipro district - Operativ Məlumat Mərkəzi",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTNZZnN1YjN3RVlaTy1jdUFmd3J4NzdpWC04dkhCay1IZDhRWm04Q1B0NEZ2OW1hVE95WmxNajVGZVFnVllPSjVXZGhSVURTUUY2T2xucU03VGRnTkdlcFl4RDVQdk1iQ2Y3Q0ZJTHYyOTFCN1pmaXg0MmxhcFN1Y1loVXNiRFlJZUtWbU82UFhkVG41ZDQxSXRqVjBtNG00eFE3T3U1WWgxdw?oc=5",
+      "source": "Operativ Məlumat Mərkəzi",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTNZZnN1YjN3RVlaTy1jdUFmd3J4NzdpWC04dkhCay1IZDhRWm04Q1B0NEZ2OW1hVE95WmxNajVGZVFnVllPSjVXZGhSVURTUUY2T2xucU03VGRnTkdlcFl4RDVQdk1iQ2Y3Q0ZJTHYyOTFCN1pmaXg0MmxhcFN1Y1loVXNiRFlJZUtWbU82UFhkVG41ZDQxSXRqVjBtNG00eFE3T3U1WWgxdw?oc=5"
+      },
+      "published": "2026-12-02T13:25:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.937467013888888,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -167,7 +210,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.62626851851852,
+        "timeliness": 17.554874421296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -177,6 +220,7 @@
         "drone-attack-lead"
       ],
       "crossLanguageReviewIds": [
+        "120993d70b2fdcf68e609232",
         "42e7b6056090c1656ff603a5",
         "4adf83774fdf1bdcb620445a",
         "5f1e35f0cd2fd3d05f6d6e3f",
@@ -190,6 +234,7 @@
         "420b3b46fd0a19b8be9f9e34",
         "0a9177ba409c9bf8e834b834",
         "6e2bfc4a7fbebfe25783ec63",
+        "ec84f9eef7569424871da739",
         "efc03bc81199104c94ee0649",
         "9d5f68b38353029a126bdcef",
         "4d20b680bcbee06d576ec351",
@@ -199,8 +244,8 @@
         "904c45e031ebb2526707525a",
         "67a2b481326681d0f2760653",
         "83f30b0dc27964a4be8c4cb9",
-        "0d3c19bda22f0df1ce7810b4",
         "0eccfa1f424984daacdcf3ac",
+        "0d3c19bda22f0df1ce7810b4",
         "046f33dca523e19833db5cff",
         "5b7d7f3c067c616e39d52970",
         "b6ca0a02ee2ec2392f6e0218",
@@ -233,6 +278,9 @@
         "65c28d6847e7276a55271ec9",
         "457281bfeed85655eb777af9",
         "8d5d18337e846c02aebeb277",
+        "43f9e3d3695be0ba683dda92",
+        "5104186cb1cbd7f2647af132",
+        "2b34bd58d8d69499d5412e76",
         "be201d363daef55d8c9bfbf0",
         "da2d88944e491a57ae6c4a1c",
         "52eebb84e7cef9a29e7046e0",
@@ -243,12 +291,13 @@
         "ce73cfebb40744a7d70cd3d6",
         "76ff2069979ba1da42e92c58",
         "68c0ba9556c859d365cc30ab",
-        "5b6c49821371fde91cb11c58",
         "29fd1d1daed17bc83e496929",
         "98540e5b97641ee2f2aa6eb4",
         "07526fef1d2a96a686d10f07",
         "7b2a1c6f360d3924f3f9b1c2",
         "20f70d892673c071ab39662a",
+        "5b6c49821371fde91cb11c58",
+        "73769134e64639f8d0f9b1b7",
         "811834f711ea6a7f87e46ea3",
         "c692ece397972f2dbaab05fc",
         "a51d05ae514e823f17bed6dd",
@@ -330,7 +379,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.583814814814815,
+        "timeliness": 17.512420717592594,
         "focus": 10,
         "sourceReliability": null
       },
@@ -340,6 +389,7 @@
         "drone-attack-lead"
       ],
       "crossLanguageReviewIds": [
+        "120993d70b2fdcf68e609232",
         "42e7b6056090c1656ff603a5",
         "4adf83774fdf1bdcb620445a",
         "3634e69f7cf3176a7b78c42d",
@@ -353,6 +403,7 @@
         "420b3b46fd0a19b8be9f9e34",
         "0a9177ba409c9bf8e834b834",
         "6e2bfc4a7fbebfe25783ec63",
+        "ec84f9eef7569424871da739",
         "efc03bc81199104c94ee0649",
         "9d5f68b38353029a126bdcef",
         "4d20b680bcbee06d576ec351",
@@ -362,8 +413,8 @@
         "904c45e031ebb2526707525a",
         "67a2b481326681d0f2760653",
         "83f30b0dc27964a4be8c4cb9",
-        "0d3c19bda22f0df1ce7810b4",
         "0eccfa1f424984daacdcf3ac",
+        "0d3c19bda22f0df1ce7810b4",
         "046f33dca523e19833db5cff",
         "5b7d7f3c067c616e39d52970",
         "b6ca0a02ee2ec2392f6e0218",
@@ -396,6 +447,9 @@
         "65c28d6847e7276a55271ec9",
         "457281bfeed85655eb777af9",
         "8d5d18337e846c02aebeb277",
+        "43f9e3d3695be0ba683dda92",
+        "5104186cb1cbd7f2647af132",
+        "2b34bd58d8d69499d5412e76",
         "be201d363daef55d8c9bfbf0",
         "da2d88944e491a57ae6c4a1c",
         "52eebb84e7cef9a29e7046e0",
@@ -406,12 +460,13 @@
         "ce73cfebb40744a7d70cd3d6",
         "76ff2069979ba1da42e92c58",
         "68c0ba9556c859d365cc30ab",
-        "5b6c49821371fde91cb11c58",
         "29fd1d1daed17bc83e496929",
         "98540e5b97641ee2f2aa6eb4",
         "07526fef1d2a96a686d10f07",
         "7b2a1c6f360d3924f3f9b1c2",
         "20f70d892673c071ab39662a",
+        "5b6c49821371fde91cb11c58",
+        "73769134e64639f8d0f9b1b7",
         "811834f711ea6a7f87e46ea3",
         "c692ece397972f2dbaab05fc",
         "a51d05ae514e823f17bed6dd",
@@ -493,7 +548,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.085597222222223,
+        "timeliness": 17.014203125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -536,7 +591,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.466546296296297,
+        "timeliness": 16.395152199074076,
         "focus": 10,
         "sourceReliability": null
       },
@@ -556,8 +611,8 @@
         "829e77c6d499d1a53f0df4d8",
         "21d28ae8dbb31fadee22a9dc",
         "83f30b0dc27964a4be8c4cb9",
-        "0d3c19bda22f0df1ce7810b4",
         "0eccfa1f424984daacdcf3ac",
+        "0d3c19bda22f0df1ce7810b4",
         "046f33dca523e19833db5cff",
         "5b7d7f3c067c616e39d52970",
         "b6ca0a02ee2ec2392f6e0218",
@@ -596,6 +651,7 @@
         "b6d4556a530ec9fc3f58789d",
         "68c0ba9556c859d365cc30ab",
         "5b6c49821371fde91cb11c58",
+        "73769134e64639f8d0f9b1b7",
         "811834f711ea6a7f87e46ea3",
         "c692ece397972f2dbaab05fc",
         "a51d05ae514e823f17bed6dd",
@@ -678,7 +734,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.136430555555556,
+        "timeliness": 16.06503645833333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -721,7 +777,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.666523148148148,
+        "timeliness": 15.595129050925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -767,7 +823,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.476476851851853,
+        "timeliness": 15.405082754629628,
         "focus": 10,
         "sourceReliability": null
       },
@@ -815,7 +871,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.469486111111111,
+        "timeliness": 15.398092013888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -867,7 +923,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.469486111111111,
+        "timeliness": 15.398092013888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -919,7 +975,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.469486111111111,
+        "timeliness": 15.398092013888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -971,7 +1027,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.208652777777779,
+        "timeliness": 15.137258680555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1014,7 +1070,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.095087962962964,
+        "timeliness": 15.02369386574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1057,7 +1113,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.764185185185184,
+        "timeliness": 14.692791087962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1081,7 +1137,7 @@
       "published": "2026-11-30T19:46:26.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 65,
+      "score": 64,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -1100,7 +1156,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.53798148148148,
+        "timeliness": 14.46658738425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1143,7 +1199,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.974185185185185,
+        "timeliness": 17.902791087962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1185,55 +1241,12 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.825550925925924,
+        "timeliness": 17.754156828703703,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
-      ]
-    },
-    {
-      "id": "899d26c41cb10e52f9b3f046",
-      "title": "Drone Attack Hits Two Merchant Ships at Russia’s Azov Port, Which Handles Oil and Grain Exports - UNITED24 Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVNfR1ZFeEZld204VHpTQWQwVWFmT3lsMzRLVWlFcnNfeW01VEdlZ01NOUdHNWIycGJJUTBkSXpTUVVvclM3SVU4ZU9HY3RuZHRveXBMY1htV0RnZEhxb0dSRm1JV1V5ZGdxenhHQnNrV1lremljcUJIVWdUSGVESEN1M3RWVGx6LWkzUXlWSTRMWlZiNkxFa2ZjcTRWUXczVmhnUm9ZaW13OXgtU0ZVNEZEU011c3hucDNJRU1MQTVDenZ5YVZLcVFWa0JVTnpLWHMwRF9tRQ?oc=5",
-      "source": "UNITED24 Media",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVNfR1ZFeEZld204VHpTQWQwVWFmT3lsMzRLVWlFcnNfeW01VEdlZ01NOUdHNWIycGJJUTBkSXpTUVVvclM3SVU4ZU9HY3RuZHRveXBMY1htV0RnZEhxb0dSRm1JV1V5ZGdxenhHQnNrV1lremljcUJIVWdUSGVESEN1M3RWVGx6LWkzUXlWSTRMWlZiNkxFa2ZjcTRWUXczVmhnUm9ZaW13OXgtU0ZVNEZEU011c3hucDNJRU1MQTVDenZ5YVZLcVFWa0JVTnpLWHMwRF9tRQ?oc=5"
-      },
-      "published": "2026-12-02T08:32:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 17.60129166666667,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
       ]
     }
   ]
