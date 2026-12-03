@@ -167,13 +167,14 @@ function take(items,limit){
   selected.add(item.id);reviewBatch.push(item.id);n++;
  }
 }
-take(queue.filter(x=>x.priority==='P0'),60);
-// Reserve early review capacity for fresh drone-attack leads after all P0 items.
-take(queue.filter(x=>x.cohort==='recent'&&x.signals.includes('drone-attack-lead')),12);
-take(queue.filter(x=>x.cohort==='recent'&&x.relevance!=='low'),30);
-take(queue.filter(x=>x.cohort==='rolling'&&x.relevance!=='low'),8);
-take(queue.filter(x=>x.cohort==='backlog'&&x.relevance!=='low'),2);
-take(queue.filter(x=>x.relevance!=='low'),60);
+// Routine editions prioritize the last 72 hours; older leads remain in separate pages.
+const fresh=queue.filter(x=>['recent','rolling'].includes(x.cohort)&&x.relevance!=='low');
+take(fresh.filter(x=>x.priority==='P0'),60);
+take(fresh.filter(x=>x.cohort==='recent'&&x.signals.includes('drone-attack-lead')),12);
+take(fresh.filter(x=>x.cohort==='recent'&&x.relevance==='review'),30);
+take(fresh.filter(x=>x.cohort==='rolling'&&x.relevance==='review'),20);
+take(fresh.filter(x=>x.cohort==='recent'),60);
+take(fresh,60);
 // Materialize the advisory batch so editors need not scan the full backlog.
 const batchLookup=new Map(queue.map(item=>[item.id,item]));
 const batchItems=reviewBatch.map(id=>batchLookup.get(id));
@@ -185,7 +186,7 @@ const reviewGroups=batchItems.map(item=>{
 const batchGenerated=new Date().toISOString();
 writeFileSync(root+'editor-batch.json',JSON.stringify({...provenance,generated:batchGenerated,advisory:true,limit:60,urgentOverflow:queue.filter(x=>x.priority==='P0'&&!selected.has(x.id)).map(x=>x.id),reviewGroups,queue:batchItems},null,2)+'\n');
 const archiveTrace={processedIds:done.size,linkedProcessedIds:[...done].filter(id=>archiveLinks.has(id)).length,unlinkedProcessedIds:[...done].filter(id=>!archiveLinks.has(id)).length,linkedCandidateIds:archiveLinks.size,livePublicationVerified:null};
-const result={...provenance,archiveTrace,reviewBatchFile:'editor-batch.json',reviewBatchGenerated:batchGenerated,reviewBatch,reviewBatchPolicy:{limit:60,urgent:60,recent:30,rolling:8,backlog:2,advisory:true},duplicateHints,similarPairs,crossLanguagePairs,canonicalDuplicates:pending.length-identities.size,declaredPublisherCoverage:queue.filter(x=>x.sourceGrade.declaredPublisherDomain).length,declaredPublisherRated:queue.filter(x=>x.sourceGrade.declaredPublisherScore!==null).length,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),dispositionCount:reviewed.size,lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:batchGenerated,total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
+const result={...provenance,archiveTrace,reviewBatchFile:'editor-batch.json',reviewBatchGenerated:batchGenerated,reviewBatch,reviewBatchPolicy:{limit:60,urgent:60,recent:30,rolling:20,backlog:0,advisory:true},duplicateHints,similarPairs,crossLanguagePairs,canonicalDuplicates:pending.length-identities.size,declaredPublisherCoverage:queue.filter(x=>x.sourceGrade.declaredPublisherDomain).length,declaredPublisherRated:queue.filter(x=>x.sourceGrade.declaredPublisherScore!==null).length,sourceCounts:Object.fromEntries([...new Set(queue.map(x=>x.sourceGrade.type))].map(k=>[k,queue.filter(x=>x.sourceGrade.type===k).length])),dispositionCount:reviewed.size,lifecycleCounts:{pending_review:queue.length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,archived:pending.filter(x=>done.has(x.id)).length},relevanceCounts:Object.fromEntries(['low','review','unclassified'].map(k=>[k,queue.filter(x=>x.relevance===k).length])),generated:batchGenerated,total:pending.length,confirmed:pending.filter(x=>done.has(x.id)).length,submitted:pending.filter(x=>!done.has(x.id)&&inboxIds.has(x.id)).length,remaining:queue.length,highPriority:queue.filter(x=>['P0','P1'].includes(x.priority)).length,cohorts:Object.fromEntries(['recent','rolling','backlog','unknown'].map(k=>[k,queue.filter(x=>x.cohort===k).length])),scoringVersion:4,queue};
 writeFileSync(root+'editor-queue.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({...result,queue:undefined}));
 
