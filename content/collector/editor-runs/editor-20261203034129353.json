@@ -5,7 +5,7 @@
   "collectionRunId": "47018117701",
   "batchGenerated": "2026-12-03T02:15:59.687Z",
   "startedAt": "2026-12-03T03:41:29.353Z",
-  "completedAt": null,
+  "completedAt": "2026-12-03T03:44:55.412Z",
   "leaseConfirmed": true,
   "mode": "scheduled",
   "verifications": [
@@ -98,7 +98,9 @@
       ],
       "commit": "daba5a7e6766ac059e7a6c93806ce27024603a9c",
       "submittedAt": "2026-12-03T03:42:35.944Z",
-      "publicationStatus": "pending"
+      "publicationStatus": "awaiting-live-receipt",
+      "bilingualArchivePresent": true,
+      "archiveTopicAligned": true
     },
     {
       "slug": "2026-12-02-ukraine-poltava-petrol-station-drone-strike",
@@ -107,7 +109,9 @@
       ],
       "commit": "78959413018f7b707465d37d1affde7cb6e1e9fc",
       "submittedAt": "2026-12-03T03:44:07.522Z",
-      "publicationStatus": "pending"
+      "publicationStatus": "awaiting-live-receipt",
+      "bilingualArchivePresent": false,
+      "archiveTopicAligned": null
     }
   ],
   "deferredIds": [
@@ -142,5 +146,32 @@
       "outcome": "unreadable",
       "reason": "Page opened but returned no readable lines. Search discoveries not counted as verification; no new eligible Simandou event established."
     }
-  ]
+  ],
+  "status": "completed-with-shortfall-and-pending-publication",
+  "metrics": {
+    "deeplyCheckedUniqueCandidates": 3,
+    "qualifiedEvents": 2,
+    "submitted": 2,
+    "excludedStale": 1,
+    "deferredSourceUnavailable": 1,
+    "bilingualArchived": 1,
+    "liveVerified": 0,
+    "pendingLiveReceipt": 2
+  },
+  "targetAssessment": {
+    "status": "not-met-or-demonstrated",
+    "targets": {
+      "deeplyCheckedPerHour": 30,
+      "bilingualPerHour": "10–20"
+    },
+    "reason": "Only3deepchecks and2submissions completed. Source-access failures and archive/date checks limited output; no extrapolated hourly rate or formal-trial success claimed. Global Chinese-linked and Simandou coverage remains incomplete."
+  },
+  "receiptCheck": {
+    "runId": "47018229246",
+    "observedAt": "2026-12-03T02:16:07.544642+00:00",
+    "ownSlugsPresent": false
+  },
+  "leaseRelease": {
+    "status": "pending"
+  }
 }
