@@ -42,6 +42,9 @@ try{
  assert.equal(batch.generated,m.generated);
  assert.deepEqual(batch.queue.map(x=>x.id),m.reviewBatch);
  assert.ok(batch.queue.length<=60);
+ assert.ok(batch.queue.every(x=>['recent','rolling'].includes(x.cohort)));
+ assert.ok(get('editor-page-backlog-0001.json').queue.some(x=>x.id==='d'));
+ assert.ok(!batch.queue.some(x=>x.id==='d'||x.id==='e'));
  assert.ok(batch.reviewGroups.find(x=>x.anchorId==='a').related.some(x=>x.id==='b'));
  assert.ok(batch.reviewGroups.every(x=>x.related.length<=8));
  assert.ok(!existsSync(join(root,'editor-page-9999.json')));
@@ -61,8 +64,8 @@ try{
  pending.push(item('zh','几内亚西芒杜铁路工人罢工导致运输受阻','https://example.com/zh'));
  put('pending.json',pending);run('rank-candidates.mjs');
  const enriched=get('editor-batch.json');
- assert.ok(enriched.queue.find(x=>x.id===pending[0].id).aliasIds.includes('alias'));
- assert.ok(!enriched.queue.some(x=>x.id==='alias'));
+ assert.ok(get('editor-queue.json').queue.find(x=>x.id===pending[0].id).aliasIds.includes('alias'));
+ assert.ok(!get('editor-queue.json').queue.some(x=>x.id==='alias'));
  assert.ok(enriched.queue.find(x=>x.id==='fr').crossLanguageReviewIds.includes('zh'));
  const many=Array.from({length:65},(_,i)=>item('urgent'+i,'Simandou mine attack '+i,'https://example.com/urgent/'+i));
  put('pending.json',many);run('rank-candidates.mjs');
