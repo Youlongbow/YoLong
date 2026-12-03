@@ -276,7 +276,7 @@ function securityList(s,compact=false){
   :'This archive contains '+records.length+' security event records in both languages. Latest record date: '+latest+'.'+(site.preview?' This is a migration preview; the original site remains the monitoring publication channel.':'');
  const stamp=(lang==='zh'?'事件归档 / 最新记录 ':'EVENT ARCHIVE / LATEST RECORD ')+latest;
  return '<section class="sec shell" id="monitor">'+blockTitle(s,s.monitoringTitle)+'<p class="sec-intro">'+esc(compact?s.monitoringLead:archiveDescription)+'</p>'+
- '<div class="archive-label">'+esc(stamp)+'</div>'+(!compact?'<section id="raven-event-map"></section>':'')+extra+
+ '<div class="archive-label">'+esc(stamp)+'</div>'+(!compact?'<p class="archive-extra"><a class="btn" href="/uas/'+lang+'/">'+(lang==='zh'?'全球无人机安全事件数据库':'Global UAS Security Incident Database')+' ↗</a></p>':'')+(!compact?'<section id="raven-event-map"></section>':'')+extra+
  '<div class="events" id="events">'+shown.map(eventCard).join('')+'</div>'+
  (!compact&&records.length>18?'<div class="archive-extra"><button id="load-more" class="btn">'+txt.more+' ↓</button></div>':'')+
  '</section>';
