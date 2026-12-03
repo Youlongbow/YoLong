@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-03T19:02:03.253928+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-03T19:02:48.883Z",
+  "generated": "2026-12-03T21:03:39.018Z",
   "page": 1,
   "pages": 457,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.193227824074075,
+        "timeliness": 19.025409907407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.193227824074075,
+        "timeliness": 19.025409907407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -126,7 +126,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.017116712962963,
+        "timeliness": 18.849298796296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -173,7 +173,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.964246342592592,
+        "timeliness": 18.796428425925924,
         "focus": 10,
         "sourceReliability": null
       },
@@ -223,7 +223,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.964246342592592,
+        "timeliness": 18.796428425925924,
         "focus": 10,
         "sourceReliability": null
       },
@@ -272,7 +272,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.107811157407408,
+        "timeliness": 18.93999324074074,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -314,7 +314,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.148968564814815,
+        "timeliness": 16.981150648148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -356,7 +356,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.454084305555554,
+        "timeliness": 16.28626638888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -398,7 +398,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.88489449074074,
+        "timeliness": 19.717076574074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -441,7 +441,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 19.846051898148147,
+        "timeliness": 19.67823398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -449,6 +449,48 @@
         "violent-incident",
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "a77c6c0801f042fad54fc4ac",
+      "title": "Russia escalates sabotage threats against critical infrastructure in Europe - 112.ua",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5",
+      "source": "112.ua",
+      "published": "2026-12-01T11:30:48.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 15.20448398148148,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
       ]
     },
     {
@@ -465,7 +507,7 @@
       "published": "2026-12-03T14:26:26.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -484,7 +526,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.616237083333335,
+        "timeliness": 19.448419166666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -508,7 +550,7 @@
       "published": "2026-12-03T13:39:17.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -527,7 +569,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.55075097222222,
+        "timeliness": 19.382933055555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -577,48 +619,6 @@
       ]
     },
     {
-      "id": "a77c6c0801f042fad54fc4ac",
-      "title": "Russia escalates sabotage threats against critical infrastructure in Europe - 112.ua",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5",
-      "source": "112.ua",
-      "published": "2026-12-01T11:30:48.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 15.372301898148148,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
-      ]
-    },
-    {
       "id": "5a7fcdf4d2c33b93d1b8426c",
       "title": "Drones Strike Russia’s Nizhnekamsk Industrial Zone Housing Two Oil Refineries and Petrochemical Facility - Мілітарний",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSGlIeFBZbWtBeEhDWjZDMHU1WFcwZFFwQ3RKSjF5TkZCNjNTcnNyM1M5Zmo0eUFtV1F4MVdfQUJibDRGYnB0WEExU2ItT0lOYnY2QXh2RzFnUmdQaFAyTV9OUzdKMDYwcTRvajVEaTZyUmdSOGR0dkJQUUg3MGVXN0IyODdKMVZhV2c3dl83NXI1TDhnT0R4elJ6WXdnS0o0THFJdlZUNGp4R2FOU2drOUVpdjluSTFtYTB3RzUxalNWMVplR19ZV3FILUlsRVpNeGc?oc=5",
@@ -651,7 +651,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.161329675925927,
+        "timeliness": 18.99351175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -694,7 +694,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.000195416666667,
+        "timeliness": 18.8323775,
         "focus": 10,
         "sourceReliability": null
       },
@@ -763,13 +763,13 @@
         "eadee8c6a3b3e07c3324e88b",
         "ba90747588ad4811ed670fff",
         "c499fccc8d2a398bfeaf8ebd",
-        "1d5f2b220db965e9b8ae61a3",
         "c2c5fb479a87ce018af6d5cc",
         "01654779a4eb0de6a054f91d",
         "e57e38c8916c07928255c1da",
         "65c28d6847e7276a55271ec9",
         "457281bfeed85655eb777af9",
         "8d5d18337e846c02aebeb277",
+        "1d5f2b220db965e9b8ae61a3",
         "43f9e3d3695be0ba683dda92",
         "5104186cb1cbd7f2647af132",
         "2b34bd58d8d69499d5412e76",
@@ -859,7 +859,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.99063523148148,
+        "timeliness": 18.822817314814813,
         "focus": 10,
         "sourceReliability": null
       },
@@ -944,7 +944,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.91690837962963,
+        "timeliness": 18.749090462962965,
         "focus": 10,
         "sourceReliability": null
       },
@@ -987,7 +987,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.850843564814816,
+        "timeliness": 18.68302564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1038,7 +1038,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.850843564814816,
+        "timeliness": 18.68302564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1089,7 +1089,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.400357453703705,
+        "timeliness": 18.232539537037038,
         "focus": 10,
         "sourceReliability": null
       },
