@@ -128,7 +128,10 @@
       "status": "pending-publisher"
     }
   ],
-  "deferredIds": [],
+  "deferredIds": [
+    "ca5e211d8c31e3a23ef17984",
+    "97f74d67f9abb48138312a54"
+  ],
   "failures": [
     {
       "interface": "github.fetch_file main lease readback",
@@ -146,6 +149,26 @@
       "response": "Internal Error: URL not accessible via this tool",
       "alternative": "Python urllib original article GET HTTP 200; full article read",
       "resolved": true
+    },
+    {
+      "candidateId": "ca5e211d8c31e3a23ef17984",
+      "interface": "web.open then Python urllib GET",
+      "url": "https://www.iraqinews.com/iraq/iraqs-khor-mor-gas-field-to-restart-operations-after-drone-attack/",
+      "httpCode": 403,
+      "response": "web.open Internal Error (no HTTP supplied); urllib HTTP Error 403: Forbidden",
+      "alternative": {
+        "url": "https://ontimebrief.com/en/2026/12/02/iraqs-khor-mor-gas-field-to-restart-within-days-krg-minister-says/",
+        "opened": true,
+        "finding": "Secondary Bloomberg summary says restart expected, whereas existing Channel8 archive says partial restart already occurred. Primary interview needed to resolve chronology; no new submission or deep-check credit."
+      },
+      "resolved": false
+    },
+    {
+      "candidateId": "97f74d67f9abb48138312a54",
+      "interface": "web search exact headline and publisher",
+      "httpCode": null,
+      "response": "Original article URL not resolved; search returned category index and potentially confused Kyiv Dniprovskyi district with Dnipro. Deferred, not counted as deep verification.",
+      "resolved": false
     }
   ],
   "manualInterventions": null,
@@ -175,5 +198,6 @@
       "finding": "Search completed; no new candidate-linked original verified this cycle.",
       "deepCheckCount": 0
     }
-  }
+  },
+  "updatedAt": "2026-12-03T04:47:45.213Z"
 }
