@@ -517,13 +517,13 @@ function installBrandNavigation(){
 installBrandNavigation();
 try{
  const needed=['/content/site.json'];
- if(section==='security'||section==='home')needed.push('/content/security-'+lang+'.json');
+ if(section==='security'||section==='home')needed.push('/content/security-'+lang+'.json?revision=20261203-facts-only');
  if(section==='journal'||section==='home')needed.push('/content/research-'+lang+'.json');
  if(section==='journal')needed.push('/content/journal-attachments.json');
  if(['about','experience','contact','training'].includes(section))needed.push('/content/pages-'+lang+(CONTENT_DATA_REVISIONS[lang]?'.'+CONTENT_DATA_REVISIONS[lang]:'')+'.json');
  if(section==='training')needed.push('/content/training-'+lang+'.json');
  if(section==='home'||section==='capabilities')needed.push('/content/capabilities-'+lang+'.json');
- const values=await Promise.all(needed.map(async(url)=>{const res=await fetch(url);if(!res.ok)throw Error(url+' HTTP '+res.status);return res.json()}));
+ const values=await Promise.all(needed.map(async(url)=>{const res=await fetch(url,url.startsWith('/content/security-')?{cache:'no-store'}:undefined);if(!res.ok)throw Error(url+' HTTP '+res.status);return res.json()}));
  site=values[0]; let cursor=1;
  mediaMap=await fetch('/content/media-map.json').then(r=>r.ok?r.json():null).catch(()=>null)||{branding:{},images:{}};
  if(section==='security'||section==='home')securityData=values[cursor++];
