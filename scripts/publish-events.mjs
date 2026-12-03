@@ -108,7 +108,22 @@ if(rejected.length){
   writeFileSync(join(quarantine,stamp+'.reason.json'),JSON.stringify({error:item.error,at:new Date().toISOString()},null,2)+'\n');
  }
 }
-if(!accepted.length){console.log(JSON.stringify({processedFiles:0,rejected,acceptedRecords,elapsedMs:Date.now()-started,inputFiles:filenames.length}));process.exit(0)}
+
+const editorialHeading=/^(?:<b>)?(?:运营研判|风险研判|战略研判|独立研判|独立分析|分析与判断|分析判断|影响分析|研判与行动|研判|行动参考|行动重点|行动建议|运营准备|运营影响与准备|运营影响与管理动作|运营建议与可检验指标|准备措施|管理行动|管理层决策|经营影响与决策含义|后续检验指标|后续观察指标|后续指标|可检验指标|商业传导|背景与判断|分析|Operational assessment|Assessment|Analysis and judgment|Analysis|Action reference|Actions|Preparations|Operational implications and preparations|Follow-up)(?:<\/b>)?\s*[:：｜|]/i;
+const factualHeading=/^(?:<b>)?(?:事实与来源|事实摘要|事实|事件简报|事件与进展|Facts and attribution|Reported facts|Facts|Brief)(?:<\/b>)?\s*[:：｜|]\s*/i;
+let cleanedRecords=0;
+for(const archive of Object.values(archives))for(const record of archive.events){
+ const original=record.body;
+ const next=original.split(/\n\s*\n/).filter(p=>!editorialHeading.test(p.trim())).map(p=>p.replace(factualHeading,'')).join('\n\n').trim();
+ if(next && next!==original){
+  const links=[...new Set([...(record.sourceUrls||[]),...(original.match(sourcePattern)||[]).filter(validSource)])];
+  if(links.length)record.sourceUrls=links;
+  record.body=next;
+  cleanedRecords++;
+ }
+}
+
+if(!accepted.length&&!cleanedRecords){console.log(JSON.stringify({processedFiles:0,rejected,acceptedRecords,elapsedMs:Date.now()-started,inputFiles:filenames.length}));process.exit(0)}
 for(const lang of ['zh','en']){
  const a=archives[lang];
  a.events.sort((x,y)=>y.date.localeCompare(x.date)||x.slug.localeCompare(y.slug));
@@ -127,4 +142,4 @@ if(zh.length<oldCounts.zh||en.length<oldCounts.en)bad('Archive would lose record
 for(const [lang,path] of Object.entries(paths))writeFileSync(path,JSON.stringify(archives[lang],null,2)+'\n');
 if(existsSync(donePath)||done.size)writeFileSync(donePath,JSON.stringify([...done].sort(),null,2)+'\n');
 for(const filename of accepted)unlinkSync(join(inbox,filename));
-console.log(JSON.stringify({processedFiles:accepted.length,rejected,bilingualEventRecords:zh.length,originalCount:oldCounts.zh,updated:changed,acceptedRecords,elapsedMs:Date.now()-started,inputFiles:filenames.length}));
+console.log(JSON.stringify({processedFiles:accepted.length,rejected,bilingualEventRecords:zh.length,originalCount:oldCounts.zh,updated:changed,cleanedRecords,acceptedRecords,elapsedMs:Date.now()-started,inputFiles:filenames.length}));
