@@ -9,7 +9,42 @@
   "leaseConfirmed": true,
   "leaseClaimCommit": "5d7f948d61f22dca3c1a029fc51247cc538b14a3",
   "mode": "scheduled",
-  "verifications": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "7df9372bdc697c93bcb2f1e7"
+      ],
+      "sources": [
+        {
+          "url": "https://news.abplive.com/news/world/us-iran-war-defences-failed-to-detect-iranian-jet-powered-drone-before-kuwait-strike-that-killed-6-troops-1878471",
+          "publisher": "ABP Live",
+          "title": "US Defences Failed To Detect Iranian Jet-Powered Drone Before Kuwait Strike That Killed 6 Troops",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-03T04:45:16.388Z",
+          "finding": "Earlier inquiry coverage attributed to WSJ; six killed at Port Shuaiba."
+        },
+        {
+          "url": "https://apnews.com/article/iran-war-drone-strike-port-shuaiba-investigation-ee2b263896389537ceccc015d38b05e9",
+          "publisher": "Associated Press",
+          "title": "Army investigation finds Iranian drone evaded defenses in Kuwait",
+          "reportedDate": "2026-12-01",
+          "checkedAt": "2026-12-03T04:45:16.388Z",
+          "finding": "An unnamed official described the March 1 strike and inquiry before publication; original HTTP 200."
+        },
+        {
+          "url": "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd",
+          "publisher": "Associated Press",
+          "title": "Army made every effort to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
+          "reportedDate": "2026-12-02",
+          "checkedAt": "2026-12-03T04:45:16.388Z",
+          "finding": "New formal report obtained by AP; radar did not detect drone; report's casualty-prevention conclusion and troops' differing accounts attributed separately. Original HTTP 200."
+        }
+      ],
+      "outcome": "qualified-update",
+      "reason": "Formal report is substantive new reporting on existing March 1 event; reuse original slug/eventDate and preserve both historical URLs.",
+      "checkedAt": "2026-12-03T04:45:16.388Z"
+    }
+  ],
   "submissions": [],
   "deferredIds": [],
   "failures": [
@@ -18,9 +53,31 @@
       "httpCode": null,
       "response": "Stale pre-claim blob returned; API contents read and exact claim commit independently confirmed owner/token.",
       "resolved": true
+    },
+    {
+      "interface": "web.open",
+      "urls": [
+        "https://apnews.com/article/iran-war-drone-strike-port-shuaiba-investigation-ee2b263896389537ceccc015d38b05e9",
+        "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd"
+      ],
+      "httpCode": null,
+      "response": "Internal Error: URL not accessible via this tool",
+      "alternative": "Python urllib original article GET HTTP 200; full article read",
+      "resolved": true
     }
   ],
   "manualInterventions": null,
   "incrementalServiceCost": 0,
-  "costEvidence": "Only existing GitHub connector, ChatGPT and public source retrieval used; no new paid service invoked."
+  "costEvidence": "Only existing GitHub connector, ChatGPT and public source retrieval used; no new paid service invoked.",
+  "previousRunReconciliation": {
+    "owner": "editor-20261203034129353",
+    "publisherRunId": "47034100288",
+    "archiveRevision": "13f0ef2abb2ded4cd6dffe3fc9d28d2e628aaf18",
+    "slugs": [
+      "2026-12-02-ukraine-kharkiv-evening-house-drone-strike",
+      "2026-12-02-ukraine-poltava-petrol-station-drone-strike"
+    ],
+    "publicationVerified": true,
+    "notCountedInCurrentRun": true
+  }
 }
