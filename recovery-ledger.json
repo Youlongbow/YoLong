@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "tasks": {},
-  "observed_at": "2026-12-03T03:40:47.538961+00:00",
-  "watchdog_run_id": "47029430388",
+  "observed_at": "2026-12-03T06:25:53.785850+00:00",
+  "watchdog_run_id": "47049748973",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -69,6 +69,56 @@
       "failed_at": "2026-12-01T12:36:56Z",
       "status": "failure_observed",
       "completion_verified": false
+    },
+    "publish-intelligence.yml:47034100288": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "47034100288",
+      "recovery_id": "observed-47034100288",
+      "failed_at": "2026-12-03T04:17:14Z",
+      "status": "failure_observed",
+      "completion_verified": false,
+      "failed_archive_revision": "13f0ef2abb2ded4cd6dffe3fc9d28d2e628aaf18",
+      "pending_slugs": [
+        "2026-10-30-006",
+        "2026-10-30-014",
+        "2026-10-31-014",
+        "2026-10-31-015",
+        "2026-10-31-038",
+        "2026-10-31-050",
+        "2026-10-31-054",
+        "2026-11-08-iraq-khor-mor-attack-gas-recovery",
+        "2026-11-09-002",
+        "2026-11-10-006",
+        "2026-11-15-004",
+        "2026-11-21-sudan-sennar-night-curfew-blue-nile-advance",
+        "2026-11-22-myanmar-shan-mong-kung-25-chinese-detained-scam-site",
+        "2026-11-26-europe-iiss-sabotage-logistics-assessment",
+        "2026-11-29-cambodia-korea-desk-detention-reports",
+        "2026-11-29-ghana-tema-cocaine-cargo-integrity",
+        "2026-11-29-opec-energy-infrastructure-shipping-warning",
+        "2026-11-29-saudi-red-sea-ports-houthi-threat",
+        "2026-11-30-canada-nexcol-cyber-breach-restoration",
+        "2026-11-30-caribbean-us-boat-strike",
+        "2026-11-30-haiti-grand-ravine-operation-movement-risk",
+        "2026-11-30-nigeria-taraba-wukari-kidnap-arrest",
+        "2026-12-01-argentina-ports-dredging-access-priorities",
+        "2026-12-01-burkina-faso-grekin-detention-disclosure",
+        "2026-12-01-ghana-banking-cyber-disruption",
+        "2026-12-01-mexico-veracruz-lmz-vega-allision",
+        "2026-12-01-pakistan-hoshap-abduction-shooting",
+        "2026-12-01-pakistan-surab-gwadar-port-employee-abduction",
+        "2026-12-01-ukraine-airstrikes-power-bridge-disruption",
+        "2026-12-02-iran-iif-contraction-operating-costs",
+        "2026-12-02-israel-iran-escalation-travel-contingency",
+        "2026-12-02-kuwait-shuaiba-inquiry-preparedness",
+        "2026-12-02-russia-azov-anchorage-vessels-damaged",
+        "2026-12-02-russia-bryansk-drone-vehicle-strike",
+        "2026-12-02-russia-refinery-drone-campaign-fuel-supply",
+        "2026-12-02-ukraine-kharkiv-bus-station-strike",
+        "2026-12-02-ukraine-kyiv-daytime-drone-attacks",
+        "2026-12-02-ukraine-odesa-enterprise-drone-strike",
+        "2026-12-02-ukraine-overnight-drone-wave"
+      ]
     }
   }
 }
