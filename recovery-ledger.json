@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "tasks": {},
-  "observed_at": "2026-12-04T08:52:54.931168+00:00",
-  "watchdog_run_id": "47301321934",
+  "observed_at": "2026-12-04T10:14:25.405822+00:00",
+  "watchdog_run_id": "47313948759",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -193,6 +193,14 @@
         "2026-12-03-un-middle-east-commercial-shipping-casualties",
         "2026-12-03-yemen-lahj-displaced-family-drone-strike"
       ]
+    },
+    "publish-intelligence.yml:47313586816": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "47313586816",
+      "recovery_id": "observed-47313586816",
+      "failed_at": "2026-12-04T10:11:38Z",
+      "status": "failure_observed",
+      "completion_verified": false
     }
   }
 }
