@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "tasks": {},
-  "observed_at": "2026-12-04T01:20:16.353982+00:00",
-  "watchdog_run_id": "47242298844",
+  "observed_at": "2026-12-04T03:22:32.489353+00:00",
+  "watchdog_run_id": "47258619413",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -127,6 +127,72 @@
       "failed_at": "2026-12-03T07:55:03Z",
       "status": "failure_observed",
       "completion_verified": false
+    },
+    "publish-intelligence.yml:47242702250": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "47242702250",
+      "recovery_id": "observed-47242702250",
+      "failed_at": "2026-12-04T01:20:59Z",
+      "status": "delivery_verified",
+      "completion_verified": true,
+      "failed_archive_revision": "3917ef276fe1166ee4ad9a8b84e43a7aa048258c",
+      "pending_slugs": [
+        "2026-11-23-libya-benghazi-russian-corvette-drone-strike",
+        "2026-12-02-colombia-geopark-three-exploration-wells",
+        "2026-12-03-russia-nizhnekamsk-industrial-zone-drone-strike",
+        "2026-12-03-saudi-syrian-officers-naval-base-deaths",
+        "2026-12-03-ukraine-kakhovka-filipchuk-drone-injury-followup",
+        "2026-12-03-ukraine-reports-uragan-strike-donetsk",
+        "2026-12-03-un-middle-east-commercial-shipping-casualties",
+        "2026-12-03-yemen-lahj-displaced-family-drone-strike"
+      ],
+      "recovery_method": "later-publication-run",
+      "recovery_run_id": "47249943376",
+      "archive_revision": "bb27c78bfd24946d5cd1397179259cd0d251085c",
+      "receipt_observed_at": "2026-12-04T02:31:18.120261+00:00",
+      "verified_slugs": [
+        "2026-11-23-libya-benghazi-russian-corvette-drone-strike",
+        "2026-12-02-colombia-geopark-three-exploration-wells",
+        "2026-12-03-russia-nizhnekamsk-industrial-zone-drone-strike",
+        "2026-12-03-saudi-syrian-officers-naval-base-deaths",
+        "2026-12-03-ukraine-kakhovka-filipchuk-drone-injury-followup",
+        "2026-12-03-ukraine-reports-uragan-strike-donetsk",
+        "2026-12-03-un-middle-east-commercial-shipping-casualties",
+        "2026-12-03-yemen-lahj-displaced-family-drone-strike"
+      ]
+    },
+    "publish-intelligence.yml:47241392002": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "47241392002",
+      "recovery_id": "observed-47241392002",
+      "failed_at": "2026-12-04T01:13:38Z",
+      "status": "delivery_verified",
+      "completion_verified": true,
+      "failed_archive_revision": "94fb1c2aa06d3c30af57675bfdae1d0f90169ffb",
+      "pending_slugs": [
+        "2026-11-23-libya-benghazi-russian-corvette-drone-strike",
+        "2026-12-02-colombia-geopark-three-exploration-wells",
+        "2026-12-03-russia-nizhnekamsk-industrial-zone-drone-strike",
+        "2026-12-03-saudi-syrian-officers-naval-base-deaths",
+        "2026-12-03-ukraine-kakhovka-filipchuk-drone-injury-followup",
+        "2026-12-03-ukraine-reports-uragan-strike-donetsk",
+        "2026-12-03-un-middle-east-commercial-shipping-casualties",
+        "2026-12-03-yemen-lahj-displaced-family-drone-strike"
+      ],
+      "recovery_method": "later-publication-run",
+      "recovery_run_id": "47249943376",
+      "archive_revision": "bb27c78bfd24946d5cd1397179259cd0d251085c",
+      "receipt_observed_at": "2026-12-04T02:31:18.120261+00:00",
+      "verified_slugs": [
+        "2026-11-23-libya-benghazi-russian-corvette-drone-strike",
+        "2026-12-02-colombia-geopark-three-exploration-wells",
+        "2026-12-03-russia-nizhnekamsk-industrial-zone-drone-strike",
+        "2026-12-03-saudi-syrian-officers-naval-base-deaths",
+        "2026-12-03-ukraine-kakhovka-filipchuk-drone-injury-followup",
+        "2026-12-03-ukraine-reports-uragan-strike-donetsk",
+        "2026-12-03-un-middle-east-commercial-shipping-casualties",
+        "2026-12-03-yemen-lahj-displaced-family-drone-strike"
+      ]
     }
   }
 }
