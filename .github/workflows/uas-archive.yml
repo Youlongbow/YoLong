@@ -6,6 +6,7 @@ on:
       - 'scripts/uas-import.py'
       - 'scripts/uas-translations.json'
       - 'scripts/uas-requirements.txt'
+      - 'docs/uas-import/faa-snapshot.json.gz'
       - '.github/workflows/uas-archive.yml'
   workflow_dispatch:
   schedule:

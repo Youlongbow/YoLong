@@ -10,6 +10,11 @@ const keys=['query','country','year','method','actor','kind','source','from','to
 const params=new URLSearchParams(location.search);
 let all=[],filtered=[],page=1,mapData=[],revision=document.body.dataset.revision;
 const pageSize=50;
+const countryNames=new Intl.DisplayNames([lang],{type:'region'});
+function chooseCountry(code,name){
+ if(![...$('country').options].some(o=>o.value===code))options('country',[[code,name||countryNames.of(code)||code]]);
+ $('country').value=code;run();
+}
 function options(id,items){for(const [key,label] of items){const o=document.createElement('option');o.value=key;o.textContent=label;$(id).append(o);}}
 function applyURL(){for(const k of keys)if(params.has(k))$(k).value=params.get(k);}
 function syncURL(){const q=new URLSearchParams();for(const k of keys){const v=$(k).value;if(v&&!(k==='sort'&&v==='newest')&&!(k==='period'&&v==='year'))q.set(k,v);}history.replaceState(null,'',location.pathname+(q.size?'?'+q:''));$('language').href=`/uas/${zh?'en':'zh'}/`+(q.size?'?'+q:'');}
@@ -45,11 +50,11 @@ function renderMap(){
  if(mapData.length){
   $('map').innerHTML=`<svg viewBox="0 0 900 430" role="group" aria-label="${t('按国家显示收录记录数','Archive record counts by country')}">${mapData.map(f=>{
    const n=c[f.code]||0,colour=n?`hsl(0 61% ${22+Math.log1p(n)/Math.log1p(max)*36}%)`:'#242831';
-   const name=all.find(r=>r.countryCode===f.code)?.country?.[lang]||f.name;
+   const name=all.find(r=>r.countryCode===f.code)?.country?.[lang]||countryNames.of(f.code)||f.name;
    return `<path d="${f.path}" fill="${colour}" data-code="${esc(f.code)}" tabindex="0" role="button" aria-label="${esc(name)}: ${n}"><title>${esc(name)}: ${n.toLocaleString()}</title></path>`;
   }).join('')}</svg>`;
   $('map').querySelectorAll('path').forEach(el=>{
-   const choose=()=>{$('country').value=el.dataset.code;run();};
+   const choose=()=>chooseCountry(el.dataset.code);
    el.addEventListener('click',choose);el.addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();choose();}});
    el.addEventListener('mouseenter',()=>{$('map-caption').textContent=el.getAttribute('aria-label');});
    el.addEventListener('focus',()=>{$('map-caption').textContent=el.getAttribute('aria-label');});

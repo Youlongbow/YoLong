@@ -17,6 +17,8 @@ TBIJ Pakistan, Yemen, Somalia and Afghanistan spreadsheets were downloaded from 
 
 ## Processing
 
+`faa-snapshot.json.gz` contains 13,118 distinct FAA reports actually downloaded on 4 December 2026 from 28 official workbooks (13,134 source rows; 16 exact duplicates removed). It includes workbook SHA-256 receipts and original row references. It is an import fallback, outside the public build, when FAA denies requests from a runner. Fresh source rows take precedence. Import receipts distinguish snapshot recovery from new network downloads.
+
 `scripts/uas-import.py` refreshes all available source rows without a year, country or record cap. Each source can fail independently; errors are recorded in `latest.json`. Cached raw bytes and SHA-256 download receipts remain outside the public build. English-to-Chinese translation uses an open Argos model locally through CTranslate2. No paid model API is used. Reviewed aviation translations are stored in `scripts/uas-translations.json`.
 
 Source event dates, publication dates and reporting-window bounds are distinct. Day precision is not invented for month-only reports. Source corrections are retained as reported facts. Stable source IDs and conservative matching prevent repeated import; distinct reports at one place on one date remain distinct.

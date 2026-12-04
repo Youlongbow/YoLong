@@ -3,7 +3,7 @@
 Publication contains facts and source attribution only. Raw responses and licence
 receipts stay outside the public build. Stable source IDs make reruns idempotent.
 """
-import argparse, collections, concurrent.futures, datetime as dt, hashlib, io, json, os, re, subprocess, time, zipfile
+import argparse, collections, concurrent.futures, datetime as dt, gzip, hashlib, io, json, os, re, subprocess, time, zipfile
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit
 import requests, openpyxl
@@ -70,6 +70,24 @@ def classify(text, fallback='other'):
     return fallback
 
 def source_stats(name,downloaded,accepted):report['sources'][name]={'downloadedRows':downloaded,'parsedRecords':accepted}
+
+def restore_faa_snapshot():
+    """Use previously downloaded official reports when the live endpoint fails.
+
+    Count recovered records separately from new network downloads. Never overwrite
+    a freshly parsed record with an older snapshot row.
+    """
+    path=ROOT/'docs/uas-import/faa-snapshot.json.gz'
+    if not path.exists():return
+    snapshot=json.loads(gzip.decompress(path.read_bytes()))
+    assert snapshot['source']=='FAA' and snapshot['rawRows']==13134
+    assert len(snapshot['records'])==13118
+    seen={r['id'] for r in new};added=0
+    for r in snapshot['records']:
+        assert r['id'].startswith('faa-') and r['source']=='FAA'
+        if r['id'] not in seen:new.append(r);seen.add(r['id']);added+=1
+    stats=report['sources'].setdefault('FAA',{'downloadedRows':0,'parsedRecords':0})
+    stats.update(snapshotRecordsAdded=added,snapshotRawRows=snapshot['rawRows'],snapshotDuplicatesRemoved=snapshot['duplicatesRemoved'],snapshotRetrievedAt=snapshot['retrievedAt'])
 
 def load_faa():
     name='FAA';base='https://www.faa.gov/uas/resources/public_records/uas_sightings_report'
@@ -190,6 +208,8 @@ def load_asrs():
     source_stats(name,len(summaries),len(new)-start)
 
 def translate(records):
+    texts=list(dict.fromkeys(r[k]['en'] for r in records for k in ('title','report','scenario') if not r[k].get('zh')))
+    if not texts:return
     import ctranslate2, sentencepiece
     model=CACHE/'model'/'translate-en_zh-1_9'
     if not (model/'model/model.bin').exists():
@@ -198,7 +218,6 @@ def translate(records):
     sp=sentencepiece.SentencePieceProcessor(model_file=str(model/'sentencepiece.model'))
     engine=ctranslate2.Translator(str(model/'model'),device='cpu',compute_type='int8',inter_threads=2,intra_threads=2)
     cp=CACHE/'translations.json';translations=json.loads(cp.read_text()) if cp.exists() else {}
-    texts=list(dict.fromkeys(r[k]['en'] for r in records for k in ('title','report','scenario') if not r[k].get('zh')))
     todo=[s for s in texts if s not in translations];print('Translation texts',len(todo),flush=True)
     for offset in range(0,len(todo),32):
         batch=todo[offset:offset+32]
@@ -238,6 +257,7 @@ def main():
     for fn in (load_faa,load_ledger,load_eodi,load_war,load_asrs):
         try:fn();print(fn.__name__,report['sources'],flush=True)
         except Exception as e:report['errors'].append({'source':fn.__name__,'error':str(e)});print('SOURCE ERROR',fn.__name__,e,flush=True)
+    restore_faa_snapshot()
     if not new:raise SystemExit('No data retrieved; existing archive preserved')
     new.sort(key=lambda r:(r['source'],r['id']))
     records=deduplicate(new)

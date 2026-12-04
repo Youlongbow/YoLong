@@ -15,6 +15,10 @@ assert len(m.deduplicate([a,b]))==2,'Shared source article collapsed different s
 assert m.date_value('2026-03')=='2026-03','Month precision invented day'
 assert m.classify('Possible drone sighting at airport')=='sighting'
 assert m.classify('Unauthorized flight in restricted airspace')=='intrusion'
+m.restore_faa_snapshot()
+assert len(m.new)==13118,'FAA historical snapshot incomplete'
+m.restore_faa_snapshot()
+assert len(m.new)==13118,'Snapshot recovery is not idempotent'
 p=m.ROOT/'content/uas-historical.json';d=json.loads(p.read_text())
 if d.get('schemaVersion')==2:
     r=d['records'];assert len({x['id'] for x in r})==len(r)
