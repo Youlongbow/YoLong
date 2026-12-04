@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "47371042570",
+  "collectionRunId": "47392555084",
   "trialId": null,
-  "collectionObservedAt": "2026-12-04T16:01:09.734056+00:00",
+  "collectionObservedAt": "2026-12-04T17:58:52.044191+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-04T17:08:37.499Z",
+  "generated": "2026-12-04T17:59:43.046Z",
   "cohort": "rolling",
   "page": 1,
-  "pages": 204,
+  "pages": 206,
   "queue": [
     {
       "id": "34664b728c3336d8fed1280e",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.351858703703705,
+        "timeliness": 17.280900069444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -88,7 +88,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.351858703703705,
+        "timeliness": 17.280900069444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -135,7 +135,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.351858703703705,
+        "timeliness": 17.280900069444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -178,7 +178,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.351858703703705,
+        "timeliness": 17.280900069444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -225,7 +225,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.175747592592593,
+        "timeliness": 17.104788958333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -267,7 +267,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.266442037037038,
+        "timeliness": 17.19548340277778,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -309,7 +309,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.307599444444445,
+        "timeliness": 15.236640810185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -351,12 +351,139 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.612715185185184,
+        "timeliness": 14.541756550925925,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
+        "industry"
+      ]
+    },
+    {
+      "id": "5fb8a8490815a99f43a2d10f",
+      "title": "Berlin Philharmonic attacks Russia’s drone strike on Kyiv Opera - Slipped Disc",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ZyRzNvRXozRHh6aG1lYzNvTG9BMzBkLWRIUFFOU3dkZGZfUzJfQmF1dFJta2psMFpyMUJxZnAzdjc0WUd6a3hES19Yb3V0MDZHdEJRVmM2NTVkck9OdjNpTko1V2tubzhFQXgzeFM3VU92WmItVGdpR2JMcVRBLTJzYkJWd2lCclZfUjgzcnpVaXcyaWJINE1B?oc=5",
+      "source": "Slipped Disc",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ZyRzNvRXozRHh6aG1lYzNvTG9BMzBkLWRIUFFOU3dkZGZfUzJfQmF1dFJta2psMFpyMUJxZnAzdjc0WUd6a3hES19Yb3V0MDZHdEJRVmM2NTVkck9OdjNpTko1V2tubzhFQXgzeFM3VU92WmItVGdpR2JMcVRBLTJzYkJWd2lCclZfUjgzcnpVaXcyaWJINE1B?oc=5"
+      },
+      "published": "2026-12-03T17:39:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.972566736111112,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ea811fec3b814b249311e253",
+      "title": "BLA Releases Thermal Footage of Kech Convoy Ambush",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/bla-releases-thermal-footage-of-kech-convoy-ambush/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/bla-releases-thermal-footage-of-kech-convoy-ambush/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T17:17:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.941571365740742,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "ff1d809b2fdc3dc0dd8570b9",
+      "title": "Four Syrian Officers Reportedly Killed In Houthi Strike On Saudi Port, I24NEWS Learns - i24NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0JfekhiTXR0MFdNVU9vOHlGd1Rwc1N5RVJmc3haMGxQNnladjZrM09jQzNwLXo5eVZEbU5kSElhUnJaczhjS2dRT2VrT3Ixc01DdVhpcFVyMHpOOHNGWUVjM0tSZTd4NzRkblZrOURSZzZLNnhPT2pBeFJtYW55c0hjLWMtd09vU3FxY0VFSHZ4QzQ1S2xCdlM4ZW9sZFp0ZVQ3V2ZYQnZVNl92N3FLdmt3Nmpua0EwRVRYc202cTdjS1ROVVdHWWNTVDBObFdSdTdSVzRhc0g?oc=5",
+      "source": "i24NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0JfekhiTXR0MFdNVU9vOHlGd1Rwc1N5RVJmc3haMGxQNnladjZrM09jQzNwLXo5eVZEbU5kSElhUnJaczhjS2dRT2VrT3Ixc01DdVhpcFVyMHpOOHNGWUVjM0tSZTd4NzRkblZrOURSZzZLNnhPT2pBeFJtYW55c0hjLWMtd09vU3FxY0VFSHZ4QzQ1S2xCdlM4ZW9sZFp0ZVQ3V2ZYQnZVNl92N3FLdmt3Nmpua0EwRVRYc202cTdjS1ROVVdHWWNTVDBObFdSdTdSVzRhc0g?oc=5"
+      },
+      "published": "2026-12-03T17:11:54.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 17.933724143518518,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
         "industry"
       ]
     },
@@ -393,7 +520,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.70938185185185,
+        "timeliness": 17.638423217592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -483,7 +610,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.158826296296297,
+        "timeliness": 17.087867662037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -527,16 +654,16 @@
         "6e2bfc4a7fbebfe25783ec63",
         "ec84f9eef7569424871da739",
         "efc03bc81199104c94ee0649",
+        "0cbd665cf81b0981c53f2ffe",
         "9d5f68b38353029a126bdcef",
         "4d20b680bcbee06d576ec351",
-        "0cbd665cf81b0981c53f2ffe",
         "ba4712f1b34dd68cbaf28400",
         "039fd353ead1ab5e46da2531",
         "fe463e18801cc77d5419548c",
         "9a3eae1c14c1eac81b6abf3a",
-        "f91367ca19dc464bea0ec5e4",
         "d537c6662a150cb890ddda90",
         "21d28ae8dbb31fadee22a9dc",
+        "f91367ca19dc464bea0ec5e4",
         "cb35cd4a42088a6a80bd7565",
         "904c45e031ebb2526707525a",
         "67a2b481326681d0f2760653",
@@ -573,10 +700,10 @@
         "c2eaf2d73cc18c732288fc2f",
         "d9a35194f7922114e2a54c8c",
         "c499fccc8d2a398bfeaf8ebd",
-        "c2c5fb479a87ce018af6d5cc",
         "cf4b1ad2022c33c8c9e9341c",
         "1d5f2b220db965e9b8ae61a3",
         "43f9e3d3695be0ba683dda92",
+        "c2c5fb479a87ce018af6d5cc",
         "01654779a4eb0de6a054f91d",
         "e57e38c8916c07928255c1da",
         "65c28d6847e7276a55271ec9",
@@ -677,7 +804,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.157599444444443,
+        "timeliness": 17.086640810185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -721,16 +848,16 @@
         "6e2bfc4a7fbebfe25783ec63",
         "ec84f9eef7569424871da739",
         "efc03bc81199104c94ee0649",
+        "0cbd665cf81b0981c53f2ffe",
         "9d5f68b38353029a126bdcef",
         "4d20b680bcbee06d576ec351",
-        "0cbd665cf81b0981c53f2ffe",
         "ba4712f1b34dd68cbaf28400",
         "039fd353ead1ab5e46da2531",
         "fe463e18801cc77d5419548c",
         "9a3eae1c14c1eac81b6abf3a",
-        "f91367ca19dc464bea0ec5e4",
         "d537c6662a150cb890ddda90",
         "21d28ae8dbb31fadee22a9dc",
+        "f91367ca19dc464bea0ec5e4",
         "cb35cd4a42088a6a80bd7565",
         "904c45e031ebb2526707525a",
         "67a2b481326681d0f2760653",
@@ -767,10 +894,10 @@
         "c2eaf2d73cc18c732288fc2f",
         "d9a35194f7922114e2a54c8c",
         "c499fccc8d2a398bfeaf8ebd",
-        "c2c5fb479a87ce018af6d5cc",
         "cf4b1ad2022c33c8c9e9341c",
         "1d5f2b220db965e9b8ae61a3",
         "43f9e3d3695be0ba683dda92",
+        "c2c5fb479a87ce018af6d5cc",
         "01654779a4eb0de6a054f91d",
         "e57e38c8916c07928255c1da",
         "65c28d6847e7276a55271ec9",
@@ -871,7 +998,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.14926611111111,
+        "timeliness": 17.07830747685185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -964,7 +1091,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.07553925925926,
+        "timeliness": 17.004580625,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1007,7 +1134,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.009474444444443,
+        "timeliness": 16.938515810185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1058,7 +1185,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.009474444444443,
+        "timeliness": 16.938515810185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1090,7 +1217,7 @@
       "published": "2026-12-02T23:51:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 67,
+      "score": 66,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -1109,7 +1236,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.558988333333332,
+        "timeliness": 16.488029699074076,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1133,7 +1260,7 @@
       "published": "2026-12-02T23:10:20.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 67,
+      "score": 66,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -1152,7 +1279,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.50250685185185,
+        "timeliness": 16.431548217592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1165,140 +1292,6 @@
         "542c7c37f503274e5dc94dbf",
         "6139ccc431b441d836a70faa",
         "24177efe72f6f3c8ebe29fef"
-      ]
-    },
-    {
-      "id": "24177efe72f6f3c8ebe29fef",
-      "title": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone strike that killed 6 soldiers, Army says - KTVB",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUWxNSDlhcEhPbVpVSW00WWM0WGdObWoxOGRvWGpIa2UtTFBYcmlVeFhvTFRrY2tfemdXSXZ5VDBKemY0ZHNqbktMZ2xmeHppblJwTGpNOWZjTjdfaV9CU0o4UXJzNk11eTZjaTBWNFlSdUFpMzRfeFdZd3Y5N2hMVkM4RmdmY1N0M1ZqWTVuQldXcjFpd0drX2NGNi1FSUMzRmE5d29lOHJZQVZyYjZXT2h2WkRpVG1maVlLQlFHZzdHazYtYk9kclVKQmdaOFF1Z1VmTkVyX1ExMmItNXJiVnNzMkQxWXRFXzZYUUFGdkIzU2hIN2FsbzRqWDlYNWRsMHc4d0FTcllGZGtwSTNaY3ZRR2xyREpxaUVHTXcyYS1iV1VYOE9odlBCNGszQW0xeTJKNDZR?oc=5",
-      "source": "KTVB",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUWxNSDlhcEhPbVpVSW00WWM0WGdObWoxOGRvWGpIa2UtTFBYcmlVeFhvTFRrY2tfemdXSXZ5VDBKemY0ZHNqbktMZ2xmeHppblJwTGpNOWZjTjdfaV9CU0o4UXJzNk11eTZjaTBWNFlSdUFpMzRfeFdZd3Y5N2hMVkM4RmdmY1N0M1ZqWTVuQldXcjFpd0drX2NGNi1FSUMzRmE5d29lOHJZQVZyYjZXT2h2WkRpVG1maVlLQlFHZzdHazYtYk9kclVKQmdaOFF1Z1VmTkVyX1ExMmItNXJiVnNzMkQxWXRFXzZYUUFGdkIzU2hIN2FsbzRqWDlYNWRsMHc4d0FTcllGZGtwSTNaY3ZRR2xyREpxaUVHTXcyYS1iV1VYOE9odlBCNGszQW0xeTJKNDZR?oc=5"
-      },
-      "published": "2026-12-02T22:10:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.418710555555556,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "542c7c37f503274e5dc94dbf",
-        "6139ccc431b441d836a70faa",
-        "fadfd79963e7265095c55bd2"
-      ]
-    },
-    {
-      "id": "860044f5466a4c9b9560afe6",
-      "title": "DW News. . Ukrainian President Volodymyr Zelenskyy said at least eight people were killed in a Russian drone attack on Kyiv that damaged Germany's embassy and the Ukrainian National Opera House. The strike is the latest in a wave of Russian attacks on the Ukrainian capital. DW's Nick Connolly visited the scene. #dwnews - Facebook",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWDQyM3l6UVAtZndic1ZQcUZJZElqUExZWWZkd29DVXd5RHdHYUhZTjZ5bVBqdUlyMnNZa1hNb05fTjN0YUNvTENCa05Rbm9FSGRBUnkxcFpvSXA5MWFLR0dYeDBFcnVOcVVnMm1MTDh0SlBwZDRwVW1EVFBKWExFTGJXZUF1R1F3QWVieFM1SG1YNHZFVDZMcU03YUVRT3lqZDd6MDItZ1owd3hyN2wwSnZJZjVGakVLMm9pWHZpcTZUSWl3VWNMT3hBQWZOUGFYbEFvLXdsby1GdVpRVENxZUtn?oc=5",
-      "source": "Facebook",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWDQyM3l6UVAtZndic1ZQcUZJZElqUExZWWZkd29DVXd5RHdHYUhZTjZ5bVBqdUlyMnNZa1hNb05fTjN0YUNvTENCa05Rbm9FSGRBUnkxcFpvSXA5MWFLR0dYeDBFcnVOcVVnMm1MTDh0SlBwZDRwVW1EVFBKWExFTGJXZUF1R1F3QWVieFM1SG1YNHZFVDZMcU03YUVRT3lqZDd6MDItZ1owd3hyN2wwSnZJZjVGakVLMm9pWHZpcTZUSWl3VWNMT3hBQWZOUGFYbEFvLXdsby1GdVpRVENxZUtn?oc=5"
-      },
-      "published": "2026-12-02T20:40:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.293803148148147,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "97f74d67f9abb48138312a54",
-      "title": "Three killed in drone strike on infrastructure site in Dnipro district - Operativ Məlumat Mərkəzi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTNZZnN1YjN3RVlaTy1jdUFmd3J4NzdpWC04dkhCay1IZDhRWm04Q1B0NEZ2OW1hVE95WmxNajVGZVFnVllPSjVXZGhSVURTUUY2T2xucU03VGRnTkdlcFl4RDVQdk1iQ2Y3Q0ZJTHYyOTFCN1pmaXg0MmxhcFN1Y1loVXNiRFlJZUtWbU82UFhkVG41ZDQxSXRqVjBtNG00eFE3T3U1WWgxdw?oc=5",
-      "source": "Operativ Məlumat Mərkəzi",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTNZZnN1YjN3RVlaTy1jdUFmd3J4NzdpWC04dkhCay1IZDhRWm04Q1B0NEZ2OW1hVE95WmxNajVGZVFnVllPSjVXZGhSVURTUUY2T2xucU03VGRnTkdlcFl4RDVQdk1iQ2Y3Q0ZJTHYyOTFCN1pmaXg0MmxhcFN1Y1loVXNiRFlJZUtWbU82UFhkVG41ZDQxSXRqVjBtNG00eFE3T3U1WWgxdw?oc=5"
-      },
-      "published": "2026-12-02T13:25:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 15.690192037037036,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
