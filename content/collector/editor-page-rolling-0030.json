@@ -1,13 +1,229 @@
 {
-  "collectionRunId": "47392555084",
+  "collectionRunId": "47404923231",
   "trialId": null,
-  "collectionObservedAt": "2026-12-04T17:58:52.044191+00:00",
+  "collectionObservedAt": "2026-12-04T19:07:54.504446+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-04T19:06:14.491Z",
+  "generated": "2026-12-04T19:08:43.090Z",
   "cohort": "rolling",
   "page": 30,
-  "pages": 206,
+  "pages": 208,
   "queue": [
+    {
+      "id": "27db213f2470fc1c1ca21a6d",
+      "title": "Israeli settler attacks on West Bank churches spark outcry",
+      "discoveryUrl": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T01:44:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.549882731481482,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "possibleDuplicateIds": [
+        "275d4c68a507ffb6ca9457d8"
+      ],
+      "similarHeadlineIds": [
+        "275d4c68a507ffb6ca9457d8"
+      ]
+    },
+    {
+      "id": "9118125f29bec7ed92dccf46",
+      "title": "Russian strike on Kharkiv bus station kills 6, wounds 12 - CBC",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RLUR0cEJPemNFUmR4cDdxTFpNYlMyQUFJOHkzVmNVQ1AzelMzdzdTWWxwTElLcW9GLWNLd3JpMko5cFBaZS0wZ0Z5VWQzc3dOWHZ5ZF9RdW04MG1MNUg1b25HSktEMjZwZ0UwbWxQRGVvYlpQaE55TU9kLVRkUQ?oc=5",
+      "source": "CBC",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RLUR0cEJPemNFUmR4cDdxTFpNYlMyQUFJOHkzVmNVQ1AzelMzdzdTWWxwTElLcW9GLWNLd3JpMko5cFBaZS0wZ0Z5VWQzc3dOWHZ5ZF9RdW04MG1MNUg1b25HSktEMjZwZ0UwbWxQRGVvYlpQaE55TU9kLVRkUQ?oc=5"
+      },
+      "published": "2026-12-02T12:57:16.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.484304027777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "ec1b4e66f853b0a326adb01d"
+      ]
+    },
+    {
+      "id": "ec1b4e66f853b0a326adb01d",
+      "title": "Russian Strike on Kharkiv Bus Station Kills 6, Wounds 12 - Newsmax",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVHl4cHRDTUU2NHF4eVVfdDk4NGhvWXBSekViOWVyYkhZb2lQM2I4MER1RDk2Qks1N3ptbUQzbkdscGxxbkR6REdQZVJZcGRCM3ZFUXBpbGFJdkZiMFB3ZXUtVC1wQ2JNX0R4X2pOYzcteWtpY001MEliS1luNUFRQlVDSTE1UQ?oc=5",
+      "source": "Newsmax",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVHl4cHRDTUU2NHF4eVVfdDk4NGhvWXBSekViOWVyYkhZb2lQM2I4MER1RDk2Qks1N3ptbUQzbkdscGxxbkR6REdQZVJZcGRCM3ZFUXBpbGFJdkZiMFB3ZXUtVC1wQ2JNX0R4X2pOYzcteWtpY001MEliS1luNUFRQlVDSTE1UQ?oc=5"
+      },
+      "published": "2026-12-02T12:23:39.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.437614212962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "9118125f29bec7ed92dccf46"
+      ]
+    },
+    {
+      "id": "de0a2c699f70aa1d0ef9ded3",
+      "title": "Israel-Iran Tensions Escalate as IDF Strikes Tehran, IRGC Launches Missile Barrage - DD News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdDQ2bkQ0UFoyejIyanpoQ04zc0g0Ym4yYU11SXk5ak9OTjFBN0hsMjJOeDU0OFVYOFVwUU0tbm1KSGFKN3JlOXNzUEtmNlVtbW1uSTNNeHlCZjEzM0stSUdzUlRzSjFocW8yb1I4cUZaMUlfWmhETXZyTzdHYTZsZFpqSDVEUTFUd2U5ZkZnbXVrZFdZSjk5OU9xSm4wbVVtTE1CTGdVaVgzNUU?oc=5",
+      "source": "DD News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdDQ2bkQ0UFoyejIyanpoQ04zc0g0Ym4yYU11SXk5ak9OTjFBN0hsMjJOeDU0OFVYOFVwUU0tbm1KSGFKN3JlOXNzUEtmNlVtbW1uSTNNeHlCZjEzM0stSUdzUlRzSjFocW8yb1I4cUZaMUlfWmhETXZyTzdHYTZsZFpqSDVEUTFUd2U5ZkZnbXVrZFdZSjk5OU9xSm4wbVVtTE1CTGdVaVgzNUU?oc=5"
+      },
+      "published": "2026-12-02T12:16:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.428054027777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "bf93ff7d5296645ea6eb12e3",
+      "title": "Belgorod was left without electricity and water after a strike on energy infrastructure - Українські Національні Новини (УНН)",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenNQclpJT3RGa0VZbjY1bzZndDBfcXo4NEJ3dFBjUS1RSVEtZnRhSVRLeU9kWDRhcmEtcHd2azRLbnNHaFVFdllJb2RSU0lYY2NSZ2hRWjdzekJnSlJkWlM3d2ZLTGpwLVhaRzVJMlBIUTdBTW1IMXVudVdnN2JBczVzazVUYlhJQzN0NUVrcjZhc1pSbHVlX1hxMVB2MTluWXFtWjhiU2s4aWxzQzFj0gGuAUFVX3lxTE52VFlCLWRYMHU5Ump3a0lqQWNRUGFFeml6WWl0M0tEMl8yVG9WUG9jXzBhSnVhdVp0eG80VVU3RjBJbEFybXhjV1RCcFhRbUlTQXZHNE5ucVc1am85VTk3YTVudmpSNngtZ0VrTUExbk4tVUNXYUVFLW5CdUJsekdVTExNbTg1UzlKalB4RVNhekU2VkYzSGFOMFhYLVFoUkRUNGNBNDRRT2V5T2V2UQ?oc=5",
+      "source": "Українські Національні Новини (УНН)",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenNQclpJT3RGa0VZbjY1bzZndDBfcXo4NEJ3dFBjUS1RSVEtZnRhSVRLeU9kWDRhcmEtcHd2azRLbnNHaFVFdllJb2RSU0lYY2NSZ2hRWjdzekJnSlJkWlM3d2ZLTGpwLVhaRzVJMlBIUTdBTW1IMXVudVdnN2JBczVzazVUYlhJQzN0NUVrcjZhc1pSbHVlX1hxMVB2MTluWXFtWjhiU2s4aWxzQzFj0gGuAUFVX3lxTE52VFlCLWRYMHU5Ump3a0lqQWNRUGFFeml6WWl0M0tEMl8yVG9WUG9jXzBhSnVhdVp0eG80VVU3RjBJbEFybXhjV1RCcFhRbUlTQXZHNE5ucVc1am85VTk3YTVudmpSNngtZ0VrTUExbk4tVUNXYUVFLW5CdUJsekdVTExNbTg1UzlKalB4RVNhekU2VkYzSGFOMFhYLVFoUkRUNGNBNDRRT2V5T2V2UQ?oc=5"
+      },
+      "published": "2026-12-02T12:15:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.426294768518519,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
     {
       "id": "294fd1efd9b955cc96e7c535",
       "title": "Houthis strike Saudi targets anew as talks over Strait of Hormuz stall - DD News",
@@ -41,7 +257,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.400222430555555,
+        "timeliness": 15.396850324074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +298,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.39776872685185,
+        "timeliness": 15.39439662037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -129,7 +345,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.369134467592591,
+        "timeliness": 15.365762361111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -170,7 +386,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.301981689814815,
+        "timeliness": 15.298609583333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -211,7 +427,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.285824282407408,
+        "timeliness": 15.282452175925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -252,7 +468,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.253972430555557,
+        "timeliness": 15.250600324074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -296,7 +512,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.253972430555557,
+        "timeliness": 15.250600324074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -340,7 +556,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.249458541666666,
+        "timeliness": 15.246086435185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -387,7 +603,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.249458541666666,
+        "timeliness": 15.246086435185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -434,7 +650,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.188301134259259,
+        "timeliness": 15.184929027777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -475,7 +691,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.176588171296295,
+        "timeliness": 15.173216064814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -516,7 +732,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.133463171296295,
+        "timeliness": 15.130091064814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -563,7 +779,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.971472430555554,
+        "timeliness": 14.968100324074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -604,7 +820,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.931703912037037,
+        "timeliness": 14.928331805555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -650,222 +866,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.898000208333332,
+        "timeliness": 14.89462810185185,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "4fb22d7d006f97fca549fab4",
-      "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure - Aaj English TV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQldiOTh4T3A5VFBIaXloQjZsd0FuUnZRYlRCRG9FSHFBVTRXRk0wNjI4NEFNNXBHaHRiSnNHLUhzV2VsbnBicUVYOG95OHFxczNRNzUyWVVWV2FkN0ZMcnRnMlBOdHFjcEthYnVMdjg2M0FwWmYwdDA5V01pTU13OXEyX2xmN3I5RUswa241Sk52WTI2azJaMHdoZVpsd9IBU0FVX3lxTFBOckRyNmtvdjZra3JZZWUtMENFQ3duMGVzMjF2MlhhSnlpOU53TlF2VXdzSEdXSWE5YWRqWV9XNUptc1J4VGpiVlJKNHhfX3E5NjFB?oc=5",
-      "source": "Aaj English TV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQldiOTh4T3A5VFBIaXloQjZsd0FuUnZRYlRCRG9FSHFBVTRXRk0wNjI4NEFNNXBHaHRiSnNHLUhzV2VsbnBicUVYOG95OHFxczNRNzUyWVVWV2FkN0ZMcnRnMlBOdHFjcEthYnVMdjg2M0FwWmYwdDA5V01pTU13OXEyX2xmN3I5RUswa241Sk52WTI2azJaMHdoZVpsd9IBU0FVX3lxTFBOckRyNmtvdjZra3JZZWUtMENFQ3duMGVzMjF2MlhhSnlpOU53TlF2VXdzSEdXSWE5YWRqWV9XNUptc1J4VGpiVlJKNHhfX3E5NjFB?oc=5"
-      },
-      "published": "2026-12-02T04:46:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.806634467592591,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "0e76328b75ad0b56ca663c48",
-      "title": "France strike puts wages and students’ futures in the spotlight",
-      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T04:28:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.780824282407409,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "a6cbfabcaa2ada50a7743153",
-      "title": "Benghazi Strike Fallout: Merz and Meloni Warn of Mediterranean Spillover - Around Prague",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXlZWktfQTU0aEdBZUxqQ0F2aTdqX2NrNkZ2RnlnQl9YVU1BbDA0WEdRdWNRTmZwM19YTnVVYTNIVHhENTlDbndHdU10LTUwMVMwWm1MaFVxX3lNNGdoOG5WTUhjRUx2UTF2N1Jab3hQV1M2X1F6RjREZ3Zwd09VQVV1Q2Ixd2l2ZVlxSTFtV1pFWDduUUliZGxmaTBnTGJqR3BfVFhhdi1NemxYTmc?oc=5",
-      "source": "Around Prague",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXlZWktfQTU0aEdBZUxqQ0F2aTdqX2NrNkZ2RnlnQl9YVU1BbDA0WEdRdWNRTmZwM19YTnVVYTNIVHhENTlDbndHdU10LTUwMVMwWm1MaFVxX3lNNGdoOG5WTUhjRUx2UTF2N1Jab3hQV1M2X1F6RjREZ3Zwd09VQVV1Q2Ixd2l2ZVlxSTFtV1pFWDduUUliZGxmaTBnTGJqR3BfVFhhdi1NemxYTmc?oc=5"
-      },
-      "published": "2026-12-02T03:26:36.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.695083541666666,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "d258dc888e519d8d14db7159",
-      "title": "Strike Resources (ASX:SRK) Shares Fall 6.7%: Why Are Investors Selling? - Kalkine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGtWUzVuc0V5M1JRdnA1UHVoekhnSFk1MDVzTlR4ME1hd2JndFFmeV85VG5zM2c4OUNZNThqbUVpMTV0dlNZTlMwWG5UOTE5N1ExSWNiel9GZ1NqdWs0SUVTVDFIMEw4SEp4cS11N2N1Mk93bERwVU1qMXgwS3VtNGctZkRNcXdOdWpYTlhpTTZURUxUUWlON1ZJc1pCTU9K?oc=5",
-      "source": "Kalkine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGtWUzVuc0V5M1JRdnA1UHVoekhnSFk1MDVzTlR4ME1hd2JndFFmeV85VG5zM2c4OUNZNThqbUVpMTV0dlNZTlMwWG5UOTE5N1ExSWNiel9GZ1NqdWs0SUVTVDFIMEw4SEp4cS11N2N1Mk93bERwVU1qMXgwS3VtNGctZkRNcXdOdWpYTlhpTTZURUxUUWlON1ZJc1pCTU9K?oc=5"
-      },
-      "published": "2026-12-02T03:02:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.660916875000002,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "0ffccc03ef2af357f364c1e5",
-      "title": "KNH strike exposes gaps in UHC - Daily Nation",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM2U5bHlNZVA4VEthUVRRQW56NHVEY3hmSnpxVHZvd0FWY25scS1MRzBsZ2dnMENKZDFsdnZzdTVpS01uTkpZSjVnRHlxeEhEblJrVkkzcDFVYURKazZWUlFqNDdqb2MtTFJsMVdnOHlPekZLZk9weEtFeFhjWkstbUVlYi03M2J4eTh1ejVGTEY1N3c?oc=5",
-      "source": "Daily Nation",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM2U5bHlNZVA4VEthUVRRQW56NHVEY3hmSnpxVHZvd0FWY25scS1MRzBsZ2dnMENKZDFsdnZzdTVpS01uTkpZSjVnRHlxeEhEblJrVkkzcDFVYURKazZWUlFqNDdqb2MtTFJsMVdnOHlPekZLZk9weEtFeFhjWkstbUVlYi03M2J4eTh1ejVGTEY1N3c?oc=5"
-      },
-      "published": "2026-12-02T03:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.658139097222222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "96b7d7d2183fb798b39780e8"
-      ],
-      "similarHeadlineIds": [
-        "96b7d7d2183fb798b39780e8"
       ]
     }
   ]
