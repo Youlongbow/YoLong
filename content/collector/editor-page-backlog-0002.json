@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "47404923231",
+  "collectionRunId": "47422806864",
   "trialId": null,
-  "collectionObservedAt": "2026-12-04T19:07:54.504446+00:00",
+  "collectionObservedAt": "2026-12-04T20:52:08.832061+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-04T20:12:41.531Z",
+  "generated": "2026-12-04T20:53:19.154Z",
   "cohort": "backlog",
   "page": 2,
-  "pages": 291,
+  "pages": 293,
   "queue": [
     {
       "id": "724758ffb523072c214a8d66",
@@ -41,56 +41,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.572611782407408,
+        "timeliness": 10.516166828703703,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "744b6026e35777bae90f60dd",
-      "title": "Ukrainian Sea Drones Strike Corvette and Cargo Ship in Benghazi Port - 112.ua",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGF0NGVEcm1nWENRSjlzVkIyb19UZk9BV2xOYW5uWWVEQmlsUUl1SE5oTWhjMVd4VGU0cVVwNmVSTjdfYmh2QlRRNEhYbUFWZkV1Nk1GeHlsTC0tblVJZEhoQUdhY0luU294UF9FdW1YOGp1RkQzVFJTNnY1V3UxZUxBX1oydE9mSjlPaC0tSkxIWVIzby1DanBTbUpHUDAyN2UtUHVkUUpBb0JzdmhEQ0dIa2FUUQ?oc=5",
-      "source": "112.ua",
-      "published": "2026-11-29T14:36:46.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGF0NGVEcm1nWENRSjlzVkIyb19UZk9BV2xOYW5uWWVEQmlsUUl1SE5oTWhjMVd4VGU0cVVwNmVSTjdfYmh2QlRRNEhYbUFWZkV1Nk1GeHlsTC0tblVJZEhoQUdhY0luU294UF9FdW1YOGp1RkQzVFJTNnY1V3UxZUxBX1oydE9mSjlPaC0tSkxIWVIzby1DanBTbUpHUDAyN2UtUHVkUUpBb0JzdmhEQ0dIa2FUUQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 9.533630300925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
         "drone-attack-lead"
       ]
     },
@@ -127,7 +84,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.98383863425926,
+        "timeliness": 13.927393680555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -168,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.624116412037036,
+        "timeliness": 13.567671458333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -211,12 +168,55 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.594394189814814,
+        "timeliness": 13.53794923611111,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "744b6026e35777bae90f60dd",
+      "title": "Ukrainian Sea Drones Strike Corvette and Cargo Ship in Benghazi Port - 112.ua",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGF0NGVEcm1nWENRSjlzVkIyb19UZk9BV2xOYW5uWWVEQmlsUUl1SE5oTWhjMVd4VGU0cVVwNmVSTjdfYmh2QlRRNEhYbUFWZkV1Nk1GeHlsTC0tblVJZEhoQUdhY0luU294UF9FdW1YOGp1RkQzVFJTNnY1V3UxZUxBX1oydE9mSjlPaC0tSkxIWVIzby1DanBTbUpHUDAyN2UtUHVkUUpBb0JzdmhEQ0dIa2FUUQ?oc=5",
+      "source": "112.ua",
+      "published": "2026-11-29T14:36:46.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGF0NGVEcm1nWENRSjlzVkIyb19UZk9BV2xOYW5uWWVEQmlsUUl1SE5oTWhjMVd4VGU0cVVwNmVSTjdfYmh2QlRRNEhYbUFWZkV1Nk1GeHlsTC0tblVJZEhoQUdhY0luU294UF9FdW1YOGp1RkQzVFJTNnY1V3UxZUxBX1oydE9mSjlPaC0tSkxIWVIzby1DanBTbUpHUDAyN2UtUHVkUUpBb0JzdmhEQ0dIa2FUUQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 9.477185347222223,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "industry",
         "drone-attack-lead"
       ]
@@ -249,7 +249,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.365898819444444,
+        "timeliness": 9.30945386574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -292,7 +292,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.295065486111111,
+        "timeliness": 9.238620532407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -335,7 +335,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.045065486111111,
+        "timeliness": 8.988620532407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -378,7 +378,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.982565486111111,
+        "timeliness": 8.926120532407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -421,7 +421,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.47506548611111,
+        "timeliness": 13.418620532407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -464,7 +464,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.445852523148147,
+        "timeliness": 13.389407569444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -513,7 +513,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.423167337962962,
+        "timeliness": 13.366722384259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -562,7 +562,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.423167337962962,
+        "timeliness": 13.366722384259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -611,7 +611,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.399232152777778,
+        "timeliness": 13.342787199074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -660,7 +660,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.356639560185187,
+        "timeliness": 13.300194606481483,
         "focus": 10,
         "sourceReliability": null
       },
@@ -703,7 +703,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.350759930555554,
+        "timeliness": 13.294314976851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -752,7 +752,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.350759930555554,
+        "timeliness": 13.294314976851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -801,7 +801,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.338421967592591,
+        "timeliness": 13.281977013888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -844,7 +844,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.326616412037037,
+        "timeliness": 13.270171458333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -890,7 +890,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.325621041666668,
+        "timeliness": 13.269176087962961,
         "focus": 10,
         "sourceReliability": null
       },
