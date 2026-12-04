@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "tasks": {},
-  "observed_at": "2026-12-04T14:24:33.747136+00:00",
-  "watchdog_run_id": "47353507684",
+  "observed_at": "2026-12-04T15:41:04.051553+00:00",
+  "watchdog_run_id": "47367425560",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -199,6 +199,14 @@
       "failed_run_id": "47313586816",
       "recovery_id": "observed-47313586816",
       "failed_at": "2026-12-04T10:11:38Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:47361336901": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "47361336901",
+      "recovery_id": "observed-47361336901",
+      "failed_at": "2026-12-04T15:07:38Z",
       "status": "failure_observed",
       "completion_verified": false
     }
