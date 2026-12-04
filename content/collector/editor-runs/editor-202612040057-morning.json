@@ -707,5 +707,27 @@
   ],
   "manualInterventions": null,
   "incrementalServiceCost": 0,
-  "costEvidence": "Existing ChatGPT and connectors only."
+  "costEvidence": "Existing ChatGPT and connectors only.",
+  "coverageChecks": [
+    {
+      "topic": "Simandou permanent focus",
+      "checkedAt": "2026-12-04T01:10:39.984Z",
+      "queries": [
+        "\"Simandou\" \"December 3, 2026\""
+      ],
+      "sources": [
+        {
+          "url": "https://www.simandou2040.gn/en/guinea-news",
+          "http": 200,
+          "result": "No readable article body in web/HTTP response"
+        },
+        {
+          "url": "https://www.northernminer.com/news/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/1003898366/",
+          "http": 200,
+          "result": "Free introduction confirms Nov23departure79,100tonneTowerPoint; articlebodymembershiprestricted. No Dec4arrival inferred."
+        }
+      ],
+      "outcome": "No fresh eligible new fact established in checked sources; retain focus and unresolved followup."
+    }
+  ]
 }
