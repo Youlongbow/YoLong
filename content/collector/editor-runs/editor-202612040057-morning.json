@@ -111,7 +111,22 @@
   ],
   "submissions": [],
   "deferredIds": [],
-  "failures": [],
+  "failures": [
+    {
+      "tool": "mcp__codex_apps__github_fetch",
+      "http": 404,
+      "error": "Not Found",
+      "path": "content/rejected",
+      "resolution": "Read README; corrected path content/collector/rejected succeeded"
+    },
+    {
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "http": null,
+      "error": "Internal Error ()",
+      "url": "https://www.alsahwa-yemen.net/en/p-99122",
+      "resolution": "urllib original HTTP200; South24 corroboration opened"
+    }
+  ],
   "manualInterventions": null,
   "incrementalServiceCost": 0,
   "costEvidence": "Existing ChatGPT and connectors only."
