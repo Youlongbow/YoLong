@@ -104,8 +104,8 @@
           "checkedAt": "2026-12-04T01:00:58.341Z"
         }
       ],
-      "outcome": "review-update",
-      "reason": "CompareexistingNov27Kechrecordbeforedecidingwhether footage alone qualifies substantive update.",
+      "outcome": "skip-old-video",
+      "reason": "Original describes footage of Nov27attack. ExistingDec1-2Kecharchive is different event; no new independently established consequence beyond armedgroup footage claim. Retain candidate for historical event review.",
       "checkedAt": "2026-12-04T01:00:58.341Z"
     },
     {
@@ -474,10 +474,18 @@
           "reportedDate": "2026-12-03",
           "checkedAt": "2026-12-04T01:07:53.256Z",
           "finding": "Dec3UNdebate,GuterrescitesIMO150MiddleEastcommercialvesselattacks,26seafarerdead50seriouslyinjuredthisyear."
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/2026/12/03/hormuz-shipping-iran-un/",
+          "publisher": "The National",
+          "title": "UN chief warns Middle East shipping disruptions could lead to new conflicts",
+          "reportedDate": "2026-12-03",
+          "checkedAt": "2026-12-04T01:12:01.984Z",
+          "finding": "OriginalHTTP200opened, sameDec3SecurityCouncildebateandIMO150attacks26deaths50seriousinjuries;confirmscandidate match toAA."
         }
       ],
       "outcome": "qualified",
-      "reason": "New public statement and maritime casualty data; attribute statistics and requests to speaker, noeditorrecommendations.",
+      "reason": "New public statement and maritime casualty data; attribute statistics and requests to speaker, noeditorrecommendations. Exact National candidate original now opened and matched.",
       "checkedAt": "2026-12-04T01:07:53.256Z"
     },
     {
@@ -725,7 +733,9 @@
       "status": "pending-publication"
     }
   ],
-  "deferredIds": [],
+  "deferredIds": [
+    "c231c0f1a725d1961d568454"
+  ],
   "failures": [
     {
       "tool": "mcp__codex_apps__github_fetch",
@@ -740,6 +750,16 @@
       "error": "Internal Error ()",
       "url": "https://www.alsahwa-yemen.net/en/p-99122",
       "resolution": "urllib original HTTP200; South24 corroboration opened"
+    },
+    {
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "http": null,
+      "error": "Internal Error ()",
+      "url": "https://eastleighvoice.co.ke/tigray/430435/fighter-jet-among-military-equipment-damaged-in-drone-strike-on-ethiopias-bahir-dar-air-base",
+      "alternate": "urllib original and alternate category paths",
+      "alternateHttp": 403,
+      "alternateError": "HTTP Error 403: Forbidden",
+      "resolution": "Deferred; not counted as deeply checked"
     }
   ],
   "manualInterventions": null,
