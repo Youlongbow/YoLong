@@ -3,11 +3,49 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-04T22:54:09.439339+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-04T22:55:05.807Z",
+  "generated": "2026-12-04T23:29:59.549Z",
   "cohort": "rolling",
   "page": 91,
-  "pages": 208,
+  "pages": 209,
   "queue": [
+    {
+      "id": "e8078bea02d226f03a4cdb0b",
+      "title": "Study finds world crossed 2°C warming threshold last month",
+      "discoveryUrl": "https://www.dawn.com/news/2048696/study-finds-world-crossed-2c-warming-threshold-last-month",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048696/study-finds-world-crossed-2c-warming-threshold-last-month",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T04:05:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 16.38340421296296,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
     {
       "id": "47325ab7580a27d66a8862b0",
       "title": "Shehbaz to reach Iran as ECO summit opens",
@@ -40,7 +78,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 16.31715159722222,
+        "timeliness": 16.268635694444445,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -78,7 +116,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 16.289790486111112,
+        "timeliness": 16.241274583333333,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -116,45 +154,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.558656226851852,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "5f42489759c3c0c049c60bed",
-      "title": "Govt increases petrol price by Rs2 per litre, keeps diesel price unchanged",
-      "discoveryUrl": "https://www.dawn.com/news/2048567/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048567/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T17:16:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 22,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 15.529327523148147,
+        "timeliness": 15.510140324074074,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -192,7 +192,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 16.07516085648148,
+        "timeliness": 16.026644953703702,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -230,9 +230,47 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.993887708333332,
+        "timeliness": 15.945371805555556,
         "focus": 0,
         "sourceReliability": 5
+      },
+      "signals": []
+    },
+    {
+      "id": "5f42489759c3c0c049c60bed",
+      "title": "Govt increases petrol price by Rs2 per litre, keeps diesel price unchanged",
+      "discoveryUrl": "https://www.dawn.com/news/2048567/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048567/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T17:16:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 21,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 15.480811620370371,
+        "focus": 0,
+        "sourceReliability": 6
       },
       "signals": []
     },
@@ -268,7 +306,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.423262708333333,
+        "timeliness": 15.374746805555557,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -306,7 +344,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.33629511574074,
+        "timeliness": 15.287779212962963,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -344,7 +382,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.279350671296296,
+        "timeliness": 15.23083476851852,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -388,7 +426,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.275670115740741,
+        "timeliness": 15.227154212962962,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -426,7 +464,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.263262708333333,
+        "timeliness": 15.214746805555556,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -464,7 +502,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.229651597222222,
+        "timeliness": 15.181135694444444,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -505,7 +543,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.13979048611111,
+        "timeliness": 15.091274583333334,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -543,7 +581,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.133378449074074,
+        "timeliness": 15.084862546296296,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -581,7 +619,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.131040486111111,
+        "timeliness": 15.082524583333335,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -622,7 +660,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.125091412037037,
+        "timeliness": 15.07657550925926,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -663,7 +701,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.078725671296297,
+        "timeliness": 15.030209768518517,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -701,7 +739,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.04604048611111,
+        "timeliness": 14.997524583333334,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -739,45 +777,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.01342474537037,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "627934d98706fda4a6f80f7b",
-      "title": "Insurance Summit: Speakers note lack of awareness among public, call for digitisation",
-      "discoveryUrl": "https://www.dawn.com/news/2048508/insurance-summit-speakers-note-lack-of-awareness-among-public-call-for-digitisation",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048508/insurance-summit-speakers-note-lack-of-awareness-among-public-call-for-digitisation",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T10:29:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 14.964651597222222,
+        "timeliness": 14.964908842592592,
         "focus": 0,
         "sourceReliability": 6
       },
