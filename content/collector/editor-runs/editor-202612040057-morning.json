@@ -8,7 +8,34 @@
   "completedAt": null,
   "leaseConfirmed": true,
   "mode": "scheduled",
-  "verifications": [],
+  "verifications": [
+    {
+      "candidateIds": [
+        "1ccef8bf72341562cb24db12"
+      ],
+      "sources": [
+        {
+          "url": "https://www.alsahwa-yemen.net/en/p-99122",
+          "publisher": "Al-Sahwa Net",
+          "title": "Four Children Killed in Houthi Drone Strike on Displaced Family in Lahj",
+          "reportedDate": "2026-12-03",
+          "finding": "Local source attributes Dec2 shelter drone attack to Houthis:4 children killed6familyinjured.",
+          "checkedAt": "2026-12-04T01:00:58.341Z"
+        },
+        {
+          "url": "https://south24.net/news/newse.php?nid=5915&tags=four-children-from-displaced-family-killed-in-houthi-attack-in-lahj",
+          "publisher": "South24",
+          "title": "Four children from displaced family killed in Houthi attack in Lahj",
+          "reportedDate": "2026-12-03",
+          "finding": "Local authority statement matches4killed6injured Dec2;district differs so use Lahj/KhabtAlRajaa.",
+          "checkedAt": "2026-12-04T01:00:58.341Z"
+        }
+      ],
+      "outcome": "qualified",
+      "reason": "No matching archive event; factual casualty report; aerial drone category.",
+      "checkedAt": "2026-12-04T01:00:58.341Z"
+    }
+  ],
   "submissions": [],
   "deferredIds": [],
   "failures": [],
