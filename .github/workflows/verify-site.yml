@@ -42,9 +42,9 @@ jobs:
           for(const {lang,articles} of catalogs){
             for(const a of articles){
               if(!a.title||!a.body||a.body.length<100)throw Error('Empty migrated article '+lang+'/'+a.slug);
-              if(/app\\.notion\\.com|www\\.ravenlong\\.com\\/p\\//i.test(a.body))throw Error('Legacy Notion link in '+lang+'/'+a.slug);
+              if(a.body.includes('app.notion.com') || a.body.includes('www.ravenlong.com/p/'))throw Error('Legacy Notion link in '+lang+'/'+a.slug);
               if(a.body.includes('�'))throw Error('Replacement character in '+lang+'/'+a.slug);
-              if(/<(?:file|page|video|audio|synced-block)\\b/i.test(a.body))throw Error('Unrendered Notion block in '+lang+'/'+a.slug);
+              if(['<file','<page','<video','<audio','<synced-block'].some(token=>a.body.includes(token)))throw Error('Unrendered Notion block in '+lang+'/'+a.slug);
               const page='dist/journal/'+lang+'/'+a.slug+'/index.html';
               if(!existsSync(page))throw Error('Native detail route missing '+page);
               if(a.pdfPath&&!existsSync('dist'+a.pdfPath))throw Error('PDF unavailable '+a.pdfPath);
