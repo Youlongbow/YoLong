@@ -1,0 +1,60 @@
+name: Publish RAVEN research mirror to GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/research-zh.json'
+      - 'content/research-en.json'
+      - 'content/media-map.json'
+      - 'scripts/build-journal-mirror.mjs'
+      - '.github/workflows/deploy-journal-pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: raven-journal-pages
+  cancel-in-progress: true
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build research mirror
+        run: |
+          node --check scripts/build-journal-mirror.mjs
+          node scripts/build-journal-mirror.mjs
+          test -s dist-pages/journal/zh/index.html
+          test -s dist-pages/journal/en/index.html
+          test -s dist-pages/journal/zh/bla-strategy-analysis/index.html
+          test -s dist-pages/journal/en/bla-strategy-analysis/index.html
+      - name: Configure GitHub Pages without Cloudflare credentials
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload static research mirror
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist-pages
+      - name: Publish research mirror
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify GitHub Pages research index
+        run: |
+          node --input-type=module <<'NODE'
+          const base='https://youlongbow.github.io/YoLong/journal/';
+          for(const language of ['zh','en']){
+            const response=await fetch(base+language+'/',{signal:AbortSignal.timeout(20000)});
+            if(!response.ok) throw Error('Research mirror '+language+' HTTP '+response.status);
+            const html=await response.text();
+            if(!html.includes('RAVEN')||!html.includes('bla-strategy-analysis'))throw Error('Missing article index '+language);
+            console.log('RESEARCH_MIRROR_LIVE',language,response.status,base+language+'/');
+          }
+          NODE
