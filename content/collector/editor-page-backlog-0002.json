@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "47476339336",
+  "collectionRunId": "47486464856",
   "trialId": null,
-  "collectionObservedAt": "2026-12-05T04:01:58.092097+00:00",
+  "collectionObservedAt": "2026-12-05T05:58:45.409493+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T05:02:54.142Z",
+  "generated": "2026-12-05T05:59:40.128Z",
   "cohort": "backlog",
   "page": 2,
-  "pages": 320,
+  "pages": 323,
   "queue": [
     {
       "id": "4deb8721ea33f9327575445f",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 10.4511375,
+        "timeliness": 10.372300324074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.10937824074074,
+        "timeliness": 10.030541064814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,13 +127,99 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.836160648148148,
+        "timeliness": 9.757323472222222,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8622fcab54c3a4e67577f376",
+      "title": "Drones attack Russian vessels in port of Azov - Українська правда",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44eVc2YXN2QThpZXN1SFJobm56bzNVX0F6V3J5M0ZnSDgwSEN1M3BpS2hiUTVjZkJxQnduYV9GWWZSQ1hyRnJ4TF9lUzdMazZrUFYyX1lfVjdPUV9rdDhLcEp5RlXSAXBBVV95cUxPaXJMOS1ST2ZveGkzdnFtN0UyVGdZNXc2Vl9iR0p4RkxpSGhTVGl4TjdzY21fQ1RQSzVlZFA5cE9nQWhzUUZxdzQ1NGhoeDB1YlZDYXE5THJlZEhxOGRlc2lDU2RPeUhmY2x1RG04bXZk?oc=5",
+      "source": "Українська правда",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44eVc2YXN2QThpZXN1SFJobm56bzNVX0F6V3J5M0ZnSDgwSEN1M3BpS2hiUTVjZkJxQnduYV9GWWZSQ1hyRnJ4TF9lUzdMazZrUFYyX1lfVjdPUV9rdDhLcEp5RlXSAXBBVV95cUxPaXJMOS1ST2ZveGkzdnFtN0UyVGdZNXc2Vl9iR0p4RkxpSGhTVGl4TjdzY21fQ1RQSzVlZFA5cE9nQWhzUUZxdzQ1NGhoeDB1YlZDYXE5THJlZEhxOGRlc2lDU2RPeUhmY2x1RG04bXZk?oc=5"
+      },
+      "published": "2026-12-02T05:51:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.988110509259258,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8aafab828f7ca8a2fb7d7837",
+      "title": "Russian Cargo Ship Feared Sunk After Suspected Drone Attack Off Egypt - Ships & Ports",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbHNCUzc1NGNkN08zV0dxaV84cDhmOW9VUE4yLU5aQ0xlVmgzSVdPR1Jhc0pmTjdpMmtLWm1oRHVjUnhJU3hUUGQ2cDNkVmowZERfNzE1Z003NVotTE5Qc1cyN29aMjB4LURBMzBHbHZnNGlHZjAyMEMzak9qbXRIRmw1RjZFZWZiLXF0LWFsYzRJZ3BlellYdlB0SE85UGlz?oc=5",
+      "source": "Ships & Ports",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbHNCUzc1NGNkN08zV0dxaV84cDhmOW9VUE4yLU5aQ0xlVmgzSVdPR1Jhc0pmTjdpMmtLWm1oRHVjUnhJU3hUUGQ2cDNkVmowZERfNzE1Z003NVotTE5Qc1cyN29aMjB4LURBMzBHbHZnNGlHZjAyMEMzak9qbXRIRmw1RjZFZWZiLXF0LWFsYzRJZ3BlellYdlB0SE85UGlz?oc=5"
+      },
+      "published": "2026-12-02T05:49:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.986420694444444,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
         "drone-attack-lead"
       ]
     },
@@ -170,7 +256,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.792364351851852,
+        "timeliness": 13.713527175925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -213,7 +299,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.797179166666666,
+        "timeliness": 8.71834199074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -251,7 +337,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 8.629447685185184,
+        "timeliness": 8.55061050925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -259,49 +345,6 @@
         "violent-incident",
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "caf64c90375520b547f917dc",
-      "title": "How did Iran allegedly use Starlink in the Kuwait drone strike that killed 6 U.S. troops? - Attack of the Fanboy",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPajd0NVdWUU1GWTQtZ2QteldJd1c2b3YxUTRtRWhCSUpJcks4dWM2aUJwT0xFVnd4NHlRR1lwSXZja2I4NUtMSVF5ZFF0RWRrUDJvR0k0bU9lNWNZR0IwWk5hSTc5TUV3NWhldEZwZHlNYUl3R0NlUjJTOTczUWxBZmFMY1BwTXR0T2J3N1FJQUtvOFhsak92ajNtcENqRjc0Y2xlangwQlRBbUd3dGdrY09zT1pTR2RvY0N3TDlUcjB0X0NfejNfV0RwZkFxNjAyb25kUXdMdlFZNk9QdnBoZlZwaVc1OGZwRUR6SmZaaG5ZWEd6VjhEeUFncTI0eV9HWXZBOGsycWhVZ0lMLWdYYw?oc=5",
-      "source": "Attack of the Fanboy",
-      "published": "2026-11-29T11:45:00.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPajd0NVdWUU1GWTQtZ2QteldJd1c2b3YxUTRtRWhCSUpJcks4dWM2aUJwT0xFVnd4NHlRR1lwSXZja2I4NUtMSVF5ZFF0RWRrUDJvR0k0bU9lNWNZR0IwWk5hSTc5TUV3NWhldEZwZHlNYUl3R0NlUjJTOTczUWxBZmFMY1BwTXR0T2J3N1FJQUtvOFhsak92ajNtcENqRjc0Y2xlangwQlRBbUd3dGdrY09zT1pTR2RvY0N3TDlUcjB0X0NfejNfV0RwZkFxNjAyb25kUXdMdlFZNk9QdnBoZlZwaVc1OGZwRUR6SmZaaG5ZWEd6VjhEeUFncTI0eV9HWXZBOGsycWhVZ0lMLWdYYw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 8.558614351851851,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     },
     {
@@ -337,7 +380,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.247387499999999,
+        "timeliness": 13.168550324074076,
         "focus": 0,
         "sourceReliability": null
       },
@@ -378,7 +421,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.887665277777778,
+        "timeliness": 12.808828101851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -421,7 +464,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.857943055555555,
+        "timeliness": 12.779105879629629,
         "focus": 10,
         "sourceReliability": null
       },
@@ -464,7 +507,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.73861435185185,
+        "timeliness": 12.659777175925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -507,7 +550,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.709401388888889,
+        "timeliness": 12.630564212962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -556,7 +599,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.686716203703703,
+        "timeliness": 12.607879027777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -605,7 +648,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.686716203703703,
+        "timeliness": 12.607879027777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -654,7 +697,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.662781018518519,
+        "timeliness": 12.583943842592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -703,7 +746,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.620188425925924,
+        "timeliness": 12.541351250000002,
         "focus": 10,
         "sourceReliability": null
       },
@@ -746,7 +789,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.614308796296296,
+        "timeliness": 12.53547162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -795,7 +838,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.614308796296296,
+        "timeliness": 12.53547162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -844,7 +887,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.601970833333333,
+        "timeliness": 12.523133657407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -852,52 +895,6 @@
         "violent-incident",
         "industry",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c6176113abe8408c18045557",
-      "title": "All 10 Indian seafarers safe after drone attack on oil tanker near Strait of Hormuz: Sonowal - The Hawk",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeklwVExDTzdXcF8yUmdwMkpNUDFhdmZLSEhhdjVVbkVRNHR2RUNmSTlQa0lNdFRrNzRySEwtSk8zZlh4TUxyVzdOaWhlUEZXX0kxTU1TYXVvSVlmYkw4aG5kcExiVVB3SDlyRWlqQ3ZtM0NNd3BiaUFuYkJlS1lMNE9OUXV5bGpjVTBMYzZ4RE1jUkkyRkNGSlllMngxbnMxUTNUeF92akdxeXltRFJXMTBzdk94Z3hlUklfTDgwY0UyQk1fS1p3WFIybUJzWXNtaW9B?oc=5",
-      "source": "The Hawk",
-      "published": "2026-12-01T12:07:43.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeklwVExDTzdXcF8yUmdwMkpNUDFhdmZLSEhhdjVVbkVRNHR2RUNmSTlQa0lNdFRrNzRySEwtSk8zZlh4TUxyVzdOaWhlUEZXX0kxTU1TYXVvSVlmYkw4aG5kcExiVVB3SDlyRWlqQ3ZtM0NNd3BiaUFuYkJlS1lMNE9OUXV5bGpjVTBMYzZ4RE1jUkkyRkNGSlllMngxbnMxUTNUeF92akdxeXltRFJXMTBzdk94Z3hlUklfTDgwY0UyQk1fS1p3WFIybUJzWXNtaW9B?oc=5"
-      },
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 12.590165277777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "e5abf482784cdea16594ce3e"
       ]
     }
   ]
