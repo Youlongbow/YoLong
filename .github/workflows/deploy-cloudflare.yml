@@ -20,8 +20,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CF_API_TOKEN || secrets.CF_TOKEN || secrets.CLOUDFLARE_WORKERS_API_TOKEN || secrets.CLOUDFLARE_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID || secrets.CF_ACCOUNT_ID || vars.CF_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID_PRODUCTION }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,9 +35,12 @@ jobs:
           test -s dist/journal/en/index.html
       - name: Check Cloudflare deployment credentials
         run: |
-          if test -z "$CLOUDFLARE_API_TOKEN" || test -z "$CLOUDFLARE_ACCOUNT_ID"; then
-            echo "::error::Configure CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID as GitHub Actions repository secrets before publishing."
+          if test -z "$CLOUDFLARE_API_TOKEN"; then
+            echo "::error::No Cloudflare deployment token is available under the supported repository or organisation secret names."
             exit 1
+          fi
+          if test -z "$CLOUDFLARE_ACCOUNT_ID"; then
+            echo "Cloudflare account ID not supplied; allowing Wrangler to discover it from the API token."
           fi
       - name: Deploy existing yolong Worker and static assets
         run: npx --yes wrangler@4 deploy --config wrangler.production.jsonc --keep-vars
