@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-05T01:20:18.933101+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T01:28:48.302Z",
+  "generated": "2026-12-05T02:02:28.412Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 210,
+  "pages": 209,
   "queue": [
     {
       "id": "6e41828cf7cfbcc904b8cae9",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.458795925925926,
+        "timeliness": 15.411989398148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -211,7 +211,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.132175555555555,
+        "timeliness": 15.085369027777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -254,7 +254,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.077545925925925,
+        "timeliness": 15.030739398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -295,7 +295,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.960879259259258,
+        "timeliness": 14.914072731481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -343,7 +343,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.960879259259258,
+        "timeliness": 14.914072731481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -391,7 +391,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.812245,
+        "timeliness": 14.765438472222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -432,7 +432,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.587985740740741,
+        "timeliness": 14.541179212962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -475,7 +475,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.425462592592591,
+        "timeliness": 14.378656064814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -640,7 +640,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.382407037037037,
+        "timeliness": 14.335600509259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -683,7 +683,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.364351481481481,
+        "timeliness": 14.317544953703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -726,7 +726,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.362661666666668,
+        "timeliness": 14.315855138888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -769,7 +769,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.08976814814815,
+        "timeliness": 14.04296162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -777,6 +777,54 @@
         "violent-incident",
         "industry",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "b6a4cc33269588d27d07f5d3",
+      "title": "Houthi Drone Strike Kills Four Children from Displaced Family in Lahj - وكالة خبر للأنباء",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CMkdMUmdMbXlMUXNVZVRBRzVkMm1oNm1DMHhmQ1Aya0FiXzVjaU9DdUt3RnZ2by1lZGpRcFkyaHhSLTgzamR5R3A2WXNQZl9LN01XR3c0cw?oc=5",
+      "source": "وكالة خبر للأنباء",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CMkdMUmdMbXlMUXNVZVRBRzVkMm1oNm1DMHhmQ1Aya0FiXzVjaU9DdUt3RnZ2by1lZGpRcFkyaHhSLTgzamR5R3A2WXNQZl9LN01XR3c0cw?oc=5"
+      },
+      "published": "2026-12-04T01:53:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.987012546296295,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "3fb6a24831cafb3d8eab9cc8"
+      ],
+      "similarHeadlineIds": [
+        "3fb6a24831cafb3d8eab9cc8"
       ]
     },
     {
@@ -812,7 +860,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.85650425925926,
+        "timeliness": 17.80969773148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -881,7 +929,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.84726814814815,
+        "timeliness": 17.80046162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -946,7 +994,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.84726814814815,
+        "timeliness": 17.80046162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1016,7 +1064,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.827175555555556,
+        "timeliness": 17.780369027777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1058,7 +1106,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.78171259259259,
+        "timeliness": 17.734906064814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1100,7 +1148,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.587916296296296,
+        "timeliness": 17.541109768518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1189,87 +1237,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.570902407407406,
+        "timeliness": 17.52409587962963,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "e756fa1670c7a80c8a0e2877",
-      "title": "UN chief condemns drone strike on humanitarian guesthouse in Sudan's Darfur - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNXBJOGszSkR4Tm5HRHppbHBXbkJsb3VtTUN4SDMwaGhBSFJheHNmZGFCNm5LWkNOUkpsZV9CM3R0WV82M1dtU1Z5QzlpeGlDZ1pWM0lSWHo4RVFEMWtmTnNvZEVUMFFxcnpMdzF5M2dQcFpPaHh4ZXBZZnFYaGhuUlBQRFBqaU4tcHRnX3dab1d6OTlEZFRmU1Y4SE1lbXk0UVMwUGdtVi1iLW5zR3BJenl0Tks?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNXBJOGszSkR4Tm5HRHppbHBXbkJsb3VtTUN4SDMwaGhBSFJheHNmZGFCNm5LWkNOUkpsZV9CM3R0WV82M1dtU1Z5QzlpeGlDZ1pWM0lSWHo4RVFEMWtmTnNvZEVUMFFxcnpMdzF5M2dQcFpPaHh4ZXBZZnFYaGhuUlBQRFBqaU4tcHRnX3dab1d6OTlEZFRmU1Y4SE1lbXk0UVMwUGdtVi1iLW5zR3BJenl0Tks?oc=5"
-      },
-      "published": "2026-12-03T19:43:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.52087925925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "b733bdf581fe62c5def16a1e"
-      ],
-      "similarHeadlineIds": [
-        "11424711c1c2373b1427452d",
-        "7b9133f2499865ec3071d128",
-        "b733bdf581fe62c5def16a1e"
-      ],
-      "crossLanguageReviewIds": [
-        "5af0f5843eaeb3c5ac22b4f1",
-        "f8d0e5e3abab792c99bbd83e",
-        "269490b103c33b82f055ff27",
-        "a0aea785e14823c6a58e45b0",
-        "b8fafc717c1912672397c222",
-        "2342f378bae8bd613e1675ae",
-        "91e1c98a06f0e240656a760d",
-        "91453b246302bc0e161fc277",
-        "8d6962bca81aa02f104e4b89",
-        "b94c8fc04f7333121bb4c898",
-        "07a6519121ba48c10fb3ab8e",
-        "b684c4e2c767cf04b88960d6",
-        "11424711c1c2373b1427452d",
-        "7b9133f2499865ec3071d128",
-        "5de7fdfbae4c55810409e11b",
-        "52e0903d99a1292bb6a0c13c",
-        "1c71b5761941358505e74592",
-        "06caf419c116a757177bd698",
-        "b733bdf581fe62c5def16a1e",
-        "345d504746e6071bec2ab8d5",
-        "7f4a74ba8190b028bd818f15",
-        "acd54dd1d7ec8343ec3745a3"
       ]
     }
   ]
