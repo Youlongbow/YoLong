@@ -155,6 +155,42 @@ jobs:
           }
           if(errors.length)throw Error('Live intelligence release not fully visible: '+errors.join(' | '));
           NODE
+      - name: Verify all journal research pages and attachments on production and preview
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          const src=Object.fromEntries(['zh','en'].map(lang=>[lang,JSON.parse(readFileSync('content/research-'+lang+'.json','utf8')).articles]));
+          async function check(origin){
+            for(const lang of ['zh','en']){
+              const response=await fetch(origin+'/content/research-'+lang+'.json?journalAudit='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(12000)});
+              if(!response.ok)throw Error('JOURNAL_JSON_HTTP '+origin+' '+lang+' '+response.status);
+              const live=(await response.json()).articles||[];
+              const expected=src[lang].map(x=>x.slug);
+              if(live.length!==expected.length || expected.some((slug,i)=>slug!==live[i]?.slug))
+                throw Error('JOURNAL_CATALOG_STALE '+origin+' '+lang+' expected='+expected.length+' live='+live.length);
+              for(const entry of src[lang]){
+                const url=origin+'/journal/'+lang+'/'+entry.slug+'/';
+                const page=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});
+                const html=await page.text();
+                if(!page.ok||!html.includes('id="app"')||!html.includes(entry.title.slice(0,17)))
+                  throw Error('JOURNAL_DETAIL_MISSING '+page.status+' '+url);
+                if(entry.pdfPath){
+                  const pdf=await fetch(origin+entry.pdfPath,{headers:{Range:'bytes=0-5'},signal:AbortSignal.timeout(12000)});
+                  if(!pdf.ok)throw Error('JOURNAL_PDF_MISSING '+pdf.status+' '+origin+entry.pdfPath);
+                }
+              }
+              console.log('LIVE_JOURNAL_READY',origin,lang,'count='+live.length,'all_detail_routes=200','pdfs=ok');
+            }
+          }
+          for(const origin of ['https://www.ravenlong.com','https://yolong.bournelong511.workers.dev']){
+            let last;
+            for(let attempt=1;attempt<=12;attempt++){
+              try {await check(origin);last=null;break;}
+              catch(e){last=e;console.log('JOURNAL_DEPLOY_RETRY',origin,attempt,String(e));await new Promise(resolve=>setTimeout(resolve,5000));}
+            }
+            if(last)throw last;
+          }
+          NODE
       - name: Verify GA4 Measurement ID is deployed to production
         run: |
           node --input-type=module <<'NODE'
