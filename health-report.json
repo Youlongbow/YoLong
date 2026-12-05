@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "observed_at": "2026-12-05T19:58:54.731239+00:00",
-  "window_start": "2026-12-05T18:58:54.731239+00:00",
-  "window_end": "2026-12-05T19:58:54.731239+00:00",
+  "observed_at": "2026-12-05T20:54:04.218957+00:00",
+  "window_start": "2026-12-05T19:54:04.218957+00:00",
+  "window_end": "2026-12-05T20:54:04.218957+00:00",
   "mode": "rolling-observation-not-formal-trial",
   "metric_scope": "Submissions and reviews timestamped within the last hour; separate first-live verification count.",
   "metrics": {
-    "new_candidate_count": 90,
+    "new_candidate_count": 181,
     "deeply_checked": 0,
     "submitted": 0,
     "published": 0,
@@ -19,7 +19,7 @@
     "duplicate_publication_rate": null,
     "effective_candidate_count": null,
     "effective_candidates_confirmed_lower_bound": 0,
-    "candidate_relevance_unreviewed": 90,
+    "candidate_relevance_unreviewed": 181,
     "first_verified_in_window": 0
   },
   "independentAudit": {},
@@ -52,18 +52,18 @@
   ],
   "workflows": {
     "intelligence-shadow.yml": {
-      "id": 47562209920,
+      "id": 47567557720,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-05T19:53:49Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47562209920"
+      "created_at": "2026-12-05T20:48:33Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47567557720"
     },
     "publish-intelligence.yml": {
-      "id": 47562381987,
+      "id": 47567778683,
       "status": "pending",
       "conclusion": null,
-      "created_at": "2026-12-05T19:55:40Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47562381987"
+      "created_at": "2026-12-05T20:50:52Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/47567778683"
     }
   },
   "remediation": {
@@ -71,5 +71,5 @@
     "publication_failure": "Reconcile per-run receipts and dispatch a bounded correlated retry.",
     "unknown_quality": "Require source and bilingual semantic audit before formal acceptance."
   },
-  "watchdog_run_id": "47562604994"
+  "watchdog_run_id": "47568003555"
 }
