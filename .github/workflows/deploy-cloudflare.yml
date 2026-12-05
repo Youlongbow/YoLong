@@ -1,0 +1,83 @@
+name: Deploy RAVEN to Cloudflare
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/**'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'index.html'
+      - 'wrangler*.jsonc'
+      - '.github/workflows/deploy-cloudflare.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: raven-cloudflare-production
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build RAVEN static site
+        run: |
+          node --input-type=module --check < assets/app.js
+          node scripts/build.mjs
+          test -s dist/journal/zh/index.html
+          test -s dist/journal/en/index.html
+      - name: Check Cloudflare deployment credentials
+        run: |
+          if test -z "$CLOUDFLARE_API_TOKEN" || test -z "$CLOUDFLARE_ACCOUNT_ID"; then
+            echo "::error::Configure CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID as GitHub Actions repository secrets before publishing."
+            exit 1
+          fi
+      - name: Deploy existing yolong Worker and static assets
+        run: npx --yes wrangler@4 deploy --config wrangler.production.jsonc --keep-vars
+      - name: Confirm bilingual research and security archives are visible
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          const base='https://www.ravenlong.com';
+          const catalogs=['zh','en'].map(lang=>({
+            lang,
+            journal:JSON.parse(readFileSync('content/research-'+lang+'.json','utf8')).articles,
+            security:JSON.parse(readFileSync('content/security-'+lang+'.json','utf8')).events
+          }));
+          let passed=false;
+          for(let attempt=1;attempt<=24;attempt++){
+            try{
+              for(const x of catalogs){
+                for(const [type,expected] of [['research',x.journal],['security',x.security]]){
+                  const url=base+'/content/'+type+'-'+x.lang+'.json?deploy='+Date.now();
+                  const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(18000)});
+                  if(!response.ok)throw Error(type+' '+x.lang+' HTTP '+response.status);
+                  const live=(await response.json());
+                  if(live.events && type==='security') {
+                    if(live.events.length!==expected.length || live.events[0]?.slug!==expected[0]?.slug)throw Error('stale security '+x.lang);
+                  }else if(type==='research'){
+                    if(live.articles?.length!==expected.length || live.articles.some((a,i)=>a.slug!==expected[i].slug))throw Error('stale journal '+x.lang);
+                  }
+                }
+                const articleUrl=base+'/journal/'+x.lang+'/'+x.journal[0].slug+'/';
+                const page=await fetch(articleUrl,{signal:AbortSignal.timeout(18000)});
+                const html=await page.text();
+                if(!page.ok||!html.includes(x.journal[0].title.slice(0,15)))throw Error('latest article unavailable '+articleUrl);
+              }
+              passed=true;
+              break;
+            }catch(e){
+              console.log('DEPLOY_RECHECK',attempt,String(e));
+              await new Promise(resolve=>setTimeout(resolve,4000));
+            }
+          }
+          if(!passed)throw Error('Cloudflare publication is not synchronized with main');
+          console.log('RAVEN_DEPLOY_COMPLETE',JSON.stringify({journalZh:catalogs[0].journal.length,journalEn:catalogs[1].journal.length,securityZh:catalogs[0].security.length,securityEn:catalogs[1].security.length,origin:base}));
+          NODE
