@@ -30,7 +30,7 @@ for(const {lang,articles} of catalogs){
   if(htmlTableCount<matches.length)throw Error('Full article lost imported tables: '+lang+'/'+a.slug+' source='+matches.length+' output='+htmlTableCount);
   if(/&lt;\s*(?:table|colgroup|col|tr|td)\b|<colgroup\b|<col\s/i.test(rendered))throw Error('Visible escaped table markup: '+lang+'/'+a.slug);
   if(lang==='zh'&&a.slug==='pakistan-drc-mining-comparison'){
-   for(const expected of ['<th scope="col">指标</th>','<th scope="col">含义</th>','<td>目标重要性</td>','<td>巴基斯坦（俾路支）</td>','<td>刚果（金）</td>','<td>200-400+</td>']){
+   for(const expected of ['<th scope="col">指标</th>','<th scope="col">含义</th>','<td>目标重要性</td>','<th scope="col">巴基斯坦（俾路支）</th>','<th scope="col">刚果（金）</th>','<td>200-400+</td>']){
     if(!rendered.includes(expected))throw Error('Missing screenshot regression cell '+expected);
    }
   }
