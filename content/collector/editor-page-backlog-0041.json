@@ -1,13 +1,169 @@
 {
-  "collectionRunId": "47562209920",
+  "collectionRunId": "47567557720",
   "trialId": null,
-  "collectionObservedAt": "2026-12-05T19:54:36.535955+00:00",
+  "collectionObservedAt": "2026-12-05T20:49:15.325043+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T20:03:31.711Z",
+  "generated": "2026-12-05T20:50:14.675Z",
   "cohort": "backlog",
   "page": 41,
-  "pages": 402,
+  "pages": 405,
   "queue": [
+    {
+      "id": "55c435ed4760f5e84bc5096a",
+      "title": "Pakistan offers condolences after Afghan school explosion, says terrorism remains 'common threat'",
+      "discoveryUrl": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
+      "source": "DAWN",
+      "published": "2026-11-30T15:32:06.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 9.558346319444444,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "6f0a8336ab295908b1a22da5",
+      "title": "DW News. . An explosion hit a school in eastern Afghanistan, killing at least 10 pupils and injuring more than 100 people, most of them children. Preliminary investigations suggest the blast originated from a nearby depot for explosives owned by a local mining - Facebook",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUFg5MjdwRC1CUEFTMVJ0ZDV4dW9hdzhkUzVRNGNGbUN4cUZRUC15c1ZjWUVlWm5QczRza0x4bWFyMjVIRlBpTlhQSkQtUThLTE14TFlTOWpvMWNoc1NaNHdvYWxJaFR0dFNHbWh3djQzVkNXOEhGYkdFU0xndE8xTGlaUnFDWGRoWUpnSFJyQnVIcFdTcno2MU9DNFkyckhEUFpoOU9HcGtMOEdoSnd0cHpRbzdfQWxuV0lLeXZJMTJoZ19panlIdjNGcjJ1T2FUWm1UZjVaQ3p2V0NXMk1N?oc=5",
+      "source": "Facebook",
+      "published": "2026-11-29T00:10:07.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUFg5MjdwRC1CUEFTMVJ0ZDV4dW9hdzhkUzVRNGNGbUN4cUZRUC15c1ZjWUVlWm5QczRza0x4bWFyMjVIRlBpTlhQSkQtUThLTE14TFlTOWpvMWNoc1NaNHdvYWxJaFR0dFNHbWh3djQzVkNXOEhGYkdFU0xndE8xTGlaUnFDWGRoWUpnSFJyQnVIcFdTcno2MU9DNFkyckhEUFpoOU9HcGtMOEdoSnd0cHpRbzdfQWxuV0lLeXZJMTJoZ19panlIdjNGcjJ1T2FUWm1UZjVaQ3p2V0NXMk1N?oc=5"
+      },
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 6.277813912037038,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "a20235dd03fafe02ca01f6e0",
+      "title": "Russia launches massive drone attack on Ukraine, killing at least 10 - Tribune Online",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTN1N3Rhc1Ewbi1RRk5FNndHRG9ieGtrTFQ1dmpaeXpMU0swcHo0bjhMQzhuUFlORlB0UW1ob2lDei1rZ0pEcVFXNHhsUUVIdlRNak1ZblExakJVekpjWVZFSWQxNVZqQUNxcU9JbTNCOHpJenI0dVhXZ1NVczZiTVV0ejg5SXB40gGOAUFVX3lxTE9pdU83YS1peEtKYTZlcFBzTkdvMGJlMlhHNUFKWG05cy1MTkZRVU9lWDF3NnUyVjcxZzQyNzkwaUZaamNES0RyZmdibFo3Y3k3cjV3Um41aTdYTnE0SEpya1FTM0dsX19UQTNUdm84eUdkTTRXbVd0dHQtMTZoRWpWNUFVTFlKY3FMaHRkeWc?oc=5",
+      "source": "Tribune Online",
+      "published": "2026-11-28T22:54:35.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTN1N3Rhc1Ewbi1RRk5FNndHRG9ieGtrTFQ1dmpaeXpMU0swcHo0bjhMQzhuUFlORlB0UW1ob2lDei1rZ0pEcVFXNHhsUUVIdlRNak1ZblExakJVekpjWVZFSWQxNVZqQUNxcU9JbTNCOHpJenI0dVhXZ1NVczZiTVV0ejg5SXB40gGOAUFVX3lxTE9pdU83YS1peEtKYTZlcFBzTkdvMGJlMlhHNUFKWG05cy1MTkZRVU9lWDF3NnUyVjcxZzQyNzkwaUZaamNES0RyZmdibFo3Y3k3cjV3Um41aTdYTnE0SEpya1FTM0dsX19UQTNUdm84eUdkTTRXbVd0dHQtMTZoRWpWNUFVTFlKY3FMaHRkeWc?oc=5"
+      },
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.17290650462963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "439f2e6e60d5a8c63b8a0f37",
+        "829e77c6d499d1a53f0df4d8",
+        "96d592704c449672dd3588dd",
+        "9de3dfd9601abbfb4d0974a8",
+        "be201d363daef55d8c9bfbf0",
+        "da2d88944e491a57ae6c4a1c",
+        "52eebb84e7cef9a29e7046e0",
+        "2b40a88f19b1dd0b51a178a8",
+        "919b3e1c183ed421aa75ce92",
+        "2a06a34569cc0fa73756c487",
+        "8cb5bd5b065d959c4e65dc52",
+        "b6d4556a530ec9fc3f58789d",
+        "a2649f1046a1dba02e5a967d",
+        "e45090f9264fe86cbf83415c",
+        "cbb21e4e2c69af520ad0c49b",
+        "957d5f52f65b4e8c1ee0b638",
+        "002af245f0fda7cdf18f9014",
+        "0b329b797354b726995a9c29",
+        "f888a2307f4583ef74f84131",
+        "a5a62061541f420c87dacb3f",
+        "dc5ac47ca5f460a204887616",
+        "5ffb9b9cfd9133e7cbf8e070",
+        "35815b061267cf91df09f82a",
+        "8df9dbf840c12044e9afe1bb",
+        "e2de83f207cc111081bf75ce",
+        "ad0fbe331ee6bb31657c1ec1",
+        "195152f6d951ef973b212cc4",
+        "ab95b4364cb543700cb8d898",
+        "003daa1e60879f1a481601f3",
+        "12b0e3eee350c43bcb9a8f33"
+      ]
+    },
     {
       "id": "43dcba9c4bb10f44f208ddfc",
       "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
@@ -41,7 +197,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 6.120031759259261,
+        "timeliness": 6.055151875,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +239,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.117253981481483,
+        "timeliness": 6.052374097222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +281,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 6.09665212962963,
+        "timeliness": 6.0317722453703695,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +323,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.8827863888888885,
+        "timeliness": 5.817906504629631,
         "focus": 10,
         "sourceReliability": null
       },
@@ -215,7 +371,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.872878981481483,
+        "timeliness": 5.807999097222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -263,7 +419,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 5.777253981481481,
+        "timeliness": 5.712374097222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -305,7 +461,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 5.719638240740741,
+        "timeliness": 5.654758356481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -341,7 +497,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 5.595008611111112,
+        "timeliness": 5.530128726851851,
         "focus": 0,
         "sourceReliability": null
       },
@@ -351,14 +507,20 @@
       ]
     },
     {
-      "id": "2af862cdba002e1b5fd941b3",
-      "title": "In russia, oil refinery in Novoshakhtinsk and \"Samara\" oil terminal attacked and are on fire - social media - Ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWdBVnRrYWt2NGhWSnhxTFpPWDBKbFJOUlZKTFN0azVjUGJockJFUWxDWlNHVWJ1dnZZYjU2Qm0tanhFeHlvUVZTSkpwaVRSTGoxejJkMnpYVUNXZ3dPS0RaX0JSclIzMlhXQngyREhmV3FjZXhFSWlBdTdtcWFQSVBiRXRXTElNTV9XbXhXYlBfNWg2VUhSUWZocE00NnVMcUtnQm1wc0VNWWFGcFBqU2pLdGQzLVJQMzFTQTY4bl9obHYyeGgxbkZtNE54QV9vRGfSAdcBQVVfeXFMT1lkN3ZNanFDZDl0QXNxTk5oMHhkOHlMRzk3dlYyQ2VOVUwzUXdySWNlbHVQVUNOVnRoR2dISXlGTkNVZ2lHTFNvSVBDM2djcElJcnNQZWpWYUVaeXlTb2JsWFhqcjR4MnhvTGRrMHZZaDBFa2pXdE5TRHk1SUc3Sjl5R2ZpUFVhSVFfX2dYOXpxN3pOdVZKZ0Nmank3TXdnMFpoWHZBZ2I3SjdwZVVrQTAweEgyamZRM25BTjhwR3RlcHdYZWplMXlOSVVTLUM0S3JuYzMySXM?oc=5",
-      "source": "Ukranews",
-      "published": "2026-11-28T14:13:00.000Z",
+      "id": "e4443f58b96cf4c04c70ee79",
+      "title": "Netanyahu backed off Iran strike this week after failing to secure US support – AP - Iran International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEX0NGMHpzWnVNYUFGbTFaQXlJWWNNd0Z2d3c1S1R6Rm9QaWJqMXZYM0ZWRGhiS2Q5cURPN1ZHMmxHRkJKeU9yMVhkelVFX2x5ZWc?oc=5",
+      "source": "Iran International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEX0NGMHpzWnVNYUFGbTFaQXlJWWNNd0Z2d3c1S1R6Rm9QaWJqMXZYM0ZWRGhiS2Q5cURPN1ZHMmxHRkJKeU9yMVhkelVFX2x5ZWc?oc=5"
+      },
+      "published": "2026-12-01T02:36:14.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 41,
+      "score": 40,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -375,52 +537,14 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 5.513365092592593,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 10.480753726851852,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "6ff2238cfb2cdc27f4755507",
-      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones - South China Morning Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXY2dWJFTmd0SkIzU1loNDFjdnllSjR4R3g4SE5pV09oSEdVVlBMeTlNUFJUTzh4WFA0NkV1NTJWVGFBbU10Yk1VcTg3dkVtbU13bGRjNnRSYkl6ZjFYZHhwdnhEX21WMm93d282Y2poTkVpdlNEajFrNFlkSnh6c19oYUxqczZJT1ZTcWVDUkUyRFg4OU9GWGRfbU9qYWlOcVN1UGNEcElPXzF6OG9GYWtIY2JEcVljbnR3THRwVjBPU1FHQlNvT2ppbllrbDDSAc8BQVVfeXFMUGl2NnViRU5ndEpCM1NZaDQxY3Z5ZUo0eEd4OEhOaVdPaEhHVVZQTHk5TVBSVE84eFhQNDZFdTUyVlRhQW1NdGJNVXE4N3ZFbW1Nd2xkYzZ0UmJJemYxWGR4cHZ4RF9tVjJvd3dvNmNqaE5FaXZTRGoxazRZZEp4enNfaGFManM2SU9WU3FlQ1JFMkRYODlPRlhkX21PamFpTnFTdVBjRHBJT18xejhvRmFrSGNiRHFZY250d0x0cFYwT1NRR0JTb09qaW5Za2ww?oc=5",
-      "source": "South China Morning Post",
-      "published": "2026-11-28T14:09:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.509082685185184,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest",
-        "drone-attack-lead"
+        "operational-disruption"
       ]
     },
     {
@@ -456,7 +580,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.473503981481482,
+        "timeliness": 10.408624097222221,
         "focus": 0,
         "sourceReliability": null
       },
@@ -502,7 +626,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.335726203703704,
+        "timeliness": 10.270846319444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -543,7 +667,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.297740092592592,
+        "timeliness": 10.232860208333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -584,7 +708,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.250865092592592,
+        "timeliness": 10.185985208333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -678,7 +802,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.990101203703704,
+        "timeliness": 9.925221319444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -718,7 +842,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.982115092592592,
+        "timeliness": 9.917235208333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -759,7 +883,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.940471574074074,
+        "timeliness": 9.875591689814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -800,110 +924,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.925240092592594,
+        "timeliness": 9.860360208333333,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "95f7296465e800a15254681a",
-      "title": "Israel warns Lebanon of strikes if Hezbollah enters any US-Iran war, Lebanese officials say - DD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3B5eGJteG80MVlIS2pnMy1TVF8wdGlyT0tfOU1JdTNqSGFxYm1tWWkzSXBMR0VEajlhOEhza21ONGU2WGxJUnFMUEtxOEtka294LVNwRWJKOVhzdnhkUC1GczFCQkYwbjE0ZVdiZ0VqWlAxTXFuSXZpQTFQNGJnQ0N0TzRobXdqQ1BjdFBydTg0b2ZuWFpILWZELW9RRE9NempGeXZsMTRQZFNqMno0VVNrUjVBVXM?oc=5",
-      "source": "DD News",
-      "published": "2026-11-30T18:58:55.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3B5eGJteG80MVlIS2pnMy1TVF8wdGlyT0tfOU1JdTNqSGFxYm1tWWkzSXBMR0VEajlhOEhza21ONGU2WGxJUnFMUEtxOEtka294LVNwRWJKOVhzdnhkUC1GczFCQkYwbjE0ZVdiZ0VqWlAxTXFuSXZpQTFQNGJnQ0N0TzRobXdqQ1BjdFBydTg0b2ZuWFpILWZELW9RRE9NempGeXZsMTRQZFNqMno0VVNrUjVBVXM?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 9.910471574074075,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "bc67cdcb47ad58d4646bb2b7",
-      "title": "Police Station, Military Targets Attacked in Balochistan",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/11/police-station-military-targets-attacked-in-balochistan/",
-      "source": "TBP",
-      "published": "2026-11-30T18:57:12.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/11/police-station-military-targets-attacked-in-balochistan/",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.908087314814814,
-        "focus": 0,
-        "sourceReliability": 5
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "8874d2b69faa0bb5d66b68d4"
-      ],
-      "crossLanguageReviewIds": [
-        "afc6be61fd2efdcf623d6df9",
-        "03ff2696a8451f1b1d1179e6",
-        "34287a73fd432367207375c7",
-        "5a8fd819cb41ba5f58de652a",
-        "0452b8fb1a6cadd6bc18ab9d",
-        "40bb7e4e0acc8a4b8453cabb",
-        "0a29eff3cf836cb4d63da4ed",
-        "8874d2b69faa0bb5d66b68d4",
-        "75fe774f8457b66d72af2129",
-        "9a12354eb6d3934d9e38b103",
-        "8ae5ac6ee9a01ea5056b7a2b",
-        "eac76b505887b742c479520c"
       ]
     }
   ]
