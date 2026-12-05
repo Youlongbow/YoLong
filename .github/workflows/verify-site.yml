@@ -21,6 +21,8 @@ jobs:
           node --input-type=module --check < assets/course-tables.js
       - name: Audit every migrated HEAT table in both languages
         run: node scripts/test-heat-tables.mjs
+      - name: Verify journal tables render correctly on both language pages
+        run: node scripts/test-journal-tables.mjs
       - name: Check GA4 integration and safe activation
         run: node scripts/test-analytics.mjs
       - name: Check bilingual publisher transaction rules
