@@ -177,8 +177,12 @@ function richBody(markdown,sourceLink){
   if(markdownTable)return markdownTable;
   const marker=first.match(/^%%RAVEN_TABLE_(\d+)%%$/);
   if(marker){
-   let html=richInline(savedTables[Number(marker[1])]||'');
-   html=html.replace(/&lt;(\/?)(table|thead|tbody|tr|td|th|caption)(?:\s+[^&]*?)?&gt;/gi,(_,end,tag)=>'<'+end+tag.toLowerCase()+'>');
+   // Remove Notion-only table widths and attributes while preserving rows and cells.
+   const original=savedTables[Number(marker[1])]||'';
+   const normalized=original.replace(/<colgroup\b[^>]*>[\s\S]*?<\/colgroup>/gi,'')
+    .replace(/<(table|thead|tbody|tr|td|th|caption)\b[^>]*>/gi,(_,tag)=>'<'+tag.toLowerCase()+'>');
+   let html=richInline(normalized);
+   html=html.replace(/&lt;(\/?)(table|thead|tbody|tr|td|th|caption)&gt;/gi,(_,end,tag)=>'<'+end+tag.toLowerCase()+'>');
    return '<div class="article-table">'+html+'</div>';
   }
   if(/^<callout\b/i.test(first)){
