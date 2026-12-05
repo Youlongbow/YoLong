@@ -144,7 +144,7 @@ function richInline(input){
  s=s.replace(/&lt;(\/?)i&gt;/gi,(_,end)=>end?'</em>':'<em>');
  s=s.replace(/\*\*([^*\n]+)\*\*/g,'<strong>$1</strong>');
  s=s.replace(/(?<!\*)\*([^*\n]+)\*(?!\*)/g,'<em>$1</em>');
- s=s.replace(/\[([^\]\n]+)\]\(((?:https?:\/\/|mailto:)[^)\s]+)\)/gi,(_,label,url)=>{
+ s=s.replace(/\[([^\]\n]+)\]\(((?:https?:\/\/|mailto:|\/)[^)\s]+)\)/gi,(_,label,url)=>{
   const href=url.replace(/&amp;/g,'&');
   const external=/^https?:\/\//i.test(href);
   return '<a href="'+esc(href)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+label+'</a>';
@@ -196,7 +196,7 @@ function richBody(markdown,sourceLink){
       const name=decodeURIComponent((fileUrl.match(/[?&]name=([^&]+)/)||[])[1]||'RAVEN image');
       return '<figure class="article-figure '+(/\.svg$/i.test(name)?'article-diagram':'article-photograph')+'"><img src="'+esc(preserved)+'" alt="'+esc(name)+'" loading="lazy" decoding="async">'+(caption?'<figcaption>'+richInline(caption).replace(/\n/g,'<br>')+'</figcaption>':'')+'</figure>';
     }
-    return '<aside class="media-placeholder">'+esc(txt.missingMedia)+' <a href="'+esc(sourceLink||oldHome[lang])+'" target="_blank" rel="noopener">'+txt.original+' ↗</a></aside>';
+    return caption?'<p class="article-media-caption">'+richInline(caption).replace(/\n/g,'<br>')+'</p>':'';
   }
   if(/^<table\b/i.test(first)){
     let h=esc(chunk);
@@ -254,10 +254,10 @@ function archivedPdfCards(){
 function researchList(s,compact=false){
  const entries=researchData?.articles||[];
  const cards=entries.map(a=>researchCard(a,false));
- const legacy=(site.articles||[]).filter(a=>!entries.some(x=>x.title===a[lang==='zh'?'titleZh':'titleEn']));
- if(compact) return '<section id="journal" class="sec shell">'+blockTitle(s,s.researchTitle)+'<p class="sec-intro">'+esc(s.researchLead)+'</p><div class="paper-grid">'+(cards.length?cards.slice(0,4):legacy.slice(0,4).map(a=>researchCard(a,true))).join('')+'</div><p class="archive-extra"><a class="btn" href="/journal/'+lang+'/">'+txt.journal+' ↗</a></p></section>';
+ // Only native RAVEN article pages are listed; no Notion fallback.
+ if(compact) return '<section id="journal" class="sec shell">'+blockTitle(s,s.researchTitle)+'<p class="sec-intro">'+esc(s.researchLead)+'</p><div class="paper-grid">'+cards.slice(0,4).join('')+'</div><p class="archive-extra"><a class="btn" href="/journal/'+lang+'/">'+txt.journal+' ↗</a></p></section>';
  return '<section id="journal" class="sec shell">'+blockTitle(s,s.researchTitle)+'<p class="sec-intro">'+esc(txt.researchNote)+'</p><div class="paper-grid">'+cards.join('')+'</div>'+
- (legacy.length?'<h3 class="archive-subtitle">'+txt.researchOld+'</h3><div class="paper-grid">'+legacy.map(a=>researchCard(a,true)).join('')+'</div>':'')+archivedPdfCards()+'</section>';
+ archivedPdfCards()+'</section>';
 }
 function eventHref(e){return '/security/'+lang+'/'+e.slug+'/'}
 function eventCard(e){
@@ -298,8 +298,9 @@ function researchDetail(){
  if(!record)return '<section class="sec shell"><h2>404</h2><a href="/journal/'+lang+'/">'+txt.journal+'</a></section>';
  document.title=record.title+' · RAVEN';
  return articleHero('RAVEN / JOURNAL',record.title,'/journal/'+lang+'/',txt.journal)+
- '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / INDEPENDENT RESEARCH</p><div>'+txt.full+'</div><div><a href="'+esc(record.originalUrl)+'" target="_blank" rel="noopener">'+txt.original+' ↗</a></div></div>'+
- '<div class="article-content">'+richBody(record.body,record.originalUrl)+
+ '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / INDEPENDENT RESEARCH</p><div>'+esc(record.date||'')+'</div><div><a href="/journal/'+lang+'/">'+txt.journal+' ↗</a></div></div>'+
+ '<div class="article-content">'+richBody(record.body,record.pdfPath||'')+
+ (record.pdfPath?'<div class="article-end"><a href="'+esc(record.pdfPath)+'" target="_blank" rel="noopener">'+(lang==='zh'?'打开完整PDF报告':'Open full PDF publication')+' ↗</a></div>':'')+
  '<div class="article-end"><a href="/journal/'+lang+'/">'+txt.journal+' ←</a></div></div></article>';
 }
 
