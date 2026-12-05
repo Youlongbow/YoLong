@@ -3,52 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-05T17:46:33.685091+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T17:47:21.076Z",
+  "generated": "2026-12-05T17:55:32.304Z",
   "page": 122,
   "pages": 656,
   "queue": [
-    {
-      "id": "67ef4ca1692a1a45620cd54a",
-      "title": "Houthi Drone Hits Gas Station in Khamis Mushait Saudi Arabia - https://houseofsaud.com/",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tVzU0aUROc0h5OWRhY2gtdlpNc0pVVlYtdEdyQmg0NTg1RktPcGI1b3hkQ0VTWWQ2WEY0dDJ1RzlPTUgwSFkwM0x0dTlIbDhKOVpVNDlvTFZGUXZDM2syUXRha0lpNHJmdzdaQ0pEYTZ6UQ?oc=5",
-      "source": "https://houseofsaud.com/",
-      "published": "2026-12-01T06:02:02.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tVzU0aUROc0h5OWRhY2gtdlpNc0pVVlYtdEdyQmg0NTg1RktPcGI1b3hkQ0VTWWQ2WEY0dDJ1RzlPTUgwSFkwM0x0dTlIbDhKOVpVNDlvTFZGUXZDM2syUXRha0lpNHJmdzdaQ0pEYTZ6UQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.020556805555556,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "05473b67f0dac2966c2f6834",
       "title": "WORLD IN BRIEF:Rwanda charges US deportee over genocide, Niger threatens Chinese oil firms, Senegal’s Faye considers parliament dissolution and other stories - Business News Nigeria",
@@ -82,7 +40,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.962570694444445,
+        "timeliness": 10.95129287037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -130,13 +88,57 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.535788287037038,
+        "timeliness": 10.524510462962963,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "07dc46a3574e8b986c0dcdaa",
+      "title": "Houthi attacks widen scope of security threats around Yemen - The Arab Weekly",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPakk5cG1wWjU1QmpqSkx5ZF9IRkpzVDNZQUczVkN5YjV6VG5URUtDUDI4YjczRnhzR0tzd1F6R0ZzeG9yQmFQamM5akc0N0hkSmpsbnFjQ250MFJyaXlYa3d6VDlIbUc1T0ZkSmppQU5pZ0tPWF85MW50MEQwQlVFdHZYLWtCdTdCUEE?oc=5",
+      "source": "The Arab Weekly",
+      "sourceHome": "https://thearabweekly.com",
+      "published": "2026-11-28T23:54:30+00:00",
+      "query": "Red Sea maritime incident",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPakk5cG1wWjU1QmpqSkx5ZF9IRkpzVDNZQUczVkN5YjV6VG5URUtDUDI4YjczRnhzR0tzd1F6R0ZzeG9yQmFQamM5akc0N0hkSmpsbnFjQ250MFJyaXlYa3d6VDlIbUc1T0ZkSmppQU5pZ0tPWF85MW50MEQwQlVFdHZYLWtCdTdCUEE?oc=5"
+      },
+      "aliasIds": [
+        "d34bad304aea0084b49d3dd2"
+      ],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "thearabweekly.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.498816018518518,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -172,7 +174,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.483010509259259,
+        "timeliness": 6.471732685185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -246,7 +248,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.411829953703704,
+        "timeliness": 6.400552129629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -287,7 +289,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.367732731481482,
+        "timeliness": 6.356454907407409,
         "focus": 0,
         "sourceReliability": null
       },
@@ -328,7 +330,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.362848472222224,
+        "timeliness": 6.351570648148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -369,7 +371,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.297269768518518,
+        "timeliness": 6.285991944444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -410,7 +412,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.254445694444444,
+        "timeliness": 6.243167870370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -451,7 +453,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.2270151388888895,
+        "timeliness": 6.215737314814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -492,7 +494,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.222200324074073,
+        "timeliness": 6.210922500000001,
         "focus": 0,
         "sourceReliability": null
       },
@@ -533,7 +535,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.222200324074073,
+        "timeliness": 6.210922500000001,
         "focus": 0,
         "sourceReliability": null
       },
@@ -569,7 +571,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.208265138888889,
+        "timeliness": 6.196987314814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -610,7 +612,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.168450324074074,
+        "timeliness": 6.1571725,
         "focus": 0,
         "sourceReliability": null
       },
@@ -646,7 +648,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.154954953703703,
+        "timeliness": 6.14367712962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -687,7 +689,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.094214212962962,
+        "timeliness": 6.082936388888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -728,7 +730,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.06460773148148,
+        "timeliness": 6.053329907407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -791,7 +793,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.048843842592591,
+        "timeliness": 6.037566018518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -892,7 +894,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.998704953703703,
+        "timeliness": 5.98742712962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -928,7 +930,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.971552175925927,
+        "timeliness": 5.960274351851851,
         "focus": 0,
         "sourceReliability": null
       },
