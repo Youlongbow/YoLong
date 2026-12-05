@@ -3,80 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-05T23:43:06.129838+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T23:44:10.410Z",
+  "generated": "2026-12-05T23:52:30.650Z",
   "page": 49,
   "pages": 679,
   "queue": [
-    {
-      "id": "b180f79fdc1eb3c35977ca7f",
-      "title": "苏丹西部一处联合国设施遭无人机袭击 - 第一财经",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ydmZ0MDJxRjg5elBub2hkd0pSRjhycVdaMkJtVjFHQkIya19OSFdvLXpRSXdDZC1PanVpQzRBazYzcDRfd1NVeXNvUnRxcE0ycF9Sbw?oc=5",
-      "source": "第一财经",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ydmZ0MDJxRjg5elBub2hkd0pSRjhycVdaMkJtVjFHQkIya19OSFdvLXpRSXdDZC1PanVpQzRBazYzcDRfd1NVeXNvUnRxcE0ycF9Sbw?oc=5"
-      },
-      "published": "2026-12-03T06:06:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.530527175925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "d72c327481c64b74f8d23dd0",
-        "dcad8f0685cd3410d0f61b45",
-        "a85c13ae79b86ee9abccf2bc",
-        "a36d8ce413ebc7a7e8da12e9",
-        "58cbd80cd8cd58ffbbeac594",
-        "d2c90dbdd3cd22ff289b2e2c",
-        "bde4c3716a8f053259cff73b",
-        "1bf989520d0c0a7fdf8b2d37",
-        "e251bfbef5e6f2f0d2d989bb",
-        "d37e404a02ec64d682c44830",
-        "5b74ee9127711a266784d7eb",
-        "1b60c4b3fff38f3e2819f864",
-        "087285be6c9624c1aa4ec713",
-        "3a8aa33f9c77fd02b8616ec6",
-        "04371d1968270baf0af3a0b0",
-        "b2171ef2b0aad9e82c117fdb",
-        "7fd336e590a621d9b3091258",
-        "105eea431424419d4c0aebd7",
-        "80045478f3bab931f0aae531",
-        "7c763bfc16b8c9ff438eb2d2",
-        "adb7fc7c4e3baa1f06c455b5",
-        "7d2cddd68f4cfa33d6c21e8f",
-        "afffb663a60f52398e670099",
-        "05f0136bff42d98278e2f6ca",
-        "211d36538239a43dfa13dbf9",
-        "ff9269bf84a0d2c1849e2be3"
-      ]
-    },
     {
       "id": "c5e5e6a37d75edda0260e590",
       "title": "视频： 基辅郊外一家停业的餐厅因无人机袭击起火 - UA.NEWS",
@@ -110,13 +40,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.52774939814815,
+        "timeliness": 14.516245416666667,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8a75f8f317dfed6dc6f59b68",
+      "title": "JUI-F protests across Sindh, threatens nationwide blockades from Dec 7",
+      "discoveryUrl": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T05:45:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 14.490273194444445,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -152,7 +122,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.488304953703704,
+        "timeliness": 10.476800972222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -194,7 +164,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.462772546296296,
+        "timeliness": 10.451268564814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -240,7 +210,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.412749398148149,
+        "timeliness": 10.401245416666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -286,7 +256,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.36534199074074,
+        "timeliness": 10.35383800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -328,7 +298,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.32798087962963,
+        "timeliness": 10.316476898148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -370,7 +340,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.234439212962963,
+        "timeliness": 10.22293523148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -413,7 +383,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.226800324074075,
+        "timeliness": 10.215296342592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -459,7 +429,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.213652175925926,
+        "timeliness": 10.202148194444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -498,7 +468,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.185943842592593,
+        "timeliness": 10.17443986111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -540,7 +510,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.168027175925927,
+        "timeliness": 10.156523194444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -579,7 +549,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.166036435185186,
+        "timeliness": 10.154532453703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -621,7 +591,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.081916064814815,
+        "timeliness": 10.070412083333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -663,7 +633,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.948281805555554,
+        "timeliness": 9.936777824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -684,8 +654,8 @@
         "4f1eebdfaf778c6ddf19258b",
         "d572dc0e17f9a33880c1f9f7",
         "83c4b65bbd2dddf686fa2556",
-        "faf29a0c8b28173c4fd564dc",
         "96d592704c449672dd3588dd",
+        "faf29a0c8b28173c4fd564dc",
         "85740c001773ed5317fa94af",
         "364dd1c0ad9191029b789e2b",
         "646ce51d582ba0c8fc2499ca",
@@ -803,7 +773,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.864207731481482,
+        "timeliness": 9.85270375,
         "focus": 0,
         "sourceReliability": null
       },
@@ -849,7 +819,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.805041064814814,
+        "timeliness": 9.793537083333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -891,7 +861,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.766198472222223,
+        "timeliness": 9.754694490740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -933,7 +903,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.758883657407408,
+        "timeliness": 9.747379675925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -975,7 +945,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.612679953703703,
+        "timeliness": 9.601175972222222,
         "focus": 10,
         "sourceReliability": null
       },
