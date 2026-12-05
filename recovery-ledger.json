@@ -14,8 +14,8 @@
       "recovery_run_id": "47367551095"
     }
   },
-  "observed_at": "2026-12-05T13:46:29.019553+00:00",
-  "watchdog_run_id": "47526745375",
+  "observed_at": "2026-12-05T14:53:18.660412+00:00",
+  "watchdog_run_id": "47532971352",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -239,6 +239,46 @@
       "status": "failure_observed",
       "completion_verified": false,
       "failed_archive_revision": "22ad0104a86e6b90af9b9d5d8ca623a965def8f1",
+      "pending_slugs": [
+        "auto-2e9ae7caad424fc1a7175eba",
+        "auto-34c4c5ade8bc0fc457983807",
+        "auto-3d4a00f1bcf3b039fde69d51",
+        "auto-46c599988a451d907c858b2a",
+        "auto-70e2296c3a8e97d7bc4c88c9",
+        "auto-82b479a8cc7d6ee2deb3c5f7",
+        "auto-9d726e826a077b3384428263",
+        "auto-9e7ed04d87399402e9b5acbf",
+        "auto-a86dc63887bb7f314c07a641"
+      ]
+    },
+    "publish-intelligence.yml:47529227355": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "47529227355",
+      "recovery_id": "observed-47529227355",
+      "failed_at": "2026-12-05T14:12:43Z",
+      "status": "failure_observed",
+      "completion_verified": false,
+      "failed_archive_revision": "fed0900d1c2bfe5cce645bd022f84095e4e3e01e",
+      "pending_slugs": [
+        "auto-2e9ae7caad424fc1a7175eba",
+        "auto-34c4c5ade8bc0fc457983807",
+        "auto-3d4a00f1bcf3b039fde69d51",
+        "auto-46c599988a451d907c858b2a",
+        "auto-70e2296c3a8e97d7bc4c88c9",
+        "auto-82b479a8cc7d6ee2deb3c5f7",
+        "auto-9d726e826a077b3384428263",
+        "auto-9e7ed04d87399402e9b5acbf",
+        "auto-a86dc63887bb7f314c07a641"
+      ]
+    },
+    "publish-intelligence.yml:47526567985": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "47526567985",
+      "recovery_id": "observed-47526567985",
+      "failed_at": "2026-12-05T13:43:44Z",
+      "status": "failure_observed",
+      "completion_verified": false,
+      "failed_archive_revision": "8ef34f905130c6f8d39cd71fe0550ecb709db46e",
       "pending_slugs": [
         "auto-2e9ae7caad424fc1a7175eba",
         "auto-34c4c5ade8bc0fc457983807",
