@@ -2817,3 +2817,14 @@ html[lang=en] .profile-about .profile-belief-statement{
     line-height:1.7;
   }
 }
+
+/* Research navigation remains within the reading column on narrow screens. */
+.article-toc{width:100%;margin-top:24px;font-size:14px;line-height:1.65}
+.article-toc strong{display:block;color:#f3f3f3;margin-bottom:10px}
+.article-toc ol{margin:0;padding-left:20px;max-height:55vh;overflow:auto}
+.article-toc li{margin:8px 0;overflow-wrap:anywhere}
+.article-toc a{color:#cbd0d2;text-decoration:none}
+.article-toc a:hover,.article-toc a:focus{color:#fff;text-decoration:underline}
+.section-journal .article-content [id]{scroll-margin-top:100px}
+.section-journal .article-content{min-width:0;overflow-wrap:anywhere}
+@media(max-width:850px){.article-toc ol{max-height:230px}.article-toc{margin-top:8px}}

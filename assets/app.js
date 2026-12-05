@@ -172,7 +172,7 @@ function renderImportedNotionTable(source){
    const isHeader=cell.header||(headerRow&&rowIndex===0)||(headerColumn&&index===0);
    const tag=isHeader?'th':'td';
    const scope=isHeader?' scope="'+(rowIndex===0&&headerRow?'col':'row')+'"':'';
-   return '<'+tag+scope+'>'+richInline(cell.value)+'</'+tag+'>';
+   return '<'+tag+scope+'>'+(cell.value?richInline(cell.value):'<span class="source-blank" title="'+(lang==='zh'?'原文单元格为空':'Blank in source')+'" aria-label="'+(lang==='zh'?'原文单元格为空':'Blank in source')+'">—</span>')+'</'+tag+'>';
   }).join('');
   return '<tr>'+cells+'</tr>';
  };
@@ -236,6 +236,16 @@ function richBody(markdown,sourceLink){
   if(first==='<p />' || first==='<p>')return '';
   return '<p>'+richInline(chunk).replace(/\n/g,'<br>')+'</p>';
  }).join('');
+}
+function researchContents(body){
+ const entries=[];
+ const html=body.replace(/<h([2-6])>([\s\S]*?)<\/h\1>/g,(_,level,title)=>{
+  const id='article-section-'+(entries.length+1);
+  entries.push({id,title:title.replace(/<[^>]+>/g,''),level});
+  return '<h'+level+' id="'+id+'" tabindex="-1">'+title+'</h'+level+'>';
+ });
+ const nav=entries.length?'<nav class="article-toc" aria-label="'+(lang==='zh'?'文章目录':'Article contents')+'"><strong>'+(lang==='zh'?'文章目录':'Contents')+'</strong><ol>'+entries.map(x=>'<li><a href="#'+x.id+'">'+x.title+'</a></li>').join('')+'</ol></nav>':'';
+ return {html,nav};
 }
 function researchCard(a,isLegacy){
  const title=a.title || a[lang==='zh'?'titleZh':'titleEn'];
@@ -317,9 +327,10 @@ function researchDetail(){
  const record=researchData?.articles.find(a=>a.slug===slug);
  if(!record)return '<section class="sec shell"><h2>404</h2><a href="/journal/'+lang+'/">'+txt.journal+'</a></section>';
  document.title=record.title+' · RAVEN';
+ const article=researchContents(richBody(record.body,record.pdfPath||''));
  return articleHero('RAVEN / JOURNAL',record.title,'/journal/'+lang+'/',txt.journal)+
- '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / INDEPENDENT RESEARCH</p><div>'+esc(record.date||'')+'</div><div><a href="/journal/'+lang+'/">'+txt.journal+' ↗</a></div></div>'+
- '<div class="article-content">'+richBody(record.body,record.pdfPath||'')+
+ '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / INDEPENDENT RESEARCH</p><div>'+esc(record.date||'')+'</div><div><a href="/journal/'+lang+'/">'+txt.journal+' ↗</a></div>'+article.nav+'</div>'+
+ '<div class="article-content">'+article.html+
  (record.pdfPath?'<div class="article-end"><a href="'+esc(record.pdfPath)+'" target="_blank" rel="noopener">'+(lang==='zh'?'打开完整PDF报告':'Open full PDF publication')+' ↗</a></div>':'')+
  '<div class="article-end"><a href="/journal/'+lang+'/">'+txt.journal+' ←</a></div></div></article>';
 }

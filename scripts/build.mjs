@@ -172,6 +172,7 @@ writeFileSync('dist/_redirects',redirects.join('\n')+'\n');
 writeFileSync('dist/robots.txt','User-agent: *\nDisallow: /\n');
 // Produce crawlable per-route HTML, canonical URLs, structured data and sitemap.
 execFileSync(process.execPath,['scripts/seo.mjs'],{stdio:'inherit'});
+execFileSync(process.execPath,['scripts/build-research.mjs'],{stdio:'inherit'});
 execFileSync(process.execPath,['scripts/media-audit.mjs'],{stdio:'inherit'});
 // Isolated static careers preview on the existing Cloudflare site; independent subdomain remains unchanged until cutover.
 const careersJobs=JSON.parse(readFileSync('careers/jobs.json','utf8'));
