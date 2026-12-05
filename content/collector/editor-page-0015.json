@@ -3,52 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-05T14:12:37.601137+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T14:13:43.099Z",
+  "generated": "2026-12-05T14:51:08.495Z",
   "page": 15,
   "pages": 640,
   "queue": [
-    {
-      "id": "dacb8e395d2116e76581fdeb",
-      "title": "A drone strike has targeted a flatbed tow truck at the Kfartebnit roundabout - MTV Lebanon",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjTDR3UDdiWENQbFBlSUxIdlRybnpuTVV2ajBmY3U3Y3dOYXpPRWpmRXQ2Wjk5SU9IM3RGNC1tZzJjMVhyY0RwNXUwNFVIdGM?oc=5",
-      "source": "MTV Lebanon",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjTDR3UDdiWENQbFBlSUxIdlRybnpuTVV2ajBmY3U3Y3dOYXpPRWpmRXQ2Wjk5SU9IM3RGNC1tZzJjMVhyY0RwNXUwNFVIdGM?oc=5"
-      },
-      "published": "2026-12-04T10:44:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.709778171296296,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "30dd1a17a2f2e07939265c23",
       "title": "Iran Uses NVIDIA Chip In Chinese Satellite To Strike US Bases; IRGC's Secret AI War Shocks Trump - The Times of India",
@@ -82,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.615935578703702,
+        "timeliness": 17.56396914351852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -124,13 +82,56 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.562509652777777,
+        "timeliness": 17.51054321759259,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "899d26c41cb10e52f9b3f046",
+      "title": "Drone Attack Hits Two Merchant Ships at Russia’s Azov Port, Which Handles Oil and Grain Exports - UNITED24 Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVNfR1ZFeEZld204VHpTQWQwVWFmT3lsMzRLVWlFcnNfeW01VEdlZ01NOUdHNWIycGJJUTBkSXpTUVVvclM3SVU4ZU9HY3RuZHRveXBMY1htV0RnZEhxb0dSRm1JV1V5ZGdxenhHQnNrV1lremljcUJIVWdUSGVESEN1M3RWVGx6LWkzUXlWSTRMWlZiNkxFa2ZjcTRWUXczVmhnUm9ZaW13OXgtU0ZVNEZEU011c3hucDNJRU1MQTVDenZ5YVZLcVFWa0JVTnpLWHMwRF9tRQ?oc=5",
+      "source": "UNITED24 Media",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVNfR1ZFeEZld204VHpTQWQwVWFmT3lsMzRLVWlFcnNfeW01VEdlZ01NOUdHNWIycGJJUTBkSXpTUVVvclM3SVU4ZU9HY3RuZHRveXBMY1htV0RnZEhxb0dSRm1JV1V5ZGdxenhHQnNrV1lremljcUJIVWdUSGVESEN1M3RWVGx6LWkzUXlWSTRMWlZiNkxFa2ZjcTRWUXczVmhnUm9ZaW13OXgtU0ZVNEZEU011c3hucDNJRU1MQTVDenZ5YVZLcVFWa0JVTnpLWHMwRF9tRQ?oc=5"
+      },
+      "published": "2026-12-02T08:32:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.473645069444444,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
       ]
     },
     {
@@ -166,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.36308835648148,
+        "timeliness": 13.311121921296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -195,9 +196,9 @@
         "21d28ae8dbb31fadee22a9dc",
         "cb35cd4a42088a6a80bd7565",
         "ac01477c9345fac7523fdae4",
+        "0eccfa1f424984daacdcf3ac",
         "b4284e3d228b120c0333942c",
         "83f30b0dc27964a4be8c4cb9",
-        "0eccfa1f424984daacdcf3ac",
         "0d3c19bda22f0df1ce7810b4",
         "046f33dca523e19833db5cff",
         "5b7d7f3c067c616e39d52970",
@@ -334,7 +335,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.320032800925926,
+        "timeliness": 13.26806636574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -377,7 +378,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.30197724537037,
+        "timeliness": 13.250010810185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -420,7 +421,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.300287430555557,
+        "timeliness": 13.24832099537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -463,7 +464,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.027393912037038,
+        "timeliness": 12.975427476851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -506,7 +507,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.03220872685185,
+        "timeliness": 7.980242291666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -544,7 +545,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.864477245370372,
+        "timeliness": 7.812510810185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -587,50 +588,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.7936439120370355,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "5009cf99fb05206aa90c04e9",
-      "title": "Over 30 Russians killed in strike on elite ‘Rubicon’ drone unit - TVP World",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlFURU90X29vQ2VCWDR4b0hZVm9nbmN3LUJYWF9hWFlSbDcxODdTVERJbDVlOHlIZHo3SmNaSlV5a2htM3dSZHpHbk56NC1IcGROamFRZHpXNzByYTNOcE1XRkpGNW94SEpsblE0NlpBQWdST0F3N2VlWHhEbjI1T19sUTJsNVBwQnpHcWdEdXhndw?oc=5",
-      "source": "TVP World",
-      "published": "2026-11-29T08:45:00.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlFURU90X29vQ2VCWDR4b0hZVm9nbmN3LUJYWF9hWFlSbDcxODdTVERJbDVlOHlIZHo3SmNaSlV5a2htM3dSZHpHbk56NC1IcGROamFRZHpXNzByYTNOcE1XRkpGNW94SEpsblE0NlpBQWdST0F3N2VlWHhEbjI1T19sUTJsNVBwQnpHcWdEdXhndw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 7.5436439120370355,
+        "timeliness": 7.741677476851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -673,7 +631,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.48635224537037,
+        "timeliness": 17.434385810185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -715,7 +673,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.43475502314815,
+        "timeliness": 17.382788587962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -757,7 +715,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.43325039351852,
+        "timeliness": 17.381283958333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -799,7 +757,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.418782800925925,
+        "timeliness": 17.36681636574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -893,7 +851,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.40197724537037,
+        "timeliness": 17.350010810185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -935,7 +893,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.394106875,
+        "timeliness": 17.342140439814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -977,7 +935,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.37871335648148,
+        "timeliness": 17.326746921296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1019,13 +977,80 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.375588356481483,
+        "timeliness": 17.323621921296297,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "b8fafc717c1912672397c222",
+      "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+      "source": "ReliefWeb",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5"
+      },
+      "published": "2026-12-04T06:38:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.316260810185184,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "33e85b7042c25ef212b14ce4",
+        "5af0f5843eaeb3c5ac22b4f1",
+        "f8d0e5e3abab792c99bbd83e",
+        "269490b103c33b82f055ff27",
+        "a0aea785e14823c6a58e45b0",
+        "2342f378bae8bd613e1675ae",
+        "91e1c98a06f0e240656a760d",
+        "91453b246302bc0e161fc277",
+        "8d6962bca81aa02f104e4b89",
+        "b94c8fc04f7333121bb4c898",
+        "e756fa1670c7a80c8a0e2877",
+        "07a6519121ba48c10fb3ab8e",
+        "b684c4e2c767cf04b88960d6",
+        "11424711c1c2373b1427452d",
+        "7b9133f2499865ec3071d128",
+        "5de7fdfbae4c55810409e11b",
+        "52e0903d99a1292bb6a0c13c",
+        "1c71b5761941358505e74592",
+        "06caf419c116a757177bd698",
+        "b733bdf581fe62c5def16a1e",
+        "345d504746e6071bec2ab8d5",
+        "7f4a74ba8190b028bd818f15",
+        "acd54dd1d7ec8343ec3745a3"
       ]
     }
   ]
