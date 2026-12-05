@@ -150,6 +150,36 @@ function richInline(input){
  s=s.replace(/&lt;br\s*\/?&gt;/gi,'<br>');
  return s.replace(/\\\|/g,'|');
 }
+// Parse Notion-exported table markup into real semantic HTML cells.
+function renderImportedNotionTable(source){
+ const opening=String(source).match(/<table\b([^>]*)>/i);
+ if(!opening)return '';
+ const headerRow=/\bheader-row\s*=\s*["']?true/i.test(opening[1]);
+ const headerColumn=/\bheader-column\s*=\s*["']?true/i.test(opening[1]);
+ const rows=[...String(source).matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(row=>
+  [...row[1].matchAll(/<(td|th)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(cell=>{
+   const plain=cell[2].replace(/\r/g,'').trim()
+    .replace(/\\</g,'<')
+    .replace(/\$([0-9,<>\s.+-]+)\$/g,'$1')
+    .replace(/\$\\mathrm\{([A-Za-z]+)\}_\{([0-9]+)\}\$/g,(_,base,n)=>base+({'1':'₁','2':'₂','3':'₃'}[n]||n))
+    .replace(/\n\s*\n/g,'<br>').replace(/\n+/g,' ');
+   return {header:cell[1].toLowerCase()==='th',value:plain};
+  })
+ ).filter(row=>row.length);
+ if(!rows.length)return '';
+ const renderRow=(row,rowIndex)=>{
+  const cells=row.map((cell,index)=>{
+   const isHeader=cell.header||(headerRow&&rowIndex===0)||(headerColumn&&index===0);
+   const tag=isHeader?'th':'td';
+   const scope=isHeader?' scope="'+(rowIndex===0&&headerRow?'col':'row')+'"':'';
+   return '<'+tag+scope+'>'+richInline(cell.value)+'</'+tag+'>';
+  }).join('');
+  return '<tr>'+cells+'</tr>';
+ };
+ const head=headerRow?'<thead>'+renderRow(rows[0],0)+'</thead>':'';
+ const content=rows.slice(headerRow?1:0).map((row,i)=>renderRow(row,i+(headerRow?1:0))).join('');
+ return '<div class="article-table"><table>'+head+'<tbody>'+content+'</tbody></table></div>';
+}
 function richBody(markdown,sourceLink){
  const savedTables=[],savedToggles=[];
  let cleaned=String(markdown??'').replace(/<toggle(?:\s+[^>]*)?>([\s\S]*?)<\/toggle>/gi,(_,body)=>{
@@ -176,15 +206,7 @@ function richBody(markdown,sourceLink){
   const markdownTable=renderCourseTable(chunk,richInline,lang);
   if(markdownTable)return markdownTable;
   const marker=first.match(/^%%RAVEN_TABLE_(\d+)%%$/);
-  if(marker){
-   // Remove Notion-only table widths and attributes while preserving rows and cells.
-   const original=savedTables[Number(marker[1])]||'';
-   const normalized=original.replace(/<colgroup\b[^>]*>[\s\S]*?<\/colgroup>/gi,'')
-    .replace(/<(table|thead|tbody|tr|td|th|caption)\b[^>]*>/gi,(_,tag)=>'<'+tag.toLowerCase()+'>');
-   let html=richInline(normalized);
-   html=html.replace(/&lt;(\/?)(table|thead|tbody|tr|td|th|caption)&gt;/gi,(_,end,tag)=>'<'+end+tag.toLowerCase()+'>');
-   return '<div class="article-table">'+html+'</div>';
-  }
+  if(marker)return renderImportedNotionTable(savedTables[Number(marker[1])]||'');
   if(/^<callout\b/i.test(first)){
    const inner=chunk.replace(/^<callout[^>]*>\n?/i,'').replace(/\n?<\/callout>\s*$/i,'');
    return '<aside class="course-callout">'+richInline(inner).replace(/\n/g,'<br>')+'</aside>';
@@ -200,11 +222,7 @@ function richBody(markdown,sourceLink){
     }
     return caption?'<p class="article-media-caption">'+richInline(caption).replace(/\n/g,'<br>')+'</p>':'';
   }
-  if(/^<table\b/i.test(first)){
-    let h=esc(chunk);
-    h=h.replace(/&lt;(\/?)(table|tr|td|th)(?:\s[^&]*?)?&gt;/gi,(_,end,tag)=>'<'+end+tag.toLowerCase()+'>');
-    return '<div class="article-table">'+h+'</div>';
-  }
+  if(/^<table\b/i.test(first))return renderImportedNotionTable(chunk);
   if(/^#{1,4}\s+/.test(first)){
     const n=Math.min(4,first.match(/^#+/)[0].length+1);
     const heading=first.replace(/^#{1,4}\s+/,'');
