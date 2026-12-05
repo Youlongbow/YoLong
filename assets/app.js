@@ -52,10 +52,8 @@ function activeUrl(target){
  if(section==='security') return '/security/'+target+'/'+slug+'/';
  if(section==='training') return '/training/'+target+'/'+slug+'/';
  if(section==='capabilities') return '/capabilities/'+target+'/'+slug+'/';
- const translations=researchData?.articles || [];
- if(section==='journal' && target===lang) return '/journal/'+target+'/'+slug+'/';
- if(section==='journal' && target!==lang && slug==='pakistan-drc-mining-comparison') return '/journal/'+target+'/'+slug+'/';
- return '/journal/'+target+'/';
+ if(section==='journal') return '/journal/'+target+'/'+slug+'/';
+ return '/'+section+'/'+target+'/';
 }
 function link(label,href,active=false){
  return '<a class="'+(active?'active':'')+'" href="'+esc(href)+'">'+esc(label)+'</a>';
