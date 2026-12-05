@@ -27,6 +27,29 @@ jobs:
         run: node scripts/test-publish.mjs
       - name: Build static website
         run: node scripts/build.mjs
+      - name: Audit migrated journal completeness and native links
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync,existsSync} from 'node:fs';
+          const catalogs=['zh','en'].map(lang=>({lang,articles:JSON.parse(readFileSync('content/research-'+lang+'.json','utf8')).articles}));
+          const [zh,en]=catalogs;
+          const ids=x=>x.articles.map(a=>a.slug).sort();
+          if(zh.articles.length!==11||en.articles.length!==11||JSON.stringify(ids(zh))!==JSON.stringify(ids(en)))throw Error('Mismatched bilingual research catalogs');
+          const site=JSON.parse(readFileSync('content/site.json','utf8'));
+          for(const x of site.articles||[])if(!x.url?.startsWith('/journal/'))throw Error('External historical research link remains: '+x.url);
+          for(const {lang,articles} of catalogs){
+            for(const a of articles){
+              if(!a.title||!a.body||a.body.length<100)throw Error('Empty migrated article '+lang+'/'+a.slug);
+              if(/app\\.notion\\.com|www\\.ravenlong\\.com\\/p\\//i.test(a.body))throw Error('Legacy Notion link in '+lang+'/'+a.slug);
+              if(a.body.includes('�'))throw Error('Replacement character in '+lang+'/'+a.slug);
+              if(/<(?:file|page|video|audio|synced-block)\\b/i.test(a.body))throw Error('Unrendered Notion block in '+lang+'/'+a.slug);
+              const page='dist/journal/'+lang+'/'+a.slug+'/index.html';
+              if(!existsSync(page))throw Error('Native detail route missing '+page);
+              if(a.pdfPath&&!existsSync('dist'+a.pdfPath))throw Error('PDF unavailable '+a.pdfPath);
+            }
+          }
+          console.log('RAVEN_JOURNAL_READY',JSON.stringify({zh:zh.articles.length,en:en.articles.length,localLinks:true,attachmentRoutes:true}));
+          NODE
       - name: Check permanent media archive and missing-asset inventory
         run: node scripts/verify-media.mjs
       - name: Validate preview distribution
