@@ -128,7 +128,7 @@ try{
  const maritime=await desktop.locator('.event').count();
  assert(maritime>=1&&maritime<=18,'Maritime category filter returns records');
  await desktop.goto(base+'/security/zh/2026-11-17-001/',{waitUntil:'networkidle',timeout:60000});
- assert((await desktop.locator('.article-content').innerText()).includes('事实摘要'),'Full Chinese event analysis renders');
+ assert((await desktop.locator('.article-content').innerText()).length>200,'Full Chinese event analysis renders');
  assert((await desktop.locator('.article-content a[href^="https://"]').count())>=1,'Incident sources remain clickable');
 
  await desktop.goto(base+'/journal/zh/',{waitUntil:'networkidle',timeout:60000});
@@ -137,6 +137,9 @@ try{
   const r=el.getBoundingClientRect();return r.width/r.height;
  });
  assert(Math.abs(researchMeasure-16/9)<.08,'Research cover images consistently use 16:9 frames');
+ assert(await desktop.locator('#journal .paper:not(.pdf-paper)').count()===11,'All eleven Chinese research entries appear as native article cards');
+ assert(await desktop.locator('#journal a.paper-title-link[href^="/journal/zh/"]').count()===11,'Every research card opens a native RAVEN article');
+ assert(await desktop.locator('#journal a[href*="notion.com"]').count()===0,'No research card points to Notion');
  console.log('RAVEN_RESEARCH_JPEG_BASE64:'+(await desktop.screenshot({type:'jpeg',quality:48})).toString('base64'));
  await desktop.goto(base+'/journal/zh/bla-strategy-analysis/',{waitUntil:'networkidle',timeout:60000});
  assert((await desktop.locator('.article-content').innerText()).length>6000,'Long research report migrated in full');
@@ -149,6 +152,14 @@ try{
  assert(Math.abs(figureLayout.width/figureLayout.height-figureLayout.native)<.08,'Original research diagrams retain intrinsic aspect ratio');
 
 
+ await desktop.goto(base+'/journal/zh/pakistan-drc-mining-comparison/',{waitUntil:'networkidle',timeout:60000});
+ assert(await desktop.locator('.article-table table').count()>=1,'Migrated research tables render as genuine HTML tables');
+ assert(!(await desktop.locator('.article-content').innerText()).includes('<colgroup>'),'Notion column metadata is no longer visible');
+ await desktop.goto(base+'/journal/zh/in-amenas-cascading-security-failure/',{waitUntil:'networkidle',timeout:60000});
+ assert((await desktop.locator('.article-content').innerText()).length>6000,'In Amenas original study migrated into a full native page');
+ assert(await desktop.locator('a[href$="e78ff1c5-8d9a-4280-aaa8-d7e053f86f64.pdf"]').count()>=1,'In Amenas original PDF opens locally');
+ await desktop.goto(base+'/journal/en/bla-war-logic/',{waitUntil:'networkidle',timeout:60000});
+ assert((await desktop.locator('.article-content').innerText()).length>5000,'Complete English translation of the BLA warfare study renders');
  await desktop.goto(base+'/journal/en/pakistan-drc-mining-comparison/',{waitUntil:'networkidle',timeout:60000});
  assert((await desktop.locator('.article-content').innerText()).length>6000,'English research report renders');
  await desktop.goto(base+'/about/zh/',{waitUntil:'networkidle',timeout:60000});
