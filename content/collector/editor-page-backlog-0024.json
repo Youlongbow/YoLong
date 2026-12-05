@@ -1,13 +1,53 @@
 {
-  "collectionRunId": "47506568518",
+  "collectionRunId": "47511774288",
   "trialId": null,
-  "collectionObservedAt": "2026-12-05T09:54:26.175853+00:00",
+  "collectionObservedAt": "2026-12-05T10:55:40.226224+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T10:31:04.678Z",
+  "generated": "2026-12-05T10:56:29.271Z",
   "cohort": "backlog",
   "page": 24,
-  "pages": 346,
+  "pages": 349,
   "queue": [
+    {
+      "id": "bb468fbf8015f65f442c639e",
+      "title": "UN chief calls attack on Iran ‘miscalculation’",
+      "discoveryUrl": "https://www.dawn.com/news/2048460/un-chief-calls-attack-on-iran-miscalculation",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048460/un-chief-calls-attack-on-iran-miscalculation",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T02:50:14.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 44,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.324815023148147,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
     {
       "id": "e1982cb6c019e7ee386f1c68",
       "title": "Six officials martyred in Washuk attack",
@@ -40,7 +80,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.350312337962961,
+        "timeliness": 13.314953912037037,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -80,7 +120,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.268854004629631,
+        "timeliness": 13.233495578703703,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -92,6 +132,90 @@
       ],
       "similarHeadlineIds": [
         "275d4c68a507ffb6ca9457d8"
+      ]
+    },
+    {
+      "id": "ed2cf74ebd0ce7895be754db",
+      "title": "俄方称542架无人机夜间飞向莫斯科地区,前一晚曾称遭遇逾460架无人机袭击 - Avi-Go",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95LUNzTGJxUmNMMXk5cjhraHdqUjZvMXkzellVTW8walBpM0NXSFpydG9MMldHRjRKdW1DRk5SQXhYTXl3blJQM21HQ3paREZGSWE3bkVzZ1E2NkNPd2ZGdkV5NzJqb1FXV2NSay1GV2x5YWF1MC1RRXVLQUFPZw?oc=5",
+      "source": "Avi-Go",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95LUNzTGJxUmNMMXk5cjhraHdqUjZvMXkzellVTW8walBpM0NXSFpydG9MMldHRjRKdW1DRk5SQXhYTXl3blJQM21HQ3paREZGSWE3bkVzZ1E2NkNPd2ZGdkV5NzJqb1FXV2NSay1GV2x5YWF1MC1RRXVLQUFPZw?oc=5"
+      },
+      "published": "2026-11-30T04:36:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 44,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 9.472870578703704,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "2954730e77dc9334966cd124",
+      "title": "Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites - The National",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5",
+      "source": "The National",
+      "published": "2026-11-30T04:34:14.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDhaOTRWVlRQN0tJTzFMRDhfMndkSzg1d1hYSkJtVE1kNXEycjR4SDZsTW5EUmVQMXA3R0duQ0lDQ0M4ZnAzOUQzSVpGaWQxSUo3c1ZvekJ3WGsyNVJPVDBMa2VRLVk1Q2VtQ1pVdEltdGp0SjVlckgwREtpUDhYajdRY3lPWndhaDlvOW1CbGlPWGR0YzRwMElIVQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 44,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 9.469259467592593,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -127,7 +251,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 9.416307708333333,
+        "timeliness": 9.380949282407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -179,7 +303,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 9.416307708333333,
+        "timeliness": 9.380949282407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -231,7 +355,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.402904930555556,
+        "timeliness": 9.36754650462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -273,7 +397,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 9.374154930555555,
+        "timeliness": 9.338796504629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -318,7 +442,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 9.37096048611111,
+        "timeliness": 9.335602060185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -360,7 +484,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 9.254154930555556,
+        "timeliness": 9.21879650462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -429,7 +553,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.208460486111113,
+        "timeliness": 9.173102060185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -451,8 +575,8 @@
         "65c28d6847e7276a55271ec9",
         "457281bfeed85655eb777af9",
         "8d5d18337e846c02aebeb277",
-        "9de3dfd9601abbfb4d0974a8",
         "be201d363daef55d8c9bfbf0",
+        "9de3dfd9601abbfb4d0974a8",
         "da2d88944e491a57ae6c4a1c",
         "52eebb84e7cef9a29e7046e0",
         "2b40a88f19b1dd0b51a178a8",
@@ -524,7 +648,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.196886412037037,
+        "timeliness": 9.16152798611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -566,7 +690,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.126516041666667,
+        "timeliness": 9.091157615740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -616,7 +740,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 9.104293819444445,
+        "timeliness": 9.068935393518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -665,7 +789,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.061238263888889,
+        "timeliness": 9.025879837962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -715,7 +839,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.042395671296296,
+        "timeliness": 9.00703724537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -765,7 +889,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.981979004629629,
+        "timeliness": 8.946620578703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -807,7 +931,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 8.944918819444444,
+        "timeliness": 8.909560393518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -849,7 +973,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.878460486111111,
+        "timeliness": 8.843102060185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -871,8 +995,8 @@
         "65c28d6847e7276a55271ec9",
         "457281bfeed85655eb777af9",
         "8d5d18337e846c02aebeb277",
-        "9de3dfd9601abbfb4d0974a8",
         "be201d363daef55d8c9bfbf0",
+        "9de3dfd9601abbfb4d0974a8",
         "da2d88944e491a57ae6c4a1c",
         "52eebb84e7cef9a29e7046e0",
         "2b40a88f19b1dd0b51a178a8",
@@ -907,134 +1031,6 @@
         "191e00949b0099f798f74555",
         "12b0e3eee350c43bcb9a8f33",
         "cecda02e03768427f2825ff0"
-      ]
-    },
-    {
-      "id": "2a2a30688a8619c8cdfadf13",
-      "title": "Saudi-Houthi Port Attacks Intensify, Raising Red Sea Military Tensions - 파이낸셜뉴스",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xX096a0NocTl4YmFfcnFQYjlVeHVGUmF0eTl6U0ItVmdsTWdJcE5QWXY5THBsQkxGWG0xLWFXMHJuWWliV2VvdzBkU1BKb2xZUFRhRm5DVXU?oc=5",
-      "source": "파이낸셜뉴스",
-      "sourceHome": "https://en.fnnews.com",
-      "published": "2026-11-29T20:55:43+00:00",
-      "query": "Red Sea maritime incident",
-      "aliasIds": [],
-      "score": 44,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "en.fnnews.com",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 8.867789189814815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "24f55aa783e77b8ecfe42d6b",
-      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Devdiscourse",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNam5WUmxDRzgxVjJ4VmR4YVhXT0hvWTllaVJ0eGlzZUJfYm1BZVgyVGlwY0xxanFyTlpZdG9rTFRxYkZ0Z1ppcU81eXl1MzF5bm1TYkN6WUtOUzhKN0JzazBQTFVWa3c2YkJjS2J2ZmVxRWVKbGd6anl4Y0Fya0t5R1pySG1ra2hIQnBZTVZuenpDaTYyWFFvTlEtcUM5eWE2d3lQc2xESWJROWF4UWU0TzNDeF9MNTZwTEtLd1930gG-AUFVX3lxTE1qblZSbENHODFWMnhWZHhhWFdPSG9ZOWVpUnR4aXNlQl9ibUFlWDJUaXBjTHFqcXJOWll0b2tMVHFiRnRnWmlxTzV5eXUzMXlubVNiQ3pZS05TOEo3QnNrMFBMVVZrdzZiQmNLYnZmZXFFZUpsZ3pqeXhjQXJrS3lHWnJIbWtraEhCcFlNVm56ekNpNjJYUW9OUS1xQzl5YTZ3eVBzbERJYlE5YXhRZTRPM0N4X0w1NnBMS0t3X3c?oc=5",
-      "source": "Devdiscourse",
-      "published": "2026-11-29T19:07:55.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNam5WUmxDRzgxVjJ4VmR4YVhXT0hvWTllaVJ0eGlzZUJfYm1BZVgyVGlwY0xxanFyTlpZdG9rTFRxYkZ0Z1ppcU81eXl1MzF5bm1TYkN6WUtOUzhKN0JzazBQTFVWa3c2YkJjS2J2ZmVxRWVKbGd6anl4Y0Fya0t5R1pySG1ra2hIQnBZTVZuenpDaTYyWFFvTlEtcUM5eWE2d3lQc2xESWJROWF4UWU0TzNDeF9MNTZwTEtLd1930gG-AUFVX3lxTE1qblZSbENHODFWMnhWZHhhWFdPSG9ZOWVpUnR4aXNlQl9ibUFlWDJUaXBjTHFqcXJOWll0b2tMVHFiRnRnWmlxTzV5eXUzMXlubVNiQ3pZS05TOEo3QnNrMFBMVVZrdzZiQmNLYnZmZXFFZUpsZ3pqeXhjQXJrS3lHWnJIbWtraEhCcFlNVm56ekNpNjJYUW9OUS1xQzl5YTZ3eVBzbERJYlE5YXhRZTRPM0N4X0w1NnBMS0t3X3c?oc=5"
-      },
-      "aliasIds": [],
-      "score": 44,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 8.718066967592593,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "78d8592ffe2d19e78caa5cb5",
-        "94f4f1ed120f8c0f614f6125",
-        "c5dae1c7c5c5b420729eb97e",
-        "5fccdd89fe0cc231c1b65c94",
-        "cf9b6d26a67b296ba1708247"
-      ]
-    },
-    {
-      "id": "507dadeaa7eede446ee5beec",
-      "title": "沙特军队连续用自杀式无人机袭击也门萨那 造成平民伤亡 - 手机新浪网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05RXp6TkZLSVRSbnhuVHZuVmNoREUybEVPTmdyQVh1MG5icnBhZFlXUXkwdkdCbkZoOHh5YjNRaERjN0Y4QmZ0VlJmbFE2ODlvaW5JYmpFYlBKODhTLVNQR1g4eWxXMHM1czZDTnU2c1FqQVU?oc=5",
-      "source": "手机新浪网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05RXp6TkZLSVRSbnhuVHZuVmNoREUybEVPTmdyQVh1MG5icnBhZFlXUXkwdkdCbkZoOHh5YjNRaERjN0Y4QmZ0VlJmbFE2ODlvaW5JYmpFYlBKODhTLVNQR1g4eWxXMHM1czZDTnU2c1FqQVU?oc=5"
-      },
-      "published": "2026-11-29T18:59:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 44,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 8.70697900462963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
