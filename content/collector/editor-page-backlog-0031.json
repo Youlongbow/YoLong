@@ -1,13 +1,53 @@
 {
-  "collectionRunId": "47492840575",
+  "collectionRunId": "47501090887",
   "trialId": null,
-  "collectionObservedAt": "2026-12-05T07:13:00.456383+00:00",
+  "collectionObservedAt": "2026-12-05T08:50:47.446988+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-05T08:33:04.766Z",
+  "generated": "2026-12-05T08:51:54.894Z",
   "cohort": "backlog",
   "page": 31,
-  "pages": 336,
+  "pages": 338,
   "queue": [
+    {
+      "id": "aa5220277d7d72c204e13ac9",
+      "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
+      "discoveryUrl": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
+      "source": "DAWN",
+      "published": "2026-11-30T08:48:55.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 9.996073217592594,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
     {
       "id": "2af862cdba002e1b5fd941b3",
       "title": "In russia, oil refinery in Novoshakhtinsk and \"Samara\" oil terminal attacked and are on fire - social media - Ukranews",
@@ -35,7 +75,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 6.472269606481483,
+        "timeliness": 6.446188958333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -71,7 +111,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.467987199074074,
+        "timeliness": 6.441906550925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -108,13 +148,150 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.420857569444443,
+        "timeliness": 6.394776921296296,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "fdda0d06ac41a90a9e260328",
+      "title": "Saudi airstrikes kill two women and child in Yemen's Saada - Howl.Link",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05MkZnQnRUbk0yMG9ibFI3VHFTUXpGTF9XNDF0RXZYRllyWGQyTFNmcExHdFl1N1BkOUhj?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-11-30T14:47:28.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05MkZnQnRUbk0yMG9ibFI3VHFTUXpGTF9XNDF0RXZYRllyWGQyTFNmcExHdFl1N1BkOUhj?oc=5"
+      },
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 10.494059328703704,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "5272f44a8bb2965561c266ee",
+      "title": "Ukraine’s strike-reporting restrictions draw press freedom criticism - Operativ Məlumat Mərkəzi",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVloblM3Z3NxTXk3Ym91eUdWYUsxbFVxdWdRSkZhMVhMaGg5azdkYU45T1ZjV0w3RWxZUlVWOXdGTjRlVmRNLUplcC1FN3VscXBPcmFQei1qOGhQN0xfVVZWUXZ0aTlhVGdNUlkwZkJXU0VMUVhURlNPVF9wMlloeWJKQWMxSGdaa19Hc29yMjZuNDgzekhlRHZUcTkzYW5OSk5IY0ln?oc=5",
+      "source": "Operativ Məlumat Mərkəzi",
+      "published": "2026-11-30T14:36:41.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVloblM3Z3NxTXk3Ym91eUdWYUsxbFVxdWdRSkZhMVhMaGg5azdkYU45T1ZjV0w3RWxZUlVWOXdGTjRlVmRNLUplcC1FN3VscXBPcmFQei1qOGhQN0xfVVZWUXZ0aTlhVGdNUlkwZkJXU0VMUVhURlNPVF9wMlloeWJKQWMxSGdaa19Hc29yMjZuNDgzekhlRHZUcTkzYW5OSk5IY0ln?oc=5"
+      },
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 10.479082476851852,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "crossLanguageReviewIds": [
+        "3634e69f7cf3176a7b78c42d",
+        "5f1e35f0cd2fd3d05f6d6e3f",
+        "439f2e6e60d5a8c63b8a0f37",
+        "6e2bfc4a7fbebfe25783ec63",
+        "ec84f9eef7569424871da739",
+        "efc03bc81199104c94ee0649",
+        "9d5f68b38353029a126bdcef",
+        "4d20b680bcbee06d576ec351",
+        "ba4712f1b34dd68cbaf28400",
+        "039fd353ead1ab5e46da2531",
+        "d537c6662a150cb890ddda90",
+        "21d28ae8dbb31fadee22a9dc",
+        "904c45e031ebb2526707525a",
+        "67a2b481326681d0f2760653",
+        "9028b522a867fc15177bd14a",
+        "4007f36266595b926e6a75f8",
+        "303c4489d9a26b785c1e60e2",
+        "3f768dcf7ab991ba96cf825c",
+        "bc86702c40fb361473c8815e",
+        "1f8c40af6f8849703123a3ec",
+        "53d8ef3304ea6c7ae55c5e60",
+        "e1aef05d975cfff77799b3fd",
+        "92b694c5e8a9b551f69b72be",
+        "dd9aa19ac08732f3a94519cf",
+        "0b08c2180c38e2138ed27dbe",
+        "5b6329c619184277e6fa2af8",
+        "bce9e41bd6b00bfa739a19c4",
+        "c229fe6a72da8feb5cc687da",
+        "ce73cfebb40744a7d70cd3d6",
+        "76ff2069979ba1da42e92c58",
+        "29fd1d1daed17bc83e496929",
+        "98540e5b97641ee2f2aa6eb4",
+        "07526fef1d2a96a686d10f07",
+        "7b2a1c6f360d3924f3f9b1c2",
+        "20f70d892673c071ab39662a",
+        "3b04e50ca1f0ac3725268490",
+        "8f0cd012a561cb6b883779f2",
+        "0659951d37f10aa984d85614",
+        "35781133f28b7cf304e80798",
+        "e77e6c9a7c56a97c3fb3ac9e",
+        "4732e34ca7589eacbd833993",
+        "933cb7bbb31de26b1012551c",
+        "c646c6bd62385c506412b4ed",
+        "de7ef472b446c49b824746c6",
+        "4dfbacccbb6396c1c3608810",
+        "fb27de1bfe8f88b037985b57",
+        "72361c7c4979cc9bb51d9728",
+        "1818c0cbdb23932fed179fed",
+        "26dc3f026899d7089d3765a1",
+        "6f00aaff1a4b2da9c6f7f90d",
+        "66a3f07ec656d91b95ec672b",
+        "ad0fbe331ee6bb31657c1ec1",
+        "ab95b4364cb543700cb8d898"
       ]
     },
     {
@@ -150,7 +327,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.497061273148148,
+        "timeliness": 10.470980625000001,
         "focus": 0,
         "sourceReliability": null
       },
@@ -191,7 +368,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.45416775462963,
+        "timeliness": 10.428087106481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -232,7 +409,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.422987199074074,
+        "timeliness": 10.396906550925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -273,7 +450,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.38777886574074,
+        "timeliness": 10.361698217592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -314,7 +491,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.376436273148148,
+        "timeliness": 10.350355625,
         "focus": 0,
         "sourceReliability": null
       },
@@ -355,7 +532,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.366436273148148,
+        "timeliness": 10.340355624999999,
         "focus": 0,
         "sourceReliability": null
       },
@@ -396,7 +573,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.355788125,
+        "timeliness": 10.329707476851851,
         "focus": 0,
         "sourceReliability": null
       },
@@ -437,7 +614,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.333496458333334,
+        "timeliness": 10.307415810185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -478,7 +655,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.332292754629629,
+        "timeliness": 10.306212106481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -519,7 +696,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.324005717592593,
+        "timeliness": 10.297925069444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -560,7 +737,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.301598310185186,
+        "timeliness": 10.275517662037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -601,7 +778,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.285741828703705,
+        "timeliness": 10.259661180555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -642,7 +819,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.251274236111112,
+        "timeliness": 10.225193587962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -683,136 +860,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.222477939814814,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "53f8e104ae570f8295a6c12c",
-      "title": "Uganda truckers call off Nimule-Juba Highway strike after South Sudan vows compensation, security reforms - Daily Monitor",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMl8tUm9WLUZ6ejBtMnNRUkhfSElKcHVpcUF1dDVQSDd4VEhtRHZlZDV1Mm5QaTdhY2hPME1HTUVnaE9xMXhFR3ZqNGNEMGZCcGFvNnVZMXlFRWlHNmJNNmVnMEloU1hZZUdBWTNseGZiVTkzb0FMelNSNE4wdEVNQ0tHZkRYVkNqU3lfNWJFTWtrWmpKOVprMWhPTlc3eG9LZXFJTmF6RmJ1WFR0ZVRfQlhtVWZySllObDRrckJINmUzbUpxSW13d0NRbTMwZVpCZ2xLb3lQbWdqUEFEdnB5c3J6V20tSjd4UHBPSFFMd2Q?oc=5",
-      "source": "Daily Monitor",
-      "published": "2026-11-30T11:08:25.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMl8tUm9WLUZ6ejBtMnNRUkhfSElKcHVpcUF1dDVQSDd4VEhtRHZlZDV1Mm5QaTdhY2hPME1HTUVnaE9xMXhFR3ZqNGNEMGZCcGFvNnVZMXlFRWlHNmJNNmVnMEloU1hZZUdBWTNseGZiVTkzb0FMelNSNE4wdEVNQ0tHZkRYVkNqU3lfNWJFTWtrWmpKOVprMWhPTlc3eG9LZXFJTmF6RmJ1WFR0ZVRfQlhtVWZySllObDRrckJINmUzbUpxSW13d0NRbTMwZVpCZ2xLb3lQbWdqUEFEdnB5c3J6V20tSjd4UHBPSFFMd2Q?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.21590386574074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "crossLanguageReviewIds": [
-        "19d3ce7d45dc7be927d83579",
-        "a3f17c770319ccb4aefe7026",
-        "d7d5803cf6f2920de3996f9c",
-        "c74bc095059499c9cf21c40e"
-      ]
-    },
-    {
-      "id": "f2ef8a9ea89e3386d4bca36c",
-      "title": "Russia Says Strikes Hit Energy Sites Used by Ukraine’s Military - The Eastern Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzByeHlWb251M09zUmJMNlFtdm84NXZlLU9RUUQtWUNrcnBiWFVWZF9TUDZhSzlGZEc1R0ZkVUNQS0M3eENBLXF1aXJpMllRZmY1LU5yRUNmQzRRTGVWa1VvOExwSWxYLV9xTF9kQ3RZUUhBNnRaRWhDa3B3SjRQa3E0azJxRVNpR1ZpZll0OWNRNkNnUHJsODVNWQ?oc=5",
-      "source": "The Eastern Herald",
-      "published": "2026-11-30T10:51:42.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzByeHlWb251M09zUmJMNlFtdm84NXZlLU9RUUQtWUNrcnBiWFVWZF9TUDZhSzlGZEc1R0ZkVUNQS0M3eENBLXF1aXJpMllRZmY1LU5yRUNmQzRRTGVWa1VvOExwSWxYLV9xTF9kQ3RZUUhBNnRaRWhDa3B3SjRQa3E0azJxRVNpR1ZpZll0OWNRNkNnUHJsODVNWQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.192686273148148,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "6ff9c408df9428e75eadd5ef",
-      "title": "Russian Strikes on Energy Infrastructure Deepen Ukraine’s Power Crisis - Oj - Odessa Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjZyWFBVM3cxWHRHM0FYVnFialBjbTdEX1h4bjhvSVl4TDhoLUt3aHhEMUNEVXNTT2tPU2lsaGNSc0JJZEIxWXZlMDBKd1dHaEQ0cEdQcHhNdDF0d3JrQ0hqb183QUVRalEtVEpTZjAzWDhnRTdrMVVVN3hsNk45LWx3VlNPRU0?oc=5",
-      "source": "Odessa Journal",
-      "published": "2026-11-30T10:22:52.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjZyWFBVM3cxWHRHM0FYVnFialBjbTdEX1h4bjhvSVl4TDhoLUt3aHhEMUNEVXNTT2tPU2lsaGNSc0JJZEIxWXZlMDBKd1dHaEQ0cEdQcHhNdDF0d3JrQ0hqb183QUVRalEtVEpTZjAzWDhnRTdrMVVVN3hsNk45LWx3VlNPRU0?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.152639976851852,
+        "timeliness": 10.196397291666667,
         "focus": 0,
         "sourceReliability": null
       },
