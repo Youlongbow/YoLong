@@ -249,7 +249,7 @@ function researchContents(body){
 }
 function researchCard(a,isLegacy){
  const title=a.title || a[lang==='zh'?'titleZh':'titleEn'];
- const href=isLegacy?a.url:'/journal/'+lang+'/'+a.slug+'/';
+ const href=a.slug?'/journal/'+lang+'/'+a.slug+'/':(lang==='en'?a.localUrlEn:a.localUrlZh)||'/journal/'+lang+'/';
  const slugKey=a.slug||'';
  const covers={
   'pakistan-drc-mining-comparison':{src:'/assets/media/notion/c9f09efa-e0fa-4c2a-90c5-e436d392e74d.webp',kind:'photo',
