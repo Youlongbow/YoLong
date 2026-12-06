@@ -1,11 +1,12 @@
 {
-  "run_id": "46357625487",
+  "run_id": "47640598673",
   "changed_slugs": [
-    "highland-valley-copper-strike-court-bars-port-picket"
+    "auto-000e700d8be492389c73591b",
+    "auto-13719b3e7e9d4a7210d24b50"
   ],
   "checked": [
     {
-      "slug": "highland-valley-copper-strike-court-bars-port-picket",
+      "slug": "auto-000e700d8be492389c73591b",
       "checks": {
         "production": {
           "zh": {
@@ -19,24 +20,64 @@
           "zh": {
             "visible": true,
             "matching_items": 1,
-            "archive_total": 149
+            "archive_total": 375
           },
           "en": {
             "visible": true,
             "matching_items": 1,
-            "archive_total": 149
+            "archive_total": 375
           }
         },
         "preview": {
           "zh": {
             "visible": true,
             "matching_items": 1,
-            "archive_total": 149
+            "archive_total": 375
           },
           "en": {
             "visible": true,
             "matching_items": 1,
-            "archive_total": 149
+            "archive_total": 375
+          }
+        }
+      },
+      "published": true,
+      "production_published": true,
+      "preview_published": true
+    },
+    {
+      "slug": "auto-13719b3e7e9d4a7210d24b50",
+      "checks": {
+        "production": {
+          "zh": {
+            "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+          },
+          "en": {
+            "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+          }
+        },
+        "www": {
+          "zh": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 375
+          },
+          "en": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 375
+          }
+        },
+        "preview": {
+          "zh": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 375
+          },
+          "en": {
+            "visible": true,
+            "matching_items": 1,
+            "archive_total": 375
           }
         }
       },
