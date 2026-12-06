@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-06T05:04:27.538888+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T05:34:54.023Z",
+  "generated": "2026-12-06T06:03:23.862Z",
   "page": 6,
   "pages": 693,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.83516199074074,
+        "timeliness": 17.795502245370372,
         "focus": 15,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.652870324074073,
+        "timeliness": 18.613210578703704,
         "focus": 15,
         "sourceReliability": null
       },
@@ -145,7 +145,7 @@
       "score": 48,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -161,7 +161,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.004583287037036,
+        "timeliness": 17.964923541666668,
         "focus": 15,
         "sourceReliability": null
       },
@@ -240,7 +240,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.31553236111111,
+        "timeliness": 14.275872615740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -287,7 +287,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.31553236111111,
+        "timeliness": 14.275872615740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -334,7 +334,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.31553236111111,
+        "timeliness": 14.275872615740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -377,7 +377,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.31553236111111,
+        "timeliness": 14.275872615740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -424,7 +424,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.139421250000002,
+        "timeliness": 14.09976150462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -467,9 +467,50 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.951874953703705,
+        "timeliness": 19.912215208333333,
         "focus": 0,
         "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "bc3fa07ad0feae96d44e559d",
+      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
+      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T08:20:22.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 14.190455949074074,
+        "focus": 0,
+        "sourceReliability": 6
       },
       "signals": [
         "personnel-security",
@@ -490,7 +531,7 @@
       "published": "2026-12-05T23:36:03.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 75,
+      "score": 74,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -509,7 +550,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.50189810185185,
+        "timeliness": 19.462238356481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -697,7 +738,7 @@
       "published": "2026-12-05T23:36:03.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 75,
+      "score": 74,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -716,7 +757,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.50189810185185,
+        "timeliness": 19.462238356481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -907,7 +948,7 @@
       "published": "2026-12-05T23:36:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 75,
+      "score": 74,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -926,7 +967,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.50182865740741,
+        "timeliness": 19.462168912037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1104,47 +1145,6 @@
       ]
     },
     {
-      "id": "bc3fa07ad0feae96d44e559d",
-      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
-      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T08:20:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 75,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 14.230115694444443,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
-      ]
-    },
-    {
       "id": "12a46d81740f45407ea295bc",
       "title": "Militants seize 30 hostages in Pakistan mine attack - Borneo Bulletin",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYy1BOWNrbDRXNmJxM3g0NjRRRHNTWXgzMVV1NDh4eURWWDdlckttcG9XVnpxZG4wMTBMYjBXTGNhWkIxRWpKWGhFUzViU3lWSTd0RzdZU2l6SnF4cGhxdG95aFhaU1dSb2pwZVRMTXphakZya2YxNDFHeGNYSlNCdzhtSGxsdUM4UVE?oc=5",
@@ -1177,7 +1177,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.38053236111111,
+        "timeliness": 19.34087261574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1379,7 +1379,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.34905087962963,
+        "timeliness": 19.309391134259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1581,7 +1581,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.190717546296295,
+        "timeliness": 19.151057800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1784,7 +1784,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.154374953703705,
+        "timeliness": 19.114715208333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1993,7 +1993,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.14930550925926,
+        "timeliness": 19.10964576388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2196,7 +2196,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.14131939814815,
+        "timeliness": 19.101659652777776,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2239,7 +2239,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.120347175925925,
+        "timeliness": 19.080687430555557,
         "focus": 0,
         "sourceReliability": null
       },
