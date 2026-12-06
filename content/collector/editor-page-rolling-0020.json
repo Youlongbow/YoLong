@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-06T03:57:23.132454+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T03:58:47.050Z",
+  "generated": "2026-12-06T04:38:43.302Z",
   "cohort": "rolling",
   "page": 20,
-  "pages": 198,
+  "pages": 197,
   "queue": [
     {
       "id": "5a61aaba8e6955392e2df065",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.557936273148147,
+        "timeliness": 14.502556458333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,13 +83,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.557936273148147,
+        "timeliness": 14.502556458333334,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8a75f8f317dfed6dc6f59b68",
+      "title": "JUI-F protests across Sindh, threatens nationwide blockades from Dec 7",
+      "discoveryUrl": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T05:45:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 14.092787939814816,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -106,7 +146,7 @@
       "published": "2026-12-03T10:36:48.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -125,7 +165,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.553028865740743,
+        "timeliness": 14.497649050925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -148,7 +188,7 @@
       "published": "2026-12-03T10:29:58.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -167,7 +207,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.543538125000001,
+        "timeliness": 14.488158310185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -196,7 +236,7 @@
       "published": "2026-12-03T09:58:50.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -215,7 +255,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.500297384259259,
+        "timeliness": 14.444917569444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -362,46 +402,6 @@
       ]
     },
     {
-      "id": "8a75f8f317dfed6dc6f59b68",
-      "title": "JUI-F protests across Sindh, threatens nationwide blockades from Dec 7",
-      "discoveryUrl": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T05:45:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.148167754629629,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
       "id": "cfd335e1de8b0222d4047c2a",
       "title": "BLA-BLF attacks force China to shift Gwadar operations to Karachi, dealing fresh blow to CPEC - Lokmat Times",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDhPR3I5QS1MeHVnZzBfZ2F4dWRYN3RJUEl3d2Iyem80cjlJU3E1bDhoOEFrT2U5R2E5eXpjcU5LekdMZ1JmUGZIa21KZmk5V25HWE1Rc1o3cVpXOUx1NWFNVThCSHpVdG11cmhmdlNCZjJ2VG5iZVNnNkZHWHFfV0NHT3pzNV9GdGsyMGo5aEFpY2RBSHFQcGJILWRHZVVoVlQzaEdUdXRMODhTT0NrOWk5TWNqcVdxaUlhd1l5WlJkWUlMWDZzWWFFQnd0cEdMRHAzYjlfdmdnY03SAeIBQVVfeXFMTmJvbVNoRHRRVG5TT1pCeGlSUnZDWXVMYVRORngxYU5EY3d3ajJXajdCTUJEbDUyTG9MRnNOVXhoSWJYZ1pON2RzZG13MHFDTERyVnZwdVNlSW5BSF83Y0Q1SHhjdFBwZkZQeFlkSGJyMUFlY3pjbnFCMUo5UWVCSmdyNWpMa1YxR2dIYmwzRm9jbUwwa19YOUNpT29vOEdOa1M5VWJrbllzX1ZqMERVWjlMSGZFbVh4T09UU3U5aFpXOXdULWo0SEtVMnM2TlE4Z2owME9iYkdwajJfX3duMnV1dw?oc=5",
@@ -434,7 +434,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.47441775462963,
+        "timeliness": 14.419037939814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -476,7 +476,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.444186273148148,
+        "timeliness": 14.388806458333335,
         "focus": 10,
         "sourceReliability": null
       },
@@ -521,7 +521,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.437936273148146,
+        "timeliness": 14.382556458333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -563,7 +563,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.432473310185184,
+        "timeliness": 14.37709349537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -608,7 +608,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.424209421296297,
+        "timeliness": 14.36882960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -663,7 +663,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.424209421296297,
+        "timeliness": 14.36882960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -718,7 +718,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.424209421296297,
+        "timeliness": 14.36882960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -773,7 +773,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.402473310185187,
+        "timeliness": 14.34709349537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -815,7 +815,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.394487199074074,
+        "timeliness": 14.339107384259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -995,7 +995,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.392264976851852,
+        "timeliness": 14.336885162037039,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1175,7 +1175,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.368075162037037,
+        "timeliness": 14.31269534722222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1220,7 +1220,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.354857569444444,
+        "timeliness": 14.299477754629631,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1262,7 +1262,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.340806643518519,
+        "timeliness": 14.285426828703702,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1445,7 +1445,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.335251087962963,
+        "timeliness": 14.27987127314815,
         "focus": 10,
         "sourceReliability": null
       },
