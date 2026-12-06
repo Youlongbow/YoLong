@@ -1,13 +1,103 @@
 {
-  "collectionRunId": "47591071737",
+  "collectionRunId": "47600400078",
   "trialId": null,
-  "collectionObservedAt": "2026-12-06T01:04:25.523508+00:00",
+  "collectionObservedAt": "2026-12-06T02:53:08.144474+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T02:37:32.509Z",
+  "generated": "2026-12-06T02:54:16.852Z",
   "cohort": "rolling",
   "page": 14,
-  "pages": 198,
+  "pages": 199,
   "queue": [
+    {
+      "id": "187deb74cf1ff6388e3ae11d",
+      "title": "Reports: Ukrainian Drone Attack on the Volga Region - blue News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmNhaW1JaWxmaW5xTTl2QlBMemtFTHRDWDRoWldsbGRHdVZZLWdYXzluQ3BFeVhJcmc3Ny1HWjJfQkVwY21NYXlROFVSNHpvR0YxTnQzczlOLS1aM2tGVlRxamdzNDBsdXl5WnJvdDZRLTJXVWU4Z21yX094eE95X3gxeVhvVTZEQmRZeHpEYmpsS0xKclM0?oc=5",
+      "source": "blue News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmNhaW1JaWxmaW5xTTl2QlBMemtFTHRDWDRoWldsbGRHdVZZLWdYXzluQ3BFeVhJcmc3Ny1HWjJfQkVwY21NYXlROFVSNHpvR0YxTnQzczlOLS1aM2tGVlRxamdzNDBsdXl5WnJvdDZRLTJXVWU4Z21yX094eE95X3gxeVhvVTZEQmRZeHpEYmpsS0xKclM0?oc=5"
+      },
+      "published": "2026-12-04T11:42:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 16.73415726851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "12a43f2288dcfda88d149ce7"
+      ],
+      "similarHeadlineIds": [
+        "12a43f2288dcfda88d149ce7"
+      ]
+    },
+    {
+      "id": "ede39c3437362f9dd05613f6",
+      "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies - The New York Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5",
+      "source": "The New York Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw?oc=5"
+      },
+      "published": "2026-12-04T11:19:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.701958194444444,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "cbcb49826397d4f0116d6576",
       "title": "Drone Attack on HMS Prince of Wales Revealed - Defence Eye",
@@ -41,7 +131,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.710301435185187,
+        "timeliness": 16.687050787037037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "d3b186088d472005f34b9950",
+      "title": "中东局势骤然紧张！美军第三艘航母火速驰援中东 伊朗再度发动无人机袭击 - FX168财经",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd05nTXhRZGc3QXVxTWxNME1OQmJFalNCMk5ud0FScGZfTEFLWnkzazdEWjFyNjZPY2xrZ0taSGZuYkh3SGR0aENscXpHZmp3aldCQ185OUJOZUlBRVBXMUlmTXlmeEt2TmZINHJsM2lLb3Z0TnZJTkl4Z18waUxnaDhaQW0?oc=5",
+      "source": "FX168财经",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd05nTXhRZGc3QXVxTWxNME1OQmJFalNCMk5ud0FScGZfTEFLWnkzazdEWjFyNjZPY2xrZ0taSGZuYkh3SGR0aENscXpHZmp3aldCQ185OUJOZUlBRVBXMUlmTXlmeEt2TmZINHJsM2lLb3Z0TnZJTkl4Z18waUxnaDhaQW0?oc=5"
+      },
+      "published": "2026-12-04T10:57:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 16.67075449074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +215,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.671273657407408,
+        "timeliness": 16.64802300925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +257,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.649468101851852,
+        "timeliness": 16.626217453703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +299,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.64148199074074,
+        "timeliness": 16.618231342592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -209,7 +341,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.63713013888889,
+        "timeliness": 16.61387949074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -251,7 +383,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.573426435185183,
+        "timeliness": 16.550175787037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -274,7 +406,7 @@
       "published": "2026-12-04T08:45:06.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 52,
+      "score": 51,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -293,7 +425,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.51071810185185,
+        "timeliness": 16.487467453703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -316,7 +448,7 @@
       "published": "2026-12-04T08:39:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 52,
+      "score": 51,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -335,7 +467,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.50224587962963,
+        "timeliness": 16.47899523148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -405,7 +537,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.482801435185184,
+        "timeliness": 16.45955078703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -447,7 +579,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.48148199074074,
+        "timeliness": 16.458231342592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -489,7 +621,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.475787546296296,
+        "timeliness": 16.452536898148146,
         "focus": 10,
         "sourceReliability": null
       },
@@ -537,7 +669,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.46224587962963,
+        "timeliness": 16.43899523148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -579,7 +711,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.448079212962963,
+        "timeliness": 16.424828564814813,
         "focus": 10,
         "sourceReliability": null
       },
@@ -621,7 +753,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.42585699074074,
+        "timeliness": 16.40260634259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -663,7 +795,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.41196810185185,
+        "timeliness": 16.388717453703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -733,7 +865,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.407685694444446,
+        "timeliness": 16.384435046296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -775,133 +907,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.388403287037036,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "62ef6240bc9dd9a645a61207",
-      "title": "在科韦利，一架俄罗斯无人机袭击了一家企业， 造成民宅受损 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjFVY3g1M3dWbnZOdWxpbTdhbWllR1NIREJVMWk5eEtVR2o5aWdHMnZ5c3pLTG1NZmwwdktWdjc4NEdjSjlad0xEeWZXenktM1dteDlxQlFpWlg4dE9XeEhFZ1JzOTl0bWd1UXgzbTJuanQ0ZnpmZUo2V1ZQZWZabU1zRTh1QnMtNGdXajVNTTBGTmJBMVZEclpadi0?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjFVY3g1M3dWbnZOdWxpbTdhbWllR1NIREJVMWk5eEtVR2o5aWdHMnZ5c3pLTG1NZmwwdktWdjc4NEdjSjlad0xEeWZXenktM1dteDlxQlFpWlg4dE9XeEhFZ1JzOTl0bWd1UXgzbTJuanQ0ZnpmZUo2V1ZQZWZabU1zRTh1QnMtNGdXajVNTTBGTmJBMVZEclpadi0?oc=5"
-      },
-      "published": "2026-12-04T07:15:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.385579212962963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "41f365944581141a36cf9940",
-      "title": "无人机连夜袭击俄罗斯工业中心地带，一处军火库附近燃起大火。 - L'Unione Sarda",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOYUowV1VTV2hmWU9TYy1GOUVOWkdtMTR0aDJNUW5PdzZXYTU5WFF1eldkVkwzQVhxSmZHZWVFMl9vSXNySkZHQU5iZkJTZXBnQmYxS3RqSGFhSXQtNEk2eGROemM4QXkwc3VUc0lLc1BNZFRvUVFfRE9Tdjl2c1RRb05MZXlYNVBSd29SckdFeWhHWDVMODVhS2hvTEIxZGdFYkx1WV83bnpjSGwwU0d3ZGtFREo3YTY4amZkUE5wdjh5dHhZS0h4b3BJWGZhSTBleXJFek1WOTlTQlFoQW9FZjBIMUxoVjR0X3pJYXVSZWN1azQ5VW5iNzM0V19BTWY1bm5kRE1nTThySjVZeFdnWHNqVjZVN3BJT29PNmZuX0o3UUo4QlpqUW1nWDR6MGtUMEtwYlo5YUg4YTRqNkR3bllEN0hJYm9sT0dPV09yOFZlN3lDbE9raFJZRklybFA0bXZFX051eldaX0FHRkNsbFpyX3pfdHRiM3RyVUZNOWUyaWsxQzJPNGRIOXJIRnRVbk53UE1lNllhLTl2bllEalZ6LUFlSklWTklJSXN30gG2A0FVX3lxTE9iVEdueVBMcWJuX0E5T0lxVV9vT3J1NThidVBpaTl5U2oyamlYb3JYWmc2aVpvcTZJYjZZUmNaTmdrRDBqb0hiRkVxcERaUm10cmNYQ1NZWDhlbG50ZGpmdU9kdnpmU2stZHdLVmtkcDJSV3FfOFY0YjJwZTNfSWJ0NFNSb1lrd3lQaHkyeTBhc3VPc21OaWI1ZmxkUDB6M2ZfeUdrZEJCU0taQUVPTkpoemJvQmlIMUVaWmI1VHhvZGZXaTlKdHJMR0s2N1ZBUGd1MWh1RDNCaF8wTjhHb0xCQWpHbF9mMXd5ZDlpTHl6SExScjlEZ3RKcmNsT2UyNnJha25EbEk1T2JOMEFlaklQODhCQWRoYm9SV0lsdGZqWnFBcC03bnZ3NGV6UnRraElwdUkyMjJFTjFiV05Bbm5nU2o0SkhzdGhfUVl6a0dadXRqNXY2Q2JaWk1HcENPWFQ1cmswd0x1bWxubm45eVdRWWtTczAtZHg0YWFXWlI2WE9iS2ExMDdUenA5SGZGQ2FWdzZkVDF3cEFjY3k1WXctRUFZQ1NLYkZSd3FRWUZZMF9uTXlRUQ?oc=5",
-      "source": "L'Unione Sarda",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOYUowV1VTV2hmWU9TYy1GOUVOWkdtMTR0aDJNUW5PdzZXYTU5WFF1eldkVkwzQVhxSmZHZWVFMl9vSXNySkZHQU5iZkJTZXBnQmYxS3RqSGFhSXQtNEk2eGROemM4QXkwc3VUc0lLc1BNZFRvUVFfRE9Tdjl2c1RRb05MZXlYNVBSd29SckdFeWhHWDVMODVhS2hvTEIxZGdFYkx1WV83bnpjSGwwU0d3ZGtFREo3YTY4amZkUE5wdjh5dHhZS0h4b3BJWGZhSTBleXJFek1WOTlTQlFoQW9FZjBIMUxoVjR0X3pJYXVSZWN1azQ5VW5iNzM0V19BTWY1bm5kRE1nTThySjVZeFdnWHNqVjZVN3BJT29PNmZuX0o3UUo4QlpqUW1nWDR6MGtUMEtwYlo5YUg4YTRqNkR3bllEN0hJYm9sT0dPV09yOFZlN3lDbE9raFJZRklybFA0bXZFX051eldaX0FHRkNsbFpyX3pfdHRiM3RyVUZNOWUyaWsxQzJPNGRIOXJIRnRVbk53UE1lNllhLTl2bllEalZ6LUFlSklWTklJSXN30gG2A0FVX3lxTE9iVEdueVBMcWJuX0E5T0lxVV9vT3J1NThidVBpaTl5U2oyamlYb3JYWmc2aVpvcTZJYjZZUmNaTmdrRDBqb0hiRkVxcERaUm10cmNYQ1NZWDhlbG50ZGpmdU9kdnpmU2stZHdLVmtkcDJSV3FfOFY0YjJwZTNfSWJ0NFNSb1lrd3lQaHkyeTBhc3VPc21OaWI1ZmxkUDB6M2ZfeUdrZEJCU0taQUVPTkpoemJvQmlIMUVaWmI1VHhvZGZXaTlKdHJMR0s2N1ZBUGd1MWh1RDNCaF8wTjhHb0xCQWpHbF9mMXd5ZDlpTHl6SExScjlEZ3RKcmNsT2UyNnJha25EbEk1T2JOMEFlaklQODhCQWRoYm9SV0lsdGZqWnFBcC03bnZ3NGV6UnRraElwdUkyMjJFTjFiV05Bbm5nU2o0SkhzdGhfUVl6a0dadXRqNXY2Q2JaWk1HcENPWFQ1cmswd0x1bWxubm45eVdRWWtTczAtZHg0YWFXWlI2WE9iS2ExMDdUenA5SGZGQ2FWdzZkVDF3cEFjY3k1WXctRUFZQ1NLYkZSd3FRWUZZMF9uTXlRUQ?oc=5"
-      },
-      "published": "2026-12-04T07:02:46.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.36858847222222,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3905d646fbf70845b3f524f1",
-      "title": "Five dead in drone attack on Kiev shopping centre - Qatar Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUZ3TEpZR1l2M2RxcjJZMUY0dXFnS21XQzJGa0U1TmUtN2ZBMDgtanM0VGpleFJScHpmSUFqVUFvWDdTaUFWM2RMZkw5ajNLcU90a0xxU1lISjY3SXczTEgteDhnTXJkX0NMY1dGSThLTmh1SHU1TW9YU1Y1dEFHbTVZSXNlNjE4TkRyMjFiZEVSaXVPUThfNldqMHRvZTFHYUE?oc=5",
-      "source": "Qatar Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUZ3TEpZR1l2M2RxcjJZMUY0dXFnS21XQzJGa0U1TmUtN2ZBMDgtanM0VGpleFJScHpmSUFqVUFvWDdTaUFWM2RMZkw5ajNLcU90a0xxU1lISjY3SXczTEgteDhnTXJkX0NMY1dGSThLTmh1SHU1TW9YU1Y1dEFHbTVZSXNlNjE4TkRyMjFiZEVSaXVPUThfNldqMHRvZTFHYUE?oc=5"
-      },
-      "published": "2026-12-04T06:49:21.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.349954212962963,
+        "timeliness": 16.365152638888887,
         "focus": 10,
         "sourceReliability": null
       },
