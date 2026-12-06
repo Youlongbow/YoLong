@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-06T01:04:25.523508+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T02:17:39.102Z",
+  "generated": "2026-12-06T02:37:32.509Z",
   "page": 6,
   "pages": 682,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.109153912037037,
+        "timeliness": 18.081412546296296,
         "focus": 15,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.92686224537037,
+        "timeliness": 18.89912087962963,
         "focus": 15,
         "sourceReliability": null
       },
@@ -158,7 +158,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.278575208333333,
+        "timeliness": 18.25083384259259,
         "focus": 15,
         "sourceReliability": null
       },
@@ -234,7 +234,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.413413171296295,
+        "timeliness": 14.385671805555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -242,47 +242,6 @@
         "personnel-security",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "bc3fa07ad0feae96d44e559d",
-      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
-      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T08:20:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 76,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 14.50410761574074,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
       ]
     },
     {
@@ -318,7 +277,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.775820578703705,
+        "timeliness": 19.748079212962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -505,7 +464,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.654524282407408,
+        "timeliness": 19.626782916666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -692,7 +651,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.623042800925926,
+        "timeliness": 19.595301435185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -847,6 +806,47 @@
       ]
     },
     {
+      "id": "bc3fa07ad0feae96d44e559d",
+      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
+      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T08:20:22.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 14.476366250000002,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
+      ]
+    },
+    {
       "id": "f38348c3a399778847c7d65e",
       "title": "Pakistan announces all attackers dead in mining camp attack that killed 8 hostages - Daily Express US",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXlZQ1o2Q3MtdU0yTS1JVGdPbjJKZHZkT3dDOVh6MWhMVTJXTG1OMjhjeEhTeG81LVBsenBDVDBRWEZ5RzdwZWFmLWp5dGxvdThyQ2VJNy1yMTdkSFpBaHFlSmllaFgwRGlHcThWUXh0SWxQSC1Ya01YZW42TkpsdnNaSmhweDkzR2w1OWNHZ9IBlAFBVV95cUxPa0VnZnlFdGlseFRCVmV0V1pPRElhNDRjaW1md1R0T1IxM3M0UXNFV2dpMmZaTERuZXYyV0dFd2hwbzh3V0dxM0x2WlQ3WUFMci11RDFuM2p5bGJOaUxuaG50amdxYWQtcm9ORVU4RHBMSmhXanRfSmRSWnRDSlhXQTlDcEhhcS1oSktQZHJNQXM3eWJZ?oc=5",
@@ -879,7 +879,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.46470946759259,
+        "timeliness": 19.436968101851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1067,7 +1067,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.428366875000002,
+        "timeliness": 19.40062550925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1261,7 +1261,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.423297430555557,
+        "timeliness": 19.395556064814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1449,7 +1449,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.415311319444445,
+        "timeliness": 19.387569953703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1492,7 +1492,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.378945578703703,
+        "timeliness": 19.351204212962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1681,7 +1681,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.35163076388889,
+        "timeliness": 19.323889398148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1881,7 +1881,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.33040391203704,
+        "timeliness": 19.302662546296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1923,7 +1923,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.322464097222223,
+        "timeliness": 19.29472273148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2113,7 +2113,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.30112150462963,
+        "timeliness": 19.27338013888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2309,7 +2309,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.295033541666665,
+        "timeliness": 19.267292175925927,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2499,7 +2499,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.29387613425926,
+        "timeliness": 19.26613476851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2689,7 +2689,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.201445578703705,
+        "timeliness": 19.173704212962964,
         "focus": 0,
         "sourceReliability": null
       },
