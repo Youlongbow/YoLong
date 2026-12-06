@@ -3,48 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-06T14:02:42.414457+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T14:03:11.311Z",
+  "generated": "2026-12-06T14:04:47.080Z",
   "page": 274,
   "pages": 728,
   "queue": [
-    {
-      "id": "50852707e209507fcac185df",
-      "title": "UBL says internal probe launched after US moves against bank’s UAE branches over Iran-linked allegations",
-      "discoveryUrl": "https://www.dawn.com/news/2048721/ubl-says-internal-probe-launched-after-us-moves-against-banks-uae-branches-over-iran-linked-allegations",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048721/ubl-says-internal-probe-launched-after-us-moves-against-banks-uae-branches-over-iran-linked-allegations",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T07:03:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 19,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 13.417606527777778,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
     {
       "id": "daed8a5dccaea41519d13d41",
       "title": "Pakistan reaffirms solidarity with Saudi Arabia, seeks peace, stability in Yemen",
@@ -77,7 +39,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.349157453703704,
+        "timeliness": 13.346933564814815,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -115,7 +77,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.303439861111112,
+        "timeliness": 13.301215972222224,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -153,7 +115,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.196657453703704,
+        "timeliness": 13.194433564814815,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -195,7 +157,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.17082412037037,
+        "timeliness": 13.16860023148148,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -233,7 +195,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.056055601851853,
+        "timeliness": 13.053831712962964,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -271,11 +233,52 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.02869449074074,
+        "timeliness": 13.026470601851852,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": []
+    },
+    {
+      "id": "9280a24f9f671411f06591b2",
+      "title": "China Tightens Overseas Investment as Tech Rivalry Grows - Serrari Group",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9IMVd3cHo1YmRkWXRlRXlqa285U25CSEtMbUxTSVlzZ3B0Ql9JanhpcUx5NXcyLXhNa0t0RHhDek0wZWxLX3NneWlnbmpEYncxbnFLZFF6dENDQjR1bGVXTy1IMmppc0JDZjgwZ3dnWkhGeDBFQ3pPdld3bnJ3ckJJUVl5VjhPbmc?oc=5",
+      "source": "Serrari Group",
+      "published": "2026-12-01T08:03:45.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9IMVd3cHo1YmRkWXRlRXlqa285U25CSEtMbUxTSVlzZ3B0Ql9JanhpcUx5NXcyLXhNa0t0RHhDek0wZWxLX3NneWlnbmpEYncxbnFLZFF6dENDQjR1bGVXTy1IMmppc0JDZjgwZ3dnWkhGeDBFQ3pPdld3bnJ3ckJJUVl5VjhPbmc?oc=5"
+      },
+      "aliasIds": [],
+      "score": 19,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 9.498901157407408,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
+      ]
     },
     {
       "id": "6af7ad0676de11c4dd1ea548",
@@ -309,7 +312,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.496680601851851,
+        "timeliness": 9.494456712962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -350,7 +353,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -397,7 +400,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -438,7 +441,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -479,7 +482,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -520,7 +523,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -561,7 +564,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -608,7 +611,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -649,7 +652,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.495916712962963,
+        "timeliness": 9.493692824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -690,7 +693,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.491425972222222,
+        "timeliness": 9.489202083333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -731,7 +734,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 9.488879675925926,
+        "timeliness": 9.486655787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -772,7 +775,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 9.48718986111111,
+        "timeliness": 9.484965972222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -813,7 +816,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.485500046296297,
+        "timeliness": 9.483276157407408,
         "focus": 0,
         "sourceReliability": null
       },
