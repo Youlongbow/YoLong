@@ -169,7 +169,19 @@ for(const lang of ['zh','en']){
   redirects.push('/p/'+id(module.sourceId)+' /training/'+lang+'/'+module.slug+'/ 301');
  }
 }
-writeFileSync('dist/_redirects',redirects.join('\n')+'\n');
+// Ignore missing legacy IDs and deduplicate by source path.
+const uniqueRedirects=new Map();
+for(const rule of redirects){
+ const [source,target,status]=rule.trim().split(/\s+/);
+ if(source==='/p/'||!source||!target)continue;
+ if(uniqueRedirects.has(source)){
+  if(uniqueRedirects.get(source)!==rule)console.warn('REDIRECT_CONFLICT',source,uniqueRedirects.get(source),rule);
+  continue;
+ }
+ uniqueRedirects.set(source,rule);
+}
+writeFileSync('dist/_redirects',[...uniqueRedirects.values()].join('\n')+'\n');
+console.log('REDIRECTS_VALIDATED',uniqueRedirects.size);
 
 writeFileSync('dist/robots.txt','User-agent: *\nDisallow: /\n');
 // Produce crawlable per-route HTML, canonical URLs, structured data and sitemap.
