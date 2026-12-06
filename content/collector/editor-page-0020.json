@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-06T08:52:41.580373+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T09:04:25.346Z",
+  "generated": "2026-12-06T09:33:34.170Z",
   "page": 20,
   "pages": 706,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.061770439814815,
+        "timeliness": 18.021233194444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -66,7 +66,7 @@
       "score": 58,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.036423217592592,
+        "timeliness": 17.995885972222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -108,7 +108,7 @@
       "score": 58,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.025057476851853,
+        "timeliness": 17.984520231481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -166,7 +166,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.924525069444446,
+        "timeliness": 17.883987824074076,
         "focus": 10,
         "sourceReliability": null
       },
@@ -208,7 +208,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.880265810185186,
+        "timeliness": 17.839728564814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -256,7 +256,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.880265810185186,
+        "timeliness": 17.839728564814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -304,7 +304,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.740937106481482,
+        "timeliness": 17.700399861111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -346,7 +346,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.57748803240741,
+        "timeliness": 17.536950787037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -413,7 +413,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.826099143518519,
+        "timeliness": 12.78556189814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -460,10 +460,10 @@
         "046f33dca523e19833db5cff",
         "5b7d7f3c067c616e39d52970",
         "b6ca0a02ee2ec2392f6e0218",
+        "0eccfa1f424984daacdcf3ac",
         "625f632ed3a9690bcb3ebf73",
         "9497c648a9da43483646af29",
         "07ab874bad4f229b28337c6c",
-        "0eccfa1f424984daacdcf3ac",
         "ca1afa2fcba055f984a6f36e",
         "a4661c14dfd45af9337163d9",
         "8fa95636f5a4b4d4d60665ad",
@@ -604,7 +604,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.826099143518519,
+        "timeliness": 12.78556189814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -651,10 +651,10 @@
         "046f33dca523e19833db5cff",
         "5b7d7f3c067c616e39d52970",
         "b6ca0a02ee2ec2392f6e0218",
+        "0eccfa1f424984daacdcf3ac",
         "625f632ed3a9690bcb3ebf73",
         "9497c648a9da43483646af29",
         "07ab874bad4f229b28337c6c",
-        "0eccfa1f424984daacdcf3ac",
         "ca1afa2fcba055f984a6f36e",
         "a4661c14dfd45af9337163d9",
         "8fa95636f5a4b4d4d60665ad",
@@ -795,7 +795,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.318344513888889,
+        "timeliness": 8.277807268518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -838,7 +838,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.29042784722222,
+        "timeliness": 8.249890601851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -881,7 +881,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 8.115844513888888,
+        "timeliness": 8.07530726851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -924,50 +924,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.774085254629631,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "724758ffb523072c214a8d66",
-      "title": "Sudan: 14 Sudanese Civilians Killed in West Kordofan Drone Strikes - allAfrica.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12YTZoVEJERWgtOTZVUWluMnlZd0poZWx3V1hFaDZiVkRpUWx1N214aDVycTRVNHVwa0wzQ05rdTlHcDZRaVctS0lVV1pMZXV5eHpUT1duY05wR28?oc=5",
-      "source": "allAfrica.com",
-      "published": "2026-11-30T03:04:50.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12YTZoVEJERWgtOTZVUWluMnlZd0poZWx3V1hFaDZiVkRpUWx1N214aDVycTRVNHVwa0wzQ05rdTlHcDZRaVctS0lVV1pMZXV5eHpUT1duY05wR28?oc=5"
-      },
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 7.500867662037038,
+        "timeliness": 7.733548009259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1010,7 +967,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.221955625,
+        "timeliness": 17.18141837962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1052,7 +1009,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.144663958333332,
+        "timeliness": 17.104126712962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1094,7 +1051,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.092163958333334,
+        "timeliness": 17.051626712962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1142,7 +1099,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.89707136574074,
+        "timeliness": 16.85653412037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1187,7 +1144,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.864779699074074,
+        "timeliness": 16.824242453703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1197,6 +1154,48 @@
       ],
       "similarHeadlineIds": [
         "bdc5abe51e4fa0dde3c78a81"
+      ]
+    },
+    {
+      "id": "d16c838e115e38ad58248568",
+      "title": "Iran Reports Three Tanker Mine Strikes as Pakistan Renews Mediation Efforts - Palestine Chronicle",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzBNdlNIQUZnaldreTdDamlIaU5Zb0w1TDBwb1MtMUtTRmJVZWJMekF4TlZyWTVqeUNkUnlWS192NEFzQmM0bFRhcEFHU0VEeVMzYUZ6THItRHdyZG9taTgxV1hQOEZ2a2cxWV95RGo2d1BxZGgtVTc5S2FxNFVnSWVuOURkSkhhQVByX1dYOFJKUzU4d1RWd1JXMjlKTnFHLVVFcmxUUmE5aDFJSEtYTQ?oc=5",
+      "source": "Palestine Chronicle",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzBNdlNIQUZnaldreTdDamlIaU5Zb0w1TDBwb1MtMUtTRmJVZWJMekF4TlZyWTVqeUNkUnlWS192NEFzQmM0bFRhcEFHU0VEeVMzYUZ6THItRHdyZG9taTgxV1hQOEZ2a2cxWV95RGo2d1BxZGgtVTc5S2FxNFVnSWVuOURkSkhhQVByX1dYOFJKUzU4d1RWd1JXMjlKTnFHLVVFcmxUUmE5aDFJSEtYTQ?oc=5"
+      },
+      "published": "2026-12-04T19:07:58.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 16.79801560185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     }
   ]
