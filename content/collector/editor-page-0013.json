@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-06T05:04:27.538888+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T05:06:15.948Z",
+  "generated": "2026-12-06T05:34:54.023Z",
   "page": 13,
   "pages": 693,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.95677976851852,
+        "timeliness": 17.917083287037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.78550662037037,
+        "timeliness": 17.74581013888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,7 +170,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.143168657407408,
+        "timeliness": 17.103472175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -265,7 +265,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.143168657407408,
+        "timeliness": 17.103472175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -360,7 +360,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.78059921296296,
+        "timeliness": 16.74090273148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -403,50 +403,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.761548287037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "e92f126775ff570260ee53e3",
-      "title": "Russian-installed official killed in drone strike on Kherson’s left bank - most.ks.ua",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTYzeWtvX1VhV3ljV3BvQjRDVkRGNmpDNzVWZmhsdDgxV3FhckFVUmFEX21pSlRPenFRdDQ1dXVzWl94WjJweGkzQ3Y3a1FHbjBoczRBb2EyUW1lcHhMMlJDYmZKeGVhMUZTcEZMZDRnY21HczZ5UllNZVREZVRmbk9IeU1sU2NPUHZtMlN4bGczNjA3T3lzSGhvT0NxNDBoYjM3Ui1JY3pYeTMyTnRORkhIeDQ2dzhW?oc=5",
-      "source": "most.ks.ua",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTYzeWtvX1VhV3ljV3BvQjRDVkRGNmpDNzVWZmhsdDgxV3FhckFVUmFEX21pSlRPenFRdDQ1dXVzWl94WjJweGkzQ3Y3a1FHbjBoczRBb2EyUW1lcHhMMlJDYmZKeGVhMUZTcEZMZDRnY21HczZ5UllNZVREZVRmbk9IeU1sU2NPUHZtMlN4bGczNjA3T3lzSGhvT0NxNDBoYjM3Ui1JY3pYeTMyTnRORkhIeDQ2dzhW?oc=5"
-      },
-      "published": "2026-12-04T11:24:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 67,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.525529768518517,
+        "timeliness": 16.721851805555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -489,7 +446,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 12.310969583333332,
+        "timeliness": 12.27127310185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -531,13 +488,56 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.616085324074074,
+        "timeliness": 11.576388842592593,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "industry"
+      ]
+    },
+    {
+      "id": "e92f126775ff570260ee53e3",
+      "title": "Russian-installed official killed in drone strike on Kherson’s left bank - most.ks.ua",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTYzeWtvX1VhV3ljV3BvQjRDVkRGNmpDNzVWZmhsdDgxV3FhckFVUmFEX21pSlRPenFRdDQ1dXVzWl94WjJweGkzQ3Y3a1FHbjBoczRBb2EyUW1lcHhMMlJDYmZKeGVhMUZTcEZMZDRnY21HczZ5UllNZVREZVRmbk9IeU1sU2NPUHZtMlN4bGczNjA3T3lzSGhvT0NxNDBoYjM3Ui1JY3pYeTMyTnRORkhIeDQ2dzhW?oc=5",
+      "source": "most.ks.ua",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTYzeWtvX1VhV3ljV3BvQjRDVkRGNmpDNzVWZmhsdDgxV3FhckFVUmFEX21pSlRPenFRdDQ1dXVzWl94WjJweGkzQ3Y3a1FHbjBoczRBb2EyUW1lcHhMMlJDYmZKeGVhMUZTcEZMZDRnY21HczZ5UllNZVREZVRmbk9IeU1sU2NPUHZtMlN4bGczNjA3T3lzSGhvT0NxNDBoYjM3Ui1JY3pYeTMyTnRORkhIeDQ2dzhW?oc=5"
+      },
+      "published": "2026-12-04T11:24:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 66,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 16.48583328703704,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -573,7 +573,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.442937175925927,
+        "timeliness": 16.403240694444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -616,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.114279768518518,
+        "timeliness": 16.074583287037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -659,7 +659,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.965946435185185,
+        "timeliness": 15.926249953703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -843,7 +843,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.927751990740742,
+        "timeliness": 15.88805550925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1027,7 +1027,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.612358472222223,
+        "timeliness": 15.572661990740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1035,48 +1035,6 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a77c6c0801f042fad54fc4ac",
-      "title": "Russia escalates sabotage threats against critical infrastructure in Europe - 112.ua",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5",
-      "source": "112.ua",
-      "published": "2026-12-01T11:30:48.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5"
-      },
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 10.534302916666666,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
       ]
     },
     {
@@ -1112,7 +1070,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.679048287037038,
+        "timeliness": 19.639351805555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1155,7 +1113,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.449696435185185,
+        "timeliness": 15.409999953703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1198,7 +1156,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.427150138888889,
+        "timeliness": 15.387453657407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1241,7 +1199,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.046895509259258,
+        "timeliness": 15.007199027777776,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1283,13 +1241,56 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.015900138888888,
+        "timeliness": 14.976203657407407,
         "focus": 0,
         "sourceReliability": 5
       },
       "signals": [
         "personnel-security",
         "violent-incident"
+      ]
+    },
+    {
+      "id": "ff1d809b2fdc3dc0dd8570b9",
+      "title": "Four Syrian Officers Reportedly Killed In Houthi Strike On Saudi Port, I24NEWS Learns - i24NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0JfekhiTXR0MFdNVU9vOHlGd1Rwc1N5RVJmc3haMGxQNnladjZrM09jQzNwLXo5eVZEbU5kSElhUnJaczhjS2dRT2VrT3Ixc01DdVhpcFVyMHpOOHNGWUVjM0tSZTd4NzRkblZrOURSZzZLNnhPT2pBeFJtYW55c0hjLWMtd09vU3FxY0VFSHZ4QzQ1S2xCdlM4ZW9sZFp0ZVQ3V2ZYQnZVNl92N3FLdmt3Nmpua0EwRVRYc202cTdjS1ROVVdHWWNTVDBObFdSdTdSVzRhc0g?oc=5",
+      "source": "i24NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0JfekhiTXR0MFdNVU9vOHlGd1Rwc1N5RVJmc3haMGxQNnladjZrM09jQzNwLXo5eVZEbU5kSElhUnJaczhjS2dRT2VrT3Ixc01DdVhpcFVyMHpOOHNGWUVjM0tSZTd4NzRkblZrOURSZzZLNnhPT2pBeFJtYW55c0hjLWMtd09vU3FxY0VFSHZ4QzQ1S2xCdlM4ZW9sZFp0ZVQ3V2ZYQnZVNl92N3FLdmt3Nmpua0EwRVRYc202cTdjS1ROVVdHWWNTVDBObFdSdTdSVzRhc0g?oc=5"
+      },
+      "published": "2026-12-03T17:11:54.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 65,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 14.968356435185186,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-06T05:04:27.538888+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-06T05:06:15.948Z",
+  "generated": "2026-12-06T05:34:54.023Z",
   "page": 147,
   "pages": 693,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.560969583333332,
+        "timeliness": 17.52127310185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -86,100 +86,12 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.544210324074076,
+        "timeliness": 17.504513842592594,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "industry"
-      ]
-    },
-    {
-      "id": "9ecb861299217355eaf97ea8",
-      "title": "Checks find OpenAI and Anthropic vulnerable to Chinese state-backed hackers - NewsBytes",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEQ0bmJmc245Y1ZST3luTUpvUzhMZlpEMFprVmhWdlY4VHozZk5WWUlsdDg4Sllld0RjRFJVVFg5WUhMTHp5aU5qTHktcVhhX21Rdlp3T0dnYVJDcmlDb0xvY2xwN1M4dEtDQWpVcXh1c2xPR2huN09GdDMxX3U1MHcxWkhlS3FySGZ5eFZMNzV4bE1sYi1UTkwwbWtnZ1NQUWo5V2J1ZW5lc3VscnpWT3gxdUNqT0s0SE1FaXI1bw?oc=5",
-      "source": "NewsBytes",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEQ0bmJmc245Y1ZST3luTUpvUzhMZlpEMFprVmhWdlY4VHozZk5WWUlsdDg4Sllld0RjRFJVVFg5WUhMTHp5aU5qTHktcVhhX21Rdlp3T0dnYVJDcmlDb0xvY2xwN1M4dEtDQWpVcXh1c2xPR2huN09GdDMxX3U1MHcxWkhlS3FySGZ5eFZMNzV4bE1sYi1UTkwwbWtnZ1NQUWo5V2J1ZW5lc3VscnpWT3gxdUNqT0s0SE1FaXI1bw?oc=5"
-      },
-      "published": "2026-12-04T23:19:59.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 17.51927976851852,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "2bc6fe8daf36efef53fbb035",
-      "title": "China-linked hackers used AI to breach US agencies, NYT reports - WDEZ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1l0QklTaDdvVzNObHd0aTJMU1FBalI5d20wVzFBRzRzMjdVMUdCWTVVTXZEQWdkN1c1MTZGbVAwZ1NKenY3UzVDbXlOdUxqRkUxZDlZRUhEZHVvQXhIWVpHSG10RDh5UUFKNTIxSzRLY2ZsRndYZ19QNnRpOE53TUlJT3h3MXpVRENMb2VmdWFpOEFndWtfMy1oaGhJWU5iSFU0WHBnUQ?oc=5",
-      "source": "WDEZ",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1l0QklTaDdvVzNObHd0aTJMU1FBalI5d20wVzFBRzRzMjdVMUdCWTVVTXZEQWdkN1c1MTZGbVAwZ1NKenY3UzVDbXlOdUxqRkUxZDlZRUhEZHVvQXhIWVpHSG10RDh5UUFKNTIxSzRLY2ZsRndYZ19QNnRpOE53TUlJT3h3MXpVRENMb2VmdWFpOEFndWtfMy1oaGhJWU5iSFU0WHBnUQ?oc=5"
-      },
-      "published": "2026-12-04T23:06:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 17.50101587962963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "87b8e4a1c4731cddd7e07c19",
-        "3273dbd503bfc51f693ead07",
-        "79d4539576bf76a77dfa1749",
-        "2a55f59c61ea64982742926e"
       ]
     },
     {
@@ -214,7 +126,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 12.23636310185185,
+        "timeliness": 12.196666620370369,
         "focus": 10,
         "sourceReliability": 6
       },
@@ -254,7 +166,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.492474212962962,
+        "timeliness": 8.452777731481481,
         "focus": 10,
         "sourceReliability": null
       },
@@ -296,7 +208,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.400645509259258,
+        "timeliness": 8.360949027777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -341,7 +253,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.39013625,
+        "timeliness": 8.35043976851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -386,7 +298,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.39013625,
+        "timeliness": 8.35043976851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -431,7 +343,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.35701125,
+        "timeliness": 8.31731476851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -473,7 +385,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.279025138888889,
+        "timeliness": 8.239328657407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -515,7 +427,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.241525138888889,
+        "timeliness": 8.201828657407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -557,7 +469,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.22478902777778,
+        "timeliness": 8.185092546296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -599,7 +511,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.119372361111111,
+        "timeliness": 8.079675879629631,
         "focus": 10,
         "sourceReliability": null
       },
@@ -641,7 +553,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 8.11590013888889,
+        "timeliness": 8.076203657407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -683,7 +595,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 7.934974212962963,
+        "timeliness": 7.89527773148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -725,7 +637,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 7.874302916666666,
+        "timeliness": 7.834606435185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -767,7 +679,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 7.759580694444445,
+        "timeliness": 7.7198842129629615,
         "focus": 10,
         "sourceReliability": null
       },
@@ -817,7 +729,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 7.759580694444445,
+        "timeliness": 7.7198842129629615,
         "focus": 10,
         "sourceReliability": null
       },
@@ -867,7 +779,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 7.759580694444445,
+        "timeliness": 7.7198842129629615,
         "focus": 10,
         "sourceReliability": null
       },
@@ -882,6 +794,90 @@
       "similarHeadlineIds": [
         "338df2dbb63339b3ddb4ef57",
         "a20909f10bc2c569a56bfdee"
+      ]
+    },
+    {
+      "id": "9dca5e6a327621eefe4d9c8b",
+      "title": "Saudi coalition calls for port evacuation - China Daily",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81aW53aWZfcXZmaGdVWnNmYXJCeXpCVUJxcGhCc2tqTW1ld01MNERsSDM3OEJPWURkMDJfRFEybEs3c3NpOXRhODhLNVR3ODBsd01CajZGbjk0b2JqVVd1a3dWempVX1BMRnVOS1N5RWllc1NuMHYwZzMxampGdw?oc=5",
+      "source": "China Daily",
+      "published": "2026-11-30T01:22:02.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81aW53aWZfcXZmaGdVWnNmYXJCeXpCVUJxcGhCc2tqTW1ld01MNERsSDM3OEJPWURkMDJfRFEybEs3c3NpOXRhODhLNVR3ODBsd01CajZGbjk0b2JqVVd1a3dWempVX1BMRnVOS1N5RWllc1NuMHYwZzMxampGdw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 28,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 7.649097175925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "9b4d11199ed0aa8d035632db",
+      "title": "Niger Military Government Sanctions Chinese Oil Giant - The China-Global South Project",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMU1oWUloRXZVUTNaMmFiaHZIbmlLb3RVcUc5Tkl0WTduNE5sUTZnbkNCcHJSckdOT1JSRjJrM3JjZHh5VmVPWFNtUnNPY09STmdtaTB4WnJ0SEZLUWNWZUh6dDVqbnZ4a011VmNsWXVpakZrMTM5bllLb09YWmRHYS13REwtN2hfVkVxSHNRdndPOUxK?oc=5",
+      "source": "The China-Global South Project",
+      "published": "2026-11-30T01:05:03.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMU1oWUloRXZVUTNaMmFiaHZIbmlLb3RVcUc5Tkl0WTduNE5sUTZnbkNCcHJSckdOT1JSRjJrM3JjZHh5VmVPWFNtUnNPY09STmdtaTB4WnJ0SEZLUWNWZUh6dDVqbnZ4a011VmNsWXVpakZrMTM5bllLb09YWmRHYS13REwtN2hfVkVxSHNRdndPOUxK?oc=5"
+      },
+      "aliasIds": [],
+      "score": 28,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 7.625509212962962,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
       ]
     }
   ]
