@@ -189,6 +189,32 @@ execFileSync(process.execPath,['scripts/build-uas.mjs'],{stdio:'inherit'});
 
 // Final public asset boundary: never deploy internal collection state.
 rmSync('dist/content/collector',{recursive:true,force:true});
+const queue=JSON.parse(readFileSync('content/collector/editor-queue.json','utf8'));
+const queueKey=Array.isArray(queue)?null:Object.keys(queue).filter(k=>Array.isArray(queue[k])).sort((a,b)=>queue[b].length-queue[a].length)[0];
+const records=queueKey===null?queue:queue[queueKey];
+if(!Array.isArray(records))throw Error('Unsupported collector queue schema');
+const queueDir='dist/content/collector';
+mkdirSync(queueDir,{recursive:true});
+const shards=[];
+let batch=[],bytes=2;
+function flushQueue(){
+ if(!batch.length)return;
+ const name='editor-queue-'+String(shards.length+1).padStart(4,'0')+'.json';
+ writeFileSync(join(queueDir,name),JSON.stringify(batch));
+ shards.push({file:name,count:batch.length});
+ batch=[];bytes=2;
+}
+for(const record of records){
+ const size=Buffer.byteLength(JSON.stringify(record))+1;
+ if(size>20*1024*1024)throw Error('Single queue record exceeds shard limit');
+ if(bytes+size>20*1024*1024)flushQueue();
+ batch.push(record);bytes+=size;
+}
+flushQueue();
+const metadata=queueKey===null?null:Object.fromEntries(Object.entries(queue).filter(([k])=>k!==queueKey));
+writeFileSync(join(queueDir,'editor-queue-index.json'),JSON.stringify({schema:1,queueKey,metadata,total:records.length,shards}));
+if(shards.reduce((n,s)=>n+s.count,0)!==records.length)throw Error('Queue shard count mismatch');
+console.log('COLLECTOR_QUEUE_SHARDED',JSON.stringify({total:records.length,shards}));
 function auditAssetSizes(dir){
  for(const entry of readdirSync(dir,{withFileTypes:true})){
   const path=join(dir,entry.name);
