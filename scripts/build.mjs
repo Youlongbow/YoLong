@@ -27,7 +27,8 @@ for(const lang of ['zh','en']){
 
 mkdirSync('dist',{recursive:true});
 cpSync('assets','dist/assets',{recursive:true});
-cpSync('content','dist/content',{recursive:true});
+// Collector queues are internal pipeline state, not public website assets.
+cpSync('content','dist/content',{recursive:true,filter:src=>!/^content[\\/]collector(?:[\\/]|$)/.test(src)});
 // IndexNow requires a public verification key at the domain root.
 copyFileSync('856c1a00e9bf46aaa0049b19d18aac90.txt','dist/856c1a00e9bf46aaa0049b19d18aac90.txt');
 
