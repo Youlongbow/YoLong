@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, copyFileSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, copyFileSync, readFileSync, writeFileSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -25,6 +25,7 @@ for(const lang of ['zh','en']){
  if(capabilities[lang].items.length!==5||capabilities[lang].items.some(m=>!m.title||!m.summary||m.approach.length<3))throw Error('Incomplete capability profiles '+lang);
 }
 
+rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('assets','dist/assets',{recursive:true});
 // Collector queues are internal pipeline state, not public website assets.
@@ -185,3 +186,15 @@ console.log('CAREERS_STATIC_PREVIEW',careersJobs.length);
 console.log(JSON.stringify({status:'preview-built',routes:routes.length,securityRecords:security.zh.events.length,localizedResearchPages:research.zh.articles.length+research.en.articles.length,trainingModules:training.zh.modules.length+training.en.modules.length,legacyRedirects:redirects.length,styleRevision:cssHash}));
 
 execFileSync(process.execPath,['scripts/build-uas.mjs'],{stdio:'inherit'});
+
+// Final public asset boundary: never deploy internal collection state.
+rmSync('dist/content/collector',{recursive:true,force:true});
+function auditAssetSizes(dir){
+ for(const entry of readdirSync(dir,{withFileTypes:true})){
+  const path=join(dir,entry.name);
+  if(entry.isDirectory())auditAssetSizes(path);
+  else if(statSync(path).size>25*1024*1024)throw Error('Cloudflare asset exceeds 25 MiB: '+path);
+ }
+}
+auditAssetSizes('dist');
+console.log('PUBLIC_ASSET_SIZE_CHECK_OK');
