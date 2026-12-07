@@ -1,13 +1,176 @@
 {
-  "collectionRunId": "47783132795",
+  "collectionRunId": "47798588422",
   "trialId": null,
-  "collectionObservedAt": "2026-12-07T08:45:26.773185+00:00",
+  "collectionObservedAt": "2026-12-07T10:18:02.503141+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-07T09:55:26.513Z",
+  "generated": "2026-12-07T10:19:29.381Z",
   "cohort": "backlog",
   "page": 71,
-  "pages": 577,
+  "pages": 580,
   "queue": [
+    {
+      "id": "252cceae68827fb7f89faed8",
+      "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-01T07:53:19.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 7.79728574074074,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "1870cac19a188f802f73fec0",
+      "title": "Banking disruptions should trigger cybersecurity overhaul - Dr Evans Mintah - GhanaWeb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0N2ekt1UGN4VkhhU1R6blBrOGZxY2hZNHVIVG14ejU1bGxUblpSVWZ4ODFJUlhvSXpHYWdjR1o5eUVKWmRiQkIzaVdaX2JzOFZlTWRFNS04UmtZTWZaRmhXR0JyakJMM3ZZTUR4T0tKOGdoU19UYU91bS1SQkFiUFMzelVSMHNheE1FYTBKbkE5SEthV0d2SUhMXzkxRmRTekM2S3A2N3RkOTVmUzZqTHYtcm1zeDRfQUdOVFIwbTZ1MXBxeW9EYQ?oc=5",
+      "source": "GhanaWeb",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0N2ekt1UGN4VkhhU1R6blBrOGZxY2hZNHVIVG14ejU1bGxUblpSVWZ4ODFJUlhvSXpHYWdjR1o5eUVKWmRiQkIzaVdaX2JzOFZlTWRFNS04UmtZTWZaRmhXR0JyakJMM3ZZTUR4T0tKOGdoU19UYU91bS1SQkFiUFMzelVSMHNheE1FYTBKbkE5SEthV0d2SUhMXzkxRmRTekM2S3A2N3RkOTVmUzZqTHYtcm1zeDRfQUdOVFIwbTZ1MXBxeW9EYQ?oc=5"
+      },
+      "published": "2026-12-01T07:50:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 7.793026481481482,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "0a7e985212df1de9df6d521a",
+      "title": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies - CyberSecurityNews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsSVd1eVdaOGpLbjVERVlqMFJZZndZbktmYi1wQ1dPNzZCYXkyT3V3d0lVMkRRa3NveTBLZDZaazgwT1Q0c1pLckozMmdCT195SXhDb090MDJxbi1wWngwbFMzME11R2xCbndCSTA2LUY3dlRl0gF0QVVfeXFMUGxJV3V5V1o4aktuNURFWWowUllmd1luS2ZiLXBDV083NkJheTJPdXd3SVUyRFFrc295MEtkNlprODBPVDRzWktySjMyZ0JPX3lJeENvT3QwMnFuLXBaeDBsUzMwTXVHbEJud0JJMDYtRjd2VGU?oc=5",
+      "source": "CyberSecurityNews",
+      "published": "2026-12-01T07:44:50.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsSVd1eVdaOGpLbjVERVlqMFJZZndZbktmYi1wQ1dPNzZCYXkyT3V3d0lVMkRRa3NveTBLZDZaazgwT1Q0c1pLckozMmdCT195SXhDb090MDJxbi1wWngwbFMzME11R2xCbndCSTA2LUY3dlRl0gF0QVVfeXFMUGxJV3V5V1o4aktuNURFWWowUllmd1luS2ZiLXBDV083NkJheTJPdXd3SVUyRFFrc295MEtkNlprODBPVDRzWktySjMyZ0JPX3lJeENvT3QwMnFuLXBaeDBsUzMwTXVHbEJud0JJMDYtRjd2VGU?oc=5"
+      },
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 7.785503333333333,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "2da275e4ebf273da621936c2",
+      "title": "Iran Seeks to Turn Blockade Costs on US - Wisevoter",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MVG1pQTk3N016OThienR2b0gtR3dQR1ExcTNpbGsyNzJtcUhTUjBfQlJoS3FmVkozY0lnelFRZjZzU1oyWnVFSEpwQlUxcTIzR2FxVGlYVEhsdUdwZVliR3RNZFNFN1FvbmxfSmV5VS1jUXdfNzd5MW9KRC0?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-01T07:24:45.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MVG1pQTk3N016OThienR2b0gtR3dQR1ExcTNpbGsyNzJtcUhTUjBfQlJoS3FmVkozY0lnelFRZjZzU1oyWnVFSEpwQlUxcTIzR2FxVGlYVEhsdUdwZVliR3RNZFNFN1FvbmxfSmV5VS1jUXdfNzd5MW9KRC0?oc=5"
+      },
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 7.757609814814815,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
     {
       "id": "48b90f538f7ab4c459c735c1",
       "title": "Russia Claims Strike on Kiev Infrastructure Facility - newsfire.gr",
@@ -41,7 +204,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.767210740740742,
+        "timeliness": 7.733813518518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +245,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.709317222222223,
+        "timeliness": 7.67592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -175,7 +338,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.673298703703702,
+        "timeliness": 7.6399014814814805,
         "focus": 0,
         "sourceReliability": null
       },
@@ -216,7 +379,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.659432962962962,
+        "timeliness": 7.62603574074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -257,7 +420,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.648946851851852,
+        "timeliness": 7.615549629629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -351,7 +514,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.55309037037037,
+        "timeliness": 7.519693148148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -392,7 +555,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.5527894444444446,
+        "timeliness": 7.519392222222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -401,17 +564,17 @@
       ]
     },
     {
-      "id": "ff01ef49052be32bf7fe7235",
-      "title": "Houthi Strikes Escalate Saudi Conflict as Yemen Displacement Surges - cwibc.co.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3RUxoamxGTURfX1Nzd3p4WGF0UTdnbllaSGZuSlo0U0QxMThfOWhMZHRVeUlmWFNzdXJEdHN1VGZBMEw5VS1iR1lHUXQ1TUxaZ3BwYTN4aWgxUHNILUVGVS04WUc4SXF4NGpYVS1yMA?oc=5",
-      "source": "cwibc.co.id",
-      "published": "2026-12-01T04:05:03.000Z",
+      "id": "a3b8572435e59bf5ade3276f",
+      "title": "Russia reports massive Ukrainian attack involving 1,246 drones ᐉ News from Fakti.bg - World - Fakti.bg",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczJ2ejNWZl9OTXMyY3lXcUcza3RCUkZqN0pDOEg4enFQa3J5dHF1Z1ZEX256dUEtZ2l5RTRDRXdnSzdsYTVtdkRvZEhtZTV6ZFh0c3p5ZkRIWm1obmhVakxPLXJzc0JpbW9yYmR1ZXd5cUsxcDRTWkFpRTc3Q0pHN2JuWmR4MElwMUZUUWMySDM2TV8tRFd4VDBrazNxMHQ2?oc=5",
+      "source": "Fakti.bg",
+      "published": "2026-11-29T04:10:00.000Z",
       "query": "global-127",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3RUxoamxGTURfX1Nzd3p4WGF0UTdnbllaSGZuSlo0U0QxMThfOWhMZHRVeUlmWFNzdXJEdHN1VGZBMEw5VS1iR1lHUXQ1TUxaZ3BwYTN4aWgxUHNILUVGVS04WUc4SXF4NGpYVS1yMA?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczJ2ejNWZl9OTXMyY3lXcUcza3RCUkZqN0pDOEg4enFQa3J5dHF1Z1ZEX256dUEtZ2l5RTRDRXdnSzdsYTVtdkRvZEhtZTV6ZFh0c3p5ZkRIWm1obmhVakxPLXJzc0JpbW9yYmR1ZXd5cUsxcDRTWkFpRTc3Q0pHN2JuWmR4MElwMUZUUWMySDM2TV8tRFd4VDBrazNxMHQ2?oc=5"
       },
       "aliasIds": [],
       "score": 38,
@@ -431,14 +594,15 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 7.5136459259259265,
-        "focus": 0,
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 3.4871237037037055,
+        "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption"
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -474,7 +638,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.1873496296296295,
+        "timeliness": 3.153952407407406,
         "focus": 0,
         "sourceReliability": null
       },
@@ -516,7 +680,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.082442222222223,
+        "timeliness": 3.0490449999999996,
         "focus": 10,
         "sourceReliability": null
       },
@@ -590,7 +754,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.9646875925925933,
+        "timeliness": 2.9312903703703697,
         "focus": 0,
         "sourceReliability": null
       },
@@ -632,7 +796,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.9619098148148133,
+        "timeliness": 2.9285125925925932,
         "focus": 10,
         "sourceReliability": null
       },
@@ -674,7 +838,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.941307962962963,
+        "timeliness": 2.9079107407407427,
         "focus": 0,
         "sourceReliability": null
       },
@@ -716,7 +880,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.7274422222222228,
+        "timeliness": 2.694044999999999,
         "focus": 10,
         "sourceReliability": null
       },
@@ -764,7 +928,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.7175348148148153,
+        "timeliness": 2.6841375925925917,
         "focus": 10,
         "sourceReliability": null
       },
@@ -812,178 +976,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.621909814814817,
+        "timeliness": 2.5885125925925934,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry"
-      ]
-    },
-    {
-      "id": "3ffa5a4fbc71fcae75f78299",
-      "title": "At Least 10 Dead, 110 Injured After Mining Explosion Near School Leaves Children ‘Drenched in Blood’ - People.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTlKSmhrMngyRGNrMkE0VW82SGdpeVFzWjFXRDY3TUNQeUxoMjhNQjB3R3I4V21tc1lOS3VUNFRsRi1lSE9hZm8xd25uTTRlN0VtZ01WSlRDVW4zcEhuVGZzdFdNNUUxVmFWRG1Vb1ZiSlBMcGtZZFJMUXd0ZlRFMlVvcFlZekZqdEh1N3FfSmlqSlV1dHc?oc=5",
-      "source": "People.com",
-      "published": "2026-11-28T16:41:31.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTlKSmhrMngyRGNrMkE0VW82SGdpeVFzWjFXRDY3TUNQeUxoMjhNQjB3R3I4V21tc1lOS3VUNFRsRi1lSE9hZm8xd25uTTRlN0VtZ01WSlRDVW4zcEhuVGZzdFdNNUUxVmFWRG1Vb1ZiSlBMcGtZZFJMUXd0ZlRFMlVvcFlZekZqdEh1N3FfSmlqSlV1dHc?oc=5"
-      },
-      "aliasIds": [],
-      "score": 38,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 2.5642940740740734,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "756c0c6733524d880498ef61",
-      "title": "Ghana bank hack: 6 arrested over cyberattacks targeting Ghana's banking sector - Pulse Ghana",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS2cxN3lWS2otQ01HTm5Nck1vUjhSaWIzV2VZQzk5dTJBcW1vN1A5NThRNEFFVmdXck1LV0NSNllyMDZjUHdwdUpiZkM5QTRlU0hBYlBhMDh2RVdKZ2poalVmNDhPTG8xM3h3NWdVUXdEMGxzdDhEXzZCdDVqbmwyMDhPY09BSXNPamtmTi13STBKcThWNXQtcTQ3S1huanFuZmljTXMxVklXSmN0V05LMlBqNWp1aFBzU1dXOFVCZWlDTnd0dHc?oc=5",
-      "source": "Pulse Ghana",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS2cxN3lWS2otQ01HTm5Nck1vUjhSaWIzV2VZQzk5dTJBcW1vN1A5NThRNEFFVmdXck1LV0NSNllyMDZjUHdwdUpiZkM5QTRlU0hBYlBhMDh2RVdKZ2poalVmNDhPTG8xM3h3NWdVUXdEMGxzdDhEXzZCdDVqbmwyMDhPY09BSXNPamtmTi13STBKcThWNXQtcTQ3S1huanFuZmljTXMxVklXSmN0V05LMlBqNWp1aFBzU1dXOFVCZWlDTnd0dHc?oc=5"
-      },
-      "published": "2026-12-03T15:51:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 37,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 12.495150555555554,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "8bdc35f0263881e71f9f2a91",
-      "title": "波兰外长指控俄罗斯已袭击北约，联盟内部应对分歧加剧-市场参考 - 金十数据",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40amdrNEpORDlZYWRTVzlJUWdtUUdRNjhEa3l6QklyVjU5Z3FaOC1QeWpuTzNDcHMwdG5UbkRqaGFCYjZGTldIbnE4MDZfREE?oc=5",
-      "source": "金十数据",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40amdrNEpORDlZYWRTVzlJUWdtUUdRNjhEa3l6QklyVjU5Z3FaOC1QeWpuTzNDcHMwdG5UbkRqaGFCYjZGTldIbnE4MDZfREE?oc=5"
-      },
-      "published": "2026-12-03T15:45:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 37,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 12.486886666666667,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "86f46cbf0c5e8cd920aaa197",
-      "title": "Seventeen Killed in Coordinated Violence and Arson Attacks in Indonesia’s Papua - The Taiwan Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDZ3bFFPeUpMZ2p2OXptV2dJMi1WSnh2TktfRFFRM2xsQjJwVUxScXBXMGlWOTk3TUVzR3FUQzBfNE5ZdEg2a3NuUG5VamxtTXlGa1VKMzlXRE55V0Y5Q2RNUFZMUjJNaDBnc180M1FxQ3dTV09vUmRNdjRYZXlFUURTNXVucGlZYVFaNVI2R2dPbVdZYUM5WXlPQjU4SkFmazhtZVRLNDVLbVg3?oc=5",
-      "source": "The Taiwan Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDZ3bFFPeUpMZ2p2OXptV2dJMi1WSnh2TktfRFFRM2xsQjJwVUxScXBXMGlWOTk3TUVzR3FUQzBfNE5ZdEg2a3NuUG5VamxtTXlGa1VKMzlXRE55V0Y5Q2RNUFZMUjJNaDBnc180M1FxQ3dTV09vUmRNdjRYZXlFUURTNXVucGlZYVFaNVI2R2dPbVdZYUM5WXlPQjU4SkFmazhtZVRLNDVLbVg3?oc=5"
-      },
-      "published": "2026-12-03T15:40:54.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 37,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 12.48010425925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
       ]
     }
   ]
