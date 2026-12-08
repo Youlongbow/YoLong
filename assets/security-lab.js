@@ -946,7 +946,7 @@ export function initLab(lang){
  for(const g of chars){for(let row=0;row<7;row++){let start=-1;for(let i=0;i<=g[row].length;i++){if(g[row][i]==='1'&&start<0)start=i;if(g[row][i]!=='1'&&start>=0){const x=-.44+(col+start)*dx,X=-.44+(col+i)*dx,z=z0+row*dz,Z=z+dz;html+=paint([[x,z],[x,Z],[X,Z],[X,z]]);start=-1}}}col+=g[0].length+1}}
  if(withArrow||!word){const shape=[[-.09,.38],[.09,.38],[.09,-.04],[.29,-.04],[0,-.43],[-.29,-.04],[-.09,-.04]],rot=kind==='left'?-Math.PI/2:kind==='right'?Math.PI/2:kind==='uturn'?Math.PI:0;
  const pts=shape.map(([x,z])=>[x*Math.cos(rot)-z*Math.sin(rot),x*Math.sin(rot)+z*Math.cos(rot)]);const move=([x,z])=>withArrow?[x*.55,z*.48-.24]:[x,z];
- if(kind==='uturn'){html+=paint([[-.28,.36],[-.12,.36],[-.12,-.18],[.12,-.18],[.12,.08],[.02,.08],[.20,.34],[.38,.08],[.28,.08],[.28,-.34],[-.28,-.34]]);}
+ if(kind==='uturn'){html+=paint([[-.28,-.34],[-.28,.36],[-.12,.36],[-.12,-.34]])+paint([[-.12,-.34],[-.12,-.18],[.28,-.18],[.28,-.34]])+paint([[.12,-.18],[.12,.08],[.28,.08],[.28,-.18]])+paint([[.02,.08],[.20,.34],[.38,.08]]);}
  else {const p=pts.map(move);html+=paint([p[0],p[1],p[2],p[6]])+paint([p[3],p[4],p[5]])}}
  return html;
  }
