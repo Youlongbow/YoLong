@@ -3,81 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-07T21:58:24.262465+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-08T19:40:10.171Z",
+  "generated": "2026-12-08T20:30:58.543Z",
   "page": 169,
   "pages": 874,
   "queue": [
-    {
-      "id": "3a432f633067beb96e735cab",
-      "title": "Balochistan: Five Killed, Two Injured in Shootings and Road Accident",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/11/balochistan-five-killed-two-injured-in-shootings-and-road-accident/",
-      "source": "TBP",
-      "published": "2026-11-28T15:23:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 5
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "b52ac8b29139b79ecc206354",
-      "title": "Somalia Says Airstrikes Kill Two Senior Al-Shabaab Commanders in Hiran Region - Horseed Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0RKRmtHeXo1aFRUelFuMV94RjhPOUdMMEFtQkhGbThwTFh2NUZuMXZ2S01wRHI3RDUybmg4clVKaFkyeG9iSGVZeXoxZ1hKZzAyOTdHMEc4UzdvdHgyV01XWHVSWUpYN1BROVRndUZqOEtoSWN6SFFfUGttQ3JhSmFQU2V2MUxjVE9KbHJsYzZrSV9OTGlYUWxIYUhDR1RxREZuck5HWjdtYm9WNzdN?oc=5",
-      "source": "Horseed Media",
-      "sourceHome": "https://horseedmedia.net",
-      "published": "2026-11-28T15:23:00+00:00",
-      "query": "Somalia security",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "horseedmedia.net",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
     {
       "id": "ee52db0ea9f525d41fbe05cb",
       "title": "Petrobras Halts Búzios Output After Lightning Strike as It Lines Up R$2.8 Billion Ethanol Stake - ad-hoc-news.de",
@@ -712,7 +641,7 @@
       "score": 29,
       "priority": "P3",
       "priorityOverride": false,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -728,7 +657,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.051539305555554,
+        "timeliness": 13.980937662037036,
         "focus": 15,
         "sourceReliability": null
       },
@@ -775,12 +704,92 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.94459486111111,
+        "timeliness": 13.873993217592592,
         "focus": 15,
         "sourceReliability": null
       },
       "signals": [
         "priority-project"
+      ]
+    },
+    {
+      "id": "ca371bc1b94afbbb981273c6",
+      "title": "China's Tianwen-2 collects samples on asteroid 1 billion km away",
+      "discoveryUrl": "https://www.dawn.com/news/2049223/chinas-tianwen-2-collects-samples-on-asteroid-1-billion-km-away",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049223/chinas-tianwen-2-collects-samples-on-asteroid-1-billion-km-away",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T12:49:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 29,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 13.359062662037037,
+        "focus": 10,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "eec18264c926285fac6f3f62",
+      "title": "Blaze in China expressway tunnel kills 26 trapped motorists",
+      "discoveryUrl": "https://www.dawn.com/news/2049183/blaze-in-china-expressway-tunnel-kills-26-trapped-motorists",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049183/blaze-in-china-expressway-tunnel-kills-26-trapped-motorists",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T06:10:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 29,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 12.80464136574074,
+        "focus": 10,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "chinese-interest"
       ]
     }
   ]
