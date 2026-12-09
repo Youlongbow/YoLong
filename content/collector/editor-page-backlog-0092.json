@@ -3,51 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-07T21:58:24.262465+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-09T00:32:12.599Z",
+  "generated": "2026-12-09T01:57:04.070Z",
   "cohort": "backlog",
   "page": 92,
-  "pages": 724,
+  "pages": 726,
   "queue": [
-    {
-      "id": "9fabbd8914815456bb63c859",
-      "title": "3 killed, several injured in blast on KP's Bannu-Miranshah Road",
-      "discoveryUrl": "https://www.dawn.com/news/2048545/3-killed-several-injured-in-blast-on-kps-bannu-miranshah-road",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048545/3-killed-several-injured-in-blast-on-kps-bannu-miranshah-road",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T14:19:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 38,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 7.149163125000001,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
     {
       "id": "0cd5245904f02a456af16752",
       "title": "Two children among 3 killed in IED blast on KP's Bannu-Miranshah Road",
@@ -80,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.968052013888888,
+        "timeliness": 6.850165625000001,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -89,17 +49,18 @@
       ]
     },
     {
-      "id": "3749efe2f400fd2b3995327b",
-      "title": "16 terrorists killed in multiple Balochistan IBOs over past 3 days: ISPR",
-      "discoveryUrl": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T07:30:26.000Z",
+      "id": "8093359e02643661f85ea269",
+      "title": "Brazil's Santos port restores key systems after cyberattack, vessel data still offline - BNamericas",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0VSdnM2cThnZjZfSXRaWUY4Mm9DZ0RTeW52Qk5LTVM2WmN0X0dfUk1uYmlsemVSQ0hHcmRZZzZoaGk2RFV5VTlkWjFaQV92U2R6bENpM1VrQ3lOT201blVSMkJhTlJSSnVSWWp4LUhnR0RXX2x1YlRQMTVBR3ducDlCOTdMRVdYWFlCSUFfZGt6UFdXZXdzQ2VvXy1wY29BSWZKMnQya20xcGNEN0RZdjAzMGVnV2N6OWZB?oc=5",
+      "source": "BNamericas",
+      "published": "2026-11-30T18:56:43.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0VSdnM2cThnZjZfSXRaWUY4Mm9DZ0RTeW52Qk5LTVM2WmN0X0dfUk1uYmlsemVSQ0hHcmRZZzZoaGk2RFV5VTlkWjFaQV92U2R6bENpM1VrQ3lOT201blVSMkJhTlJSSnVSWWp4LUhnR0RXX2x1YlRQMTVBR3ducDlCOTdMRVdYWFlCSUFfZGt6UFdXZXdzQ2VvXy1wY29BSWZKMnQya20xcGNEN0RZdjAzMGVnV2N6OWZB?oc=5"
+      },
       "aliasIds": [],
       "score": 38,
       "priority": "P3",
@@ -107,25 +68,26 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 0,
-        "timeliness": 6.581246458333332,
+        "impact": 10,
+        "timeliness": 3.4165313657407417,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -161,7 +123,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4812464583333345,
+        "timeliness": 3.363360069444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -203,7 +165,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4359918287037026,
+        "timeliness": 3.318105439814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -240,7 +202,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4073344212962944,
+        "timeliness": 3.2894480324074067,
         "focus": 0,
         "sourceReliability": null
       },
@@ -282,7 +244,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.288977939814817,
+        "timeliness": 3.171091550925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -319,7 +281,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.2472418287037037,
+        "timeliness": 3.1293554398148125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -361,7 +323,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.147311273148148,
+        "timeliness": 3.02942488425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -403,7 +365,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.0781214583333316,
+        "timeliness": 2.960235069444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -445,7 +407,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.024672384259258,
+        "timeliness": 2.9067859953703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -487,7 +449,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.948237199074075,
+        "timeliness": 2.830350810185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -501,8 +463,8 @@
         "4c9a90f0d41f7dcee1e6d93c",
         "b102e7cc61f2ffc45a8da696",
         "439f2e6e60d5a8c63b8a0f37",
-        "829e77c6d499d1a53f0df4d8",
         "9d5f68b38353029a126bdcef",
+        "829e77c6d499d1a53f0df4d8",
         "21d28ae8dbb31fadee22a9dc",
         "0eccfa1f424984daacdcf3ac",
         "96d592704c449672dd3588dd",
@@ -595,7 +557,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.905505717592593,
+        "timeliness": 2.787619328703702,
         "focus": 10,
         "sourceReliability": null
       },
@@ -637,7 +599,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.8195334953703686,
+        "timeliness": 2.701647106481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -743,7 +705,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.79592238425926,
+        "timeliness": 2.6780359953703687,
         "focus": 10,
         "sourceReliability": null
       },
@@ -785,7 +747,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.787658495370369,
+        "timeliness": 2.6697721064814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -827,7 +789,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.720968680555554,
+        "timeliness": 2.6030822916666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -869,7 +831,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.699764976851853,
+        "timeliness": 2.581878587962965,
         "focus": 0,
         "sourceReliability": null
       },
@@ -911,7 +873,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.699579791666668,
+        "timeliness": 2.581693402777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -953,7 +915,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.679255717592593,
+        "timeliness": 2.5613693287037016,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "1f4da9dd7e6c619a3a9571c4",
+      "title": "两名意大利人“因伊朗无人机袭击身亡”，伊方表示该事件疑点重重 - 新京报",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CSFlpZ0RRMWY1bWd2V0gxNnFtbXlKVThHQ0dvZWpIb25PTEpTdThPSC02YlA0SVBoLWVUMTFXaVBIOEdKQnZWT2R2VTRKZVljaXoxZ2NUUUh3cnhpWDBLVkdJWVQ?oc=5",
+      "source": "新京报",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CSFlpZ0RRMWY1bWd2V0gxNnFtbXlKVThHQ0dvZWpIb25PTEpTdThPSC02YlA0SVBoLWVUMTFXaVBIOEdKQnZWT2R2VTRKZVljaXoxZ2NUUUh3cnhpWDBLVkdJWVQ?oc=5"
+      },
+      "published": "2026-11-30T08:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 2.5044248842592616,
         "focus": 10,
         "sourceReliability": null
       },

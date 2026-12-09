@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-07T21:58:24.262465+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-09T00:32:12.599Z",
+  "generated": "2026-12-09T01:57:04.070Z",
   "cohort": "backlog",
   "page": 82,
-  "pages": 724,
+  "pages": 726,
   "queue": [
-    {
-      "id": "23cc8da48b63b626d692c7b2",
-      "title": "Ukraine reports strikes on oil facilities in Bashkortostan and Rostov - Operativ Məlumat Mərkəzi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHJURzE3cDd2LXhudEJ3ZXdZZEEyZTk4TTlxOG9lTHFNYVlKdUYyVUhUU1NFRTh3eHN6dXJHeUYzS2k5WEVpZkNuVzJTQ2w4QXdjbGQ3Rk9mdi1mLVRCOWJfME5sd1FXSWpmU1M2VVE4My1sLTA0WllrdktUeGR0NTh6Z0hudWZjaGtiaDk3VUJRRloyQXV0RmN0S2Y5NkdNT2IxRW1VMzM?oc=5",
-      "source": "Operativ Məlumat Mərkəzi",
-      "published": "2026-11-28T16:53:29.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHJURzE3cDd2LXhudEJ3ZXdZZEEyZTk4TTlxOG9lTHFNYVlKdUYyVUhUU1NFRTh3eHN6dXJHeUYzS2k5WEVpZkNuVzJTQ2w4QXdjbGQ3Rk9mdi1mLVRCOWJfME5sd1FXSWpmU1M2VVE4My1sLTA0WllrdktUeGR0NTh6Z0hudWZjaGtiaDk3VUJRRloyQXV0RmN0S2Y5NkdNT2IxRW1VMzM?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
     {
       "id": "9de3dfd9601abbfb4d0974a8",
       "title": "Ukraine strikes Russia's export lifeline in multiple attacks: General Staff reveals details - RBC-Ukraine",
@@ -883,7 +841,48 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.832542754629628,
+        "timeliness": 13.71465636574074,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "3a3e4023e0208cb1228abcb2",
+      "title": "Bomb attack sets 7-Eleven ablaze in southern Thailand - The Standard (HK)",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObk1Ic2tDcE1jSDNsaWc4RDFuZEk4VzlMTU42NEpHZjRucHh4T3pLeFlwcVFhMUw5bHpXVk85bG55WjQ0by1YTDE1Z3NDZl9LbmVDNkhqbE42YTJ5WGR0d2ZYYlNWU0JBcXBXdmRrVGoyUE1mcFUzTTJFeU4xRW01OUUzZ3ZOcmZBcmsxRy1MRk1iSGdIenN5eTcyOThPZjVhZFJ5ajNOcnA?oc=5",
+      "source": "The Standard (HK)",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObk1Ic2tDcE1jSDNsaWc4RDFuZEk4VzlMTU42NEpHZjRucHh4T3pLeFlwcVFhMUw5bHpXVk85bG55WjQ0by1YTDE1Z3NDZl9LbmVDNkhqbE42YTJ5WGR0d2ZYYlNWU0JBcXBXdmRrVGoyUE1mcFUzTTJFeU4xRW01OUUzZ3ZOcmZBcmsxRy1MRk1iSGdIenN5eTcyOThPZjVhZFJ5ajNOcnA?oc=5"
+      },
+      "published": "2026-12-05T22:05:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.67879988425926,
         "focus": 0,
         "sourceReliability": null
       },
