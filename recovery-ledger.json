@@ -444,15 +444,16 @@
       "failed_run_id": "48197310421",
       "recovery_id": "raven-48197310421-2",
       "attempt": 2,
-      "status": "submitted",
+      "status": "recovery_failed",
       "requested_at": "2026-12-09T01:59:28.327645+00:00",
       "completion_verified": false,
       "dispatch_accepted": true,
-      "error": null
+      "error": null,
+      "recovery_run_id": "48209379658"
     }
   },
-  "observed_at": "2026-12-09T01:59:28.327645+00:00",
-  "watchdog_run_id": "48209205361",
+  "observed_at": "2026-12-09T03:17:38.285587+00:00",
+  "watchdog_run_id": "48219608731",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -2904,6 +2905,22 @@
       "failed_run_id": "48197310421",
       "recovery_id": "observed-48197310421",
       "failed_at": "2026-12-09T00:34:59Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "intelligence-shadow.yml:48212454405": {
+      "workflow": "intelligence-shadow.yml",
+      "failed_run_id": "48212454405",
+      "recovery_id": "observed-48212454405",
+      "failed_at": "2026-12-09T02:21:46Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "intelligence-shadow.yml:48209379658": {
+      "workflow": "intelligence-shadow.yml",
+      "failed_run_id": "48209379658",
+      "recovery_id": "observed-48209379658",
+      "failed_at": "2026-12-09T01:59:34Z",
       "status": "failure_observed",
       "completion_verified": false
     }
