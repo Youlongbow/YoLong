@@ -1,29 +1,23 @@
 {
-  "startedAt": "2026-12-09T01:19:33.954953+00:00",
+  "startedAt": "2026-12-09T13:33:04.883962+00:00",
   "downloads": [
-    {
-      "file": "ledger",
-      "url": "https://droneincidents.com/api/v1/incidents.json",
-      "bytes": 7547731,
-      "sha256": "65e5eb64504e029f5b36d23c2bcf30175bea326a0828e90b0f1558d794a80e69"
-    },
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 10798817,
-      "sha256": "905e16be0b9c50baa8a16ba28011f26e517a6f283103d2f63bc5a58024e347bd"
+      "bytes": 10814741,
+      "sha256": "dccae3d71937863ecd80dab813bcadbb38c06b6c240707c7af1185f8d14dfe32"
     },
     {
       "file": "eodi-unlocated",
       "url": "https://droneobservatory.eu/datos/incidentes_sin_ubicacion.json",
       "bytes": 1219829,
-      "sha256": "b80a907dd2aeba0d49a601b0b4956a6db48aa7d51f34b213c82a1779e5e86ed7"
+      "sha256": "8c63a7acf0dae9ce0ba8e4ae56ecc919dd424438ac69a5d557c5dc1209522cfd"
     },
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 37922586,
-      "sha256": "bc3a56c9a2f45a5785715f9b0da7e7ebf8ccef1521f82d886e393e8618bd8105"
+      "bytes": 37938036,
+      "sha256": "9dfee3b3f6f84dd3b7f3712fd02ec0927ccb4a8e9046e36b3b59b243aadddc6e"
     },
     {
       "file": "asrs.pdf",
@@ -33,23 +27,17 @@
     }
   ],
   "sources": {
-    "DroneLedger": {
-      "downloadedRows": 847,
-      "parsedRecords": 842,
-      "retainedRecords": 842,
-      "newRecords": 7
-    },
     "EODI": {
-      "downloadedRows": 434,
-      "parsedRecords": 434,
-      "retainedRecords": 434,
+      "downloadedRows": 435,
+      "parsedRecords": 435,
+      "retainedRecords": 435,
       "newRecords": 1
     },
     "EODI conflict reports": {
-      "downloadedRows": 4791,
-      "parsedRecords": 4791,
-      "retainedRecords": 4791,
-      "newRecords": 1
+      "downloadedRows": 4793,
+      "parsedRecords": 4793,
+      "retainedRecords": 4793,
+      "newRecords": 2
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -72,42 +60,20 @@
     {
       "source": "load_faa",
       "error": "https://www.faa.gov/uas/resources/public_records/uas_sightings_report: 403 Client Error: Forbidden for url: https://www.faa.gov/uas/resources/public_records/uas_sightings_report"
+    },
+    {
+      "source": "load_ledger",
+      "error": "https://droneincidents.com/api/v1/incidents.json: HTTPSConnectionPool(host='droneincidents.com', port=443): Max retries exceeded with url: /api/v1/incidents.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='droneincidents.com', port=443) at 0x7f8516b4c3b0>, 'Connection to droneincidents.com timed out. (connect timeout=20)'))"
     }
   ],
   "duplicates": [],
-  "excluded": [
-    {
-      "source": "DroneLedger",
-      "id": "magic-seas-drone-boats-red-sea-2025-07-06",
-      "reason": "Surface-vessel event, no aerial drone identified in summary"
-    },
-    {
-      "source": "DroneLedger",
-      "id": "cordelia-moon-drone-boat-red-sea-2024-10-01",
-      "reason": "Surface-vessel event, no aerial drone identified in summary"
-    },
-    {
-      "source": "DroneLedger",
-      "id": "chios-lion-drone-boat-red-sea-2024-07-15",
-      "reason": "Surface-vessel event, no aerial drone identified in summary"
-    },
-    {
-      "source": "DroneLedger",
-      "id": "bentley-i-drone-boat-red-sea-2024-07-15",
-      "reason": "Surface-vessel event, no aerial drone identified in summary"
-    },
-    {
-      "source": "DroneLedger",
-      "id": "tutor-drone-boat-red-sea-2024-06-12",
-      "reason": "Surface-vessel event, no aerial drone identified in summary"
-    }
-  ],
-  "completedAt": "2026-12-09T01:19:44.923186+00:00",
-  "downloadedRows": 6122,
-  "parsedRecords": 19235,
+  "excluded": [],
+  "completedAt": "2026-12-09T13:34:15.692771+00:00",
+  "downloadedRows": 5278,
+  "parsedRecords": 18396,
   "duplicateCount": 0,
-  "newRecords": 9,
-  "totalRecords": 19252,
+  "newRecords": 3,
+  "totalRecords": 19255,
   "countryCodes": [
     "AE",
     "AF",
@@ -193,8 +159,8 @@
     "2026"
   ],
   "recordKinds": {
-    "aggregate": 4791,
-    "event": 14358,
+    "event": 14359,
+    "aggregate": 4793,
     "report": 103
   }
 }
