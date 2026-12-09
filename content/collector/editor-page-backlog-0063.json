@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-07T21:58:24.262465+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-09T10:53:47.960Z",
+  "generated": "2026-12-09T12:38:26.298Z",
   "cohort": "backlog",
   "page": 63,
-  "pages": 750,
+  "pages": 755,
   "queue": [
     {
       "id": "29d81a85ed7921499a2ff22a",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 2.657021064814817,
+        "timeliness": 2.5115602546296287,
         "focus": 0,
         "sourceReliability": null
       },
@@ -51,20 +51,60 @@
       ]
     },
     {
-      "id": "e88375152d48a36acb2571f6",
-      "title": "Drones Reported Overhead in Beirut as Israel Continues South Lebanon Strikes - Antiwar.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTBER0JjUU5hM3l5ODFfVkZueTZaUzE2ODNHa1JXUWJmeTNwVTlNQ3U2TXFTX004ZFEtenZWamprU1lrc0dLUWExbkR4cVpsR2xzempmUWNqd1FtNVRFdmVQTEtlbE5MQms5amRPUUF5MzJmdWZpTFlMMTdtOVo3Y21mNm0tNzJrUndXSmVCOUFnb0VHdVV5Rk5pOFNQTDNiNjJsbHczdWlTWFQ0dzNWZzlPbw?oc=5",
-      "source": "Antiwar.com",
-      "published": "2026-11-30T18:37:00.000Z",
+      "id": "0dfaaf9271c582ed19533746",
+      "title": "Five Killed in Three Shootings Across Balochistan",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/five-killed-in-three-shootings-across-balochistan/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/five-killed-in-three-shootings-across-balochistan/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T18:12:35.000Z",
       "query": "global-127",
+      "aliasIds": [],
+      "score": 42,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 12.464453773148147,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "7024899b3861712f49744298",
+      "title": "British Spy Chief Warns of AI's 'Catastrophic Risks' and Cyber Disruption Ahead - Broadband Breakfast",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUtackFMdW5jV2VtOTh3LXU1SXJmaDlPb3pDemdZQTZDYU9sb3NxXzBydE1tWUlLeXc3YzI5WVdvY2Ffckh0RXRWX3JJZWlielRrVTl2VjRVRWJEUUYtR0dnb2toMW9jZGhnZkZ3Q1BrU3hPMVN0amdrR3Nma1NmT1phUVR3ZmhkZVNibHFZRUNpU1ZrVTBQZGh3cjVnelhUVXpKNjZIQkNjMWl3?oc=5",
+      "source": "Broadband Breakfast",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTBER0JjUU5hM3l5ODFfVkZueTZaUzE2ODNHa1JXUWJmeTNwVTlNQ3U2TXFTX004ZFEtenZWamprU1lrc0dLUWExbkR4cVpsR2xzempmUWNqd1FtNVRFdmVQTEtlbE5MQms5amRPUUF5MzJmdWZpTFlMMTdtOVo3Y21mNm0tNzJrUndXSmVCOUFnb0VHdVV5Rk5pOFNQTDNiNjJsbHczdWlTWFQ0dzNWZzlPbw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUtackFMdW5jV2VtOTh3LXU1SXJmaDlPb3pDemdZQTZDYU9sb3NxXzBydE1tWUlLeXc3YzI5WVdvY2Ffckh0RXRWX3JJZWlielRrVTl2VjRVRWJEUUYtR0dnb2toMW9jZGhnZkZ3Q1BrU3hPMVN0amdrR3Nma1NmT1phUVR3ZmhkZVNibHFZRUNpU1ZrVTBQZGh3cjVnelhUVXpKNjZIQkNjMWl3?oc=5"
       },
+      "published": "2026-12-05T18:10:04.000Z",
+      "query": "global-127",
       "aliasIds": [],
-      "score": 43,
+      "score": 42,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -83,156 +123,33 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.6438266203703726,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3bc9f3e387825a0e8c835ef4",
-      "title": "Trump dismisses Iran’s offer, oil rises as Hormuz closure persists - DD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTVZTkdzVVVPaFEyS2FmR3FSUzFkUVJHV2F5dWd6N1dlU3FjbGNSR1oyMG94SktXMm9DYWx5T2hUaXdhbTFFeDZZd2t5SlBhMW9KZzNPeE04cjYtdWNBNVhFNEV2NGdETE1ucFBlNEdYRFZNc0FCY2ZaYng1R0lrcmxkTHZXNkV5c3ZfcDFXdHdyUVNG?oc=5",
-      "source": "DD News",
-      "published": "2026-11-30T18:14:18.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTVZTkdzVVVPaFEyS2FmR3FSUzFkUVJHV2F5dWd6N1dlU3FjbGNSR1oyMG94SktXMm9DYWx5T2hUaXdhbTFFeDZZd2t5SlBhMW9KZzNPeE04cjYtdWNBNVhFNEV2NGdETE1ucFBlNEdYRFZNc0FCY2ZaYng1R0lrcmxkTHZXNkV5c3ZfcDFXdHdyUVNG?oc=5"
-      },
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 2.6122988425925904,
+        "timeliness": 12.460958402777777,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
-        "industry"
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "2aa977ac90d6251decea4593",
+        "b3dc1fa6869e6d3472467129"
       ]
     },
     {
-      "id": "864a019a0043e4b400a73db0",
-      "title": "Iran strikes Fujairah oil zone as UAE intercepts missiles and shifts schools online - DD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFhFQ1hvNkRENDZySk9PYnVMLUZqcUFwanVFUmJ0YjgtaUhUa2pBajdLR3hXRzJKY0loaVFIZlFiZEJSSDdwZ3oySDY0VnQ2Mjh1eHBnUVdOZDIzemY0aGNHUVM1ekVneVRYQTZpYVIzS0w0amo5M2NXZU1mcW9KTjI3dlhoVS15MjYzcWtRSnJ1Q1VQbUlFVVcwQ0o4TF9ucjA5VklNZ2lhcGVrTmc?oc=5",
-      "source": "DD News",
-      "published": "2026-11-30T18:09:35.000Z",
-      "query": "global-127",
+      "id": "994e85f81f19b2f9f502d405",
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - Midland Daily News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdjhvbWNmQi11aXVORnIwR0lZWF9MTTFoRlB6elYwdW5xRV9VQ1B6XzhicmdxS2ZqOFRVYTY3eE9pWFdiTzNza1MxVF9GNHEtLVhJeEwzU3BvYVVGMDgzSU82RU83OXh1emlINnJVc3dlQ1RXVkVVeTFjUDM5RzJ1QWVsUk0tM2J5UDNlbXdKQzFKRXdNVVdSRjlNNGwydzN5QU9YVGR3aw?oc=5",
+      "source": "Midland Daily News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFhFQ1hvNkRENDZySk9PYnVMLUZqcUFwanVFUmJ0YjgtaUhUa2pBajdLR3hXRzJKY0loaVFIZlFiZEJSSDdwZ3oySDY0VnQ2Mjh1eHBnUVdOZDIzemY0aGNHUVM1ekVneVRYQTZpYVIzS0w0amo5M2NXZU1mcW9KTjI3dlhoVS15MjYzcWtRSnJ1Q1VQbUlFVVcwQ0o4TF9ucjA5VklNZ2lhcGVrTmc?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdjhvbWNmQi11aXVORnIwR0lZWF9MTTFoRlB6elYwdW5xRV9VQ1B6XzhicmdxS2ZqOFRVYTY3eE9pWFdiTzNza1MxVF9GNHEtLVhJeEwzU3BvYVVGMDgzSU82RU83OXh1emlINnJVc3dlQ1RXVkVVeTFjUDM5RzJ1QWVsUk0tM2J5UDNlbXdKQzFKRXdNVVdSRjlNNGwydzN5QU9YVGR3aw?oc=5"
       },
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 2.605747916666669,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "75ed50f954d7cf55e659cea3",
-      "title": "Ukrainian forces strike 20 largest Russian oil refineries since start of year – Zelensky - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2N5QXhBaWZjZ0NRVzNpU185dVBzUGJWQUtKMHQ0TUwwSUt1YzdlNXM4UFVmN1YtS0twR25RT1kyMHlLQkx0OGJPRDRKSlFCOGFsLW1WTUloNUw0VUNJQ1VRLWZrNjJyN2t4TURxRDFmMHE2Zi1GSEFfR2RxNmt6YWhrbWRyeTNQT1dIeHpCQ3pzSkR3Ykc4Q0V2dWpGLThxektQRHljSzBMTTFlUDhjMlFEVGRJRXprak52QUdrLWZMSTM5OUhsUUtsR011a0Rfa1HSAdcBQVVfeXFMTzNLcTF3eVFrN3A1VU5TelNTUTFMVWlIYl9Gb041Z082bkkzN2NwRy1YbkYzZXJHN3VqdDYwOVBHbzB4MHBraG9ScEF4dTJ2cHEtQjRCV3NzVjV3WDlNZ05wcUtoWDRVMGJ0RjVpbGZGdUVxNmM5VFpCdjNKdi1Wc0k4bHpGVjJ2SDI3NnBaLTBqZjlGQ3BCSzhMRWhuZlNfOVVFS2lsZnB0Z3Z0UnVaZEJyZkN2TXVKQlJaR1JYeE1GRjc5UTZucGxWM3gzeW4yanZVWWlfbG8?oc=5",
-      "source": "Ukrinform",
-      "published": "2026-11-30T17:58:00.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2N5QXhBaWZjZ0NRVzNpU185dVBzUGJWQUtKMHQ0TUwwSUt1YzdlNXM4UFVmN1YtS0twR25RT1kyMHlLQkx0OGJPRDRKSlFCOGFsLW1WTUloNUw0VUNJQ1VRLWZrNjJyN2t4TURxRDFmMHE2Zi1GSEFfR2RxNmt6YWhrbWRyeTNQT1dIeHpCQ3pzSkR3Ykc4Q0V2dWpGLThxektQRHljSzBMTTFlUDhjMlFEVGRJRXprak52QUdrLWZMSTM5OUhsUUtsR011a0Rfa1HSAdcBQVVfeXFMTzNLcTF3eVFrN3A1VU5TelNTUTFMVWlIYl9Gb041Z082bkkzN2NwRy1YbkYzZXJHN3VqdDYwOVBHbzB4MHBraG9ScEF4dTJ2cHEtQjRCV3NzVjV3WDlNZ05wcUtoWDRVMGJ0RjVpbGZGdUVxNmM5VFpCdjNKdi1Wc0k4bHpGVjJ2SDI3NnBaLTBqZjlGQ3BCSzhMRWhuZlNfOVVFS2lsZnB0Z3Z0UnVaZEJyZkN2TXVKQlJaR1JYeE1GRjc5UTZucGxWM3gzeW4yanZVWWlfbG8?oc=5"
-      },
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 2.5896599537037055,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "e5c7624e8bdaaaf716f45826",
-      "title": "Drone strike sparks fire on Dynacom product tanker - TradeWinds News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV0NrSGFCNkFpSk9VTy1DQV9LMk9uOW9DYU9PYmlreVJjZ3RrZVRWZXdYa085akVrbWJFN2RiZjZNS3U5TjFyZTBocFBKakRiam1zNmd2OE40T0tqdncybVYxa19SWm5mVzRkTVZWU05NUGlWVzB1bHp2RnBCcFpINWhpQ01neFl4aFlyVXhlN25ZSGFJTUw2QXd4OWhOakR5U1JSdW90SQ?oc=5",
-      "source": "TradeWinds News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV0NrSGFCNkFpSk9VTy1DQV9LMk9uOW9DYU9PYmlreVJjZ3RrZVRWZXdYa085akVrbWJFN2RiZjZNS3U5TjFyZTBocFBKakRiam1zNmd2OE40T0tqdncybVYxa19SWm5mVzRkTVZWU05NUGlWVzB1bHp2RnBCcFpINWhpQ01neFl4aFlyVXhlN25ZSGFJTUw2QXd4OWhOakR5U1JSdW90SQ?oc=5"
-      },
-      "published": "2026-11-30T17:25:40.000Z",
+      "published": "2026-12-05T17:51:31.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 43,
+      "score": 42,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -251,30 +168,32 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.544752546296298,
-        "focus": 10,
+        "timeliness": 12.435194513888888,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "2aa977ac90d6251decea4593"
       ]
     },
     {
-      "id": "08d3f44f25e7bfc8a7a224f4",
-      "title": "Bomb Debris Points to Chinese Weapons in Somalia Drone Strike - SuaraGarut.ID",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoU2gtd0IxaFVCR3UzQnNDb3E4b0VxNFBfalJKY0ZrYk82R1RNWmVfSUxjUFZBVVM5LXFEZnhiNUZSWS1aZmdWREtWcEFRU05wVzNkT2Y4WHpuQWZVaWxJZ3J6OEFnWTFP?oc=5",
-      "source": "SuaraGarut.ID",
-      "published": "2026-11-30T17:22:00.000Z",
-      "query": "global-127",
+      "id": "52b7df225312befbe6d1395d",
+      "title": "UK spy chief warns of AI's 'potentially catastrophic' risks, cautions of widespread cyber disruption - Firstpost",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjBNYWdGcDVkODJDOGU1SVliVXcwbkF6OFpmNGEzaGRPd1JZdFZiRWpTYWV3MnBMUFhGTWtrMkxSRHFCNnF4TFcycGJKTTNyQUlpNW0tdnhXZUttdEFZamN3LTEtTzJNeWFXNDFCVWFDbFhxUS1oLU52N1ZpY0ZtSEo0MkhOUTMxc0JwR29ubHRnWk1zQUY0em9lRS14bTFpa3JHYkxxUmdYZmRjLTZuU0JrTGlxZHVLOG81ZDg4U2VWaWRxMC1welhBcnE1eVhsOFZIQXFQNmF5dE9zSDg40gHfAUFVX3lxTFBOME1hZ0ZwNWQ4MkM4ZTVJWWJVdzBuQXo4WmY0YTNoZE93Ull0VmJFalNhZXcycExQWEZNa2syTFJEcUI2cXhMVzJwYkpNM3JBSWk1bS12eFdlS210QVlqY3ctMS1PMk15YVc0MUJVYUNsWHFRLWgtTnY3VmljRm1ISjQySE5RMzFzQnBHb25sdGdaTXNBRjR6b2VFLXhtMWlrckdiTHFSZ1hmZGMtNm5TQmtMaXFkdUs4bzVkODhTZVZpZHEwLXB6WEFycTV5WGw4VkhBcVA2YXl0T3NIODg?oc=5",
+      "source": "Firstpost",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoU2gtd0IxaFVCR3UzQnNDb3E4b0VxNFBfalJKY0ZrYk82R1RNWmVfSUxjUFZBVVM5LXFEZnhiNUZSWS1aZmdWREtWcEFRU05wVzNkT2Y4WHpuQWZVaWxJZ3J6OEFnWTFP?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjBNYWdGcDVkODJDOGU1SVliVXcwbkF6OFpmNGEzaGRPd1JZdFZiRWpTYWV3MnBMUFhGTWtrMkxSRHFCNnF4TFcycGJKTTNyQUlpNW0tdnhXZUttdEFZamN3LTEtTzJNeWFXNDFCVWFDbFhxUS1oLU52N1ZpY0ZtSEo0MkhOUTMxc0JwR29ubHRnWk1zQUY0em9lRS14bTFpa3JHYkxxUmdYZmRjLTZuU0JrTGlxZHVLOG81ZDg4U2VWaWRxMC1welhBcnE1eVhsOFZIQXFQNmF5dE9zSDg40gHfAUFVX3lxTFBOME1hZ0ZwNWQ4MkM4ZTVJWWJVdzBuQXo4WmY0YTNoZE93Ull0VmJFalNhZXcycExQWEZNa2syTFJEcUI2cXhMVzJwYkpNM3JBSWk1bS12eFdlS210QVlqY3ctMS1PMk15YVc0MUJVYUNsWHFRLWgtTnY3VmljRm1ISjQySE5RMzFzQnBHb25sdGdaTXNBRjR6b2VFLXhtMWlrckdiTHFSZ1hmZGMtNm5TQmtMaXFkdUs4bzVkODhTZVZpZHEwLXB6WEFycTV5WGw4VkhBcVA2YXl0T3NIODg?oc=5"
       },
+      "published": "2026-12-05T17:48:42.000Z",
+      "query": "global-127",
       "aliasIds": [],
-      "score": 43,
+      "score": 42,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -293,26 +212,29 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.539659953703705,
-        "focus": 10,
+        "timeliness": 12.431282476851852,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
-        "chinese-interest",
-        "drone-attack-lead"
+        "operational-disruption"
       ]
     },
     {
-      "id": "23c327506eb334e7da1df426",
-      "title": "UNCTAD Warns Global Maritime Trade Will Stall in 2026 Amid Shipping Disruptions - Global Trade Magazine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVkzYW50WHNEVXRnM3BkdHRSYnE5MG9WS0tyMUtzdndTeFMzNHdYNGRKYnVOdGplY2xsbm52MnVRMjNCLXFLUmQzYktVSVBjRUI4a0hzak1LQjczTGt0OEVneTRTRjRxakJZVTVRVUZnbHIxNlFrM0J6OEcyZFBIby01aDlOVHlqUC1fX3pFVThPamVIZXAzNGJYV3NkaXdXQjFodTVZaUMtX0V2SE5vcg?oc=5",
-      "source": "Global Trade Magazine",
-      "sourceHome": "https://www.globaltrademag.com",
-      "published": "2026-11-30T17:12:03+00:00",
-      "query": "global port strike disruption",
+      "id": "c7781a565ea38e5fa43b55ba",
+      "title": "Saudi-led coalition launches response as Houthis threaten to strike Riyadh - The National",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUVcta1NON3libGk3T3FsUmtaSkxzbXhodkpRZ2E0S3lxaWhXOW1TNUs3ZnBBeS1HLXZ3TTlhQ2NveUp3UjRoeVpTdUd2bVhDZmlDWHBNQ1FKSTl1N0pVWmZtbzFQOFUtMy1DMmZTNUtXVmkzNkNpREdobi1pUXFvY2d5QXRjdXRIalVqcHlhTktQdU80enpIRUxRS3IwcFpCV2NWN0djd3dpVkd4QnN4ODE0OGtialAwYlVLMGFONXpERWlnaTdHb2dYZDJpZkdnWFE?oc=5",
+      "source": "The National",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUVcta1NON3libGk3T3FsUmtaSkxzbXhodkpRZ2E0S3lxaWhXOW1TNUs3ZnBBeS1HLXZ3TTlhQ2NveUp3UjRoeVpTdUd2bVhDZmlDWHBNQ1FKSTl1N0pVWmZtbzFQOFUtMy1DMmZTNUtXVmkzNkNpREdobi1pUXFvY2d5QXRjdXRIalVqcHlhTktQdU80enpIRUxRS3IwcFpCV2NWN0djd3dpVkd4QnN4ODE0OGtialAwYlVLMGFONXpERWlnaTdHb2dYZDJpZkdnWFE?oc=5"
+      },
+      "published": "2026-12-05T17:15:56.000Z",
+      "query": "global-127",
       "aliasIds": [],
-      "score": 43,
+      "score": 42,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -322,22 +244,62 @@
         "score": null,
         "domain": "news.google.com",
         "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "www.globaltrademag.com",
-        "declaredPublisherType": "unrated",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
         "declaredPublisherScore": null,
         "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 15,
-        "impact": 25,
-        "timeliness": 2.5258405092592575,
+        "impact": 15,
+        "timeliness": 12.385773217592593,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
-        "industry"
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "85a237019a4765339b252f65",
+      "title": "Sea control in the Bay of Bengal: How the blockade enabled the liberation of Bangladesh - India Sentinels",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTndxM1VVdzA5NkZTQU1PRGlJM1UwWk0wT2plX2VMc21vY0JUeFN3alNVd0ZfMV9jbGJDaWZDMC05WlZWZHJpclI2TlRVMUthdUFpLVhLd0tPbXp0Z0pGWDg5YlJPMXo0WVlaOHFXbmtYcVVINTFfLXpMTl9JR3hVcTR2a043b2JWOWZTeWc1cU5BTXZXMXhoTmh5bVU5WXNxWW9zQXlIa185bTVCc1ptYmJneEtXdDlUSFFpYzRQVWNfWkhHTHNVRWZn?oc=5",
+      "source": "India Sentinels",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTndxM1VVdzA5NkZTQU1PRGlJM1UwWk0wT2plX2VMc21vY0JUeFN3alNVd0ZfMV9jbGJDaWZDMC05WlZWZHJpclI2TlRVMUthdUFpLVhLd0tPbXp0Z0pGWDg5YlJPMXo0WVlaOHFXbmtYcVVINTFfLXpMTl9JR3hVcTR2a043b2JWOWZTeWc1cU5BTXZXMXhoTmh5bVU5WXNxWW9zQXlIa185bTVCc1ptYmJneEtXdDlUSFFpYzRQVWNfWkhHTHNVRWZn?oc=5"
+      },
+      "published": "2026-12-05T17:04:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 42,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 12.370009328703702,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -373,7 +335,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.49243773148148,
+        "timeliness": 12.346976921296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -417,7 +379,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.474382175925925,
+        "timeliness": 12.32892136574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -458,7 +420,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.469173842592593,
+        "timeliness": 12.323713032407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -499,7 +461,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.437993287037038,
+        "timeliness": 12.292532476851854,
         "focus": 0,
         "sourceReliability": null
       },
@@ -540,7 +502,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.42732199074074,
+        "timeliness": 12.281861180555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -585,7 +547,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.427021064814816,
+        "timeliness": 12.281560254629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -626,7 +588,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.420562731481482,
+        "timeliness": 12.275101921296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -667,7 +629,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.334220138888888,
+        "timeliness": 12.188759328703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -708,7 +670,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.322993287037036,
+        "timeliness": 12.177532476851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -749,7 +711,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.250446990740741,
+        "timeliness": 12.104986180555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -790,7 +752,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.240840509259261,
+        "timeliness": 12.095379699074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -837,7 +799,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.240215509259258,
+        "timeliness": 12.094754699074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -849,6 +811,47 @@
       ],
       "similarHeadlineIds": [
         "da72a7ac11b158f91012f295"
+      ]
+    },
+    {
+      "id": "ab412aa09dc921088a112132",
+      "title": "Qatar says Hormuz disruption has cost it billions as LNG repairs stretch to 2029 - PrimeXBT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzU0TDk0UERYa0tLdTAyUmxqWE1oNDkycjkySmJ3aHZwYllSYXY4VmNiMVpvS2pYc1Fqcm9oVXV3Q2MtdzkzeUFVNkFvV1gxUzdiNGw0NjNvS2tQazNwaHRiV1Nya1FmN1VObHdWcExhVGpRSUVMblJOTU5LQnBxQm5pMzlJSWxMUkZuMTJzSnM0VmF4U2JWZUl5WlFiaEk5elFNSU83V0ZXYW8?oc=5",
+      "source": "PrimeXBT",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzU0TDk0UERYa0tLdTAyUmxqWE1oNDkycjkySmJ3aHZwYllSYXY4VmNiMVpvS2pYc1Fqcm9oVXV3Q2MtdzkzeUFVNkFvV1gxUzdiNGw0NjNvS2tQazNwaHRiV1Nya1FmN1VObHdWcExhVGpRSUVMblJOTU5LQnBxQm5pMzlJSWxMUkZuMTJzSnM0VmF4U2JWZUl5WlFiaEk5elFNSU83V0ZXYW8?oc=5"
+      },
+      "published": "2026-12-05T13:02:13.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 42,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 12.033388958333333,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     }
   ]
