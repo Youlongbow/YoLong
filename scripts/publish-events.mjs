@@ -50,6 +50,12 @@ for(const filename of filenames){
    if(!clean(payload[key]))bad(id+': '+lang+'.'+key+' required');
   }
   if(clean(payload.title).length<12||clean(payload.body).length<90)bad(id+': '+lang+' content too short');
+  // Prevent excerpt-only and fragmentary machine translations from reaching either archive.
+  // The historical auto-* records are retained, but any revised submission must be edited.
+  const titleText=clean(payload.title), summaryText=clean(payload.summary), bodyText=clean(payload.body);
+  if(/[,，、:：;；]$/.test(titleText)||/^(?:新闻|NewsFeed|Breaking)\s*$/i.test(titleText))bad(id+': '+lang+' incomplete headline');
+  if(summaryText.length<35||bodyText.length<(lang==='zh'?180:240)||bodyText===summaryText||bodyText===titleText)bad(id+': '+lang+' unedited news excerpt, full bilingual brief required');
+  if(/(?:^|\n)\s*(?:NewsFeed|新闻)\s*(?:\n|$)/i.test(bodyText))bad(id+': '+lang+' source-page boilerplate present');
   if(payload.sourceUrls!==undefined&&(!Array.isArray(payload.sourceUrls)||payload.sourceUrls.some(u=>typeof u!=='string'||!validSource(u))))bad(id+': '+lang+' invalid sourceUrls');
   const urls=[...(clean(payload.body).match(sourcePattern)||[]),...(payload.sourceUrls||[])];
   if(!urls.some(validSource))bad(id+': '+lang+' at least one HTTPS source required');
