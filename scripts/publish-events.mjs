@@ -114,7 +114,7 @@ const factualHeading=/^(?:<b>)?(?:事实与来源|事实摘要|事实|事件简�
 let cleanedRecords=0;
 for(const archive of Object.values(archives))for(const record of archive.events){
  const original=record.body;
- const next=original.split(/\n\s*\n/).filter(p=>!editorialHeading.test(p.trim())).map(p=>p.replace(factualHeading,'')).join('\n\n').trim();
+ const next=original.split(/\n\s*\n/).map(p=>p.trim().replace(editorialHeading,'').replace(factualHeading,'').trim()).filter(Boolean).join('\n\n').trim();
  if(next && next!==original){
   const links=[...new Set([...(record.sourceUrls||[]),...(original.match(sourcePattern)||[]).filter(validSource)])];
   if(links.length)record.sourceUrls=links;
