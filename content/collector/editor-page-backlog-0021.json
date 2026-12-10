@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-07T21:58:24.262465+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-10T18:32:52.961Z",
+  "generated": "2026-12-10T20:03:35.647Z",
   "cohort": "backlog",
   "page": 21,
-  "pages": 868,
+  "pages": 871,
   "queue": [
     {
       "id": "894558aa2775de13b81f3d97",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.364852013888889,
+        "timeliness": 9.238741944444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.285268680555555,
+        "timeliness": 9.159158611111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.273509421296296,
+        "timeliness": 9.147399351851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,7 +170,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.836750162037037,
+        "timeliness": 8.710640092592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -268,12 +268,55 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.66547701388889,
+        "timeliness": 8.539366944444446,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "6e3b751a04e95d17cdf25f66",
+      "title": "UAVs are attacking industrial facilities in Tyumen region of Russian Federation: refinery workers are being evacuated - Цензор.НЕТ",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObTVMamhWX0pQVkMyNkxfWW9PN0lVcV8wYVA2bm5WUURoUzRBNFM1UloxMzZIUnRRV2hHWW9jdThzdlQyS2VsVXExRnl6R1RYeUYxWFZ3cXRtaDNLOWp2dDQ2LURObVBDNjYxZWdscEVpQkwtaExxQl9SemlJUzVITVlVZXRvZGV1TklTTWhXcWJtd281aHFFaGtEazlvWWFta0VqeHJSYWFuc3ExZGkxU3lzX2ZrWmwzbnA1SlRpc3BHZWRWNmV0b1lhZw?oc=5",
+      "source": "Цензор.НЕТ",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObTVMamhWX0pQVkMyNkxfWW9PN0lVcV8wYVA2bm5WUURoUzRBNFM1UloxMzZIUnRRV2hHWW9jdThzdlQyS2VsVXExRnl6R1RYeUYxWFZ3cXRtaDNLOWp2dDQ2LURObVBDNjYxZWdscEVpQkwtaExxQl9SemlJUzVITVlVZXRvZGV1TklTTWhXcWJtd281aHFFaGtEazlvWWFta0VqeHJSYWFuc3ExZGkxU3lzX2ZrWmwzbnA1SlRpc3BHZWRWNmV0b1lhZw?oc=5"
+      },
+      "published": "2026-12-07T13:11:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.427329907407408,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "industry",
         "drone-attack-lead"
       ]
@@ -311,7 +354,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.45806960648148,
+        "timeliness": 13.331959537037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -360,7 +403,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.45232886574074,
+        "timeliness": 13.326218796296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -409,7 +452,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.15568534722222,
+        "timeliness": 13.029575277777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -455,7 +498,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.93343997685185,
+        "timeliness": 12.807329907407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -501,7 +544,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.023139050925927,
+        "timeliness": 7.897028981481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -604,7 +647,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.023139050925927,
+        "timeliness": 7.897028981481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -707,7 +750,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.660569606481481,
+        "timeliness": 7.534459537037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -750,7 +793,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.641518680555556,
+        "timeliness": 7.515408611111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -793,7 +836,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.190939976851851,
+        "timeliness": 3.0648299074074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -835,7 +878,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.345500162037037,
+        "timeliness": 12.219390092592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -876,48 +919,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.189666828703704,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
-      ]
-    },
-    {
-      "id": "2660be5a57e1c67877fe39fe",
-      "title": "Bangladesh Opens Talks With KNF to Free Three Hostages - Daily Voice Of Asia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2p4U0JDd21GVFlMTzJUcTFWNUU2VXJTaUcwT3VuV3lzTzlMVU1LQzNWNDVzbkJSTXlGVnIzRDVsZU9CcEE3R3ZGMlIwNEVlbHdLSG9XZE4wMGlFdmdUMENaUUxva3k4cEtiMVBncGVPVG12MDY4SS1rYncwLUotMFlsX1J2LXpXUUNWc2lEbVVpMmlI?oc=5",
-      "source": "Daily Voice Of Asia",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2p4U0JDd21GVFlMTzJUcTFWNUU2VXJTaUcwT3VuV3lzTzlMVU1LQzNWNDVzbkJSTXlGVnIzRDVsZU9CcEE3R3ZGMlIwNEVlbHdLSG9XZE4wMGlFdmdUMENaUUxva3k4cEtiMVBncGVPVG12MDY4SS1rYncwLUotMFlsX1J2LXpXUUNWc2lEbVVpMmlI?oc=5"
-      },
-      "published": "2026-12-06T12:57:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 11.534736273148148,
+        "timeliness": 12.06355675925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -958,7 +960,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.405500162037036,
+        "timeliness": 7.2793900925925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1001,7 +1003,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.322907569444444,
+        "timeliness": 7.196797500000001,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1044,7 +1046,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 6.994250162037035,
+        "timeliness": 6.868140092592592,
         "focus": 10,
         "sourceReliability": null
       },
