@@ -1,23 +1,29 @@
 {
-  "startedAt": "2026-12-09T13:33:04.883962+00:00",
+  "startedAt": "2026-12-10T01:35:33.092241+00:00",
   "downloads": [
+    {
+      "file": "ledger",
+      "url": "https://droneincidents.com/api/v1/incidents.json",
+      "bytes": 7639088,
+      "sha256": "4c61a060a7cf371c1cca7157ed3112bb63c59d69bfe99fa93fff564941c364e3"
+    },
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 10814741,
-      "sha256": "dccae3d71937863ecd80dab813bcadbb38c06b6c240707c7af1185f8d14dfe32"
+      "bytes": 10832020,
+      "sha256": "fdd0a19726ec3b9a48eca4aac770b49a19457306c42e00845cfe364d101462d1"
     },
     {
       "file": "eodi-unlocated",
       "url": "https://droneobservatory.eu/datos/incidentes_sin_ubicacion.json",
       "bytes": 1219829,
-      "sha256": "8c63a7acf0dae9ce0ba8e4ae56ecc919dd424438ac69a5d557c5dc1209522cfd"
+      "sha256": "15fb1cd8a0e459ec56ffe9432b9bd1650ba398ce5a5f6805a8ec0e901d341607"
     },
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
       "bytes": 37938036,
-      "sha256": "9dfee3b3f6f84dd3b7f3712fd02ec0927ccb4a8e9046e36b3b59b243aadddc6e"
+      "sha256": "51fc8f7f89b5cdd3c7acc446ede747f151bd36fecc9746f636e81f5b7a8b2886"
     },
     {
       "file": "asrs.pdf",
@@ -27,17 +33,23 @@
     }
   ],
   "sources": {
+    "DroneLedger": {
+      "downloadedRows": 857,
+      "parsedRecords": 852,
+      "retainedRecords": 853,
+      "newRecords": 11
+    },
     "EODI": {
       "downloadedRows": 435,
       "parsedRecords": 435,
       "retainedRecords": 435,
-      "newRecords": 1
+      "newRecords": 0
     },
     "EODI conflict reports": {
       "downloadedRows": 4793,
       "parsedRecords": 4793,
       "retainedRecords": 4793,
-      "newRecords": 2
+      "newRecords": 0
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -60,20 +72,42 @@
     {
       "source": "load_faa",
       "error": "https://www.faa.gov/uas/resources/public_records/uas_sightings_report: 403 Client Error: Forbidden for url: https://www.faa.gov/uas/resources/public_records/uas_sightings_report"
-    },
-    {
-      "source": "load_ledger",
-      "error": "https://droneincidents.com/api/v1/incidents.json: HTTPSConnectionPool(host='droneincidents.com', port=443): Max retries exceeded with url: /api/v1/incidents.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='droneincidents.com', port=443) at 0x7f8516b4c3b0>, 'Connection to droneincidents.com timed out. (connect timeout=20)'))"
     }
   ],
   "duplicates": [],
-  "excluded": [],
-  "completedAt": "2026-12-09T13:34:15.692771+00:00",
-  "downloadedRows": 5278,
-  "parsedRecords": 18396,
+  "excluded": [
+    {
+      "source": "DroneLedger",
+      "id": "magic-seas-drone-boats-red-sea-2025-07-06",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "cordelia-moon-drone-boat-red-sea-2024-10-01",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "chios-lion-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "bentley-i-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "tutor-drone-boat-red-sea-2024-06-12",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    }
+  ],
+  "completedAt": "2026-12-10T01:35:43.234137+00:00",
+  "downloadedRows": 6135,
+  "parsedRecords": 19248,
   "duplicateCount": 0,
-  "newRecords": 3,
-  "totalRecords": 19255,
+  "newRecords": 11,
+  "totalRecords": 19266,
   "countryCodes": [
     "AE",
     "AF",
@@ -159,8 +193,8 @@
     "2026"
   ],
   "recordKinds": {
-    "event": 14359,
+    "event": 14369,
     "aggregate": 4793,
-    "report": 103
+    "report": 104
   }
 }
