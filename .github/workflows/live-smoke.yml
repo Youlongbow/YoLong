@@ -121,7 +121,7 @@ jobs:
           const fallback='https://yolong.bournelong511.workers.dev';
           const sources=['zh','en'].map(lang=>{
             const obj=JSON.parse(readFileSync('content/security-'+lang+'.json','utf8'));
-            return {lang,total:obj.events.length,latest:obj.events[0]?.slug,head:obj.events.slice(0,5).map(e=>e.slug)};
+            return {lang,total:obj.events.length,latest:obj.events[0]?.slug,head:obj.events.slice(0,24).map(e=>({slug:e.slug,title:e.title,body:e.body}))};
           });
           async function verify(origin,source) {
             const stamp=Date.now()+'-'+Math.random().toString(36).slice(2);
@@ -131,9 +131,11 @@ jobs:
             const live=await response.json();
             const config=await fetch(origin+'/content/site.json?verify='+stamp,{cache:'no-store',signal:AbortSignal.timeout(12000)});
             if(!config.ok || (await config.json()).preview!==false)throw Error('STILL_MARKED_PREVIEW '+origin+' status='+config.status);
-            const liveSlugs=(live.events||[]).slice(0,5).map(x=>x.slug);
-            if(live.events?.length!==source.total || liveSlugs.some((s,i)=>s!==source.head[i]))
-              throw Error('STALE_ARCHIVE '+origin+' '+source.lang+' local='+source.total+' live='+live.events?.length+' localHead='+source.latest+' liveHead='+liveSlugs[0]);
+            const liveHead=(live.events||[]).slice(0,source.head.length).map(e=>({slug:e.slug,title:e.title,body:e.body}));
+            if(live.events?.length!==source.total || liveHead.some((x,i)=>x.slug!==source.head[i]?.slug||x.title!==source.head[i]?.title||x.body!==source.head[i]?.body))
+              throw Error('STALE_ARCHIVE_CONTENT '+origin+' '+source.lang+' local='+source.total+' live='+live.events?.length+' localHead='+source.latest+' liveHead='+liveHead[0]?.slug);
+            const js=await fetch(origin+'/assets/app.js?verify='+stamp,{cache:'no-store',signal:AbortSignal.timeout(12000)});
+            if(!js.ok || !(await js.text()).includes('isUneditedLead'))throw Error('EDITORIAL_UI_STALE '+origin+' status='+js.status);
             const articleUrl=origin+'/security/'+source.lang+'/'+source.latest+'/';
             const article=await fetch(articleUrl,{cache:'no-store',signal:AbortSignal.timeout(12000)});
             const html=await article.text();
