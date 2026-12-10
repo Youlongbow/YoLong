@@ -1,55 +1,16 @@
-name: Standalone bilingual news
+# Retired 2026-12-10: legacy Argos feed-to-archive publisher bypassed bilingual editing.
+# RAVEN publishing must use content/inbox + publish-intelligence.yml.
+# Leave this diagnostic workflow manually callable, without scheduled ingestion or archive write access.
+name: Legacy automatic news publisher (retired)
 on:
-  push:
-    branches: [main]
-    paths: ['scripts/auto-news.py', '.github/workflows/auto-news.yml']
   workflow_dispatch:
-  schedule:
-    - cron: '0 0,12 * * *'
 permissions:
-  contents: write
-concurrency:
-  group: raven-intelligence-publication
-  cancel-in-progress: false
+  contents: read
 jobs:
-  produce:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
+  disabled:
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: pip install trafilatura argostranslate googlenewsdecoder
-      - run: python scripts/auto-news.py
-      - run: node scripts/build.mjs
-      - name: Publish
+      - name: Confirm retirement
         run: |
-          git config user.name raven-news-bot
-          git config user.email raven-news-bot@users.noreply.github.com
-          git add content/security-en.json content/security-zh.json
-          git commit -m "content: automatic bilingual news"
-          git push origin HEAD:main
-      - name: Verify public archive
-        run: |
-          python - <<'PY'
-          import json,time,urllib.request
-          for attempt in range(30):
-              try:
-                  for lang in ('en','zh'):
-                      local=json.load(open(f'content/security-{lang}.json'))
-                      url=f'https://www.ravenlong.com/content/security-{lang}.json?run={time.time()}'
-                      remote=json.load(urllib.request.urlopen(url,timeout=20))
-                      assert {e['slug'] for e in local['events']} <= {e['slug'] for e in remote['events']}
-                  print('Both public archives verified')
-                  break
-              except Exception as e:
-                  print(e)
-                  time.sleep(20)
-          else: raise SystemExit('Live verification failed')
-          PY
+          echo "Direct-to-archive automatic translation has been retired."
+          echo "Use the approved bilingual intelligence editorial and inbox workflow."
