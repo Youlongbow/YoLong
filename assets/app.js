@@ -290,20 +290,35 @@ function researchList(s,compact=false){
  archivedPdfCards()+'</section>';
 }
 function eventHref(e){return '/security/'+lang+'/'+e.slug+'/'}
+// A historical feed-to-archive job added untranslated, excerpt-only entries without
+// editorial review. Preserve them as transparent source leads; never present them
+// as completed security analyses or let them displace verified reports.
+function isUneditedLead(e){
+ return String(e.slug||'').startsWith('auto-') && String(e.body||'').trim()===String(e.summary||'').trim();
+}
 function eventCard(e){
- const summary=String(e.summary||'').slice(0,350);
- return '<article class="event"><div class="date">'+esc(e.date)+'<div>'+esc(e.region)+'</div></div><div><div class="meta">'+esc((isDroneAttack(e)?txt.category.drone+' · ':'')+(txt.category[e.category]||txt.category.security))+' / RAVEN ARCHIVE</div><h3><a class="detail-link" href="'+eventHref(e)+'">'+esc(e.title)+'</a></h3><p>'+esc(summary)+'</p><a class="source detail-link" href="'+eventHref(e)+'">'+txt.detail+' ↗</a><button class="event-share" data-share-event="'+esc(e.slug)+'">'+(lang==='zh'?'分享':'Share')+'</button></div></article>';
+ const unedited=isUneditedLead(e);
+ const summary=unedited
+  ?(lang==='zh'?'原始新闻线索，中文报道与分析尚待编辑。请从来源链接核对内容。':'Unedited source lead. Original reporting is available, but this is not a reviewed intelligence brief.')
+  :String(e.summary||'').slice(0,350);
+ const label=unedited?(lang==='zh'?'待编辑 · 原始报道':'UNEDITED SOURCE LEAD'):((isDroneAttack(e)?txt.category.drone+' · ':'')+(txt.category[e.category]||txt.category.security));
+ const link=unedited?(e.sourceUrls||[]).find(x=>/^https:\/\//i.test(x))||eventHref(e):eventHref(e);
+ return '<article class="event"><div class="date">'+esc(e.date)+'<div>'+esc(unedited?(lang==='zh'?'地区待核验':'Location unreviewed'):e.region)+'</div></div><div><div class="meta">'+esc(label)+' / RAVEN ARCHIVE</div><h3><a class="detail-link" href="'+esc(link)+'"'+(unedited?' target="_blank" rel="noopener noreferrer"':'')+'>'+esc(e.title)+'</a></h3><p>'+esc(summary)+'</p><a class="source detail-link" href="'+esc(link)+'"'+(unedited?' target="_blank" rel="noopener noreferrer"':'')+'>'+(unedited?(lang==='zh'?'查看原始报道':'Read original source'):txt.detail)+' ↗</a>'+(unedited?'':'<button class="event-share" data-share-event="'+esc(e.slug)+'">'+(lang==='zh'?'分享':'Share')+'</button>')+'</div></article>';
 }
 function securityList(s,compact=false){
- const records=securityData?.events || [];
+ const allRecords=securityData?.events || [];
+ const records=allRecords.filter(e=>!isUneditedLead(e));
+ const uneditedCount=allRecords.length-records.length;
  const shown=compact?records.slice(0,4):records.slice(0,18);
  const extra=compact?'<p class="archive-extra"><a class="btn" href="/security/'+lang+'/">'+esc(s.monitorLink)+' ↗</a></p>':
  '<div class="filters"><input id="search" type="search" placeholder="'+esc(txt.search)+'" aria-label="'+esc(txt.search)+'">'+
- '<select id="type" aria-label="Event category"><option value="">'+txt.all+'</option>'+Object.entries(txt.category).map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('')+'</select></div><div class="result-total" id="match-count">'+txt.count+': '+records.length+'</div>';
+ '<select id="type" aria-label="Event category"><option value="">'+txt.all+'</option>'+Object.entries(txt.category).map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('')+'</select>'+
+ '<select id="review-status" aria-label="'+(lang==='zh'?'内容审核状态':'Editorial status')+'"><option value="edited">'+(lang==='zh'?'已编辑简报':'Edited briefs')+'</option><option value="all">'+(lang==='zh'?'全部记录（含原始线索）':'All records including raw leads')+'</option><option value="raw">'+(lang==='zh'?'待编辑原始线索':'Unedited source leads')+'</option></select></div>'+
+ '<div class="result-total" id="match-count">'+txt.count+': '+records.length+' / '+allRecords.length+' · '+(lang==='zh'?'待编辑原始线索 ':'Unedited leads ')+uneditedCount+'</div>';
  const latest=records.reduce((date,e)=>e.date>date?e.date:date,'');
  const archiveDescription=lang==='zh'
-  ?'本栏目现收录 '+records.length+' 条中英文安全事件记录，最新记录日期为 '+latest+'。'+(site.preview?' 网站仍处于迁移预览阶段，日常监测发布以原网站为准。':'')
-  :'This archive contains '+records.length+' security event records in both languages. Latest record date: '+latest+'.'+(site.preview?' This is a migration preview; the original site remains the monitoring publication channel.':'');
+  ?'本栏目现有 '+records.length+' 篇已编辑安全简报、'+uneditedCount+' 条待复核原始新闻线索。当前显示已编辑简报，最新日期 '+latest+'。'
+  :'The archive contains '+records.length+' edited intelligence briefs and '+uneditedCount+' unreviewed source leads. Edited briefs appear by default; latest date '+latest+'.';
  const stamp=(lang==='zh'?'事件归档 / 最新记录 ':'EVENT ARCHIVE / LATEST RECORD ')+latest;
  return '<section class="sec shell" id="monitor">'+blockTitle(s,s.monitoringTitle)+'<p class="sec-intro">'+esc(compact?s.monitoringLead:archiveDescription)+'</p>'+
  '<div class="archive-label">'+esc(stamp)+'</div>'+(!compact?'<p class="archive-extra"><a class="btn" href="/uas/'+lang+'/">'+(lang==='zh'?'全球无人机安全事件数据库':'Global UAS Security Incident Database')+' ↗</a></p>':'')+(!compact?'<section id="raven-event-map"></section>':'')+extra+
@@ -502,21 +517,28 @@ function bind(){
   const nav=$('#nav');const open=nav.classList.toggle('open');
   menu.setAttribute('aria-expanded',String(open)); menu.textContent=open?'CLOSE −':'MENU +';
  });
- const search=$('#search'),type=$('#type'),list=$('#events');
+ const search=$('#search'),type=$('#type'),review=$('#review-status'),list=$('#events');
  if(!list||!search||!type)return;
- let matches=[...(securityData?.events||[])], mapSelection=null;
+ let matches=(securityData?.events||[]).filter(e=>!isUneditedLead(e)), mapSelection=null;
  const render=()=>{
-  matches=(securityData?.events||[]).filter(e=>{
+  const status=review?.value||'edited';
+  const all=(securityData?.events||[]);
+  matches=all.filter(e=>{
    const q=search.value.toLocaleLowerCase().trim();
-   return (!mapSelection||mapSelection.has(e.slug))&&matchesEventCategory(e,type.value)&&(!q||[e.title,e.summary,e.region,e.date,e.body].join(' ').toLocaleLowerCase().includes(q));
+   const raw=isUneditedLead(e);
+   const include=status==='all'||(status==='raw'?raw:!raw);
+   return include&&(!mapSelection||mapSelection.has(e.slug))&&matchesEventCategory(e,type.value)&&(!q||[e.title,e.summary,e.region,e.date,e.body].join(' ').toLocaleLowerCase().includes(q));
   });
   list.innerHTML=matches.length?matches.slice(0,visible).map(eventCard).join(''):'<div class="empty">'+txt.noResults+'</div>';
-  const counter=$('#match-count');if(counter)counter.textContent=txt.count+': '+matches.length+' / '+securityData.events.length;
+  const counter=$('#match-count');
+  const unedited=all.filter(isUneditedLead).length;
+  if(counter)counter.textContent=txt.count+': '+matches.length+' / '+all.length+' · '+(lang==='zh'?'待编辑原始线索 ':'Unedited leads ')+unedited;
   const more=$('#load-more');if(more)more.hidden=visible>=matches.length;
  };
  document.addEventListener('raven-map-filter',ev=>{mapSelection=new Set(ev.detail);visible=18;render()});
  search.addEventListener('input',()=>{visible=18;render()});
  type.addEventListener('change',()=>{visible=18;render()});
+ review?.addEventListener('change',()=>{visible=18;render()});
  const initialCategory=new URLSearchParams(location.search).get('category');
  if(initialCategory&&Object.hasOwn(txt.category,initialCategory)){type.value=initialCategory;render()}
  $('#load-more')?.addEventListener('click',()=>{visible+=18;render()});
