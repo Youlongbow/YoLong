@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-07T21:58:24.262465+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-10T09:13:40.439Z",
+  "generated": "2026-12-10T10:14:43.929Z",
   "cohort": "backlog",
   "page": 11,
-  "pages": 824,
+  "pages": 829,
   "queue": [
     {
       "id": "5a78976df72e9f29a9a0fbac",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.962515208333334,
+        "timeliness": 11.877677060185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.950107800925926,
+        "timeliness": 11.865269652777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -428,7 +428,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.933742060185185,
+        "timeliness": 11.848903912037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -773,7 +773,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.901496689814815,
+        "timeliness": 11.816658541666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -815,7 +815,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.883996689814815,
+        "timeliness": 11.799158541666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -861,7 +861,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.873510578703703,
+        "timeliness": 11.788672430555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -908,7 +908,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.873487430555555,
+        "timeliness": 11.788649282407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -950,7 +950,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.873070763888888,
+        "timeliness": 11.78823261574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -998,7 +998,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.873070763888888,
+        "timeliness": 11.78823261574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1049,7 +1049,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.873070763888888,
+        "timeliness": 11.78823261574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1100,7 +1100,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.804413356481481,
+        "timeliness": 11.719575208333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1433,7 +1433,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.79580224537037,
+        "timeliness": 11.710964097222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1769,7 +1769,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.770640208333333,
+        "timeliness": 11.685802060185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2102,7 +2102,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.655732800925927,
+        "timeliness": 11.570894652777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2435,9 +2435,50 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.648117060185184,
+        "timeliness": 11.563278912037037,
         "focus": 0,
         "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "bc3fa07ad0feae96d44e559d",
+      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
+      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T08:20:22.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 67,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 5.841519652777777,
+        "focus": 0,
+        "sourceReliability": 6
       },
       "signals": [
         "personnel-security",
@@ -2458,7 +2499,7 @@
       "published": "2026-12-06T03:27:11.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 67,
+      "score": 66,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -2477,7 +2518,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.51915872685185,
+        "timeliness": 11.434320578703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2549,47 +2590,6 @@
       ]
     },
     {
-      "id": "bc3fa07ad0feae96d44e559d",
-      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
-      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T08:20:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 67,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 5.926357800925926,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
-      ]
-    },
-    {
       "id": "07eef990150a985117eb4987",
       "title": "Pakistan mine attack kills eight; militants take hostages - Daily Times Of Bangladesh",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aZmlHWVUyazkxZ1g0XzRySnRoNTIzTUNSR2Z0NmxuZV9MQ1BTU3M0TFNOVXVxWmN1Nmhtd3d4dy1zQl9DV19wTEtraHgzT3V4SnNqaVZhMkxCQ3ZnQ3B4Wlh5N3BvbV85a2FwbVpFaDNwUVZDMXVLejh3?oc=5",
@@ -2622,7 +2622,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.498834652777779,
+        "timeliness": 11.41399650462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2955,7 +2955,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.476056875,
+        "timeliness": 11.391218726851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3288,7 +3288,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.373510578703703,
+        "timeliness": 11.288672430555556,
         "focus": 0,
         "sourceReliability": null
       },
