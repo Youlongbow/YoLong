@@ -14,8 +14,8 @@ const template={
  slug:'2099-01-01-publisher-self-test',
  date:'2099-01-01',
  category:'transport',
- zh:{title:'自动发布流程内部测试（不会进入正式事件库）',summary:'这是在独立临时目录内执行的校验样本。',region:'测试环境',body:'这是用于验证中英文事件结构、来源链接、去重和发布流程的虚构测试样本，仅在系统临时目录执行。详细来源：https://example.org/sample/fictional-test 。请勿发表。'},
- en:{title:'Isolated synthetic event for publication validation',summary:'This is an isolated internal unit-test record.',region:'Test environment',body:'This completely fictional event validates that bilingual records are checked, sorted and written together in an isolated temporary directory. Source: https://example.org/sample/fictional-test . It is never published.'}
+ zh:{title:'自动发布流程内部测试（不会进入正式事件库）',summary:'这是在独立临时目录内执行的双语发布校验样本，用于检查错误稿件拦截和归档事务行为。',region:'测试环境',body:'这是一个完全虚构且仅限临时目录的验收测试样本。测试的第一部分检查事实摘要字段、文章标题和日期是否满足最低编辑质量要求。第二部分检查来源链接结构、中英文同步、重复记录判定和错误稿件隔离行为。第三部分检查程序写入后的排序和状态，以及原稿被移出输入目录的行为。整个测试不涉及任何真实事件，不修改网站业务数据，也不会公开发表。技术来源：https://example.org/sample/fictional-test 。'},
+ en:{title:'Isolated synthetic event for publication validation',summary:'This isolated, entirely synthetic internal test fixture checks the bilingual publishing quality gate and archive transaction rules.',region:'Test environment',body:'This completely fictional test fixture is created exclusively within an isolated temporary directory and does not describe an actual event. It first checks the minimum standards for bilingual headlines, factual summaries and article body completeness. It then verifies that the publisher validates source URLs, performs event-level deduplication, updates both language archives together, and removes an accepted input. A separate deliberately invalid version verifies quarantine handling without modifying any production records. Source: https://example.org/sample/fictional-test . The fixture is never published.'}
 };
 try{
  setup();
