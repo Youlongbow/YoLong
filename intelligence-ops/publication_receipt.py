@@ -41,7 +41,10 @@ def main():
     # A rolling history baseline recovers missed verification even if the prior runner died.
     pending={s:{"slug":s,"date":new["en"][s]["date"],**{l:new[l][s] for l in ("zh","en")}} for s in slugs}
     results={}
-    deadline=time.monotonic()+420
+    # Preserve the archive commit even when the public site has not deployed;
+    # a single bounded check produces a precise pending-publication receipt.
+    # A long Cloudflare outage must not monopolize the bilingual publisher lock.
+    deadline=time.monotonic()+min(30,max(0,int(os.environ.get('RAVEN_RECEIPT_WAIT_SECONDS','20'))))
     while True:
         archives={}
         for s,event in list(pending.items()):
@@ -49,7 +52,7 @@ def main():
             results[s]=result
             if result["production_published"] and result["preview_published"]: del pending[s]
         if not pending or time.monotonic()>=deadline: break
-        time.sleep(min(30,max(0,deadline-time.monotonic())))
+        time.sleep(min(5,max(0,deadline-time.monotonic())))
     candidate_trace={}
     for s in slugs:
         zh_ids=set(new["zh"][s].get("candidateIds",[]))
