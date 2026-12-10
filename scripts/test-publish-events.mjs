@@ -13,7 +13,7 @@ const id='a'.repeat(24), other='b'.repeat(24);
 for(const l of ['zh','en'])put('content/security-'+l+'.json',{events:[]});
 put('content/collector/pending.json',[{id},{id:other}]);
 put('content/collector/processed.json',[]);
-const payload={title:'Isolated test fixture title',summary:'Test only',region:'Test',body:'Isolated fixture '.repeat(8)+' https://example.org/test',eventDate:'2026-01-01'};
+const payload={title:'Isolated test fixture title',summary:'Isolated factual test summary identifying the fixture and its deliberately synthetic origin.',region:'Test',body:'Isolated test fixture with an explicitly synthetic source and content for acceptance checks. '.repeat(7)+' https://example.org/test',eventDate:'2026-01-01'};
 const event={slug:'fixture-one',date:'2026-01-01',category:'security',incidentTypes:['drone-attack'],candidateIds:[id],zh:payload,en:payload};
 put('content/inbox/a.json',event);
 put('content/inbox/b.json',{...event,slug:'fixture-two',candidateIds:[other],en:{...payload,eventDate:'2026-01-02'}});
@@ -40,12 +40,13 @@ for(const l of ['zh','en']){
  assert.ok(record.sourceUrls.includes('https://example.org/new'));
 }
 put('content/inbox/invalid-topic.json',{...event,incidentTypes:['procurement']});
+put('content/inbox/invalid-translation.json',{...event,slug:'fixture-bad-translation',zh:{...payload,title:'Eisenkot的政党表示,',summary:'片段',body:'片段'}});
 put('content/inbox/invalid-date.json',{...event,date:'2026-02-30'});
 put('content/inbox/invalid-source.json',{...event,date:'2026-01-04',en:{...payload,sourceUrls:['https://example.org/']}});
 put('content/inbox/changed-event-date.json',{...event,date:'2026-01-04',zh:{...payload,eventDate:'2026-01-02'},en:{...payload,eventDate:'2026-01-02'}});
 const invalid=spawnSync(process.execPath,[script],{cwd:dir,encoding:'utf8'});
 assert.equal(invalid.status,0,invalid.stderr);
-assert.equal(JSON.parse(invalid.stdout.trim().split('\n').at(-1)).rejected.length,4);
+assert.equal(JSON.parse(invalid.stdout.trim().split('\n').at(-1)).rejected.length,5);
 for(const l of ['zh','en'])assert.equal(get('content/security-'+l+'.json').events.find(x=>x.slug==='fixture-one').date,'2026-01-03');
 // Simulate historical bilingual provenance drift and ensure a follow-up cannot silently preserve it.
 const drift=get('content/security-en.json');
