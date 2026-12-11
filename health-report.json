@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "observed_at": "2026-12-10T23:49:23.672078+00:00",
-  "window_start": "2026-12-10T22:49:23.672078+00:00",
-  "window_end": "2026-12-10T23:49:23.672078+00:00",
+  "observed_at": "2026-12-11T01:42:02.693826+00:00",
+  "window_start": "2026-12-11T00:42:02.693826+00:00",
+  "window_end": "2026-12-11T01:42:02.693826+00:00",
   "mode": "rolling-observation-not-formal-trial",
   "metric_scope": "Submissions and reviews timestamped within the last hour; separate first-live verification count.",
   "metrics": {
@@ -54,18 +54,18 @@
   ],
   "workflows": {
     "intelligence-shadow.yml": {
-      "id": 48671026376,
+      "id": 48690911643,
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-10T23:18:09Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/48671026376"
+      "created_at": "2026-12-11T01:32:00Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/48690911643"
     },
     "publish-intelligence.yml": {
-      "id": 48666461952,
+      "id": 48679175521,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-10T22:50:30Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/48666461952"
+      "created_at": "2026-12-11T00:10:24Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/48679175521"
     }
   },
   "remediation": {
@@ -73,5 +73,5 @@
     "publication_failure": "Reconcile per-run receipts and dispatch a bounded correlated retry.",
     "unknown_quality": "Require source and bilingual semantic audit before formal acceptance."
   },
-  "watchdog_run_id": "48675814810"
+  "watchdog_run_id": "48692096424"
 }
