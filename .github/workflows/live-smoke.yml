@@ -121,7 +121,7 @@ jobs:
           const fallback='https://yolong.bournelong511.workers.dev';
           const sources=['zh','en'].map(lang=>{
             const obj=JSON.parse(readFileSync('content/security-'+lang+'.json','utf8'));
-            return {lang,total:obj.events.length,latest:obj.events[0]?.slug,head:obj.events.slice(0,24).map(e=>({slug:e.slug,title:e.title,body:e.body}))};
+            return {lang,total:obj.events.length,latest:obj.events[0]?.slug,head:obj.events.map(e=>({slug:e.slug,title:e.title,body:e.body}))};
           });
           async function verify(origin,source) {
             const stamp=Date.now()+'-'+Math.random().toString(36).slice(2);
