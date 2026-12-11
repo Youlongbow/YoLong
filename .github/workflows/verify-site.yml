@@ -25,6 +25,8 @@ jobs:
         run: node scripts/test-journal-tables.mjs
       - name: Check GA4 integration and safe activation
         run: node scripts/test-analytics.mjs
+      - name: Audit historical security archive and reject newly imported raw excerpts
+        run: node scripts/audit-security-archive.mjs --check-new
       - name: Check bilingual publisher transaction rules
         run: node scripts/test-publish.mjs
       - name: Build static website
