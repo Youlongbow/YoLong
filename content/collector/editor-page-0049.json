@@ -1,12 +1,732 @@
 {
-  "collectionRunId": "48856582259",
+  "collectionRunId": "48875482188",
   "trialId": null,
-  "collectionObservedAt": "2026-12-11T19:18:43.595647+00:00",
+  "collectionObservedAt": "2026-12-11T21:06:00.056712+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-11T20:01:04.924Z",
+  "generated": "2026-12-11T21:08:56.524Z",
   "page": 49,
-  "pages": 1051,
+  "pages": 1060,
   "queue": [
+    {
+      "id": "5009cf99fb05206aa90c04e9",
+      "title": "Over 30 Russians killed in strike on elite ‘Rubicon’ drone unit - TVP World",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlFURU90X29vQ2VCWDR4b0hZVm9nbmN3LUJYWF9hWFlSbDcxODdTVERJbDVlOHlIZHo3SmNaSlV5a2htM3dSZHpHbk56NC1IcGROamFRZHpXNzByYTNOcE1XRkpGNW94SEpsblE0NlpBQWdST0F3N2VlWHhEbjI1T19sUTJsNVBwQnpHcWdEdXhndw?oc=5",
+      "source": "TVP World",
+      "published": "2026-11-29T08:45:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlFURU90X29vQ2VCWDR4b0hZVm9nbmN3LUJYWF9hWFlSbDcxODdTVERJbDVlOHlIZHo3SmNaSlV5a2htM3dSZHpHbk56NC1IcGROamFRZHpXNzByYTNOcE1XRkpGNW94SEpsblE0NlpBQWdST0F3N2VlWHhEbjI1T19sUTJsNVBwQnpHcWdEdXhndw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "a860aabf01e0eba9b6d6bd4d",
+      "title": "Iran war hits zinc market as China faces raw material disruption - Mining.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZW5KbHYxbG5mcTlwZEFNX0pKOUg5UmtMQi1FMTFSQktDSlNYVktpY3Vkb1hEU05kUzVjYmpWMkpmR1VZMzFRWnR0d1lEVkIySzdBSWl3R09pSTBod3Z2U3JiMXlsenlMNmh4OHJNNlVZX2VLdlB6bHRBNFh1SmlLdVQwd1BueEtPRmVJTHN4YkRLZzFITDFn?oc=5",
+      "source": "Mining.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZW5KbHYxbG5mcTlwZEFNX0pKOUg5UmtMQi1FMTFSQktDSlNYVktpY3Vkb1hEU05kUzVjYmpWMkpmR1VZMzFRWnR0d1lEVkIySzdBSWl3R09pSTBod3Z2U3JiMXlsenlMNmh4OHJNNlVZX2VLdlB6bHRBNFh1SmlLdVQwd1BueEtPRmVJTHN4YkRLZzFITDFn?oc=5"
+      },
+      "published": "2026-11-29T08:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "938a4e27c4d5b88875ae48c3",
+      "title": "Palestine: MSF condemns Israeli drone strike that killed two MSF staff working in Gaza City clinic - Doctors Without Borders",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2ViX01nbkQ0d1NUVmFqeG0yRlFCdFljeFMyMkowVmY1VTNCblFzTW5Ia0w3aHk4RTNNZ05xcmg0UWFIUlRHTXNkc1pqaGYwVVExcDFBUVJuQ0dweUxOS29Dd2NaNXA3OEZPRUltbHo3YTI1a2ZoM0labnFCNkZndXhrYVpNV2tvb0VWM0NfVDhuaXB2ZjhicHhCVVd3aTlUMHNfRC1qMDdpQmRuUDA3cFhnOTJ6RDJ3T3ZXTHRQUUFHdmhBNjUxcg?oc=5",
+      "source": "Doctors Without Borders",
+      "published": "2026-11-29T00:55:26.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2ViX01nbkQ0d1NUVmFqeG0yRlFCdFljeFMyMkowVmY1VTNCblFzTW5Ia0w3aHk4RTNNZ05xcmg0UWFIUlRHTXNkc1pqaGYwVVExcDFBUVJuQ0dweUxOS29Dd2NaNXA3OEZPRUltbHo3YTI1a2ZoM0labnFCNkZndXhrYVpNV2tvb0VWM0NfVDhuaXB2ZjhicHhCVVd3aTlUMHNfRC1qMDdpQmRuUDA3cFhnOTJ6RDJ3T3ZXTHRQUUFHdmhBNjUxcg?oc=5"
+      },
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "bf17b9a0a5f667ccfdd175cd",
+      "title": "Iran repeatedly strikes six oil tankers as attacks in the Strait of Hormuz exceed 50 in two months - Beinsure",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UVJBTUF3OTByajQ3T29vd3RjUFlRSFVzLUpqbmw3ZE9OSU1LaW1pTXJsRExJSEREX1R4M1JmRGJoa0k5cE9JMWtyWHBObDFSZWN6X2p5N0w1MXRGSVBrT3lXMXpKTHRycnhjZUlzVUtsS3JpS1F4Ynl3NGRZTEk?oc=5",
+      "source": "Beinsure",
+      "published": "2026-11-28T21:19:56.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UVJBTUF3OTByajQ3T29vd3RjUFlRSFVzLUpqbmw3ZE9OSU1LaW1pTXJsRExJSEREX1R4M1JmRGJoa0k5cE9JMWtyWHBObDFSZWN6X2p5N0w1MXRGSVBrT3lXMXpKTHRycnhjZUlzVUtsS3JpS1F4Ynl3NGRZTEk?oc=5"
+      },
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "439f2e6e60d5a8c63b8a0f37",
+      "title": "Novoshakinsk Oil Refinery Attack: Was Ukraine’s Strike Lawful? - Diplomacy and Law",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5",
+      "source": "Diplomacy and Law",
+      "published": "2026-11-28T16:20:54.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5"
+      },
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "829e77c6d499d1a53f0df4d8",
+        "9028b522a867fc15177bd14a",
+        "4007f36266595b926e6a75f8",
+        "303c4489d9a26b785c1e60e2",
+        "3f768dcf7ab991ba96cf825c",
+        "bc86702c40fb361473c8815e",
+        "1f8c40af6f8849703123a3ec",
+        "53d8ef3304ea6c7ae55c5e60",
+        "e1aef05d975cfff77799b3fd",
+        "92b694c5e8a9b551f69b72be",
+        "dd9aa19ac08732f3a94519cf",
+        "9de3dfd9601abbfb4d0974a8",
+        "c6c405f0621d36b3f9d31bc3",
+        "1acf2efa65afae4466d0ab5c",
+        "da2d88944e491a57ae6c4a1c",
+        "52eebb84e7cef9a29e7046e0",
+        "2b40a88f19b1dd0b51a178a8",
+        "919b3e1c183ed421aa75ce92",
+        "2a06a34569cc0fa73756c487",
+        "8cb5bd5b065d959c4e65dc52",
+        "b6d4556a530ec9fc3f58789d",
+        "a2649f1046a1dba02e5a967d",
+        "e45090f9264fe86cbf83415c",
+        "cbb21e4e2c69af520ad0c49b",
+        "957d5f52f65b4e8c1ee0b638",
+        "a20235dd03fafe02ca01f6e0",
+        "5272f44a8bb2965561c266ee",
+        "3b04e50ca1f0ac3725268490",
+        "8f0cd012a561cb6b883779f2",
+        "0659951d37f10aa984d85614",
+        "35781133f28b7cf304e80798",
+        "e77e6c9a7c56a97c3fb3ac9e",
+        "4732e34ca7589eacbd833993",
+        "933cb7bbb31de26b1012551c",
+        "c646c6bd62385c506412b4ed",
+        "de7ef472b446c49b824746c6",
+        "4dfbacccbb6396c1c3608810",
+        "fb27de1bfe8f88b037985b57",
+        "72361c7c4979cc9bb51d9728",
+        "1818c0cbdb23932fed179fed",
+        "26dc3f026899d7089d3765a1",
+        "6f00aaff1a4b2da9c6f7f90d",
+        "66a3f07ec656d91b95ec672b",
+        "4253bfb563d0e12a792ebee1",
+        "0b329b797354b726995a9c29",
+        "f888a2307f4583ef74f84131",
+        "a5a62061541f420c87dacb3f",
+        "dc5ac47ca5f460a204887616",
+        "5ffb9b9cfd9133e7cbf8e070",
+        "35815b061267cf91df09f82a",
+        "8df9dbf840c12044e9afe1bb",
+        "e2de83f207cc111081bf75ce",
+        "ad0fbe331ee6bb31657c1ec1",
+        "195152f6d951ef973b212cc4",
+        "ab95b4364cb543700cb8d898",
+        "003daa1e60879f1a481601f3",
+        "12b0e3eee350c43bcb9a8f33"
+      ]
+    },
+    {
+      "id": "356e8f4a9a15bb5e63027e13",
+      "title": "Drones Strike Russian Oil Refinery and Samara Pipeline Station - Demokratis.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE54NjFFMzE0S1NieXNER0V0LTV6WDluTHlEWC1wUzY4SnVxczAyRC1jTUkzaHNlYm4ta2xlQnZ3bnU1dTJESWw3XzBWVi1QSnR1LWRlZEF2T185Vlp3RjF5RThmbUg0TUVsWVhhVFRxWmE1Zw?oc=5",
+      "source": "Demokratis.co.id",
+      "published": "2026-11-28T12:54:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "95641a9359c3ff0a222f740a",
+      "title": "Hormuz Disruption Delays Qatar’s North Field Expansions... - www.mees.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0xJckpMbkVEMmlreEtyQ29QUjBlSGpURndxQllSQ2lVXzJMM2xiUkxvTHZUVWs1WmpwbU96aVlCbnFJcFdFSmNfYmNLNHVvNlJUNDRVNkEyNzYtZFRaQTEwZ0stLVJTclRUOXEwMll3YV9kcVdUc05QdWVjQzdlQnU3UUwtc3AySFNFT2F2ZlVwVVdFVVVOdndPdG15amZUQnpYb3VGSjBydi1oSlNVZnhoN0pQY3Z4UXdZU0NQRnFheHQyMjV3NTVnSQ?oc=5",
+      "source": "www.mees.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0xJckpMbkVEMmlreEtyQ29QUjBlSGpURndxQllSQ2lVXzJMM2xiUkxvTHZUVWs1WmpwbU96aVlCbnFJcFdFSmNfYmNLNHVvNlJUNDRVNkEyNzYtZFRaQTEwZ0stLVJTclRUOXEwMll3YV9kcVdUc05QdWVjQzdlQnU3UUwtc3AySFNFT2F2ZlVwVVdFVVVOdndPdG15amZUQnpYb3VGSjBydi1oSlNVZnhoN0pQY3Z4UXdZU0NQRnFheHQyMjV3NTVnSQ?oc=5"
+      },
+      "published": "2026-12-11T15:01:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.489798703703705,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "d00c7f3dca93b5c27d9ba69a",
+      "title": "Iran’s Measures to Break the Blockade - WANA News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bHBtcE8tY1NNbkdRNi13Z0tXTHpnV1doMkVHaENzSHB4c3dkTlJRTFlCamdLS1RZYkhqaFEwbDJCZjNwOTRfaUE0OVc5b3RGZ1oxNGN4ZTlIWXp5TUZISDBpMFpKbms?oc=5",
+      "source": "WANA News Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bHBtcE8tY1NNbkdRNi13Z0tXTHpnV1doMkVHaENzSHB4c3dkTlJRTFlCamdLS1RZYkhqaFEwbDJCZjNwOTRfaUE0OVc5b3RGZ1oxNGN4ZTlIWXp5TUZISDBpMFpKbms?oc=5"
+      },
+      "published": "2026-12-11T14:44:26.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.466395925925926,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "5400db70f5613f369d621fba",
+      "title": "Russia launches missile strike targeting numerous key targets in the Ukrainian capital. - Vietnam.vn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXFKVDN2cnhBY3BvNzZZYVg0YllCNHZQdnlaTWJ3Tnpsc2VlRHcwVnRzZHQ0c2ZnTEtHMnNmb3YzQXR0bERnZEF5Y2hvTzAtN2JCTjJoVXJ2bUxNdE9NdEptQWI5OENKVnpvWGV1VjNucVE2RDhidzhzS3N5QjMyOTJhc1YzZlFqNU9NRGhqdVRmVW9wMjdORlB2OU5nbU0?oc=5",
+      "source": "Vietnam.vn",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXFKVDN2cnhBY3BvNzZZYVg0YllCNHZQdnlaTWJ3Tnpsc2VlRHcwVnRzZHQ0c2ZnTEtHMnNmb3YzQXR0bERnZEF5Y2hvTzAtN2JCTjJoVXJ2bUxNdE9NdEptQWI5OENKVnpvWGV1VjNucVE2RDhidzhzS3N5QjMyOTJhc1YzZlFqNU9NRGhqdVRmVW9wMjdORlB2OU5nbU0?oc=5"
+      },
+      "published": "2026-12-11T13:36:12.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.371627407407406,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "75a276ffb4b5dbb237351505",
+      "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine - Al Jazeera",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9iZ2U1SHY5S3ZQdU9rTWlON3A0X1pZRTFGM3FLcUI1M2lONEJlOG5IdERoN25DUURsUVNHQXBVVlAyUGI2Q1dHczVJU1BGblN1UXV6SmprLWZJdGlSbDlES09qNHhyRWd6LUw4Uk9ZVTZRRUtKSmdUdkYzcmlsZTlKc2ZUZ3RFd1FubkozREJwM3h1QXduUEw0ejVLbVViMFdTSmc2MnNjeXPSAbABQVVfeXFMUFB6S1FwU2VwLUM5YWJ6bWRMZFdBTF9rQWxKczh3d055Q1laWnBONVM0ZEM4MGJkN0I4WkNfdHAyV1hpYmk0N3BCYWk5N0xFTkJRTFdLVl9VRVprOFkwb1ZBTUltM3BfTnBKZXpRbzAyaWcyMDhaYUtrVUVyQk5RSFBvNVpMaFlfMlpVWDdsaUtiYWlPLXVEck9ocUxJYVRqbWxab1BDTVoxOXpxWGE2Skk?oc=5",
+      "source": "Al Jazeera",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9iZ2U1SHY5S3ZQdU9rTWlON3A0X1pZRTFGM3FLcUI1M2lONEJlOG5IdERoN25DUURsUVNHQXBVVlAyUGI2Q1dHczVJU1BGblN1UXV6SmprLWZJdGlSbDlES09qNHhyRWd6LUw4Uk9ZVTZRRUtKSmdUdkYzcmlsZTlKc2ZUZ3RFd1FubkozREJwM3h1QXduUEw0ejVLbVViMFdTSmc2MnNjeXPSAbABQVVfeXFMUFB6S1FwU2VwLUM5YWJ6bWRMZFdBTF9rQWxKczh3d055Q1laWnBONVM0ZEM4MGJkN0I4WkNfdHAyV1hpYmk0N3BCYWk5N0xFTkJRTFdLVl9VRVprOFkwb1ZBTUltM3BfTnBKZXpRbzAyaWcyMDhaYUtrVUVyQk5RSFBvNVpMaFlfMlpVWDdsaUtiYWlPLXVEck9ocUxJYVRqbWxab1BDTVoxOXpxWGE2Skk?oc=5"
+      },
+      "published": "2026-12-11T13:35:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.370770925925925,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "8d554bcaff033d0c1f9d87d5",
+      "title": "Iranian Strike Wounded 43 U.S. Troops in Kuwait - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaTNzakxDd00yamp1ZGNRai1vMVROTXZ1Z243UlhHMG9nejRqdDJITllia1hQb1djTERyWERYSEZETXBJUGVqSVFZaXJDY3hsRWxZdEJRUm0wYlhRM0JfNC1JaHpTeUUwVlE?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaTNzakxDd00yamp1ZGNRai1vMVROTXZ1Z243UlhHMG9nejRqdDJITllia1hQb1djTERyWERYSEZETXBJUGVqSVFZaXJDY3hsRWxZdEJRUm0wYlhRM0JfNC1JaHpTeUUwVlE?oc=5"
+      },
+      "published": "2026-12-11T13:18:09.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.34655796296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "7ec1ec5f08eddbd51ee250cd",
+      "title": "Senators Challenge General Over Kuwait Strike Investigation - bsinews.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHZllBcTYwVjlld05QTXNEQVh4MmtYSnNtNUZJSWJhTDk5bkdCY2JmUEtiUURGTHRGcDlOSjNZUkdaU2EyMThqRF8zQUtFc3ZNdUVlM042N05OcFNid0hvTkl0a19vVVBVdDdCZWJiOUpWaXNKSHVv?oc=5",
+      "source": "bsinews.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHZllBcTYwVjlld05QTXNEQVh4MmtYSnNtNUZJSWJhTDk5bkdCY2JmUEtiUURGTHRGcDlOSjNZUkdaU2EyMThqRF8zQUtFc3ZNdUVlM042N05OcFNid0hvTkl0a19vVVBVdDdCZWJiOUpWaXNKSHVv?oc=5"
+      },
+      "published": "2026-12-11T13:14:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.341673703703705,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "512a0e5d7138f4e9f21010f3",
+      "title": "Houthis report Saudi airstrikes on Yemen’s Sanaa, Al Hudaydah, Saada - US Muslims",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElTRlhjcTMzejZ0bmNSeld2WmtTZVpkOEFGSHpYalBIRm1RQXkxZW9EVUlLUVhsQm5JLTRQM0lteDdDeFJSZUFHSmhPNDFmUHRaQnhKMEVCZEN5a2RSMDhkOXhvTGJ5N2ZqeTZ5Nzk0N3VaLUVWWHk3ODV4azBJREUxeHY3MmxEdEdqTWN1RlBiNGJ1Sk90WVdkTHlTY19zanFHcmJ30gG2AUFVX3lxTFBJWkxuX3NIWl9hY2RMbkpGUWF2SUFMS19uZi10cTdQR3MtNFNxeEVrODZKaWlMdlN2VWhjaWh0THNvd0EzTW1mRDZFQTIyTUNXdU5FV2RCaFcyVkhsSGxlbzZQZTJBc3dJNVFpV25Bb0doOHJHRlBzLW03RjZodDRDaU9xN25CYVhkTFFJbTVzUFdnVVVxdFU4blFxX24tVmdMSGNVRXAyVnRrQm5LUVZRME1PMkh3?oc=5",
+      "source": "US Muslims",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElTRlhjcTMzejZ0bmNSeld2WmtTZVpkOEFGSHpYalBIRm1RQXkxZW9EVUlLUVhsQm5JLTRQM0lteDdDeFJSZUFHSmhPNDFmUHRaQnhKMEVCZEN5a2RSMDhkOXhvTGJ5N2ZqeTZ5Nzk0N3VaLUVWWHk3ODV4azBJREUxeHY3MmxEdEdqTWN1RlBiNGJ1Sk90WVdkTHlTY19zanFHcmJ30gG2AUFVX3lxTFBJWkxuX3NIWl9hY2RMbkpGUWF2SUFMS19uZi10cTdQR3MtNFNxeEVrODZKaWlMdlN2VWhjaWh0THNvd0EzTW1mRDZFQTIyTUNXdU5FV2RCaFcyVkhsSGxlbzZQZTJBc3dJNVFpV25Bb0doOHJHRlBzLW03RjZodDRDaU9xN25CYVhkTFFJbTVzUFdnVVVxdFU4blFxX24tVmdMSGNVRXAyVnRrQm5LUVZRME1PMkh3?oc=5"
+      },
+      "published": "2026-12-11T12:46:54.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.303155185185187,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "627b58da2f4daa8c5dd6407a",
+      "title": "Russia strikes Ukrainian infrastructure as Kyiv reports 110 frontline clashes - سانا",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LX3l2UGY2a2F1dGtrZmZCeXhYZ0UySzdVR1VvU1JEUWhoNzNhUlo4Y29ZUHpFWFBHLTlkX0RPTm5wR2ZiNXo5cUl5YVhyQlg1VHlZ?oc=5",
+      "source": "سانا",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LX3l2UGY2a2F1dGtrZmZCeXhYZ0UySzdVR1VvU1JEUWhoNzNhUlo4Y29ZUHpFWFBHLTlkX0RPTm5wR2ZiNXo5cUl5YVhyQlg1VHlZ?oc=5"
+      },
+      "published": "2026-12-11T12:37:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.290632037037035,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "465a412dbb9bb39611fb49cd",
+      "title": "Lecturers’ Union Issues 9 Urgent Demands Weeks After Ending Strike - The Kenya Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEo5a28yLXR5aWE0VWRkbmtzeFVjQWdtZGxxMV81T083VzBtOFRucGtFQUtqZFQ0TWo2VEUycFdPU0t2V0hYRjlNUzZXTURPeUZGSnYxMFhidXhQWDhxNE9GWHRfM0c2T3MwNU16NzJoMjZJaDRWUVc1dnh4Snp2LXJlME9XaWZ5eHN4enlXOUMxbnRKVTZyQURwS05MWEZ3empHMVIxODF2alhFblh3V3UyMlFKODg?oc=5",
+      "source": "The Kenya Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEo5a28yLXR5aWE0VWRkbmtzeFVjQWdtZGxxMV81T083VzBtOFRucGtFQUtqZFQ0TWo2VEUycFdPU0t2V0hYRjlNUzZXTURPeUZGSnYxMFhidXhQWDhxNE9GWHRfM0c2T3MwNU16NzJoMjZJaDRWUVc1dnh4Snp2LXJlME9XaWZ5eHN4enlXOUMxbnRKVTZyQURwS05MWEZ3empHMVIxODF2alhFblh3V3UyMlFKODg?oc=5"
+      },
+      "published": "2026-12-11T11:52:54.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.228155185185184,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "bcb45fedff0883e0e8adc00d",
+      "title": "Why Teck could still hit its Highland Valley copper target despite a seven-week strike",
+      "discoveryUrl": "https://www.skillings.net/highland-valley-copper-strike-seven-weeks-talks/",
+      "source": "SKILLINGS",
+      "sourceResolution": {
+        "url": "https://www.skillings.net/highland-valley-copper-strike-seven-weeks-talks/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-11T11:22:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.skillings.net",
+        "discoveryDomain": "www.skillings.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.18586351851852,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
     {
       "id": "fa807f95a3700a2e8372fdb3",
       "title": "US Army Concealment of Iranian Strike Casualties in Kuwait Exposed - Tasnim",
@@ -40,7 +760,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.229105439814816,
+        "timeliness": 19.134798703703705,
         "focus": 0,
         "sourceReliability": null
       },
@@ -80,7 +800,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.202323032407406,
+        "timeliness": 19.108016296296295,
         "focus": 0,
         "sourceReliability": null
       },
@@ -121,7 +841,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.10454525462963,
+        "timeliness": 19.01023851851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -192,820 +912,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.066258217592594,
+        "timeliness": 18.971951481481483,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "e9bd311ca3ba71e8e9733e52",
-      "title": "Russian missiles strike Kyiv overnight, injuring multiple people and damaging water utility - The New Voice of Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2tyaDVVNjFzUFprNzFNdDhQZ1hYbEl1Y3RfdU0xVXpXOXUtek5CWTQ1M1BaZTZmb0J6dVNCRnF6SThxM3Nhbm9uYndtZ19DSVhjTFFnb2JISmRvY1FwRDN2UnV5SmduNEtxMGg5WDMyY1hGc2xRbkJKWnFzaUFMQTdQbllBMnRleVJ5M2NNS1JsSjBSSjVtTTVpOWhlWkdNUWt5TENTZUNsQWVNQjhQV2xEd0R6aGNhcjE1NWdqd0I4VGJUSXNxRlJXSdIBxwFBVV95cUxPZDV3RWhCNGVGaEp2MFNwSGl3RXhWOS13TDJpT2hLUmEweTE2aUNGMUxnWWpCdnVRaWx2X1lNVzBEeUtMQUpiR3VBM2FnM1hXVWkyMGpYRXQ5RGZNMXppV0Q0dW1fZ2c3andla2doNFh0elhRYjRIZTNKdzVMdDR1eGlZUlJlbTdIWkFha3pLdWN1M29iVGdwTV94djduMlNON0tVTjRlbEVuUFFBRW0waG9xWGJIUFU0QUxqRVRHaDZ6NldVejZz?oc=5",
-      "source": "The New Voice of Ukraine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2tyaDVVNjFzUFprNzFNdDhQZ1hYbEl1Y3RfdU0xVXpXOXUtek5CWTQ1M1BaZTZmb0J6dVNCRnF6SThxM3Nhbm9uYndtZ19DSVhjTFFnb2JISmRvY1FwRDN2UnV5SmduNEtxMGg5WDMyY1hGc2xRbkJKWnFzaUFMQTdQbllBMnRleVJ5M2NNS1JsSjBSSjVtTTVpOWhlWkdNUWt5TENTZUNsQWVNQjhQV2xEd0R6aGNhcjE1NWdqd0I4VGJUSXNxRlJXSdIBxwFBVV95cUxPZDV3RWhCNGVGaEp2MFNwSGl3RXhWOS13TDJpT2hLUmEweTE2aUNGMUxnWWpCdnVRaWx2X1lNVzBEeUtMQUpiR3VBM2FnM1hXVWkyMGpYRXQ5RGZNMXppV0Q0dW1fZ2c3andla2doNFh0elhRYjRIZTNKdzVMdDR1eGlZUlJlbTdIWkFha3pLdWN1M29iVGdwTV94djduMlNON0tVTjRlbEVuUFFBRW0waG9xWGJIUFU0QUxqRVRHaDZ6NldVejZz?oc=5"
-      },
-      "published": "2026-12-11T08:10:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.012878587962962,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "crossLanguageReviewIds": [
-        "7734c9bba1a7c0bd064288eb",
-        "00f8196e6db72f4524556834",
-        "a06308e9ff6de8959f53ae03",
-        "ee389c843271436980a9feaf",
-        "d449af7fb388789a1c91b188",
-        "81c7068e67e05cf9d8379712",
-        "01343fe47192d0c13304bc89",
-        "3a1fe6191fc53657b7fbdca7",
-        "89f0d2d9bbbfc4c0c36215cd",
-        "c10cd21a05e38193f53254c1",
-        "b664aedfe7ae0e18d5859f0c",
-        "aba073b5d11a117de31cea68",
-        "935b67538da94222d460ba64",
-        "72452f6041b3c41474a66862",
-        "fb2bf840e80bdfc05b2f7b48",
-        "c9001d0117439437e1d056f7",
-        "13eb59f71c19ffe67f6d349b",
-        "226c9e2ea811250d88dbf51f",
-        "1c12f2a1669d77f4f1592ccc",
-        "c03a93022a6a06ab46d96628",
-        "5599c9902719782f19b46763",
-        "7d52c9709545544e8252811d",
-        "089a293398a6d2dd94cbe982",
-        "17b69cd432738ba1fe6512ed",
-        "ffbe1faee0ea5bf2128d99c2",
-        "0bf3565dfd8d8cf53d1d62ab",
-        "7110a04a03c91d1bafb113ef",
-        "fcd3ec2cd8384816e25de778"
-      ]
-    },
-    {
-      "id": "b89abeb890f72b674ba91a53",
-      "title": "Import Reliance Exposes Indonesia's Vulnerability to Global Energy Disruptions - Jakarta Globe",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWNhZE1PQm5nelhibXgxd0Q2eWlITXJ6Z3R6QUxfV2hxTEh1cndNc1BRQUxHY0ViZVlKN1pXaXY1MHhHdFhKVW5xSEhzTkhFVU14alN6TEgyMWZLMVJ2NE90dkgyV2FyVDZkTktyMEhGT0QwTE9kZjFELTIzRVZUd2NRdHhUd2tiZDg3T05nSG5KVFdBZXMzSHlGS20tRGJZMjVpdFZRN01TNk5uMHdN?oc=5",
-      "source": "Jakarta Globe",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWNhZE1PQm5nelhibXgxd0Q2eWlITXJ6Z3R6QUxfV2hxTEh1cndNc1BRQUxHY0ViZVlKN1pXaXY1MHhHdFhKVW5xSEhzTkhFVU14alN6TEgyMWZLMVJ2NE90dkgyV2FyVDZkTktyMEhGT0QwTE9kZjFELTIzRVZUd2NRdHhUd2tiZDg3T05nSG5KVFdBZXMzSHlGS20tRGJZMjVpdFZRN01TNk5uMHdN?oc=5"
-      },
-      "published": "2026-12-11T07:58:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.996211921296297,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "a34be4be3262f8960274bd02",
-      "title": "Russian strikes kill four in Ukraine - Bangladesh Sangbad Sangstha (BSS)",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hdjQ1OFRWel9XLVd5UEVCQXlLeDJkUDNBa2NOblB6UFBRSGNUTDBkU2hiWnlJLWZWSkpmaXhEbGJGQXRzYktfTDNXSDdmRFRmMHdDVTVuaw?oc=5",
-      "source": "Bangladesh Sangbad Sangstha (BSS)",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hdjQ1OFRWel9XLVd5UEVCQXlLeDJkUDNBa2NOblB6UFBRSGNUTDBkU2hiWnlJLWZWSkpmaXhEbGJGQXRzYktfTDNXSDdmRFRmMHdDVTVuaw?oc=5"
-      },
-      "published": "2026-12-11T07:54:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.99151284722222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "a3a4ef71b468ccd0df3eb1d5",
-      "title": "Russian strikes kill 4 in Ukraine - Free Malaysia Today",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmhCZTdmaFRBVWRESnRMUDJVdl9IY2hrMU9FUVNNb3NHZjhKREd1X2hOS0lYaXNMYnZxWUhXSHg0b01DZ2NVMVdGbXhuamliZERWOVJlWmlmektOalNFUEk5N05QSU5fMzlNbF9faFRQSm9yeUFlcEZXYnVVbGlLYzJFa01nWVJCMkREbDd4WWtoWDI2czI1QUQ0OA?oc=5",
-      "source": "Free Malaysia Today",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmhCZTdmaFRBVWRESnRMUDJVdl9IY2hrMU9FUVNNb3NHZjhKREd1X2hOS0lYaXNMYnZxWUhXSHg0b01DZ2NVMVdGbXhuamliZERWOVJlWmlmektOalNFUEk5N05QSU5fMzlNbF9faFRQSm9yeUFlcEZXYnVVbGlLYzJFa01nWVJCMkREbDd4WWtoWDI2czI1QUQ0OA?oc=5"
-      },
-      "published": "2026-12-11T07:26:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.951836921296298,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "869d81dc3d394b53407e549c",
-      "title": "Russian strikes kill four in Ukraine - The New Indian Express",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWm9iLTR1dUFIQUJZS3YzUEZWV19oaWdISXhVVEdJR1hjaF8zTjRuLXdib0JPSjNEbGstR0VGOXpCc2F4QnNLYU40elRDMXRlZDBZTUNPdFpPaHZOYklaUzVSeUcyUlBfcGNtNjl3UE5jdi1vVnFMZVNvOXBXRjBOV3RXSnZHWV9wbHI1TkNkdlfSAZ4BQVVfeXFMTWdGVXpKV0RWZTdaN2FNXzFTRnY0UWFvR3l3WjU1V1l3MDd3LXM4UWJRaTAwM3U1ZlBsVER5cXFFcS1fcHRTUlRmVmFBVlhmTjd4Q2RnV3kzdVJjMXI3dmVlZ1g5akJGM2FEWGpMVjlZbW9INDZmNXJmcWxkWXRHM3k2ZGRwa1pobU93UGZaMWl0ZGZKdEZkemhPUVpxZFE?oc=5",
-      "source": "The New Indian Express",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWm9iLTR1dUFIQUJZS3YzUEZWV19oaWdISXhVVEdJR1hjaF8zTjRuLXdib0JPSjNEbGstR0VGOXpCc2F4QnNLYU40elRDMXRlZDBZTUNPdFpPaHZOYklaUzVSeUcyUlBfcGNtNjl3UE5jdi1vVnFMZVNvOXBXRjBOV3RXSnZHWV9wbHI1TkNkdlfSAZ4BQVVfeXFMTWdGVXpKV0RWZTdaN2FNXzFTRnY0UWFvR3l3WjU1V1l3MDd3LXM4UWJRaTAwM3U1ZlBsVER5cXFFcS1fcHRTUlRmVmFBVlhmTjd4Q2RnV3kzdVJjMXI3dmVlZ1g5akJGM2FEWGpMVjlZbW9INDZmNXJmcWxkWXRHM3k2ZGRwa1pobU93UGZaMWl0ZGZKdEZkemhPUVpxZFE?oc=5"
-      },
-      "published": "2026-12-11T06:50:16.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.90213784722222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "f7e1afda6e9909ce0572a8f7",
-      "title": "Russian strike on car in Sumy Oblast kills woman and her niece - Українська правда",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55R3h5ZjNXWllsM1ZBeVEzSkFPT2puOUctMEM4WElXTkdKZGI4Nmc0alpnQ1JZSlE4Z3Z5WkZqb0p1NkdHNms5WlhtYjNmaFBscTBWNHpadHhHd3ZCU0h3YnZZcHU?oc=5",
-      "source": "Українська правда",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55R3h5ZjNXWllsM1ZBeVEzSkFPT2puOUctMEM4WElXTkdKZGI4Nmc0alpnQ1JZSlE4Z3Z5WkZqb0p1NkdHNms5WlhtYjNmaFBscTBWNHpadHhHd3ZCU0h3YnZZcHU?oc=5"
-      },
-      "published": "2026-12-11T06:48:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.898989699074075,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "350f4ee103f478e6289520e3",
-      "title": "UN Security Council to meet on Monday over Russian strikes on Ukraine - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkFCQjRlTmdSaWpQYWtVdVZpRVFXRnM0eHpYa3o1N1RBSjVidDdBdFRBUGhPUlRpSW5yQVRILW51aTBHVnphcWFncC1RWV85Uk1oRUJPNGJ2MW9WdmUyVHpfbDB6dFdUdTdnOWJjNXpOMkJqaTZPcWp4MDBadVp2Q2pYOFR1ODBob2FUY1JiWmt6X2kzNTdZampUS1E0UUV5dm9sU3ROYmhBRWpTYksxQjFlemFSTjVUT3ZBa1RR0gHDAUFVX3lxTE0yR0NLTVVOU3FNWEZ3UGt6RVpwdTM5TmFYYnRnaXRKUWJ3MGozampYMWdseFJRandkSV9XRHFld0dMbWxoeTd2bmFTdUp4NHdEVGdGQ1QzX2lzTnM1RVBTc1RWTm94UWYyLU81Y2FtcmdlcW81bl8zVl9UaW5pWHpndm9wbG9QUFBubnVBSkhYM1ZIbzJLM3A5THBJZ3duRWNwNFNCVk5iTVBoVnBLTHVMR2dnV2pqdmhxSkpUZmlYaEx6aw?oc=5",
-      "source": "Ukrinform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkFCQjRlTmdSaWpQYWtVdVZpRVFXRnM0eHpYa3o1N1RBSjVidDdBdFRBUGhPUlRpSW5yQVRILW51aTBHVnphcWFncC1RWV85Uk1oRUJPNGJ2MW9WdmUyVHpfbDB6dFdUdTdnOWJjNXpOMkJqaTZPcWp4MDBadVp2Q2pYOFR1ODBob2FUY1JiWmt6X2kzNTdZampUS1E0UUV5dm9sU3ROYmhBRWpTYksxQjFlemFSTjVUT3ZBa1RR0gHDAUFVX3lxTE0yR0NLTVVOU3FNWEZ3UGt6RVpwdTM5TmFYYnRnaXRKUWJ3MGozampYMWdseFJRandkSV9XRHFld0dMbWxoeTd2bmFTdUp4NHdEVGdGQ1QzX2lzTnM1RVBTc1RWTm94UWYyLU81Y2FtcmdlcW81bl8zVl9UaW5pWHpndm9wbG9QUFBubnVBSkhYM1ZIbzJLM3A5THBJZ3duRWNwNFNCVk5iTVBoVnBLTHVMR2dnV2pqdmhxSkpUZmlYaEx6aw?oc=5"
-      },
-      "published": "2026-12-11T05:40:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.80454525462963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "50406d9af7379b7e11466d51",
-      "title": "Parliament Summons Sam George, NCA Over MTN Service Disruption - Howl.Link",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jLWE4NTRHczFHTVVLS0VwaWg4Zjh6RjBvbmtVT281dDZSd1hxV3FnWmNaYWNfMjNqLXRB?oc=5",
-      "source": "Howl.Link",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jLWE4NTRHczFHTVVLS0VwaWg4Zjh6RjBvbmtVT281dDZSd1hxV3FnWmNaYWNfMjNqLXRB?oc=5"
-      },
-      "published": "2026-12-11T05:37:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.801373958333333,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "7d52c9709545544e8252811d",
-      "title": "Russia Reports Major Strike on Ukraine’s Defense Industry - Военное дело",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3BjbllKN0NMQkY5TnFEalpQVDQzY3NoSDNrNmhpWTZTU1l4R2IyU2xIcHVHWUl6T3VycURBQzZwSWZqZEMyX2g2dU1jdFBWUnlXcFpSUHdUX29RY3Zra180Rm56eUhZTjZSeUItR016aEpSc1NjcE5TOXM0SV9hbVNYTXVWdWdTN3EyNGo4V2dBaGRyNjBLZ096MGlwaVU?oc=5",
-      "source": "Военное дело",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3BjbllKN0NMQkY5TnFEalpQVDQzY3NoSDNrNmhpWTZTU1l4R2IyU2xIcHVHWUl6T3VycURBQzZwSWZqZEMyX2g2dU1jdFBWUnlXcFpSUHdUX29RY3Zra180Rm56eUhZTjZSeUItR016aEpSc1NjcE5TOXM0SV9hbVNYTXVWdWdTN3EyNGo4V2dBaGRyNjBLZ096MGlwaVU?oc=5"
-      },
-      "published": "2026-12-11T05:00:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.74901284722222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "crossLanguageReviewIds": [
-        "7734c9bba1a7c0bd064288eb",
-        "00f8196e6db72f4524556834",
-        "a06308e9ff6de8959f53ae03",
-        "bdbaa56a557fb759d3f7878f",
-        "ee389c843271436980a9feaf",
-        "d449af7fb388789a1c91b188",
-        "81c7068e67e05cf9d8379712",
-        "01343fe47192d0c13304bc89",
-        "3a1fe6191fc53657b7fbdca7",
-        "89f0d2d9bbbfc4c0c36215cd",
-        "c10cd21a05e38193f53254c1",
-        "b664aedfe7ae0e18d5859f0c",
-        "aba073b5d11a117de31cea68",
-        "935b67538da94222d460ba64",
-        "72452f6041b3c41474a66862",
-        "fb2bf840e80bdfc05b2f7b48",
-        "c9001d0117439437e1d056f7",
-        "13eb59f71c19ffe67f6d349b",
-        "226c9e2ea811250d88dbf51f",
-        "1c12f2a1669d77f4f1592ccc",
-        "c03a93022a6a06ab46d96628",
-        "5599c9902719782f19b46763",
-        "e9bd311ca3ba71e8e9733e52",
-        "089a293398a6d2dd94cbe982",
-        "17b69cd432738ba1fe6512ed",
-        "ffbe1faee0ea5bf2128d99c2",
-        "0bf3565dfd8d8cf53d1d62ab",
-        "7110a04a03c91d1bafb113ef",
-        "fcd3ec2cd8384816e25de778"
-      ]
-    },
-    {
-      "id": "a5bbe5059ae67a3f9cbcbda6",
-      "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack - Mining.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3AwQm95UFBUd3RiRFBhTllhZjF2NDl1Nl9iQTJweFUxazhfWWVFbkZHazVMS1N2WFZXQjRRZzdwUUoxUGFDamIwcENqbkJkT3V2NDlRYU1RSUIzanh3Z1AxXzNSWERXRmlnVjNLYlFqbmRjSlBKb1gtdWRRUHE4YzhzU25SRWRUSnZzYlppbkNzd09wQVQyYTktZHdlQXds?oc=5",
-      "source": "Mining.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3AwQm95UFBUd3RiRFBhTllhZjF2NDl1Nl9iQTJweFUxazhfWWVFbkZHazVMS1N2WFZXQjRRZzdwUUoxUGFDamIwcENqbkJkT3V2NDlRYU1RSUIzanh3Z1AxXzNSWERXRmlnVjNLYlFqbmRjSlBKb1gtdWRRUHE4YzhzU25SRWRUSnZzYlppbkNzd09wQVQyYTktZHdlQXds?oc=5"
-      },
-      "published": "2026-12-09T01:05:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.423619328703705,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "crossLanguageReviewIds": [
-        "708afff0620e5a9edc93d830",
-        "faf5059a5c01a05a9f131546",
-        "2ed70ea96eb5df367b37ec65",
-        "4929f5a047bee4f111950a53",
-        "8d6c60f98eddb691e03bea29",
-        "82744c527ef5ddaf0d4660f4",
-        "0e1de65f1189fa2d01ba5d62",
-        "cb8d5b39d7ca5986203fc064",
-        "a430c7bfedebfa5dd254e440",
-        "eaead87dc8acab4c02d2d1fa",
-        "d1518c50b811fe29f66072cd",
-        "65dc2d0c6c004da6e759b7c1",
-        "7ae8974b804035c921417717",
-        "0b8c3c4f6e379c1319f09a7c",
-        "89d9a1069dc9790445db1592",
-        "f1a7e874ae0d47f07cb9de68",
-        "213c74ddeef0c246c292f8aa",
-        "be167627f9fc555c85867ac9",
-        "3d3b5aec05cdedbbda612da3",
-        "1336e9a7782a08c192d01741",
-        "3541e9fbfb07487333de5c97",
-        "7292bde3d086f1e5c140ef25",
-        "0ff93fd16cdae6ffb1cb144c",
-        "0ee5a13e9fc00bd50cd51007",
-        "0c114635ee822e5cdf93ef67",
-        "5d6533b6f7549a6ded750cc4",
-        "c348b0d30bb13e7b5e2b0145",
-        "ffa58496b5782bb317c48f02",
-        "168846884e4442ae56ca38b5",
-        "bd3674cf2c23e392019f4d52",
-        "3564c371d756e8d715047a28",
-        "6a9092b39079b4a6327957e1",
-        "a4225780b3920506dd112ff3",
-        "b2d91787816b68461bfc9389",
-        "ce1bf71ddc8918fa8c1f4cd9",
-        "090299135ec7d5275ad090b2",
-        "7d076160e5bb12bf5412fc78",
-        "f0ddae43c2c3c57b003b29c8",
-        "4c8f51e5cbaabba133726237",
-        "a6c11d35f89abb8e60c8ce87",
-        "93e4a608ffd7e2ac54a8686b",
-        "75a52ec84bfea5fe595abe50",
-        "ba3c170054ed8f7b71593ef1",
-        "70c49696d388ce810107a107",
-        "c52132aa78972fd134189f6c",
-        "f9c9a8d101c4f5b818c1f2fa",
-        "3a1b1e2c3dfccd93694298bf",
-        "56aa4429425b8d137b93b214",
-        "fd565f63da16d0538fbe2412",
-        "9675072c6c66ece3a3f5d077",
-        "8a83bdfca5ba826e4970330f",
-        "0d10720a4a7333d13726b088",
-        "dac5537dc718d7d7aeb2310e",
-        "7f10475e64ca03f7a610ef20",
-        "08feacf9467835fa436748fa",
-        "86b3dd58265b44adf57b1153",
-        "b3683aedbf1a3ad1296ce343",
-        "2c828d6a4200fe1ece28378d",
-        "410f88b4c46cb850b858610a",
-        "f6e8e8a99cbd6dce2b8a258d",
-        "dd0ddf9aea69e06b80c5c3a8",
-        "f563f92259f559838f9b2bf4",
-        "bba85df594d985ed4c8f1cca",
-        "1e507d299231a93af171809d",
-        "6cf5c6bdfd33ed7dc5058099",
-        "3ac4508ee41cc8303efcc14c",
-        "5590564ec42129c3b3ddc92b",
-        "906c4b4e29f39fe636da7d37",
-        "224f2fe5c6f70306b93c613b",
-        "2ac8ba91ed578f900a6154ee",
-        "7e263bfe1909ecbf93379947",
-        "f7b5779a1c4d91bcb17d7fae",
-        "d021f0866a9e0b9e54f921c8",
-        "566ffa60e1a502d83b8de31b",
-        "6f5cc6775e9926a798a75471",
-        "e265e27a175540cc92375bae",
-        "1360f8c41b33d5bc9c039ac0",
-        "49c5efa82f94aa63261220f0",
-        "a6f7ed609fe742b5257f796f",
-        "f54f3b463ba3920f2bf1a5d5",
-        "fa3a09b2c5caf673c579e84b",
-        "72ff1fb3ac47a0f8fad39710"
-      ]
-    },
-    {
-      "id": "829f6f981887f4a5304e0e2d",
-      "title": "New York steps up subway security after Chinese chef dies in teen attack - India Today",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUk02Y3Y3eWtqVmk5S1p3aFRWMUJPWHRqR1I2OHBDbVY2RE5pdnI3OTdqMml4SHhzVXFPUWZKaGU0a25iSTQ3bS1wbERTa2lsYk9GVUcxdU5kRkpkZjI2NEs4Qk5EMnVzeVdEV2NxTW5rWEhPMWlmc3daTTRrTUJNNWFpNTZIN3lxeF9hQVRCVFNRRWJpY044cHZsVGhYc1pyeUFUT3lFWnlId0lMV28zcUtZbUFmREc4YUp5SWZBMGV6Uy1jRS1OS1pqRlVPd9IB0wFBVV95cUxNNUV2VE5DX21QbFJmbXlFREpTeUw5UEtldG9RZ0ZVODZGMXV5ZlEzUERtQlpRWkQwS19ab2hRclBoczd6M0FYZUNBQ0EtbERldlNYVlg2cW13NmlBV1FDUjF5dVZhQ0FfV2Q5QWpsdGlaVEh4VzlrSzd2cjNzWDdMaUsxdTFBeGExaldLRHJucUlCOGRxLU9kckN5NVdJUFo5S0tDM09iTEJMeld0U1k2Y3NQNWZmams0VlZFMXdUWC1nakxlR2tJcWNTMzljSXdWZlhz?oc=5",
-      "source": "India Today",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUk02Y3Y3eWtqVmk5S1p3aFRWMUJPWHRqR1I2OHBDbVY2RE5pdnI3OTdqMml4SHhzVXFPUWZKaGU0a25iSTQ3bS1wbERTa2lsYk9GVUcxdU5kRkpkZjI2NEs4Qk5EMnVzeVdEV2NxTW5rWEhPMWlmc3daTTRrTUJNNWFpNTZIN3lxeF9hQVRCVFNRRWJpY044cHZsVGhYc1pyeUFUT3lFWnlId0lMV28zcUtZbUFmREc4YUp5SWZBMGV6Uy1jRS1OS1pqRlVPd9IB0wFBVV95cUxNNUV2VE5DX21QbFJmbXlFREpTeUw5UEtldG9RZ0ZVODZGMXV5ZlEzUERtQlpRWkQwS19ab2hRclBoczd6M0FYZUNBQ0EtbERldlNYVlg2cW13NmlBV1FDUjF5dVZhQ0FfV2Q5QWpsdGlaVEh4VzlrSzd2cjNzWDdMaUsxdTFBeGExaldLRHJucUlCOGRxLU9kckN5NVdJUFo5S0tDM09iTEJMeld0U1k2Y3NQNWZmams0VlZFMXdUWC1nakxlR2tJcWNTMzljSXdWZlhz?oc=5"
-      },
-      "published": "2026-12-09T00:49:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.401304513888888,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "d40952d1dcf5a7aca72af7a9",
-      "title": "Egypt condemns attack on Saudi gas station, reaffirms solidarity with Kingdom - Foreign Affairs - Egypt - Ahram Online",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWjZ2b1l1c2xsRWZEb1hEZXpHdXlJdGJqUk9hOEdhOG1rWV9yWFZBMzkwQ0t5VlhXa0dLYXRER3oxX210ZjdkVFF4Q0gyZTBad3VDREVoM3ZYRTNKX3h1YnpFamYtR2tFVWwxZ0FVeHhXS2FrWU0wUmJETHZ0RXhMYnpoUFpXMUoxR0MyQjFac0dBUFZ4UHF3VC1xdHM4VC1mUEpNWEFpX1ZOdTE4VFF1T3F3?oc=5",
-      "source": "Ahram Online",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWjZ2b1l1c2xsRWZEb1hEZXpHdXlJdGJqUk9hOEdhOG1rWV9yWFZBMzkwQ0t5VlhXa0dLYXRER3oxX210ZjdkVFF4Q0gyZTBad3VDREVoM3ZYRTNKX3h1YnpFamYtR2tFVWwxZ0FVeHhXS2FrWU0wUmJETHZ0RXhMYnpoUFpXMUoxR0MyQjFac0dBUFZ4UHF3VC1xdHM4VC1mUEpNWEFpX1ZOdTE4VFF1T3F3?oc=5"
-      },
-      "published": "2026-12-08T19:56:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 13.99352673611111,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "75128f9777c6b2a3084ef136",
-      "title": "South Africa’s Transnet Port Terminals Run at 70% Capacity After Cyberattack - Hackread",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01aWRObDM2M05lcERJUFg0cWFOVXQ0andreWxvalZZRVBWTlp3eUJmb0x2M281TDFvMDEyVVlBVmRVRi1BbGFRdFg4aHE2OVJfa3lQS2lTc29WY0dtWkNYZU4yRG1mb2Zid3lSMnV4YnNTMkdERi1GOEl3?oc=5",
-      "source": "Hackread",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01aWRObDM2M05lcERJUFg0cWFOVXQ0andreWxvalZZRVBWTlp3eUJmb0x2M281TDFvMDEyVVlBVmRVRi1BbGFRdFg4aHE2OVJfa3lQS2lTc29WY0dtWkNYZU4yRG1mb2Zid3lSMnV4YnNTMkdERi1GOEl3?oc=5"
-      },
-      "published": "2026-12-08T19:16:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 13.938735069444444,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "63af7f6bf03c3701bb5b67dc",
-      "title": "Iran’s Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery - gCaptain",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9yM2t6VG4zS25Ma3hja2JBNXphcTB2c2Vyai1UUWNsajBTTHpXeGVKTGdjS1VsMVpWRi1MSl8yZ2h6SzIx?oc=5",
-      "source": "gCaptain",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9yM2t6VG4zS25Ma3hja2JBNXphcTB2c2Vyai1UUWNsajBTTHpXeGVKTGdjS1VsMVpWRi1MSl8yZ2h6SzIx?oc=5"
-      },
-      "published": "2026-12-08T19:08:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 13.927508217592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "3eb8ffadc0b17237bfe5f46d",
-      "title": "Four Injured In Attack On Saudi Arabia Gas Facility, Operations Halted In Khamis Mushait - Times Now",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMlZYQlB0VzVyelY2SWxzeUdvYmZabnNGWV9PZEpBcVdXMFJGOFV1MnpBZXp0YzBaZ21kaDVueE1GUVFYMGpEb3J1UGZRSVdCRzh3ZlAwcXVMQlBmZ05XYnFaSDcyQldxOV9ZUEdyWXY0VWJxdThaUHJOR1N6dTdzRDg1OUlhYjFYdDZkNzVxUzN2bHRnTVROUGk4Umlrb0x6VmdNYjJvRFhtaFpmSjVzcHFrNURCdnlFV0JPTnJpczFiZ1JkdUdkb0FDMFN3LW5QZlAtUDhPUdIB3AFBVV95cUxPVFlCcm9rVmhkOFZDN3IyMUhkdHNZb0ZMWDBEaFBUMEVTYW1iUXZNZXhZcFB2TFNxRFc3Zl84RjVUYXc1V0kxdjZHbkxLVklMblhfcDZ0ajc4dGw5OVJnXzRkNDVIbnQtOXEyYU9xZGhvZC1EMFh2RkRuZDJnbG5QY0pZQUJVVGZ0NF9CdmhFM1FLS3AzTzdHdVozRXpZdWpVcngzRmZ6UUpsRTd5MHlqQjJ5eEZrR3NPZlhuenJNUmJQaHVGQW54ckxCOTNoU21xUFAtenNxNGY0RExk?oc=5",
-      "source": "Times Now",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMlZYQlB0VzVyelY2SWxzeUdvYmZabnNGWV9PZEpBcVdXMFJGOFV1MnpBZXp0YzBaZ21kaDVueE1GUVFYMGpEb3J1UGZRSVdCRzh3ZlAwcXVMQlBmZ05XYnFaSDcyQldxOV9ZUEdyWXY0VWJxdThaUHJOR1N6dTdzRDg1OUlhYjFYdDZkNzVxUzN2bHRnTVROUGk4Umlrb0x6VmdNYjJvRFhtaFpmSjVzcHFrNURCdnlFV0JPTnJpczFiZ1JkdUdkb0FDMFN3LW5QZlAtUDhPUdIB3AFBVV95cUxPVFlCcm9rVmhkOFZDN3IyMUhkdHNZb0ZMWDBEaFBUMEVTYW1iUXZNZXhZcFB2TFNxRFc3Zl84RjVUYXc1V0kxdjZHbkxLVklMblhfcDZ0ajc4dGw5OVJnXzRkNDVIbnQtOXEyYU9xZGhvZC1EMFh2RkRuZDJnbG5QY0pZQUJVVGZ0NF9CdmhFM1FLS3AzTzdHdVozRXpZdWpVcngzRmZ6UUpsRTd5MHlqQjJ5eEZrR3NPZlhuenJNUmJQaHVGQW54ckxCOTNoU21xUFAtenNxNGY0RExk?oc=5"
-      },
-      "published": "2026-12-08T18:11:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 13.848503587962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "b2d7aee8b69121b3cfdf2530",
-      "title": "Ukraine Strikes Russian Railway Locomotives in Operation Zoll - SuaraGarut.ID",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zdzFxVm9oMlozZS04UnZkS0lXdmFuVGxlQ1JocVVNc01ERjJVTXNreXEyU0w0dVdIWWM5Tkl1ZjZycGttejBTa1hrUGpGUjNBRWwtQm9rS3V6R1EzVkN4ZElqcy1WUUp3bVhsMg?oc=5",
-      "source": "SuaraGarut.ID",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zdzFxVm9oMlozZS04UnZkS0lXdmFuVGxlQ1JocVVNc01ERjJVTXNreXEyU0w0dVdIWWM5Tkl1ZjZycGttejBTa1hrUGpGUjNBRWwtQm9rS3V6R1EzVkN4ZElqcy1WUUp3bVhsMg?oc=5"
-      },
-      "published": "2026-12-06T14:00:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 9.499637847222223,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
