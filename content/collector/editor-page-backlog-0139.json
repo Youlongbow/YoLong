@@ -3,51 +3,102 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-11T23:06:57.040833+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-11T23:09:09.141Z",
+  "generated": "2026-12-11T23:38:45.915Z",
   "cohort": "backlog",
   "page": 139,
-  "pages": 884,
+  "pages": 885,
   "queue": [
     {
-      "id": "6d3b9ddd642dabeedf6f1459",
-      "title": "Congo Deports 42 Chinese Nationals After Mining Raids - Wisevoter",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWR5YUVOZmdYMkR6azBxazNmYXE0Y292UUI5U0I5ZTFfdjZpVVI5eHFMbFhybXlwdmlfZlJnMEZDVk1JTW56WjYtc0V2OGlmQ1VIWU15b1BaaENYYUpwZDRtZk5CY050UFNLblpCajRGNm1xZDRQeDhwdkJqMUFQVUpmRU1Bdi1Z?oc=5",
-      "source": "Wisevoter",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWR5YUVOZmdYMkR6azBxazNmYXE0Y292UUI5U0I5ZTFfdjZpVVI5eHFMbFhybXlwdmlfZlJnMEZDVk1JTW56WjYtc0V2OGlmQ1VIWU15b1BaaENYYUpwZDRtZk5CY050UFNLblpCajRGNm1xZDRQeDhwdkJqMUFQVUpmRU1Bdi1Z?oc=5"
-      },
-      "published": "2026-12-06T17:15:00.000Z",
+      "id": "5a8fd819cb41ba5f58de652a",
+      "title": "2 cops martyred as armed men attack police station in Balochistan's Musakhel: official",
+      "discoveryUrl": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
+      "source": "DAWN",
+      "published": "2026-11-30T09:38:47.000Z",
       "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
+        "method": "direct",
+        "verified": false
+      },
       "aliasIds": [],
-      "score": 30,
+      "score": 31,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 9.508689305555555,
-        "focus": 10,
-        "sourceReliability": null
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
       },
       "signals": [
-        "industry",
-        "chinese-interest"
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "afc6be61fd2efdcf623d6df9",
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "bc67cdcb47ad58d4646bb2b7",
+        "40bb7e4e0acc8a4b8453cabb",
+        "0a29eff3cf836cb4d63da4ed",
+        "8874d2b69faa0bb5d66b68d4",
+        "75fe774f8457b66d72af2129",
+        "9a12354eb6d3934d9e38b103",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "eac76b505887b742c479520c"
+      ]
+    },
+    {
+      "id": "aa5220277d7d72c204e13ac9",
+      "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
+      "discoveryUrl": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
+      "source": "DAWN",
+      "published": "2026-11-30T08:48:55.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -83,7 +134,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.4880180092592585,
+        "timeliness": 5.446680949074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +175,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.485541157407406,
+        "timeliness": 5.4442040972222205,
         "focus": 0,
         "sourceReliability": null
       },
@@ -165,7 +216,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.460078194444444,
+        "timeliness": 5.418741134259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -206,7 +257,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.437254120370371,
+        "timeliness": 5.395917060185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -247,7 +298,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.41239300925926,
+        "timeliness": 5.371055949074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -288,7 +339,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.389568935185187,
+        "timeliness": 5.3482318750000015,
         "focus": 0,
         "sourceReliability": null
       },
@@ -329,7 +380,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.386467083333335,
+        "timeliness": 5.345130023148149,
         "focus": 0,
         "sourceReliability": null
       },
@@ -370,7 +421,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.247230972222221,
+        "timeliness": 5.205893912037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -414,7 +465,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.244198564814814,
+        "timeliness": 5.202861504629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -686,7 +737,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.220170787037036,
+        "timeliness": 5.178833726851851,
         "focus": 0,
         "sourceReliability": null
       },
@@ -727,7 +778,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.177092083333333,
+        "timeliness": 5.135755023148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -768,7 +819,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.139985601851853,
+        "timeliness": 5.098648541666668,
         "focus": 0,
         "sourceReliability": null
       },
@@ -957,7 +1008,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.126791157407409,
+        "timeliness": 5.0854540972222235,
         "focus": 0,
         "sourceReliability": null
       },
@@ -997,7 +1048,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.12489300925926,
+        "timeliness": 5.083555949074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1038,7 +1089,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.119800416666665,
+        "timeliness": 5.07846335648148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1078,7 +1129,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.108689305555556,
+        "timeliness": 5.067352245370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1118,7 +1169,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.0741985648148145,
+        "timeliness": 5.032861504629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1159,48 +1210,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.057068935185185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "b1dd86e359142725244c22c0",
-      "title": "Bodies of Three Missing Bangladesh Border Guards Recovered After Bandarban Ambush - Dainik Jagran MP CG",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdTRHSUFCcXduakZkWU5HUG83bmlyUEVBLXVTc0hieHJJV2RaRmJrQkJkVVozRHVJREJreU5DUnVJRE1yQmF5YXl4ZHVHMkpnNTJwSE5Zb04xcTBpTWdOWU9TWEhBc016bFViMWZuT1VTUjYyWm9qZkRRTklnZWlYMFZWenZIaW5JaFFMZWcxUktqc21CVU5FZ1EybktVRFBjVkI1VkR3RE53N3d0TGVERXJaOUZHZXVJMzhDTktTS1dTM2ZZTGwwYzdVRWZoQ014RTJVbnBR?oc=5",
-      "source": "Dainik Jagran MP CG",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdTRHSUFCcXduakZkWU5HUG83bmlyUEVBLXVTc0hieHJJV2RaRmJrQkJkVVozRHVJREJreU5DUnVJRE1yQmF5YXl4ZHVHMkpnNTJwSE5Zb04xcTBpTWdOWU9TWEhBc016bFViMWZuT1VTUjYyWm9qZkRRTklnZWlYMFZWenZIaW5JaFFMZWcxUktqc21CVU5FZ1EybktVRFBjVkI1VkR3RE53N3d0TGVERXJaOUZHZXVJMzhDTktTS1dTM2ZZTGwwYzdVRWZoQ014RTJVbnBR?oc=5"
-      },
-      "published": "2026-12-04T10:56:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.982994861111111,
+        "timeliness": 5.015731875,
         "focus": 0,
         "sourceReliability": null
       },
