@@ -1,6 +1,29 @@
 import sqlite3,unittest
 from durable_index import export,restore,encode_index,decode_index
 class DurableTests(unittest.TestCase):
+    def test_oversize_index_is_sharded_without_candidate_loss(self):
+        import tempfile
+        from pathlib import Path
+        a=sqlite3.connect(":memory:")
+        a.execute("CREATE TABLE candidates(id TEXT PRIMARY KEY,title TEXT,url TEXT,reported TEXT,source TEXT,discovered TEXT,status TEXT)")
+        rows=[(str(i),"Long original title "+str(i)+"-"+"analysis " * 12,"https://news.example.org/unique-story/"+str(i)+"?oc=1",
+               "2026-12-11","Local newspaper","2026-12-11","DISCOVERED") for i in range(7000)]
+        a.executemany("INSERT INTO candidates VALUES(?,?,?,?,?,?,?)",rows)
+        data=export(a)
+        with tempfile.TemporaryDirectory() as directory:
+            wrapped=encode_index(data,plain_limit=1,shard_dir=directory,part_size=1024)
+            manifest=__import__('json').loads(wrapped)
+            self.assertEqual(manifest['version'],3)
+            self.assertGreater(len(manifest['parts']),1)
+            self.assertTrue(all(Path(directory,x['file']).exists() for x in manifest['parts']))
+            self.assertEqual(decode_index(wrapped,shard_dir=directory),data)
+            b=sqlite3.connect(":memory:")
+            restore(b,decode_index(wrapped,shard_dir=directory))
+            self.assertEqual(b.execute("SELECT count(*) FROM candidates").fetchone()[0],7000)
+            first=Path(directory,manifest['parts'][0]['file'])
+            first.write_text(first.read_text()[:-1]+'X')
+            with self.assertRaises(ValueError):decode_index(wrapped,shard_dir=directory)
+
     def test_large_index_compression_roundtrip(self):
         a=sqlite3.connect(":memory:")
         a.execute("CREATE TABLE candidates(id TEXT PRIMARY KEY,title TEXT,url TEXT,reported TEXT,source TEXT,discovered TEXT,status TEXT)")

@@ -25,7 +25,7 @@ def restore(db,data):
             db.execute("INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)",(*row[:6],"DISCOVERED"))
         for day,count in data["ai_budget"]:
             db.execute("INSERT INTO ai_budget VALUES(?,?) ON CONFLICT(day) DO UPDATE SET requests=max(requests,excluded.requests)",(day,count))
-def encode_index(data,plain_limit=9500000):
+def encode_index(data,plain_limit=9500000,shard_dir=None,part_size=4000000):
     """Persist every candidate in a deterministic compressed envelope when needed.
 
     v1 stays readable for small indexes; v2 stores the exact original v1 JSON
@@ -38,17 +38,45 @@ def encode_index(data,plain_limit=9500000):
               "candidateCount":len(data["candidates"]),"sha256":hashlib.sha256(raw).hexdigest(),
               "payload":base64.b64encode(blob).decode("ascii")}
     compact=json.dumps(envelope,separators=(",",":")).encode()
-    if len(compact)>10000000:raise ValueError("Compressed index exceeds 10 MB limit")
-    return compact
+    if len(compact)<=10000000:return compact
+    if shard_dir is None:raise ValueError("Compressed index requires sharded storage")
+    # GitHub keeps each text shard under 4 MB while index.json stays a small manifest.
+    directory=Path(shard_dir)
+    directory.mkdir(parents=True,exist_ok=True)
+    encoded=envelope["payload"]
+    parts=[]
+    for i,start in enumerate(range(0,len(encoded),part_size)):
+        name=f"index.part-{i:04d}.b64"
+        part=encoded[start:start+part_size].encode("ascii")
+        (directory/name).write_bytes(part)
+        parts.append({"file":name,"sha256":hashlib.sha256(part).hexdigest(),"bytes":len(part)})
+    manifest={"version":3,"compression":"gzip-base64-shards",
+              "uncompressedBytes":len(raw),"candidateCount":len(data["candidates"]),
+              "sha256":hashlib.sha256(raw).hexdigest(),"parts":parts}
+    return json.dumps(manifest,separators=(",",":")).encode()
 
-def decode_index(raw):
+def decode_index(raw,shard_dir=None):
     """Read both legacy plain JSON and exact compressed v2 envelopes."""
     encoded=json.loads(raw)
     if encoded.get("version")==1:return encoded
-    if encoded.get("version")!=2 or encoded.get("compression")!="gzip-base64":
+    version=encoded.get("version")
+    if version==3 and encoded.get("compression")=="gzip-base64-shards":
+        if shard_dir is None:raise ValueError("Shard directory required")
+        import re
+        segments=[]
+        if not isinstance(encoded.get("parts"),list) or not encoded["parts"]:raise ValueError("Missing shards")
+        for item in encoded["parts"]:
+            name=item.get("file","")
+            if not re.fullmatch(r"index[.]part-[0-9]{4}[.]b64",name):raise ValueError("Invalid shard name")
+            part=(Path(shard_dir)/name).read_bytes()
+            if len(part)!=item.get("bytes") or hashlib.sha256(part).hexdigest()!=item.get("sha256"):
+                raise ValueError("Shard checksum mismatch: "+name)
+            segments.append(part)
+        encoded={**encoded,"payload":b"".join(segments).decode("ascii")}
+    elif version!=2 or encoded.get("compression")!="gzip-base64":
         raise ValueError("Unknown durable index representation")
     size=encoded.get("uncompressedBytes")
-    if not isinstance(size,int) or not 0<size<100000000:
+    if not isinstance(size,int) or not 0<size<250000000:
         raise ValueError("Invalid compressed index size")
     restored=gzip.decompress(base64.b64decode(encoded["payload"],validate=True))
     if len(restored)!=size or hashlib.sha256(restored).hexdigest()!=encoded["sha256"]:
@@ -63,12 +91,12 @@ def main():
     p=Path(path)
     with sqlite3.connect(ROOT/"ledger.sqlite") as db:
         if mode=="export":
-            raw=encode_index(export(db))
+            raw=encode_index(export(db),shard_dir=p.parent)
             p.write_bytes(raw)
             p.with_suffix(".sha256").write_text(hashlib.sha256(raw).hexdigest())
         elif mode=="restore":
             raw=p.read_bytes()
             if hashlib.sha256(raw).hexdigest()!=p.with_suffix(".sha256").read_text().strip(): raise ValueError("Index checksum mismatch")
-            restore(db,decode_index(raw))
+            restore(db,decode_index(raw,shard_dir=p.parent))
         else: raise ValueError("Unknown mode")
 if __name__=="__main__": main()

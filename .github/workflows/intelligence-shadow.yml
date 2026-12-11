@@ -78,6 +78,16 @@ jobs:
             git fetch origin intelligence-data
             git show FETCH_HEAD:index.json > /tmp/index.json
             git show FETCH_HEAD:index.sha256 > /tmp/index.sha256
+            python3 - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          data=json.loads(Path('/tmp/index.json').read_text())
+          if data.get('version')==3:
+              for part in data['parts']:
+                  name=part['file']
+                  with (Path('/tmp')/name).open('wb') as output:
+                      subprocess.run(['git','show','FETCH_HEAD:'+name],stdout=output,check=True)
+          PY
             python3 intelligence-ops/durable_index.py restore /tmp/index.json
           else
             rc=$?
@@ -89,7 +99,7 @@ jobs:
             PYTHONPATH=intelligence-ops python3 - <<'PY'
           import sqlite3,json
           from durable_index import restore,decode_index
-          data=decode_index(open('/tmp/index.json','rb').read())
+          data=decode_index(open('/tmp/index.json','rb').read(),shard_dir='/tmp')
           db=sqlite3.connect(':memory:')
           restore(db,data)
           assert db.execute('SELECT count(*) FROM candidates').fetchone()[0]==len(data['candidates'])
@@ -173,7 +183,8 @@ jobs:
           fi
           git -C /tmp/raven-data config user.name raven-index-bot
           git -C /tmp/raven-data config user.email raven-index-bot@users.noreply.github.com
-          git -C /tmp/raven-data add index.json index.sha256 editor-handoff.json handoff-manifest.json
+          git -C /tmp/raven-data add -A -- index.json index.sha256 editor-handoff.json handoff-manifest.json
+          git -C /tmp/raven-data add -A -- .
           if test -f /tmp/raven-data/heartbeat.json; then git -C /tmp/raven-data add heartbeat.json heartbeats/; fi
           if ! git -C /tmp/raven-data diff --cached --quiet; then
             git -C /tmp/raven-data commit -m "Persist public intelligence index"
