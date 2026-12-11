@@ -720,15 +720,16 @@
       "failed_run_id": "48792852887",
       "recovery_id": "raven-48792852887-1",
       "attempt": 1,
-      "status": "submitted",
+      "status": "recovery_failed",
       "requested_at": "2026-12-11T14:55:07.278414+00:00",
       "completion_verified": false,
       "dispatch_accepted": true,
-      "error": null
+      "error": null,
+      "recovery_run_id": "48807602610"
     }
   },
-  "observed_at": "2026-12-11T14:55:07.278414+00:00",
-  "watchdog_run_id": "48807325416",
+  "observed_at": "2026-12-11T16:37:49.395499+00:00",
+  "watchdog_run_id": "48826869626",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -3598,6 +3599,111 @@
       "failed_at": "2026-12-11T13:03:27Z",
       "status": "failure_observed",
       "completion_verified": false
+    },
+    "intelligence-shadow.yml:48823758324": {
+      "workflow": "intelligence-shadow.yml",
+      "failed_run_id": "48823758324",
+      "recovery_id": "observed-48823758324",
+      "failed_at": "2026-12-11T16:20:09Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "intelligence-shadow.yml:48823133216": {
+      "workflow": "intelligence-shadow.yml",
+      "failed_run_id": "48823133216",
+      "recovery_id": "observed-48823133216",
+      "failed_at": "2026-12-11T16:16:50Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "intelligence-shadow.yml:48814987167": {
+      "workflow": "intelligence-shadow.yml",
+      "failed_run_id": "48814987167",
+      "recovery_id": "observed-48814987167",
+      "failed_at": "2026-12-11T15:34:00Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "intelligence-shadow.yml:48807602610": {
+      "workflow": "intelligence-shadow.yml",
+      "failed_run_id": "48807602610",
+      "recovery_id": "observed-48807602610",
+      "failed_at": "2026-12-11T14:55:13Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:48823512707": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "48823512707",
+      "recovery_id": "observed-48823512707",
+      "failed_at": "2026-12-11T16:18:50Z",
+      "status": "delivery_verified",
+      "completion_verified": true,
+      "failed_archive_revision": "57e6b8c76d7f1915d7ad0da7f39b941ff84a74ff",
+      "pending_slugs": [
+        "2026-11-25-laos-vientiane-telecom-fraud-arrests",
+        "2026-12-01-pakistan-hoshap-abduction-shooting",
+        "2026-12-01-pakistan-shanghai-electric-dividends"
+      ],
+      "recovery_method": "later-publication-run",
+      "recovery_run_id": "48824021696",
+      "archive_revision": "3812c3504267ae7edfa3fec8bb4d39ee224aa764",
+      "receipt_observed_at": "2026-12-11T16:24:00.352348+00:00",
+      "verified_slugs": [
+        "2026-11-25-laos-vientiane-telecom-fraud-arrests",
+        "2026-12-01-pakistan-hoshap-abduction-shooting",
+        "2026-12-01-pakistan-shanghai-electric-dividends"
+      ]
+    },
+    "publish-intelligence.yml:48821882484": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "48821882484",
+      "recovery_id": "observed-48821882484",
+      "failed_at": "2026-12-11T16:10:17Z",
+      "status": "delivery_verified",
+      "completion_verified": true,
+      "failed_archive_revision": "6211639c5974320378cd52a1a4249a9ede1ddb0e",
+      "pending_slugs": [
+        "2026-12-05-drc-lualaba-42-chinese-miners-expelled",
+        "2026-12-10-chile-codelco-el-teniente-seven-safety-charges",
+        "2026-12-11-drc-china-cobalt-prices-export-suspension",
+        "2026-12-11-zimbabwe-penhalonga-mabanana-mine-collapse"
+      ],
+      "recovery_method": "later-publication-run",
+      "recovery_run_id": "48823512707",
+      "archive_revision": "57e6b8c76d7f1915d7ad0da7f39b941ff84a74ff",
+      "receipt_observed_at": "2026-12-11T16:21:05.239783+00:00",
+      "verified_slugs": [
+        "2026-12-05-drc-lualaba-42-chinese-miners-expelled",
+        "2026-12-10-chile-codelco-el-teniente-seven-safety-charges",
+        "2026-12-11-drc-china-cobalt-prices-export-suspension",
+        "2026-12-11-zimbabwe-penhalonga-mabanana-mine-collapse"
+      ]
+    },
+    "publish-intelligence.yml:48821201226": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "48821201226",
+      "recovery_id": "observed-48821201226",
+      "failed_at": "2026-12-11T16:06:40Z",
+      "status": "delivery_verified",
+      "completion_verified": true,
+      "failed_archive_revision": "a24e24b36c8836147281f411fcbd95dc51d9e90b",
+      "pending_slugs": [
+        "2026-12-09-saudi-riyadh-kingdom-tower-projectile",
+        "2026-12-10-south-sudan-ipc-2027-hunger-warning",
+        "2026-12-11-gulf-of-aden-tanker-skiff-attack",
+        "auto-2de73f2b5ee6f8f1206b84f1"
+      ],
+      "recovery_method": "later-publication-run",
+      "recovery_run_id": "48821882484",
+      "archive_revision": "6211639c5974320378cd52a1a4249a9ede1ddb0e",
+      "receipt_observed_at": "2026-12-11T16:12:29.157081+00:00",
+      "verified_slugs": [
+        "2026-12-09-saudi-riyadh-kingdom-tower-projectile",
+        "2026-12-10-south-sudan-ipc-2027-hunger-warning",
+        "2026-12-11-gulf-of-aden-tanker-skiff-attack",
+        "auto-2de73f2b5ee6f8f1206b84f1"
+      ]
     }
   }
 }
