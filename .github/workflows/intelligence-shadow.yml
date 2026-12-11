@@ -88,8 +88,8 @@ jobs:
           if test -f /tmp/index.json; then
             PYTHONPATH=intelligence-ops python3 - <<'PY'
           import sqlite3,json
-          from durable_index import restore
-          data=json.load(open('/tmp/index.json'))
+          from durable_index import restore,decode_index
+          data=decode_index(open('/tmp/index.json','rb').read())
           db=sqlite3.connect(':memory:')
           restore(db,data)
           assert db.execute('SELECT count(*) FROM candidates').fetchone()[0]==len(data['candidates'])
