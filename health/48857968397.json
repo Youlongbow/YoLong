@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "observed_at": "2026-12-11T19:26:30.100725+00:00",
+  "window_start": "2026-12-11T18:26:30.100725+00:00",
+  "window_end": "2026-12-11T19:26:30.100725+00:00",
+  "mode": "rolling-observation-not-formal-trial",
+  "metric_scope": "Submissions and reviews timestamped within the last hour; separate first-live verification count.",
+  "metrics": {
+    "new_candidate_count": 213,
+    "deeply_checked": 0,
+    "submitted": 0,
+    "published": 0,
+    "urgent_total": 0,
+    "urgent_handled": 0,
+    "urgent_rate": null,
+    "bilingual_editor_attestation_rate": null,
+    "source_record_rate": null,
+    "publication_success_rate": null,
+    "duplicate_publication_rate": null,
+    "effective_candidate_count": null,
+    "effective_candidates_confirmed_lower_bound": 0,
+    "candidate_relevance_unreviewed": 213,
+    "first_verified_in_window": 0
+  },
+  "independentAudit": {},
+  "targets": {
+    "candidate_throughput": false,
+    "deep_checks": false,
+    "bilingual_output": false,
+    "urgent_priority": false,
+    "bilingual_facts": false,
+    "original_sources": false,
+    "duplicate_rate": false,
+    "publication_rate": false,
+    "zero_cost": false,
+    "unattended": false
+  },
+  "status": "DEGRADED",
+  "issues": [
+    "no_persisted_editor_verification_in_last_hour",
+    "no_verified_publication_from_hourly_submission_cohort",
+    "unfinished_editor_runs"
+  ],
+  "unfinished_editor_runs": [
+    "editor-20261202055015343",
+    "editor-20261203044402031",
+    "editor-202612031305-evening",
+    "editor-202612040057-morning",
+    "engineering-20261201160735",
+    "scheduled-20261201182736710",
+    "scheduled-20261202024711059"
+  ],
+  "workflows": {
+    "intelligence-shadow.yml": {
+      "id": 48856582259,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T19:17:25Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/48856582259"
+    },
+    "publish-intelligence.yml": {
+      "id": 48856833366,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T19:18:51Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/48856833366"
+    }
+  },
+  "remediation": {
+    "editor_stall": "Inspect the sole ChatGPT editor task and durable checkpoints; GitHub must not fabricate editorial output.",
+    "publication_failure": "Reconcile per-run receipts and dispatch a bounded correlated retry.",
+    "unknown_quality": "Require source and bilingual semantic audit before formal acceptance."
+  },
+  "watchdog_run_id": "48857968397"
+}
