@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "48875482188",
+  "collectionRunId": "48894879297",
   "trialId": null,
-  "collectionObservedAt": "2026-12-11T21:06:00.056712+00:00",
+  "collectionObservedAt": "2026-12-11T23:06:57.040833+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-11T22:13:51.618Z",
+  "generated": "2026-12-11T23:09:09.141Z",
   "cohort": "backlog",
   "page": 31,
-  "pages": 883,
+  "pages": 884,
   "queue": [
     {
       "id": "d40952d1dcf5a7aca72af7a9",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.809034976851851,
+        "timeliness": 13.732393009259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.754243310185185,
+        "timeliness": 13.677601342592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.743016458333333,
+        "timeliness": 13.66637449074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,13 +167,97 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.664011828703703,
+        "timeliness": 13.58736986111111,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry"
+      ]
+    },
+    {
+      "id": "e0faa1aa1762d4eac7bc4bbc",
+      "title": "Iranian Jet Drone Evaded US Defenses in Kuwait Strike - JFeed",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zVl9MOWxFSHdnaHNFM0VzSWV1TzRMZTZna2RYRkhEeU42a2lpX2hCd2JCS0NfS3RXdkFKVWlsTkNqelJObzV4dG9uNUk2clZ2c0QteVN0WTZqTG5RTkp3T0hoMDJXSmRlMzV5TGowSXRoUjVINXNfdUstTGtiNzQ?oc=5",
+      "source": "JFeed",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zVl9MOWxFSHdnaHNFM0VzSWV1TzRMZTZna2RYRkhEeU42a2lpX2hCd2JCS0NfS3RXdkFKVWlsTkNqelJObzV4dG9uNUk2clZ2c0QteVN0WTZqTG5RTkp3T0hoMDJXSmRlMzV5TGowSXRoUjVINXNfdUstTGtiNzQ?oc=5"
+      },
+      "published": "2026-12-06T17:08:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 9.498967083333334,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "40fa0779e48d2eac51c4f7c3",
+      "title": "Israel says it killed senior Hamas leader in Gaza strike - The Washington Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHA3bF9qQ09VWVNfTXhCZ0tBTXB5WWtJM0R1RlNsNm1IX1hQSkdOXy1EdDRwWnpnWmxYOXRLM19sekhVazJxVWtXbzRicVFzUVpxMVE4WmZ2a0E4XzBWS1dlQjdtY0FmRlNUMDNvM2FUQk9HSTZERVJhM1hlYzYyM25HRHdjYWRrel9Zc29MakJrNGwydU1IR2FwV21KN0ltNjdoeA?oc=5",
+      "source": "The Washington Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHA3bF9qQ09VWVNfTXhCZ0tBTXB5WWtJM0R1RlNsNm1IX1hQSkdOXy1EdDRwWnpnWmxYOXRLM19sekhVazJxVWtXbzRicVFzUVpxMVE4WmZ2a0E4XzBWS1dlQjdtY0FmRlNUMDNvM2FUQk9HSTZERVJhM1hlYzYyM25HRHdjYWRrel9Zc29MakJrNGwydU1IR2FwV21KN0ltNjdoeA?oc=5"
+      },
+      "published": "2026-12-06T17:01:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 9.490240231481481,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
       ]
     },
     {
@@ -209,7 +293,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.46354886574074,
+        "timeliness": 9.386906898148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -251,7 +335,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.436720162037037,
+        "timeliness": 9.360078194444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -292,7 +376,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 9.391604421296297,
+        "timeliness": 9.314962453703705,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -334,7 +418,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.315146087962964,
+        "timeliness": 9.23850412037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -376,7 +460,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.27192849537037,
+        "timeliness": 9.195286527777776,
         "focus": 0,
         "sourceReliability": null
       },
@@ -418,7 +502,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.25567849537037,
+        "timeliness": 9.179036527777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -467,7 +551,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.249382199074075,
+        "timeliness": 9.172740231481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -509,7 +593,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.238456273148147,
+        "timeliness": 9.161814305555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -551,7 +635,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.220863680555555,
+        "timeliness": 9.144221712962961,
         "focus": 0,
         "sourceReliability": null
       },
@@ -593,7 +677,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.207460902777777,
+        "timeliness": 9.130818935185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -635,7 +719,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.166835902777777,
+        "timeliness": 9.090193935185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -677,7 +761,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.157345162037037,
+        "timeliness": 9.080703194444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -719,7 +803,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.146882199074073,
+        "timeliness": 9.070240231481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -761,97 +845,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.05206738425926,
+        "timeliness": 8.975425416666667,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "532600fdafa1ab05baf16bed",
-      "title": "Healthcare Worker Injured in Drone Strike in Novovorontsovka - most.ks.ua",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnBYOXZzWkc3di0tcnlpbVRaSGhHQjJocUp5d3VFdmlnNnhnOVRiVGVLRkRDUWFla3RDZTFjd29icU1wa3J3QklhQ0l5TVY0OFdVSGRPMHhEc21XeFdKY01sODFnb0lGdlZGT1U5Qk1ZdzlEeXJHbGhqMGtNUWM0aldoUEx3LWdHTTVGUHgyQ2xvYkIzNGdudF9R?oc=5",
-      "source": "most.ks.ua",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnBYOXZzWkc3di0tcnlpbVRaSGhHQjJocUp5d3VFdmlnNnhnOVRiVGVLRkRDUWFla3RDZTFjd29icU1wa3J3QklhQ0l5TVY0OFdVSGRPMHhEc21XeFdKY01sODFnb0lGdlZGT1U5Qk1ZdzlEeXJHbGhqMGtNUWM0aldoUEx3LWdHTTVGUHgyQ2xvYkIzNGdudF9R?oc=5"
-      },
-      "published": "2026-12-06T10:15:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 9.002900717592594,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "8a7c79ab7744bded06fbf441",
-      "title": "Nafez Sabih Killed? What We Know About Israel’s Strike on Hamas’s Military Chief - Around Prague",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEZ6dmthVUFCbU50bGdqQ1JzZzJ4cWl2d0NqNDRLakJBOWdZeEUtZWhjQi0tWnpIeWVDUVEyS05qeGk1V3lUWng3RUVzYk5yODFPSWhGQlRoTUtqelhZREN2eTF4aTAyYmtnVVdzaV85SVU5dDBwVC1Rbl9FSzJWWUdzTjhHeGlRdEpXaWcwM3hPRzFLZEpLLXhta1llUTc1VTF6OF94YkVJSWo3TEdTMTgwQmU4UQ?oc=5",
-      "source": "Around Prague",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEZ6dmthVUFCbU50bGdqQ1JzZzJ4cWl2d0NqNDRLakJBOWdZeEUtZWhjQi0tWnpIeWVDUVEyS05qeGk1V3lUWng3RUVzYk5yODFPSWhGQlRoTUtqelhZREN2eTF4aTAyYmtnVVdzaV85SVU5dDBwVC1Rbl9FSzJWWUdzTjhHeGlRdEpXaWcwM3hPRzFLZEpLLXhta1llUTc1VTF6OF94YkVJSWo3TEdTMTgwQmU4UQ?oc=5"
-      },
-      "published": "2026-12-06T09:55:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 8.974659976851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
       ]
     }
   ]
