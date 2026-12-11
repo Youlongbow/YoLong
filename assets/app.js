@@ -303,7 +303,10 @@ function eventCard(e){
   :String(e.summary||'').slice(0,350);
  const label=unedited?(lang==='zh'?'待编辑 · 原始报道':'UNEDITED SOURCE LEAD'):((isDroneAttack(e)?txt.category.drone+' · ':'')+(txt.category[e.category]||txt.category.security));
  const link=unedited?(e.sourceUrls||[]).find(x=>/^https:\/\//i.test(x))||eventHref(e):eventHref(e);
- return '<article class="event"><div class="date">'+esc(e.date)+'<div>'+esc(unedited?(lang==='zh'?'地区待核验':'Location unreviewed'):e.region)+'</div></div><div><div class="meta">'+esc(label)+' / RAVEN ARCHIVE</div><h3><a class="detail-link" href="'+esc(link)+'"'+(unedited?' target="_blank" rel="noopener noreferrer"':'')+'>'+esc(e.title)+'</a></h3><p>'+esc(summary)+'</p><a class="source detail-link" href="'+esc(link)+'"'+(unedited?' target="_blank" rel="noopener noreferrer"':'')+'>'+(unedited?(lang==='zh'?'查看原始报道':'Read original source'):txt.detail)+' ↗</a>'+(unedited?'':'<button class="event-share" data-share-event="'+esc(e.slug)+'">'+(lang==='zh'?'分享':'Share')+'</button>')+'</div></article>';
+ let rawPublisher='';
+ if(unedited){try{rawPublisher=new URL(link).hostname.replace(/^www\./,'')}catch{rawPublisher=''}}
+ const headline=unedited?(lang==='zh'?'待编辑原始线索 · '+rawPublisher:'Unedited source lead · '+rawPublisher):e.title;
+ return '<article class="event"><div class="date">'+esc(e.date)+'<div>'+esc(unedited?(lang==='zh'?'地区待核验':'Location unreviewed'):e.region)+'</div></div><div><div class="meta">'+esc(label)+' / RAVEN ARCHIVE</div><h3><a class="detail-link" href="'+esc(link)+'"'+(unedited?' target="_blank" rel="noopener noreferrer"':'')+'>'+esc(headline)+'</a></h3><p>'+esc(summary)+'</p><a class="source detail-link" href="'+esc(link)+'"'+(unedited?' target="_blank" rel="noopener noreferrer"':'')+'>'+(unedited?(lang==='zh'?'查看原始报道':'Read original source'):txt.detail)+' ↗</a>'+(unedited?'':'<button class="event-share" data-share-event="'+esc(e.slug)+'">'+(lang==='zh'?'分享':'Share')+'</button>')+'</div></article>';
 }
 function securityList(s,compact=false){
  const allRecords=securityData?.events || [];
@@ -332,6 +335,15 @@ function articleHero(label,title,backUrl,backLabel){
 function securityDetail(){
  const record=securityData?.events.find(e=>e.slug===slug);
  if(!record)return '<section class="sec shell"><h2>404</h2><a href="/security/'+lang+'/">'+txt.back+'</a></section>';
+ if(isUneditedLead(record)){
+  const source=(record.sourceUrls||[]).find(x=>/^https:\/\//i.test(x));
+  document.title=(lang==='zh'?'原始新闻线索 · RAVEN':'Unedited source lead · RAVEN');
+  return articleHero('RAVEN / UNEDITED SOURCE LEAD',lang==='zh'?'历史新闻线索待编辑':'Historical source lead under editorial review','/security/'+lang+'/',txt.back)+
+   '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / SOURCE AUDIT</p><div>'+esc(record.date)+'</div></div>'+
+   '<div class="article-content"><p>'+(lang==='zh'?'本条由早期自动新闻程序生成，标题、翻译及分类正在重新核对。以下链接指向原始媒体，不作为RAVEN正式分析稿。':'This record came from the retired automatic news importer. Its translation, headline and classification are awaiting review; consult the original report.')+'</p>'+
+   (source?'<p><a href="'+esc(source)+'" rel="noopener noreferrer" target="_blank">'+(lang==='zh'?'阅读原始报道':'Read original source')+' ↗</a></p>':'')+
+   '<div class="article-end"><a href="/security/'+lang+'/">'+txt.back+' ←</a></div></div></article>';
+ }
  document.title=record.title+' · RAVEN';
  return articleHero(record.date+' / '+((isDroneAttack(record)?txt.category.drone+' · ':'')+(txt.category[record.category]||txt.category.security)),record.title,'/security/'+lang+'/',txt.back)+
  '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / SECURITY INTELLIGENCE</p><div>'+esc(record.date)+'</div><div>'+esc(record.region)+'</div><div>'+txt.update+'</div></div>'+
@@ -600,7 +612,7 @@ try{
  $('#app').innerHTML=header()+'<main class="'+(section==='home'?'home-layout':'interior-layout')+' section-'+section+'">'+content+'</main>'+footer(s);
  if(mediaMap.branding?.mark){const legacy=$('.hero-art .giant-r');if(legacy){const img=document.createElement('img');img.src=mediaMap.branding.mark;img.alt='';img.className='hero-brand-mark';img.setAttribute('aria-hidden','true');legacy.replaceWith(img)}}
  bind();
- if(section==='security'&&!slug)import('./event-map.js').then(m=>m.initEventMap({lang,events:securityData.events,categories:txt.category,onFilter:ids=>document.dispatchEvent(new CustomEvent('raven-map-filter',{detail:ids}))})).catch(console.error);
+ if(section==='security'&&!slug)import('./event-map.js').then(m=>m.initEventMap({lang,events:securityData.events.filter(e=>!isUneditedLead(e)),categories:txt.category,onFilter:ids=>document.dispatchEvent(new CustomEvent('raven-map-filter',{detail:ids}))})).catch(console.error);
  if(section==='lab')initLab(lang);
  initSharing({lang,events:securityData?.events||[]});
  initGoogleAnalytics(site.analytics, {lang, section});
