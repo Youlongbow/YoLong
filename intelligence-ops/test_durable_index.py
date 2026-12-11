@@ -11,7 +11,7 @@ class DurableTests(unittest.TestCase):
         a.executemany("INSERT INTO candidates VALUES(?,?,?,?,?,?,?)",rows)
         data=export(a)
         with tempfile.TemporaryDirectory() as directory:
-            wrapped=encode_index(data,plain_limit=1,shard_dir=directory,part_size=1024)
+            wrapped=encode_index(data,plain_limit=1,shard_dir=directory,part_size=1024,max_compact_bytes=100)
             manifest=__import__('json').loads(wrapped)
             self.assertEqual(manifest['version'],3)
             self.assertGreater(len(manifest['parts']),1)

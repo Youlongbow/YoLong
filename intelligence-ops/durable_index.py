@@ -25,7 +25,7 @@ def restore(db,data):
             db.execute("INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)",(*row[:6],"DISCOVERED"))
         for day,count in data["ai_budget"]:
             db.execute("INSERT INTO ai_budget VALUES(?,?) ON CONFLICT(day) DO UPDATE SET requests=max(requests,excluded.requests)",(day,count))
-def encode_index(data,plain_limit=9500000,shard_dir=None,part_size=4000000):
+def encode_index(data,plain_limit=9500000,shard_dir=None,part_size=4000000,max_compact_bytes=10000000):
     """Persist every candidate in a deterministic compressed envelope when needed.
 
     v1 stays readable for small indexes; v2 stores the exact original v1 JSON
@@ -38,7 +38,7 @@ def encode_index(data,plain_limit=9500000,shard_dir=None,part_size=4000000):
               "candidateCount":len(data["candidates"]),"sha256":hashlib.sha256(raw).hexdigest(),
               "payload":base64.b64encode(blob).decode("ascii")}
     compact=json.dumps(envelope,separators=(",",":")).encode()
-    if len(compact)<=10000000:return compact
+    if len(compact)<=max_compact_bytes:return compact
     if shard_dir is None:raise ValueError("Compressed index requires sharded storage")
     # GitHub keeps each text shard under 4 MB while index.json stays a small manifest.
     directory=Path(shard_dir)
