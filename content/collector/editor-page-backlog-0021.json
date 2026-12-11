@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "48836015964",
+  "collectionRunId": "48856582259",
   "trialId": null,
-  "collectionObservedAt": "2026-12-11T17:26:08.077324+00:00",
+  "collectionObservedAt": "2026-12-11T19:18:43.595647+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-11T18:26:42.914Z",
+  "generated": "2026-12-11T19:20:51.700Z",
   "cohort": "backlog",
   "page": 21,
-  "pages": 878,
+  "pages": 879,
   "queue": [
     {
       "id": "ab9647c5509a6b962c8c04a9",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.464466203703703,
+        "timeliness": 7.3890818750000005,
         "focus": 0,
         "sourceReliability": null
       },
@@ -129,7 +129,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.436271759259258,
+        "timeliness": 7.360887430555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -172,7 +172,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.412544907407408,
+        "timeliness": 7.337160578703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -215,7 +215,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.373517129629631,
+        "timeliness": 7.298132800925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -258,7 +258,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.293933796296296,
+        "timeliness": 7.218549467592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -301,7 +301,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.2821745370370365,
+        "timeliness": 7.206790208333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -344,7 +344,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 6.845415277777777,
+        "timeliness": 6.770030949074075,
         "focus": 10,
         "sourceReliability": null
       },
@@ -442,12 +442,55 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 6.6741421296296295,
+        "timeliness": 6.598757800925926,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "6e3b751a04e95d17cdf25f66",
+      "title": "UAVs are attacking industrial facilities in Tyumen region of Russian Federation: refinery workers are being evacuated - Цензор.НЕТ",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObTVMamhWX0pQVkMyNkxfWW9PN0lVcV8wYVA2bm5WUURoUzRBNFM1UloxMzZIUnRRV2hHWW9jdThzdlQyS2VsVXExRnl6R1RYeUYxWFZ3cXRtaDNLOWp2dDQ2LURObVBDNjYxZWdscEVpQkwtaExxQl9SemlJUzVITVlVZXRvZGV1TklTTWhXcWJtd281aHFFaGtEazlvWWFta0VqeHJSYWFuc3ExZGkxU3lzX2ZrWmwzbnA1SlRpc3BHZWRWNmV0b1lhZw?oc=5",
+      "source": "Цензор.НЕТ",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObTVMamhWX0pQVkMyNkxfWW9PN0lVcV8wYVA2bm5WUURoUzRBNFM1UloxMzZIUnRRV2hHWW9jdThzdlQyS2VsVXExRnl6R1RYeUYxWFZ3cXRtaDNLOWp2dDQ2LURObVBDNjYxZWdscEVpQkwtaExxQl9SemlJUzVITVlVZXRvZGV1TklTTWhXcWJtd281aHFFaGtEazlvWWFta0VqeHJSYWFuc3ExZGkxU3lzX2ZrWmwzbnA1SlRpc3BHZWRWNmV0b1lhZw?oc=5"
+      },
+      "published": "2026-12-07T13:11:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 56,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.486720763888888,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "industry",
         "drone-attack-lead"
       ]
@@ -485,7 +528,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.466734722222222,
+        "timeliness": 11.391350393518518,
         "focus": 10,
         "sourceReliability": null
       },
@@ -534,7 +577,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.460993981481481,
+        "timeliness": 11.385609652777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -583,7 +626,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.164350462962963,
+        "timeliness": 11.088966134259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -629,7 +672,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 10.942105092592593,
+        "timeliness": 10.866720763888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -675,7 +718,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 6.031804166666667,
+        "timeliness": 5.956419837962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -778,7 +821,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 6.031804166666667,
+        "timeliness": 5.956419837962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -881,7 +924,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 5.669234722222223,
+        "timeliness": 5.593850393518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -924,7 +967,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 5.650183796296297,
+        "timeliness": 5.574799467592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -967,49 +1010,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.199605092592595,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "b82b48f3be60c084995baabe",
-      "title": "Brent crude: Hostage to missiles - Mining.com.au",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12MzM0OG5mUHpFajdoZkpOTU85S0RHQXpIYWVCXy1RUjBWcGljbVJRa01kVWtLYWE4ZVZ6ckVSc05KdjM5dlNwRzF4c2tuc0FFczUtZlAyeUl5elliNW4xUXdmZW0?oc=5",
-      "source": "Mining.com.au",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12MzM0OG5mUHpFajdoZkpOTU85S0RHQXpIYWVCXy1RUjBWcGljbVJRa01kVWtLYWE4ZVZ6ckVSc05KdjM5dlNwRzF4c2tuc0FFczUtZlAyeUl5elliNW4xUXdmZW0?oc=5"
-      },
-      "published": "2026-12-02T00:29:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 56,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 0.5047208333333337,
+        "timeliness": 1.1242207638888893,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1051,7 +1052,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 10.354165277777778,
+        "timeliness": 10.278780949074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1092,7 +1093,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 10.198331944444444,
+        "timeliness": 10.12294761574074,
         "focus": 0,
         "sourceReliability": null
       },
