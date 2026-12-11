@@ -1,13 +1,48 @@
 {
-  "collectionRunId": "47928707345",
+  "collectionRunId": "48823824978",
   "trialId": null,
-  "collectionObservedAt": "2026-12-07T21:58:24.262465+00:00",
+  "collectionObservedAt": "2026-12-11T16:21:22.496723+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-11T16:20:24.816Z",
+  "generated": "2026-12-11T16:23:22.839Z",
   "cohort": "backlog",
   "page": 446,
   "pages": 874,
   "queue": [
+    {
+      "id": "5ba6fb3ad3d254f3c4994d32",
+      "title": "Key vote on independence in Port Moresby - AsiaNews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObzZGQndkcEVhUXN4dkJUb0p5YWEzVFR6NlkzYXRHR2tRdS1aT01xUlBEWVpRMnRDZ1hmc3pmb1JxcnU1TXRGWFJjZFlzb1lCejVpSG9sT0Jsem5QR0lWVWM0UzRnSGdsdlZfdjZULS1OT0hFOW5Mb0FfTnZaSndXZzlRb0Jpa1h6cEdz?oc=5",
+      "source": "AsiaNews",
+      "published": "2026-11-28T15:01:58.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
     {
       "id": "2adf06e95c8e2d501592a099",
       "title": "NYT: Ukraine Has Struck 40 Russian Oil and Military-Industrial Facilities in 50 Days - REFORM.news",
@@ -705,42 +740,6 @@
       },
       "signals": [
         "industry"
-      ]
-    },
-    {
-      "id": "f16b092384fd2f1558b6e96c",
-      "title": "A Russian drone hit a critical infrastructure facility in Kyiv: power and water outages possible • ANTIKOR portal - АНТИКОР",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHdOMDc0Z3loZmlmbWNCWnV6bDFnX2VDajNkc2tnQkZhU0RaOG5BZnVfYUFoT1dNXzFzVlRBYUphWkUxOHRFQjctY1FqdXhfOFhlWjBGREllWDg3RGZzNmlFZGVCRTRmNXdUS2xoVVBfZ0wzeFNKNEd0QWlnUXdWSU11QTM3cGZ6ZmZvY09uOUdVRVplMDhoUUt3MWtkSFdsdHZJUGsyN0wzakhoVWQwQUIzTVpvbmlhWjJMdGVFS1RwS000RUdJYTRtamk2c1ladVp0YmpDcWQ?oc=5",
-      "source": "АНТИКОР",
-      "sourceHome": "https://antikor.info",
-      "published": "2026-11-28T13:51:22+00:00",
-      "query": "Ukraine infrastructure disruption",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "antikor.info",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "drone-attack-lead"
       ]
     }
   ]
