@@ -1,55 +1,13 @@
 {
-  "collectionRunId": "48925043881",
+  "collectionRunId": "48935799753",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
+  "collectionObservedAt": "2026-12-12T05:22:55.325264+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T04:04:16.702Z",
+  "generated": "2026-12-12T05:24:53.216Z",
   "cohort": "backlog",
   "page": 75,
-  "pages": 893,
+  "pages": 896,
   "queue": [
-    {
-      "id": "f08d8741520c890af8671423",
-      "title": "Global maritime trade set to stagnate as shipping disruptions raise costs - Miller Magazine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhJUkQ3VnkybUR6enFmM0VnOFR5WDRhby1CSHQ3dlJIRXZFZTJSOVYySVZOVHFTMjJPT3dIWnBRU0oxaE9FQ3lXZExtbloxXzZzcy1qSmNfOFN6TjZldTl1SFNzR1NmVUxnUnNnNllzX09OZU8wclo4bHUxMlJURGpyRVVzSWhmbFNiNXlrbUFYYmVVTHNUZFBwck5Lay1VMTZFOHVkWEdtWjMxaU5V?oc=5",
-      "source": "Miller Magazine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhJUkQ3VnkybUR6enFmM0VnOFR5WDRhby1CSHQ3dlJIRXZFZTJSOVYySVZOVHFTMjJPT3dIWnBRU0oxaE9FQ3lXZExtbloxXzZzcy1qSmNfOFN6TjZldTl1SFNzR1NmVUxnUnNnNllzX09OZU8wclo4bHUxMlJURGpyRVVzSWhmbFNiNXlrbUFYYmVVTHNUZFBwck5Lay1VMTZFOHVkWEdtWjMxaU5V?oc=5"
-      },
-      "published": "2026-12-02T07:29:52.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0.2861425231481469,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
     {
       "id": "128261aa963d278d3980ca19",
       "title": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as the kingdom intercepts more attacks - Condé Nast Traveller Middle East",
@@ -83,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 0.22375826388888953,
+        "timeliness": 0.111657314814817,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +83,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 0.20375826388888996,
+        "timeliness": 0.09165731481481387,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1129,6 +1087,43 @@
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "6074e6fcf347f3c6436c404b",
+      "title": "IRGC Reports Third Tanker Mine Strike in Strait of Hormuz - SuaraGarut.ID",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HWWI4U0dhTzVQaGxoMksxSHA2bVBVSlltLU5QQ0ZKNVNUaGFvcm96OElraXFSdk92V2VsWm5BQzF5QVF4bWF4Y0VKRFpFOWgxZDhsTUx0TjI0a3FHOWhWMy1VMGNTY3M?oc=5",
+      "source": "SuaraGarut.ID",
+      "sourceHome": "https://suaragarut.id",
+      "published": "2026-12-01T12:25:10+00:00",
+      "query": "Middle East shipping security",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "suaragarut.id",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     }
   ]

@@ -1,23 +1,29 @@
 {
-  "collectionRunId": "48925043881",
+  "collectionRunId": "48935799753",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
+  "collectionObservedAt": "2026-12-12T05:22:55.325264+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T04:04:16.702Z",
+  "generated": "2026-12-12T05:24:53.216Z",
   "cohort": "backlog",
   "page": 85,
-  "pages": 893,
+  "pages": 896,
   "queue": [
     {
-      "id": "30f39ecfe496a8ed195dfb78",
-      "title": "Strait of Hormuz Disruption Could Push Oil Market Recovery into 2027, Aramco CEO Says - EnergyNow.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjZCVHU0cUs2NktNWlZBYnNrcVZlbXh4c2ZWYzFOTXltbGtXeVBGblNIR2RsLW9EeENoV1hZM1RUek1fUEpacEFFSndqbFpuUWhlTGs3QnNfcVhEYm9lTTlqejd1UV9EWFI1QmtfaXQ0WFZHX2hKaGh1UnNKUTRDV1ZkMkcwOElHOTNpRTAwZkl0UDFETkF3UUNWbVlkeUNiUlNMV2Ywd2dWVWE0VHowSmx2RGxzQQ?oc=5",
-      "source": "EnergyNow.com",
-      "published": "2026-11-28T12:22:04.000Z",
+      "id": "d34bc994a8fce5bb0a348acd",
+      "title": "哥伦比亚总统称遭遇未遂袭击，事件致一死一重伤 - 京报网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjTTNOTlJhZXBVakZxTUNSY1R3SG9Za2NSN2N3SFJzYWY1VkI2Wms3X0pUSHNKRHJtelVNN3Nmb3k3eFlzRVNsaS1UMG1fRm5QUlBIUjIzV191X01rSDg4dXMwS2FTd2F2T2lKeFJtd01YQQ?oc=5",
+      "source": "京报网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjTTNOTlJhZXBVakZxTUNSY1R3SG9Za2NSN2N3SFJzYWY1VkI2Wms3X0pUSHNKRHJtelVNN3Nmb3k3eFlzRVNsaS1UMG1fRm5QUlBIUjIzV191X01rSDg4dXMwS2FTd2F2T2lKeFJtd01YQQ?oc=5"
+      },
+      "published": "2026-12-09T04:54:20.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
+      "score": 39,
+      "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -33,15 +39,55 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.958023055555554,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
-        "industry"
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "7e14724bfad8edc8eb4fa0ff",
+      "title": "哥伦比亚总统称针对他的恐怖袭击已造成两人死亡 - 京报网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hUlhWZzZvR3pPZjdzODNab0RraUcyRTB1ZDFwMVdSYzR4eHZhLUswaDAySC1OUHdoeEhOSDl2TU13VUdQQVJDaEdpY1U3Q2VSZWRPSG0zU3E3NDdYUENyWjdpLUdSMTdCMlFEbktweGRNUQ?oc=5",
+      "source": "京报网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hUlhWZzZvR3pPZjdzODNab0RraUcyRTB1ZDFwMVdSYzR4eHZhLUswaDAySC1OUHdoeEhOSDl2TU13VUdQQVJDaEdpY1U3Q2VSZWRPSG0zU3E3NDdYUENyWjdpLUdSMTdCMlFEbktweGRNUQ?oc=5"
+      },
+      "published": "2026-12-09T04:32:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.927629537037038,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -77,7 +123,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.922438819444444,
+        "timeliness": 13.810337870370372,
         "focus": 0,
         "sourceReliability": null
       },
@@ -118,7 +164,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.854661041666667,
+        "timeliness": 13.742560092592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -159,7 +205,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.843387893518518,
+        "timeliness": 13.731286944444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -200,7 +246,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.815494375,
+        "timeliness": 13.703393425925928,
         "focus": 0,
         "sourceReliability": null
       },
@@ -241,7 +287,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.796049930555554,
+        "timeliness": 13.683948981481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -282,7 +328,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.68510085648148,
+        "timeliness": 13.572999907407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -323,7 +369,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.656929560185183,
+        "timeliness": 13.544828611111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -364,7 +410,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.653457337962962,
+        "timeliness": 13.54135638888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -373,17 +419,17 @@
       ]
     },
     {
-      "id": "2cba6f7d2ba498d4c151a5ee",
-      "title": "Turkey Strongly Condemns Houthi Attacks on Saudi Arabia, Expresses Full Solidarity - صحيفة سبق الإلكترونية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3IzOVd5SnhDZHJ6dDdTOTk3XzZzR0Zha2U4SG1OWm8yNEhTLV9ZdDl2R0xmTlJ1R2pGazRvRmFOUUMzNkpGai1ma0RzTy1NbHQ4OVlUemlxanh2OWxCb2NVYVkzY01UOXVZQzFkTUlaOHlnTDFXNnBpT0t3WG1nWFVKX1RnZTAyUlViaHM1M2J3bloyOFpDMkJKMWc1RW8?oc=5",
-      "source": "صحيفة سبق الإلكترونية",
+      "id": "2002f7caf597c98697bca6a9",
+      "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings - Fox News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5",
+      "source": "Fox News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3IzOVd5SnhDZHJ6dDdTOTk3XzZzR0Zha2U4SG1OWm8yNEhTLV9ZdDl2R0xmTlJ1R2pGazRvRmFOUUMzNkpGai1ma0RzTy1NbHQ4OVlUemlxanh2OWxCb2NVYVkzY01UOXVZQzFkTUlaOHlnTDFXNnBpT0t3WG1nWFVKX1RnZTAyUlViaHM1M2J3bloyOFpDMkJKMWc1RW8?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5"
       },
-      "published": "2026-12-08T23:17:53.000Z",
+      "published": "2026-12-06T23:17:39.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -403,28 +449,28 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.602832337962962,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 9.490407314814815,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "dbb99e69081930ca0e402900",
-      "title": "Qatar Condemns Iranian Attack on LNG Carrier 'Umm Slal' as Hostile Act - Lokmat Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlh4LUgwWW95LXRKbTg1UlBWQlpuQkl6Vmw0Z3NkeHlwZnJEdjN6Q2JYQXFkU1FMSzhfYVVGN3hBYTFORzRBZTNVWks0d0cweGdJWk5TRVl3T3lHWER6c2x5eDc2ekdTVmhBdTR0MnVRdW5ZYWFLbF9VT0ljTHVaYkhlV0VKd3VQT1lZVUhjd0pQbWtWQ0F3RFQ0ekNxYXdfbV85enR3WnZBSjdINDVWcFZzUS13RHVzUVNIWE9nZjRlUdIBwgFBVV95cUxQTlh4LUgwWW95LXRKbTg1UlBWQlpuQkl6Vmw0Z3NkeHlwZnJEdjN6Q2JYQXFkU1FMSzhfYVVGN3hBYTFORzRBZTNVWks0d0cweGdJWk5TRVl3T3lHWER6c2x5eDc2ekdTVmhBdTR0MnVRdW5ZYWFLbF9VT0ljTHVaYkhlV0VKd3VQT1lZVUhjd0pQbWtWQ0F3RFQ0ekNxYXdfbV85enR3WnZBSjdINDVWcFZzUS13RHVzUVNIWE9nZjRlUQ?oc=5",
-      "source": "Lokmat Times",
+      "id": "34c3b9a740d48914e55ba97a",
+      "title": "123 Critical Targets and Around 500 More: Ukraine Develops Strategic Strike Plan Against russia - Defense Express",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSGprM0s1blp2OFZwZlhZNnJVTHgzV1RNTDlubXFnQkw5U2hIOG5lYkFGWUFQU2pBamFDS3VRbGtIUjJSLTVxS1dQQVpMNjJDb28zQVlUVUUtZUxGWGU3V0lTdGNEVG44R3FiX1RlSzQ1bXZycUJQelVtdzdzQmtYMS10dGJSTGk5N2luSVJqMV9NUVJQRTNySU1KQ1ZuUVZBeXh5TENMRzBjTnQzcVRvVWRBZ3NZeDFORmlodE9aMGlZZWUxNk9McnpkeXlLcldLREE?oc=5",
+      "source": "Defense Express",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlh4LUgwWW95LXRKbTg1UlBWQlpuQkl6Vmw0Z3NkeHlwZnJEdjN6Q2JYQXFkU1FMSzhfYVVGN3hBYTFORzRBZTNVWks0d0cweGdJWk5TRVl3T3lHWER6c2x5eDc2ekdTVmhBdTR0MnVRdW5ZYWFLbF9VT0ljTHVaYkhlV0VKd3VQT1lZVUhjd0pQbWtWQ0F3RFQ0ekNxYXdfbV85enR3WnZBSjdINDVWcFZzUS13RHVzUVNIWE9nZjRlUdIBwgFBVV95cUxQTlh4LUgwWW95LXRKbTg1UlBWQlpuQkl6Vmw0Z3NkeHlwZnJEdjN6Q2JYQXFkU1FMSzhfYVVGN3hBYTFORzRBZTNVWks0d0cweGdJWk5TRVl3T3lHWER6c2x5eDc2ekdTVmhBdTR0MnVRdW5ZYWFLbF9VT0ljTHVaYkhlV0VKd3VQT1lZVUhjd0pQbWtWQ0F3RFQ0ekNxYXdfbV85enR3WnZBSjdINDVWcFZzUS13RHVzUVNIWE9nZjRlUQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSGprM0s1blp2OFZwZlhZNnJVTHgzV1RNTDlubXFnQkw5U2hIOG5lYkFGWUFQU2pBamFDS3VRbGtIUjJSLTVxS1dQQVpMNjJDb28zQVlUVUUtZUxGWGU3V0lTdGNEVG44R3FiX1RlSzQ1bXZycUJQelVtdzdzQmtYMS10dGJSTGk5N2luSVJqMV9NUVJQRTNySU1KQ1ZuUVZBeXh5TENMRzBjTnQzcVRvVWRBZ3NZeDFORmlodE9aMGlZZWUxNk9McnpkeXlLcldLREE?oc=5"
       },
-      "published": "2026-12-08T22:33:07.000Z",
+      "published": "2026-12-06T22:46:16.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -444,55 +490,37 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.540656412037038,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 9.446819351851852,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "cb7c16aac4b152a2c9b696da",
-      "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 京报网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhVmhOVUdjNzBCYUJSem5LREZjRGZGTWRaWHBXMWtRUXhwV0xXbHJyeG1QQ0plcXBzMDcyOWtiNGs1Z2xUWk9rX3l0NWdxVDRyWVQ0MFFKRzlwUXA1Q0Y1VDNuanlaSGtaUXlZZkhZS1hMQQ?oc=5",
-      "source": "京报网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhVmhOVUdjNzBCYUJSem5LREZjRGZGTWRaWHBXMWtRUXhwV0xXbHJyeG1QQ0plcXBzMDcyOWtiNGs1Z2xUWk9rX3l0NWdxVDRyWVQ0MFFKRzlwUXA1Q0Y1VDNuanlaSGtaUXlZZkhZS1hMQQ?oc=5"
-      },
-      "published": "2026-12-08T22:24:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.527994374999999,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
+        "operational-disruption"
+      ],
+      "crossLanguageReviewIds": [
+        "b1f35d65723ecc0ae4e44020",
+        "48e0be47e49954041050cb9b",
+        "ab9647c5509a6b962c8c04a9",
+        "75a0a71eab76331c5264bf3d",
+        "ef0dea4f8689feb35faa7660",
+        "7c29e34aa1d09482ab80e2a4",
+        "50debe0e8cb4a727759e6e02",
+        "8dbdf5208952c3cf5b0e30e0",
+        "344e71607d80233acd44a23c",
+        "49141d600562b6c8662243e4",
+        "fa682d23a860907fb7fd1e2b",
+        "e43fb2de9005e5dbf2117ef2",
+        "6058d560a42c44bd73acfb9f",
+        "1aead22dbd5dc69f71820972",
+        "bfc6aceadeab8f251d77b968",
+        "d4aa3dd3ece36307d0643343",
+        "e2799aa248362f4d7a1eaca1",
+        "dc7a393ea7cdd0a732d55a85",
+        "063a2e35c9b80bfea28a0a72",
+        "86d0083896c051abe5e62991",
+        "d8d1da1ff334cf5bfdc67a2f"
       ]
     },
     {
@@ -528,7 +556,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.494661041666667,
+        "timeliness": 9.382560092592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -569,7 +597,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.470054560185185,
+        "timeliness": 9.357953611111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -618,7 +646,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.470054560185185,
+        "timeliness": 9.357953611111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -667,7 +695,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.462716597222222,
+        "timeliness": 9.350615648148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -712,7 +740,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.461883263888888,
+        "timeliness": 9.349782314814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -753,7 +781,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.430772152777777,
+        "timeliness": 9.318671203703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -794,7 +822,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.370980486111112,
+        "timeliness": 9.258879537037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -835,7 +863,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.368943449074074,
+        "timeliness": 9.2568425,
         "focus": 0,
         "sourceReliability": null
       },
