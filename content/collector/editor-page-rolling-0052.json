@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-12T07:31:45.854414+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T07:34:51.795Z",
+  "generated": "2026-12-12T08:52:24.851Z",
   "cohort": "rolling",
   "page": 52,
   "pages": 128,
@@ -40,23 +40,24 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.630473125,
+        "timeliness": 17.522735092592594,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": []
     },
     {
-      "id": "41e7dec31497a764723aa508",
-      "title": "Drying land, draining aquifers threaten world’s food, water supplies",
-      "discoveryUrl": "https://www.dawn.com/news/2050462/drying-land-draining-aquifers-threaten-worlds-food-water-supplies",
-      "source": "DAWN",
+      "id": "050886527655885493e23cab",
+      "title": "Brazil’s Cosan Sells Rumo Stake to China’s Cofco in $599 Million Deal - The China-Global South Project",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWGsydU0yZ2tkb21NcFhHZmFOcHdqeGhfSF9MaXlqYmRRR1owOGoyTlhXQmp1M3RxZHZfTW9ObDZwMDFiVkRnQzZLVklXVDhpbDVYWF80cHI2bEtFR0FyNTRFSEFDa2ZkcTNMc0hYWEU3WUNMc0p3UTM2R0NHS2lCNnByNjZ0VkxtclVxUXVBWEp1M3M?oc=5",
+      "source": "The China-Global South Project",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050462/drying-land-draining-aquifers-threaten-worlds-food-water-supplies",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWGsydU0yZ2tkb21NcFhHZmFOcHdqeGhfSF9MaXlqYmRRR1owOGoyTlhXQmp1M3RxZHZfTW9ObDZwMDFiVkRnQzZLVklXVDhpbDVYWF80cHI2bEtFR0FyNTRFSEFDa2ZkcTNMc0hYWEU3WUNMc0p3UTM2R0NHS2lCNnByNjZ0VkxtclVxUXVBWEp1M3M?oc=5"
       },
-      "published": "2026-12-11T02:41:22.000Z",
+      "published": "2026-12-09T14:48:36.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
@@ -65,36 +66,39 @@
       "cohort": "rolling",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.592903680555555,
-        "focus": 0,
-        "sourceReliability": 6
+        "timeliness": 14.495211944444446,
+        "focus": 10,
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "chinese-interest"
+      ]
     },
     {
-      "id": "3687a83d94a22dee1641a737",
-      "title": "Senate panel calls for uniform sales tax rates across provinces",
-      "discoveryUrl": "https://www.dawn.com/news/2050493/senate-panel-calls-for-uniform-sales-tax-rates-across-provinces",
-      "source": "DAWN",
+      "id": "5a321e40e3b1b9fe9ec16a42",
+      "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks - CNBC",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2NlbE5VQ3hPVU1kdFYzQU81cGZvaWVYNUNBUFZRNF9GNFVTaXVsWHdrTk5QcUpjS3hpYW5sOHpCTDYxZXVsTHFINHhFX1BqNXhyeXFOX2x4QW5nbnQzbGpKWkRWQ3Q4aTNiRldtekNxY29BTE1BWkRhNU9OcWZtYUxmMmE1a182elI2QjhOZkFUM3FGS2R0bVdjSdIBoAFBVV95cUxPSHNKRUNxdVBJRHJTVnZaR0xNNHJxSkJxelRHbWEyY0tUMjFwdmgtS3BEdF9aaWhpMjJDakoyZmRvenhqQ09hekdvckZTV0ZQOWxzWHp6TXlxZzhIbWc1NU1WUGh6Z1N1NjdtNENIUmx5WUtsa1AzOUJvUXZ6aGNwUTRqaGlFaW9PZHFCbWJzal81bEdoejE0QTh4ckUyci1J?oc=5",
+      "source": "CNBC",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050493/senate-panel-calls-for-uniform-sales-tax-rates-across-provinces",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2NlbE5VQ3hPVU1kdFYzQU81cGZvaWVYNUNBUFZRNF9GNFVTaXVsWHdrTk5QcUpjS3hpYW5sOHpCTDYxZXVsTHFINHhFX1BqNXhyeXFOX2x4QW5nbnQzbGpKWkRWQ3Q4aTNiRldtekNxY29BTE1BWkRhNU9OcWZtYUxmMmE1a182elI2QjhOZkFUM3FGS2R0bVdjSdIBoAFBVV95cUxPSHNKRUNxdVBJRHJTVnZaR0xNNHJxSkJxelRHbWEyY0tUMjFwdmgtS3BEdF9aaWhpMjJDakoyZmRvenhqQ09hekdvckZTV0ZQOWxzWHp6TXlxZzhIbWc1NU1WUGh6Z1N1NjdtNENIUmx5WUtsa1AzOUJvUXZ6aGNwUTRqaGlFaW9PZHFCbWJzal81bEdoejE0QTh4ckUyci1J?oc=5"
       },
-      "published": "2026-12-11T02:31:29.000Z",
+      "published": "2026-12-09T14:37:50.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
@@ -103,36 +107,285 @@
       "cohort": "rolling",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.579176828703705,
-        "focus": 0,
-        "sourceReliability": 6
+        "timeliness": 14.480258240740742,
+        "focus": 10,
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "chinese-interest"
+      ]
     },
     {
-      "id": "849f3b331197de9ae78a200c",
-      "title": "Pakistan close to tariff, trade agreement with US: Aurangzeb",
-      "discoveryUrl": "https://www.dawn.com/news/2050494/pakistan-close-to-tariff-trade-agreement-with-us-aurangzeb",
-      "source": "DAWN",
+      "id": "99b0448dee095ab9bd256766",
+      "title": "Guinea outlines mining, economic, and institutional reforms - APAnews - Agence de Presse Africaine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0dCZk9kUVRuOUViRzc1SUszWVVmYmpnMmM4RVRrcDRXeDB4NUVFOXhsaWh3NHN3V3FOU3cyVWotdWFuMmJaNENFZ2F2cjBaZjFia1Z0UjVLYlNuMHlhWktrS19sLUtfXzlpZ3lacXNNanBRSmY0UWdJcC1tNmFXS2MwNm9LVGdFbThYbVl2ZHFxQTg?oc=5",
+      "source": "APAnews - Agence de Presse Africaine",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050494/pakistan-close-to-tariff-trade-agreement-with-us-aurangzeb",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0dCZk9kUVRuOUViRzc1SUszWVVmYmpnMmM4RVRrcDRXeDB4NUVFOXhsaWh3NHN3V3FOU3cyVWotdWFuMmJaNENFZ2F2cjBaZjFia1Z0UjVLYlNuMHlhWktrS19sLUtfXzlpZ3lacXNNanBRSmY0UWdJcC1tNmFXS2MwNm9LVGdFbThYbVl2ZHFxQTg?oc=5"
       },
-      "published": "2026-12-11T02:19:54.000Z",
+      "published": "2026-12-09T14:35:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.477619351851853,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "ad9dd1cabe22b7046f28b0ec",
+      "title": "Oilserv Group Signs PSC with the Gabon for MOUNDA Oil & Gas Block - Energy Focus Report",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnhrUVVzSkVXSnE0c1dJQ1FYSGk5TEZUY3FyaHRmSVQ2MWt4VjZMaWFEcWdPa3FVWC1PekpWZy04ZjhGUDNZZG82WVVxSWZXMjFkS2dWUzBhMmRzMGZnZm9yMVlPZzN5S1VwNGpwbDJ2aEZkN1I4bEh0d2RYWXlwcU1Ba1BqT0ZHU0FaY2FSSVFSMkNjSi04ZEN6c0VRX00?oc=5",
+      "source": "Energy Focus Report",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnhrUVVzSkVXSnE0c1dJQ1FYSGk5TEZUY3FyaHRmSVQ2MWt4VjZMaWFEcWdPa3FVWC1PekpWZy04ZjhGUDNZZG82WVVxSWZXMjFkS2dWUzBhMmRzMGZnZm9yMVlPZzN5S1VwNGpwbDJ2aEZkN1I4bEh0d2RYWXlwcU1Ba1BqT0ZHU0FaY2FSSVFSMkNjSi04ZEN6c0VRX00?oc=5"
+      },
+      "published": "2026-12-09T14:34:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.475281388888888,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "ed35be92a05952caa392069a",
+      "title": "Oil Prices Slip as US Inventories Rise and Supply Concerns Linger - وكالة الأنباء العمانية (العمانية)",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HM20yVU1keGxXaXNwMnZjUFBuaGtuaERSRlhBUDZNQUFiZDBzZ180NFJNbWR2M0NDWkJGRGRxTmdEQzMyRDRwemRJUEduT3RIQ3h0TXMwYWl1Z19UamJjN0h3?oc=5",
+      "source": "وكالة الأنباء العمانية (العمانية)",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HM20yVU1keGxXaXNwMnZjUFBuaGtuaERSRlhBUDZNQUFiZDBzZ180NFJNbWR2M0NDWkJGRGRxTmdEQzMyRDRwemRJUEduT3RIQ3h0TXMwYWl1Z19UamJjN0h3?oc=5"
+      },
+      "published": "2026-12-09T14:09:20.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.440674907407406,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "d73f1c506638ddd96aff7ca7",
+      "title": "Iran-backed Houthis say they targeted Riyadh tower, Jeddah port - Iran International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrY3BURURNYWVrU0lsRHlrSldDcndaSV91clppOXV1RFRndzZhekFNR3V3VmdmY2tXN1A0YVN2dkVtSUMySXpBdThwNFROWFR2bGc?oc=5",
+      "source": "Iran International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrY3BURURNYWVrU0lsRHlrSldDcndaSV91clppOXV1RFRndzZhekFNR3V3VmdmY2tXN1A0YVN2dkVtSUMySXpBdThwNFROWFR2bGc?oc=5"
+      },
+      "published": "2026-12-09T14:01:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.43037398148148,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "3646de0e3e393e5bf64f9ad6",
+      "title": "Tantita: Looking beyond oil assets protection, providing back-to-school CSR programmes in host communities - The Nation Newspaper",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSks5RGE5M1pMNUlCYzJfSndoUmtEM0FWZnk4N1BoODNYV3hfU0pOQzFqM09aOW5LN241QTAzU0g0NGlOSkY4aVVtWVlPc3VpeWRwNGZTVEhoaTZkOXA5Vi1oak14UXhxZ25NZVRjWTB2VEtnWjhxVzhmOEFWd2Ixc2VBZGdGTHo4bDRDaHRqejlMUEdjVFRaNjhvdjBlYnhfal9BUmQ0WU5DOUJVX0ROd0c5ZWNxYnJZTGpwUTZIZFJGTzQzdFNvaTU2dWI5aXFMbWfSAdcBQVVfeXFMTkZiVzRDYmdLc2hlVW1UQ1NVdlZMU3VwNGh5NXkwanluMDFySXp1NmdRM3ZVbHpsd0gtR2FQYW1CdzhBd0MyQndTblZEUjBvTXpiRUM0V3hHbmhaZWJwRHBvR0ZRQ0J2RUpHVE9sR2VVekM3RUhFZ1Z3MExFdUx2NGJsVVFISTJKQ183MmhuUFpQOGRTRE1qNEpWcWJOckk4SEhHN25DdS15Q0FEaGJPMjB5NjZrVERNLW85YkxjbjREbTd0TElrRjJDdmsyMGJ0MVVEczB3ZzQ?oc=5",
+      "source": "The Nation Newspaper",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSks5RGE5M1pMNUlCYzJfSndoUmtEM0FWZnk4N1BoODNYV3hfU0pOQzFqM09aOW5LN241QTAzU0g0NGlOSkY4aVVtWVlPc3VpeWRwNGZTVEhoaTZkOXA5Vi1oak14UXhxZ25NZVRjWTB2VEtnWjhxVzhmOEFWd2Ixc2VBZGdGTHo4bDRDaHRqejlMUEdjVFRaNjhvdjBlYnhfal9BUmQ0WU5DOUJVX0ROd0c5ZWNxYnJZTGpwUTZIZFJGTzQzdFNvaTU2dWI5aXFMbWfSAdcBQVVfeXFMTkZiVzRDYmdLc2hlVW1UQ1NVdlZMU3VwNGh5NXkwanluMDFySXp1NmdRM3ZVbHpsd0gtR2FQYW1CdzhBd0MyQndTblZEUjBvTXpiRUM0V3hHbmhaZWJwRHBvR0ZRQ0J2RUpHVE9sR2VVekM3RUhFZ1Z3MExFdUx2NGJsVVFISTJKQ183MmhuUFpQOGRTRE1qNEpWcWJOckk4SEhHN25DdS15Q0FEaGJPMjB5NjZrVERNLW85YkxjbjREbTd0TElrRjJDdmsyMGJ0MVVEczB3ZzQ?oc=5"
+      },
+      "published": "2026-12-09T14:01:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.42926287037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "3feaf331a988b6a26a1e6a15",
+      "title": "Bangladesh steps back from appointing foreign operator for Matarbari port - bdnews24.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wOUpYUTZXOURFY003NzdJWk9jOU9BelFWeHZROFc2bzRVNUM2Z2hPNm9hTlZUY19ibDI4LXpUZUxzNkx3MVk5ZElRTEdVLTgzaDdxQQ?oc=5",
+      "source": "bdnews24.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wOUpYUTZXOURFY003NzdJWk9jOU9BelFWeHZROFc2bzRVNUM2Z2hPNm9hTlZUY19ibDI4LXpUZUxzNkx3MVk5ZElRTEdVLTgzaDdxQQ?oc=5"
+      },
+      "published": "2026-12-09T13:58:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.424934166666667,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "4086c78e51e6f555711921be",
+      "title": "Copper Rebounds as Chinese Import Demand and Supply Tightness Shape LME Trading - kalkine.ca",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTZmRDBZQUNSUzBGQVliOW5iR2p5WTVlMU9UZjJCLUdWczBMNjd2TTUweHhBNEplbTJJVXZvbTBfSm93QWcySVRfeDlqN0lHOHJ5cnZrdllCQ0Vhd1hzQjlrV0lDYW5Ec25MdUxTS2h3aF9GOUJlOWliXzVqdGlmYjZpbHB0UjlMQWd1ajNMYjRrcWhzZUQyNm5YNjdUX0JpTWMxUjdVMkF2U2F1OUJrdWl2VXh6eUE?oc=5",
+      "source": "kalkine.ca",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTZmRDBZQUNSUzBGQVliOW5iR2p5WTVlMU9UZjJCLUdWczBMNjd2TTUweHhBNEplbTJJVXZvbTBfSm93QWcySVRfeDlqN0lHOHJ5cnZrdllCQ0Vhd1hzQjlrV0lDYW5Ec25MdUxTS2h3aF9GOUJlOWliXzVqdGlmYjZpbHB0UjlMQWd1ajNMYjRrcWhzZUQyNm5YNjdUX0JpTWMxUjdVMkF2U2F1OUJrdWl2VXh6eUE?oc=5"
+      },
+      "published": "2026-12-09T13:56:25.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
@@ -141,24 +394,398 @@
       "cohort": "rolling",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.563088865740742,
-        "focus": 0,
-        "sourceReliability": 6
+        "timeliness": 14.422735092592593,
+        "focus": 10,
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "5e2ec31bb9d1344c97c382d7",
+      "title": "#Video_News:- #Djibouti plans $600 million Doraleh port expansion as #Ethiopia accounts for 97% of its international trade\n\nwatch - Facebook",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZTFHVTRNaHlZUHhUNTRvRmluR3ZERUVnV0lHT005Q293bHRTNWp2eUYwdDc2ZHpQRkhzT3QyaExMR0EtTHNOZ0t1cU5lb2FRTjAzRGRoc1Znb29Fc3BWV1BwQUJSelVWVUZfb2N2MHdZNmhCLTUycFpwSzJqM1ZacUdKbzd6UjFxZUlPVGh1RGxUbjBWYlRRblF2R3dfd0tNVXh2OEgtTzBzVU1vazhyalRhMGpuVExwWUJKQnhwRFA2UlZmVURUS2ZUNzZNem5Ib0U1S1RVZ3VJYzBwNGg3OA?oc=5",
+      "source": "Facebook",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZTFHVTRNaHlZUHhUNTRvRmluR3ZERUVnV0lHT005Q293bHRTNWp2eUYwdDc2ZHpQRkhzT3QyaExMR0EtTHNOZ0t1cU5lb2FRTjAzRGRoc1Znb29Fc3BWV1BwQUJSelVWVUZfb2N2MHdZNmhCLTUycFpwSzJqM1ZacUdKbzd6UjFxZUlPVGh1RGxUbjBWYlRRblF2R3dfd0tNVXh2OEgtTzBzVU1vazhyalRhMGpuVExwWUJKQnhwRFA2UlZmVURUS2ZUNzZNem5Ib0U1S1RVZ3VJYzBwNGg3OA?oc=5"
+      },
+      "published": "2026-12-09T13:54:14.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.419702685185186,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "dd3c281f856503bb71d3f11b"
+      ]
+    },
+    {
+      "id": "21bf36db07e554c92575bc4c",
+      "title": "China warns EU against protectionism in the face of Brussels’ new trade strategy - Plataforma Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXFxRVdxa3ZPRUFEc0RMUV80UTBEZDdDU05IUThwVDMyTVgtaVZiLXlpNk4yb0duNGNQLW9NZHNJNzJ2NUZPeGhacFlsT3JyWFdBbUJRMTdGVTlDV2c5eTFSajhWenpsU0N4UFZ3bENKZXJnQlVQQ0dERFdBSjBSXzJHZUN1b2k5VTRua2s1MFVORnl1TkZ1bVNMeGJFaE9BVmNKZ3pkT1hMNkF3Vk1fVXFjN2dhaVFWSU4wMw?oc=5",
+      "source": "Plataforma Media",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXFxRVdxa3ZPRUFEc0RMUV80UTBEZDdDU05IUThwVDMyTVgtaVZiLXlpNk4yb0duNGNQLW9NZHNJNzJ2NUZPeGhacFlsT3JyWFdBbUJRMTdGVTlDV2c5eTFSajhWenpsU0N4UFZ3bENKZXJnQlVQQ0dERFdBSjBSXzJHZUN1b2k5VTRua2s1MFVORnl1TkZ1bVNMeGJFaE9BVmNKZ3pkT1hMNkF3Vk1fVXFjN2dhaVFWSU4wMw?oc=5"
+      },
+      "published": "2026-12-09T13:54:12.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 14.419656388888889,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "b86c2685d7535e59d81c6a3f",
+      "title": "Kazakhstan's oil, precious metals dominate exports to Switzerland - JCC (Exclusive) - Trend News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01UVBQSEdyYlV3SWpfTzdYejBBUWlEbDNnc3RIRTBycW14anRtdmNpTDRqZXVtTzJPMndNYUVjcWpOd0g5OVdIWFl2NkRabEk0dW50ZGM5aWdvNlVXQnFV?oc=5",
+      "source": "Trend News Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01UVBQSEdyYlV3SWpfTzdYejBBUWlEbDNnc3RIRTBycW14anRtdmNpTDRqZXVtTzJPMndNYUVjcWpOd0g5OVdIWFl2NkRabEk0dW50ZGM5aWdvNlVXQnFV?oc=5"
+      },
+      "published": "2026-12-09T13:49:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.412526759259258,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "35b7f110e1017dd5ec72e60f",
+      "title": "Kodal Minerals advances lithium mining in Mali - African Mining Market",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3FmQ1BXVjdpWE16QWpEMUJ1Y2VXMGUtWndwTnBlWVZaZkV3cTU2SXFKd0VodVZnMzFTMDdvTkRBcXFZWEF5Xzd5dEphOG5uMzdpWElTckc5RDJkZ3g0UUdiS0ZPMmt5WGJDUTY2VnpfZzFGbl9oNEtpNlJ1UEptbmxpQjhCTnV2YWRobHN3?oc=5",
+      "source": "African Mining Market",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3FmQ1BXVjdpWE16QWpEMUJ1Y2VXMGUtWndwTnBlWVZaZkV3cTU2SXFKd0VodVZnMzFTMDdvTkRBcXFZWEF5Xzd5dEphOG5uMzdpWElTckc5RDJkZ3g0UUdiS0ZPMmt5WGJDUTY2VnpfZzFGbl9oNEtpNlJ1UEptbmxpQjhCTnV2YWRobHN3?oc=5"
+      },
+      "published": "2026-12-09T13:47:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.41039712962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "1f3bdcbcca7c205906cb4812",
+      "title": "Feedstock security, pipeline connectivity key to scaling India’s CBG sector - ET EnergyWorld",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNzY3azVDM1k2amRyRTlwYUZPdHNyWk1iV3FXbFUzZm5CRjlNVmVEcjhZbWZ1ajlUbE1CSlJFWkIwQUdBY1JNcklKaVpyenh6S3JpRXhKSkpodUV6QldLYlZUMUkxamhEYWxzdnFOd0JMQkYtV2JaSnRNQXI4ODMzMzJ1T29YN1BaWTVteU12b3dtR3dpOUlrUGhDM2twdlhSTzRNaEd3VUpyb0l6VGcxZG8zOEIxcFJTemtIREJodnBKRGhKc1JoZHVMTzVPa1J0MVkxS2RsV2R3bTBRZWg0YkdVb2o3X2JSS2hPRjdSUm5jMkpyV3ZwbnJLWDctejZ1QzBOSzlPNTVRaThlcGYwOWlEYlJNUdIB4gFBVV95cUxPRkFnQ25fd0U5ZzlFNEtqbW41RlBaWlV0WmdFV25fM0hFcnRKbzhvTVJwMDc4R1BOb25JY1JtLVl6ZG1idHZFNEdkd2lTY21Td0VzLXViTTRKQVNrQ0NVNVB0ZXdnLU9PSTRLRzZSeUc1cWhncUxmVm1oNzNCOVV1b2hlY1lZODNhQTFfaXV1WHBXdTFDTG5nZkhPal9VMC1uMG1iUy1aWjBXTURDYnlqWEpwV0R1cFhGcnFpZzFTX2htQmMxUFVEb093NFU1OUNwZjlkODlwcnJnOU5MeE4wa1B3?oc=5",
+      "source": "ET EnergyWorld",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNzY3azVDM1k2amRyRTlwYUZPdHNyWk1iV3FXbFUzZm5CRjlNVmVEcjhZbWZ1ajlUbE1CSlJFWkIwQUdBY1JNcklKaVpyenh6S3JpRXhKSkpodUV6QldLYlZUMUkxamhEYWxzdnFOd0JMQkYtV2JaSnRNQXI4ODMzMzJ1T29YN1BaWTVteU12b3dtR3dpOUlrUGhDM2twdlhSTzRNaEd3VUpyb0l6VGcxZG8zOEIxcFJTemtIREJodnBKRGhKc1JoZHVMTzVPa1J0MVkxS2RsV2R3bTBRZWg0YkdVb2o3X2JSS2hPRjdSUm5jMkpyV3ZwbnJLWDctejZ1QzBOSzlPNTVRaThlcGYwOWlEYlJNUdIB4gFBVV95cUxPRkFnQ25fd0U5ZzlFNEtqbW41RlBaWlV0WmdFV25fM0hFcnRKbzhvTVJwMDc4R1BOb25JY1JtLVl6ZG1idHZFNEdkd2lTY21Td0VzLXViTTRKQVNrQ0NVNVB0ZXdnLU9PSTRLRzZSeUc1cWhncUxmVm1oNzNCOVV1b2hlY1lZODNhQTFfaXV1WHBXdTFDTG5nZkhPal9VMC1uMG1iUy1aWjBXTURDYnlqWEpwV0R1cFhGcnFpZzFTX2htQmMxUFVEb093NFU1OUNwZjlkODlwcnJnOU5MeE4wa1B3?oc=5"
+      },
+      "published": "2026-12-09T13:45:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.407573055555556,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "00204352aaf601a22c72df23",
+      "title": "谷歌量子人工智能团队发布论文指出量子计算攻击可能影响车联网及无人机通信安全 - 网通社",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRWViNHVwdVpTcTZHZnNmREF2OUxKQWF3eFp3TWJmcUo0Y2E3cFJOaUhaTVY1TkNSaVF5VjJGZ1NnaUF1SEpwTjdtYmxuWkZtTlgwbUFjNnE1Ymc?oc=5",
+      "source": "网通社",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRWViNHVwdVpTcTZHZnNmREF2OUxKQWF3eFp3TWJmcUo0Y2E3cFJOaUhaTVY1TkNSaVF5VjJGZ1NnaUF1SEpwTjdtYmxuWkZtTlgwbUFjNnE1Ymc?oc=5"
+      },
+      "published": "2026-12-09T13:40:02.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 14.399980462962962,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "6cd16eb839e941f17b132c87",
+      "title": "谷歌论文：量子计算攻击或威胁无人机及车联网安全 - 东方财富网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaVzNJTFVSaVlkYWdCd0QtaVRseERwU3FrYzZRbDVDc29hTzZUVDZYWDJRajJuXzdib3VzbDk3WEItUEtHZHNCT1kzV2F4X0lfdHZzLWtIV1JXUWt6Z19fbQ?oc=5",
+      "source": "东方财富网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaVzNJTFVSaVlkYWdCd0QtaVRseERwU3FrYzZRbDVDc29hTzZUVDZYWDJRajJuXzdib3VzbDk3WEItUEtHZHNCT1kzV2F4X0lfdHZzLWtIV1JXUWt6Z19fbQ?oc=5"
+      },
+      "published": "2026-12-09T13:36:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 14.395235092592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "a71fa581f4038a3fd978fd92",
+      "title": "谷歌论文：量子计算攻击或威胁无人机及车联网安全 - Moomoo",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9USEhFcm5ya3A5MEhSQ1JQVWsyV0JRQXhGRVB4YlpzN29JV0s0NVZwZ2l0RkFzWC12cjFubDJOWEdhMXFMRmlkLXBqeF9SWHVuUUwzUktDWFBXRk1Q?oc=5",
+      "source": "Moomoo",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9USEhFcm5ya3A5MEhSQ1JQVWsyV0JRQXhGRVB4YlpzN29JV0s0NVZwZ2l0RkFzWC12cjFubDJOWEdhMXFMRmlkLXBqeF9SWHVuUUwzUktDWFBXRk1Q?oc=5"
+      },
+      "published": "2026-12-09T13:36:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 14.394378611111112,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "4b0f15bfd293288be89e9672",
+      "title": "谷歌论文：量子计算攻击或威胁无人机及车联网安全 - 大河财立方",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HSHNVWDdpc0N5WWpRLXJKX2dBT1lTUmtiVms3RktyU0VfWlpwVGlMTExsd2lKT3RLRTdjMlF4RUVzVnFQd3EwbGtZOEdsblZSZmo4?oc=5",
+      "source": "大河财立方",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HSHNVWDdpc0N5WWpRLXJKX2dBT1lTUmtiVms3RktyU0VfWlpwVGlMTExsd2lKT3RLRTdjMlF4RUVzVnFQd3EwbGtZOEdsblZSZmo4?oc=5"
+      },
+      "published": "2026-12-09T13:35:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 14.393707314814815,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "drone-attack-lead"
+      ]
     },
     {
       "id": "ca1b9c9ff08fce2c9d3557f8",
@@ -193,643 +820,12 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.499824976851851,
+        "timeliness": 14.392086944444443,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "industry"
-      ]
-    },
-    {
-      "id": "03295918d10af2693f06f462",
-      "title": "Chinese engineers install machinery at Iranian aerospace factory - Muslim Network TV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzdma28zdzlWNkgyVnh4RHFmc3dXbGJUZHEtRWh3MFAzSm5yUjYzN3NzTDBHYlpoM2F3a21pWHVXdVZxY25UQWJkcUl0dk52OVFSMVFjNHJkTEpYcFI4YWdlQjNURTdCd3NIVFJvdGZBQVZxblZRYXZxanhfamViRldHRDViVHRveGhrUGdfTC1qd1A4cVZNWDFn?oc=5",
-      "source": "Muslim Network TV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzdma28zdzlWNkgyVnh4RHFmc3dXbGJUZHEtRWh3MFAzSm5yUjYzN3NzTDBHYlpoM2F3a21pWHVXdVZxY25UQWJkcUl0dk52OVFSMVFjNHJkTEpYcFI4YWdlQjNURTdCd3NIVFJvdGZBQVZxblZRYXZxanhfamViRldHRDViVHRveGhrUGdfTC1qd1A4cVZNWDFn?oc=5"
-      },
-      "published": "2026-12-09T13:31:06.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 14.495311087962964,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "1a46b8d348318aae23b104f6",
-      "title": "Kazakhstan's fuel oil exports to Uzbekistan fall 72.6% in nine months - Trend News Agency",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtZEVTbk1ocWh3VXJDUUJ2amZWaUd4NkpMbjY0anVMcGNSeTU4Y2hWUlo3bTZ4TmZGOEsxbUU2cngwaDM0SnViWjBKaS1jR3MwN2RQcWlZR29UR29ZYVJR?oc=5",
-      "source": "Trend News Agency",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtZEVTbk1ocWh3VXJDUUJ2amZWaUd4NkpMbjY0anVMcGNSeTU4Y2hWUlo3bTZ4TmZGOEsxbUU2cngwaDM0SnViWjBKaS1jR3MwN2RQcWlZR29UR29ZYVJR?oc=5"
-      },
-      "published": "2026-12-09T13:27:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.490542569444443,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "e32a4f034432e8da0d05d7ac",
-        "603deec3c39bb70b647176e5"
-      ]
-    },
-    {
-      "id": "b4d8d402a07db41969e67839",
-      "title": "WCO anti-corruption delegates observe port operations at Apapa Port - Tribune Online",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGJPeFFIX0tmcG5lRWE1OWF6Z2doS0FvMXFROGVlRFZHSWJlU29WYWVuYkFrSm5xSkFla3dUN0sybTdGdm9CNXZwMjBpcklsWkFjU2o0SlZvQTZaQzUxZEU5SUJnTDVKbEZzSTR2Z3FDRVpLVGhJWEhOdG1HanBJeTh3Qlg4eUVnMmVlSWdOSFhTLUpqcEE2TlQ3Qkc?oc=5",
-      "source": "Tribune Online",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGJPeFFIX0tmcG5lRWE1OWF6Z2doS0FvMXFROGVlRFZHSWJlU29WYWVuYkFrSm5xSkFla3dUN0sybTdGdm9CNXZwMjBpcklsWkFjU2o0SlZvQTZaQzUxZEU5SUJnTDVKbEZzSTR2Z3FDRVpLVGhJWEhOdG1HanBJeTh3Qlg4eUVnMmVlSWdOSFhTLUpqcEE2TlQ3Qkc?oc=5"
-      },
-      "published": "2026-12-09T13:24:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.486607384259258,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "de0ce429113a1cebaf0a17c6",
-      "title": "Transnet Port Terminals resumes operations at 70% capacity after cyber incident - Food Business Middle East & Africa",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWc1elBqVHJ1RXlwSGx0SHZjVml1NXJqSWh1VnhrS0dNb09RdmVmMU9IcnhiaklsZXEzVTNYVG8yZGZNSU5XdDNXWVFHT1RMdDZEcDk1WHEzVUQ4RFdHRnpOQ0d0c1NGSGk3RHFkSlNvQUUwdDlBdG5qd1Y0MWpyUklqbllzNk9YNm1NLVVtZWRIbzA1cm5iVDJhVThZZ2VzNFhJZnBhTzR2bDJyN2QwaQ?oc=5",
-      "source": "Food Business Middle East & Africa",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWc1elBqVHJ1RXlwSGx0SHZjVml1NXJqSWh1VnhrS0dNb09RdmVmMU9IcnhiaklsZXEzVTNYVG8yZGZNSU5XdDNXWVFHT1RMdDZEcDk1WHEzVUQ4RFdHRnpOQ0d0c1NGSGk3RHFkSlNvQUUwdDlBdG5qd1Y0MWpyUklqbllzNk9YNm1NLVVtZWRIbzA1cm5iVDJhVThZZ2VzNFhJZnBhTzR2bDJyN2QwaQ?oc=5"
-      },
-      "published": "2026-12-09T13:22:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.483459236111113,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "a1cf5e424a4355cb374e753d",
-      "title": "BMI sees rising threats to Persian Gulf oil and gas sector - Trend News Agency",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jWmJ1TzUtQXg3MHV1dm1sNWVmQTdab0p6bjNrc3NkU0RLTGtZQTd6N2cwcUlnYk9jTFNaMGIwRVp0X3dHS2xEb21OYWtWTmpW?oc=5",
-      "source": "Trend News Agency",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jWmJ1TzUtQXg3MHV1dm1sNWVmQTdab0p6bjNrc3NkU0RLTGtZQTd6N2cwcUlnYk9jTFNaMGIwRVp0X3dHS2xEb21OYWtWTmpW?oc=5"
-      },
-      "published": "2026-12-09T13:19:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.479477754629631,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "bfedb299ff80d8b3d4f1b2b3",
-      "title": "Donald Trump Has a Brutal New Iran Strategy: Crush Tehran's Economy With Massive Inflation and No Oil Sales - National Security Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3d1R0VqdnphUUEtWExjQzQtYy12QlBodGJvcFlwSDFpRWM2NkJrWXRGcDNXNXptbkZDQmtNaEtvcmtzR19aVHpTQ0RYWm9BUEJxdGFMQ2F4VzA0cXlRY0NCaDhVQ3VRUWlEemdUWkNCdFhrcUJjYTMyWnI2N1VUWGdsYzUzc0dvSU1rZ1JvYllnYXQyUXJBTkNRWG9NcnNwSzV4SWI3ME5JMXFHLUxBSEx5VWJsdE5ET2FrY0xtUmY4ZmtuTGFmdEtNRENDYlhINXVSWmdWcTFvQQ?oc=5",
-      "source": "National Security Journal",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3d1R0VqdnphUUEtWExjQzQtYy12QlBodGJvcFlwSDFpRWM2NkJrWXRGcDNXNXptbkZDQmtNaEtvcmtzR19aVHpTQ0RYWm9BUEJxdGFMQ2F4VzA0cXlRY0NCaDhVQ3VRUWlEemdUWkNCdFhrcUJjYTMyWnI2N1VUWGdsYzUzc0dvSU1rZ1JvYllnYXQyUXJBTkNRWG9NcnNwSzV4SWI3ME5JMXFHLUxBSEx5VWJsdE5ET2FrY0xtUmY4ZmtuTGFmdEtNRENDYlhINXVSWmdWcTFvQQ?oc=5"
-      },
-      "published": "2026-12-09T13:08:33.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.463991643518519,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "35f574cadf9c0d5d90c39f22",
-      "title": "ONGC's Satyan Kumar Emphasises Domestic Oil and Gas Production to Strengthen India's Energy Security - Indian Masterminds",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOclRzdWMzTHR5QUJPTkZCTUU2UVNXOFJReFFSRDJ4Y0hJczZQbktlQ2hYWmdiWUdqQlMtQldDYmZqcE5kSlM3WE5tdERYNXdIbHZWR0F3d19EMXI0UndTeU84OHFScW1RNWU1Tm1yVGtHOW1kaXpPM1lSTWh3R0hRNmxlcEZyQ2U4bDc5TnZxRFVvb1B6VWJBakZYSWZqWFdfTFdrX2YzVQ?oc=5",
-      "source": "Indian Masterminds",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOclRzdWMzTHR5QUJPTkZCTUU2UVNXOFJReFFSRDJ4Y0hJczZQbktlQ2hYWmdiWUdqQlMtQldDYmZqcE5kSlM3WE5tdERYNXdIbHZWR0F3d19EMXI0UndTeU84OHFScW1RNWU1Tm1yVGtHOW1kaXpPM1lSTWh3R0hRNmxlcEZyQ2U4bDc5TnZxRFVvb1B6VWJBakZYSWZqWFdfTFdrX2YzVQ?oc=5"
-      },
-      "published": "2026-12-09T13:00:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.453250902777778,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "25b71ba67f3cf22c00c4f4e9",
-      "title": "Key drone factory in Russia's Taganrog may have been hit - RBC-Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1BWakZIZ1F6dHpXZnBDRVAwYVEwRXpSY2JFRzRMRXVhNVJfWGwxUV9DNzJnOG13b24xank5UEtOX0pPRldmQlg1WFh6alh5TWdlNEQ1eG8wX24ybFV6SmZvanprclV0d2ZBWDVTbnozeEh2VEpobEoyTHpjMXBjWGw5aWRHQ2tONUpmd2xjV1BRRDZL?oc=5",
-      "source": "RBC-Ukraine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1BWakZIZ1F6dHpXZnBDRVAwYVEwRXpSY2JFRzRMRXVhNVJfWGwxUV9DNzJnOG13b24xank5UEtOX0pPRldmQlg1WFh6alh5TWdlNEQ1eG8wX24ybFV6SmZvanprclV0d2ZBWDVTbnozeEh2VEpobEoyTHpjMXBjWGw5aWRHQ2tONUpmd2xjV1BRRDZL?oc=5"
-      },
-      "published": "2026-12-09T13:00:27.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 14.452741643518518,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3b1fa2f898125b03d8e2c299",
-      "title": "Oilserv signs PSC with Gabon for Mounda oil, gas block - Vanguard News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkRjOW9EQjI3QjhmYWNoMmRrd1F5TFJzemVIdXBiYnh6c1VrT2JSSms4OEtyeld3LXNlX1JGaWZNNnhuWFRJWk5UTVJJNFJFZUxxa255bktvMWtIa2VURE85SkhXelZVcmNNM3BjQ0gzdE1EUUUySFJCQTNlNHkwa3JDSkdMNjNfTkk5N2x6WnR0UU9M0gGaAUFVX3lxTFA4S3FaMTg3Umg5X2RnR0pvU3JoZkZzeERhWS00SE84Qk5MUTl4bDMyaWlIS3dQaEVKRUZJb1gzUEM0R18zOHg1YlZvUjdxYVZaM05jQXBFRkNCcVByLVIwbUdoalAzX09BSG9lTGU0SmVJMUoybjU2YWhhYm5ESVR5SzZ0S2JCYXFySWZlTVg1SmsxSjl6aEhiYVE?oc=5",
-      "source": "Vanguard News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkRjOW9EQjI3QjhmYWNoMmRrd1F5TFJzemVIdXBiYnh6c1VrT2JSSms4OEtyeld3LXNlX1JGaWZNNnhuWFRJWk5UTVJJNFJFZUxxa255bktvMWtIa2VURE85SkhXelZVcmNNM3BjQ0gzdE1EUUUySFJCQTNlNHkwa3JDSkdMNjNfTkk5N2x6WnR0UU9M0gGaAUFVX3lxTFA4S3FaMTg3Umg5X2RnR0pvU3JoZkZzeERhWS00SE84Qk5MUTl4bDMyaWlIS3dQaEVKRUZJb1gzUEM0R18zOHg1YlZvUjdxYVZaM05jQXBFRkNCcVByLVIwbUdoalAzX09BSG9lTGU0SmVJMUoybjU2YWhhYm5ESVR5SzZ0S2JCYXFySWZlTVg1SmsxSjl6aEhiYVE?oc=5"
-      },
-      "published": "2026-12-09T12:53:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.44283423611111,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "52588512d7024b37de827ca5",
-      "title": "China Sells Russia Deep-Sea Robots That Could Threaten Europe’s Undersea Cables, Bloomberg Reports - Kyiv Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45ZTUxLWRRS0k3RF9ZRFEzZHRTTTlfSHdXLW9ITFpHNDB1b3NSdE1OenlJVkdiVXlGQjdETVZFaW9rOEd2U2hGby1pdw?oc=5",
-      "source": "Kyiv Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45ZTUxLWRRS0k3RF9ZRFEzZHRTTTlfSHdXLW9ITFpHNDB1b3NSdE1OenlJVkdiVXlGQjdETVZFaW9rOEd2U2hGby1pdw?oc=5"
-      },
-      "published": "2026-12-09T12:50:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 14.438667569444444,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "dc8a2141e0086166fc7a3b71",
-      "title": "India’s Myanmar trade route is almost complete, but does it make money sense? - South China Morning Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSURpR1V6LXFQMlkxdHpKbGFpTVJyQ0NtTl9RZ21qU3FsS1U3RDlJZXVDdEowSEhGZTY2MnJBZzBDRHREMFkyR1lNcjYzcklUYzBtcWxRQ0h5QVZIOGxRdmJoaFpqNnhzYnJ4Q0tkZk54Y3Z2Nm9uWmtOS3Utd1I3ZS0ySGhQNWVncEg3Tkd4UUNYYlJ5WlFHX19ZR1R4dTZZVHBldDlpR3BWN0QxeW94ZzMwWXBIRWVlYl9Lc250c0U0am5qMFdXdjFLb9IBywFBVV95cUxNandYRE9FZGdmLWVrWjFFNDE5VGtMdU8zb0pkZEZyVHd1Umx6RmdUVmxCeUVGbGw3WDFrM0staWpTaGMxZGZVLVkyckpvVmtUUXMtQUNRRmpJbTFCa3RVaUlhMUxoT3JockU2VUZrZTA1X0JjNnRHM3ExN04tSGpvaklLN1cwclZub3o4V0dCMWpFSlJqV0ViZGQ2V3F6Q3lSbHNQTko2QmpHdE9ZX2Vtb2lfQ0lqVC1PbDJQenBnaTk1UC15aG5nUVp2Yw?oc=5",
-      "source": "South China Morning Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSURpR1V6LXFQMlkxdHpKbGFpTVJyQ0NtTl9RZ21qU3FsS1U3RDlJZXVDdEowSEhGZTY2MnJBZzBDRHREMFkyR1lNcjYzcklUYzBtcWxRQ0h5QVZIOGxRdmJoaFpqNnhzYnJ4Q0tkZk54Y3Z2Nm9uWmtOS3Utd1I3ZS0ySGhQNWVncEg3Tkd4UUNYYlJ5WlFHX19ZR1R4dTZZVHBldDlpR3BWN0QxeW94ZzMwWXBIRWVlYl9Lc250c0U0am5qMFdXdjFLb9IBywFBVV95cUxNandYRE9FZGdmLWVrWjFFNDE5VGtMdU8zb0pkZEZyVHd1Umx6RmdUVmxCeUVGbGw3WDFrM0staWpTaGMxZGZVLVkyckpvVmtUUXMtQUNRRmpJbTFCa3RVaUlhMUxoT3JockU2VUZrZTA1X0JjNnRHM3ExN04tSGpvaklLN1cwclZub3o4V0dCMWpFSlJqV0ViZGQ2V3F6Q3lSbHNQTko2QmpHdE9ZX2Vtb2lfQ0lqVC1PbDJQenBnaTk1UC15aG5nUVp2Yw?oc=5"
-      },
-      "published": "2026-12-09T12:43:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 14.42871386574074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "5fc5652fa49d57f4ec04f3bf",
-      "title": "Libya Prioritizes Over $1 Billion for Replacement of Aging 700-km Waha Oil Pipeline - Pipeline Technology Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXFSR0V2b21wcXBEbmlDWmgwcVJycXRVbnd6REItb2l0QncyVjlXc2k1cmR6OFFzNkMxWW9EZUU1aXJBeThCQVpVQlFJaTlQTl8tQ1g4TmxwN0VmVzNEUDRCb0dsdTUwbVhlQjJyMXVVZ29CTHpReGRGZi1fUjJtVGd6dC1fd2xIN05zMmktSHFtRHRRRlNuSnNoRzRRS3daR0xSZHJzSnFYZUNWX3Nza0c1TQ?oc=5",
-      "source": "Pipeline Technology Journal",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXFSR0V2b21wcXBEbmlDWmgwcVJycXRVbnd6REItb2l0QncyVjlXc2k1cmR6OFFzNkMxWW9EZUU1aXJBeThCQVpVQlFJaTlQTl8tQ1g4TmxwN0VmVzNEUDRCb0dsdTUwbVhlQjJyMXVVZ29CTHpReGRGZi1fUjJtVGd6dC1fd2xIN05zMmktSHFtRHRRRlNuSnNoRzRRS3daR0xSZHJzSnFYZUNWX3Nza0c1TQ?oc=5"
-      },
-      "published": "2026-12-09T12:34:38.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.416885162037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "4cc042e473a3552ed3dcd893",
-      "title": "Chinese Firms Bet on Colombia Despite De la Espriella’s A... - London School of Business and Research (LSBR)",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGRRZGZDdzRSb3BzXzJrLUgzcC1SM1p5YkxPbHJpNS0yZ2hGcUY5dzNMeXdORTdqVjNydExXQUktQ190VmhsdHJ2bDJBcTNLaW85alpfWG1nLUgtTEhJdjYwc1AxRFIyRy1iMWxEMnNDd3B3YjAtQ21STzIxRC1oQlpHRHZxa1NGeEFldmtteGRBUVZrTE1DYWxoLVBjNERjVndpXw?oc=5",
-      "source": "London School of Business and Research (LSBR)",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGRRZGZDdzRSb3BzXzJrLUgzcC1SM1p5YkxPbHJpNS0yZ2hGcUY5dzNMeXdORTdqVjNydExXQUktQ190VmhsdHJ2bDJBcTNLaW85alpfWG1nLUgtTEhJdjYwc1AxRFIyRy1iMWxEMnNDd3B3YjAtQ21STzIxRC1oQlpHRHZxa1NGeEFldmtteGRBUVZrTE1DYWxoLVBjNERjVndpXw?oc=5"
-      },
-      "published": "2026-12-09T12:21:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 14.398899050925927,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "2735bd84afe913a9fbad4745",
-      "title": "News: #Djibouti plans $600 million Doraleh port expansion as #Ethiopia accounts for 97% of its international trade\n\nAddis Abeba — Djibouti is planning a $600 million expansion of its #Doraleh Container Terminal, with a shipping company expected to finance 40% of the project under a proposed investment arrangement, as the country seeks to strengthen its position as a regional maritime hub and sustain its role as Ethiopia’s principal trade gateway.\n\nConstruction of the second phase is expected to ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWk9nT2lFVl9IRmYzVW1iSlI5YzI5V2hLcGlDOTBWNE1oNjcwYlJ0eGQ0V0gzTlgzd3FuQ3VrR3hiWm1TMDJlRm9uRDBINlVqSE9qamFBSDk5R0o3X1NGcWc2N1pEUzNaY0ZycERfRXlLb1pWT1VCdlBaRlNIZ2NXWDRFNUNodU8zUkFaaWtTRnRfazZDNmpxUW5XN2x1ZEJhdXB4WHNWT0xpS0p3bnBOTTgxSzRfZ3FQdDFxcFNFQzFSaS1GdnI5bk5mX1EwVS1MUE93b1p2ZHcySFZiSUE?oc=5",
-      "source": "Facebook",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWk9nT2lFVl9IRmYzVW1iSlI5YzI5V2hLcGlDOTBWNE1oNjcwYlJ0eGQ0V0gzTlgzd3FuQ3VrR3hiWm1TMDJlRm9uRDBINlVqSE9qamFBSDk5R0o3X1NGcWc2N1pEUzNaY0ZycERfRXlLb1pWT1VCdlBaRlNIZ2NXWDRFNUNodU8zUkFaaWtTRnRfazZDNmpxUW5XN2x1ZEJhdXB4WHNWT0xpS0p3bnBOTTgxSzRfZ3FQdDFxcFNFQzFSaS1GdnI5bk5mX1EwVS1MUE93b1p2ZHcySFZiSUE?oc=5"
-      },
-      "published": "2026-12-09T12:14:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.388274050925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "bdbcf298f7b9db03bb78b10e"
-      ],
-      "similarHeadlineIds": [
-        "bdbcf298f7b9db03bb78b10e"
-      ]
-    },
-    {
-      "id": "bdbcf298f7b9db03bb78b10e",
-      "title": "News: #Djibouti plans $600 million Doraleh port expansion as #Ethiopia accounts for 97% of its international trade\n\nAddis Abeba — Djibouti is planning a $600 million expansion of its #Doraleh Container Terminal, with a shipping company expected to finance 40% of the project under a proposed investment arrangement, as the country seeks to strengthen its position as a regional maritime hub and sustain its role as Ethiopia’s principal trade gateway.\n\nConstruction of the second phase is expected to ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZjBOV0hFLVpuMUFXYm9icHBENUZQaC1jNUcwdUFHQmtrOGFwMnJQb280aEVlckg3VDNGUTFYUXI3Zm9tWG1HTzdvVTRMbENvNjVGSzBIY3puN2VXNFk3cW1SRFNway1XVlR1M1pBZjZZSTBxLUhtaTNxaS1LTDAzZm1XMzZzUTM1c3ZmN25lZUJUQUJQSHg4X1hWWVNyTlF1ZFhUcGJiRDJSYkxyMHJIeU03TUpOVEhJazlUdjVIcFV0VWQ1MkNfdGl1TGFUOVZ0UW9pQmJDTWxqQmx1SGZn?oc=5",
-      "source": "Facebook",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZjBOV0hFLVpuMUFXYm9icHBENUZQaC1jNUcwdUFHQmtrOGFwMnJQb280aEVlckg3VDNGUTFYUXI3Zm9tWG1HTzdvVTRMbENvNjVGSzBIY3puN2VXNFk3cW1SRFNway1XVlR1M1pBZjZZSTBxLUhtaTNxaS1LTDAzZm1XMzZzUTM1c3ZmN25lZUJUQUJQSHg4X1hWWVNyTlF1ZFhUcGJiRDJSYkxyMHJIeU03TUpOVEhJazlUdjVIcFV0VWQ1MkNfdGl1TGFUOVZ0UW9pQmJDTWxqQmx1SGZn?oc=5"
-      },
-      "published": "2026-12-09T12:14:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.388274050925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "2735bd84afe913a9fbad4745"
-      ],
-      "similarHeadlineIds": [
-        "2735bd84afe913a9fbad4745"
       ]
     }
   ]

@@ -3,26 +3,26 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-12T07:31:45.854414+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T07:34:51.795Z",
+  "generated": "2026-12-12T08:52:24.851Z",
   "cohort": "rolling",
   "page": 13,
   "pages": 128,
   "queue": [
     {
-      "id": "7eee795c7235e0514ba08152",
-      "title": "俄罗斯用无人机袭击了乌克兰，防空部队击落了81 架无人机 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1BMTWkxMXNyTTNnM2dQTjgtaXZNamlRX1pHZE9oYldBR1ZnanpoTDZ6d3luOWpWT3NCRVZTNk1OU1J1YkFkUFM1dU5Fend6Wi1xenZTTm92bmZTcDFfck5CTlZaX2VxcUw1ckRBSVdXYnlGVGZkYW4taHZOSDhhT1U2aFprZnJDSFFCV3BKU2o5Q1N0TTE1ZjlyZGhVQ2ZyYnc?oc=5",
-      "source": "UA.NEWS",
+      "id": "d96acfeae53aaec0c88ed18f",
+      "title": "哥伦比亚发生无人机袭击事件，造成3人死亡，至少15人受伤 - Sohu",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TMjI5cGZYRGwzZlZjUW1uNjdIMkFia1l3RVFWRzYyTWRRRG5GRzF1N3g4WUpZXzR6Q0hER2h3QmRJaF9GbndzWjVoai01NHd0NHpGZXdn?oc=5",
+      "source": "Sohu",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1BMTWkxMXNyTTNnM2dQTjgtaXZNamlRX1pHZE9oYldBR1ZnanpoTDZ6d3luOWpWT3NCRVZTNk1OU1J1YkFkUFM1dU5Fend6Wi1xenZTTm92bmZTcDFfck5CTlZaX2VxcUw1ckRBSVdXYnlGVGZkYW4taHZOSDhhT1U2aFprZnJDSFFCV3BKU2o5Q1N0TTE1ZjlyZGhVQ2ZyYnc?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TMjI5cGZYRGwzZlZjUW1uNjdIMkFia1l3RVFWRzYyTWRRRG5GRzF1N3g4WUpZXzR6Q0hER2h3QmRJaF9GbndzWjVoai01NHd0NHpGZXdn?oc=5"
       },
-      "published": "2026-12-10T01:38:00.000Z",
+      "published": "2026-12-10T01:38:04.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 51,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -41,7 +41,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.504894421296296,
+        "timeliness": 15.397248981481482,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "7eee795c7235e0514ba08152",
+      "title": "俄罗斯用无人机袭击了乌克兰，防空部队击落了81 架无人机 - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1BMTWkxMXNyTTNnM2dQTjgtaXZNamlRX1pHZE9oYldBR1ZnanpoTDZ6d3luOWpWT3NCRVZTNk1OU1J1YkFkUFM1dU5Fend6Wi1xenZTTm92bmZTcDFfck5CTlZaX2VxcUw1ckRBSVdXYnlGVGZkYW4taHZOSDhhT1U2aFprZnJDSFFCV3BKU2o5Q1N0TTE1ZjlyZGhVQ2ZyYnc?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1BMTWkxMXNyTTNnM2dQTjgtaXZNamlRX1pHZE9oYldBR1ZnanpoTDZ6d3luOWpWT3NCRVZTNk1OU1J1YkFkUFM1dU5Fend6Wi1xenZTTm92bmZTcDFfck5CTlZaX2VxcUw1ckRBSVdXYnlGVGZkYW4taHZOSDhhT1U2aFprZnJDSFFCV3BKU2o5Q1N0TTE1ZjlyZGhVQ2ZyYnc?oc=5"
+      },
+      "published": "2026-12-10T01:38:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.397156388888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -118,7 +160,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.417440717592592,
+        "timeliness": 15.309702685185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -160,7 +202,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.37572775462963,
+        "timeliness": 15.267989722222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -202,7 +244,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.295010162037038,
+        "timeliness": 15.18727212962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -244,7 +286,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.262510162037037,
+        "timeliness": 15.154772129629631,
         "focus": 10,
         "sourceReliability": null
       },
@@ -286,7 +328,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.240010162037038,
+        "timeliness": 15.13227212962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -328,7 +370,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.18822775462963,
+        "timeliness": 15.080489722222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -370,7 +412,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.14160738425926,
+        "timeliness": 15.033869351851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -412,7 +454,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.138760162037038,
+        "timeliness": 15.03102212962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -454,7 +496,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.131792569444444,
+        "timeliness": 15.024054537037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -530,7 +572,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.087510162037038,
+        "timeliness": 14.97977212962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -626,7 +668,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.013737013888889,
+        "timeliness": 14.905998981481481,
         "focus": 10,
         "sourceReliability": null
       },
@@ -668,7 +710,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.665102754629629,
+        "timeliness": 14.557364722222221,
         "focus": 0,
         "sourceReliability": null
       },
@@ -710,7 +752,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.651792569444446,
+        "timeliness": 14.544054537037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -752,7 +794,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.617533310185184,
+        "timeliness": 14.509795277777776,
         "focus": 10,
         "sourceReliability": null
       },
@@ -775,7 +817,7 @@
       "published": "2026-12-09T14:46:05.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -794,7 +836,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.59945460648148,
+        "timeliness": 14.491716574074076,
         "focus": 10,
         "sourceReliability": null
       },
@@ -817,7 +859,7 @@
       "published": "2026-12-09T13:40:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -836,7 +878,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.507672199074076,
+        "timeliness": 14.399934166666668,
         "focus": 0,
         "sourceReliability": null
       },
@@ -878,7 +920,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.461815717592593,
+        "timeliness": 14.354077685185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -953,89 +995,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.452162939814816,
+        "timeliness": 14.344424907407408,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a2863ce864ae07dc35958980",
-      "title": "Ukraine attacks Dinskaya oil depot in Russia - Gwara Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CREhiVW1aQnZtRmJXSC1rWk1LSUNHVzFUVTJaXzdZbEQ1X01qMDZsWDVnbllGNG8xc01rcmRzZVRKWVJ2aU0xQkg4TXNfV0VteS1oSEpOX2p4UG5JRHNuOXFSUVlkTFdTeHBZQXNnVlN6U3QtTk1OWnF5TQ?oc=5",
-      "source": "Gwara Media",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CREhiVW1aQnZtRmJXSC1rWk1LSUNHVzFUVTJaXzdZbEQ1X01qMDZsWDVnbllGNG8xc01rcmRzZVRKWVJ2aU0xQkg4TXNfV0VteS1oSEpOX2p4UG5JRHNuOXFSUVlkTFdTeHBZQXNnVlN6U3QtTk1OWnF5TQ?oc=5"
-      },
-      "published": "2026-12-09T12:36:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.41945460648148,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "crossLanguageReviewIds": [
-        "a06308e9ff6de8959f53ae03",
-        "4572bbbab87bf25e3b5e292e",
-        "2630d8ad60ed36e8369addd6",
-        "99f42d864679fb3a70910f02",
-        "9ffa8013a8ade7867975f041",
-        "76c4e7e0c91a9c99be99fb1f",
-        "361e4180e9d2861c2a78e274",
-        "db679bb4c8a579822b014dca",
-        "bbddab694b82ae851b0b1ab1",
-        "7eee795c7235e0514ba08152",
-        "2b1b753620fe3b3fc0450815",
-        "ce53ed81796a4bba93fe9cc8",
-        "48cb8da6c654fbdb43622635",
-        "dac5aa576710dc1a1c464b98",
-        "f18e0ed0851cedaf1557ef10",
-        "ea7b5708a528ad0ec6fd3431",
-        "ba774b5b180719007bc71c13",
-        "4e46180a72e6f24dd4dde837",
-        "dea8acb3817a06768bf8f4d3",
-        "2c075e1d44920d7f5fdac73b",
-        "02d0503fb5dc0dec44d92aeb",
-        "414c8c0c14a6cd6882dff517",
-        "0055329033b8ca6dde81a11d",
-        "d4f350fa96612bb13559ed93",
-        "3769893b1a1b9f823bf2cd89",
-        "45ba7bd52daac46b8e00bfa8",
-        "cd97f3a6284b63489b47c1a2",
-        "e5e570bb108d8f037313f465",
-        "061a9ffcb7b9eb06a2aa9e45",
-        "b71c8535672c735da47783e4",
-        "2e3b4b4d2569b49e63327b6c",
-        "743be68a91e9a03df25c4d1e"
       ]
     }
   ]
