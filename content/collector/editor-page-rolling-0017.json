@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-12T21:01:51.821124+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T21:06:40.955Z",
+  "generated": "2026-12-12T22:15:42.730Z",
   "cohort": "rolling",
   "page": 17,
   "pages": 162,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.134884374999999,
+        "timeliness": 14.039049236111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.112384375000001,
+        "timeliness": 14.01654923611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -93,208 +93,70 @@
       ]
     },
     {
-      "id": "e23b2b95ae33efcd514d67b9",
-      "title": "Colombian president says he was targeted in drone attack that killed one person - Channel 3000",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSXc4Tjlfb2V4RWdEbWNCTDUwdllKWU56MGFQNlRNSTRRUFIyelhqbDd0SG9OeDVVdElRWEhwQkVCZDYtd1E1bFVJcThEZWlFWVYzUmRaWUNVYzFSX24yVWJ3OXFEaHBlWnBxNmdHQmFBWEllZlVHdU5nTEdjS040dGU1QzNZcFdHMC1oWmU4ZWF0aUtUeFdwX1BLWXZYUE02QTlXMmJFZHhoQXE1Wi1VdUZ1eDVMQ01ZSEhoOUlDeTU2aGxJRlFpZXZaVzVCWVVqVE90RnBBYmxqTUtrb25BSk5JLXY2T3dQVUFLRUNiU1lPaEl3?oc=5",
-      "source": "Channel 3000",
+      "id": "9d197e2ea7ce07c6e3d340cd",
+      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSXc4Tjlfb2V4RWdEbWNCTDUwdllKWU56MGFQNlRNSTRRUFIyelhqbDd0SG9OeDVVdElRWEhwQkVCZDYtd1E1bFVJcThEZWlFWVYzUmRaWUNVYzFSX24yVWJ3OXFEaHBlWnBxNmdHQmFBWEllZlVHdU5nTEdjS040dGU1QzNZcFdHMC1oWmU4ZWF0aUtUeFdwX1BLWXZYUE02QTlXMmJFZHhoQXE1Wi1VdUZ1eDVMQ01ZSEhoOUlDeTU2aGxJRlFpZXZaVzVCWVVqVE90RnBBYmxqTUtrb25BSk5JLXY2T3dQVUFLRUNiU1lPaEl3?oc=5"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+        "method": "direct",
+        "verified": false
       },
-      "published": "2026-12-09T21:50:00.000Z",
+      "published": "2026-12-11T21:15:44.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 48,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
+        "type": "unrated",
         "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.060601967592593,
-        "focus": 10,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.917174236111112,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0878a420770736532a6d5ff0",
-      "title": "Colombia President Espriella Says He Was Target of Drone Attack - Bloomberg",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmZSQ3lmRmRlSkdqYnc0cHphczJfQkZWR082OWRxdGJwSW9NRHphQXdNUm9IVjFjX2tscDR5LUlUanBmOXR2NTV6aGl4b2RYc0lockl2OF9kRkM1VVNTZ0ZIMTRhZktqZkRMSFd6YnVlMVE5SDIyYkpNdUhYOGVPZTd2MVIyTXpDZ1VScXBVeTQwSTdQT25ya0pXd3dlYk1PM3BHX18xcnI5aGFqR284TXBhanc?oc=5",
-      "source": "Bloomberg",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmZSQ3lmRmRlSkdqYnc0cHphczJfQkZWR082OWRxdGJwSW9NRHphQXdNUm9IVjFjX2tscDR5LUlUanBmOXR2NTV6aGl4b2RYc0lockl2OF9kRkM1VVNTZ0ZIMTRhZktqZkRMSFd6YnVlMVE5SDIyYkpNdUhYOGVPZTd2MVIyTXpDZ1VScXBVeTQwSTdQT25ya0pXd3dlYk1PM3BHX18xcnI5aGFqR284TXBhanc?oc=5"
-      },
-      "published": "2026-12-09T21:16:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.013981597222223,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "65a9242474732067ab0b96e8",
-      "title": "Colombia President Says He Was Targeted In Drone Attack That Killed 1 - NDTV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGVYRlhHTVNxZk80Szk4cGFTWjR5cDg5d19ReFhUZWI2dmtEV3B1UlJsUXVsSlZqU3RnR1luQjk0OFB3M3d0cm1aS1RxaDMyQVFNNVoycFFVWUlfZGJ3YkxKTk5wa1pKM3d4aFRUcEVaNkVfcG1lUUZyRGZuVlo1Z1IwcDhpTnpUMnBpSDRWWEdENmlOdHZGeUhMd3lHelB2OU8xUzJJY1U3aTlyTlVhV2RpVDl1RjRieWZZSThUWWNibUV0ckVvVXBtd3haN0000gHYAUFVX3lxTE5GdkFpRFNmRUplLTF4YXFiTnd1VTFVeVpYUzg3REJ0WDQwTVBFWG1rMTZnNGJVVlVkVUxORTdaMmRPVTRiQXdiWUg1Z2I5WTJhZ1l6RWR4ZS1Wa2FHWFpLdHBYV2Nld0RQTWQ5UGNGVUJzN3JGWV9BNmV2ZHR2N3RCREFOSWpIbHkyaWRSSWdzX2pocFNpZGN5TDRtQlk5OVR6ZHRVRU1hWjc3SDg2S2l5WnJmMjJvbkxNYTJ4ajRzR3pjLUxxY3BjZ0ZpUGg3Z0RJaTl2Wmc3MQ?oc=5",
-      "source": "NDTV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGVYRlhHTVNxZk80Szk4cGFTWjR5cDg5d19ReFhUZWI2dmtEV3B1UlJsUXVsSlZqU3RnR1luQjk0OFB3M3d0cm1aS1RxaDMyQVFNNVoycFFVWUlfZGJ3YkxKTk5wa1pKM3d4aFRUcEVaNkVfcG1lUUZyRGZuVlo1Z1IwcDhpTnpUMnBpSDRWWEdENmlOdHZGeUhMd3lHelB2OU8xUzJJY1U3aTlyTlVhV2RpVDl1RjRieWZZSThUWWNibUV0ckVvVXBtd3haN0000gHYAUFVX3lxTE5GdkFpRFNmRUplLTF4YXFiTnd1VTFVeVpYUzg3REJ0WDQwTVBFWG1rMTZnNGJVVlVkVUxORTdaMmRPVTRiQXdiWUg1Z2I5WTJhZ1l6RWR4ZS1Wa2FHWFpLdHBYV2Nld0RQTWQ5UGNGVUJzN3JGWV9BNmV2ZHR2N3RCREFOSWpIbHkyaWRSSWdzX2pocFNpZGN5TDRtQlk5OVR6ZHRVRU1hWjc3SDg2S2l5WnJmMjJvbkxNYTJ4ajRzR3pjLUxxY3BjZ0ZpUGg3Z0RJaTl2Wmc3MQ?oc=5"
-      },
-      "published": "2026-12-09T21:14:23.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.011134375000001,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "2b1b753620fe3b3fc0450815",
-      "title": "俄罗斯声称在乌克兰扎波罗热和顿涅茨克地区取得进展，并展开导弹和无人机袭击 - 美国之音",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNckx1blJMbHJpLXFRSnV4eTctR29BWUVBMGI1ZGc1WnNmaWRFZ294TDFkTUJIR3lJN0tsd3BVVHFTd3pMNm52aVVqTGxXWXJoQTI4VFNVOTVQNEU5N0V1YnF2OGtpSzl0VzZ4eDBoazBJeUJzSDVyeUZqeWJiUTVwa1ZOX0phd2o3TXh1TFZGSVFxaDNIZW15S1dSa2QtSU81UjZDX2puUzJoVzFDWmF5LWpzZWRPelJ0cklkSnhxekZ6QkRaN0hXUTRpSW5ZWDFISHdlT1BNLURkS08yc3RCQThUbmNNR2fSAeoBQVVfeXFMTlhHWWt1bnhfeU40TDFQSUo1N0Z3RXhTNDk3ZE92bEtOWXFXX3hoX0hOR2hnQWI4ZTdGYUhjUlRpWjNhWkNYeXF0SmFYV0hFcWpyR0xNOVk1MkNhZGFhS1owcnlLM29QYUNJM3NqeWRBSmtzeTdEWTJjY1FGOUtMWnpHdENSR3pFWWt3bE4tbXJOZG1EQl9aLUNZTHNPVkxjQThDemlSVGt4UUFJNlZJRjBaQUN2ZkNKbWV1eHFkZzBIM2U0WFh5NnZSYjg3RXVtMUNGRkFVaTZLVjIwTVU3dGF0X04wU3M0UkNn?oc=5",
-      "source": "美国之音",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNckx1blJMbHJpLXFRSnV4eTctR29BWUVBMGI1ZGc1WnNmaWRFZ294TDFkTUJIR3lJN0tsd3BVVHFTd3pMNm52aVVqTGxXWXJoQTI4VFNVOTVQNEU5N0V1YnF2OGtpSzl0VzZ4eDBoazBJeUJzSDVyeUZqeWJiUTVwa1ZOX0phd2o3TXh1TFZGSVFxaDNIZW15S1dSa2QtSU81UjZDX2puUzJoVzFDWmF5LWpzZWRPelJ0cklkSnhxekZ6QkRaN0hXUTRpSW5ZWDFISHdlT1BNLURkS08yc3RCQThUbmNNR2fSAeoBQVVfeXFMTlhHWWt1bnhfeU40TDFQSUo1N0Z3RXhTNDk3ZE92bEtOWXFXX3hoX0hOR2hnQWI4ZTdGYUhjUlRpWjNhWkNYeXF0SmFYV0hFcWpyR0xNOVk1MkNhZGFhS1owcnlLM29QYUNJM3NqeWRBSmtzeTdEWTJjY1FGOUtMWnpHdENSR3pFWWt3bE4tbXJOZG1EQl9aLUNZTHNPVkxjQThDemlSVGt4UUFJNlZJRjBaQUN2ZkNKbWV1eHFkZzBIM2U0WFh5NnZSYjg3RXVtMUNGRkFVaTZLVjIwTVU3dGF0X04wU3M0UkNn?oc=5"
-      },
-      "published": "2026-12-09T21:09:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.004166782407406,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
+        "operational-disruption"
       ],
       "crossLanguageReviewIds": [
         "5204d9a4b454fd831b18b450",
-        "8a89432e17b7d0f96bdb48ee",
+        "7734c9bba1a7c0bd064288eb",
+        "00f8196e6db72f4524556834",
         "a06308e9ff6de8959f53ae03",
-        "cf8d91a939047e2f8cf3032e",
-        "4572bbbab87bf25e3b5e292e",
-        "2630d8ad60ed36e8369addd6",
-        "644db1dd6cf2a7cc0d088d87",
-        "9112aa4ad90a371d9d39aa20",
-        "73eab5902c8f34732284a7a5",
-        "28ce0de34b458a39e4a1606d",
-        "99f42d864679fb3a70910f02",
-        "9ffa8013a8ade7867975f041",
-        "76c4e7e0c91a9c99be99fb1f",
-        "361e4180e9d2861c2a78e274",
-        "db679bb4c8a579822b014dca",
-        "bbddab694b82ae851b0b1ab1",
-        "7eee795c7235e0514ba08152",
-        "ce53ed81796a4bba93fe9cc8",
-        "a2863ce864ae07dc35958980",
-        "48cb8da6c654fbdb43622635",
-        "296b391056a264553897e71c",
-        "744c1f16e13b9138f1450201",
-        "7671d52ef756582646434f80",
-        "7227af6b67623b3aa91e2e6e",
-        "1f703565c80130bbe438d829",
-        "414bf044645156d835ac351e",
-        "ea7b5708a528ad0ec6fd3431",
-        "ba774b5b180719007bc71c13",
-        "4e46180a72e6f24dd4dde837",
-        "dea8acb3817a06768bf8f4d3",
-        "2c075e1d44920d7f5fdac73b",
-        "02d0503fb5dc0dec44d92aeb",
-        "414c8c0c14a6cd6882dff517",
-        "0055329033b8ca6dde81a11d",
-        "2e3b4b4d2569b49e63327b6c"
+        "ee389c843271436980a9feaf",
+        "d449af7fb388789a1c91b188",
+        "81c7068e67e05cf9d8379712",
+        "01343fe47192d0c13304bc89",
+        "0dc36cb7bc14db97d062be2a",
+        "3a1fe6191fc53657b7fbdca7",
+        "89f0d2d9bbbfc4c0c36215cd",
+        "c10cd21a05e38193f53254c1",
+        "b664aedfe7ae0e18d5859f0c",
+        "aba073b5d11a117de31cea68",
+        "935b67538da94222d460ba64",
+        "0c9e85ded5e6798bde80e53c",
+        "72452f6041b3c41474a66862",
+        "fb2bf840e80bdfc05b2f7b48",
+        "9fee08d6ae94b95a307ebca0",
+        "5599c9902719782f19b46763",
+        "e9bd311ca3ba71e8e9733e52",
+        "7d52c9709545544e8252811d",
+        "089a293398a6d2dd94cbe982",
+        "17b69cd432738ba1fe6512ed",
+        "3ccc70a348c3320775d81324"
       ]
     },
     {
@@ -329,7 +191,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.885671412037038,
+        "timeliness": 17.789836273148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -370,7 +232,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.870185300925925,
+        "timeliness": 17.774350162037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -411,7 +273,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.82261585648148,
+        "timeliness": 17.726780717592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -451,7 +313,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.777060300925925,
+        "timeliness": 17.681225162037038,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -492,7 +354,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.765717708333334,
+        "timeliness": 17.669882569444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -533,7 +395,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.753796412037037,
+        "timeliness": 17.65796127314815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -574,7 +436,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.749490856481483,
+        "timeliness": 17.653655717592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -614,7 +476,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.742291782407406,
+        "timeliness": 17.64645664351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -655,7 +517,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.725486226851853,
+        "timeliness": 17.629651087962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -696,7 +558,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.704305671296297,
+        "timeliness": 17.608470532407406,
         "focus": 0,
         "sourceReliability": null
       },
@@ -743,7 +605,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.699490856481482,
+        "timeliness": 17.60365571759259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -784,7 +646,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.696296412037036,
+        "timeliness": 17.60046127314815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -831,7 +693,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.671898263888888,
+        "timeliness": 17.576063125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -874,7 +736,130 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.641597337962963,
+        "timeliness": 17.545762199074073,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "87b878476c71a43fcd2c57d6",
+      "title": "STS Trade Carries On Despite Gulf Of Oman Strikes - www.mees.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0ZkSGNEaGJJRlJubGNJLVJqRHZKdWI2SHBaMDJGb25oS21YM3NCOGI0cE8wa2w4QXZuM3pIal9XQVA4YmV6V1hBZVBCTzJjQXFjWGhfMFhmZ3kwcGJTekdmNFQwRDVkZjdWc0xEc2Rkamw1Q3hFNVlsUm12T3NuNWxnVzlpUTRKV0MzMGVraUtiZ0JVTThLNkFVbjlERks2TWR4ekRjWEhGb1YyekZVX3lydHhfZFhRdWx1ZXk2YjdMeVppWEVvUHdJVTladndNbkE?oc=5",
+      "source": "www.mees.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0ZkSGNEaGJJRlJubGNJLVJqRHZKdWI2SHBaMDJGb25oS21YM3NCOGI0cE8wa2w4QXZuM3pIal9XQVA4YmV6V1hBZVBCTzJjQXFjWGhfMFhmZ3kwcGJTekdmNFQwRDVkZjdWc0xEc2Rkamw1Q3hFNVlsUm12T3NuNWxnVzlpUTRKV0MzMGVraUtiZ0JVTThLNkFVbjlERks2TWR4ekRjWEhGb1YyekZVX3lydHhfZFhRdWx1ZXk2YjdMeVppWEVvUHdJVTladndNbkE?oc=5"
+      },
+      "published": "2026-12-11T15:01:19.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.397151087962964,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "95641a9359c3ff0a222f740a",
+      "title": "Hormuz Disruption Delays Qatar’s North Field Expansions... - www.mees.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0xJckpMbkVEMmlreEtyQ29QUjBlSGpURndxQllSQ2lVXzJMM2xiUkxvTHZUVWs1WmpwbU96aVlCbnFJcFdFSmNfYmNLNHVvNlJUNDRVNkEyNzYtZFRaQTEwZ0stLVJTclRUOXEwMll3YV9kcVdUc05QdWVjQzdlQnU3UUwtc3AySFNFT2F2ZlVwVVdFVVVOdndPdG15amZUQnpYb3VGSjBydi1oSlNVZnhoN0pQY3Z4UXdZU0NQRnFheHQyMjV3NTVnSQ?oc=5",
+      "source": "www.mees.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0xJckpMbkVEMmlreEtyQ29QUjBlSGpURndxQllSQ2lVXzJMM2xiUkxvTHZUVWs1WmpwbU96aVlCbnFJcFdFSmNfYmNLNHVvNlJUNDRVNkEyNzYtZFRaQTEwZ0stLVJTclRUOXEwMll3YV9kcVdUc05QdWVjQzdlQnU3UUwtc3AySFNFT2F2ZlVwVVdFVVVOdndPdG15amZUQnpYb3VGSjBydi1oSlNVZnhoN0pQY3Z4UXdZU0NQRnFheHQyMjV3NTVnSQ?oc=5"
+      },
+      "published": "2026-12-11T15:01:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.397104791666667,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "d00c7f3dca93b5c27d9ba69a",
+      "title": "Iran’s Measures to Break the Blockade - WANA News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bHBtcE8tY1NNbkdRNi13Z0tXTHpnV1doMkVHaENzSHB4c3dkTlJRTFlCamdLS1RZYkhqaFEwbDJCZjNwOTRfaUE0OVc5b3RGZ1oxNGN4ZTlIWXp5TUZISDBpMFpKbms?oc=5",
+      "source": "WANA News Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bHBtcE8tY1NNbkdRNi13Z0tXTHpnV1doMkVHaENzSHB4c3dkTlJRTFlCamdLS1RZYkhqaFEwbDJCZjNwOTRfaUE0OVc5b3RGZ1oxNGN4ZTlIWXp5TUZISDBpMFpKbms?oc=5"
+      },
+      "published": "2026-12-11T14:44:26.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.373702013888888,
         "focus": 0,
         "sourceReliability": null
       },
