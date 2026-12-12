@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "49013911425",
+  "collectionRunId": "49025550242",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T19:07:37.740216+00:00",
+  "collectionObservedAt": "2026-12-12T21:01:51.821124+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T20:45:20.258Z",
+  "generated": "2026-12-12T21:06:40.955Z",
   "page": 18,
-  "pages": 1146,
+  "pages": 1152,
   "queue": [
     {
       "id": "8952369ca98ed0265ad21a67",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.558620416666665,
+        "timeliness": 6.528912152777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -144,7 +144,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.538296342592593,
+        "timeliness": 6.508588078703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -445,6 +445,88 @@
       ]
     },
     {
+      "id": "bc3fa07ad0feae96d44e559d",
+      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
+      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T08:20:22.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 62,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 0.9361112268518532,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "b02b5341ed4135898300144f",
+      "title": "Kariba police nab 7 in suspected kidnapping, robbery spree - NewsDay Zimbabwe",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWo1akxmTFBYRmNMQkdCRUdYWldXNVZuWF9tZ2tkR3Q2WHhDSWhXVHRfTmpjd1RlOVRlQmZGSllSLVJqUnlJYnk2ZmJrOEZxcTB0alZ3VUlsdW1HVmFGLW9Pdml6d0ZXQXg2NW1xTW0tWmhGNWk2emZBZTBXQ1RFenJuNHhDYTg3SURMbkhoV0ZES1E?oc=5",
+      "source": "NewsDay Zimbabwe",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWo1akxmTFBYRmNMQkdCRUdYWldXNVZuWF9tZ2tkR3Q2WHhDSWhXVHRfTmpjd1RlOVRlQmZGSllSLVJqUnlJYnk2ZmJrOEZxcTB0alZ3VUlsdW1HVmFGLW9Pdml6d0ZXQXg2NW1xTW0tWmhGNWk2emZBZTBXQ1RFenJuNHhDYTg3SURMbkhoV0ZES1E?oc=5"
+      },
+      "published": "2026-12-10T16:02:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 61,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 15.578588078703703,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
+      ]
+    },
+    {
       "id": "447da6b11acd32da69a8d2e5",
       "title": "Australian among eight hostages killed in Pakistan mine attack - News24",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQ3BiWW9NTGNaZ0Njb2hYZDVLQ2tCVkUzaU03RFZQdVNqeXdoVHowSzctbjB2dHc3VVhreTR3YUEzVjJNMjJmTzdlMEtfcjBkZEkzRDRGcVRLV1FEajZ3RDVuU1dzRVE1bGhiZW5lUEZLLVRXWEc4enNDbVpKTzE0YzA4Q3Vuc0dsU3dVSk93aHVoY2JYWjVLaHRDWHE1STByQlJSWUpaM2k2cjV1Nk81eERqb3NmNjc1V1dXdlM4QmNuS3RHVlItQ1N2ZnhVTERsTERWWC02anIzdHJ5OGE4bzQzVjVOSXZMM3Qtbm9SRmN5UnA3NVlTWWdpTzdKSi02MWZwUUFqcGVoSkVEWDBTSnVOeDVPTlnSAZwCQVVfeXFMT1ZTTmpPWkZXcWdEUlNPdVB6dFF0NFR6eHQ3ZThabkNleTBacFNiSGRHS3BHZmI5blkwWVpVRjRBZ1djeUlkLTB2RDhsNUhEQnBEVGdjZ2xHeVhIQ3RiS3hReV9lSlFFQ05TMFpsVmFSRmlKRVVLTWpRRzRPNF9OQVRNX2FVTVhiaWF0ZTE0TE1McmFqQ2NjWDI3bEZqTnFNdlpJM1BWVldZV01XamFTTG1nUUhOS0xZMXlJbUJWcW03eXhCMkRZRkZzZnNBVWtFc2R0OXVaV0J6ZDkydjVMMlBhSWVBQ1otaVBqalRKaUgxbXpJOTVkRGJTT01jOTdBVXhON29nNUY3alBLa1JDSlV0eGYtVF9aUWtDNTY?oc=5",
@@ -458,7 +540,7 @@
       "published": "2026-12-06T02:56:09.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 62,
+      "score": 61,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -477,7 +559,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.515518564814814,
+        "timeliness": 6.485810300925927,
         "focus": 0,
         "sourceReliability": null
       },
@@ -778,88 +860,6 @@
       ]
     },
     {
-      "id": "bc3fa07ad0feae96d44e559d",
-      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
-      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T08:20:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 0.9658194907407385,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "b02b5341ed4135898300144f",
-      "title": "Kariba police nab 7 in suspected kidnapping, robbery spree - NewsDay Zimbabwe",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWo1akxmTFBYRmNMQkdCRUdYWldXNVZuWF9tZ2tkR3Q2WHhDSWhXVHRfTmpjd1RlOVRlQmZGSllSLVJqUnlJYnk2ZmJrOEZxcTB0alZ3VUlsdW1HVmFGLW9Pdml6d0ZXQXg2NW1xTW0tWmhGNWk2emZBZTBXQ1RFenJuNHhDYTg3SURMbkhoV0ZES1E?oc=5",
-      "source": "NewsDay Zimbabwe",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWo1akxmTFBYRmNMQkdCRUdYWldXNVZuWF9tZ2tkR3Q2WHhDSWhXVHRfTmpjd1RlOVRlQmZGSllSLVJqUnlJYnk2ZmJrOEZxcTB0alZ3VUlsdW1HVmFGLW9Pdml6d0ZXQXg2NW1xTW0tWmhGNWk2emZBZTBXQ1RFenJuNHhDYTg3SURMbkhoV0ZES1E?oc=5"
-      },
-      "published": "2026-12-10T16:02:57.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 61,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 15.608296342592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
-      ]
-    },
-    {
       "id": "22fb6d16c652a6d552885812",
       "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - mypanhandle.com",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcHdPRXlDQ2F4ZlN1d0lmSDdLb2lweGlPcElpWEFSbEpSYjR3bWJkUDZfUzZkQXVjUl9JYXUxcWN4REhaSzJGZ0QtVlUxbENua3FmcFVBTFZGUWdlb1U5ZGY5THB4ZjJsd0xidWhKN21qd3pOYXZLT1IxSUFEY1pJSEZSRmNtLVFzYk05SVFLbi1uUE93OGstQ2hxVUg3Q1dwV0xOM1UwcTFrVG52bTBoYzJZX0MtTVA5Tnp1cm1jSGlxY0dZNUplRmZwOE5sZVVOb1HSAdIBQVVfeXFMT3B3T0V5Q0NheGZTdXdJZkg3S29pcHhpT3BJaVhBUmxKUmI0d21iZFA2X1M2ZEF1Y1JfSWF1MXFjeERIWksyRmdELVZVMWxDbmtxZnBVQUxWRlFnZW9VOWRmOUxweGYybHdMYnVoSjdtand6TmF2S09SMUlBRGNaSUhGUkZjbS1Rc2JNOUlRS24tblBPdzhrLUNocVVIN0NXcFdMTjNVMHExa1Rudm0waGMyWV9DLU1QOU56dXJtY0hpcWNHWTVKZUZmcDhObGVVTm9R?oc=5",
@@ -892,7 +892,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.4129722685185175,
+        "timeliness": 6.3832640046296305,
         "focus": 0,
         "sourceReliability": null
       },
@@ -939,7 +939,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.254916712962961,
+        "timeliness": 6.225208449074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1280,7 +1280,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.237601898148148,
+        "timeliness": 6.207893634259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1622,7 +1622,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.237601898148148,
+        "timeliness": 6.207893634259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1967,7 +1967,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.237532453703702,
+        "timeliness": 6.207824189814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2312,7 +2312,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.116236157407407,
+        "timeliness": 6.08652789351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2647,7 +2647,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.084754675925927,
+        "timeliness": 6.055046412037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2982,7 +2982,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.011143564814816,
+        "timeliness": 5.981435300925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3316,7 +3316,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.926421342592592,
+        "timeliness": 5.896713078703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3651,7 +3651,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.890078750000001,
+        "timeliness": 5.86037048611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3992,7 +3992,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.885009305555556,
+        "timeliness": 5.8553010416666655,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4327,7 +4327,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.877023194444446,
+        "timeliness": 5.847314930555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4370,7 +4370,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.8560509722222225,
+        "timeliness": 5.826342708333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4413,7 +4413,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.840657453703704,
+        "timeliness": 5.810949189814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4749,7 +4749,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.838250046296295,
+        "timeliness": 5.808541782407408,
         "focus": 0,
         "sourceReliability": null
       },
