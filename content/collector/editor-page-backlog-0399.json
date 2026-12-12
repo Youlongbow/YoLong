@@ -1,54 +1,13 @@
 {
-  "collectionRunId": "49025550242",
+  "collectionRunId": "49033211484",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T21:01:51.821124+00:00",
+  "collectionObservedAt": "2026-12-12T22:17:54.367756+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T22:15:42.730Z",
+  "generated": "2026-12-12T22:22:07.450Z",
   "cohort": "backlog",
   "page": 399,
   "pages": 945,
   "queue": [
-    {
-      "id": "801d52d92dbc6af9e3374fc6",
-      "title": "Trump administration issues warning about dangers of doing business in China - The Washington Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-01T07:53:43.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
     {
       "id": "08b40ae5f20522e06c97a9ac",
       "title": "Japan, Kuwait to Expand Joint Crude Oil Stockpiling to 4 mmbbl - Egypt Oil & Gas",
@@ -874,6 +833,47 @@
       ],
       "similarHeadlineIds": [
         "484062af1a975a2029868978"
+      ]
+    },
+    {
+      "id": "b622279469c16282cd20f276",
+      "title": "Sudan: Protests Erupt in Port Sudan Over Rising Living Costs and Fuel Shortages - allAfrica.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa0RPejE2QlkyTXkzVm9TLUsxUkZyNXVTTTVPbDl4NGVhVmswYm1PdkI1TlIwRFdKWDA4ZTZSQkwxVGgtWWpzZUZVLVFsdENtMHlEM0xHQkJaSDg?oc=5",
+      "source": "allAfrica.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa0RPejE2QlkyTXkzVm9TLUsxUkZyNXVTTTVPbDl4NGVhVmswYm1PdkI1TlIwRFdKWDA4ZTZSQkwxVGgtWWpzZUZVLVFsdENtMHlEM0xHQkJaSDg?oc=5"
+      },
+      "published": "2026-12-01T07:29:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]
