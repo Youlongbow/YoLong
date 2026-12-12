@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "48988916358",
+  "collectionRunId": "49001486390",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T15:06:10.745673+00:00",
+  "collectionObservedAt": "2026-12-12T17:06:25.082307+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T16:07:06.621Z",
+  "generated": "2026-12-12T17:09:54.159Z",
   "cohort": "backlog",
   "page": 138,
-  "pages": 932,
+  "pages": 934,
   "queue": [
     {
       "id": "a8d4d108da127eb8c872557d",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.985030370370369,
+        "timeliness": 6.897932175925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 6.97401185185185,
+        "timeliness": 6.886913657407407,
         "focus": 15,
         "sourceReliability": null
       },
@@ -133,7 +133,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 6.925007222222222,
+        "timeliness": 6.837909027777778,
         "focus": 15,
         "sourceReliability": null
       },
@@ -185,7 +185,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 6.925007222222222,
+        "timeliness": 6.837909027777778,
         "focus": 15,
         "sourceReliability": null
       },
@@ -237,7 +237,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 6.925007222222222,
+        "timeliness": 6.837909027777778,
         "focus": 15,
         "sourceReliability": null
       },
@@ -289,7 +289,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.917970185185185,
+        "timeliness": 6.830871990740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -298,16 +298,17 @@
       ]
     },
     {
-      "id": "171b1a452460114720b61483",
-      "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-      "discoveryUrl": "https://www.courthousenews.com/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/",
-      "source": "COURTHOUSE",
+      "id": "60ef692d7b2fadca87c4af8d",
+      "title": "Germany summons Russian ambassador over strike near Kyiv embassy - Around Prague",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm9tUkl1cWtQMERBNlpjMnRoaGlqVXVuWFd1SXlQbTZSalJ0d3pMYWdmVnVVSFU4a3h2R1FKbGZWckJkcGh2RGRoeEE1U2NoUjU2NzhVM0YxRWZDOS1CbnVkak5BeEFNUTBnaEg1c2t5ekRVZjRjU2JRamNPSzNzc2FkMDV2dkhPbzV1YTZOTG5wN2l1YXdidEhEV05BX3c2ZjFwVUkwUjBZTVY5ejl3ZW9zQUlkQWMwYlVKUA?oc=5",
+      "source": "Around Prague",
       "sourceResolution": {
-        "url": "https://www.courthousenews.com/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm9tUkl1cWtQMERBNlpjMnRoaGlqVXVuWFd1SXlQbTZSalJ0d3pMYWdmVnVVSFU4a3h2R1FKbGZWckJkcGh2RGRoeEE1U2NoUjU2NzhVM0YxRWZDOS1CbnVkak5BeEFNUTBnaEg1c2t5ekRVZjRjU2JRamNPSzNzc2FkMDV2dkhPbzV1YTZOTG5wN2l1YXdidEhEV05BX3c2ZjFwVUkwUjBZTVY5ejl3ZW9zQUlkQWMwYlVKUA?oc=5"
       },
-      "published": "2026-12-05T22:31:22.000Z",
+      "published": "2026-12-03T23:08:06.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 32,
@@ -316,25 +317,148 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
-        "domain": "www.courthousenews.com",
-        "discoveryDomain": "www.courthousenews.com",
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 6.53415074074074,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 2.4980710648148126,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "104f3bee0ccd98173869c048",
+      "title": "Houthi rebels strike central Riyadh for first time in years-long war - France 24",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVI0V2JBZVN1YUdIZkQtb2VndE9rRkdfMjdHY2VKZFpUV1Bla2lwcmNLRGNJQ0dXYWNvV3dUQmxtdDZybF9hVzRJVXVWRjZxa0w3eHJROUE0TjRWMlZ1bTl2X3E5YzF5UHEyMndCUjhwTWNkU3ZiNlNlZTF6R0ROeThvb2FZZG03ek0xYW9UdGJuN011Vnc4UV9fa29yTVpMOVlJSHRKeG5QRDhpeFJrSERsZnNuelhj?oc=5",
+      "source": "France 24",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVI0V2JBZVN1YUdIZkQtb2VndE9rRkdfMjdHY2VKZFpUV1Bla2lwcmNLRGNJQ0dXYWNvV3dUQmxtdDZybF9hVzRJVXVWRjZxa0w3eHJROUE0TjRWMlZ1bTl2X3E5YzF5UHEyMndCUjhwTWNkU3ZiNlNlZTF6R0ROeThvb2FZZG03ek0xYW9UdGJuN011Vnc4UV9fa29yTVpMOVlJSHRKeG5QRDhpeFJrSERsZnNuelhj?oc=5"
+      },
+      "published": "2026-12-03T22:39:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 32,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 2.458186805555556,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "c0e976d609a229220468b9f0",
+      "title": "Russian Strike on Kyiv Damages German Embassy - Foreign Policy",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkpBMG9IS2JqT213MG9SckIxeGdnNU1sZWhET2FYbWtRTUdfRHRWRWo3RkRwenRjUE1yYmo5R3NNdmNqMzNsZWxXUmEyRE9xQVJWQS16WUNWUXJJTVB2ejNzQkZSaVliek9Iclk0bFpFaXFHcmFSUmU3OVp1cW9xMDFpZ1RoTmZTSFR6a2dfeTJ0dUVIaS1wSGd4M1lMcWRsbE5uU1YwU2ZTWm9FMHJV?oc=5",
+      "source": "Foreign Policy",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkpBMG9IS2JqT213MG9SckIxeGdnNU1sZWhET2FYbWtRTUdfRHRWRWo3RkRwenRjUE1yYmo5R3NNdmNqMzNsZWxXUmEyRE9xQVJWQS16WUNWUXJJTVB2ejNzQkZSaVliek9Iclk0bFpFaXFHcmFSUmU3OVp1cW9xMDFpZ1RoTmZTSFR6a2dfeTJ0dUVIaS1wSGd4M1lMcWRsbE5uU1YwU2ZTWm9FMHJV?oc=5"
+      },
+      "published": "2026-12-03T22:08:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 32,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 2.4158951388888887,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "f426a24a97d8c9a5b70b3b32",
+      "title": "Russia strikes Kyiv in daylight for a third straight day, hitting a mall, the National Opera, a library, and the German Embassy - Meduza",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOXB3Y1JmWGtMQWFQQWNXMGtYaUpCbDJQdEFoZEc4SXpMNGE5NkhScjNxc1NsdFo0Rlg3enRUcm9LekdfeWFHMmZudFJ2ODBfN1FtT0lwN1gwTmFDTXAzc2g5UWpNejlTT3JhTDdXbzBwaVJxYUhWc3NfRHJld0M1MTZJNHdCZkljX3I2UjdNdWxYR0laM3N4VmhzdXdOczBldlFHYkg4UmsyWDRfMTNTTzNHWER3ejd2QlJtS2QzSUdRclRNR0lDcjItME9NcXFDbnBoamRMWjh5Mnk3RWltVkwyNldIYy1sRzg3Q0s3UjlmcjNXQ0ozSTBwWdIB-wFBVV95cUxQOXB3Y1JmWGtMQWFQQWNXMGtYaUpCbDJQdEFoZEc4SXpMNGE5NkhScjNxc1NsdFo0Rlg3enRUcm9LekdfeWFHMmZudFJ2ODBfN1FtT0lwN1gwTmFDTXAzc2g5UWpNejlTT3JhTDdXbzBwaVJxYUhWc3NfRHJld0M1MTZJNHdCZkljX3I2UjdNdWxYR0laM3N4VmhzdXdOczBldlFHYkg4UmsyWDRfMTNTTzNHWER3ejd2QlJtS2QzSUdRclRNR0lDcjItME9NcXFDbnBoamRMWjh5Mnk3RWltVkwyNldIYy1sRzg3Q0s3UjlmcjNXQ0ozSTBwWQ?oc=5",
+      "source": "Meduza",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOXB3Y1JmWGtMQWFQQWNXMGtYaUpCbDJQdEFoZEc4SXpMNGE5NkhScjNxc1NsdFo0Rlg3enRUcm9LekdfeWFHMmZudFJ2ODBfN1FtT0lwN1gwTmFDTXAzc2g5UWpNejlTT3JhTDdXbzBwaVJxYUhWc3NfRHJld0M1MTZJNHdCZkljX3I2UjdNdWxYR0laM3N4VmhzdXdOczBldlFHYkg4UmsyWDRfMTNTTzNHWER3ejd2QlJtS2QzSUdRclRNR0lDcjItME9NcXFDbnBoamRMWjh5Mnk3RWltVkwyNldIYy1sRzg3Q0s3UjlmcjNXQ0ozSTBwWdIB-wFBVV95cUxQOXB3Y1JmWGtMQWFQQWNXMGtYaUpCbDJQdEFoZEc4SXpMNGE5NkhScjNxc1NsdFo0Rlg3enRUcm9LekdfeWFHMmZudFJ2ODBfN1FtT0lwN1gwTmFDTXAzc2g5UWpNejlTT3JhTDdXbzBwaVJxYUhWc3NfRHJld0M1MTZJNHdCZkljX3I2UjdNdWxYR0laM3N4VmhzdXdOczBldlFHYkg4UmsyWDRfMTNTTzNHWER3ejd2QlJtS2QzSUdRclRNR0lDcjItME9NcXFDbnBoamRMWjh5Mnk3RWltVkwyNldIYy1sRzg3Q0s3UjlmcjNXQ0ozSTBwWQ?oc=5"
+      },
+      "published": "2026-12-03T22:07:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 32,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 2.413209953703703,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -370,7 +494,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.4532016666666685,
+        "timeliness": 2.366103472222221,
         "focus": 0,
         "sourceReliability": null
       },
@@ -411,7 +535,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.4066507407407407,
+        "timeliness": 2.319552546296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -452,7 +576,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.3622757407407384,
+        "timeliness": 2.2751775462962947,
         "focus": 0,
         "sourceReliability": null
       },
@@ -493,7 +617,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.3216738888888884,
+        "timeliness": 2.2345756944444446,
         "focus": 0,
         "sourceReliability": null
       },
@@ -534,7 +658,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.2881322222222202,
+        "timeliness": 2.2010340277777765,
         "focus": 0,
         "sourceReliability": null
       },
@@ -639,7 +763,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.2832248148148153,
+        "timeliness": 2.1961266203703715,
         "focus": 0,
         "sourceReliability": null
       },
@@ -680,7 +804,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.263803518518518,
+        "timeliness": 2.1767053240740744,
         "focus": 0,
         "sourceReliability": null
       },
@@ -721,7 +845,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.22255351851852,
+        "timeliness": 2.1354553240740763,
         "focus": 0,
         "sourceReliability": null
       },
@@ -762,7 +886,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.1364887037037015,
+        "timeliness": 2.0493905092592577,
         "focus": 0,
         "sourceReliability": null
       },
@@ -803,7 +927,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.100447037037039,
+        "timeliness": 2.013348842592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -814,129 +938,6 @@
         "6b612ac5a3f26137f82f7d0c",
         "4cf9a97568bffc0a1f66f515",
         "7373be300d35f2b8f3ac4b17"
-      ]
-    },
-    {
-      "id": "ad8f53b8bb82e2ed929a7865",
-      "title": "Russian strike kills four at Kyiv shopping centre - Oman Observer",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2l2VnREZ0ZhY3lBVDF1YTBSenROZEIzSWh6TTBRX3JQR1pqVW5yWkpsd1kwc2xqV0t2WVhIMXFJNDFSb25HR1ZBdVFVV1N0WTdYb2wwZ3g5bHhkYmV3d2h4UzRmd1RfbmRYMGFZMUpoMTVtWC05UHdmcGRESjhmMEFsOTYwemtNX05wYWVudUIxVEdsbU9pR1F4bU5PT3RNUVZLeDFMeVhjd9IBWkFVX3lxTE41R0pHS1hYM1NOVU4taW5ZVXh6WnRmQS1pY09JV2laLXNjTFA1YlAzbE9kSjFUa1U0Q2tDbjJub3JfRVBkWWNoUUt5cFdWclVhaFVfc3RKb0FkUQ?oc=5",
-      "source": "Oman Observer",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2l2VnREZ0ZhY3lBVDF1YTBSenROZEIzSWh6TTBRX3JQR1pqVW5yWkpsd1kwc2xqV0t2WVhIMXFJNDFSb25HR1ZBdVFVV1N0WTdYb2wwZ3g5bHhkYmV3d2h4UzRmd1RfbmRYMGFZMUpoMTVtWC05UHdmcGRESjhmMEFsOTYwemtNX05wYWVudUIxVEdsbU9pR1F4bU5PT3RNUVZLeDFMeVhjd9IBWkFVX3lxTE41R0pHS1hYM1NOVU4taW5ZVXh6WnRmQS1pY09JV2laLXNjTFA1YlAzbE9kSjFUa1U0Q2tDbjJub3JfRVBkWWNoUUt5cFdWclVhaFVfc3RKb0FkUQ?oc=5"
-      },
-      "published": "2026-12-03T17:15:10.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 32,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 2.0949840740740733,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "c08825a3d8b9b11816e4d4b5",
-      "title": "Russian strike on Kyiv mall kills 4 - Kuwait Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeks2em44U2RETWNXa2R2OXJiNVVuczBUSWprcXB5clVabWFRb3Y4OUZCcWdOcWFYS2hjVlhQVzZOREktVGs4ME94WlllUDNnR2FDaS0wTjJuTzEyeVloaEZEbGFBc1Jra1pjN2FOdE9MakNoU1A0Rkp5MWROaU8xRmNNc3g5amMxdk5QclpjNNIBkwFBVV95cUxOWlo4ZVBMaTRmNC1UQ054eGU3elQyQjNabmxPWHFUWjJtMVh0TGR0cVJwbmM3dFJWcnZYT05KTjJKa1cxNTZfRnAxcF9KRloyQkFyRER1UTdpVEQ4S2o0ek04S2hYeUkzMkk3SXlnRFlEdHYwSGRlcGFLMzZnTDhEMWlzYU5Qano5dl9XV3UzYzNQclk?oc=5",
-      "source": "Kuwait Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeks2em44U2RETWNXa2R2OXJiNVVuczBUSWprcXB5clVabWFRb3Y4OUZCcWdOcWFYS2hjVlhQVzZOREktVGs4ME94WlllUDNnR2FDaS0wTjJuTzEyeVloaEZEbGFBc1Jra1pjN2FOdE9MakNoU1A0Rkp5MWROaU8xRmNNc3g5amMxdk5QclpjNNIBkwFBVV95cUxOWlo4ZVBMaTRmNC1UQ054eGU3elQyQjNabmxPWHFUWjJtMVh0TGR0cVJwbmM3dFJWcnZYT05KTjJKa1cxNTZfRnAxcF9KRloyQkFyRER1UTdpVEQ4S2o0ek04S2hYeUkzMkk3SXlnRFlEdHYwSGRlcGFLMzZnTDhEMWlzYU5Qano5dl9XV3UzYzNQclk?oc=5"
-      },
-      "published": "2026-12-03T16:32:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 32,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 2.0361183333333344,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "2c11a9f55823f136f32268ab",
-      "title": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia - Drop Site News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHA1UjhZOHVoUWJFakthajhaSTZ4dTNmYzFiQ3ZtVERWUjhyTmt3RDZheTdVZC1ibXRXUWFtWHY4TXlVX0xuWEoyRUY0NmRuX05KOGlwYU8xWlp0WVlnVWxDWUhySkx5NWtVa3BCck16MVFTZUVBbU9pa29PQzczT1FSNFF2QkhsSHphZXdfTXBPSWRwVU0zWlpNQmc?oc=5",
-      "source": "Drop Site News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHA1UjhZOHVoUWJFakthajhaSTZ4dTNmYzFiQ3ZtVERWUjhyTmt3RDZheTdVZC1ibXRXUWFtWHY4TXlVX0xuWEoyRUY0NmRuX05KOGlwYU8xWlp0WVlnVWxDWUhySkx5NWtVa3BCck16MVFTZUVBbU9pa29PQzczT1FSNFF2QkhsSHphZXdfTXBPSWRwVU0zWlpNQmc?oc=5"
-      },
-      "published": "2026-12-03T16:17:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 32,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 2.014775740740742,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
       ]
     }
   ]
