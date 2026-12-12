@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-12T11:04:57.392958+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T11:08:57.517Z",
+  "generated": "2026-12-12T11:43:49.365Z",
   "page": 889,
   "pages": 1113,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5653059953703696,
+        "timeliness": 0.5170690046296293,
         "focus": 0,
         "sourceReliability": null
       },
@@ -79,7 +79,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.562921736111111,
+        "timeliness": 0.5146847453703707,
         "focus": 0,
         "sourceReliability": null
       },
@@ -118,7 +118,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5598893287037043,
+        "timeliness": 0.511652337962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -157,7 +157,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5592411805555564,
+        "timeliness": 0.5110041898148161,
         "focus": 0,
         "sourceReliability": null
       },
@@ -196,65 +196,69 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5549356249999988,
+        "timeliness": 0.5066986342592585,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": []
     },
     {
-      "id": "af21313ae18d3442704a11c9",
-      "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
-      "source": "ALJAZEERA",
+      "id": "e474fae879ae3a0d97bfd41d",
+      "title": "Feature: Young Beninese embrace Chinese language for business, careers - Xinhua",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUVnNkhxekd5YjVEZXgwOEw1VUg0QWx4WGlaQ0Etd1h3eUl3NFRhZXg1bFV3V3dESVdVMFFuX2hMZEFvUU04NlluUjFlZlhXWmhDblNhZEpabDdMVWNIaTJQd0NsUlJzVnFoRmNoRHlqcFdkMHctUzlYMHcwYzl0YzhfOW5mZw?oc=5",
+      "source": "Xinhua",
       "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUVnNkhxekd5YjVEZXgwOEw1VUg0QWx4WGlaQ0Etd1h3eUl3NFRhZXg1bFV3V3dESVdVMFFuX2hMZEFvUU04NlluUjFlZlhXWmhDblNhZEpabDdMVWNIaTJQd0NsUlJzVnFoRmNoRHlqcFdkMHctUzlYMHcwYzl0YzhfOW5mZw?oc=5"
       },
-      "published": "2026-12-02T17:38:01.000Z",
+      "published": "2026-12-09T13:11:45.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
+      "cohort": "rolling",
+      "relevance": "low",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5407921064814794,
-        "focus": 0,
+        "timeliness": 14.122740300925926,
+        "focus": 10,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "chinese-interest",
+        "jobs"
+      ]
     },
     {
-      "id": "d0dc415b2d84383632dc8215",
-      "title": "Botas inks LNG carrier charter deal with Mercuria - TradeWinds News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmJyTHZXd2tIX2lRXy1OS0VidzA1X0kxRVJTekRRVmJ1RVJIaE9vbjFnZjRCUDVzLVVYQXlxSkUzOHlpQncwaU9sSFFiNTFXTDBVNXJaXzU0ZzBicnU0MjMyc1JFSGxYRnRNUTJJWGRJamVkVFRBY0tjaThxc1VSbUJHNzFrZlVyd0ZJeU1FNWpkRzRHMF84Z2ktNGI?oc=5",
-      "source": "TradeWinds News",
+      "id": "ad46390aae8eb361baaf3b32",
+      "title": "Glencore raises trading unit earnings outlook, sees faster copper project progress - TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdG1PMEVKWExvN1BCeVlvTjBUYWxIQUNjQzN3WGhTdTV2QjBPYTN1WFcxMUhaSXVBSkJwYS1NNXVkTndEQzQzaEU0ODBjc29XdTJwaHg1UTlNS3RRVzdVTkFKTGF3bGlqZjd0NU1qNXBTeTE3SHpoV2dzdENpcVNMT01ZMTJmcF84em80dzF0U0taZnVDRWlVdVFkeHU0UkFMV0NWdGIzSzZrVkJPMGR2anIzUkFYQ1hkMGI3X2hsV3N6TlRYZjZkVEZ5VnoxY2o4Q2p6clRYd0JVVUlX?oc=5",
+      "source": "TradingView",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmJyTHZXd2tIX2lRXy1OS0VidzA1X0kxRVJTekRRVmJ1RVJIaE9vbjFnZjRCUDVzLVVYQXlxSkUzOHlpQncwaU9sSFFiNTFXTDBVNXJaXzU0ZzBicnU0MjMyc1JFSGxYRnRNUTJJWGRJamVkVFRBY0tjaThxc1VSbUJHNzFrZlVyd0ZJeU1FNWpkRzRHMF84Z2ktNGI?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdG1PMEVKWExvN1BCeVlvTjBUYWxIQUNjQzN3WGhTdTV2QjBPYTN1WFcxMUhaSXVBSkJwYS1NNXVkTndEQzQzaEU0ODBjc29XdTJwaHg1UTlNS3RRVzdVTkFKTGF3bGlqZjd0NU1qNXBTeTE3SHpoV2dzdENpcVNMT01ZMTJmcF84em80dzF0U0taZnVDRWlVdVFkeHU0UkFMV0NWdGIzSzZrVkJPMGR2anIzUkFYQ1hkMGI3X2hsV3N6TlRYZjZkVEZ5VnoxY2o4Q2p6clRYd0JVVUlX?oc=5"
       },
-      "published": "2026-12-02T17:37:30.000Z",
+      "published": "2026-12-07T16:33:29.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -273,27 +277,29 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5400745138888894,
+        "timeliness": 10.40292548611111,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
     },
     {
-      "id": "da3f6f21d2c3df5bbddcb777",
-      "title": "Russia-Pakistan Joint Statement: International Recognition Of Pakistan’s Counterterrorism Efforts - OpEd - Eurasia Review",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEdfWC1qOWVpOHdpTEcxWjNKclVBUmpJWlhaN2ZEOG1TR2lZNGx4bkJBYlQtR0U2dnpEWFo5OVF6RW9rdUlPWXFHUy1TX210aVpBMHZZbll3TFd1dFg1TnBiVGhDU0hJa1lzb19Lc2thQ3dmM2ZpaGhFZWljZnlVS1VFN3lDXzhEMmZLRVJRMW9PbDNjM1lsME1SeVpqNUo3dzhJSXBTeWM2U2RhUDFnOFpXdFE1eHg5VHBwLXdkdXpiS1hjZklONjhXMTFSTVdMek4weWlVZw?oc=5",
-      "source": "Eurasia Review",
+      "id": "9e2fb47ce52c453af85cbe05",
+      "title": "Central Bank raises 2026 growth forecast to 2.6% as agriculture rebounds - Namibia Economist",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXY0ZWxGUEFqd1RjZjI4VzZyM3g2dVhLSU9QdU84eFNQMzRSN0wyZ1poWjF0YnktTWpXZmJhQ0RLWkVnZHJqZU9NcVgxdGI2akpRWUgwYzZWNS1xS09DWlN2Y1hLdDd3QnpyTThiQXpZUWJ2M2xWTzRWVllqZW9qODRURWJVVnV4ZmZ2dlZzSGotUDJpT2ZEX1U4TjNXUQ?oc=5",
+      "source": "Namibia Economist",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEdfWC1qOWVpOHdpTEcxWjNKclVBUmpJWlhaN2ZEOG1TR2lZNGx4bkJBYlQtR0U2dnpEWFo5OVF6RW9rdUlPWXFHUy1TX210aVpBMHZZbll3TFd1dFg1TnBiVGhDU0hJa1lzb19Lc2thQ3dmM2ZpaGhFZWljZnlVS1VFN3lDXzhEMmZLRVJRMW9PbDNjM1lsME1SeVpqNUo3dzhJSXBTeWM2U2RhUDFnOFpXdFE1eHg5VHBwLXdkdXpiS1hjZklONjhXMTFSTVdMek4weWlVZw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXY0ZWxGUEFqd1RjZjI4VzZyM3g2dVhLSU9QdU84eFNQMzRSN0wyZ1poWjF0YnktTWpXZmJhQ0RLWkVnZHJqZU9NcVgxdGI2akpRWUgwYzZWNS1xS09DWlN2Y1hLdDd3QnpyTThiQXpZUWJ2M2xWTzRWVllqZW9qODRURWJVVnV4ZmZ2dlZzSGotUDJpT2ZEX1U4TjNXUQ?oc=5"
       },
-      "published": "2026-12-02T17:36:34.000Z",
+      "published": "2026-12-07T12:34:47.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -312,27 +318,29 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5387782175925935,
+        "timeliness": 10.071397708333334,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
     },
     {
-      "id": "c8b1527cc93087a2c892ad72",
-      "title": "Reform and Get Water Flowing: World Bank Director Urges South Africa to Tackle Water Crisis - newsnote",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHJvZGwwRzhRSTJWbUxvMllUYTMxVDBqMHFXdW1YeDhfd1ExWFZ3dGVmd09SWHBzNEhiOHJRYzhFWDJ4QkNXRmlrTU9iSWY0ZE1EclRiemZmVF9SMV9TWXV4VGNMSEJPeUZvZk1VcF9JSzh5bmhjU2xSc2RTaEVidUYwT2lYRWRUb3dZaUxVNzhuVi1LT0RmOGJGLTZEVU9fWXBCVjlQdzBqY0gzNlA0QnZUaHI?oc=5",
-      "source": "newsnote",
+      "id": "12026dc856671b6e587d7b86",
+      "title": "Opinion: The Economic Cost of Corruption in Kazakhstan - The Times Of Central Asia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fMW83VktYak9tbjdSb0I4OEtwZ0dOVWhtcVpQSjRkX2plX0h1cEV0TFQwUHdLbGJuTmhzeFljMm1SWjJWcFdKRktHOW1sWWs2bV8wY05mWTNEVU41MVJmZVd3LWFnSnN4QUJ6UkFBWWVqX1dRSnNIUmZ6dUhscFE?oc=5",
+      "source": "The Times Of Central Asia",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHJvZGwwRzhRSTJWbUxvMllUYTMxVDBqMHFXdW1YeDhfd1ExWFZ3dGVmd09SWHBzNEhiOHJRYzhFWDJ4QkNXRmlrTU9iSWY0ZE1EclRiemZmVF9SMV9TWXV4VGNMSEJPeUZvZk1VcF9JSzh5bmhjU2xSc2RTaEVidUYwT2lYRWRUb3dZaUxVNzhuVi1LT0RmOGJGLTZEVU9fWXBCVjlQdzBqY0gzNlA0QnZUaHI?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fMW83VktYak9tbjdSb0I4OEtwZ0dOVWhtcVpQSjRkX2plX0h1cEV0TFQwUHdLbGJuTmhzeFljMm1SWjJWcFdKRktHOW1sWWs2bV8wY05mWTNEVU41MVJmZVd3LWFnSnN4QUJ6UkFBWWVqX1dRSnNIUmZ6dUhscFE?oc=5"
       },
-      "published": "2026-12-02T17:31:36.000Z",
+      "published": "2026-12-07T11:49:50.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -351,27 +359,29 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5318800694444441,
+        "timeliness": 10.008967152777778,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
     },
     {
-      "id": "a33f8b125f19ba7e307d385e",
-      "title": "Defence Minister pledges to retool, modernise Ghana Armed Forces to strengthen national security - MyJoyOnline",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdnZXdlFnZlJvdklub3RmQmRVSGRvZjJjUzZZU1BHandmYl94TlBZRnVWd3YzaTd0YTB0LUloLTU0Z0l1dU52R2FZYTFORUVqNmloYmY3R21RZF8yR3phMnQ5bDQ0blhCUUtheTNjWnVVWmNhY3llWlBkWE50Wkg5Yi12NmM0SFEzYlBOcldMLXBwYnI3VVJYWGVTdXJhYzVpVm1LbzZwaXNWVUtJZEZFd09nLXk1ajE4VDdkaFJrdXBEdw?oc=5",
-      "source": "MyJoyOnline",
+      "id": "1879dbce80897cbf58ec3b93",
+      "title": "Bitcoin Price Forecast: Relief rally lifts BTC after severe sell-off - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUlVycVBnQkw3MmdnSGpaMll3dGZCTXYwSEF5TlZFcm16QXhLYjBibVNTZXpNWTBIRTlIYjNXVnhRRklHOUYwbFhnU2hzRW44RlpTeFBqOVRGcWdLRnRTXzc0Z2VuOXNjRFlaeTA2b1JlTkZOeE5PbEdmbElhVlFJRFFFOTFjSVdvUEVrY29QSFdWajJ1N0dxeHdCS19aT2xVcGNlTF9kLUxFTE5yRmlkNENWbktCMHpSakdxS1NhVzhTMkFHYlM5TnlVZVNRN2hfenc?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdnZXdlFnZlJvdklub3RmQmRVSGRvZjJjUzZZU1BHandmYl94TlBZRnVWd3YzaTd0YTB0LUloLTU0Z0l1dU52R2FZYTFORUVqNmloYmY3R21RZF8yR3phMnQ5bDQ0blhCUUtheTNjWnVVWmNhY3llWlBkWE50Wkg5Yi12NmM0SFEzYlBOcldMLXBwYnI3VVJYWGVTdXJhYzVpVm1LbzZwaXNWVUtJZEZFd09nLXk1ajE4VDdkaFJrdXBEdw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUlVycVBnQkw3MmdnSGpaMll3dGZCTXYwSEF5TlZFcm16QXhLYjBibVNTZXpNWTBIRTlIYjNXVnhRRklHOUYwbFhnU2hzRW44RlpTeFBqOVRGcWdLRnRTXzc0Z2VuOXNjRFlaeTA2b1JlTkZOeE5PbEdmbElhVlFJRFFFOTFjSVdvUEVrY29QSFdWajJ1N0dxeHdCS19aT2xVcGNlTF9kLUxFTE5yRmlkNENWbktCMHpSakdxS1NhVzhTMkFHYlM5TnlVZVNRN2hfenc?oc=5"
       },
-      "published": "2026-12-02T17:26:34.000Z",
+      "published": "2026-12-07T09:35:44.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -390,27 +400,33 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5248893287037042,
+        "timeliness": 9.822717152777779,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ],
+      "similarHeadlineIds": [
+        "955ca54e68c4852e467486a3",
+        "e7c9a093d6877010e23adc6e"
+      ]
     },
     {
-      "id": "051160dad0c089c911ffd7c6",
-      "title": "NSCDC Intercepts 1,325 Litres Of Suspected Smuggled Petrol In Adamawa - The Trumpet Newspaper",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUxPaW5mSEg4VmdUOUdzNU5mYk1CTVc3ZHJISDFlenF3WVZaT0tiUHp1bDUxU2w5czhTYnM4N2dDX0NzQzZlaFU3WG9mZy1oa3Q5eXN5dzJJRERhVFc4NmR4SWJrZWw5cUVMeEJlbG4zcWVjVFBJbGFrWlJvNUpxN2g1WUM5d3NUa2FBNmtVX2ZDajBvN2c?oc=5",
-      "source": "The Trumpet Newspaper",
+      "id": "955ca54e68c4852e467486a3",
+      "title": "Bitcoin Price Forecast: BTC stages relief rally after massive sell-off - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTVyRi1sYko0Vk54cmticEVhRTF6c01BRi1JSzhBeFliRWFCeU1IV1RyX2J6R1J4a0cxRUpWTHFCdkJGMExFQXViMl9uUmlVVG5XVndLaV90Z0REdWVmZW9mcG1ZZDZIMDMtRmluaWZXY2swb3l5UmN4TFc5MWZwVnNqaFlKa2lJd2pILURaT0tVNzdjWjAxWVBCM3J2S3M5TE5ScW9scUpBcGJnNlVObnR0R2RmZC13anFjTmljYWVWWGplaDBXUjdPdWc1SHJZeF9haw?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUxPaW5mSEg4VmdUOUdzNU5mYk1CTVc3ZHJISDFlenF3WVZaT0tiUHp1bDUxU2w5czhTYnM4N2dDX0NzQzZlaFU3WG9mZy1oa3Q5eXN5dzJJRERhVFc4NmR4SWJrZWw5cUVMeEJlbG4zcWVjVFBJbGFrWlJvNUpxN2g1WUM5d3NUa2FBNmtVX2ZDajBvN2c?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTVyRi1sYko0Vk54cmticEVhRTF6c01BRi1JSzhBeFliRWFCeU1IV1RyX2J6R1J4a0cxRUpWTHFCdkJGMExFQXViMl9uUmlVVG5XVndLaV90Z0REdWVmZW9mcG1ZZDZIMDMtRmluaWZXY2swb3l5UmN4TFc5MWZwVnNqaFlKa2lJd2pILURaT0tVNzdjWjAxWVBCM3J2S3M5TE5ScW9scUpBcGJnNlVObnR0R2RmZC13anFjTmljYWVWWGplaDBXUjdPdWc1SHJZeF9haw?oc=5"
       },
-      "published": "2026-12-02T17:24:42.000Z",
+      "published": "2026-12-07T09:02:20.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -429,27 +445,36 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5222967361111124,
+        "timeliness": 9.776328263888889,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ],
+      "possibleDuplicateIds": [
+        "e7c9a093d6877010e23adc6e"
+      ],
+      "similarHeadlineIds": [
+        "1879dbce80897cbf58ec3b93",
+        "e7c9a093d6877010e23adc6e"
+      ]
     },
     {
-      "id": "f7c880144b67fd2f29cc1d34",
-      "title": "Russia Links Albania to Ukrainian Operation Against Russian Ships off Libya ᐉ News from Fakti.bg - World - Fakti.bg",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1VWdzFnTkFOTFpiSEVSUzdPdW0xc1p0T3hoc3lybmhnclV2Qk5rR0p0MDZRM3FxNGdTSXVuRnVGNGwyZklLdF8zYU5EbEFzclg1S2oxclRwNzBpaDBydWNBYmhhRzNMOFpnOF95ZjluRGxJSDNoZTlEOXFpVU9VS1FSUmIxQm5PQXc3SFhqZ1lvenNZSTA3VWNodnBIU245M191WTM2Sk9aUnRlWWlESFNBWQ?oc=5",
-      "source": "Fakti.bg",
+      "id": "e7c9a093d6877010e23adc6e",
+      "title": "Bitcoin Price Forecast: BTC stages relief rally after massive sell-off - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ19IQ1JLM2hvVVR4TVdfMHlZRGtnZjlMM3QyUlFNNlhvM1AzNXg2YTJseWJiUWVfeWdIVFB1Sk1fZEl1aGp1V1VDRzdlbHFEcUNZSEdlS182ZVBHcHF4NG82LVRfZURNZTdPRHFKd3RlOVFVQzNRX1pDNXJVU091QVhYcE9GMlgxSHFEMmwzemJwX1h5MkZEc1R5TkVGZUxFYzhyMm5RRnJTU1IxY1lwNVdiNFdmOUltN0d6azhybmhkMmx6UFNwZGF3STdtSkJMTGt5cw?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1VWdzFnTkFOTFpiSEVSUzdPdW0xc1p0T3hoc3lybmhnclV2Qk5rR0p0MDZRM3FxNGdTSXVuRnVGNGwyZklLdF8zYU5EbEFzclg1S2oxclRwNzBpaDBydWNBYmhhRzNMOFpnOF95ZjluRGxJSDNoZTlEOXFpVU9VS1FSUmIxQm5PQXc3SFhqZ1lvenNZSTA3VWNodnBIU245M191WTM2Sk9aUnRlWWlESFNBWQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ19IQ1JLM2hvVVR4TVdfMHlZRGtnZjlMM3QyUlFNNlhvM1AzNXg2YTJseWJiUWVfeWdIVFB1Sk1fZEl1aGp1V1VDRzdlbHFEcUNZSEdlS182ZVBHcHF4NG82LVRfZURNZTdPRHFKd3RlOVFVQzNRX1pDNXJVU091QVhYcE9GMlgxSHFEMmwzemJwX1h5MkZEc1R5TkVGZUxFYzhyMm5RRnJTU1IxY1lwNVdiNFdmOUltN0d6azhybmhkMmx6UFNwZGF3STdtSkJMTGt5cw?oc=5"
       },
-      "published": "2026-12-02T17:24:00.000Z",
+      "published": "2026-12-07T08:44:59.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -468,27 +493,36 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5213245138888887,
+        "timeliness": 9.752231041666667,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ],
+      "possibleDuplicateIds": [
+        "955ca54e68c4852e467486a3"
+      ],
+      "similarHeadlineIds": [
+        "1879dbce80897cbf58ec3b93",
+        "955ca54e68c4852e467486a3"
+      ]
     },
     {
-      "id": "e44a1e4ebbea7bdfcc274744",
-      "title": "| Kyabram Free Press - Kyabram Free Press",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEtVNk80ODZ5SWFYazFVZWxqQ1oxZFpUU1M4UFBXT25mTnFYcWFKZU9LbUJHNUpoT25CUTVHSC0xaDdUcWQ2RFFJcjRYSEJhUFIzanZNQkE0WTI4b05EUC1ZUHRzZ24wUTZibExwUnF4THcxVldWV2swR0FreWJPVUpsSmhGaVVUQThqUFJ3TDZGeUZqZDN3?oc=5",
-      "source": "Kyabram Free Press",
+      "id": "43dbe511b490dcdc54971416",
+      "title": "Zacks Industry Outlook Highlights Transcat and Badger Meter - TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalkxNXFoWU91bm9OSVpKZTMtVjMwa0J4cU5sYnNCWW00QktNay1wRGl5Uzd3SlpWVUhfQUk3OUxVc2hiUmR6YU8xbE9sc1RGdjByZUVIc2tFSkdWc2FFYm8tZmx0alVvRHJuN1o4b3IzX3ZCejZtNF9mc29XRHpVM2JTc05VU01PMmhUOWplLXlsQ0cwZFB5VGwwRC1qMWFhNjdqZEdJa1hwaHhiemx3SGVQcEk?oc=5",
+      "source": "TradingView",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEtVNk80ODZ5SWFYazFVZWxqQ1oxZFpUU1M4UFBXT25mTnFYcWFKZU9LbUJHNUpoT25CUTVHSC0xaDdUcWQ2RFFJcjRYSEJhUFIzanZNQkE0WTI4b05EUC1ZUHRzZ24wUTZibExwUnF4THcxVldWV2swR0FreWJPVUpsSmhGaVVUQThqUFJ3TDZGeUZqZDN3?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalkxNXFoWU91bm9OSVpKZTMtVjMwa0J4cU5sYnNCWW00QktNay1wRGl5Uzd3SlpWVUhfQUk3OUxVc2hiUmR6YU8xbE9sc1RGdjByZUVIc2tFSkdWc2FFYm8tZmx0alVvRHJuN1o4b3IzX3ZCejZtNF9mc29XRHpVM2JTc05VU01PMmhUOWplLXlsQ0cwZFB5VGwwRC1qMWFhNjdqZEdJa1hwaHhiemx3SGVQcEk?oc=5"
       },
-      "published": "2026-12-02T17:23:14.000Z",
+      "published": "2026-12-07T07:24:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -507,27 +541,35 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5202596990740744,
+        "timeliness": 9.639754189814814,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ],
+      "possibleDuplicateIds": [
+        "73519642e30016d2f80fa5ad"
+      ],
+      "similarHeadlineIds": [
+        "73519642e30016d2f80fa5ad"
+      ]
     },
     {
-      "id": "e5459078b9774780177f4e6d",
-      "title": "CSA says banks must use Tier 1-licensed cybersecurity professionals to protect critical systems - MyJoyOnline",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlplQUNVV0pyTFVyTlRBQ0FpUFdfN0FRak0zczBHdmdZYzFPUF84VFFaT0VVOS1TQXJMRk9UaVVfeGJCYjV4alJPMG1xeWtoeFpzU0lTb0JRZHQ3b3hhdG1LZEdJUjQ1a2FTTUFOT3dXVm1saGM3Q3B3d3VaZ29FXy1Eam8wU3E5OXJsVktlZUtkSjRfZTYwWFd0cW8tWmxUS3pta0lLajVLSUdKT1dYNG5LNjdnWEtqcFRKTV9sM1FHUQ?oc=5",
-      "source": "MyJoyOnline",
+      "id": "73519642e30016d2f80fa5ad",
+      "title": "Zacks Industry Outlook Highlights Transcat and Badger Meter - TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdFpwUmYyVjUwa0hDN2RnUVJOU3V6VWpyQWY1UDQ4YUQ2c0Y4RjJudzJZaU5RUzVpZVRQU0M3UDZERUxQMTNtbUZMdk9rdDd5V0dNZXBWb2szSFJUeU9ERS1rZFZnOEpVdEdOTUpzaFNkc3RBM3JrNUQzRzF2RC1CbWFSNFRjNHkxMHZEeFJsMVhSNkVFVEdTUWZoNHJPTkgxdEhyWXQ0Q3dDUXZQRUNVeUNzSm1CUQ?oc=5",
+      "source": "TradingView",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlplQUNVV0pyTFVyTlRBQ0FpUFdfN0FRak0zczBHdmdZYzFPUF84VFFaT0VVOS1TQXJMRk9UaVVfeGJCYjV4alJPMG1xeWtoeFpzU0lTb0JRZHQ3b3hhdG1LZEdJUjQ1a2FTTUFOT3dXVm1saGM3Q3B3d3VaZ29FXy1Eam8wU3E5OXJsVktlZUtkSjRfZTYwWFd0cW8tWmxUS3pta0lLajVLSUdKT1dYNG5LNjdnWEtqcFRKTV9sM1FHUQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdFpwUmYyVjUwa0hDN2RnUVJOU3V6VWpyQWY1UDQ4YUQ2c0Y4RjJudzJZaU5RUzVpZVRQU0M3UDZERUxQMTNtbUZMdk9rdDd5V0dNZXBWb2szSFJUeU9ERS1rZFZnOEpVdEdOTUpzaFNkc3RBM3JrNUQzRzF2RC1CbWFSNFRjNHkxMHZEeFJsMVhSNkVFVEdTUWZoNHJPTkgxdEhyWXQ0Q3dDUXZQRUNVeUNzSm1CUQ?oc=5"
       },
-      "published": "2026-12-02T17:21:27.000Z",
+      "published": "2026-12-07T07:24:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -546,65 +588,35 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5177828472222217,
+        "timeliness": 9.639754189814814,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ],
+      "possibleDuplicateIds": [
+        "43dbe511b490dcdc54971416"
+      ],
+      "similarHeadlineIds": [
+        "43dbe511b490dcdc54971416"
+      ]
     },
     {
-      "id": "5bb6a71e5ddb76e1f3ac96ec",
-      "title": "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/2/who-is-naftali-bennett-and-why-is-he-key-to-eisenkots-bid-to-lead-israel?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/2/who-is-naftali-bennett-and-why-is-he-key-to-eisenkots-bid-to-lead-israel?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T17:21:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 1,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0.5171809953703708,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": []
-    },
-    {
-      "id": "f068f7adf9051b18af94d23a",
-      "title": "利比亚国民军|俄罗斯|无人机|阿尔巴尼亚_新浪新闻 - 新浪网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95N0NJbHRpbnVUZGdQc2pSOG50Q2NjMTB5cTE4OE42Z3dDV1R3TS1jelFmMmdWTXRSRFRMTGZfd18zWkpHSml0NVZqbHlLY0hYNTBkendqQjVCVm1kT09WdjBTbw?oc=5",
-      "source": "新浪网",
+      "id": "a4f317355258e4b0bcdc10f4",
+      "title": "OPINION: Why Kenya’s Maritime Advantage Depends on staying connected - Citizen Digital",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2k5MWVQQlJhM3FfVHBmb0owN3poS0ZyRTZNWHN3d3pHTERkUXhfZ083OFJBdFZDSnRWdFFmXzFmTmxpdnpPUk1zdUFFc2k4dVROaGlQdTNhMWtVbmc3bjExQzJudm1IQkVaZm9UdWM5VFFlQk1RY3VPdzRwc1RDQU5laUJFR3I2TDg4c1BiV3hGSjMtbVhVODZmNnNyQUJMUjdKSEJkNFdTZw?oc=5",
+      "source": "Citizen Digital",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95N0NJbHRpbnVUZGdQc2pSOG50Q2NjMTB5cTE4OE42Z3dDV1R3TS1jelFmMmdWTXRSRFRMTGZfd18zWkpHSml0NVZqbHlLY0hYNTBkendqQjVCVm1kT09WdjBTbw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2k5MWVQQlJhM3FfVHBmb0owN3poS0ZyRTZNWHN3d3pHTERkUXhfZ083OFJBdFZDSnRWdFFmXzFmTmxpdnpPUk1zdUFFc2k4dVROaGlQdTNhMWtVbmc3bjExQzJudm1IQkVaZm9UdWM5VFFlQk1RY3VPdzRwc1RDQU5laUJFR3I2TDg4c1BiV3hGSjMtbVhVODZmNnNyQUJMUjdKSEJkNFdTZw?oc=5"
       },
-      "published": "2026-12-02T17:20:00.000Z",
+      "published": "2026-12-07T07:17:07.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -623,27 +635,29 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5157689583333323,
+        "timeliness": 9.63019400462963,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
     },
     {
-      "id": "86ab18d9ddbe05b60497fe3e",
-      "title": "Somalia’s Trade Deficit Widens 71% Year-on-Year to $2.29 Billion as Fuel Import Bill Triples - FTL Somalia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQklOUWI3VmtsalRKblIxNEI3TWpLV0VUY2pmUS1sOFROcWZqTEYtanlYNjhDd0JEYzhvUF9TNGs3OERLT0N0UlRBWFJNQnNVdnJVaVpOTHFOWGNfM2pCb01jX0FkOUhUaVd3Y21zQm04Vl9SSHJxSDV0amVNeUxsVHZmSVhBS2FpSmpRVE1fN0hhS25qcm82LVdEMjV2TWVLMG52V0Z4MWJsbHRMUzZBTzZNeFdDY1VJ?oc=5",
-      "source": "FTL Somalia",
+      "id": "13bea35442ebee624058aadf",
+      "title": "Solana Price Forecast: SOL sinks to three-year low as quantum FUD escalates - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQajVWVUNUbHRhOTZXQ25PalZMc3U3dmZPaUc0bk14cHZYQTI0akkwbm9iWHdBZTZJRG9DYTdSaXZHU0VhTXFvY1hwMW80aHI4c1FiR25wam9mcDNYdWJFTUlSQkJheExHTnNPTm9INGRwWFJqSUtGSGdZcjJvNGNwTVM4akRiNlh3N1gxSldPVzhTYXBjNFN5V0tpb2p0blo0VUhfRldJMDFnTFJ1dHdBSXR6c2w0ZTUwaFE0NmVLbmpVY0VrSW1DNC1QUWllX2JhNTgyeGJFclY?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQklOUWI3VmtsalRKblIxNEI3TWpLV0VUY2pmUS1sOFROcWZqTEYtanlYNjhDd0JEYzhvUF9TNGs3OERLT0N0UlRBWFJNQnNVdnJVaVpOTHFOWGNfM2pCb01jX0FkOUhUaVd3Y21zQm04Vl9SSHJxSDV0amVNeUxsVHZmSVhBS2FpSmpRVE1fN0hhS25qcm82LVdEMjV2TWVLMG52V0Z4MWJsbHRMUzZBTzZNeFdDY1VJ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQajVWVUNUbHRhOTZXQ25PalZMc3U3dmZPaUc0bk14cHZYQTI0akkwbm9iWHdBZTZJRG9DYTdSaXZHU0VhTXFvY1hwMW80aHI4c1FiR25wam9mcDNYdWJFTUlSQkJheExHTnNPTm9INGRwWFJqSUtGSGdZcjJvNGNwTVM4akRiNlh3N1gxSldPVzhTYXBjNFN5V0tpb2p0blo0VUhfRldJMDFnTFJ1dHdBSXR6c2w0ZTUwaFE0NmVLbmpVY0VrSW1DNC1QUWllX2JhNTgyeGJFclY?oc=5"
       },
-      "published": "2026-12-02T17:19:47.000Z",
+      "published": "2026-12-07T06:12:27.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -662,27 +676,29 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5154680324074086,
+        "timeliness": 9.540379189814814,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
     },
     {
-      "id": "4b6f13fb4955c296651fb1bb",
-      "title": "Interviews for Federal Government Jobs Continue in Turbat for Kech Candidates - Daily Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0xPQ3JNTXVMa0xjS3dTeWx1bHFObmNjTUpXZGVLZmZoYmxXX3ZHRUlhZXRWOFZHZzlXY1plUkhSVEpQOGF5YS15TjI4V0VyZ28wMEVsNkRfcGV2LTF6S1VuVGttTE9Pb3hTVnZXdnU1ZXp6VXNCenNpakJ5aGFVX0ZPVGQ4X2FKcVhCRkVtMnRIeEhYajBWNWkxdHVaWnpwaC1COU5KVmhwRDYwLVJlSFMyaGNWbXhQVHBXN2tkUV9yeDg?oc=5",
-      "source": "Daily Independent",
+      "id": "0288a9bb656df4885817e59e",
+      "title": "Oilfield Services Market Size, Share & Forecast 2036 - Fact.MR",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZeUF2bU00S3BDNDlDX2dWUV9UWUxUOXZUcWVmcEkwdU9EX1JvWHc3VW5zeFFqeVlOa1F4RFc5akdKbWRqNWN6ODFoSzRybHpaRnpFdHlCWkNTLTlka0ZNWS1UM1Y?oc=5",
+      "source": "Fact.MR",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0xPQ3JNTXVMa0xjS3dTeWx1bHFObmNjTUpXZGVLZmZoYmxXX3ZHRUlhZXRWOFZHZzlXY1plUkhSVEpQOGF5YS15TjI4V0VyZ28wMEVsNkRfcGV2LTF6S1VuVGttTE9Pb3hTVnZXdnU1ZXp6VXNCenNpakJ5aGFVX0ZPVGQ4X2FKcVhCRkVtMnRIeEhYajBWNWkxdHVaWnpwaC1COU5KVmhwRDYwLVJlSFMyaGNWbXhQVHBXN2tkUV9yeDg?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZeUF2bU00S3BDNDlDX2dWUV9UWUxUOXZUcWVmcEkwdU9EX1JvWHc3VW5zeFFqeVlOa1F4RFc5akdKbWRqNWN6ODFoSzRybHpaRnpFdHlCWkNTLTlka0ZNWS1UM1Y?oc=5"
       },
-      "published": "2026-12-02T17:17:19.000Z",
+      "published": "2026-12-06T18:30:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -701,27 +717,29 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5120421064814806,
+        "timeliness": 8.564754189814815,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
     },
     {
-      "id": "61c54d4edb0f8a4dd2d5cdb8",
-      "title": "Lebanon Sends Hezbollah Explosives Case to Highest Court - Limapagi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hZjA4WUtKbm9SNjBuVGNubWgxdm1HUnRRZ1QxbXdHX21iNXBScTAxRUhRUmthRWlvZXBpZFVPQ0QyVFlsTTdEWTlUYTEyVFpBTlY2U1FnVkNYc2RkZ1lNd3Q4dTN0dF9qV3RYTm5B?oc=5",
-      "source": "Limapagi",
+      "id": "e68e7843352d7a5deeeabd20",
+      "title": "Philippines GDP forecast cut to 2.5% by World Bank - CEO Magazyn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pMjkxcnJicVR2aGhUZ0kzOUU5eGx6V1RJWGZNWGNKVG93MW1NMTJyNFBOcnU3bmhNaE1MZVpZZlhPaHBfbXNlZ2pBT3BMbGprNHI1SHJiazZiakhvYUtoVkI3Mk5scjBRbG5jQW9YN0w5NnVFbFNqUTlqakRvZw?oc=5",
+      "source": "CEO Magazyn",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hZjA4WUtKbm9SNjBuVGNubWgxdm1HUnRRZ1QxbXdHX21iNXBScTAxRUhRUmthRWlvZXBpZFVPQ0QyVFlsTTdEWTlUYTEyVFpBTlY2U1FnVkNYc2RkZ1lNd3Q4dTN0dF9qV3RYTm5B?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pMjkxcnJicVR2aGhUZ0kzOUU5eGx6V1RJWGZNWGNKVG93MW1NMTJyNFBOcnU3bmhNaE1MZVpZZlhPaHBfbXNlZ2pBT3BMbGprNHI1SHJiazZiakhvYUtoVkI3Mk5scjBRbG5jQW9YN0w5NnVFbFNqUTlqakRvZw?oc=5"
       },
-      "published": "2026-12-02T17:16:00.000Z",
+      "published": "2026-12-06T17:14:38.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -740,27 +758,29 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5102134027777758,
+        "timeliness": 8.460078263888889,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
     },
     {
-      "id": "b11664be619a167631c43ee4",
-      "title": "Morocco Among 16 Arab States in UNESCO’s Oud Heritage Inscription - Morocco World News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGtySlBVclhMeS1KNzFtWm9aSmc3UzdsRnVIVy1DNndScHNIZkc1NVRDQ2FJdXhUcTJSR1dFNGtRN2Z2OVpUOXpwWDV3amxFV3c5UUpRTmtRVWpMZXNBNVAzVV9CdEM3NnZDZ2VZVjZmQVNWazRLR0lLWUxIZWhtRWRVeVNZQ0F0eG53aHRYNkJYbDRiUzA2RnlKbUloc0Z4TnRXeHFEclVnTmljdHJqWFVocw?oc=5",
-      "source": "Morocco World News",
+      "id": "d1703fb54591f7d7eeae1541",
+      "title": "Philippines infrastructure delays threaten 2027-2028 growth outlook - Traders Union",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOG1uLXlNb09kTHAtS0FfN0daWklSS0JTeE5xQUdQMnVkMmpLSzFYcW1LSDlOWWZpZHB6TGIyUkpNZEdEZEpkWFhwWGlmREpGanRSaWZKWmJwU1F0OTJCOXllWGNqRkRERENQNVdrcGFtLUJaWEl5RDNlOXd1SXpTMjVYYnRWM2t0NnhSdk9hbmhucE05ZzhaZ0t1WHB6NUhwT0JNX3pn?oc=5",
+      "source": "Traders Union",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGtySlBVclhMeS1KNzFtWm9aSmc3UzdsRnVIVy1DNndScHNIZkc1NVRDQ2FJdXhUcTJSR1dFNGtRN2Z2OVpUOXpwWDV3amxFV3c5UUpRTmtRVWpMZXNBNVAzVV9CdEM3NnZDZ2VZVjZmQVNWazRLR0lLWUxIZWhtRWRVeVNZQ0F0eG53aHRYNkJYbDRiUzA2RnlKbUloc0Z4TnRXeHFEclVnTmljdHJqWFVocw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOG1uLXlNb09kTHAtS0FfN0daWklSS0JTeE5xQUdQMnVkMmpLSzFYcW1LSDlOWWZpZHB6TGIyUkpNZEdEZEpkWFhwWGlmREpGanRSaWZKWmJwU1F0OTJCOXllWGNqRkRERENQNVdrcGFtLUJaWEl5RDNlOXd1SXpTMjVYYnRWM2t0NnhSdk9hbmhucE05ZzhaZ0t1WHB6NUhwT0JNX3pn?oc=5"
       },
-      "published": "2026-12-02T17:14:04.000Z",
+      "published": "2026-12-06T12:55:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 1,
+      "score": 0,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -779,11 +799,54 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0.5075282175925935,
+        "timeliness": 8.100217152777779,
         "focus": 0,
         "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "commentary"
+      ]
+    },
+    {
+      "id": "91d5697e401dd371927cdf88",
+      "title": "Analysis / Ansarullah Shifting Deterrence Equations, Deal with Aden Helps Protect Yemen Unity: Ex-Iranian OIC Envoy - ABNA English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGhHZ3hlTjhzU0pUanpkM1pHVTd6bGpzc0tJbVVqR3RPbnppeGU2aTlUMlVrTTFxWUtqWmhpcDJjM0pad2hvNmFCV1YwSHRuQkwzdy1GLWY3TkdhSkhGV0EwbVV1SEtYaGgwVnRxaVNRZ3JpMTR0UmtPcW8xT0Z6bUlMZWM2Q096bllyYXhhUWtydlBpMjNpcVFB?oc=5",
+      "source": "ABNA English",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGhHZ3hlTjhzU0pUanpkM1pHVTd6bGpzc0tJbVVqR3RPbnppeGU2aTlUMlVrTTFxWUtqWmhpcDJjM0pad2hvNmFCV1YwSHRuQkwzdy1GLWY3TkdhSkhGV0EwbVV1SEtYaGgwVnRxaVNRZ3JpMTR0UmtPcW8xT0Z6bUlMZWM2Q096bllyYXhhUWtydlBpMjNpcVFB?oc=5"
+      },
+      "published": "2026-12-06T10:27:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 0,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 7.893920856481481,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "commentary"
+      ]
     }
   ]
 }
