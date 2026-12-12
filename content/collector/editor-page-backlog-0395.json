@@ -1,13 +1,53 @@
 {
-  "collectionRunId": "48913070096",
+  "collectionRunId": "48925043881",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T01:29:51.534903+00:00",
+  "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T02:20:52.039Z",
+  "generated": "2026-12-12T03:29:06.715Z",
   "cohort": "backlog",
   "page": 395,
-  "pages": 890,
+  "pages": 892,
   "queue": [
+    {
+      "id": "c11c277479a37aca9d139298",
+      "title": "North Korea’s Kim Jong Un in China for first state visit",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-01T05:15:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
     {
       "id": "a668ab96ce8d2f765ff126af",
       "title": "Kenya’s 2027 oil block auction faces doubt over foreign investor interest - The Africa Report",
@@ -794,47 +834,6 @@
       },
       "signals": [
         "industry"
-      ]
-    },
-    {
-      "id": "efcaa7a3a3784305bc74754f",
-      "title": "China curbs humanoid robot exports over security concerns - The Straits Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmxWeGs1VVI5dm9TR0d4bHc2MGpBSnVnZVc2cU5ZMkRuYkl1SWF3a1BwTTJ1d2JBd2lCRkdWaUloWmNIcWlfYm9mRzlLWUdxTXJJWGpJX2kzVHJ3Q1FmSW9wbTI0d0Y1dTk4VTJXZTFqTDk5b2owaVhNUzZCNlNzRnRXaU1obVVwclgxcU9GSGhhMTNZRHVSVW5NMGlvb1cxWE1z?oc=5",
-      "source": "The Straits Times",
-      "published": "2026-12-01T03:52:00.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmxWeGs1VVI5dm9TR0d4bHc2MGpBSnVnZVc2cU5ZMkRuYkl1SWF3a1BwTTJ1d2JBd2lCRkdWaUloWmNIcWlfYm9mRzlLWUdxTXJJWGpJX2kzVHJ3Q1FmSW9wbTI0d0Y1dTk4VTJXZTFqTDk5b2owaVhNUzZCNlNzRnRXaU1obVVwclgxcU9GSGhhMTNZRHVSVW5NMGlvb1cxWE1z?oc=5"
-      },
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
       ]
     }
   ]

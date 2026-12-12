@@ -1,24 +1,24 @@
 {
-  "collectionRunId": "48913070096",
+  "collectionRunId": "48925043881",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T01:29:51.534903+00:00",
+  "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T02:20:52.039Z",
+  "generated": "2026-12-12T03:29:06.715Z",
   "page": 715,
-  "pages": 1077,
+  "pages": 1084,
   "queue": [
     {
-      "id": "bcc0cf2a66264d3f3691d0b8",
-      "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
-      "discoveryUrl": "https://www.dawn.com/news/2048094/spains-sanchez-quits-as-socialist-party-leader-after-election-loss",
-      "source": "DAWN",
-      "published": "2026-11-30T12:55:20.000Z",
-      "query": "global-127",
+      "id": "413b92520440f097ba02c596",
+      "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048094/spains-sanchez-quits-as-socialist-party-leader-after-election-loss",
+        "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
         "method": "direct",
         "verified": false
       },
+      "published": "2026-12-04T21:31:42.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 6,
       "priority": "P3",
@@ -26,10 +26,10 @@
       "cohort": "backlog",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -39,24 +39,25 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 5.504151342592593,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": []
     },
     {
-      "id": "3a64f484f4d640f1fbffd980",
-      "title": "'Dangerous game': Bilawal warns federal ministers on consequences of talking about 'divisions'",
-      "discoveryUrl": "https://www.dawn.com/news/2048124/dangerous-game-bilawal-warns-federal-ministers-on-consequences-of-talking-about-divisions",
-      "source": "DAWN",
-      "published": "2026-11-30T12:45:46.000Z",
-      "query": "global-127",
+      "id": "ce0b03e0ae030cfba836cee8",
+      "title": "UN: Seafarers Pay Human Cost of Rising Maritime Conflicts - La Voce di New York",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcFBJaDVaRnRTNnk1dWNlWXVjbkNDa2JzaUVfZVE4aVFMSHFDcVFNU3c2U3NQQ2xBemFzRk0yZUhGTkVkY0V6dF9XbEVPS3BwX2RZcDVtQ0U2RGMtZWlBb3RVNTA2cHRLZDZPZlpfY1JOX3dIMVNVN2dnek1sR0NqcUR4cTJ4Rm4tb3Jpb29zdmx1MnF3LWpLbDZyYmtfX3UyN3UyMA?oc=5",
+      "source": "La Voce di New York",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048124/dangerous-game-bilawal-warns-federal-ministers-on-consequences-of-talking-about-divisions",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcFBJaDVaRnRTNnk1dWNlWXVjbkNDa2JzaUVfZVE4aVFMSHFDcVFNU3c2U3NQQ2xBemFzRk0yZUhGTkVkY0V6dF9XbEVPS3BwX2RZcDVtQ0U2RGMtZWlBb3RVNTA2cHRLZDZPZlpfY1JOX3dIMVNVN2dnek1sR0NqcUR4cTJ4Rm4tb3Jpb29zdmx1MnF3LWpLbDZyYmtfX3UyN3UyMA?oc=5"
       },
+      "published": "2026-12-04T21:31:10.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 6,
       "priority": "P3",
@@ -64,37 +65,37 @@
       "cohort": "backlog",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 5.5034106018518525,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": []
     },
     {
-      "id": "f24185557700c668c7d4e9c5",
-      "title": "Ogra notifies 10.1pc increase in RLNG price for November due to higher crude prices",
-      "discoveryUrl": "https://www.dawn.com/news/2048118/ogra-notifies-101pc-increase-in-rlng-price-for-november-due-to-higher-crude-prices",
-      "source": "DAWN",
-      "published": "2026-11-30T12:09:38.000Z",
-      "query": "global-127",
+      "id": "3569728fcdbf67d76ac0c83b",
+      "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
+      "discoveryUrl": "https://www.courthousenews.com/ex-trump-national-security-adviser-bolton-gets-6-months-in-prison-for-mishandling-classified-info/",
+      "source": "COURTHOUSE",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048118/ogra-notifies-101pc-increase-in-rlng-price-for-november-due-to-higher-crude-prices",
+        "url": "https://www.courthousenews.com/ex-trump-national-security-adviser-bolton-gets-6-months-in-prison-for-mishandling-classified-info/",
         "method": "direct",
         "verified": false
       },
+      "published": "2026-12-04T21:30:29.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 6,
       "priority": "P3",
@@ -102,10 +103,10 @@
       "cohort": "backlog",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "unrated",
+        "score": null,
+        "domain": "www.courthousenews.com",
+        "discoveryDomain": "www.courthousenews.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -115,24 +116,24 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 5.502461527777777,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": []
     },
     {
-      "id": "102694acfbc8f463c6448b8d",
-      "title": "£190m corruption case: IHC disposes of plea seeking live broadcast, says request cannot be considered until relevant rules finalised",
-      "discoveryUrl": "https://www.dawn.com/news/2048119/ps190m-corruption-case-ihc-disposes-of-plea-seeking-live-broadcast-says-request-cannot-be-considered-until-relevant-rules-finalised",
-      "source": "DAWN",
-      "published": "2026-11-30T12:02:07.000Z",
-      "query": "global-127",
+      "id": "08d7a13fa1a07f171f7fe153",
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048119/ps190m-corruption-case-ihc-disposes-of-plea-seeking-live-broadcast-says-request-cannot-be-considered-until-relevant-rules-finalised",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
         "method": "direct",
         "verified": false
       },
+      "published": "2026-12-04T21:30:18.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 6,
       "priority": "P3",
@@ -140,10 +141,10 @@
       "cohort": "backlog",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -153,24 +154,100 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 5.502206898148147,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": []
     },
     {
-      "id": "7b8afc2e0f95f4982ec4a3fb",
-      "title": "PM Shehbaz departs on 4-day official visit to Russia, scheduled to meet Putin",
-      "discoveryUrl": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-      "source": "DAWN",
-      "published": "2026-11-30T11:01:04.000Z",
-      "query": "global-127",
+      "id": "df8e2be6a0e1c0e536d90e94",
+      "title": "Ahmadwal Bazaar Closed as Nushki Banks Remain Shut",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/ahmadwal-bazaar-closed-as-nushki-banks-remain-shut/",
+      "source": "TBP",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+        "url": "https://thebalochistanpost.net/2026/12/ahmadwal-bazaar-closed-as-nushki-banks-remain-shut/",
         "method": "direct",
         "verified": false
       },
+      "published": "2026-12-02T13:01:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.7961189351851843,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": []
+    },
+    {
+      "id": "487812d05b4cc67f4892a562",
+      "title": "Balochistan Resident ‘Forcibly Disappeared’ at Karachi Airport",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/balochistan-resident-forcibly-disappeared-at-karachi-airport/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/balochistan-resident-forcibly-disappeared-at-karachi-airport/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T11:58:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.7079707870370378,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": []
+    },
+    {
+      "id": "29f98793a2e07aeed42aa91a",
+      "title": "Nvidia chief accused of ‘willful blindness’ after US Congress grilling",
+      "discoveryUrl": "https://www.dawn.com/news/2048536/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048536/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T09:18:30.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 6,
       "priority": "P3",
@@ -191,27 +268,447 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 0.48581800925925833,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [],
       "similarHeadlineIds": [
-        "ff811fa9b25aca8b97b4bf47"
+        "5520a3ce8b07e91316d9e171",
+        "ec2a90de2ed3230773e340bc",
+        "24ae9de9fbb03cae69ebae23"
       ]
     },
     {
-      "id": "78af8ac5d9620976befc016e",
-      "title": "Buying insurance? 10 things you should understand before paying",
-      "discoveryUrl": "https://www.dawn.com/news/2048114/buying-insurance-10-things-you-should-understand-before-paying",
+      "id": "c4ec495a54b1c3198bc5f0f6",
+      "title": "US House approves bill to force release of more Epstein files",
+      "discoveryUrl": "https://www.dawn.com/news/2048531/us-house-approves-bill-to-force-release-of-more-epstein-files",
       "source": "DAWN",
-      "published": "2026-11-30T09:38:14.000Z",
-      "query": "global-127",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048114/buying-insurance-10-things-you-should-understand-before-paying",
+        "url": "https://www.dawn.com/news/2048531/us-house-approves-bill-to-force-release-of-more-epstein-files",
         "method": "direct",
         "verified": false
       },
+      "published": "2026-12-02T08:29:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.41748467592592675,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "f855b35537966a52c57ddead",
+      "title": "Dawn CEO stresses insurance ‘shield against uncertainty’",
+      "discoveryUrl": "https://www.dawn.com/news/2048508/dawn-ceo-stresses-insurance-shield-against-uncertainty",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048508/dawn-ceo-stresses-insurance-shield-against-uncertainty",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T07:02:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.29739208333333167,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "8b40b9f8daeb25ce75cc4310",
+      "title": "For King Dollar, big tech is friend, and foe",
+      "discoveryUrl": "https://www.dawn.com/news/2048523/for-king-dollar-big-tech-is-friend-and-foe",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048523/for-king-dollar-big-tech-is-friend-and-foe",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T06:58:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.29093375000000066,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "e2d037315653fea77c77f19a",
+      "title": "PM Shehbaz calls for greater cooperation with Russia in AI, IT and other sectors",
+      "discoveryUrl": "https://www.dawn.com/news/2048512/pm-shehbaz-calls-for-greater-cooperation-with-russia-in-ai-it-and-other-sectors",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048512/pm-shehbaz-calls-for-greater-cooperation-with-russia-in-ai-it-and-other-sectors",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T06:49:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.2786652314814795,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "e272886e9c6d3f8c3cecec61",
+      "title": "HERITAGE: GWADAR’S DISAPPEARING CRAFT",
+      "discoveryUrl": "https://www.dawn.com/news/2047477/heritage-gwadars-disappearing-craft",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2047477/heritage-gwadars-disappearing-craft",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T06:42:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.26975319444444423,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "cbbd682951fe9c2bff56d37a",
+      "title": "Lahore's AQI crosses 500 as provincial capital tops list of most polluted major cities worldwide",
+      "discoveryUrl": "https://www.dawn.com/news/2048515/lahores-aqi-crosses-500-as-provincial-capital-tops-list-of-most-polluted-major-cities-worldwide",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048515/lahores-aqi-crosses-500-as-provincial-capital-tops-list-of-most-polluted-major-cities-worldwide",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T06:31:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.25445226851851643,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "8fad5cda7adfff2dccd4c195",
+      "title": "Warren Buffett: billionaire investor with simple tastes",
+      "discoveryUrl": "https://www.dawn.com/news/2048513/warren-buffett-billionaire-investor-with-simple-tastes",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048513/warren-buffett-billionaire-investor-with-simple-tastes",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T06:01:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.21160504629629528,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "2ad9a7c6027c7e03b016591f",
+      "title": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+      "discoveryUrl": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T05:49:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.19577171296296214,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "fa53d4f248d22420b8b50043",
+      "title": "Cash-starved Qauid-i-Azam University may not be able to pay salaries next month",
+      "discoveryUrl": "https://www.dawn.com/news/2048425/cash-starved-qauid-i-azam-university-may-not-be-able-to-pay-salaries-next-month",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048425/cash-starved-qauid-i-azam-university-may-not-be-able-to-pay-salaries-next-month",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T04:56:14.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.12155875000000194,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "b9938d4a7c7f19c99ca135d9",
+      "title": "Spanish perdition",
+      "discoveryUrl": "https://www.dawn.com/news/2048477/spanish-perdition",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048477/spanish-perdition",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T03:44:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.021998564814815325,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "3c155ab2a7903a7dbc51477d",
+      "title": "War reparations",
+      "discoveryUrl": "https://www.dawn.com/news/2048479/war-reparations",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048479/war-reparations",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T03:34:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 6,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0.008618935185186416,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "d60ff8178720027f93eef245",
+      "title": "Debt burden",
+      "discoveryUrl": "https://www.dawn.com/news/2048484/debt-burden",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048484/debt-burden",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T03:24:28.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 6,
       "priority": "P3",
@@ -239,511 +736,17 @@
       "signals": []
     },
     {
-      "id": "3f89810639175da93652042b",
-      "title": "Aleema Khan's preventive detention extended until Dec 19, Punjab govt informs LHC",
-      "discoveryUrl": "https://www.dawn.com/news/2048109/aleema-khans-preventive-detention-extended-until-dec-19-punjab-govt-informs-lhc",
+      "id": "b6279e3923933c1e669143a7",
+      "title": "PTI assails wheat import U-turn as govt defends policy",
+      "discoveryUrl": "https://www.dawn.com/news/2048490/pti-assails-wheat-import-u-turn-as-govt-defends-policy",
       "source": "DAWN",
-      "published": "2026-11-30T08:39:02.000Z",
-      "query": "global-127",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048109/aleema-khans-preventive-detention-extended-until-dec-19-punjab-govt-informs-lhc",
+        "url": "https://www.dawn.com/news/2048490/pti-assails-wheat-import-u-turn-as-govt-defends-policy",
         "method": "direct",
         "verified": false
       },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "ba1562dd4e27f601171903e2",
-      "title": "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire",
-      "discoveryUrl": "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire",
-      "source": "DAWN",
-      "published": "2026-11-30T08:02:40.000Z",
+      "published": "2026-12-02T03:12:16.000Z",
       "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "aef45fbc0b0d5c5d55e22b44",
-      "title": "The retirement nobody is saving for",
-      "discoveryUrl": "https://www.dawn.com/news/2048097/the-retirement-nobody-is-saving-for",
-      "source": "DAWN",
-      "published": "2026-11-30T07:25:39.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048097/the-retirement-nobody-is-saving-for",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "bd1ab4179ca801f989887c2c",
-      "title": "Lahore's AQI crosses 500 as city tops global pollution ranking",
-      "discoveryUrl": "https://www.dawn.com/news/2048099/lahores-aqi-crosses-500-as-city-tops-global-pollution-ranking",
-      "source": "DAWN",
-      "published": "2026-11-30T07:02:04.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048099/lahores-aqi-crosses-500-as-city-tops-global-pollution-ranking",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "df9f072af4f6f7957b5ec11a",
-      "title": "India parliament overhaul bill sparks opposition alarm",
-      "discoveryUrl": "https://www.dawn.com/news/2048096/india-parliament-overhaul-bill-sparks-opposition-alarm",
-      "source": "DAWN",
-      "published": "2026-11-30T06:24:33.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048096/india-parliament-overhaul-bill-sparks-opposition-alarm",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "ebe19471f64567b95db075c0",
-      "title": "Teacher in 'cardiac arrest' after South Korea school stabbing",
-      "discoveryUrl": "https://www.dawn.com/news/2048091/teacher-in-cardiac-arrest-after-south-korea-school-stabbing",
-      "source": "DAWN",
-      "published": "2026-11-30T05:27:39.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048091/teacher-in-cardiac-arrest-after-south-korea-school-stabbing",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "3be9a06e8ef2f5f7cad0f37c",
-      "title": "Launching civil society ‘movement’ for reforms, not a party, says Saad Rafique",
-      "discoveryUrl": "https://www.dawn.com/news/2047948/launching-civil-society-movement-for-reforms-not-a-party-says-saad-rafique",
-      "source": "DAWN",
-      "published": "2026-11-30T04:28:28.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2047948/launching-civil-society-movement-for-reforms-not-a-party-says-saad-rafique",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "aa5cd574a731e89e39339403",
-      "title": "Bilawal seeks National Party backing against referendum",
-      "discoveryUrl": "https://www.dawn.com/news/2048015/bilawal-seeks-national-party-backing-against-referendum",
-      "source": "DAWN",
-      "published": "2026-11-30T04:24:50.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048015/bilawal-seeks-national-party-backing-against-referendum",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "831440a49f255a6ab75f91fe",
-      "title": "Freelancers brought in $760m in four months, says Aurangzeb",
-      "discoveryUrl": "https://www.dawn.com/news/2048013/freelancers-brought-in-760m-in-four-months-says-aurangzeb",
-      "source": "DAWN",
-      "published": "2026-11-30T03:59:46.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048013/freelancers-brought-in-760m-in-four-months-says-aurangzeb",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "631e942d0019b726a25e947d",
-      "title": "PML-N to give its stance on new units ‘at right time’",
-      "discoveryUrl": "https://www.dawn.com/news/2048018/pml-n-to-give-its-stance-on-new-units-at-right-time",
-      "source": "DAWN",
-      "published": "2026-11-30T03:30:56.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048018/pml-n-to-give-its-stance-on-new-units-at-right-time",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "3bad3c997b42ba794d2d4d0b",
-      "title": "President summons NA session tomorrow",
-      "discoveryUrl": "https://www.dawn.com/news/2048016/president-summons-na-session-tomorrow",
-      "source": "DAWN",
-      "published": "2026-11-30T03:03:42.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048016/president-summons-na-session-tomorrow",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "76f9e9ce531a6a164102cefe",
-      "title": "President Zardari calls for commitment to constitutionalism",
-      "discoveryUrl": "https://www.dawn.com/news/2048009/president-zardari-calls-for-commitment-to-constitutionalism",
-      "source": "DAWN",
-      "published": "2026-11-30T02:57:22.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048009/president-zardari-calls-for-commitment-to-constitutionalism",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "e5fc346b7626fffff66b4409",
-      "title": "Ulema back birth spacing to tackle economic pressure",
-      "discoveryUrl": "https://www.dawn.com/news/2048011/ulema-back-birth-spacing-to-tackle-economic-pressure",
-      "source": "DAWN",
-      "published": "2026-11-30T02:52:54.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048011/ulema-back-birth-spacing-to-tackle-economic-pressure",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 6,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "3e10c5aaeefd2609539bcc5b",
-      "title": "AJK PM Iftikhar Gillani vows to oppose ‘unconstitutional methods’",
-      "discoveryUrl": "https://www.dawn.com/news/2048010/ajk-pm-iftikhar-gillani-vows-to-oppose-unconstitutional-methods",
-      "source": "DAWN",
-      "published": "2026-11-30T02:45:50.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048010/ajk-pm-iftikhar-gillani-vows-to-oppose-unconstitutional-methods",
-        "method": "direct",
-        "verified": false
-      },
       "aliasIds": [],
       "score": 6,
       "priority": "P3",

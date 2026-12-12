@@ -1,13 +1,54 @@
 {
-  "collectionRunId": "48913070096",
+  "collectionRunId": "48925043881",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T01:29:51.534903+00:00",
+  "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T02:20:52.039Z",
+  "generated": "2026-12-12T03:29:06.715Z",
   "cohort": "backlog",
   "page": 390,
-  "pages": 890,
+  "pages": 892,
   "queue": [
+    {
+      "id": "8b0b12e256c4bf1ec125541a",
+      "title": "Canada Ends Permit for Entry Without Port Checks - Wisevoter",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODNrbjg0elpjR285R3lySGhfRGdpZjJBOHY1UE5EYmRVM2ZSWU54M0wwbGVEMTMyTW9KbkRGaWI1RGd6ZFphZG5hM29hU0xzOElZanJFMDBxaF9XTUFuYkJfMHFqTjZDbG5YMkhVOWx0R3NuMXdqUkNuV1ltM0RuTGE0UUJvdkgta2tsRkRzaw?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-01T08:59:09.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODNrbjg0elpjR285R3lySGhfRGdpZjJBOHY1UE5EYmRVM2ZSWU54M0wwbGVEMTMyTW9KbkRGaWI1RGd6ZFphZG5hM29hU0xzOElZanJFMDBxaF9XTUFuYkJfMHFqTjZDbG5YMkhVOWx0R3NuMXdqUkNuV1ltM0RuTGE0UUJvdkgta2tsRkRzaw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
     {
       "id": "7d42032910fe190ba5522de2",
       "title": "Trump administration issues new warning to U.S. companies about risks in China - NBC News",
@@ -801,46 +842,6 @@
       },
       "signals": [
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "6af7ad0676de11c4dd1ea548",
-      "title": "Skillings Mining Review December 2026",
-      "discoveryUrl": "https://www.skillings.net/skillings-mining-review-december-2026/",
-      "source": "SKILLINGS",
-      "published": "2026-12-01T08:00:33.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.skillings.net/skillings-mining-review-december-2026/",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.skillings.net",
-        "discoveryDomain": "www.skillings.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
       ]
     }
   ]

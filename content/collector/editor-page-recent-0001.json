@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "48913070096",
+  "collectionRunId": "48925043881",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T01:29:51.534903+00:00",
+  "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T02:20:52.039Z",
+  "generated": "2026-12-12T03:29:06.715Z",
   "cohort": "recent",
   "page": 1,
-  "pages": 69,
+  "pages": 72,
   "queue": [
     {
       "id": "34f6b55e4621f0815680a3b0",
@@ -41,13 +41,73 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.17688099537037,
+        "timeliness": 19.08218375,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "9f048b987a8b167b0e2bb6ee",
+      "title": "Reko Diq Attack Exposes Pakistan’s Security Failure - Khaama Press",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40c09aelRBLXJvRkI3d294WmFsLXVmUmF5THFEZ1M1TzRUZWhFWWlheUhKSHhGOE5vNnNFSjNZR1VaeHA0emZQaFpYRTdTYXZvLU9icTV1NjNESzlCLU1OUUVDQTJUUzdsdERCSzlwVE1SWUZndkF6bDJtMmt2a00?oc=5",
+      "source": "Khaama Press",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40c09aelRBLXJvRkI3d294WmFsLXVmUmF5THFEZ1M1TzRUZWhFWWlheUhKSHhGOE5vNnNFSjNZR1VaeHA0emZQaFpYRTdTYXZvLU9icTV1NjNESzlCLU1OUUVDQTJUUzdsdERCSzlwVE1SWUZndkF6bDJtMmt2a00?oc=5"
+      },
+      "published": "2026-12-12T00:52:39.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 19.783248564814816,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "708afff0620e5a9edc93d830",
+        "ddc6017b0c00a404196c94b8",
+        "213c74ddeef0c246c292f8aa",
+        "6a9092b39079b4a6327957e1",
+        "75a52ec84bfea5fe595abe50",
+        "2bf90f363b440e23f07d280d",
+        "f9a4665a3b236080ddd36502",
+        "f9c9a8d101c4f5b818c1f2fa",
+        "3a1b1e2c3dfccd93694298bf",
+        "56aa4429425b8d137b93b214",
+        "fd565f63da16d0538fbe2412",
+        "9675072c6c66ece3a3f5d077",
+        "8a83bdfca5ba826e4970330f",
+        "a93965e63347fbc36112a67e",
+        "7f59ab94d2049ad72caf2e40",
+        "d14fb1aad368500fa782d835"
       ]
     },
     {
@@ -83,7 +143,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.497482847222223,
+        "timeliness": 19.402785601851853,
         "focus": 15,
         "sourceReliability": null
       },
@@ -93,6 +153,7 @@
       ],
       "crossLanguageReviewIds": [
         "708afff0620e5a9edc93d830",
+        "9f048b987a8b167b0e2bb6ee",
         "213c74ddeef0c246c292f8aa",
         "6a9092b39079b4a6327957e1",
         "75a52ec84bfea5fe595abe50",
@@ -104,6 +165,7 @@
         "fd565f63da16d0538fbe2412",
         "9675072c6c66ece3a3f5d077",
         "8a83bdfca5ba826e4970330f",
+        "983bda5cbc227cf500e434d9",
         "a93965e63347fbc36112a67e",
         "7f59ab94d2049ad72caf2e40",
         "d14fb1aad368500fa782d835"
@@ -142,7 +204,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.475793032407406,
+        "timeliness": 19.381095787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -171,8 +233,8 @@
         "2630d8ad60ed36e8369addd6",
         "72452f6041b3c41474a66862",
         "fb2bf840e80bdfc05b2f7b48",
-        "c9001d0117439437e1d056f7",
         "1977b12474d4e04ffc25a973",
+        "c9001d0117439437e1d056f7",
         "644db1dd6cf2a7cc0d088d87",
         "9112aa4ad90a371d9d39aa20",
         "73eab5902c8f34732284a7a5",
@@ -236,7 +298,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.38072358796296,
+        "timeliness": 19.286026342592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -279,7 +341,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.306093958333335,
+        "timeliness": 19.211396712962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -352,7 +414,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.179080069444446,
+        "timeliness": 19.084382824074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -401,7 +463,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.178871736111113,
+        "timeliness": 19.08417449074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -450,7 +512,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.078061550925927,
+        "timeliness": 18.983364305555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -493,7 +555,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.058825439814814,
+        "timeliness": 18.964128194444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -536,7 +598,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.01176525462963,
+        "timeliness": 18.91706800925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -579,7 +641,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.953686550925926,
+        "timeliness": 18.858989305555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -622,7 +684,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.87586247685185,
+        "timeliness": 18.78116523148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -668,7 +730,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.778431921296296,
+        "timeliness": 18.683734675925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -723,7 +785,7 @@
       "published": "2026-12-11T08:27:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 69,
+      "score": 68,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -742,7 +804,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.508987476851853,
+        "timeliness": 18.41429023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -785,7 +847,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.33361710648148,
+        "timeliness": 18.23891986111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -861,7 +923,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.326232847222222,
+        "timeliness": 18.231535601851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -903,13 +965,54 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.172714328703705,
+        "timeliness": 19.078017083333332,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "d99ec34ed175dade985ad860",
+      "title": "2 men posing as California cops accused of kidnapping victims for $100 million ransom - The Mercury News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZU8wMzY4X3NqbXB1cldBVFdHWkJaME4tVEI3MTF4OTlKaVdUb095Y0xPbEoycVpTc2FBRE14SW41U09FNWRyMy1UeFJqVzI2UlRTLTNEakVvUFV0QW50alZiUi00dUxRdEhXejFuUktram1lQnNjblR5Vm1yOFctNGRBQVlzSU5LdGNFek5ibFZqaEtCdDdhQXhpNlJFLS1kZk1EUUFLd2xKU2ZveDNFUk1IMm1oWVBjdVdud3lNYVVwN1E?oc=5",
+      "source": "The Mercury News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZU8wMzY4X3NqbXB1cldBVFdHWkJaME4tVEI3MTF4OTlKaVdUb095Y0xPbEoycVpTc2FBRE14SW41U09FNWRyMy1UeFJqVzI2UlRTLTNEakVvUFV0QW50alZiUi00dUxRdEhXejFuUktram1lQnNjblR5Vm1yOFctNGRBQVlzSU5LdGNFek5ibFZqaEtCdDdhQXhpNlJFLS1kZk1EUUFLd2xKU2ZveDNFUk1IMm1oWVBjdVdud3lNYVVwN1E?oc=5"
+      },
+      "published": "2026-12-11T19:03:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 19.297785601851853,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
       ]
     },
     {
@@ -945,7 +1048,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.111672662037037,
+        "timeliness": 19.016975416666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -983,88 +1086,6 @@
         "02d0503fb5dc0dec44d92aeb",
         "414c8c0c14a6cd6882dff517",
         "2e3b4b4d2569b49e63327b6c"
-      ]
-    },
-    {
-      "id": "3026e55c73d872da648751f2",
-      "title": "Outrage as outspoken Islamic cleric Sheikh Kiti is reportedly abducted in Kampala - Daily Monitor",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmZsNkpXQ1QtaDc1SlpFNkt0THdYTktzT3pCb3RMNXlhekI0eHoxaVZ1WG95em1qQ1Eyc0RiRFA1NDJiakc4NEI5UXVJU1N0cVA5Ul9Zb2NLbm9EV3hnWE4xWnp5VTc2WkJ5R1cwelg5TnlZU3IyQS12dEk1RlF2c2tnSk90T25BVUN4T3VsLU5fYS1sQUMxc0lSTGdEWVlreWJQbFd5cEp4b0hlNW1JTG5RbS1Rd0JpY21YaDQzZW11M3RYbjBmUWdraGhkZU5uWk5r?oc=5",
-      "source": "Daily Monitor",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmZsNkpXQ1QtaDc1SlpFNkt0THdYTktzT3pCb3RMNXlhekI0eHoxaVZ1WG95em1qQ1Eyc0RiRFA1NDJiakc4NEI5UXVJU1N0cVA5Ul9Zb2NLbm9EV3hnWE4xWnp5VTc2WkJ5R1cwelg5TnlZU3IyQS12dEk1RlF2c2tnSk90T25BVUN4T3VsLU5fYS1sQUMxc0lSTGdEWVlreWJQbFd5cEp4b0hlNW1JTG5RbS1Rd0JpY21YaDQzZW11M3RYbjBmUWdraGhkZU5uWk5r?oc=5"
-      },
-      "published": "2026-12-11T14:16:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 18.994843958333334,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
-      ]
-    },
-    {
-      "id": "16f37eb664eb5ced5adb3b2f",
-      "title": "Life Cannot Be Held Hostage: India Condemns Pak At UN For Weaponising Afghanistans Landlocked Status - ABP Live English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZWs1MDItUU5Zb0ZMSnhwajVIS0RIRngxUHdYbGpELURybW5qaVZMYXNtWDEwZ0ptVGxZT05UNEl0XzZRWHRBYi0tN2ZhdXVKRFhOaVBCMzBuOUNCNkFlX29ham1sYWVBM3lDYUUwdHU1SWNzNEdEdGUxdUFUN2FUdDBZUENicDFBajZxNm11a3hoajBkRTZ3RENYd2psNkt4WFo0ZE9EQW5JbThfWVBGWU42RUN1Yy1NZ0ZBQkQzUjVmRzNfU0xrd2JyYmtRTWQ0a2lvcUgyRTPSAdgBQVVfeXFMUGVrNTAyLVFOWW9GTEp4cGo1SEtESEZ4MVB3WGxqRC1Ecm1uamlWTGFzbVgxMGdKbVRsWU9OVDRJdF82UVh0QWItLTdmYXV1SkRYTmlQQjMwbjlDQjZBZV9vYWptbGFlQTN5Q2FFMHR1NUljczRHRHRlMXVBVDdhVHQwWVBDYnAxQWo2cTZtdWt4aGowZEU2d0RDWHdqbDZLeFhaNGRPREFuSW04X1lQRllONkVDdWMtTWdGQUJEM1I1ZkczX1NMa3dicmJrUU1kNGtpb3FIMkUz?oc=5",
-      "source": "ABP Live English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZWs1MDItUU5Zb0ZMSnhwajVIS0RIRngxUHdYbGpELURybW5qaVZMYXNtWDEwZ0ptVGxZT05UNEl0XzZRWHRBYi0tN2ZhdXVKRFhOaVBCMzBuOUNCNkFlX29ham1sYWVBM3lDYUUwdHU1SWNzNEdEdGUxdUFUN2FUdDBZUENicDFBajZxNm11a3hoajBkRTZ3RENYd2psNkt4WFo0ZE9EQW5JbThfWVBGWU42RUN1Yy1NZ0ZBQkQzUjVmRzNfU0xrd2JyYmtRTWQ0a2lvcUgyRTPSAdgBQVVfeXFMUGVrNTAyLVFOWW9GTEp4cGo1SEtESEZ4MVB3WGxqRC1Ecm1uamlWTGFzbVgxMGdKbVRsWU9OVDRJdF82UVh0QWItLTdmYXV1SkRYTmlQQjMwbjlDQjZBZV9vYWptbGFlQTN5Q2FFMHR1NUljczRHRHRlMXVBVDdhVHQwWVBDYnAxQWo2cTZtdWt4aGowZEU2d0RDWHdqbDZLeFhaNGRPREFuSW04X1lQRllONkVDdWMtTWdGQUJEM1I1ZkczX1NMa3dicmJrUU1kNGtpb3FIMkUz?oc=5"
-      },
-      "published": "2026-12-11T04:21:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 18.167529143518518,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
       ]
     }
   ]

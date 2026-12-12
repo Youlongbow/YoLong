@@ -1,13 +1,84 @@
 {
-  "collectionRunId": "48913070096",
+  "collectionRunId": "48925043881",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T01:29:51.534903+00:00",
+  "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T02:20:52.039Z",
+  "generated": "2026-12-12T03:29:06.715Z",
   "cohort": "backlog",
   "page": 153,
-  "pages": 890,
+  "pages": 892,
   "queue": [
+    {
+      "id": "3a432f633067beb96e735cab",
+      "title": "Balochistan: Five Killed, Two Injured in Shootings and Road Accident",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/11/balochistan-five-killed-two-injured-in-shootings-and-road-accident/",
+      "source": "TBP",
+      "published": "2026-11-28T15:23:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "b52ac8b29139b79ecc206354",
+      "title": "Somalia Says Airstrikes Kill Two Senior Al-Shabaab Commanders in Hiran Region - Horseed Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0RKRmtHeXo1aFRUelFuMV94RjhPOUdMMEFtQkhGbThwTFh2NUZuMXZ2S01wRHI3RDUybmg4clVKaFkyeG9iSGVZeXoxZ1hKZzAyOTdHMEc4UzdvdHgyV01XWHVSWUpYN1BROVRndUZqOEtoSWN6SFFfUGttQ3JhSmFQU2V2MUxjVE9KbHJsYzZrSV9OTGlYUWxIYUhDR1RxREZuck5HWjdtYm9WNzdN?oc=5",
+      "source": "Horseed Media",
+      "sourceHome": "https://horseedmedia.net",
+      "published": "2026-11-28T15:23:00+00:00",
+      "query": "Somalia security",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "horseedmedia.net",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
     {
       "id": "ee52db0ea9f525d41fbe05cb",
       "title": "Petrobras Halts Búzios Output After Lightning Strike as It Lines Up R$2.8 Billion Ethanol Stake - ad-hoc-news.de",
@@ -658,7 +729,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.955839328703703,
+        "timeliness": 13.861142083333334,
         "focus": 15,
         "sourceReliability": null
       },
@@ -699,96 +770,12 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 13.781163402777779,
+        "timeliness": 13.68646615740741,
         "focus": 15,
         "sourceReliability": null
       },
       "signals": [
         "priority-project"
-      ]
-    },
-    {
-      "id": "6d3b9ddd642dabeedf6f1459",
-      "title": "Congo Deports 42 Chinese Nationals After Mining Raids - Wisevoter",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWR5YUVOZmdYMkR6azBxazNmYXE0Y292UUI5U0I5ZTFfdjZpVVI5eHFMbFhybXlwdmlfZlJnMEZDVk1JTW56WjYtc0V2OGlmQ1VIWU15b1BaaENYYUpwZDRtZk5CY050UFNLblpCajRGNm1xZDRQeDhwdkJqMUFQVUpmRU1Bdi1Z?oc=5",
-      "source": "Wisevoter",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWR5YUVOZmdYMkR6azBxazNmYXE0Y292UUI5U0I5ZTFfdjZpVVI5eHFMbFhybXlwdmlfZlJnMEZDVk1JTW56WjYtc0V2OGlmQ1VIWU15b1BaaENYYUpwZDRtZk5CY050UFNLblpCajRGNm1xZDRQeDhwdkJqMUFQVUpmRU1Bdi1Z?oc=5"
-      },
-      "published": "2026-12-06T17:15:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 9.242320810185184,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "693edd553155340fa6c73587",
-      "title": "China–Philippines South China Sea Water Cannon Clash Raises New Questions Over US–China Trade and Indo-Pacific Shipping Security - Business Upturn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaE0zQ2RueldUWTVNRHR5TThLOVNyT3FNSktTTTRRcU1UVERWbHhSVG92RHRqNjlYU04takdONWhCYWFGU3pWcU9faVJSdEQyMGFCSE1qbFBkQldLcmdoZ1ZtVThhT0x3RGVUQ2JmcHFEVHlCa3dtU1NlWmFNVlZlaGRIZkd1S2ZaN1doOFlJemFZekxndGhyWjR3V3BhZExpWHZTaDlMOE9iZTktM0hZUHlvRDhHVzdtVHZQem85emU2MFZWLTB1NFRyVFhtMDd4OEhVRXNQNl9OckZfNGNaVHMxOWhIUHRES2Rnb214di1OU3RyV2x5X1U2ZmZFRlhScUlwcmNR?oc=5",
-      "source": "Business Upturn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaE0zQ2RueldUWTVNRHR5TThLOVNyT3FNSktTTTRRcU1UVERWbHhSVG92RHRqNjlYU04takdONWhCYWFGU3pWcU9faVJSdEQyMGFCSE1qbFBkQldLcmdoZ1ZtVThhT0x3RGVUQ2JmcHFEVHlCa3dtU1NlWmFNVlZlaGRIZkd1S2ZaN1doOFlJemFZekxndGhyWjR3V3BhZExpWHZTaDlMOE9iZTktM0hZUHlvRDhHVzdtVHZQem85emU2MFZWLTB1NFRyVFhtMDd4OEhVRXNQNl9OckZfNGNaVHMxOWhIUHRES2Rnb214di1OU3RyV2x5X1U2ZmZFRlhScUlwcmNR?oc=5"
-      },
-      "published": "2026-12-06T15:50:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 9.125214328703704,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry",
-        "chinese-interest"
       ]
     }
   ]
