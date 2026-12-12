@@ -3,51 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-12T19:07:37.740216+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T19:12:47.736Z",
+  "generated": "2026-12-12T19:17:34.141Z",
   "page": 273,
   "pages": 1146,
   "queue": [
-    {
-      "id": "a08f8199132b4f6ffea660e1",
-      "title": "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks - The Kyiv Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRF85N29LRUtMOW9qNXp0MlFnOWF6dDJMSEh5OWVDc0F5Q1pOdUlPSVZGYnhUcmtPVWhNMWlZMmhuRmNrQ0MzS25Ic05FWmNvaV9CNDFvdG9Kb1BQWDJvYmRpTERFRVdwbThyM203Q1pQWS1HajFfN0RqVkZ5LUg4cjd3QnlhZjhVdzM0aW1UcklJeWd0MzJSSUNJWUY1QlhENkVjdU1aSjhwREYwU2N5SHkycTE4UWdT?oc=5",
-      "source": "The Kyiv Independent",
-      "published": "2026-11-28T17:26:38.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRF85N29LRUtMOW9qNXp0MlFnOWF6dDJMSEh5OWVDc0F5Q1pOdUlPSVZGYnhUcmtPVWhNMWlZMmhuRmNrQ0MzS25Ic05FWmNvaV9CNDFvdG9Kb1BQWDJvYmRpTERFRVdwbThyM203Q1pQWS1HajFfN0RqVkZ5LUg4cjd3QnlhZjhVdzM0aW1UcklJeWd0MzJSSUNJWUY1QlhENkVjdU1aSjhwREYwU2N5SHkycTE4UWdT?oc=5"
-      },
-      "aliasIds": [],
-      "score": 25,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
     {
       "id": "1064e1d46639fa541134389a",
       "title": "Russia has attacked Ukrainian food processing plants 62 times this year - UA.NEWS",
@@ -819,7 +778,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 18.989566921296298,
+        "timeliness": 18.982749837962963,
         "focus": 15,
         "sourceReliability": null
       },
@@ -827,6 +786,44 @@
         "priority-project",
         "commentary"
       ]
+    },
+    {
+      "id": "fe690fa92577dce73bf15387",
+      "title": "SBCA directs immediate suspension of operations at Karachi building site after ground collapses under crane",
+      "discoveryUrl": "https://www.dawn.com/news/2050594/sbca-directs-immediate-suspension-of-operations-at-karachi-building-site-after-ground-collapses-under-crane",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050594/sbca-directs-immediate-suspension-of-operations-at-karachi-building-site-after-ground-collapses-under-crane",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-11T18:31:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 17.93629150462963,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
     }
   ]
 }
