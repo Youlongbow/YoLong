@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-12T03:26:52.241764+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T03:29:06.715Z",
+  "generated": "2026-12-12T04:04:16.702Z",
   "cohort": "backlog",
   "page": 116,
-  "pages": 892,
+  "pages": 893,
   "queue": [
+    {
+      "id": "673a2f7224f972b9ea016983",
+      "title": "视频： 无人机袭击了俄罗斯坦波夫火药厂 - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHRpc29nRlB3RXZxNVNXd05SczNVSTJScnJHY2xHdmp4U0VaZldXeGdYWHlrZ0tFWllQTW5JS2NublpyZlR2dDlTSjhGZWlqek44SlVYYzJaN0FMQkw2SEtWOXJaM2h3eHg4d2taMUlzck5TdHIydC11eDlKRkdmdldyUG1DS3VIT1l0ZG5ucXI?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHRpc29nRlB3RXZxNVNXd05SczNVSTJScnJHY2xHdmp4U0VaZldXeGdYWHlrZ0tFWllQTW5JS2NublpyZlR2dDlTSjhGZWlqek44SlVYYzJaN0FMQkw2SEtWOXJaM2h3eHg4d2taMUlzck5TdHIydC11eDlKRkdmdldyUG1DS3VIT1l0ZG5ucXI?oc=5"
+      },
+      "published": "2026-12-01T23:28:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "0aa4e5d2ce7c81fb8ce7752e",
       "title": "无人机袭击了俄罗斯坦波夫火药厂 - Mezha.net",
@@ -1086,54 +1128,6 @@
       ],
       "similarHeadlineIds": [
         "ad7d558f3aa307c1f86e88d1"
-      ]
-    },
-    {
-      "id": "ad7d558f3aa307c1f86e88d1",
-      "title": "10 Indians safe after drone attack on tanker in Strait of Hormuz - The Siasat Daily",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjRNaUg2T3pYZFZmbWY0UlFTV2NDdExSN05XcVdVYWZoV1JkN2ljWU1ZRmg3VnZNUjRPQlg1SjFFMjF6THJIWFVfTkpWRzNPc2FFaDA1a3YxTkFjOHVfcjkwVVJUaTREc1pDNjFuLVJOeXVEY1diVDdaNVBQT2xILVllZ1UxYmJoN0pjRkhnTzBQRWNDcGJteUh4VlI?oc=5",
-      "source": "The Siasat Daily",
-      "published": "2026-12-01T11:21:28.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjRNaUg2T3pYZFZmbWY0UlFTV2NDdExSN05XcVdVYWZoV1JkN2ljWU1ZRmg3VnZNUjRPQlg1SjFFMjF6THJIWFVfTkpWRzNPc2FFaDA1a3YxTkFjOHVfcjkwVVJUaTREc1pDNjFuLVJOeXVEY1diVDdaNVBQT2xILVllZ1UxYmJoN0pjRkhnTzBQRWNDcGJteUh4VlI?oc=5"
-      },
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "495391aeda41183933ef7a34"
-      ],
-      "similarHeadlineIds": [
-        "495391aeda41183933ef7a34"
       ]
     }
   ]
