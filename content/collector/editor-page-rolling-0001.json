@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-12T19:07:37.740216+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T19:17:34.141Z",
+  "generated": "2026-12-12T20:45:20.258Z",
   "cohort": "rolling",
   "page": 1,
-  "pages": 159,
+  "pages": 161,
   "queue": [
     {
       "id": "708afff0620e5a9edc93d830",
@@ -22,7 +22,7 @@
       "published": "2026-12-10T14:15:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 81,
+      "score": 80,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.580203541666666,
+        "timeliness": 15.458365787037037,
         "focus": 15,
         "sourceReliability": null
       },
@@ -145,7 +145,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.764763726851854,
+        "timeliness": 17.642925972222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -187,7 +187,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.160921134259258,
+        "timeliness": 15.03908337962963,
         "focus": 15,
         "sourceReliability": null
       },
@@ -231,7 +231,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.793374837962963,
+        "timeliness": 14.671537083333334,
         "focus": 15,
         "sourceReliability": null
       },
@@ -330,13 +330,83 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.628235949074075,
+        "timeliness": 15.506398194444444,
         "focus": 15,
         "sourceReliability": 5
       },
       "signals": [
         "priority-project",
         "violent-incident"
+      ]
+    },
+    {
+      "id": "ddc6017b0c00a404196c94b8",
+      "title": "Reko Diq Attack: Pakistan Mourns Loss of Lives - Pakistan Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmd3YVpZQkhabU92THUzcHNCS2ZyQUw3SXdNZGN6UERwVklJbnkwbnNld19Jc2g2MGJYaXFTZlp6UkdhTWxEVjFpbk00dXFUUnFmNnpzNXhlTU1KUjM5QXZvcjZUR0NoNnUxdzBINE1OZkhoeHVkUlg2a0c1S3hOTUZ6SjMzUFZzblU4V3dOYw?oc=5",
+      "source": "Pakistan Today",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmd3YVpZQkhabU92THUzcHNCS2ZyQUw3SXdNZGN6UERwVklJbnkwbnNld19Jc2g2MGJYaXFTZlp6UkdhTWxEVjFpbk00dXFUUnFmNnpzNXhlTU1KUjM5QXZvcjZUR0NoNnUxdzBINE1OZkhoeHVkUlg2a0c1S3hOTUZ6SjMzUFZzblU4V3dOYw?oc=5"
+      },
+      "published": "2026-12-11T20:18:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.963527824074074,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "9c505b8f3f3a8bbf5b709cb1",
+        "708afff0620e5a9edc93d830",
+        "0cf9e1f7f202b7f8c5d97bde",
+        "9915ebf4ab5576c8c365679a",
+        "838fcbde0ba048a07944866f",
+        "61568efb2aff74f22ed80a9c",
+        "9f048b987a8b167b0e2bb6ee",
+        "80fbcc2d74c4405fbb3e5d94",
+        "213c74ddeef0c246c292f8aa",
+        "6a9092b39079b4a6327957e1",
+        "75a52ec84bfea5fe595abe50",
+        "2bf90f363b440e23f07d280d",
+        "f9a4665a3b236080ddd36502",
+        "f9c9a8d101c4f5b818c1f2fa",
+        "3a1b1e2c3dfccd93694298bf",
+        "56aa4429425b8d137b93b214",
+        "fd565f63da16d0538fbe2412",
+        "f3b8594d5b2ba2e63a76273e",
+        "9675072c6c66ece3a3f5d077",
+        "8a83bdfca5ba826e4970330f",
+        "983bda5cbc227cf500e434d9",
+        "93d42a0080177bd21b29f995",
+        "a93965e63347fbc36112a67e",
+        "7f59ab94d2049ad72caf2e40",
+        "d14fb1aad368500fa782d835",
+        "5ab0693f891166363d9e9327"
       ]
     },
     {
@@ -372,7 +442,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.06214798611111,
+        "timeliness": 16.940310231481483,
         "focus": 15,
         "sourceReliability": null
       },
@@ -455,7 +525,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.976569282407407,
+        "timeliness": 15.854731527777778,
         "focus": 15,
         "sourceReliability": null
       },
@@ -558,7 +628,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.407819282407408,
+        "timeliness": 15.285981527777778,
         "focus": 15,
         "sourceReliability": null
       },
@@ -600,7 +670,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.726291504629629,
+        "timeliness": 14.604453750000001,
         "focus": 15,
         "sourceReliability": null
       },
@@ -648,7 +718,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.720643356481482,
+        "timeliness": 14.59880560185185,
         "focus": 15,
         "sourceReliability": null
       },
@@ -661,48 +731,6 @@
       ],
       "similarHeadlineIds": [
         "0cf34e40e72f2f04e513ce9f"
-      ]
-    },
-    {
-      "id": "be473c87855e1cc3e92f7338",
-      "title": "UK foreign secretary condemns Reko Diq attack in telephone conversation with DPM Dar - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUZ1dFhSM25UME5FOFBUeTJhT0E0c3lBY3BaUnZIaE1IeXJvU3FQcnJ1Y29QU2QwTlhTRDdYV0FnTDY1M1psWGtJdEZ3RGhKMGh6MjBpTzR3eXM3Vk5tY0VhVzBfQXRidFREcHZmSXE1N0xHX283Skprak01YlpFZWU0Ty1GeENzT1MtcGY0a0dBSVBzTG1QclJFZV9rQjN4N2lybGs0MGVtdDVQMFJkWllHQTY1OENDc1RvSlhR?oc=5",
-      "source": "The Express Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUZ1dFhSM25UME5FOFBUeTJhT0E0c3lBY3BaUnZIaE1IeXJvU3FQcnJ1Y29QU2QwTlhTRDdYV0FnTDY1M1psWGtJdEZ3RGhKMGh6MjBpTzR3eXM3Vk5tY0VhVzBfQXRidFREcHZmSXE1N0xHX283Skprak01YlpFZWU0Ty1GeENzT1MtcGY0a0dBSVBzTG1QclJFZV9rQjN4N2lybGs0MGVtdDVQMFJkWllHQTY1OENDc1RvSlhR?oc=5"
-      },
-      "published": "2026-12-09T19:36:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.027310023148146,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
       ]
     },
     {
@@ -719,7 +747,7 @@
       "published": "2026-12-11T01:17:48.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 72,
+      "score": 71,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -738,7 +766,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.500759097222222,
+        "timeliness": 16.37892134259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -783,7 +811,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.677333171296297,
+        "timeliness": 15.555495416666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -828,7 +856,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.404694282407409,
+        "timeliness": 15.282856527777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -870,7 +898,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.680805393518519,
+        "timeliness": 14.558967638888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -878,6 +906,154 @@
         "personnel-security",
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "5204d9a4b454fd831b18b450",
+      "title": "Eyewitness video captures drone strike in Russia's Bryansk as Ukraine reels from Russian attack - The Australian",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTVM2bk5yMjJ1Z2s2M0xVMS1NYWhVaFR4Z1dxcDNMN3ItS3cwQWZkY1lGVzctRTVlNTk2cTFqNEMxNUtubmpLSnNDQjRpTGRIVWx6OEdxY0plaEJBOFROMnJOcWhTR0VZenEwUE1PUFZOWU1SNjdGXzBURkl2Si1ZSHZIdFBnWVZDSmFyM0Jjbml6M2JDRFEzdmQ5c1lJdnJUYkJWS2lCZ3BTdG1NRHFCVTdpWGxqREVFZlJQa2g1VjhCQVRlYktpYTNqeTcyUnZMeXduNzFXVzRSdTFUTU9mbHRZalc1NnhOV3RmblRvU3laODBybXhKd3d1aGxhTk1z?oc=5",
+      "source": "The Australian",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTVM2bk5yMjJ1Z2s2M0xVMS1NYWhVaFR4Z1dxcDNMN3ItS3cwQWZkY1lGVzctRTVlNTk2cTFqNEMxNUtubmpLSnNDQjRpTGRIVWx6OEdxY0plaEJBOFROMnJOcWhTR0VZenEwUE1PUFZOWU1SNjdGXzBURkl2Si1ZSHZIdFBnWVZDSmFyM0Jjbml6M2JDRFEzdmQ5c1lJdnJUYkJWS2lCZ3BTdG1NRHFCVTdpWGxqREVFZlJQa2g1VjhCQVRlYktpYTNqeTcyUnZMeXduNzFXVzRSdTFUTU9mbHRZalc1NnhOV3RmblRvU3laODBybXhKd3d1aGxhTk1z?oc=5"
+      },
+      "published": "2026-12-11T20:03:06.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.94183800925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "8a89432e17b7d0f96bdb48ee",
+        "7734c9bba1a7c0bd064288eb",
+        "00f8196e6db72f4524556834",
+        "a06308e9ff6de8959f53ae03",
+        "cf8d91a939047e2f8cf3032e",
+        "ee389c843271436980a9feaf",
+        "d449af7fb388789a1c91b188",
+        "81c7068e67e05cf9d8379712",
+        "01343fe47192d0c13304bc89",
+        "0dc36cb7bc14db97d062be2a",
+        "3a1fe6191fc53657b7fbdca7",
+        "89f0d2d9bbbfc4c0c36215cd",
+        "c10cd21a05e38193f53254c1",
+        "b664aedfe7ae0e18d5859f0c",
+        "aba073b5d11a117de31cea68",
+        "935b67538da94222d460ba64",
+        "4572bbbab87bf25e3b5e292e",
+        "2630d8ad60ed36e8369addd6",
+        "0c9e85ded5e6798bde80e53c",
+        "72452f6041b3c41474a66862",
+        "e9026a0225599f1af47e1e11",
+        "fb2bf840e80bdfc05b2f7b48",
+        "c9001d0117439437e1d056f7",
+        "1977b12474d4e04ffc25a973",
+        "644db1dd6cf2a7cc0d088d87",
+        "9112aa4ad90a371d9d39aa20",
+        "73eab5902c8f34732284a7a5",
+        "28ce0de34b458a39e4a1606d",
+        "99f42d864679fb3a70910f02",
+        "9ffa8013a8ade7867975f041",
+        "76c4e7e0c91a9c99be99fb1f",
+        "361e4180e9d2861c2a78e274",
+        "db679bb4c8a579822b014dca",
+        "bbddab694b82ae851b0b1ab1",
+        "9fee08d6ae94b95a307ebca0",
+        "7eee795c7235e0514ba08152",
+        "2b1b753620fe3b3fc0450815",
+        "9d197e2ea7ce07c6e3d340cd",
+        "5599c9902719782f19b46763",
+        "e9bd311ca3ba71e8e9733e52",
+        "7d52c9709545544e8252811d",
+        "089a293398a6d2dd94cbe982",
+        "17b69cd432738ba1fe6512ed",
+        "3ccc70a348c3320775d81324",
+        "15e3bafe34d1cb1a1a897f66",
+        "312a31d45a441ec88308710a",
+        "296b391056a264553897e71c",
+        "744c1f16e13b9138f1450201",
+        "7671d52ef756582646434f80",
+        "7227af6b67623b3aa91e2e6e",
+        "1f703565c80130bbe438d829",
+        "414bf044645156d835ac351e",
+        "ea7b5708a528ad0ec6fd3431",
+        "ba774b5b180719007bc71c13",
+        "4e46180a72e6f24dd4dde837",
+        "dea8acb3817a06768bf8f4d3",
+        "2c075e1d44920d7f5fdac73b",
+        "02d0503fb5dc0dec44d92aeb",
+        "414c8c0c14a6cd6882dff517",
+        "2e3b4b4d2569b49e63327b6c"
+      ]
+    },
+    {
+      "id": "47fa974b1d7281c389247bac",
+      "title": "Belarusian truck driver killed in drone strike in Russia - Позірк",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GWUFnb2FNdE1zNlBVWUYwMjNGWVFiUE5NYW1CYnpEVXVkVUd2VV9jWUJDS2RKUXF4RXVJWjFjcDZycGxWZW1DM3ZHeXh3Zw?oc=5",
+      "source": "Позірк",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GWUFnb2FNdE1zNlBVWUYwMjNGWVFiUE5NYW1CYnpEVXVkVUd2VV9jWUJDS2RKUXF4RXVJWjFjcDZycGxWZW1DM3ZHeXh3Zw?oc=5"
+      },
+      "published": "2026-12-11T19:20:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.882740787037037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -913,7 +1089,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.968606319444444,
+        "timeliness": 17.846768564814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -956,7 +1132,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.893976689814814,
+        "timeliness": 17.772138935185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1036,7 +1212,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.766962800925924,
+        "timeliness": 17.645125046296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1050,98 +1226,6 @@
       ],
       "similarHeadlineIds": [
         "e45826c15bd5e2eaffe20b6a"
-      ]
-    },
-    {
-      "id": "e45826c15bd5e2eaffe20b6a",
-      "title": "#Video_News:- We only found the head and buried it’: Four killed, five injured in drone strike on family home in Southern Oromia \n\nwatch - Facebook",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaWd1ZG1NQjZzclFZQUM3UlRHZlgzZjM3UV9odzMtc0FlTVhwN3ZjdVh3U1BIWG9RTklRbmFWbllSZDNtUV9DN3lHWWpBR3BZWjExTm9NU1RaY3pBbTIxNGVpeE1qLUxfaVhlRTFGUzB4SzVsTEN3bEtIaE44U0VQWDBtNkpMdVk0cUV2ZlhqMkRkVk9LV1g2Wkh3Qms5ZGtzaDNZQmhvaUNUSktzSXlqLTNlNEpmbHN3QUZnem4yRGFob3c2eERWTGhKRllveVBWSTdqVkZFYzRhZWQwV3cyRw?oc=5",
-      "source": "Facebook",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaWd1ZG1NQjZzclFZQUM3UlRHZlgzZjM3UV9odzMtc0FlTVhwN3ZjdVh3U1BIWG9RTklRbmFWbllSZDNtUV9DN3lHWWpBR3BZWjExTm9NU1RaY3pBbTIxNGVpeE1qLUxfaVhlRTFGUzB4SzVsTEN3bEtIaE44U0VQWDBtNkpMdVk0cUV2ZlhqMkRkVk9LV1g2Wkh3Qms5ZGtzaDNZQmhvaUNUSktzSXlqLTNlNEpmbHN3QUZnem4yRGFob3c2eERWTGhKRllveVBWSTdqVkZFYzRhZWQwV3cyRw?oc=5"
-      },
-      "published": "2026-12-11T16:29:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 68,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.76675446759259,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "f38ec69165947ea96d8423bf"
-      ],
-      "similarHeadlineIds": [
-        "f38ec69165947ea96d8423bf"
-      ]
-    },
-    {
-      "id": "e489c0ad800870ba6ca0d095",
-      "title": "News: ‘We only found the head and buried it’: Four killed, five injured in drone strike on family home in Southern #Oromia's #Guji \n\nFour members of a 10-person family, including a mother and two children, were killed and five others severely injured in army drone strike on their home in #Uraga District, Guji, in southern Oromia, local residents told #Addis_Standard. The remaining family member, a woman, escaped without injury.\n\nThe strike reportedly occurred earlier on Tuesday December 8 at aro",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLUJrNnVJbW92ZFZpMi1LUzFidTlkLUJwT3BReXhOdlU1YWRQVE83RXVGblloQ19XQWtJdXRCSzVaUy0zV2dHaWtfWV9hQjhtdmpqeks2Q1JXcTV1cHVDdlh5bGFoYWwxSUU4ckFqX25ySGpWQUdQZGJISHlCRDEwVkJmNlBkUDRkLUY5WlFORmw1Tk93Y1RwcXQtam9paUoxRFV2TEZqeDY0TmVRT0F4V2hFdHFiUFBQcDl0STJ6ZUJjSTlibEtpQ3BPQm5ZUVMyNVg4ZXlJU2VXdGU3YVI5SA?oc=5",
-      "source": "Facebook",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLUJrNnVJbW92ZFZpMi1LUzFidTlkLUJwT3BReXhOdlU1YWRQVE83RXVGblloQ19XQWtJdXRCSzVaUy0zV2dHaWtfWV9hQjhtdmpqeks2Q1JXcTV1cHVDdlh5bGFoYWwxSUU4ckFqX25ySGpWQUdQZGJISHlCRDEwVkJmNlBkUDRkLUY5WlFORmw1Tk93Y1RwcXQtam9paUoxRFV2TEZqeDY0TmVRT0F4V2hFdHFiUFBQcDl0STJ6ZUJjSTlibEtpQ3BPQm5ZUVMyNVg4ZXlJU2VXdGU3YVI5SA?oc=5"
-      },
-      "published": "2026-12-11T15:16:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 68,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.66594428240741,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
