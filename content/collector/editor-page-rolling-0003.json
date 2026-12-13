@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-13T09:50:46.311918+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-13T09:52:47.780Z",
+  "generated": "2026-12-13T10:31:01.501Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 163,
+  "pages": 161,
   "queue": [
     {
       "id": "789694ce0e61292a73e4b795",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.354614421296297,
+        "timeliness": 14.301521898148149,
         "focus": 10,
         "sourceReliability": null
       },
@@ -49,47 +49,6 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "edaef8cd2da615ca4fc479e0",
-      "title": "US says 2 killed in strike on alleged drug-smuggling vessel in Pacific",
-      "discoveryUrl": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-11T16:24:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.54503108796296,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
       ]
     },
     {
@@ -125,12 +84,53 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.764799606481482,
+        "timeliness": 16.711707083333334,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "edaef8cd2da615ca4fc479e0",
+      "title": "US says 2 killed in strike on alleged drug-smuggling vessel in Pacific",
+      "discoveryUrl": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-11T16:24:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 62,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 16.491938564814816,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
       ]
     },
     {
@@ -166,7 +166,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.483989421296297,
+        "timeliness": 16.43089689814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -249,7 +249,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.367160717592593,
+        "timeliness": 16.314068194444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -290,7 +290,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.301257939814814,
+        "timeliness": 16.248165416666666,
         "focus": 10,
         "sourceReliability": null
       },
@@ -333,7 +333,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.850146828703704,
+        "timeliness": 15.797054305555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -379,7 +379,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.82158201388889,
+        "timeliness": 15.768489490740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -425,7 +425,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.812646828703704,
+        "timeliness": 15.759554305555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -449,7 +449,7 @@
       "published": "2026-12-11T04:21:09.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 61,
+      "score": 60,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -468,7 +468,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.539845902777778,
+        "timeliness": 15.48675337962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -490,8 +490,8 @@
       "published": "2026-12-10T16:02:57.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
@@ -509,7 +509,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.514568125,
+        "timeliness": 14.461475601851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -550,7 +550,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.199915347222223,
+        "timeliness": 14.146822824074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -591,7 +591,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.188410717592593,
+        "timeliness": 14.135318194444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -638,7 +638,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.186327384259258,
+        "timeliness": 14.13323486111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -679,7 +679,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.16007738425926,
+        "timeliness": 14.106984861111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -691,6 +691,51 @@
       ],
       "similarHeadlineIds": [
         "b1503bb34bcebbf7324cc9e9"
+      ]
+    },
+    {
+      "id": "8f68700b96f340aab5af278c",
+      "title": "Russian Drone Strike On Parking Lot In Dnipro Injures Three - MENAFN.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkduMXlxMnBoUXllQl9UcmJfbU96TlBUMW1yWWVRNm9TWU9QdmQ0UjdMU19NWGFyeWxEc1lkX3RuS2JSM0h6c0lQRVBjVndnMk5NT0k3ckNkTWJrU09JMVlWUnpmNU83dWRXQlhIaDhwRkZ4ZS05WTdjdXo4R0Q0a19tODk2cjR1R20zcUpWRTNJVlE?oc=5",
+      "source": "MENAFN.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkduMXlxMnBoUXllQl9UcmJfbU96TlBUMW1yWWVRNm9TWU9QdmQ0UjdMU19NWGFyeWxEc1lkX3RuS2JSM0h6c0lQRVBjVndnMk5NT0k3ckNkTWJrU09JMVlWUnpmNU83dWRXQlhIaDhwRkZ4ZS05WTdjdXo4R0Q0a19tODk2cjR1R20zcUpWRTNJVlE?oc=5"
+      },
+      "published": "2026-12-12T10:03:41.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.96249412037037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "9843c00fb4299ad965e6a087"
       ]
     },
     {
@@ -726,7 +771,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.991026458333334,
+        "timeliness": 17.937933935185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -768,7 +813,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.975748680555554,
+        "timeliness": 17.922656157407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -813,7 +858,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.69135053240741,
+        "timeliness": 17.63825800925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -836,48 +881,6 @@
       "published": "2026-12-12T04:24:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.54380423611111,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "70cd8c6b6d85eb6652b76693",
-      "title": "Iran strikes Fujairah oil zone as UAE intercepts missiles and shifts schools online - News On AIR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbm9JZlhHcW03Nk9GZE9XREFTczdLT2FUVlc4WlRyQVlKOTktaEtEQ09WMkVMcGhETE1qTk5jaV9ic2c2U3JvNDVGUW1YQmpyMzQ0ZXJHc1FrMWdXbHpDOWVEZ2l5Y0xXSGpELUx5MlVUX2M0LU1PTmxadTVUTHMzOWNvQlJENkFPWWtzSnhJMjQzbFhLdHY1cjlhWTdVd09Za01GeWlhN0RSM3JheEE?oc=5",
-      "source": "News On AIR",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbm9JZlhHcW03Nk9GZE9XREFTczdLT2FUVlc4WlRyQVlKOTktaEtEQ09WMkVMcGhETE1qTk5jaV9ic2c2U3JvNDVGUW1YQmpyMzQ0ZXJHc1FrMWdXbHpDOWVEZ2l5Y0xXSGpELUx5MlVUX2M0LU1PTmxadTVUTHMzOWNvQlJENkFPWWtzSnhJMjQzbFhLdHY1cjlhWTdVd09Za01GeWlhN0RSM3JheEE?oc=5"
-      },
-      "published": "2026-12-12T01:58:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
       "score": 57,
       "priority": "P2",
       "priorityOverride": false,
@@ -896,14 +899,14 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 15,
-        "impact": 25,
-        "timeliness": 17.341720902777777,
-        "focus": 0,
+        "impact": 15,
+        "timeliness": 17.490711712962963,
+        "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
-        "industry"
+        "drone-attack-lead"
       ]
     }
   ]
