@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "49043161168",
+  "collectionRunId": "49052794074",
   "trialId": null,
-  "collectionObservedAt": "2026-12-13T00:03:08.747201+00:00",
+  "collectionObservedAt": "2026-12-13T01:51:31.837863+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-13T00:41:22.121Z",
+  "generated": "2026-12-13T01:55:23.076Z",
   "page": 58,
-  "pages": 1159,
+  "pages": 1163,
   "queue": [
     {
       "id": "7a283cb6d81dcfe1eef647c9",
@@ -39,7 +39,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.64336398148148,
+        "timeliness": 7.540567986111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.9667204629629644,
+        "timeliness": 2.863924467592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -126,7 +126,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 2.8607482407407403,
+        "timeliness": 2.7579522453703724,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 2.833757500000001,
+        "timeliness": 2.7309615046296294,
         "focus": 0,
         "sourceReliability": null
       },
@@ -208,7 +208,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 2.6191047222222217,
+        "timeliness": 2.5163087268518503,
         "focus": 0,
         "sourceReliability": null
       },
@@ -249,7 +249,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.6096602777777775,
+        "timeliness": 2.5068642824074097,
         "focus": 10,
         "sourceReliability": null
       },
@@ -292,7 +292,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 2.60463712962963,
+        "timeliness": 2.5018411342592586,
         "focus": 10,
         "sourceReliability": null
       },
@@ -303,23 +303,63 @@
       ]
     },
     {
-      "id": "d5ab34d6c8c288894a0bc330",
-      "title": "In Russia, defense industry facilities and port infrastructure came under drone attack - Курс України",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVF85VTNMWXdNVk01RWRsWGJjSm45d2RWTzRCTVNkVm1SZ013bG9Xdnd3WkJWaG5OUHlpSkk3YjE0Y3pXMVY2QzAwNE9lb0JEbkxGb2Y0WDczS1ZLV1hFb1FGeG8wejNNWjFXelBpNGFCQlR6eWNIcU9LOGluTUYwWkU1UFJHZXJpNF9Kb3c0VE5KSUlfUXU3WTI5SEI3MnNWNEoyMThvR1dib1NHWWJ0MlJZUVczZGZ2bnpDNE5QcHN0c3VWc2d2Y2hVZFk5Qmo4V21talVMaw?oc=5",
-      "source": "Курс України",
+      "id": "e22b3000ee9bd7f3c8119bdf",
+      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-11T19:44:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.48471150462963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "ed6b04bca2c2238c31256a71",
+      "title": "Eisenkot vows to serve all Israelis; CENTCOM: Blockade costs Iran $35B+ TV7 Israel News - 11 Dec. - TV7 Israel News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RcDZHc3NnNlRSZGFqMlF5QXVUbUl2UzBPcjRKbW9FNXlza1VRNTJKc3I3MGtvVC12NzB6NmFiSDJodXVDUTJNYnFSMUNXZzBKTDJvcExxN2Y4cHp3SEsxbmdkWDJHZUdSUy1hdDdrSG52OXJjU0Fr?oc=5",
+      "source": "TV7 Israel News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVF85VTNMWXdNVk01RWRsWGJjSm45d2RWTzRCTVNkVm1SZ013bG9Xdnd3WkJWaG5OUHlpSkk3YjE0Y3pXMVY2QzAwNE9lb0JEbkxGb2Y0WDczS1ZLV1hFb1FGeG8wejNNWjFXelBpNGFCQlR6eWNIcU9LOGluTUYwWkU1UFJHZXJpNF9Kb3c0VE5KSUlfUXU3WTI5SEI3MnNWNEoyMThvR1dib1NHWWJ0MlJZUVczZGZ2bnpDNE5QcHN0c3VWc2d2Y2hVZFk5Qmo4V21talVMaw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RcDZHc3NnNlRSZGFqMlF5QXVUbUl2UzBPcjRKbW9FNXlza1VRNTJKc3I3MGtvVC12NzB6NmFiSDJodXVDUTJNYnFSMUNXZzBKTDJvcExxN2Y4cHp3SEsxbmdkWDJHZUdSUy1hdDdrSG52OXJjU0Fr?oc=5"
       },
-      "published": "2026-12-04T06:45:00.000Z",
+      "published": "2026-12-11T19:32:54.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 48,
+      "score": 47,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "backlog",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -333,16 +373,55 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 2.5054936111111097,
-        "focus": 10,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.469225393518517,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "6bbe096e9df9baf320d41586",
+      "title": "Shafaq News..Iranian students protest university closures - شفق نيوز",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVy1zU0xfWTEzZ24yU2ExNmtkbC1SX0R3WUVnMXBWSjFEOGVtQ0lPZzZBSVoxWlVGeVJxOFlJSzQwbmRLUXA1MUFyMjVPU0pQSl9ZSEtXZkxXTVJ4dmMxUzNsbzZua0dXYi02eGNNczZCSXZqdTNWemZNTU1xZGFUaWtNVkk?oc=5",
+      "source": "شفق نيوز",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVy1zU0xfWTEzZ24yU2ExNmtkbC1SX0R3WUVnMXBWSjFEOGVtQ0lPZzZBSVoxWlVGeVJxOFlJSzQwbmRLUXA1MUFyMjVPU0pQSl9ZSEtXZkxXTVJ4dmMxUzNsbzZua0dXYi02eGNNczZCSXZqdTNWemZNTU1xZGFUaWtNVkk?oc=5"
+      },
+      "published": "2026-12-11T18:58:39.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.421655949074076,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -377,7 +456,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.478896388888888,
+        "timeliness": 17.37610039351852,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -418,7 +497,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.467553796296297,
+        "timeliness": 17.364757800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -459,7 +538,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.4556325,
+        "timeliness": 17.35283650462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -500,7 +579,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.451326944444446,
+        "timeliness": 17.348530949074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -540,7 +619,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.44412787037037,
+        "timeliness": 17.341331875,
         "focus": 0,
         "sourceReliability": null
       },
@@ -581,7 +660,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.427322314814816,
+        "timeliness": 17.324526319444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -622,7 +701,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.40614175925926,
+        "timeliness": 17.30334576388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -669,7 +748,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.401326944444445,
+        "timeliness": 17.298530949074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -710,7 +789,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.3981325,
+        "timeliness": 17.29533650462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -757,7 +836,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.37373435185185,
+        "timeliness": 17.27093835648148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -765,88 +844,6 @@
         "operational-disruption",
         "industry",
         "commentary"
-      ]
-    },
-    {
-      "id": "894766d11ce14b61ed54c6c0",
-      "title": "Zelensky, Rutte discuss air defense missile shortages, Starshield disruptions - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN2gtNjVkYnpJQnRHSjJaZmt2dnNERWZzVW5URTVZZWVRRU1vQXFmaEZsUkxjbXlraVc3Q2NFd3RNSUpDTnMxWTdYNENIdDRua1ZienR2U19ZRzdMVHRSWUp3Wll2MGpaNXFBaFNZREJiNElEb2Z3dERiZlVOd2R3bTM2dmVPUEwxeV8xTTg1c0Q3c0FGWTN6S0tibFJLb3paSzJUTDNVYXRKbmctQVJCOTBCU0hON2FnaDFDcjJlNTJCUlXSAcgBQVVfeXFMT3p1X09JQThHS25lN2xnS3JhTlQteUVydFlQVWF4b0dmNmx4aTdRQUlYZVA3aFplZ21ELTU5OWExTGppaU4yR3lzMkVDMUthZTlHa2JqRFFMdnlFVllUUWRoUWZ6NnpLRGRRc2JOWEZwRFZNMW1ReXVLa2pVOGs0aThFeEtnMEYxUFl6ZjhiME9xTmYyTVA3ZlNBOGd3NkZuQXY1dGxsSmRYemc3MkktVTc5SW05NktMWmQzLVRSSlA4SUIwYW45aDI?oc=5",
-      "source": "Ukrinform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN2gtNjVkYnpJQnRHSjJaZmt2dnNERWZzVW5URTVZZWVRRU1vQXFmaEZsUkxjbXlraVc3Q2NFd3RNSUpDTnMxWTdYNENIdDRua1ZienR2U19ZRzdMVHRSWUp3Wll2MGpaNXFBaFNZREJiNElEb2Z3dERiZlVOd2R3bTM2dmVPUEwxeV8xTTg1c0Q3c0FGWTN6S0tibFJLb3paSzJUTDNVYXRKbmctQVJCOTBCU0hON2FnaDFDcjJlNTJCUlXSAcgBQVVfeXFMT3p1X09JQThHS25lN2xnS3JhTlQteUVydFlQVWF4b0dmNmx4aTdRQUlYZVA3aFplZ21ELTU5OWExTGppaU4yR3lzMkVDMUthZTlHa2JqRFFMdnlFVllUUWRoUWZ6NnpLRGRRc2JOWEZwRFZNMW1ReXVLa2pVOGs0aThFeEtnMEYxUFl6ZjhiME9xTmYyTVA3ZlNBOGd3NkZuQXY1dGxsSmRYemc3MkktVTc5SW05NktMWmQzLVRSSlA4SUIwYW45aDI?oc=5"
-      },
-      "published": "2026-12-11T16:48:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.343433425925927,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "87b878476c71a43fcd2c57d6",
-      "title": "STS Trade Carries On Despite Gulf Of Oman Strikes - www.mees.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0ZkSGNEaGJJRlJubGNJLVJqRHZKdWI2SHBaMDJGb25oS21YM3NCOGI0cE8wa2w4QXZuM3pIal9XQVA4YmV6V1hBZVBCTzJjQXFjWGhfMFhmZ3kwcGJTekdmNFQwRDVkZjdWc0xEc2Rkamw1Q3hFNVlsUm12T3NuNWxnVzlpUTRKV0MzMGVraUtiZ0JVTThLNkFVbjlERks2TWR4ekRjWEhGb1YyekZVX3lydHhfZFhRdWx1ZXk2YjdMeVppWEVvUHdJVTladndNbkE?oc=5",
-      "source": "www.mees.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0ZkSGNEaGJJRlJubGNJLVJqRHZKdWI2SHBaMDJGb25oS21YM3NCOGI0cE8wa2w4QXZuM3pIal9XQVA4YmV6V1hBZVBCTzJjQXFjWGhfMFhmZ3kwcGJTekdmNFQwRDVkZjdWc0xEc2Rkamw1Q3hFNVlsUm12T3NuNWxnVzlpUTRKV0MzMGVraUtiZ0JVTThLNkFVbjlERks2TWR4ekRjWEhGb1YyekZVX3lydHhfZFhRdWx1ZXk2YjdMeVppWEVvUHdJVTladndNbkE?oc=5"
-      },
-      "published": "2026-12-11T15:01:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.194822314814814,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
       ]
     }
   ]
