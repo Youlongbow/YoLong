@@ -740,8 +740,8 @@
       "recovery_run_id": "49080226878"
     }
   },
-  "observed_at": "2026-12-13T22:13:13.654686+00:00",
-  "watchdog_run_id": "49170812487",
+  "observed_at": "2026-12-13T23:34:10.751733+00:00",
+  "watchdog_run_id": "49179153268",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -3730,6 +3730,14 @@
       "failed_run_id": "49080226878",
       "recovery_id": "observed-49080226878",
       "failed_at": "2026-12-13T07:08:16Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:49176553397": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "49176553397",
+      "recovery_id": "observed-49176553397",
+      "failed_at": "2026-12-13T23:05:50Z",
       "status": "failure_observed",
       "completion_verified": false
     }
