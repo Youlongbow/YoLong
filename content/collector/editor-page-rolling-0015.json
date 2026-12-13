@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-13T20:55:22.159778+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-13T21:00:34.229Z",
+  "generated": "2026-12-13T22:07:08.830Z",
   "cohort": "rolling",
   "page": 15,
-  "pages": 160,
+  "pages": 159,
   "queue": [
     {
       "id": "acce7c3a45bf2517b22ccb30",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.86255446759259,
+        "timeliness": 17.769991087962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -81,7 +81,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.834637800925925,
+        "timeliness": 17.742074421296294,
         "focus": 0,
         "sourceReliability": null
       },
@@ -122,7 +122,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.79517020833333,
+        "timeliness": 17.702606828703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -163,7 +163,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.682971134259258,
+        "timeliness": 17.59040775462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -204,7 +204,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.681860023148147,
+        "timeliness": 17.58929664351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -245,7 +245,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.676304467592594,
+        "timeliness": 17.583741087962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -286,7 +286,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.645748912037035,
+        "timeliness": 17.553185532407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -326,12 +326,98 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.643040578703705,
+        "timeliness": 17.550477199074074,
         "focus": 0,
         "sourceReliability": 5
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "4040dd2fee783a5ebe42b098",
+      "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+      "discoveryUrl": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T10:26:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 48,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.027491087962964,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "similarHeadlineIds": [
+        "ddd836302827f0e2ae2b681c"
+      ]
+    },
+    {
+      "id": "ddd836302827f0e2ae2b681c",
+      "title": "Cop martyred, child injured as gunmen attack on polio security team in KP's Bajaur",
+      "discoveryUrl": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-on-polio-security-team-in-kps-bajaur",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-on-polio-security-team-in-kps-bajaur",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T08:06:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 48,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 16.833139236111112,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "similarHeadlineIds": [
+        "4040dd2fee783a5ebe42b098"
       ]
     },
     {
@@ -348,7 +434,7 @@
       "published": "2026-12-12T15:14:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 48,
+      "score": 47,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -367,7 +453,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.51936002314815,
+        "timeliness": 17.426796643518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -412,7 +498,7 @@
       "published": "2026-12-12T15:03:34.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 48,
+      "score": 47,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -431,138 +517,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.50486928240741,
+        "timeliness": 17.412305902777778,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "4040dd2fee783a5ebe42b098",
-      "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
-      "discoveryUrl": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-12T10:26:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.120054467592592,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "ddd836302827f0e2ae2b681c"
-      ]
-    },
-    {
-      "id": "ddd836302827f0e2ae2b681c",
-      "title": "Cop martyred, child injured as gunmen attack on polio security team in KP's Bajaur",
-      "discoveryUrl": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-on-polio-security-team-in-kps-bajaur",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-on-polio-security-team-in-kps-bajaur",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-12T08:06:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.92570261574074,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "4040dd2fee783a5ebe42b098"
-      ]
-    },
-    {
-      "id": "7c98f122e317896139afcaf4",
-      "title": "Two killed in shooting at Islamic centre in US",
-      "discoveryUrl": "https://www.dawn.com/news/2050686/two-killed-in-shooting-at-islamic-centre-in-us",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050686/two-killed-in-shooting-at-islamic-centre-in-us",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-12T03:12:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 48,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.516836875,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
       ]
     },
     {
@@ -597,7 +557,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.498156319444444,
+        "timeliness": 17.405592939814817,
         "focus": 0,
         "sourceReliability": null
       },
@@ -638,7 +598,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.47220724537037,
+        "timeliness": 17.37964386574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -679,7 +639,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.419174837962963,
+        "timeliness": 17.326611458333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -720,7 +680,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.392114652777778,
+        "timeliness": 17.299551273148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -761,7 +721,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.382346134259258,
+        "timeliness": 17.28978275462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -802,7 +762,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.367276689814815,
+        "timeliness": 17.274713310185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -868,12 +828,52 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.275285949074075,
+        "timeliness": 17.182722569444444,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "4ac9891826eff080f9921618",
+      "title": "Nine Pakistani Soldiers Reportedly Killed in Lasbela Ambush",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/nine-pakistani-soldiers-reportedly-killed-in-lasbela-ambush/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/nine-pakistani-soldiers-reportedly-killed-in-lasbela-ambush/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T11:38:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.128092939814813,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
       ]
     }
   ]
