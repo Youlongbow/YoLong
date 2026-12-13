@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-13T01:51:31.837863+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-13T01:55:23.076Z",
+  "generated": "2026-12-13T02:27:37.480Z",
   "cohort": "backlog",
   "page": 129,
-  "pages": 952,
+  "pages": 953,
   "queue": [
     {
       "id": "43dcba9c4bb10f44f208ddfc",
@@ -492,7 +492,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 13.84309113425926,
+        "timeliness": 13.798390046296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -534,13 +534,54 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 13.67343835648148,
+        "timeliness": 13.628737268518517,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "651c911ed4f552d3d4528dd8",
+      "title": "胡塞武装袭击沙特首都250米高的摩天大楼，报复其石油设施遭打击 - 新浪网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbXhUOHNuQkZXel83U2hVV285aS1BdVBtSHgwWU5wZkdwMG1TLUxaVmdaQ0pUQm9VWnRPTVpkUWN3S2xLTDM0RTJuSlZra255SXRoUGJ5VnA1YlhsR01rdmstQUt5Q2Z6LTE5dE45dlpCZw?oc=5",
+      "source": "新浪网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbXhUOHNuQkZXel83U2hVV285aS1BdVBtSHgwWU5wZkdwMG1TLUxaVmdaQ0pUQm9VWnRPTVpkUWN3S2xLTDM0RTJuSlZra255SXRoUGJ5VnA1YlhsR01rdmstQUt5Q2Z6LTE5dE45dlpCZw?oc=5"
+      },
+      "published": "2026-12-07T20:22:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 34,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 9.493922453703703,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -575,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.442257800925926,
+        "timeliness": 9.397556712962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -616,7 +657,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.390452245370371,
+        "timeliness": 9.345751157407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -657,7 +698,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.381864282407408,
+        "timeliness": 9.337163194444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -698,7 +739,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.380475393518518,
+        "timeliness": 9.335774305555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -739,7 +780,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.372442986111112,
+        "timeliness": 9.327741898148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -780,7 +821,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.324734652777778,
+        "timeliness": 9.280033564814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -828,47 +869,6 @@
         "b1b47d34a8e8ddfbd95695b3",
         "07b439ab5f45d73d053b6859",
         "743be68a91e9a03df25c4d1e"
-      ]
-    },
-    {
-      "id": "b9f37803813386ae40e44621",
-      "title": "South Africa's Transnet scrambles to restore five container terminals after cyberattack - Baird Maritime",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd2ZCcGtYYzNwN2sxbnBPVUJTNFFQako4akFOZ24xNFFGeWNSWDh6QVVPb0dRM2N5ZTBENks1M25QNW5uZzBTX3UxS0MxUXBDaVY3VFlSZ1lTRGs2bVNCdnlldHpJMjVwMFZ0NDlPaFl6Szk4MkZEN3EzZlBzVTVEdV9DNVJUN1FTNkNBY3BSdzYzb1dlN0ZBSW5DcnR5WHBNWWtVQTlqQ1BsMzhoaXk5OHlCc2d5WHh4U1hCN2xYTlFWM0RlVU1Jb2NUc9IB2AFBVV95cUxNTTVxTHdnbWM3VnBGWTVBWWt6a2dXVFVYd0F5OF9rZ2M0bnE2YVRnUkdyckVRVEl3SUFkUkJYa1oyM19xNHNKZUxsSlpibHpyVWozN3U2bG9KX3ExbnVwNkp5eFZRNUVxZ2V4bC1UV2ZYZ3BJTzhIN0VQa3ZMSDlyN3Nyb0xBMHB4REMzS0VnUGR6ZlhKamgwT0RPcnVPYTA3aGkxOHRWZnI3bEh2WUdHcmE3MHIxVmNrNGR3MlRGbEZOZ2dRNXF0aGJNMnktRmVlTHVBMEZzZTA?oc=5",
-      "source": "Baird Maritime",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd2ZCcGtYYzNwN2sxbnBPVUJTNFFQako4akFOZ24xNFFGeWNSWDh6QVVPb0dRM2N5ZTBENks1M25QNW5uZzBTX3UxS0MxUXBDaVY3VFlSZ1lTRGs2bVNCdnlldHpJMjVwMFZ0NDlPaFl6Szk4MkZEN3EzZlBzVTVEdV9DNVJUN1FTNkNBY3BSdzYzb1dlN0ZBSW5DcnR5WHBNWWtVQTlqQ1BsMzhoaXk5OHlCc2d5WHh4U1hCN2xYTlFWM0RlVU1Jb2NUc9IB2AFBVV95cUxNTTVxTHdnbWM3VnBGWTVBWWt6a2dXVFVYd0F5OF9rZ2M0bnE2YVRnUkdyckVRVEl3SUFkUkJYa1oyM19xNHNKZUxsSlpibHpyVWozN3U2bG9KX3ExbnVwNkp5eFZRNUVxZ2V4bC1UV2ZYZ3BJTzhIN0VQa3ZMSDlyN3Nyb0xBMHB4REMzS0VnUGR6ZlhKamgwT0RPcnVPYTA3aGkxOHRWZnI3bEh2WUdHcmE3MHIxVmNrNGR3MlRGbEZOZ2dRNXF0aGJNMnktRmVlTHVBMEZzZTA?oc=5"
-      },
-      "published": "2026-12-07T17:46:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 34,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.322095763888889,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
       ]
     }
   ]
