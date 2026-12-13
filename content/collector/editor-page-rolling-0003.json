@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49033211484",
+  "collectionRunId": "49043161168",
   "trialId": null,
-  "collectionObservedAt": "2026-12-12T22:17:54.367756+00:00",
+  "collectionObservedAt": "2026-12-13T00:03:08.747201+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-12T23:32:01.106Z",
+  "generated": "2026-12-13T00:06:33.110Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 163,
+  "pages": 165,
   "queue": [
     {
       "id": "6dfe7eb69afe3e38671ba08f",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.71229509259259,
+        "timeliness": 16.664592569444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -87,7 +87,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.683730277777777,
+        "timeliness": 16.63602775462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -133,7 +133,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.674795092592593,
+        "timeliness": 16.627092569444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -176,7 +176,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.401994166666668,
+        "timeliness": 16.35429164351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -217,7 +217,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.37671638888889,
+        "timeliness": 15.329013865740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -258,7 +258,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.06206361111111,
+        "timeliness": 15.014361087962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -299,7 +299,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.050558981481482,
+        "timeliness": 15.002856458333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -346,7 +346,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.048475648148148,
+        "timeliness": 15.000773125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -387,7 +387,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.022225648148147,
+        "timeliness": 14.974523125000001,
         "focus": 0,
         "sourceReliability": null
       },
@@ -434,7 +434,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.633035833333334,
+        "timeliness": 14.585333310185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -475,13 +475,97 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.399008055555555,
+        "timeliness": 14.351305532407409,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "violent-incident"
+      ]
+    },
+    {
+      "id": "5ab32a6264f6c2de701e2ce2",
+      "title": "Ukrainian general killed in Kyiv bombing, at least 20 dead in bus strike as Trump announces truces - Ynetnews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mV0lSejN2dURSVDVqMmo4bXRhLXMtNGlfYUlPNzNRcTJKaHpodHhTaUd3UnEzX3VYN2w1ejZNMXh3Qm9iaXhKNTd6eXprblpxQXBRZXEzaw?oc=5",
+      "source": "Ynetnews",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mV0lSejN2dURSVDVqMmo4bXRhLXMtNGlfYUlPNzNRcTJKaHpodHhTaUd3UnEzX3VYN2w1ejZNMXh3Qm9iaXhKNTd6eXprblpxQXBRZXEzaw?oc=5"
+      },
+      "published": "2026-12-12T00:02:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.995472199074072,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "6c96f0a03f4dce2d0f68804b",
+      "title": "Iran’s Guards claim strike on US radar in Bahrain, warn firms over Hormuz oil trade - investingLive",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzRIdGhES0ZXRS1yam1FT3pJTVZRQm9zN2JjSGFYQ0d3ekhVSXJmMnhOWDVVUUtFeXlpc3RWN0Itb2hoX2ZlOGZHVWFnVWdaYnc0RVAyQXkyeG1rOVZiN01Kdm5RMi1BdDRqZWFnS1QzTFJDaXNiNzBsNU12VzhqdV91RWFlTEJlQm13TDlBaV84VUhCQ1ZYbnlNX3hjYzBteHJiNzBMbzFMdnJhRXh1VlN3bGFIWmZxM0JXbERR?oc=5",
+      "source": "investingLive",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzRIdGhES0ZXRS1yam1FT3pJTVZRQm9zN2JjSGFYQ0d3ekhVSXJmMnhOWDVVUUtFeXlpc3RWN0Itb2hoX2ZlOGZHVWFnVWdaYnc0RVAyQXkyeG1rOVZiN01Kdm5RMi1BdDRqZWFnS1QzTFJDaXNiNzBsNU12VzhqdV91RWFlTEJlQm13TDlBaV84VUhCQ1ZYbnlNX3hjYzBteHJiNzBMbzFMdnJhRXh1VlN3bGFIWmZxM0JXbERR?oc=5"
+      },
+      "published": "2026-12-11T23:31:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.952462939814815,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -517,7 +601,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.789285833333334,
+        "timeliness": 17.741583310185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -562,7 +646,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.700883055555554,
+        "timeliness": 17.653180532407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -604,7 +688,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.595188611111112,
+        "timeliness": 17.547486087962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -627,7 +711,7 @@
       "published": "2026-12-11T18:03:37.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -646,7 +730,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.544308981481482,
+        "timeliness": 17.496606458333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -669,7 +753,7 @@
       "published": "2026-12-11T18:02:09.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -688,7 +772,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.542271944444444,
+        "timeliness": 17.494569421296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -711,7 +795,7 @@
       "published": "2026-12-11T17:58:19.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -730,7 +814,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.53694787037037,
+        "timeliness": 17.489245347222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -784,48 +868,6 @@
       "published": "2026-12-11T17:50:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.526137685185184,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3828ec8cbc267a26a8cafc13",
-      "title": "IG Defence Plans 60% Local Manufacturing of KAL Strike Drone in Oman With Eye on Gulf Exports - Defence.in",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd19QdU1xMDdBa3dVVmc5WWZUdGNwSXRrbE9oZVc2bmJfc0ltQWZXSEJScFczUWx4bFFaUGdsenFVYUZlWG55MTRmZjJpSnNqNkhkNGU5anNhYWIwZDFNN0wzVzA1NUdkLWlnR0EyMkZQWUJ1QjN4YzNIUHV1Mk5YY1BMdDFLazFzUE9XRVRBLWJ5cW5OTDg1em1BYXlMRDRYUjRRd3pBdjhseTZFX2tHMHRSdkYzRlYyVUtPcjJjSUt3am9JWU9VUkZEeTRuQk9fWWc?oc=5",
-      "source": "Defence.in",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd19QdU1xMDdBa3dVVmc5WWZUdGNwSXRrbE9oZVc2bmJfc0ltQWZXSEJScFczUWx4bFFaUGdsenFVYUZlWG55MTRmZjJpSnNqNkhkNGU5anNhYWIwZDFNN0wzVzA1NUdkLWlnR0EyMkZQWUJ1QjN4YzNIUHV1Mk5YY1BMdDFLazFzUE9XRVRBLWJ5cW5OTDg1em1BYXlMRDRYUjRRd3pBdjhseTZFX2tHMHRSdkYzRlYyVUtPcjJjSUt3am9JWU9VUkZEeTRuQk9fWWc?oc=5"
-      },
-      "published": "2026-12-11T17:22:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
       "score": 57,
       "priority": "P2",
       "priorityOverride": false,
@@ -845,67 +887,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.487781203703705,
+        "timeliness": 17.478435162037037,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "d147752ca48f3c7e403ccaf3"
-      ],
-      "similarHeadlineIds": [
-        "d147752ca48f3c7e403ccaf3"
-      ]
-    },
-    {
-      "id": "d147752ca48f3c7e403ccaf3",
-      "title": "IG Defence Plans 60% Local Manufacturing of KAL Strike Drone in Oman With Eye on Gulf Exports - Defence.in",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2JkVGpNSnFSekNWRWM3VGRKZnhKUXZ6TlI5MDRZOUJ0OENhR3BqaG9HRTIwWFdlUjNEMTlzWkd5QkJYZkp0M3hZQXRyeFJQR3VoYlBLYnJ2cTRzYTRJVFZNRUZpd3lydjc3OVJrdkRqN2JGejNtTWE2bzBIYXBlMjYtLUZqWGJZQ1BzcXhaR09xVnU2ZjlINndwNFVKSl9uZGtjNm1OZURPa0gxck1id0taa2dmTk1XdHBxbUZBcl9jYVd6?oc=5",
-      "source": "Defence.in",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2JkVGpNSnFSekNWRWM3VGRKZnhKUXZ6TlI5MDRZOUJ0OENhR3BqaG9HRTIwWFdlUjNEMTlzWkd5QkJYZkp0M3hZQXRyeFJQR3VoYlBLYnJ2cTRzYTRJVFZNRUZpd3lydjc3OVJrdkRqN2JGejNtTWE2bzBIYXBlMjYtLUZqWGJZQ1BzcXhaR09xVnU2ZjlINndwNFVKSl9uZGtjNm1OZURPa0gxck1id0taa2dmTk1XdHBxbUZBcl9jYVd6?oc=5"
-      },
-      "published": "2026-12-11T17:22:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.487781203703705,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "3828ec8cbc267a26a8cafc13"
-      ],
-      "similarHeadlineIds": [
-        "3828ec8cbc267a26a8cafc13"
       ]
     }
   ]
