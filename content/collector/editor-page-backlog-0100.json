@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49114105623",
+  "collectionRunId": "49125327964",
   "trialId": null,
-  "collectionObservedAt": "2026-12-13T13:16:07.218918+00:00",
+  "collectionObservedAt": "2026-12-13T15:05:29.488481+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-13T14:47:03.637Z",
+  "generated": "2026-12-13T15:07:30.662Z",
   "cohort": "backlog",
   "page": 100,
-  "pages": 1001,
+  "pages": 1002,
   "queue": [
     {
       "id": "4bb9aec2571772c9239c9e68",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.605400671296296,
+        "timeliness": 7.577050833333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -81,7 +81,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.573271041666667,
+        "timeliness": 7.544921203703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -121,12 +121,152 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.308965486111111,
+        "timeliness": 7.280615648148148,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "4cca1ac09ce2c494fc1d9b4d",
+      "title": "Saudi-led coalition says Houthis attacked Farasan Port, causing material damage - Anadolu Ajansı",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjV6czA4Y1dLWldJZ01qQkZoSVZRMF9ycVZkX19Ja3NHbEM4TGJ3NEk4RXQtY1NPaTAtREpEczNBd0llUmhlaUNaVldBNlVlLU9yWTNRbHpELXNhRkF0RmoxaWplZkdtWHQ0OWtPbFZwUzRNTk1IaGZMdmJ2b1VwTUlNc0pKMTB4M2lSM1NIdW9fdzI3RXBack1VMzJlX2FlUW41NDdIdkxQRC1vamJMRTRPRW5NSzVtazhva1JtYWM?oc=5",
+      "source": "Anadolu Ajansı",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjV6czA4Y1dLWldJZ01qQkZoSVZRMF9ycVZkX19Ja3NHbEM4TGJ3NEk4RXQtY1NPaTAtREpEczNBd0llUmhlaUNaVldBNlVlLU9yWTNRbHpELXNhRkF0RmoxaWplZkdtWHQ0OWtPbFZwUzRNTk1IaGZMdmJ2b1VwTUlNc0pKMTB4M2lSM1NIdW9fdzI3RXBack1VMzJlX2FlUW41NDdIdkxQRC1vamJMRTRPRW5NSzVtazhva1JtYWM?oc=5"
+      },
+      "published": "2026-12-05T09:05:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 3.498208240740741,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "7df3f06cada16418273a8cc1"
+      ],
+      "similarHeadlineIds": [
+        "471de391f86995bf669cd21a",
+        "7df3f06cada16418273a8cc1"
+      ]
+    },
+    {
+      "id": "7df3f06cada16418273a8cc1",
+      "title": "Saudi-led coalition says Houthis attacked Farasan Port, causing material damage - Anadolu Ajansı",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVlDQXh4R2ZGUS02T1RGUmltQVRKd3RfNHdUTWhETnU0RFVLR0kwWml6YnFfOHM1bE9NVzh2MHN0Q2xSYlFibGR3MWdTeVF3dTFaSVRXLXV1WHNHWDBINHdCUkRzZnl0MTl1STJlaUpyczhDZXBrdDM5TnB6cExUNFJ2bVM4SXNqWUJvM1Nsb3JJOVVQcWIxc1Vhcjl1Yi00Q1pmNU5SRGZWZ0NjWnFIaG1US1pHRnE4OTMw?oc=5",
+      "source": "Anadolu Ajansı",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVlDQXh4R2ZGUS02T1RGUmltQVRKd3RfNHdUTWhETnU0RFVLR0kwWml6YnFfOHM1bE9NVzh2MHN0Q2xSYlFibGR3MWdTeVF3dTFaSVRXLXV1WHNHWDBINHdCUkRzZnl0MTl1STJlaUpyczhDZXBrdDM5TnB6cExUNFJ2bVM4SXNqWUJvM1Nsb3JJOVVQcWIxc1Vhcjl1Yi00Q1pmNU5SRGZWZ0NjWnFIaG1US1pHRnE4OTMw?oc=5"
+      },
+      "published": "2026-12-05T09:05:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 3.498208240740741,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "4cca1ac09ce2c494fc1d9b4d"
+      ],
+      "similarHeadlineIds": [
+        "471de391f86995bf669cd21a",
+        "4cca1ac09ce2c494fc1d9b4d"
+      ]
+    },
+    {
+      "id": "ff735937b492e22bee171d45",
+      "title": "Saudi-led coalition reports Houthi missile, drone attacks in Farasan, southern region - Anadolu Ajansı",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVlzM1JSZndDYUVtVjk2SThLT2Q4TGJDTVNzbUh3WUp3aWdISTZNbWw1MVFIeGM2S1c3LU1VU2FhU0ExdXk3ZVRodHZSc0NvaGxVY0lmS29odVZBOWlLSmMyb3V2N2xjQTFwamdGYjF4andzTTVES3phTEdSNDNROGNpN0hOY1JudmlmOXB0d082aWpsclBzVlpKeGQtNW90UXcyemxqSXVjaGJfOTYwQnVhRUZLUHhuM0E?oc=5",
+      "source": "Anadolu Ajansı",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVlzM1JSZndDYUVtVjk2SThLT2Q4TGJDTVNzbUh3WUp3aWdISTZNbWw1MVFIeGM2S1c3LU1VU2FhU0ExdXk3ZVRodHZSc0NvaGxVY0lmS29odVZBOWlLSmMyb3V2N2xjQTFwamdGYjF4andzTTVES3phTEdSNDNROGNpN0hOY1JudmlmOXB0d082aWpsclBzVlpKeGQtNW90UXcyemxqSXVjaGJfOTYwQnVhRUZLUHhuM0E?oc=5"
+      },
+      "published": "2026-12-05T09:05:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 3.498208240740741,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -162,7 +302,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4959562268518525,
+        "timeliness": 3.467606388888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -481,7 +621,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.493386782407409,
+        "timeliness": 3.4650369444444458,
         "focus": 0,
         "sourceReliability": null
       },
@@ -800,7 +940,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.477345115740743,
+        "timeliness": 3.4489952777777795,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1119,7 +1259,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4577849305555546,
+        "timeliness": 3.4294350925925947,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1437,7 +1577,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4518358564814804,
+        "timeliness": 3.4234860185185205,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1775,7 +1915,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.450655300925927,
+        "timeliness": 3.4223054629629637,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1817,7 +1957,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.44685900462963,
+        "timeliness": 3.4185091666666665,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1859,7 +1999,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.42634974537037,
+        "timeliness": 3.3979999074074065,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1901,7 +2041,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4231321527777787,
+        "timeliness": 3.3947823148148153,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1949,7 +2089,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4231321527777787,
+        "timeliness": 3.3947823148148153,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1997,7 +2137,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.349683078703702,
+        "timeliness": 3.3213332407407385,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2311,7 +2451,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.336141412037037,
+        "timeliness": 3.3077915740740735,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2353,7 +2493,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.2683867824074078,
+        "timeliness": 3.2400369444444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2395,7 +2535,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.217090486111111,
+        "timeliness": 3.1887406481481477,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2664,162 +2804,6 @@
         "68364a8ea61610c43efb9816",
         "ed9fb11eef65e7389949062a",
         "65382a04261d75744acc6fe9"
-      ]
-    },
-    {
-      "id": "5692473bfc9b8d7e94880c99",
-      "title": "墨西哥一社区遭无人机袭击：爆炸物从空中投下，十余人紧急躲避 - news.qq.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YY0lLckxucGNuRHJpV05WWnZzQ3NtQXlNNnFYQ19fQTNIU3g0TldZX3h1VDZPQ3hlZFhLUmtVQWVsMUhuVm95WTBwYW5FcXlmQzJsSC13?oc=5",
-      "source": "news.qq.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YY0lLckxucGNuRHJpV05WWnZzQ3NtQXlNNnFYQ19fQTNIU3g0TldZX3h1VDZPQ3hlZFhLUmtVQWVsMUhuVm95WTBwYW5FcXlmQzJsSC13?oc=5"
-      },
-      "published": "2026-12-05T02:34:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 38,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 2.9823914120370354,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "97f54ea6bdf3327556b3a6e5",
-      "title": "UN building hit in drone attack in Sudan’s South Darfur - Qatar Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjRHd3NXdWJUZDlZUFZSN3l5ZGdzLXVqMDlfRXR4YXVhRG5DYkRzaDZHekVlanFMWXpJT2thTU92NDJvczdWVTRtNEdINWJ6Y0ZtdWNNdk9NRC1oNWNBMkt3dDloX0d2cXJvUnpJX1QyLUtabUw1MVdDMFFqbEJxRGxBaEdQTFZ6QVdmWU13UjZuelE3X3FLNHdSYlRRcG90dHFUUGRucDU?oc=5",
-      "source": "Qatar Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjRHd3NXdWJUZDlZUFZSN3l5ZGdzLXVqMDlfRXR4YXVhRG5DYkRzaDZHekVlanFMWXpJT2thTU92NDJvczdWVTRtNEdINWJ6Y0ZtdWNNdk9NRC1oNWNBMkt3dDloX0d2cXJvUnpJX1QyLUtabUw1MVdDMFFqbEJxRGxBaEdQTFZ6QVdmWU13UjZuelE3X3FLNHdSYlRRcG90dHFUUGRucDU?oc=5"
-      },
-      "published": "2026-12-05T02:29:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 38,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 2.9758867824074073,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "d72c327481c64b74f8d23dd0",
-        "dcad8f0685cd3410d0f61b45",
-        "a85c13ae79b86ee9abccf2bc",
-        "a36d8ce413ebc7a7e8da12e9",
-        "58cbd80cd8cd58ffbbeac594",
-        "d2c90dbdd3cd22ff289b2e2c",
-        "bde4c3716a8f053259cff73b",
-        "97f2d57ad3c62e4440f410e0",
-        "1bf989520d0c0a7fdf8b2d37",
-        "e251bfbef5e6f2f0d2d989bb",
-        "d37e404a02ec64d682c44830",
-        "5b74ee9127711a266784d7eb",
-        "1b60c4b3fff38f3e2819f864",
-        "087285be6c9624c1aa4ec713",
-        "3a8aa33f9c77fd02b8616ec6",
-        "04371d1968270baf0af3a0b0",
-        "b2171ef2b0aad9e82c117fdb",
-        "7fd336e590a621d9b3091258",
-        "105eea431424419d4c0aebd7",
-        "80045478f3bab931f0aae531",
-        "b180f79fdc1eb3c35977ca7f",
-        "7c763bfc16b8c9ff438eb2d2",
-        "4fbc4f0f1877ae57dbbfa0a8",
-        "adb7fc7c4e3baa1f06c455b5",
-        "7d2cddd68f4cfa33d6c21e8f",
-        "afffb663a60f52398e670099",
-        "05f0136bff42d98278e2f6ca",
-        "ff9269bf84a0d2c1849e2be3"
-      ]
-    },
-    {
-      "id": "a57f4a816c06d55989161daf",
-      "title": "俄罗斯用导弹袭击卡尼夫，基辅有人受伤；外喀尔巴阡州发现了2架无人机 - Mezha.net",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUx1alN3MmEzUUhrZy03MDBGc1JIa3FsR1dPQjVSR2Y1MlZLXzFqVWhoVXV6NDBVLXJFX3lwQ3QwU0w1dklPd0pfSnlqOW50RE9YWk02RGdhVnJDRVdwdHZXcVFIUjdvRWw1WklJbGhFcVFxbWlPUl83OHhZNmFRNFhzY2dBVVNIbUEwbUdZZEQySjQtdDhnRDZqVEhmRUtiLVE?oc=5",
-      "source": "Mezha.net",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUx1alN3MmEzUUhrZy03MDBGc1JIa3FsR1dPQjVSR2Y1MlZLXzFqVWhoVXV6NDBVLXJFX3lwQ3QwU0w1dklPd0pfSnlqOW50RE9YWk02RGdhVnJDRVdwdHZXcVFIUjdvRWw1WklJbGhFcVFxbWlPUl83OHhZNmFRNFhzY2dBVVNIbUEwbUdZZEQySjQtdDhnRDZqVEhmRUtiLVE?oc=5"
-      },
-      "published": "2026-12-05T01:23:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 38,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 2.883664560185185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
