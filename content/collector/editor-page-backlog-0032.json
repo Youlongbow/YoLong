@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-13T00:03:08.747201+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-13T00:06:33.110Z",
+  "generated": "2026-12-13T00:41:22.121Z",
   "cohort": "backlog",
   "page": 32,
-  "pages": 948,
+  "pages": 950,
   "queue": [
     {
       "id": "f9bc426612323bbbfe2ab4c7",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.885310162037037,
+        "timeliness": 13.836720462962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.862810162037036,
+        "timeliness": 13.814220462962965,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.811027754629631,
+        "timeliness": 13.762438055555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.764407384259258,
+        "timeliness": 13.715817685185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -209,7 +209,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.761560162037036,
+        "timeliness": 13.712970462962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -251,7 +251,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.754592569444444,
+        "timeliness": 13.70600287037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -330,7 +330,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.710310162037036,
+        "timeliness": 13.661720462962965,
         "focus": 0,
         "sourceReliability": null
       },
@@ -386,8 +386,8 @@
         "dac5537dc718d7d7aeb2310e",
         "a5bbe5059ae67a3f9cbcbda6",
         "7f10475e64ca03f7a610ef20",
-        "86b3dd58265b44adf57b1153",
         "a93965e63347fbc36112a67e",
+        "86b3dd58265b44adf57b1153",
         "7f59ab94d2049ad72caf2e40",
         "d14fb1aad368500fa782d835",
         "5ab0693f891166363d9e9327",
@@ -429,13 +429,55 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.63653701388889,
+        "timeliness": 13.587947314814816,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "9013db1f77ef9a02700588e8",
+      "title": "UKMTO reports projectile strike on oil tanker west of Hormuz - Egyptian Gazette",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1MwTlVWdnVYeEFjS1dIQjhmRUpCd0pMaEdNT3Y2eWxNQVNGelJVVk1oeWxGdG0tUTZkZUtIQ3JzenlWM3FMd0tMUXk1aS10YnZVNVhNMFgxNEg4dWQ5bldtdTJaTko1QUxOTXVtbXZNMEtFNEJxN1BFaWJfbGVNZE1USjcxSDNKX1J4bmJCSTJOMUZlM2l1TVhuZ2k?oc=5",
+      "source": "Egyptian Gazette",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1MwTlVWdnVYeEFjS1dIQjhmRUpCd0pMaEdNT3Y2eWxNQVNGelJVVk1oeWxGdG0tUTZkZUtIQ3JzenlWM3FMd0tMUXk1aS10YnZVNVhNMFgxNEg4dWQ5bldtdTJaTko1QUxOTXVtbXZNMEtFNEJxN1BFaWJfbGVNZE1USjcxSDNKX1J4bmJCSTJOMUZlM2l1TVhuZ2k?oc=5"
+      },
+      "published": "2026-12-07T18:22:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 9.473965833333333,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -471,7 +513,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.477694421296297,
+        "timeliness": 9.429104722222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -534,7 +576,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.467902754629629,
+        "timeliness": 9.419313055555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -576,7 +618,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.442972199074074,
+        "timeliness": 9.3943825,
         "focus": 10,
         "sourceReliability": null
       },
@@ -618,7 +660,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.408898125,
+        "timeliness": 9.360308425925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -660,7 +702,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.387416643518518,
+        "timeliness": 9.338826944444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -702,7 +744,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.369314791666666,
+        "timeliness": 9.32072509259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -766,7 +808,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.359199050925925,
+        "timeliness": 9.310609351851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -808,7 +850,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.301305532407406,
+        "timeliness": 9.252715833333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -850,7 +892,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.292694421296297,
+        "timeliness": 9.244104722222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -896,7 +938,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.19651386574074,
+        "timeliness": 9.147924166666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -938,55 +980,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.191675902777776,
+        "timeliness": 9.143086203703703,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "4cacab4d3bd2fa96c9846637",
-      "title": "Chinese planemaker COMAC strikes domestic deals for 210 C919 jets at air show | Gulf Times - Gulf Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0F5S1pkS28tOTlDVHU5cGhNZWtXdTVZaG10X011T1pjVkUxa01RMnNuWDFmQXNaRFJJaHQwemZKb2lqdF9XTkZ5V1M3T2FTYjFrZVZIWkVNenBiMnozZHFnVWRXWEVCX0VpWGNoOUpob21OekZWaEdQemlDZDRiOHJaaTczLWhLZkJnRUlJZkMwT2xaR1JGa0ZLSG9qR0hmUU1iSS1hbHBzbHhNMHdNblYxTVZodlpvMVIwLUc1aUlRVTU2RUdWOUpVVDXSAcwBQVVfeXFMTU9BeUtaZEtvLTk5Q1R1OXBoTWVrV3U1WWhtdF9NdU9aY1ZFMWtNUTJzblgxZkFzWkRSSWh0MHpmSm9panRfV05GeVdTN09hU2Ixa2VWSFpFTXpwYjJ6M2RxZ1VkV1hFQl9FaVhjaDlKaG9tTnpGVmhHUHppQ2Q0YjhyWmk3My1oS2ZCZ0VJSWZDME9sWkdSRmtGS0hvakdIZlFNYkktYWxwc2x4TTB3TW5WMU1WaHZabzFSMC1HNWlJUVU1NkVHVjlKVVQ1?oc=5",
-      "source": "Gulf Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0F5S1pkS28tOTlDVHU5cGhNZWtXdTVZaG10X011T1pjVkUxa01RMnNuWDFmQXNaRFJJaHQwemZKb2lqdF9XTkZ5V1M3T2FTYjFrZVZIWkVNenBiMnozZHFnVWRXWEVCX0VpWGNoOUpob21OekZWaEdQemlDZDRiOHJaaTczLWhLZkJnRUlJZkMwT2xaR1JGa0ZLSG9qR0hmUU1iSS1hbHBzbHhNMHdNblYxTVZodlpvMVIwLUc1aUlRVTU2RUdWOUpVVDXSAcwBQVVfeXFMTU9BeUtaZEtvLTk5Q1R1OXBoTWVrV3U1WWhtdF9NdU9aY1ZFMWtNUTJzblgxZkFzWkRSSWh0MHpmSm9panRfV05GeVdTN09hU2Ixa2VWSFpFTXpwYjJ6M2RxZ1VkV1hFQl9FaVhjaDlKaG9tTnpGVmhHUHppQ2Q0YjhyWmk3My1oS2ZCZ0VJSWZDME9sWkdSRmtGS0hvakdIZlFNYkktYWxwc2x4TTB3TW5WMU1WaHZabzFSMC1HNWlJUVU1NkVHVjlKVVQ1?oc=5"
-      },
-      "published": "2026-12-07T14:15:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 9.179083310185185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "chinese-interest"
       ]
     }
   ]

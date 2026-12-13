@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-13T00:03:08.747201+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-13T00:06:33.110Z",
+  "generated": "2026-12-13T00:41:22.121Z",
   "cohort": "backlog",
   "page": 125,
-  "pages": 948,
+  "pages": 950,
   "queue": [
-    {
-      "id": "3eee486652e0b864f991661a",
-      "title": "Russian cargo ship Baltic Leader presumed sunk off Egypt after suspected drone attack - MLQ.ai",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGNROElwMWVnTTI0OVluYXJReUVrLXY1Xzlma1dRckJOM1NHMWRMclloTi14dVdXZ3VwR0MtVnIzSXQ0UC1NZ3Qwb3BRbmh1cmJsS1dQZ3pqRlZtYjV0dGJxajh2d1ZuTXNKb0VvUG1mUE92WVNnQUZYc2RPbWlhVHNycFRielMwWENVLVVhaDFXckhmYzZSbGpPOTI1bnBCT0NaUzV1a2twUQ?oc=5",
-      "source": "MLQ.ai",
-      "published": "2026-11-30T20:37:10.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGNROElwMWVnTTI0OVluYXJReUVrLXY1Xzlma1dRckJOM1NHMWRMclloTi14dVdXZ3VwR0MtVnIzSXQ0UC1NZ3Qwb3BRbmh1cmJsS1dQZ3pqRlZtYjV0dGJxajh2d1ZuTXNKb0VvUG1mUE92WVNnQUZYc2RPbWlhVHNycFRielMwWENVLVVhaDFXckhmYzZSbGpPOTI1bnBCT0NaUzV1a2twUQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "95c1f7738f61fb35bcbcf37c",
       "title": "Valero Shuts Texas Refinery After Explosion Rocks Diesel Unit, Sources Say - EnergyNow.com",
@@ -933,6 +891,48 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDF3c0FuUmNQOFE5Wm5HeHBHeU5Da3h5amZxSUk2eURFNW9CRHd1eFQxVE9GWmJRTU9ja0daNVdBbXlaNE9ZWkZaNHVIU0UtVzBDYy1ndHhiRTJ2Mm5HSlVUSksxclBNR0x4YTN1Q1pFdDAwU3dqYUpjY2swWnhiUjRDMVdvbGp6SVhj0gGQAUFVX3lxTE83X3ZMMHZZdUhZSk42TVJ2RkNQdUVRN2RhQi1MTU9HN1RCcWZGdkVwelJucW1HOG1oZG9OZXBPMnFfQ0c4UUlzU1FGQ0k0NDZQSlNCUEhUQldrSnI5TkRmZTNMdjVTdW9TQThqanYydWZkbUF5blMyOEtVNExCNzZnc0V1UHRWcTk3aElfcHBJdg?oc=5"
       },
       "published": "2026-11-30T08:55:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "48ef2e2c0ec5d735f3171f50",
+      "title": "Houthis Claim Attacks on Saudi Arabia's Jeddah Port, Gas Facilities - Marine News Magazine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HYjM5Q29fOVBQQk5qVWc1QnVYODJrdEthRWlaNVlwU1lDaVplODFybmRwU0Jha3d6S1JhQ09wb3loOHgzVWlmd2tZLXY5WHRhVVZ3M3BKWDcyUi1Db2xNckxNaEhnb01jVzkwRU96MjlPVlpCUGRwQ3hkVEs1NVE?oc=5",
+      "source": "Marine News Magazine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HYjM5Q29fOVBQQk5qVWc1QnVYODJrdEthRWlaNVlwU1lDaVplODFybmRwU0Jha3d6S1JhQ09wb3loOHgzVWlmd2tZLXY5WHRhVVZ3M3BKWDcyUi1Db2xNckxNaEhnb01jVzkwRU96MjlPVlpCUGRwQ3hkVEs1NVE?oc=5"
+      },
+      "published": "2026-11-30T08:55:38.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 35,
