@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-13T23:59:26.963356+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T00:05:03.766Z",
+  "generated": "2026-12-14T01:39:50.761Z",
   "page": 1,
   "pages": 1235,
   "queue": [
@@ -21,7 +21,7 @@
       "published": "2026-12-12T06:24:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 82,
+      "score": 81,
       "priority": "P0",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.527283171296297,
+        "timeliness": 16.39543900462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -85,52 +85,6 @@
       ]
     },
     {
-      "id": "3d4a00f1bcf3b039fde69d51",
-      "title": "Terrorists attack Reko Diq mining camp, take people hostage: govt",
-      "discoveryUrl": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-05T06:22:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 79,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 2.525361874999998,
-        "focus": 15,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "priority-project",
-        "personnel-security",
-        "violent-incident",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "625e04aa714c7369655e7943"
-      ]
-    },
-    {
       "id": "708afff0620e5a9edc93d830",
       "title": "Attack At Reko Diq Mine Prompts Pakistan Airstrikes On Afghanistan With Rival Casualty Counts - Foreign Policy Journal",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTFozc1UyODRPVU1oajlrTlEtY1hiVmFTTExCUW5WZVlKR3oycEpaRDhuaE5RNHBFSTRYN1RpVW14RmswZk0zUV9aSkY0Z1laVXpqYWFRSlpfY3p4VVl6bHBITHlvcWpxeG5fM2dJMEJNX19DSm9KOFNOMEZ2VE9oY1dNVjNwQWRvZEhpNTZoUXFxa1NaWnE0YUtDVHVNV2JLVzlrb0VlbDZXTWhrRlRTVkt3WXJteFVyVVhDNVVmdFJsQVBNcDBZOWNLM0gxT2NVeXFIbEZFTlMzUQ?oc=5",
@@ -163,7 +117,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 13.181148912037038,
+        "timeliness": 13.049304745370371,
         "focus": 15,
         "sourceReliability": null
       },
@@ -235,6 +189,52 @@
       ]
     },
     {
+      "id": "3d4a00f1bcf3b039fde69d51",
+      "title": "Terrorists attack Reko Diq mining camp, take people hostage: govt",
+      "discoveryUrl": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T06:22:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 78,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 2.3935177083333343,
+        "focus": 15,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "priority-project",
+        "personnel-security",
+        "violent-incident",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "625e04aa714c7369655e7943"
+      ]
+    },
+    {
       "id": "faf5059a5c01a05a9f131546",
       "title": "Pakistan And Afghanistan Exchange Airstrikes After Deadly Attack On Reko Diq Mining Project - The Sunday Guardian",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMzhGUjlJR0xMOHRWTnJxUmptSkkwSWFKcmJkMHBIOVNQOWJMZVBTYXJpbXlqbFJaOWNFbE8zcFJlR2s1RmZrUjZPc3l0TkE1V2JKalN1TXhKZUMyZXZvcS0tU01kM3RrTmpmYUpiMUhrSDBJeDZTdzN3aVZHN2xTRnBSaWlDOFZ6d01pRkI5WFFibUlUd0VjemZIUWFoa2ZxOGhqOTZ4SEJYWGFHQnhpQXdRbTJORUJWb19qUU5JOEltSmtIMkFSOHhJdjZuNV9mMFBBVF9mZ3VwOS01dWwxdkJpOWdNcUMwLUVTQzdIWlNKZ9IB8gFBVV95cUxOMzhGUjlJR0xMOHRWTnJxUmptSkkwSWFKcmJkMHBIOVNQOWJMZVBTYXJpbXlqbFJaOWNFbE8zcFJlR2s1RmZrUjZPc3l0TkE1V2JKalN1TXhKZUMyZXZvcS0tU01kM3RrTmpmYUpiMUhrSDBJeDZTdzN3aVZHN2xTRnBSaWlDOFZ6d01pRkI5WFFibUlUd0VjemZIUWFoa2ZxOGhqOTZ4SEJYWGFHQnhpQXdRbTJORUJWb19qUU5JOEltSmtIMkFSOHhJdjZuNV9mMFBBVF9mZ3VwOS01dWwxdkJpOWdNcUMwLUVTQzdIWlNKZw?oc=5",
@@ -267,7 +267,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 11.28635724537037,
+        "timeliness": 11.154513078703703,
         "focus": 15,
         "sourceReliability": null
       },
@@ -326,8 +326,8 @@
         "dac5537dc718d7d7aeb2310e",
         "a5bbe5059ae67a3f9cbcbda6",
         "7f10475e64ca03f7a610ef20",
-        "86b3dd58265b44adf57b1153",
         "08feacf9467835fa436748fa",
+        "86b3dd58265b44adf57b1153",
         "d14fb1aad368500fa782d835",
         "5ab0693f891166363d9e9327",
         "6f5cc6775e9926a798a75471",
@@ -368,7 +368,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.793556319444445,
+        "timeliness": 19.661712152777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -410,7 +410,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 10.078232245370371,
+        "timeliness": 9.946388078703704,
         "focus": 15,
         "sourceReliability": null
       },
@@ -484,7 +484,6 @@
         "dac5537dc718d7d7aeb2310e",
         "a5bbe5059ae67a3f9cbcbda6",
         "7f10475e64ca03f7a610ef20",
-        "86b3dd58265b44adf57b1153",
         "08feacf9467835fa436748fa",
         "b3683aedbf1a3ad1296ce343",
         "2c828d6a4200fe1ece28378d",
@@ -496,6 +495,7 @@
         "1e507d299231a93af171809d",
         "6cf5c6bdfd33ed7dc5058099",
         "3ac4508ee41cc8303efcc14c",
+        "86b3dd58265b44adf57b1153",
         "5590564ec42129c3b3ddc92b",
         "906c4b4e29f39fe636da7d37",
         "224f2fe5c6f70306b93c613b",
@@ -549,7 +549,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.788255393518519,
+        "timeliness": 9.656411226851851,
         "focus": 15,
         "sourceReliability": null
       },
@@ -623,7 +623,6 @@
         "dac5537dc718d7d7aeb2310e",
         "a5bbe5059ae67a3f9cbcbda6",
         "7f10475e64ca03f7a610ef20",
-        "86b3dd58265b44adf57b1153",
         "08feacf9467835fa436748fa",
         "b3683aedbf1a3ad1296ce343",
         "2c828d6a4200fe1ece28378d",
@@ -635,6 +634,7 @@
         "1e507d299231a93af171809d",
         "6cf5c6bdfd33ed7dc5058099",
         "3ac4508ee41cc8303efcc14c",
+        "86b3dd58265b44adf57b1153",
         "5590564ec42129c3b3ddc92b",
         "906c4b4e29f39fe636da7d37",
         "224f2fe5c6f70306b93c613b",
@@ -688,7 +688,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 4.9135331712962955,
+        "timeliness": 4.781689004629628,
         "focus": 15,
         "sourceReliability": null
       },
@@ -738,7 +738,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 4.9135331712962955,
+        "timeliness": 4.781689004629628,
         "focus": 15,
         "sourceReliability": null
       },
@@ -788,7 +788,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.353394282407407,
+        "timeliness": 13.22155011574074,
         "focus": 15,
         "sourceReliability": null
       },
@@ -830,7 +830,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.338695208333334,
+        "timeliness": 3.206851041666667,
         "focus": 15,
         "sourceReliability": null
       },
@@ -873,7 +873,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.333926689814813,
+        "timeliness": 3.202082523148146,
         "focus": 15,
         "sourceReliability": null
       },
@@ -921,7 +921,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.27749150462963,
+        "timeliness": 3.145647337962963,
         "focus": 15,
         "sourceReliability": null
       },
@@ -968,7 +968,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.1867044675925946,
+        "timeliness": 3.0548603009259274,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1015,7 +1015,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.1866118750000005,
+        "timeliness": 3.0547677083333333,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1061,7 +1061,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.091982245370371,
+        "timeliness": 2.9601380787037037,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1105,7 +1105,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.0269822453703696,
+        "timeliness": 2.895138078703706,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1437,7 +1437,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 2.8940192824074096,
+        "timeliness": 2.7621751157407424,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1480,7 +1480,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 2.779760023148146,
+        "timeliness": 2.6479158564814824,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1523,7 +1523,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 2.7762878009259246,
+        "timeliness": 2.6444436342592574,
         "focus": 15,
         "sourceReliability": null
       },
