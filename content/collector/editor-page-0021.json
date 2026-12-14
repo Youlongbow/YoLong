@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "49383199546",
+  "collectionRunId": "49403518293",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T20:20:05.806517+00:00",
+  "collectionObservedAt": "2026-12-14T22:02:00.086041+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T21:41:29.365Z",
+  "generated": "2026-12-14T22:05:01.898Z",
   "page": 21,
-  "pages": 1360,
+  "pages": 1369,
   "queue": [
     {
       "id": "609115c5ffb4ed66e8adde8a",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.385403171296296,
+        "timeliness": 9.352938819444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.317694837962962,
+        "timeliness": 9.28523048611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -185,7 +185,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.29950039351852,
+        "timeliness": 9.267036041666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -287,7 +287,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.177278171296296,
+        "timeliness": 9.144813819444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -330,7 +330,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.121583726851853,
+        "timeliness": 9.089119375000001,
         "focus": 0,
         "sourceReliability": null
       },
@@ -373,7 +373,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.043458726851853,
+        "timeliness": 9.010994375000001,
         "focus": 0,
         "sourceReliability": null
       },
@@ -490,7 +490,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 8.988782800925925,
+        "timeliness": 8.956318449074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -533,7 +533,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 8.97711613425926,
+        "timeliness": 8.944651782407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -652,7 +652,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.798458726851853,
+        "timeliness": 8.765994375,
         "focus": 10,
         "sourceReliability": null
       },
@@ -727,12 +727,97 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.67362076388889,
+        "timeliness": 8.641156412037036,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "2dd58bd82a253d427afc9192",
+      "title": "Sabotage nearly half of Nigeria’s oil spills in 2025 – NUPRC - Blueprint Newspapers",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjBnUnh4RkxvbjlJZUhnbE9WM05TbFBYZTN0Y2pZT3VJX2JxWEZlUW1lN3drX1VLYjluTWtuTVJqaWdrNXNnOHA3aFpJVlRQR0hCT1FzNUFnVUMwek5MaUdHb2lsaE54b2hYSG1qSDUwZDNHWTh4NmFfX0VXOWNIY3hkUmYwdw?oc=5",
+      "source": "Blueprint Newspapers",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjBnUnh4RkxvbjlJZUhnbE9WM05TbFBYZTN0Y2pZT3VJX2JxWEZlUW1lN3drX1VLYjluTWtuTVJqaWdrNXNnOHA3aFpJVlRQR0hCT1FzNUFnVUMwek5MaUdHb2lsaE54b2hYSG1qSDUwZDNHWTh4NmFfX0VXOWNIY3hkUmYwdw?oc=5"
+      },
+      "published": "2026-12-07T03:49:19.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 4.478934189814815,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "b8c04927b4627cc82975904f",
+      "title": "Iran claims drone strike on Kuwait, says it targeted US asset - The Jerusalem Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WkRnbERpQmZNazZCSkw5bi0yYkxtaXNRQ0VrcVVpYmItYzFYSWV1UjdwOVhzc2ZEMjlBa2hZWkkwUnAxdVBrNHNWUnV4aG9NVzF3RUtKNE1zTEYtRFZyc2E2eWl3NDJ0WkE?oc=5",
+      "source": "The Jerusalem Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WkRnbERpQmZNazZCSkw5bi0yYkxtaXNRQ0VrcVVpYmItYzFYSWV1UjdwOVhzc2ZEMjlBa2hZWkkwUnAxdVBrNHNWUnV4aG9NVzF3RUtKNE1zTEYtRFZyc2E2eWl3NDJ0WkE?oc=5"
+      },
+      "published": "2026-12-14T03:52:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 18.48398048611111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
         "operational-disruption",
         "drone-attack-lead"
       ]
@@ -770,7 +855,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.488736504629628,
+        "timeliness": 18.456272152777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -812,7 +897,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.485171689814816,
+        "timeliness": 18.452707337962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -854,7 +939,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.23544946759259,
+        "timeliness": 18.20298511574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -896,7 +981,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.200981875,
+        "timeliness": 18.168517523148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -938,7 +1023,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.079014282407407,
+        "timeliness": 18.046549930555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -992,7 +1077,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.05450039351852,
+        "timeliness": 18.022036041666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1018,7 +1103,7 @@
       "score": 58,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -1034,7 +1119,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.026421689814814,
+        "timeliness": 17.993957337962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1072,7 +1157,7 @@
       "score": 58,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -1088,97 +1173,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.02623650462963,
+        "timeliness": 17.99377215277778,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "190dd405c4a0248dd860dc50",
-      "title": "Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports - The Kyiv Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSldxd2dCMFg2SG15RzhTcl8wMy1OR1BjV21NNlBZWUU2Q2ZhRkZzY2pYZG5qMkVhZGl0cnRmcG5vZjRqREdaTGNjVml3T3RXc2NhR0toNHhiUVRWaUV0M0xnR0pSYjdnYTBhVURONHptWC1JUnpyS1Q0V3J5NDBlS2E1OEdobEREVmtrYWdHSkxIaVBIM0lXLTJIZEpGZ0FRMVZQakNDQmhzYS0xNkNYSzNOdkxDWUxSUXc?oc=5",
-      "source": "The Kyiv Independent",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSldxd2dCMFg2SG15RzhTcl8wMy1OR1BjV21NNlBZWUU2Q2ZhRkZzY2pYZG5qMkVhZGl0cnRmcG5vZjRqREdaTGNjVml3T3RXc2NhR0toNHhiUVRWaUV0M0xnR0pSYjdnYTBhVURONHptWC1JUnpyS1Q0V3J5NDBlS2E1OEdobEREVmtrYWdHSkxIaVBIM0lXLTJIZEpGZ0FRMVZQakNDQmhzYS0xNkNYSzNOdkxDWUxSUXc?oc=5"
-      },
-      "published": "2026-12-13T20:48:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.926676319444443,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "7369d0c80ff25e81394ddf1f",
-      "title": "Houthis say Saudi strike killed six children - The Financial Express",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUNQeTVVQzlmem1FajdxeGJxVG5VT1RUYmIyb2ZrT0UtYTZBOUxyNVlJZUY0SWdUbXpfSWQ2b29mcm02S2U0VWxhNFNaUk04cmViTzYzOGJSZElGMzhMQXJwSzNHdDN6UldRWVFodkNZbmQ2RlRFWVJCTzhXUWw0VHYtN3I3Z1JaTWVSRk5RYlQ4WFdBWi0xakd3S0dtZ0dhc0kyVdIBsAFBVV95cUxNcHRaMjE5N25vU2dSOVl6RVpJVHVsNGVqaHBRSWZEbnVaV0w2VTVIMU9GdndhR3h4eE8wLWZ6UXl3d2swVWZwMjY2a1BtN01Pc1lRdks3MF9ZU2JWZURBcVh6MzI1Q1Z4VlpoQzJVT3hSLTFSS0dVb0Y1MDdyS3JDRHAxYzRyUmJvNzhGYmhPVWpDYUU2LVFXXzRGcTdKaUo5bllidjk0ejRMdDFNeF9Ncg?oc=5",
-      "source": "The Financial Express",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUNQeTVVQzlmem1FajdxeGJxVG5VT1RUYmIyb2ZrT0UtYTZBOUxyNVlJZUY0SWdUbXpfSWQ2b29mcm02S2U0VWxhNFNaUk04cmViTzYzOGJSZElGMzhMQXJwSzNHdDN6UldRWVFodkNZbmQ2RlRFWVJCTzhXUWw0VHYtN3I3Z1JaTWVSRk5RYlQ4WFdBWi0xakd3S0dtZ0dhc0kyVdIBsAFBVV95cUxNcHRaMjE5N25vU2dSOVl6RVpJVHVsNGVqaHBRSWZEbnVaV0w2VTVIMU9GdndhR3h4eE8wLWZ6UXl3d2swVWZwMjY2a1BtN01Pc1lRdks3MF9ZU2JWZURBcVh6MzI1Q1Z4VlpoQzJVT3hSLTFSS0dVb0Y1MDdyS3JDRHAxYzRyUmJvNzhGYmhPVWpDYUU2LVFXXzRGcTdKaUo5bllidjk0ejRMdDFNeF9Ncg?oc=5"
-      },
-      "published": "2026-12-13T18:01:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.695032800925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
       ]
     }
   ]

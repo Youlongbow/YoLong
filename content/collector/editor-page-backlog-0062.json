@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49383199546",
+  "collectionRunId": "49403518293",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T20:20:05.806517+00:00",
+  "collectionObservedAt": "2026-12-14T22:02:00.086041+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T21:41:29.365Z",
+  "generated": "2026-12-14T22:05:01.898Z",
   "cohort": "backlog",
   "page": 62,
-  "pages": 1133,
+  "pages": 1134,
   "queue": [
     {
       "id": "a5bbe5059ae67a3f9cbcbda6",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 8.284199467592593,
+        "timeliness": 8.251735115740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -85,8 +85,8 @@
         "bd3674cf2c23e392019f4d52",
         "3564c371d756e8d715047a28",
         "6a9092b39079b4a6327957e1",
-        "a4225780b3920506dd112ff3",
         "ce1bf71ddc8918fa8c1f4cd9",
+        "a4225780b3920506dd112ff3",
         "b2d91787816b68461bfc9389",
         "090299135ec7d5275ad090b2",
         "1f673ea023015e6a73d38e48",
@@ -176,7 +176,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.261884652777779,
+        "timeliness": 8.229420300925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -218,7 +218,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 7.854106874999999,
+        "timeliness": 7.821642523148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -260,7 +260,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 7.799315208333333,
+        "timeliness": 7.766850856481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -302,7 +302,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 7.788088356481481,
+        "timeliness": 7.755624004629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -344,12 +344,54 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 7.709083726851851,
+        "timeliness": 7.676619375,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "baf9f58e77b809e09d51f942",
+      "title": "Israeli strike kills Hamas armed wing leader in Gaza - Port Stephens Examiner",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTRpa29ya2p5WHRfaEh1azlEQmF5UXBGLXcyc1dLVEFUSFhrNG9ycWkyWmNuMHBlSlVtN01XT3NESW15d2FOLWk4YXdSWl91YVl1cHFjNmpkbUtEZU1COGROeWMyb3dfU0U4dVFtMHlGdVJDYU1PNnVnajBScXVvZW1yZTJPSFRpZXl2NmlVOXhBeEFqUnUtQ2g5Z1BnaWNOMjlkQTNJeDBMeE0?oc=5",
+      "source": "Port Stephens Examiner",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTRpa29ya2p5WHRfaEh1azlEQmF5UXBGLXcyc1dLVEFUSFhrNG9ycWkyWmNuMHBlSlVtN01XT3NESW15d2FOLWk4YXdSWl91YVl1cHFjNmpkbUtEZU1COGROeWMyb3dfU0U4dVFtMHlGdVJDYU1PNnVnajBScXVvZW1yZTJPSFRpZXl2NmlVOXhBeEFqUnUtQ2g5Z1BnaWNOMjlkQTNJeDBMeE0?oc=5"
+      },
+      "published": "2026-12-06T15:47:19.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 3.4761564120370387,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "industry"
       ]
     },
@@ -386,7 +428,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.4817920601851853,
+        "timeliness": 3.449327708333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -427,7 +469,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.4366763194444445,
+        "timeliness": 3.404211967592591,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -469,7 +511,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.360217986111113,
+        "timeliness": 3.3277536342592597,
         "focus": 0,
         "sourceReliability": null
       },
@@ -511,7 +553,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.3170003935185193,
+        "timeliness": 3.284536041666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -553,7 +595,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.3007503935185163,
+        "timeliness": 3.2682860416666664,
         "focus": 0,
         "sourceReliability": null
       },
@@ -602,7 +644,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.2944540972222214,
+        "timeliness": 3.2619897453703715,
         "focus": 0,
         "sourceReliability": null
       },
@@ -644,7 +686,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.2835281712962967,
+        "timeliness": 3.2510638194444432,
         "focus": 10,
         "sourceReliability": null
       },
@@ -686,7 +728,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.2659355787037043,
+        "timeliness": 3.233471226851851,
         "focus": 0,
         "sourceReliability": null
       },
@@ -728,7 +770,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.252532800925927,
+        "timeliness": 3.2200684490740734,
         "focus": 10,
         "sourceReliability": null
       },
@@ -770,7 +812,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.2119078009259248,
+        "timeliness": 3.179443449074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -812,7 +854,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.202417060185187,
+        "timeliness": 3.1699527083333336,
         "focus": 0,
         "sourceReliability": null
       },
@@ -854,7 +896,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.1919540972222222,
+        "timeliness": 3.1594897453703688,
         "focus": 0,
         "sourceReliability": null
       },
@@ -896,55 +938,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.097139282407408,
+        "timeliness": 3.0646749305555545,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "532600fdafa1ab05baf16bed",
-      "title": "Healthcare Worker Injured in Drone Strike in Novovorontsovka - most.ks.ua",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnBYOXZzWkc3di0tcnlpbVRaSGhHQjJocUp5d3VFdmlnNnhnOVRiVGVLRkRDUWFla3RDZTFjd29icU1wa3J3QklhQ0l5TVY0OFdVSGRPMHhEc21XeFdKY01sODFnb0lGdlZGT1U5Qk1ZdzlEeXJHbGhqMGtNUWM0aldoUEx3LWdHTTVGUHgyQ2xvYkIzNGdudF9R?oc=5",
-      "source": "most.ks.ua",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnBYOXZzWkc3di0tcnlpbVRaSGhHQjJocUp5d3VFdmlnNnhnOVRiVGVLRkRDUWFla3RDZTFjd29icU1wa3J3QklhQ0l5TVY0OFdVSGRPMHhEc21XeFdKY01sODFnb0lGdlZGT1U5Qk1ZdzlEeXJHbGhqMGtNUWM0aldoUEx3LWdHTTVGUHgyQ2xvYkIzNGdudF9R?oc=5"
-      },
-      "published": "2026-12-06T10:15:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 3.04797261574074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]

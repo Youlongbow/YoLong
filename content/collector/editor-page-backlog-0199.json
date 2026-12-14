@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49383199546",
+  "collectionRunId": "49403518293",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T20:20:05.806517+00:00",
+  "collectionObservedAt": "2026-12-14T22:02:00.086041+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T21:41:29.365Z",
+  "generated": "2026-12-14T22:05:01.898Z",
   "cohort": "backlog",
   "page": 199,
-  "pages": 1133,
+  "pages": 1134,
   "queue": [
     {
       "id": "14359e1da624a7e6cea383a0",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 10.195287430555556,
+        "timeliness": 10.162823078703704,
         "focus": 15,
         "sourceReliability": null
       },
@@ -88,7 +88,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 10.195287430555556,
+        "timeliness": 10.162823078703704,
         "focus": 15,
         "sourceReliability": null
       },
@@ -135,7 +135,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 5.099755023148148,
+        "timeliness": 5.067290671296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -177,13 +177,109 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 4.965241134259259,
+        "timeliness": 4.932776782407407,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "1d983f36e9d6abe32ae2eaf3",
+      "title": "Bomb attack in Thailand sets 7-Eleven ablaze in Pattani province - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2IxUXhYSmhhYkVnSEo5RHQ5Z0RZYUFORHRFUnlqdlI1VFh0SFU5eXFxZlllU2tUN0NDM2FxbEMtZDY4LVVOUGlFZVhiNnRETFlZRGR3T1FZNmdha0ZKZGhMR3RRMlY4YlZDYlZmZlJhd1RWY3A5T1MtWG0wYjRYUGJZSlJOb01uSTUyM3M1TmNuZ0ZmMDY5TXRtbTRLd1NZVWVzazB2b1BrUQ?oc=5",
+      "source": "The Straits Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2IxUXhYSmhhYkVnSEo5RHQ5Z0RZYUFORHRFUnlqdlI1VFh0SFU5eXFxZlllU2tUN0NDM2FxbEMtZDY4LVVOUGlFZVhiNnRETFlZRGR3T1FZNmdha0ZKZGhMR3RRMlY4YlZDYlZmZlJhd1RWY3A5T1MtWG0wYjRYUGJZSlJOb01uSTUyM3M1TmNuZ0ZmMDY5TXRtbTRLd1NZVWVzazB2b1BrUQ?oc=5"
+      },
+      "published": "2026-12-05T03:45:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 25,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0.47293881944444394,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "possibleDuplicateIds": [
+        "89b67bbdb7e38ab689733bd0"
+      ],
+      "similarHeadlineIds": [
+        "89b67bbdb7e38ab689733bd0",
+        "1024ecdded7e60818b4f347d"
+      ]
+    },
+    {
+      "id": "89b67bbdb7e38ab689733bd0",
+      "title": "Bomb attack in Thailand sets 7-Eleven ablaze in Pattani province - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNTRtVGRUX1hwRDZJZkdwSFFndW9Sb3J5dmpQR3Z4dkVIRHlUVEJiRkNGdHBlS3ZNdDBPZVk5YXliYVpFdmRUTFoyUFR6cFFxUGgxWkFPek03ODB0M2w0NS0wQlY1TjBxaC0zSUowQ0F3ZlNnWERJS0pEcmJPeUZVRVZFc0hMUGNLU0JsQ1RRck55WGxGX3ZDZlowcXBCYndNN1YyY2twUVJ6OF9BcHFmbUpCY0hUR2ZWNFRUOVpRUmRoRHJoZUE?oc=5",
+      "source": "The Straits Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNTRtVGRUX1hwRDZJZkdwSFFndW9Sb3J5dmpQR3Z4dkVIRHlUVEJiRkNGdHBlS3ZNdDBPZVk5YXliYVpFdmRUTFoyUFR6cFFxUGgxWkFPek03ODB0M2w0NS0wQlY1TjBxaC0zSUowQ0F3ZlNnWERJS0pEcmJPeUZVRVZFc0hMUGNLU0JsQ1RRck55WGxGX3ZDZlowcXBCYndNN1YyY2twUVJ6OF9BcHFmbUpCY0hUR2ZWNFRUOVpRUmRoRHJoZUE?oc=5"
+      },
+      "published": "2026-12-05T03:45:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 25,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0.47293881944444394,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "possibleDuplicateIds": [
+        "1d983f36e9d6abe32ae2eaf3"
+      ],
+      "similarHeadlineIds": [
+        "1d983f36e9d6abe32ae2eaf3",
+        "1024ecdded7e60818b4f347d"
       ]
     },
     {
@@ -219,7 +315,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.49382909722222124,
+        "timeliness": 0.4613647453703713,
         "focus": 0,
         "sourceReliability": null
       },
@@ -260,7 +356,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.34984761574073886,
+        "timeliness": 0.31738326388888893,
         "focus": 0,
         "sourceReliability": null
       },
@@ -305,7 +401,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.3369540972222218,
+        "timeliness": 0.3044897453703719,
         "focus": 0,
         "sourceReliability": null
       },
@@ -346,7 +442,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.2970698379629617,
+        "timeliness": 0.2646054861111118,
         "focus": 0,
         "sourceReliability": null
       },
@@ -387,7 +483,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.1544309490740723,
+        "timeliness": 0.12196659722222236,
         "focus": 0,
         "sourceReliability": null
       },
@@ -428,7 +524,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.1404957638888895,
+        "timeliness": 0.10803141203703603,
         "focus": 0,
         "sourceReliability": null
       },
@@ -581,7 +677,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.07285687499999938,
+        "timeliness": 0.0403925231481459,
         "focus": 0,
         "sourceReliability": null
       },
@@ -622,7 +718,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.022069837962963135,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
@@ -779,7 +875,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.017903171296296705,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
@@ -820,7 +916,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.005796689814815181,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
@@ -962,88 +1058,6 @@
         "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZTZsS3JkWVRZbUpBRWdBR19lX0ExUkRud0Zydm9BNVhtMzI5WVZWd09PX1d4YjRJQ2FDSEYtTjFWQW9Ub1YxUnhFUU5VWk5ZX2tTNGV2WTdmZnl2YnhQWVpXUExOSWlxY3dCVndOSUMzai1NUTV6cDNHS2F1ZmNFSFJyQ1h5VlhkMjF6NHlmVk1LcDVlTHB2bks4Zm5GRnZfTURudGM5aVFPdVFkaDA0QndBcFFneGxxRnVZTzB1RlhnSHgtXzZBcEJ4YkUya3lKMWc?oc=5"
       },
       "published": "2026-12-04T20:20:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 25,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "0b3c58cc95ef9c00facdbc62",
-      "title": "23 migrants killed in shipwreck off Tunisia ᐉ News from Fakti.bg - World - Fakti.bg",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUJWWHRqVDFUYV9YYUkxTXN3M3lTWE4xcFUtdzN2MHdvSVBSMml5QlpGZ0dmVXA3ZDFwNk9pUnJTOUpPdWloVHNtMEVaWUtkSS1ocURPVnI3R2tlNUctY1JVMnNRM0FDQ2FaUDJHSk9jdEJaZVFfZDUtSVlYUUF3cS1kaF9GS3JO?oc=5",
-      "source": "Fakti.bg",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUJWWHRqVDFUYV9YYUkxTXN3M3lTWE4xcFUtdzN2MHdvSVBSMml5QlpGZ0dmVXA3ZDFwNk9pUnJTOUpPdWloVHNtMEVaWUtkSS1ocURPVnI3R2tlNUctY1JVMnNRM0FDQ2FaUDJHSk9jdEJaZVFfZDUtSVlYUUF3cS1kaF9GS3JO?oc=5"
-      },
-      "published": "2026-12-04T20:17:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 25,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "a462ac83eb0b1f6a78518c3f",
-      "title": "Seven BLA-Linked terrorists killed in security operation in Nokundi, Balochistan - Pakistan Connect",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ZTRDcUUwNnZKOXUzVVlsVHhYNm9PTl9nSmxxU3JZN2dMbHJHVHhGR0pDenU4cERGVFVJZGdFenpheWZKaU41c2U3N2Q4ZFVvaExvbFBKTWRKSmFMaHNBY1NuREhqLUo3TUNtR0N3dnZlQQ?oc=5",
-      "source": "Pakistan Connect",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ZTRDcUUwNnZKOXUzVVlsVHhYNm9PTl9nSmxxU3JZN2dMbHJHVHhGR0pDenU4cERGVFVJZGdFenpheWZKaU41c2U3N2Q4ZFVvaExvbFBKTWRKSmFMaHNBY1NuREhqLUo3TUNtR0N3dnZlQQ?oc=5"
-      },
-      "published": "2026-12-04T20:08:57.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 25,
