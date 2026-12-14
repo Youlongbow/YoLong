@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49358353140",
+  "collectionRunId": "49383199546",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T18:19:16.401463+00:00",
+  "collectionObservedAt": "2026-12-14T20:20:05.806517+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T19:00:34.803Z",
+  "generated": "2026-12-14T20:22:15.529Z",
   "cohort": "recent",
   "page": 1,
-  "pages": 103,
+  "pages": 110,
   "queue": [
     {
       "id": "45f03f1be8af8aedb3caaf7f",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 18.21644486111111,
+        "timeliness": 18.10290162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -64,7 +64,7 @@
       "published": "2026-12-14T13:41:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "recent",
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.55755597222222,
+        "timeliness": 19.444012731481482,
         "focus": 15,
         "sourceReliability": null
       },
@@ -128,7 +128,7 @@
       "published": "2026-12-14T13:37:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "recent",
@@ -147,7 +147,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.551259675925927,
+        "timeliness": 19.437716435185184,
         "focus": 15,
         "sourceReliability": null
       },
@@ -210,7 +210,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.714616157407406,
+        "timeliness": 19.601072916666666,
         "focus": 15,
         "sourceReliability": 5
       },
@@ -253,13 +253,56 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.30734763888889,
+        "timeliness": 19.19380439814815,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "2ee221f1b0c717d2e323f517",
+      "title": "Russian Double-Tap Drone Strike Burns Zaporizhzhia Shipping Museum and Its Irreplaceable Cossack Boats - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84bG5KSGFfVTlxYVJUeWNEcFd4a1pvRmVSY05KaDN5bzZlckxLSDRxNGdnaHZjek91QjdoelViWXFOREZRYm5VTmU3SQ?oc=5",
+      "source": "Kyiv Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84bG5KSGFfVTlxYVJUeWNEcFd4a1pvRmVSY05KaDN5bzZlckxLSDRxNGdnaHZjek91QjdoelViWXFOREZRYm5VTmU3SQ?oc=5"
+      },
+      "published": "2026-12-14T13:31:51.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 69,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.430563657407408,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
         "drone-attack-lead"
       ]
     },
@@ -277,7 +320,7 @@
       "published": "2026-12-14T13:10:27.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -296,7 +339,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.514384675925925,
+        "timeliness": 19.400841435185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -339,7 +382,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.36056523148148,
+        "timeliness": 19.24702199074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -382,7 +425,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.306884675925925,
+        "timeliness": 19.193341435185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -425,7 +468,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.28697726851852,
+        "timeliness": 19.173434027777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -489,7 +532,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 19.177046712962962,
+        "timeliness": 19.063503472222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -532,7 +575,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.098111527777778,
+        "timeliness": 18.984568287037035,
         "focus": 10,
         "sourceReliability": null
       },
@@ -575,7 +618,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.03783375,
+        "timeliness": 18.924290509259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -618,7 +661,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.03783375,
+        "timeliness": 18.924290509259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -661,7 +704,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.03181523148148,
+        "timeliness": 18.91827199074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -704,7 +747,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.84521800925926,
+        "timeliness": 18.73167476851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -747,7 +790,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.20820412037037,
+        "timeliness": 18.09466087962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -790,7 +833,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.90519486111111,
+        "timeliness": 19.79165162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -833,7 +876,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.74447726851852,
+        "timeliness": 19.630934027777776,
         "focus": 10,
         "sourceReliability": null
       },
@@ -876,50 +919,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.298481898148147,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a951ee073caa57e16f275225",
-      "title": "Oil Prices Rise as Houthi Attacks on Saudi Arabia, Kuwait Drone Incident Fuel Regional Fears - Arab Times Kuwait News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlJuMTNmRmlub1lBdno5elh0RDFFWUJ5TVZJaXVfNGcwekp3Rjk2OFRHdmtzeEtLVjBVMDBKWUo5YTg4eDlzeXd2aXNoN0lzOHRJejFoLVZ4WWllMEpySlJwS245ZzZUS3VqQ1hIUjNHX29rQ2oybWxjSWh1U3dlT21YZzVxeTVHWGVxbnlXVTk0Z05lNzhxQ3RyY2xTQk03QWotLWh0akxUcjlpVVlvR1VKOW4wRDAzLVN1MUY0OGZoZ0pObWlHSw?oc=5",
-      "source": "Arab Times Kuwait News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlJuMTNmRmlub1lBdno5elh0RDFFWUJ5TVZJaXVfNGcwekp3Rjk2OFRHdmtzeEtLVjBVMDBKWUo5YTg4eDlzeXd2aXNoN0lzOHRJejFoLVZ4WWllMEpySlJwS245ZzZUS3VqQ1hIUjNHX29rQ2oybWxjSWh1U3dlT21YZzVxeTVHWGVxbnlXVTk0Z05lNzhxQ3RyY2xTQk03QWotLWh0akxUcjlpVVlvR1VKOW4wRDAzLVN1MUY0OGZoZ0pObWlHSw?oc=5"
-      },
-      "published": "2026-12-14T07:00:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 19.00095875,
+        "timeliness": 19.184938657407407,
         "focus": 10,
         "sourceReliability": null
       },
