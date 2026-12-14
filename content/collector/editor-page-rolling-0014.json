@@ -3,11 +3,54 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-14T22:02:00.086041+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T22:05:01.898Z",
+  "generated": "2026-12-14T22:53:48.614Z",
   "cohort": "rolling",
   "page": 14,
-  "pages": 122,
+  "pages": 121,
   "queue": [
+    {
+      "id": "4040dd2fee783a5ebe42b098",
+      "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+      "discoveryUrl": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T10:26:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.962627708333333,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "similarHeadlineIds": [
+        "ddd836302827f0e2ae2b681c"
+      ]
+    },
     {
       "id": "ddd836302827f0e2ae2b681c",
       "title": "Cop martyred, child injured as gunmen attack on polio security team in KP's Bajaur",
@@ -40,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.83622585648148,
+        "timeliness": 14.76827585648148,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -49,6 +92,87 @@
       ],
       "similarHeadlineIds": [
         "4040dd2fee783a5ebe42b098"
+      ]
+    },
+    {
+      "id": "33e02353089a532ac9dcf894",
+      "title": "Projected LNG Supply Glut by 2030 Could Follow Strait of Hormuz Disruption - Wisevoter",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YVmlqcTlpUjV6cEFwUnZoUGE1TmpFUUliLWtzclRBbEZhVTE3MnA5Q1dOa2ZDcUloQ0E0TmNlaXdtejhyUElLWDU5Tklfc1lTSHJnTXpFamFLLXhtNnNjWmg0bFlWckRvbDQ1aHB5b3M2MG50TzZVUA?oc=5",
+      "source": "Wisevoter",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YVmlqcTlpUjV6cEFwUnZoUGE1TmpFUUliLWtzclRBbEZhVTE3MnA5Q1dOa2ZDcUloQ0E0TmNlaXdtejhyUElLWDU5Tklfc1lTSHJnTXpFamFLLXhtNnNjWmg0bFlWckRvbDQ1aHB5b3M2MG50TzZVUA?oc=5"
+      },
+      "published": "2026-12-12T16:45:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.488322152777776,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "aca5bf453b3a45ad26079be1",
+      "title": "BLA Claims 16 Military Personnel Killed in Lasbela Attacks",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/bla-claims-16-military-personnel-killed-in-lasbela-attacks/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/bla-claims-16-military-personnel-killed-in-lasbela-attacks/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T16:43:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.485613819444445,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -84,7 +208,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.42988326388889,
+        "timeliness": 15.36193326388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -157,7 +281,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.41539252314815,
+        "timeliness": 15.347442523148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -197,7 +321,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.408679560185185,
+        "timeliness": 15.340729560185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -238,7 +362,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.382730486111111,
+        "timeliness": 15.314780486111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -279,7 +403,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.329698078703704,
+        "timeliness": 15.261748078703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -320,7 +444,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.302637893518519,
+        "timeliness": 15.234687893518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -361,7 +485,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.30210548611111,
+        "timeliness": 15.23415548611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -402,7 +526,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.292869374999999,
+        "timeliness": 15.224919374999999,
         "focus": 0,
         "sourceReliability": null
       },
@@ -443,7 +567,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.277799930555556,
+        "timeliness": 15.209849930555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -518,7 +642,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.185809189814815,
+        "timeliness": 15.117859189814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -558,7 +682,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.131179560185185,
+        "timeliness": 15.063229560185185,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -599,7 +723,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.085137893518517,
+        "timeliness": 15.017187893518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -640,7 +764,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.055693449074074,
+        "timeliness": 14.987743449074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -687,7 +811,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.054744375,
+        "timeliness": 14.986794374999999,
         "focus": 0,
         "sourceReliability": null
       },
@@ -734,7 +858,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.045786041666666,
+        "timeliness": 14.977836041666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -775,129 +899,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.948934189814814,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "95edbc30387a527bb027d621",
-      "title": "Somalia: Turkish Support Among Somalis Faces Backlash After F-16 Airstrikes - Garowe Online",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVG9WSG5wNTRRRUdCNU5jb3F1N0Q3S01pcHpGcXFyYS1oNjRHczBpZGRZMl9COU4xMGYzai03aTBoWVdYLXpGZDdTQjdxODRaLUJiekhXUFRKTVVUeU5LanFiYmpaQ3dxNnE5elVSaHVjOTd0SUpVRG5qRS1INjhUTGZuOU5hNXh1bWhPRVREZE1nSTFZSVhuNEt5bUZHUTFrVkFJYWI2VVEtRm5KUm80eUEwWkdBTEMyc1JB?oc=5",
-      "source": "Garowe Online",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVG9WSG5wNTRRRUdCNU5jb3F1N0Q3S01pcHpGcXFyYS1oNjRHczBpZGRZMl9COU4xMGYzai03aTBoWVdYLXpGZDdTQjdxODRaLUJiekhXUFRKTVVUeU5LanFiYmpaQ3dxNnE5elVSaHVjOTd0SUpVRG5qRS1INjhUTGZuOU5hNXh1bWhPRVREZE1nSTFZSVhuNEt5bUZHUTFrVkFJYWI2VVEtRm5KUm80eUEwWkdBTEMyc1JB?oc=5"
-      },
-      "published": "2026-12-12T08:35:54.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.876966597222221,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "c5711e7e5c864aec7eedf51f",
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-12T07:47:21.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.809536041666668,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "37d8652d8bc196099640d50c",
-      "title": "Car bomb kills four in Kyiv amid Russian strikes across Ukraine - India News Network",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlpoanhOSkFzRXh1dU9MaGtkNFQtMGNxVVJRZS1Ec2RKV3hTOFczdmRsOFUyT3FrVl9xVkRTcGs0QzU2UFp3LUJCLVg2MHNTQlRSSTNxbmpDN1VfYUVPdFNXVFdQbEpxdG4wV29faUUxUkRUbDA3R05FVVNlbDU0ZnNRWnFwZlZ4MHVtZXZRQzB5VkVIWTlsRzFRQi1Zek16dUxTYUVZSXA?oc=5",
-      "source": "India News Network",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlpoanhOSkFzRXh1dU9MaGtkNFQtMGNxVVJRZS1Ec2RKV3hTOFczdmRsOFUyT3FrVl9xVkRTcGs0QzU2UFp3LUJCLVg2MHNTQlRSSTNxbmpDN1VfYUVPdFNXVFdQbEpxdG4wV29faUUxUkRUbDA3R05FVVNlbDU0ZnNRWnFwZlZ4MHVtZXZRQzB5VkVIWTlsRzFRQi1Zek16dUxTYUVZSXA?oc=5"
-      },
-      "published": "2026-12-12T07:35:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.792938819444444,
+        "timeliness": 14.880984189814814,
         "focus": 0,
         "sourceReliability": null
       },
