@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-14T01:41:12.605165+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T01:43:45.245Z",
+  "generated": "2026-12-14T03:20:01.507Z",
   "cohort": "backlog",
   "page": 28,
-  "pages": 1036,
+  "pages": 1040,
   "queue": [
     {
       "id": "09cdb513431c810982b1e0ce",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.96344224537037,
+        "timeliness": 2.8296786342592597,
         "focus": 0,
         "sourceReliability": null
       },
@@ -92,7 +92,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.96344224537037,
+        "timeliness": 2.8296786342592597,
         "focus": 0,
         "sourceReliability": null
       },
@@ -143,7 +143,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.8871690972222233,
+        "timeliness": 2.7534054861111095,
         "focus": 0,
         "sourceReliability": null
       },
@@ -186,7 +186,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.8575857638888884,
+        "timeliness": 2.723822152777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -274,7 +274,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.8293913194444436,
+        "timeliness": 2.6956277083333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -317,7 +317,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 2.8056644675925924,
+        "timeliness": 2.671900856481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -360,7 +360,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.7666366898148134,
+        "timeliness": 2.632873078703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -403,7 +403,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 2.6870533564814814,
+        "timeliness": 2.553289745370371,
         "focus": 10,
         "sourceReliability": null
       },
@@ -446,12 +446,101 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 2.675294097222224,
+        "timeliness": 2.5415304861111103,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "3863df6b746278c37ffc1b65",
+      "title": "China displays swarm and strike drones at air show as rivals assess capabilities - The Taiwan Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDZqYVA3OG9UVmk0eWlGZ2hTekZLOVNmbWNYOHRFM18ySHRNSUhJcjFvc0dvY2ZZVk9XQkJjVzdzcUxzbV9PV1ZZcTF2UDlSd0xac0Jkbks3ZXVLSUtkaC00UFpCZVhIV3ZGMlh2azZIelc2ZDNDUk5JSzdQWUYtVktJSnNMMUFXX2tpaC11WkVXMnhid19HeDloT0FQMmRua3lZ?oc=5",
+      "source": "The Taiwan Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDZqYVA3OG9UVmk0eWlGZ2hTekZLOVNmbWNYOHRFM18ySHRNSUhJcjFvc0dvY2ZZVk9XQkJjVzdzcUxzbV9PV1ZZcTF2UDlSd0xac0Jkbks3ZXVLSUtkaC00UFpCZVhIV3ZGMlh2azZIelc2ZDNDUk5JSzdQWUYtVktJSnNMMUFXX2tpaC11WkVXMnhid19HeDloT0FQMmRua3lZ?oc=5"
+      },
+      "published": "2026-12-10T08:17:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 12.413220300925925,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "chinese-interest",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "835e70ecc8510f4ffec83bf4",
+        "b9eea9b2f46354abac6f2edd"
+      ]
+    },
+    {
+      "id": "7daaba1c0792a8c8644911dd",
+      "title": "Colombian President Abelardo De La Espriella says he was target in deadly drone strike - DW.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkxDbktXVVh5d0ZOZjlmWC1wWi1PSUJiTzMxZUNsTHpYeVBhUDBmS0twZWF5Vm1QY0drZlVfX3M2Q1QyWTZlYVM3eV9RS2dzbXpjTHVLMXVYcUkyU3lBU1huN3hiOVRhTm5aSDBDdEZGXzBmd1RKY1dhbENEVi1qVENVenhWY09nT2V0M3owOTU5Z9IBkgFBVV95cUxQMzYtRlhCQ3VRX19ScTdFc3cwa2NDWFY5VVJoc3daSG5aSDk4MTVyWDl0QWtlT2xXZ0lKUTE1WmlyYUlSS1pNaDBTb2ptMUpUVVRNQ2ZpUzJoNHZRNWlGUjM1dHYxQlBIczA0QjdHYXpjbTdrVzhTcm5hOWVkTENQZVJHal9iVzZFY3VXUnpmUC1Tdw?oc=5",
+      "source": "DW.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkxDbktXVVh5d0ZOZjlmWC1wWi1PSUJiTzMxZUNsTHpYeVBhUDBmS0twZWF5Vm1QY0drZlVfX3M2Q1QyWTZlYVM3eV9RS2dzbXpjTHVLMXVYcUkyU3lBU1huN3hiOVRhTm5aSDBDdEZGXzBmd1RKY1dhbENEVi1qVENVenhWY09nT2V0M3owOTU5Z9IBkgFBVV95cUxQMzYtRlhCQ3VRX19ScTdFc3cwa2NDWFY5VVJoc3daSG5aSDk4MTVyWDl0QWtlT2xXZ0lKUTE1WmlyYUlSS1pNaDBTb2ptMUpUVVRNQ2ZpUzJoNHZRNWlGUjM1dHYxQlBIczA0QjdHYXpjbTdrVzhTcm5hOWVkTENQZVJHal9iVzZFY3VXUnpmUC1Tdw?oc=5"
+      },
+      "published": "2026-12-10T07:59:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 12.389215671296295,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
         "operational-disruption",
         "drone-attack-lead"
       ]
@@ -489,7 +578,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.318789467592591,
+        "timeliness": 12.18502585648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -531,7 +620,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.301220023148147,
+        "timeliness": 12.167456412037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -576,7 +665,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.27332650462963,
+        "timeliness": 12.13956289351852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -618,7 +707,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.250849652777777,
+        "timeliness": 12.117086041666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -660,7 +749,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.235155208333332,
+        "timeliness": 12.101391597222221,
         "focus": 0,
         "sourceReliability": null
       },
@@ -702,7 +791,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.234507060185184,
+        "timeliness": 12.100743449074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -744,7 +833,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.234159837962963,
+        "timeliness": 12.100396226851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -786,7 +875,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.234136689814815,
+        "timeliness": 12.100373078703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -828,100 +917,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.230988541666665,
+        "timeliness": 12.097224930555555,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "e704580a86cfdea52d24a442",
-      "title": "Oil And Gas Markets Adapt To Hormuz Disruption In 2026 - bernama",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUjRYZkVZVldHWFNfNEVoZzc3TEdXMXNBTnJ4T3E1cThMcEFmQWp2dnZYM2haczRqdlZheHZ3dWNIYkhxdkRFZm5KQnhmdFhwcHh4NEhQYVpKUQ?oc=5",
-      "source": "bernama",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUjRYZkVZVldHWFNfNEVoZzc3TEdXMXNBTnJ4T3E1cThMcEFmQWp2dnZYM2haczRqdlZheHZ3dWNIYkhxdkRFZm5KQnhmdFhwcHh4NEhQYVpKUQ?oc=5"
-      },
-      "published": "2026-12-10T04:16:52.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.213372800925924,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "38dc524e72e2d5787d032ffd"
-      ]
-    },
-    {
-      "id": "c5ecd9410970371a4d29ad06",
-      "title": "Colombian president says his helicopter targeted by drone strike, one dead - Le Monde.fr",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWDB0cy1ManJWR0tpZVhrVVJ1RnhZMHVpUnkxbnJ1T25zZW5STXJNSG1vU2dXQXNxajBpc1h5YlhEeWpUeGIwOTNzTVVkQkhtclNkZ0laZE9XUWsxNW9YQzZTN1ZQR3JNNFhaTUtleUlab2N1SFc2M2xLMGZqWGZJM1lWcl9OcmZGRjdXY1FydENaYVYyWnVWaHlPb1pKSFRxdllTWEtYUnpKdWplLUdyM1MzUkM1Mnl1cllTUTR1V1dYMXpTNmRTQmV4azRWbHV5c1pDdmF4QTQxVzB6VFc1Qg?oc=5",
-      "source": "Le Monde.fr",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWDB0cy1ManJWR0tpZVhrVVJ1RnhZMHVpUnkxbnJ1T25zZW5STXJNSG1vU2dXQXNxajBpc1h5YlhEeWpUeGIwOTNzTVVkQkhtclNkZ0laZE9XUWsxNW9YQzZTN1ZQR3JNNFhaTUtleUlab2N1SFc2M2xLMGZqWGZJM1lWcl9OcmZGRjdXY1FydENaYVYyWnVWaHlPb1pKSFRxdllTWEtYUnpKdWplLUdyM1MzUkM1Mnl1cllTUTR1V1dYMXpTNmRTQmV4azRWbHV5c1pDdmF4QTQxVzB6VFc1Qg?oc=5"
-      },
-      "published": "2026-12-10T03:03:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 12.111034837962961,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]

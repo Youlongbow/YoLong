@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-14T01:41:12.605165+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T01:43:45.245Z",
+  "generated": "2026-12-14T03:20:01.507Z",
   "cohort": "rolling",
   "page": 10,
-  "pages": 159,
+  "pages": 157,
   "queue": [
     {
       "id": "291127e20d16609c4d071522",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.233303356481482,
+        "timeliness": 17.09953974537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -85,7 +85,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.228303356481483,
+        "timeliness": 17.09453974537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -130,7 +130,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.223280208333335,
+        "timeliness": 17.08951659722222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -172,7 +172,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.19860428240741,
+        "timeliness": 17.064840671296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -214,7 +214,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.193395949074073,
+        "timeliness": 17.059632337962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -259,7 +259,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.19332650462963,
+        "timeliness": 17.059562893518518,
         "focus": 10,
         "sourceReliability": null
       },
@@ -301,7 +301,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.192030208333335,
+        "timeliness": 17.05826659722222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -346,7 +346,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.17466909722222,
+        "timeliness": 17.04090548611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -388,7 +388,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.825988541666668,
+        "timeliness": 16.692224930555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -468,13 +468,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.808974652777778,
+        "timeliness": 16.675211041666667,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry"
+      ]
+    },
+    {
+      "id": "c505b56bfd318edd69090a33",
+      "title": "Israeli strikes kill 10 in Gaza",
+      "discoveryUrl": "https://www.dawn.com/news/2050691/israeli-strikes-kill-10-in-gaza",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050691/israeli-strikes-kill-10-in-gaza",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T08:19:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 16.417224930555555,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -491,7 +531,7 @@
       "published": "2026-12-12T08:58:50.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 52,
+      "score": 51,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -510,7 +550,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.604993171296297,
+        "timeliness": 16.471229560185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -552,7 +592,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.433002430555554,
+        "timeliness": 16.299238819444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -594,7 +634,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.377446875,
+        "timeliness": 16.24368326388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -636,7 +676,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.365386689814816,
+        "timeliness": 16.231623078703706,
         "focus": 0,
         "sourceReliability": null
       },
@@ -678,7 +718,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.34892835648148,
+        "timeliness": 16.21516474537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -720,7 +760,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.316335763888887,
+        "timeliness": 16.182572152777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -762,7 +802,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.31230798611111,
+        "timeliness": 16.178544375,
         "focus": 10,
         "sourceReliability": null
       },
@@ -804,7 +844,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.255224652777777,
+        "timeliness": 16.121461041666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -891,61 +931,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.252446875,
+        "timeliness": 16.11868326388889,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "f97aa23f6fb3fc7256891899",
-      "title": "Somalia: Intelligence sources allege UAE-linked drone attack on NISA helicopter - Sunatimes.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0Z0QlBTVDIyNFoxQ0xxUHg2YmtmUTdxU0otVHRKQmFRSURucWFwZWprS1U3eUgzVlJhS3pPeEpBd2RKRDJQanM0MjNNMjJSbXYwYjIxdHBnbGdQOHRhaWFITm00TTR2RTVqT2VwMHBRMVh4cTRXQ2xhNG8wYXYxeHNSYnR5OXQtTTVDWHpvajFzdmpRLWUydmE1Qm5CUWJ2akRXUDZzd3pWUjRwUVVWdFlLMnY?oc=5",
-      "source": "Sunatimes.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0Z0QlBTVDIyNFoxQ0xxUHg2YmtmUTdxU0otVHRKQmFRSURucWFwZWprS1U3eUgzVlJhS3pPeEpBd2RKRDJQanM0MjNNMjJSbXYwYjIxdHBnbGdQOHRhaWFITm00TTR2RTVqT2VwMHBRMVh4cTRXQ2xhNG8wYXYxeHNSYnR5OXQtTTVDWHpvajFzdmpRLWUydmE1Qm5CUWJ2akRXUDZzd3pWUjRwUVVWdFlLMnY?oc=5"
-      },
-      "published": "2026-12-12T03:25:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.142493171296294,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "e708223e348c2c95e111da44"
-      ],
-      "similarHeadlineIds": [
-        "e708223e348c2c95e111da44"
       ]
     }
   ]
