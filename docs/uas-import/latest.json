@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-12-13T13:16:46.546253+00:00",
+  "startedAt": "2026-12-14T01:35:09.842595+00:00",
   "downloads": [
     {
       "file": "ledger",
       "url": "https://droneincidents.com/api/v1/incidents.json",
-      "bytes": 7892638,
-      "sha256": "0844869c2f6d1a520711b75c8f3a2a8c2687af02775ad47ed8ea9f8a85257dca"
+      "bytes": 7936724,
+      "sha256": "e431cda0ea5524e242b37ced439821fa7f86c71cc40cb024443a60c5326a11ab"
     },
     {
       "file": "eodi",
@@ -22,8 +22,8 @@
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38036951,
-      "sha256": "d89f032a8c9e274527d2273e5253bffa660ad981924a8e4bcebc0779d3090f47"
+      "bytes": 38039865,
+      "sha256": "7f918e5e8095479e1731e15545be308170d858c75c7471c0239a3a6844777e3f"
     },
     {
       "file": "asrs.pdf",
@@ -34,10 +34,10 @@
   ],
   "sources": {
     "DroneLedger": {
-      "downloadedRows": 883,
-      "parsedRecords": 878,
-      "retainedRecords": 880,
-      "newRecords": 4
+      "downloadedRows": 891,
+      "parsedRecords": 886,
+      "retainedRecords": 888,
+      "newRecords": 8
     },
     "EODI": {
       "downloadedRows": 438,
@@ -46,10 +46,10 @@
       "newRecords": 0
     },
     "EODI conflict reports": {
-      "downloadedRows": 4804,
-      "parsedRecords": 4804,
-      "retainedRecords": 4804,
-      "newRecords": 2
+      "downloadedRows": 4805,
+      "parsedRecords": 4805,
+      "retainedRecords": 4805,
+      "newRecords": 1
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -102,12 +102,12 @@
       "reason": "Surface-vessel event, no aerial drone identified in summary"
     }
   ],
-  "completedAt": "2026-12-13T13:16:59.042576+00:00",
-  "downloadedRows": 6175,
-  "parsedRecords": 19288,
+  "completedAt": "2026-12-14T01:35:18.959447+00:00",
+  "downloadedRows": 6184,
+  "parsedRecords": 19297,
   "duplicateCount": 0,
-  "newRecords": 6,
-  "totalRecords": 19308,
+  "newRecords": 9,
+  "totalRecords": 19317,
   "countryCodes": [
     "AE",
     "AF",
@@ -193,8 +193,8 @@
     "2026"
   ],
   "recordKinds": {
-    "event": 14398,
-    "aggregate": 4804,
+    "aggregate": 4805,
+    "event": 14406,
     "report": 106
   }
 }
