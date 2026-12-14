@@ -3,52 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-14T20:20:05.806517+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T20:22:15.529Z",
+  "generated": "2026-12-14T20:25:52.217Z",
   "cohort": "backlog",
   "page": 81,
-  "pages": 1128,
+  "pages": 1129,
   "queue": [
-    {
-      "id": "19bfff3df7416e9ba93aa0fc",
-      "title": "Maritime Security Risks Intensify Across Key Shipping Regions Amid Geopolitical Escalation and Operational Disruptions",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/maritime-security-risks-intensify-across-key-shipping-regions-amid-geopolitical-escalation-and-operational-disruptions/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/maritime-security-risks-intensify-across-key-shipping-regions-amid-geopolitical-escalation-and-operational-disruptions/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T11:00:59.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
     {
       "id": "1c71b5761941358505e74592",
       "title": "Sudan drone strike on UN, aid worker residence wounds several - Macau Business",
@@ -1103,6 +1062,52 @@
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "f1ab938ff2dd51ef8417818f",
+      "title": "Army Report Disputes Warnings Before Deadly Iran Drone Strike - Demokratis.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJQXdXYWNUMlA0cFhVcUVhSXpJMERQZUtLc0ZDY0tRY0hpSmdUT0owTHc1S01QZDI4NmstcFQ0TlZMWGpBbEhNRERydDJ6b1FOSmNES2J6MXBWTUF6MUp1QTI0bnhRdkRU?oc=5",
+      "source": "Demokratis.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJQXdXYWNUMlA0cFhVcUVhSXpJMERQZUtLc0ZDY0tRY0hpSmdUT0owTHc1S01QZDI4NmstcFQ0TlZMWGpBbEhNRERydDJ6b1FOSmNES2J6MXBWTUF6MUp1QTI0bnhRdkRU?oc=5"
+      },
+      "published": "2026-12-03T06:41:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "46f6f7e042a60badf0bb1540",
+        "335811599337dba8df26d719"
       ]
     }
   ]
