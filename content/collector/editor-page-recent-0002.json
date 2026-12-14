@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-14T12:42:19.894185+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T12:44:47.145Z",
+  "generated": "2026-12-14T14:00:27.960Z",
   "cohort": "recent",
   "page": 2,
-  "pages": 80,
+  "pages": 77,
   "queue": [
     {
       "id": "93c4f9e95e00b3830f0c1f47",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.944643564814815,
+        "timeliness": 19.839280648148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.86198152777778,
+        "timeliness": 19.75661861111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.85631023148148,
+        "timeliness": 19.750947314814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -166,7 +166,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.828740787037038,
+        "timeliness": 19.72337787037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -208,7 +208,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.75721300925926,
+        "timeliness": 19.651850092592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -250,7 +250,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.690384305555554,
+        "timeliness": 19.58502138888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -298,7 +298,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.69019912037037,
+        "timeliness": 19.584836203703702,
         "focus": 10,
         "sourceReliability": null
       },
@@ -346,7 +346,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.66258337962963,
+        "timeliness": 19.557220462962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -388,7 +388,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.644250046296296,
+        "timeliness": 19.53888712962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -430,7 +430,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.62596300925926,
+        "timeliness": 19.52060009259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -472,7 +472,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.61732875,
+        "timeliness": 19.511965833333335,
         "focus": 0,
         "sourceReliability": null
       },
@@ -514,13 +514,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.60593986111111,
+        "timeliness": 19.500576944444443,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "fc2539b006fb3c3fb57c3a89",
+      "title": "Three gas explosions injure 13 in Quetta",
+      "discoveryUrl": "https://www.dawn.com/news/2051102/three-gas-explosions-injure-13-in-quetta",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051102/three-gas-explosions-injure-13-in-quetta",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T01:43:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 18.976919537037038,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -537,8 +578,8 @@
       "published": "2026-12-14T07:52:27.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -556,7 +597,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.594643564814813,
+        "timeliness": 19.48928064814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -579,8 +620,8 @@
       "published": "2026-12-14T07:22:19.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -598,7 +639,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.552791712962964,
+        "timeliness": 19.447428796296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -620,8 +661,8 @@
       "published": "2026-12-14T07:07:09.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -639,7 +680,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.531726898148147,
+        "timeliness": 19.426363981481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -662,8 +703,8 @@
       "published": "2026-12-14T07:06:05.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -681,7 +722,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.530245416666666,
+        "timeliness": 19.4248825,
         "focus": 0,
         "sourceReliability": null
       },
@@ -704,8 +745,8 @@
       "published": "2026-12-14T07:04:48.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -723,7 +764,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.52846300925926,
+        "timeliness": 19.42310009259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -746,8 +787,8 @@
       "published": "2026-12-14T07:02:57.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -765,7 +806,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.525893564814815,
+        "timeliness": 19.420530648148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -788,8 +829,8 @@
       "published": "2026-12-14T07:00:45.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -807,7 +848,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.52283800925926,
+        "timeliness": 19.417475092592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -817,48 +858,6 @@
       ],
       "similarHeadlineIds": [
         "710bc77b311a7f35225a1c50"
-      ]
-    },
-    {
-      "id": "8b99c47edc0c678996a5378b",
-      "title": "Russian drone strikes shopping mall parking lot in Sumy, injuring two - The New Voice of Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXJNMUs0Umh3dno1VTF0NGRuS0lpaFRlOFZ4aGRsUjh3RHNSaG4zWkVJSVZNWmdmcFYtNkY1TDVEZ1FkR1FURmZUenh1YUI2SEFFckE5bW5PZmo5RDI0eXVheHV0c3BERFdXNDlURWU2eVFfczhydjRhdHB2cUY3SWpoOXFEOTNXbllreUo1OE8tdmdXNXc5bnluNUJrUHJ6YnZCa3I5emFFWGxsdjJmZW5YbDBYaENQYmNvQUlnLWtna0g4cmRZRjdUTUfSAcgBQVVfeXFMTmkzMzFWRzZaakxyYXRIdWxHd1loQUhXVXN1ZERoX21DcUNVZ2QwOFRfcWsxMzJuYUNFZ3ZabmdGTHhoS3g2TzBIeERGR1lzVkNyZnZLZTdHZENkbnRudlJmaVFjRnBqektfSWpISTJmeUN5cERRM01PRFpVVUFMeU5LUmhGckdNUGdPalBPUGFVWGN4MDdCRThCSXA0RURaQ2Y1M2stdFE0RkdyMnF4VXhLYkJFWE9ZN1dyTWNMNVNNTGxQREhqZ1A?oc=5",
-      "source": "The New Voice of Ukraine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXJNMUs0Umh3dno1VTF0NGRuS0lpaFRlOFZ4aGRsUjh3RHNSaG4zWkVJSVZNWmdmcFYtNkY1TDVEZ1FkR1FURmZUenh1YUI2SEFFckE5bW5PZmo5RDI0eXVheHV0c3BERFdXNDlURWU2eVFfczhydjRhdHB2cUY3SWpoOXFEOTNXbllreUo1OE8tdmdXNXc5bnluNUJrUHJ6YnZCa3I5emFFWGxsdjJmZW5YbDBYaENQYmNvQUlnLWtna0g4cmRZRjdUTUfSAcgBQVVfeXFMTmkzMzFWRzZaakxyYXRIdWxHd1loQUhXVXN1ZERoX21DcUNVZ2QwOFRfcWsxMzJuYUNFZ3ZabmdGTHhoS3g2TzBIeERGR1lzVkNyZnZLZTdHZENkbnRudlJmaVFjRnBqektfSWpISTJmeUN5cERRM01PRFpVVUFMeU5LUmhGckdNUGdPalBPUGFVWGN4MDdCRThCSXA0RURaQ2Y1M2stdFE0RkdyMnF4VXhLYkJFWE9ZN1dyTWNMNVNNTGxQREhqZ1A?oc=5"
-      },
-      "published": "2026-12-14T06:46:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.50235189814815,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
