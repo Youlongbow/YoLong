@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-12-14T01:35:09.842595+00:00",
+  "startedAt": "2026-12-14T13:54:33.190992+00:00",
   "downloads": [
     {
       "file": "ledger",
       "url": "https://droneincidents.com/api/v1/incidents.json",
-      "bytes": 7936724,
-      "sha256": "e431cda0ea5524e242b37ced439821fa7f86c71cc40cb024443a60c5326a11ab"
+      "bytes": 8080090,
+      "sha256": "7222797d4b906ee56cba030a7f39b5254c40759064964484622e70ae7652c2bf"
     },
     {
       "file": "eodi",
@@ -22,8 +22,8 @@
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38039865,
-      "sha256": "7f918e5e8095479e1731e15545be308170d858c75c7471c0239a3a6844777e3f"
+      "bytes": 38071637,
+      "sha256": "3318d997409df93cc1d30a83448e81ec1b1b045aa3967055fed147f8bdd28ab3"
     },
     {
       "file": "asrs.pdf",
@@ -34,9 +34,9 @@
   ],
   "sources": {
     "DroneLedger": {
-      "downloadedRows": 891,
-      "parsedRecords": 886,
-      "retainedRecords": 888,
+      "downloadedRows": 899,
+      "parsedRecords": 894,
+      "retainedRecords": 896,
       "newRecords": 8
     },
     "EODI": {
@@ -46,10 +46,10 @@
       "newRecords": 0
     },
     "EODI conflict reports": {
-      "downloadedRows": 4805,
-      "parsedRecords": 4805,
-      "retainedRecords": 4805,
-      "newRecords": 1
+      "downloadedRows": 4807,
+      "parsedRecords": 4807,
+      "retainedRecords": 4807,
+      "newRecords": 2
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -102,12 +102,12 @@
       "reason": "Surface-vessel event, no aerial drone identified in summary"
     }
   ],
-  "completedAt": "2026-12-14T01:35:18.959447+00:00",
-  "downloadedRows": 6184,
-  "parsedRecords": 19297,
+  "completedAt": "2026-12-14T13:54:44.955614+00:00",
+  "downloadedRows": 6194,
+  "parsedRecords": 19307,
   "duplicateCount": 0,
-  "newRecords": 9,
-  "totalRecords": 19317,
+  "newRecords": 10,
+  "totalRecords": 19327,
   "countryCodes": [
     "AE",
     "AF",
@@ -193,8 +193,8 @@
     "2026"
   ],
   "recordKinds": {
-    "aggregate": 4805,
-    "event": 14406,
+    "event": 14414,
+    "aggregate": 4807,
     "report": 106
   }
 }
