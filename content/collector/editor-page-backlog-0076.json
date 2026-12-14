@@ -1,55 +1,13 @@
 {
-  "collectionRunId": "49269455278",
+  "collectionRunId": "49288507726",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T10:53:34.440052+00:00",
+  "collectionObservedAt": "2026-12-14T12:42:19.894185+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T11:57:34.356Z",
+  "generated": "2026-12-14T12:44:47.145Z",
   "cohort": "backlog",
   "page": 76,
-  "pages": 1085,
+  "pages": 1089,
   "queue": [
-    {
-      "id": "1646da29fdd071245d831c2f",
-      "title": "Syrian soldiers killed in Houthi strike on Saudi Arabia: Report - The New Region",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tU3gwZXR2ZFp0NFVNbHRaZWxsZVNlTURrQVdWTm1FNk9wazh1V3BDSGZFTWd4WFM5bFZHT0c3WVhCc1c1cWJ0d2JnYw?oc=5",
-      "source": "The New Region",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tU3gwZXR2ZFp0NFVNbHRaZWxsZVNlTURrQVdWTm1FNk9wazh1V3BDSGZFTWd4WFM5bFZHT0c3WVhCc1c1cWJ0d2JnYw?oc=5"
-      },
-      "published": "2026-12-03T15:15:13.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
     {
       "id": "47552a304cbd307bcc43eafc",
       "title": "German defence minister warns Putin after drone strike near Kyiv embassy - AOL.com",
@@ -1284,6 +1242,57 @@
         "02acf944891a5e9fa0404095",
         "cb5eab4161fb6621fa41dc5c",
         "3401639dd791166c544b6630",
+        "4322b0f2e5f933c1b3a04bb8"
+      ]
+    },
+    {
+      "id": "3401639dd791166c544b6630",
+      "title": "German defense minister calls Russian drone strike near embassy in Kyiv ‘provocative’ - Anadolu Ajansı",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeC10ckRNczFqYlRlSVdyNzE3d2VEcGlCdl9qTlBJWFlDUXJXR1VvZWF1eThoZ244VERtUWJqc3gxT0FuRVZQTGdfSW1jdW0yMVlNZ3VHaUJWOUZUMFkyVktNcU1GQk44MFNpSGdWYmZ5SGN3bV9ua3lyTi1tVFRVYUpVSTFmdVZMcVltZHQzMTBKMEJYaTA0Q3YwOUEzLXlGaG1aT0hsMnBwZVNibkdLb2dFNEg4MWRmM09CTQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeC10ckRNczFqYlRlSVdyNzE3d2VEcGlCdl9qTlBJWFlDUXJXR1VvZWF1eThoZ244VERtUWJqc3gxT0FuRVZQTGdfSW1jdW0yMVlNZ3VHaUJWOUZUMFkyVktNcU1GQk44MFNpSGdWYmZ5SGN3bV9ua3lyTi1tVFRVYUpVSTFmdVZMcVltZHQzMTBKMEJYaTA0Q3YwOUEzLXlGaG1aT0hsMnBwZVNibkdLb2dFNEg4MWRmM09CTQ?oc=5"
+      },
+      "published": "2026-12-03T12:37:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "cb5eab4161fb6621fa41dc5c"
+      ],
+      "similarHeadlineIds": [
+        "02acf944891a5e9fa0404095",
+        "8902b84feba97563d2a88d24",
+        "cb5eab4161fb6621fa41dc5c",
         "4322b0f2e5f933c1b3a04bb8"
       ]
     }
