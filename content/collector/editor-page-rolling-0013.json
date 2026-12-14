@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49206499834",
+  "collectionRunId": "49222050982",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T03:37:46.283115+00:00",
+  "collectionObservedAt": "2026-12-14T05:48:33.800747+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T05:27:05.624Z",
+  "generated": "2026-12-14T05:52:57.811Z",
   "cohort": "rolling",
   "page": 13,
-  "pages": 154,
+  "pages": 155,
   "queue": [
     {
       "id": "ce2475b646616ce7240a81d3",
@@ -22,7 +22,7 @@
       "published": "2026-12-11T11:49:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -41,7 +41,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.531710092592593,
+        "timeliness": 14.495843472222223,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "d343ecbd918ca3ddaddf5f3f",
+      "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says - gCaptain",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMDFfLTV5X2dwdk03ZXJLT2VBSnVGcEZ3RlJ0VnctSjRQU3FHV2FDOE5RS3ptd1VlVlk2cUNaS2lFYWI5eFU3dUQ0YVozME5HdWNLTlN1SlVvUXNWemI5R21FVHZLdDc1WllYVGZLdlFfWmRCeDhMVmIwNm1XcjQtVGdPVjFTeGt0cmc?oc=5",
+      "source": "gCaptain",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMDFfLTV5X2dwdk03ZXJLT2VBSnVGcEZ3RlJ0VnctSjRQU3FHV2FDOE5RS3ptd1VlVlk2cUNaS2lFYWI5eFU3dUQ0YVozME5HdWNLTlN1SlVvUXNWemI5R21FVHZLdDc1WllYVGZLdlFfWmRCeDhMVmIwNm1XcjQtVGdPVjFTeGt0cmc?oc=5"
+      },
+      "published": "2026-12-11T11:25:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.46262587962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.490645277777777,
+        "timeliness": 14.454778657407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.461686944444445,
+        "timeliness": 14.425820324074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -173,7 +215,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.452705462962964,
+        "timeliness": 14.416838842592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -215,7 +257,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.411455462962962,
+        "timeliness": 14.375588842592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -231,8 +273,8 @@
         "a7a9ab2f5e342d6c1bec4da3",
         "8e57d59ab9c286ab6cb26886",
         "4572bbbab87bf25e3b5e292e",
-        "076e8c4202b6d81539636724",
         "2630d8ad60ed36e8369addd6",
+        "076e8c4202b6d81539636724",
         "e9026a0225599f1af47e1e11",
         "1977b12474d4e04ffc25a973",
         "644db1dd6cf2a7cc0d088d87",
@@ -261,6 +303,7 @@
         "1f703565c80130bbe438d829",
         "414bf044645156d835ac351e",
         "ea7b5708a528ad0ec6fd3431",
+        "2712aa1e3ea5d536d6e159fb",
         "ba774b5b180719007bc71c13",
         "70e47fbe57ca169a7fbee985",
         "4e46180a72e6f24dd4dde837",
@@ -305,7 +348,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.325043425925926,
+        "timeliness": 14.289176805555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -347,7 +390,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.308677685185184,
+        "timeliness": 14.272811064814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -389,7 +432,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.296200833333334,
+        "timeliness": 14.260334212962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -431,7 +474,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.285298055555554,
+        "timeliness": 14.249431435185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -473,7 +516,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.219395277777778,
+        "timeliness": 14.183528657407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -515,7 +558,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.212844351851853,
+        "timeliness": 14.176977731481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -557,7 +600,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.212844351851853,
+        "timeliness": 14.176977731481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -602,7 +645,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.212844351851853,
+        "timeliness": 14.176977731481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -644,7 +687,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.181316574074074,
+        "timeliness": 14.145449953703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -659,8 +702,8 @@
         "cf8d91a939047e2f8cf3032e",
         "a7a9ab2f5e342d6c1bec4da3",
         "4572bbbab87bf25e3b5e292e",
-        "076e8c4202b6d81539636724",
         "2630d8ad60ed36e8369addd6",
+        "076e8c4202b6d81539636724",
         "e9026a0225599f1af47e1e11",
         "1977b12474d4e04ffc25a973",
         "644db1dd6cf2a7cc0d088d87",
@@ -688,6 +731,7 @@
         "1f703565c80130bbe438d829",
         "414bf044645156d835ac351e",
         "ea7b5708a528ad0ec6fd3431",
+        "2712aa1e3ea5d536d6e159fb",
         "ba774b5b180719007bc71c13",
         "70e47fbe57ca169a7fbee985",
         "4e46180a72e6f24dd4dde837",
@@ -733,7 +777,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.134163796296296,
+        "timeliness": 14.098297175925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -775,7 +819,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.13346935185185,
+        "timeliness": 14.09760273148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -817,7 +861,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.086339722222224,
+        "timeliness": 14.050473101851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -859,7 +903,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.08196472222222,
+        "timeliness": 14.04609810185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -901,7 +945,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.07025175925926,
+        "timeliness": 14.03438513888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -916,8 +960,8 @@
         "cf8d91a939047e2f8cf3032e",
         "a7a9ab2f5e342d6c1bec4da3",
         "4572bbbab87bf25e3b5e292e",
-        "076e8c4202b6d81539636724",
         "2630d8ad60ed36e8369addd6",
+        "076e8c4202b6d81539636724",
         "e9026a0225599f1af47e1e11",
         "1977b12474d4e04ffc25a973",
         "644db1dd6cf2a7cc0d088d87",
@@ -946,6 +990,7 @@
         "1f703565c80130bbe438d829",
         "414bf044645156d835ac351e",
         "ea7b5708a528ad0ec6fd3431",
+        "2712aa1e3ea5d536d6e159fb",
         "ba774b5b180719007bc71c13",
         "70e47fbe57ca169a7fbee985",
         "4e46180a72e6f24dd4dde837",
@@ -956,48 +1001,6 @@
         "414c8c0c14a6cd6882dff517",
         "0055329033b8ca6dde81a11d",
         "2e3b4b4d2569b49e63327b6c"
-      ]
-    },
-    {
-      "id": "d417906fc3ab5a614b9dcc2d",
-      "title": "Colombian president survives suspected drone attack in Pasto - thephilbiznews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzE0bjlDTTBLZmN3WDB1Mm1FSVhmNkV2WHI2MUp3X1k1dDV2TDRtSXBtdF9iZGdtTnFQdXR2emhCaXFXYU1nRDJ3UGJvU1FsZ0J5V3hZMFF1QjNzZWV3NmxZNnJyN21kZ1NpZlNjdHcwNlRHRmJHVVNaWFIwTWJDR0JNU3lZdVpHRXJxTmsxR0Z5MlRYWmw5SHVZekxtbjhj?oc=5",
-      "source": "thephilbiznews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzE0bjlDTTBLZmN3WDB1Mm1FSVhmNkV2WHI2MUp3X1k1dDV2TDRtSXBtdF9iZGdtTnFQdXR2emhCaXFXYU1nRDJ3UGJvU1FsZ0J5V3hZMFF1QjNzZWV3NmxZNnJyN21kZ1NpZlNjdHcwNlRHRmJHVVNaWFIwTWJDR0JNU3lZdVpHRXJxTmsxR0Z5MlRYWmw5SHVZekxtbjhj?oc=5"
-      },
-      "published": "2026-12-11T06:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.046177685185185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
