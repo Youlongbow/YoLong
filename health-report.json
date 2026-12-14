@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "observed_at": "2026-12-14T20:58:29.020937+00:00",
-  "window_start": "2026-12-14T19:58:29.020937+00:00",
-  "window_end": "2026-12-14T20:58:29.020937+00:00",
+  "observed_at": "2026-12-14T22:11:26.263020+00:00",
+  "window_start": "2026-12-14T21:11:26.263020+00:00",
+  "window_end": "2026-12-14T22:11:26.263020+00:00",
   "mode": "rolling-observation-not-formal-trial",
   "metric_scope": "Submissions and reviews timestamped within the last hour; separate first-live verification count.",
   "metrics": {
-    "new_candidate_count": 226,
+    "new_candidate_count": 183,
     "deeply_checked": 0,
     "submitted": 0,
     "published": 0,
@@ -19,7 +19,7 @@
     "duplicate_publication_rate": null,
     "effective_candidate_count": null,
     "effective_candidates_confirmed_lower_bound": 0,
-    "candidate_relevance_unreviewed": 226,
+    "candidate_relevance_unreviewed": 183,
     "first_verified_in_window": 0
   },
   "independentAudit": {},
@@ -52,18 +52,18 @@
   ],
   "workflows": {
     "intelligence-shadow.yml": {
-      "id": 49383199546,
+      "id": 49403518293,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-14T20:18:42Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49383199546"
+      "created_at": "2026-12-14T22:00:21Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49403518293"
     },
     "publish-intelligence.yml": {
-      "id": 49383763312,
+      "id": 49403879887,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-14T20:21:28Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49383763312"
+      "created_at": "2026-12-14T22:02:09Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49403879887"
     }
   },
   "remediation": {
@@ -71,5 +71,5 @@
     "publication_failure": "Reconcile per-run receipts and dispatch a bounded correlated retry.",
     "unknown_quality": "Require source and bilingual semantic audit before formal acceptance."
   },
-  "watchdog_run_id": "49390700002"
+  "watchdog_run_id": "49405254376"
 }
