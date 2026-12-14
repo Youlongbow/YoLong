@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49193200030",
+  "collectionRunId": "49206499834",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T01:41:12.605165+00:00",
+  "collectionObservedAt": "2026-12-14T03:37:46.283115+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T03:20:01.507Z",
+  "generated": "2026-12-14T03:40:17.133Z",
   "cohort": "rolling",
   "page": 7,
-  "pages": 157,
+  "pages": 158,
   "queue": [
     {
       "id": "0dc36cb7bc14db97d062be2a",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.875627708333333,
+        "timeliness": 14.847327847222221,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.844099930555554,
+        "timeliness": 14.815800069444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -166,7 +166,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.842317523148148,
+        "timeliness": 14.814017662037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -214,7 +214,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.842317523148148,
+        "timeliness": 14.814017662037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -262,7 +262,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.797502708333333,
+        "timeliness": 14.769202847222221,
         "focus": 10,
         "sourceReliability": null
       },
@@ -304,7 +304,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.788613819444445,
+        "timeliness": 14.760313958333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -346,13 +346,79 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.772386967592592,
+        "timeliness": 14.74408710648148,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "8097542939c83a0d41aac042",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Commercial Dispatch",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTNpYkQ3aUZGZkdvY2dwUDRob0pTeDc3bDU1Y3lFZ0tLR3ZHeGpXTW1BbXlKR1Y4UUR3LS1qUjI2YVd4R0pqSmh5bDJQSTEtcVZtejk4WjhVY2l6MW43QlRCeHV4NEZKYVJnczlrY09pRy1DdWNfNGlqdU5hYjlkXzlXbmVTMG83VFlZdlBKU3VGbkdJV2owVlJGbmYzZUlHV0hNaGpVTGF0Qm5DbzNDRQ?oc=5",
+      "source": "Commercial Dispatch",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTNpYkQ3aUZGZkdvY2dwUDRob0pTeDc3bDU1Y3lFZ0tLR3ZHeGpXTW1BbXlKR1Y4UUR3LS1qUjI2YVd4R0pqSmh5bDJQSTEtcVZtejk4WjhVY2l6MW43QlRCeHV4NEZKYVJnczlrY09pRy1DdWNfNGlqdU5hYjlkXzlXbmVTMG83VFlZdlBKU3VGbkdJV2owVlJGbmYzZUlHV0hNaGpVTGF0Qm5DbzNDRQ?oc=5"
+      },
+      "published": "2026-12-11T12:20:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 14.723253773148148,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "ed86e8d5ec7c15a831d8f936",
+        "ea5ca90ba16e6b3f8b25fb45",
+        "b996750a6a932f5e6f07d347",
+        "f7e169325fc6f12d2bafadca",
+        "cbcf74cf49970c7e9cc7eac0",
+        "a4403926e081eaffb05f709c",
+        "e6c330ecd7ba41be252de8df",
+        "a4b70e9a753ee652ed8e3a52",
+        "ac807a5d9ed2bb0472da8bb0",
+        "b1f25bea8d667d2808f6a277",
+        "f8365be0e33de054e7b0d0f6",
+        "617ceda47f7d6fc347ac7e86",
+        "7da35a6a416444fe18e68170",
+        "6b81134d75c82bf76ee03567",
+        "6cba9545397606a84e9e346c",
+        "140ee2dc77eea20ef9d2b806",
+        "3c859bb98516d0a63d6e3801",
+        "1100efdc3913d86c4f1faaba",
+        "1f522d5acaddb6c5d3f7a99e",
+        "21df109bdabe1f4adcf28911",
+        "2880905e8f89a452867cffcc",
+        "63ef43f5fc9608de920e4248"
       ]
     },
     {
@@ -388,7 +454,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.643822152777776,
+        "timeliness": 14.615522291666668,
         "focus": 0,
         "sourceReliability": null
       },
@@ -430,7 +496,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.615836041666668,
+        "timeliness": 14.587536180555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -472,7 +538,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.600118449074074,
+        "timeliness": 14.571818587962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -514,7 +580,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.563636967592593,
+        "timeliness": 14.535337106481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -556,103 +622,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.54616011574074,
+        "timeliness": 14.517860254629628,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "768c484d8f11ae9d8b128108",
-      "title": "Global shipping disruptions drive up food costs, deepen food security risks, Unctad warns - Engineering News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2Q3RGpqMU9jTWZTQnhLc21tU1pKaGhNem43WGpaNk1CRDNVVGxXZ1dpMW90a1BRaUtXSjRIT2c4V2xkeWlab0NrcEdsRmNQWlBGUEtCWkx6N3ZoM05QTmZhVmUzWUV4c3lvQ1ZaVkFQNXBXeVBxMnpqVTBWb1Q4MW1nSWNjdmdzOGdmQlV1bzhYdjZnNjJmQ1ZfV1dFNGJQUkhXZnVjVTNXQjhVVnJNcUpIaTZVTmlWR3E5ajBDNmFmdE9tNXdPOTI5b052U3NlcEs2SUlFWQ?oc=5",
-      "source": "Engineering News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2Q3RGpqMU9jTWZTQnhLc21tU1pKaGhNem43WGpaNk1CRDNVVGxXZ1dpMW90a1BRaUtXSjRIT2c4V2xkeWlab0NrcEdsRmNQWlBGUEtCWkx6N3ZoM05QTmZhVmUzWUV4c3lvQ1ZaVkFQNXBXeVBxMnpqVTBWb1Q4MW1nSWNjdmdzOGdmQlV1bzhYdjZnNjJmQ1ZfV1dFNGJQUkhXZnVjVTNXQjhVVnJNcUpIaTZVTmlWR3E5ajBDNmFmdE9tNXdPOTI5b052U3NlcEs2SUlFWQ?oc=5"
-      },
-      "published": "2026-12-11T09:23:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 14.504794375,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "d68067fcc5096f8de9ff0e3f"
-      ]
-    },
-    {
-      "id": "d68067fcc5096f8de9ff0e3f",
-      "title": "Global shipping disruptions drive up food costs, deepen food security risks, Unctad warns - Polity.org.za",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblFWWjFDU1l1QXFGajlWcVB4NFRyakZPY2dEYUpuLXh0aFNidEpUTlVTX0VfMmozeUV1UmVYUmwwZ0lhczNGQWxvRzZyWFlOcjhzX1RWNlZTUjNMNmRBWEFqSEZ4WUg4SVVkbDRtZVU1ejNrUHNWOGNDZV82QXBjOFp3VTZfSEh0Z2RHbU9ac3RXbTVTTE9ydEI5UHZVaThYT2hhMzNDVjlWcTFBVWpzSlRNUW1Nc2M4ZjFQc0t2Yk1YWmJnRjFTU2ZBQWc?oc=5",
-      "source": "Polity.org.za",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblFWWjFDU1l1QXFGajlWcVB4NFRyakZPY2dEYUpuLXh0aFNidEpUTlVTX0VfMmozeUV1UmVYUmwwZ0lhczNGQWxvRzZyWFlOcjhzX1RWNlZTUjNMNmRBWEFqSEZ4WUg4SVVkbDRtZVU1ejNrUHNWOGNDZV82QXBjOFp3VTZfSEh0Z2RHbU9ac3RXbTVTTE9ydEI5UHZVaThYT2hhMzNDVjlWcTFBVWpzSlRNUW1Nc2M4ZjFQc0t2Yk1YWmJnRjFTU2ZBQWc?oc=5"
-      },
-      "published": "2026-12-11T09:23:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 14.504794375,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "768c484d8f11ae9d8b128108"
       ]
     },
     {
@@ -687,7 +663,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.959771226851853,
+        "timeliness": 17.93147136574074,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -727,12 +703,102 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.94488696759259,
+        "timeliness": 17.916587106481483,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "768c484d8f11ae9d8b128108",
+      "title": "Global shipping disruptions drive up food costs, deepen food security risks, Unctad warns - Engineering News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2Q3RGpqMU9jTWZTQnhLc21tU1pKaGhNem43WGpaNk1CRDNVVGxXZ1dpMW90a1BRaUtXSjRIT2c4V2xkeWlab0NrcEdsRmNQWlBGUEtCWkx6N3ZoM05QTmZhVmUzWUV4c3lvQ1ZaVkFQNXBXeVBxMnpqVTBWb1Q4MW1nSWNjdmdzOGdmQlV1bzhYdjZnNjJmQ1ZfV1dFNGJQUkhXZnVjVTNXQjhVVnJNcUpIaTZVTmlWR3E5ajBDNmFmdE9tNXdPOTI5b052U3NlcEs2SUlFWQ?oc=5",
+      "source": "Engineering News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2Q3RGpqMU9jTWZTQnhLc21tU1pKaGhNem43WGpaNk1CRDNVVGxXZ1dpMW90a1BRaUtXSjRIT2c4V2xkeWlab0NrcEdsRmNQWlBGUEtCWkx6N3ZoM05QTmZhVmUzWUV4c3lvQ1ZaVkFQNXBXeVBxMnpqVTBWb1Q4MW1nSWNjdmdzOGdmQlV1bzhYdjZnNjJmQ1ZfV1dFNGJQUkhXZnVjVTNXQjhVVnJNcUpIaTZVTmlWR3E5ajBDNmFmdE9tNXdPOTI5b052U3NlcEs2SUlFWQ?oc=5"
+      },
+      "published": "2026-12-11T09:23:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 14.476494513888888,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "d68067fcc5096f8de9ff0e3f"
+      ]
+    },
+    {
+      "id": "d68067fcc5096f8de9ff0e3f",
+      "title": "Global shipping disruptions drive up food costs, deepen food security risks, Unctad warns - Polity.org.za",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblFWWjFDU1l1QXFGajlWcVB4NFRyakZPY2dEYUpuLXh0aFNidEpUTlVTX0VfMmozeUV1UmVYUmwwZ0lhczNGQWxvRzZyWFlOcjhzX1RWNlZTUjNMNmRBWEFqSEZ4WUg4SVVkbDRtZVU1ejNrUHNWOGNDZV82QXBjOFp3VTZfSEh0Z2RHbU9ac3RXbTVTTE9ydEI5UHZVaThYT2hhMzNDVjlWcTFBVWpzSlRNUW1Nc2M4ZjFQc0t2Yk1YWmJnRjFTU2ZBQWc?oc=5",
+      "source": "Polity.org.za",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblFWWjFDU1l1QXFGajlWcVB4NFRyakZPY2dEYUpuLXh0aFNidEpUTlVTX0VfMmozeUV1UmVYUmwwZ0lhczNGQWxvRzZyWFlOcjhzX1RWNlZTUjNMNmRBWEFqSEZ4WUg4SVVkbDRtZVU1ejNrUHNWOGNDZV82QXBjOFp3VTZfSEh0Z2RHbU9ac3RXbTVTTE9ydEI5UHZVaThYT2hhMzNDVjlWcTFBVWpzSlRNUW1Nc2M4ZjFQc0t2Yk1YWmJnRjFTU2ZBQWc?oc=5"
+      },
+      "published": "2026-12-11T09:23:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 14.476494513888888,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "768c484d8f11ae9d8b128108"
       ]
     },
     {
@@ -768,7 +834,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.418683263888887,
+        "timeliness": 14.390383402777779,
         "focus": 10,
         "sourceReliability": null
       },
@@ -810,7 +876,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.378220300925925,
+        "timeliness": 14.349920439814817,
         "focus": 10,
         "sourceReliability": null
       },
@@ -892,7 +958,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.36868326388889,
+        "timeliness": 14.340383402777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -939,48 +1005,6 @@
         "7110a04a03c91d1bafb113ef",
         "13f36a75fe371f02175b398c",
         "fcd3ec2cd8384816e25de778"
-      ]
-    },
-    {
-      "id": "9aa59f70874f22ad0a6bfa4b",
-      "title": "Tight monetary policy, supply disruptions to shape metals markets in 2027 - Mining Weekly",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSEZ4SkJVdHBpV0VLd2JtUmRaSUFqVVBvZi1oSTNrRm55VExIaS1hQ1QtN2V6X0wteDVqSmhhWGxXUUxkN1JRUU56R0JDbEFiT1h2dWZhb3pGaHU2cnRNUVJROUZUZnh6MGl1dEEybklMcTZ0d3ltbzRYYTRqN1ljZGJ1elJXSDhLb0lQYzI0eDZDcHZucURRdUZBVHdQdkhqQThxQTRMekltZlQ0ZHJaaHU4ZU5EckdheUhybg?oc=5",
-      "source": "Mining Weekly",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSEZ4SkJVdHBpV0VLd2JtUmRaSUFqVVBvZi1oSTNrRm55VExIaS1hQ1QtN2V6X0wteDVqSmhhWGxXUUxkN1JRUU56R0JDbEFiT1h2dWZhb3pGaHU2cnRNUVJROUZUZnh6MGl1dEEybklMcTZ0d3ltbzRYYTRqN1ljZGJ1elJXSDhLb0lQYzI0eDZDcHZucURRdUZBVHdQdkhqQThxQTRMekltZlQ0ZHJaaHU4ZU5EckdheUhybg?oc=5"
-      },
-      "published": "2026-12-11T07:18:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 14.331183263888889,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
