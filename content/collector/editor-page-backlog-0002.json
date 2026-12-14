@@ -1,13 +1,55 @@
 {
-  "collectionRunId": "49288507726",
+  "collectionRunId": "49314976645",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T12:42:19.894185+00:00",
+  "collectionObservedAt": "2026-12-14T14:57:26.217311+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T14:00:27.960Z",
+  "generated": "2026-12-14T15:00:30.181Z",
   "cohort": "backlog",
   "page": 2,
-  "pages": 1096,
+  "pages": 1102,
   "queue": [
+    {
+      "id": "2e9ae7caad424fc1a7175eba",
+      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T08:27:25.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 71,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 1.4545505555555565,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "personnel-security",
+        "industry"
+      ]
+    },
     {
       "id": "10a84b8599d95d5cf56f4b12",
       "title": "5 Killed, Over 950 Rescued After Militants Attack Pakistan’s Reko Diq Mine in Balochistan; Around Two Dozen Foreign and Local Workers Still Held Hostage - Pragativadi",
@@ -22,7 +64,7 @@
       "published": "2026-12-05T08:26:36.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 72,
+      "score": 71,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -41,7 +83,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.5367112037037032,
+        "timeliness": 1.4534162962962967,
         "focus": 15,
         "sourceReliability": null
       },
@@ -112,8 +154,8 @@
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
         "1628db8bdeebf5b788da1003",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "ffa58496b5782bb317c48f02",
         "08fc4724089cf02af5a0dece",
         "168846884e4442ae56ca38b5",
@@ -352,47 +394,6 @@
       ]
     },
     {
-      "id": "1a137a551e46142fb718686b",
-      "title": "Reko Diq Foreign Hostages’ Bodies Flown to Karachi as BLF Blames Army, Offers to Aid Inquiry",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/reko-diq-foreign-hostages-bodies-flown-to-karachi-as-blf-blames-army-offers-to-aid-inquiry/",
-      "source": "TBP",
-      "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/reko-diq-foreign-hostages-bodies-flown-to-karachi-as-blf-blames-army-offers-to-aid-inquiry/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-07T13:24:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 71,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 5.9505075000000005,
-        "focus": 15,
-        "sourceReliability": 5
-      },
-      "signals": [
-        "priority-project",
-        "personnel-security"
-      ]
-    },
-    {
       "id": "dafeed51c4abc4cacf955171",
       "title": "BLF Militants Attack Reko Diq Mining Camp Hostages Held in Chagai - Asianet Newsable",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlYzcGdpVDQzUGZabTJIX2hfM2w5YTJpUURKMkVleUx5LW41NDJ6c3RKOE10QWh5US10ZURDa3gweG1GWmVyaTJ1T1hMbVVFUkV6eVZzcVJqQl9FeERJek9HbXJBNGNFZzFPZU1iVlZPd0FBbno1Y0x3dmE2emk1SDc1d2xZWDZxRlZ0eUZPZmRvNjZtWDBNUFpQQjlNckRSSm42b0ZlLU9uVFZCbGFzZGpaYXlEb3JPNmw1eW1xekVlZ9IBxwFBVV95cUxQRlg2WVBPa25OTEZ6ZnZFRTBsQXBYX2Z3V2FUa3BkYXFDcmxBVmp1WUlpRFduMlZPalVvMEQta0FGQWFEVURhSUkxMW0xcUE1a1FOdE5TYzhxYnhPdHpSZEdjNnc5cmhudmhsaFgxNUppb0lnQnk3MjR1d1VMRWtPTFpQYlRvU19MMFNwT0YwekpEb05UVEFxbEFDd1J6cW1uT052SHBUWkJqbzRSZFgweWplb3laZk4zWXNudVhTZDY5VzFESVpN?oc=5",
@@ -425,7 +426,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.4998825000000018,
+        "timeliness": 1.4165875925925917,
         "focus": 15,
         "sourceReliability": null
       },
@@ -469,7 +470,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.4285862037037056,
+        "timeliness": 1.3452912962962955,
         "focus": 15,
         "sourceReliability": null
       },
@@ -516,7 +517,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.4006232407407389,
+        "timeliness": 1.3173283333333323,
         "focus": 15,
         "sourceReliability": null
       },
@@ -586,8 +587,8 @@
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
         "1628db8bdeebf5b788da1003",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "3564c371d756e8d715047a28",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
@@ -850,7 +851,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.396572314814815,
+        "timeliness": 1.3132774074074085,
         "focus": 15,
         "sourceReliability": null
       },
@@ -894,7 +895,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.3787713888888895,
+        "timeliness": 1.295476481481483,
         "focus": 15,
         "sourceReliability": null
       },
@@ -957,8 +958,8 @@
         "e6d071c5f552bbb7c00e5049",
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "3564c371d756e8d715047a28",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
@@ -1206,7 +1207,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.3736787962962964,
+        "timeliness": 1.2903838888888899,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1269,8 +1270,8 @@
         "e6d071c5f552bbb7c00e5049",
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "3564c371d756e8d715047a28",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
@@ -1518,7 +1519,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.3648130555555547,
+        "timeliness": 1.2815181481481481,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1565,7 +1566,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.3519889814814796,
+        "timeliness": 1.268694074074073,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1635,8 +1636,8 @@
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
         "1628db8bdeebf5b788da1003",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "3564c371d756e8d715047a28",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
@@ -1898,7 +1899,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.3182389814814819,
+        "timeliness": 1.2349440740740754,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1942,7 +1943,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.3017575000000008,
+        "timeliness": 1.2184625925925907,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2036,7 +2037,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.2811325000000018,
+        "timeliness": 1.1978375925925917,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2102,8 +2103,8 @@
         "e6d071c5f552bbb7c00e5049",
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
         "de7c0e046e5a427543ad9cb0",
@@ -2346,7 +2347,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.2733778703703713,
+        "timeliness": 1.1900829629629648,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2389,7 +2390,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.2533084259259262,
+        "timeliness": 1.1700135185185196,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2451,8 +2452,8 @@
         "e6d071c5f552bbb7c00e5049",
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
         "de7c0e046e5a427543ad9cb0",
@@ -2694,7 +2695,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.249558425925926,
+        "timeliness": 1.1662635185185195,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2756,8 +2757,8 @@
         "e6d071c5f552bbb7c00e5049",
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
         "de7c0e046e5a427543ad9cb0",
@@ -2999,7 +3000,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 1.152174166666665,
+        "timeliness": 1.0688792592592584,
         "focus": 15,
         "sourceReliability": null
       },
@@ -3068,8 +3069,8 @@
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
         "1628db8bdeebf5b788da1003",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
         "de7c0e046e5a427543ad9cb0",
@@ -3325,7 +3326,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 0.9983778703703727,
+        "timeliness": 0.9150829629629627,
         "focus": 15,
         "sourceReliability": null
       },
@@ -3384,8 +3385,8 @@
         "e6d071c5f552bbb7c00e5049",
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
         "de7c0e046e5a427543ad9cb0",
@@ -3624,7 +3625,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 0.9581000925925913,
+        "timeliness": 0.8748051851851848,
         "focus": 15,
         "sourceReliability": null
       },
@@ -3689,8 +3690,8 @@
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
         "1628db8bdeebf5b788da1003",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
         "de7c0e046e5a427543ad9cb0",
@@ -3943,7 +3944,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 0.9219889814814799,
+        "timeliness": 0.8386940740740734,
         "focus": 15,
         "sourceReliability": null
       },
@@ -4006,8 +4007,8 @@
         "e6d071c5f552bbb7c00e5049",
         "5b1ade4105143b2def9235f8",
         "9df2d6b35eff75aaacc7b228",
-        "35283edda225852f370feb29",
         "f0a810b5c61df76f79171f95",
+        "35283edda225852f370feb29",
         "29a33a80f97bf27611bdff76",
         "1601f84f8d9835a735b104ed",
         "de7c0e046e5a427543ad9cb0",
