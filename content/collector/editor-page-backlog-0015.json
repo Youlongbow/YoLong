@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49337153025",
+  "collectionRunId": "49358353140",
   "trialId": null,
-  "collectionObservedAt": "2026-12-14T16:38:52.552079+00:00",
+  "collectionObservedAt": "2026-12-14T18:19:16.401463+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-14T17:41:16.925Z",
+  "generated": "2026-12-14T18:21:45.008Z",
   "cohort": "backlog",
   "page": 15,
-  "pages": 1117,
+  "pages": 1121,
   "queue": [
     {
       "id": "2dd58bd82a253d427afc9192",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 4.845194120370371,
+        "timeliness": 4.788962962962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.83355060185185,
+        "timeliness": 13.777319444444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -97,6 +97,7 @@
         "5204d9a4b454fd831b18b450",
         "8a89432e17b7d0f96bdb48ee",
         "a06308e9ff6de8959f53ae03",
+        "6467b449c57ea99bed9fe45c",
         "a7a9ab2f5e342d6c1bec4da3",
         "2742f2cb8d1966bc5ba66c2a",
         "8e57d59ab9c286ab6cb26886",
@@ -179,7 +180,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.716721898148148,
+        "timeliness": 13.660490740740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -220,12 +221,55 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.650819120370372,
+        "timeliness": 13.594587962962962,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "e77a0d9cdce084a88bdd2db8",
+      "title": "Ukrainian Drone Strike Targets Russian Oil Depot - Newsweek",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc0hzQUo5QzJsSk9yOGgtcmh5WHJiZDFSaHlQbzJvdWhQcmtOZTF2WVZoTVVsb3FtMzRUQllGSTdBUGlBT2VzZUdpblkyWjR0M2k5c1k3ZklveW1HcGR5OEFSSHVYbU9memtSOWxGbmhreS1CeU1OTzRDSkE4bnhhUU9VNEZJNVE?oc=5",
+      "source": "Newsweek",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc0hzQUo5QzJsSk9yOGgtcmh5WHJiZDFSaHlQbzJvdWhQcmtOZTF2WVZoTVVsb3FtMzRUQllGSTdBUGlBT2VzZUdpblkyWjR0M2k5c1k3ZklveW1HcGR5OEFSSHVYbU9memtSOWxGbmhreS1CeU1OTzRDSkE4bnhhUU9VNEZJNVE?oc=5"
+      },
+      "published": "2026-12-09T11:48:45.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 9.454842592592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "industry",
         "drone-attack-lead"
       ]
@@ -263,7 +307,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.455379305555555,
+        "timeliness": 9.399148148148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -306,7 +350,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.377254305555555,
+        "timeliness": 9.321023148148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -375,10 +419,10 @@
         "7f10475e64ca03f7a610ef20",
         "08feacf9467835fa436748fa",
         "b3683aedbf1a3ad1296ce343",
+        "86b3dd58265b44adf57b1153",
         "2c828d6a4200fe1ece28378d",
         "410f88b4c46cb850b858610a",
         "f6e8e8a99cbd6dce2b8a258d",
-        "86b3dd58265b44adf57b1153",
         "dd0ddf9aea69e06b80c5c3a8",
         "f563f92259f559838f9b2bf4",
         "bba85df594d985ed4c8f1cca",
@@ -423,7 +467,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.32257837962963,
+        "timeliness": 9.266347222222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -466,7 +510,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.310911712962962,
+        "timeliness": 9.254680555555554,
         "focus": 0,
         "sourceReliability": null
       },
@@ -535,10 +579,10 @@
         "7f10475e64ca03f7a610ef20",
         "08feacf9467835fa436748fa",
         "b3683aedbf1a3ad1296ce343",
+        "86b3dd58265b44adf57b1153",
         "2c828d6a4200fe1ece28378d",
         "410f88b4c46cb850b858610a",
         "f6e8e8a99cbd6dce2b8a258d",
-        "86b3dd58265b44adf57b1153",
         "dd0ddf9aea69e06b80c5c3a8",
         "f563f92259f559838f9b2bf4",
         "bba85df594d985ed4c8f1cca",
@@ -585,7 +629,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.132254305555556,
+        "timeliness": 9.076023148148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -660,7 +704,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.007416342592592,
+        "timeliness": 8.951185185185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -703,7 +747,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 8.786999675925927,
+        "timeliness": 8.730768518518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -777,10 +821,10 @@
         "7f10475e64ca03f7a610ef20",
         "08feacf9467835fa436748fa",
         "b3683aedbf1a3ad1296ce343",
+        "86b3dd58265b44adf57b1153",
         "2c828d6a4200fe1ece28378d",
         "410f88b4c46cb850b858610a",
         "f6e8e8a99cbd6dce2b8a258d",
-        "86b3dd58265b44adf57b1153",
         "dd0ddf9aea69e06b80c5c3a8",
         "f563f92259f559838f9b2bf4",
         "bba85df594d985ed4c8f1cca",
@@ -837,7 +881,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 8.748481157407406,
+        "timeliness": 8.69225,
         "focus": 0,
         "sourceReliability": null
       },
@@ -911,10 +955,10 @@
         "7f10475e64ca03f7a610ef20",
         "08feacf9467835fa436748fa",
         "b3683aedbf1a3ad1296ce343",
+        "86b3dd58265b44adf57b1153",
         "2c828d6a4200fe1ece28378d",
         "410f88b4c46cb850b858610a",
         "f6e8e8a99cbd6dce2b8a258d",
-        "86b3dd58265b44adf57b1153",
         "dd0ddf9aea69e06b80c5c3a8",
         "f563f92259f559838f9b2bf4",
         "bba85df594d985ed4c8f1cca",
@@ -970,7 +1014,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.694383935185183,
+        "timeliness": 3.63815277777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1012,7 +1056,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.663643194444443,
+        "timeliness": 3.6074120370370366,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1325,49 +1369,6 @@
       ]
     },
     {
-      "id": "96b19e3ac8461830006354cc",
-      "title": "Atesh Claims Crimea Sabotage as Russia Protests Libya Attack - Limapagi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TDlvNFI1Zl8xb21uTjJ0SC0xZFc1ODVWVnllWXJHQ2Y3YnY3dXN6dUZDMndxZEV6WW9WV1U2ZEh1Rk1NMVNfUUczdUdzQVJSX01qNEMzQTBDT18zRUE2VDZYaWQ1czVkSmRIc2F3dmo?oc=5",
-      "source": "Limapagi",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TDlvNFI1Zl8xb21uTjJ0SC0xZFc1ODVWVnllWXJHQ2Y3YnY3dXN6dUZDMndxZEV6WW9WV1U2ZEh1Rk1NMVNfUUczdUdzQVJSX01qNEMzQTBDT18zRUE2VDZYaWQ1czVkSmRIc2F3dmo?oc=5"
-      },
-      "published": "2026-12-06T12:07:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 3.5369996759259266,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
       "id": "6a08c5e8a0032d2a9dae77aa",
       "title": "Four reportedly arrested over kidnapping of Tajikistan’s Oriyonbank executive - IntelliNews",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmhmMlZYRlNRNmVJX2hZUTltWDI5ajY3aERKVFZFdC1MVU1Tb1kxY0I2dXBjT1hBWEQyR3NlTWRQNjhvSHF3R3BRbU9PaFgtUVhURlZfalpfVEFsR01sVmNwSUltYy05Zy1IMFZaMmN3cFg5dml6TUVXQktpcUlyZzFfZ3FNMGJ1Z05XTHNGdGhLRkp3dnQwRGtNU09mSUdxbmZTc0o0c2NBUUszeXktNGpB?oc=5",
@@ -1400,7 +1401,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.302948749999999,
+        "timeliness": 13.246717592592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1441,7 +1442,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.199708009259258,
+        "timeliness": 13.143476851851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1487,7 +1488,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.171143194444443,
+        "timeliness": 13.114912037037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1533,7 +1534,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.16220800925926,
+        "timeliness": 13.105976851851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1576,7 +1577,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.889407083333332,
+        "timeliness": 12.833175925925925,
         "focus": 0,
         "sourceReliability": null
       },
