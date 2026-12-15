@@ -1,28 +1,28 @@
 {
-  "collectionRunId": "49637756987",
+  "collectionRunId": "49660438993",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T20:19:46.924571+00:00",
+  "collectionObservedAt": "2026-12-15T22:13:57.089274+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T21:13:27.077Z",
+  "generated": "2026-12-15T22:17:26.312Z",
   "cohort": "rolling",
   "page": 11,
-  "pages": 193,
+  "pages": 197,
   "queue": [
     {
-      "id": "8baec74b95de29750c1d5664",
-      "title": "The Coalition announces the thwarting of a drone attack that targeted a civilian site in Riyadh - جريدة القدس",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWg3NmVBVG9lTkdsRTAwOHhpanhIN3NBRVdmRkhvaEJfQXkyOUdySGxVWUtQbVJPT2Vqc2NVZ09ZMWdET1NMUG9NTnBZV042YjFpZEU2S0VvRzkwYi1kYXVBRURkTTFCOV96eFhLb2h6N2NIZWc4WndwM1Z5TzJXTGRZTjJrZUJPano4WUtyUy0zcmtxMG9iSnRLUmpoaGRaSEo0TUpWeHVZS3o2cTBpeEhCRXdIZw?oc=5",
-      "source": "جريدة القدس",
+      "id": "cbd3f6edd67d0c66cc711fc6",
+      "title": "乌军无人机袭击俄橡胶厂切断导弹燃料链 - VanPeople",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbHA3N0tVZE11b0VpdU0xY3EtRmkzaE1WZEs4blFGRllJb2F1VkctVkNLMENlb3g2YS1HUDlpTG1rdS1OMmY2QTZfSjVvX2xt?oc=5",
+      "source": "VanPeople",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWg3NmVBVG9lTkdsRTAwOHhpanhIN3NBRVdmRkhvaEJfQXkyOUdySGxVWUtQbVJPT2Vqc2NVZ09ZMWdET1NMUG9NTnBZV042YjFpZEU2S0VvRzkwYi1kYXVBRURkTTFCOV96eFhLb2h6N2NIZWc4WndwM1Z5TzJXTGRZTjJrZUJPano4WUtyUy0zcmtxMG9iSnRLUmpoaGRaSEo0TUpWeHVZS3o2cTBpeEhCRXdIZw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbHA3N0tVZE11b0VpdU0xY3EtRmkzaE1WZEs4blFGRllJb2F1VkctVkNLMENlb3g2YS1HUDlpTG1rdS1OMmY2QTZfSjVvX2xt?oc=5"
       },
-      "published": "2026-12-14T15:29:56.000Z",
+      "published": "2026-12-14T15:33:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 53,
+      "score": 52,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -41,7 +41,91 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.523716944444445,
+        "timeliness": 17.439017337962962,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "cf0ed2ad93f37078718fc753",
+      "title": "Egypt Condemns Drone Attack on Kuwait and Reaffirms Full Solidarity with the Country - شبكة يافا الإخبارية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rQ2Y0eDYtaGpZY3F6NmEtbHFkUGN4UG9BYzhhOUNrcXRmbWR2Z0hYSk4xWGlNekFFVXMzOUZGWmZPc1JhcU1EQjQ5aWV1cG5r?oc=5",
+      "source": "شبكة يافا الإخبارية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rQ2Y0eDYtaGpZY3F6NmEtbHFkUGN4UG9BYzhhOUNrcXRmbWR2Z0hYSk4xWGlNekFFVXMzOUZGWmZPc1JhcU1EQjQ5aWV1cG5r?oc=5"
+      },
+      "published": "2026-12-14T15:31:12.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.436517337962965,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8baec74b95de29750c1d5664",
+      "title": "The Coalition announces the thwarting of a drone attack that targeted a civilian site in Riyadh - جريدة القدس",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWg3NmVBVG9lTkdsRTAwOHhpanhIN3NBRVdmRkhvaEJfQXkyOUdySGxVWUtQbVJPT2Vqc2NVZ09ZMWdET1NMUG9NTnBZV042YjFpZEU2S0VvRzkwYi1kYXVBRURkTTFCOV96eFhLb2h6N2NIZWc4WndwM1Z5TzJXTGRZTjJrZUJPano4WUtyUy0zcmtxMG9iSnRLUmpoaGRaSEo0TUpWeHVZS3o2cTBpeEhCRXdIZw?oc=5",
+      "source": "جريدة القدس",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWg3NmVBVG9lTkdsRTAwOHhpanhIN3NBRVdmRkhvaEJfQXkyOUdySGxVWUtQbVJPT2Vqc2NVZ09ZMWdET1NMUG9NTnBZV042YjFpZEU2S0VvRzkwYi1kYXVBRURkTTFCOV96eFhLb2h6N2NIZWc4WndwM1Z5TzJXTGRZTjJrZUJPano4WUtyUy0zcmtxMG9iSnRLUmpoaGRaSEo0TUpWeHVZS3o2cTBpeEhCRXdIZw?oc=5"
+      },
+      "published": "2026-12-14T15:29:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.434758078703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -64,7 +148,7 @@
       "published": "2026-12-14T15:28:43.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 53,
+      "score": 52,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -83,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.52202712962963,
+        "timeliness": 17.433068263888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -106,7 +190,7 @@
       "published": "2026-12-14T15:16:05.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 53,
+      "score": 52,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -125,7 +209,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.504480833333332,
+        "timeliness": 17.415521967592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -135,43 +219,45 @@
       ]
     },
     {
-      "id": "3a8eb9d4cba4e25dbf7d2022",
-      "title": "Sugar production shutdown fears mount in Sindh",
-      "discoveryUrl": "https://www.dawn.com/news/2051110/sugar-production-shutdown-fears-mount-in-sindh",
-      "source": "DAWN",
+      "id": "9e251ea6ae94c0e0cd66df94",
+      "title": "Iran says it’s behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - myMotherLode.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZTFmVkJ6RUVYOEpLZk1ta29tbDlYd0pVVVNXRzRCY21KMFNRWjhtYVBDWWJKTDFNaDFidktaZnFrLVJCSDhma0VxUmVpRXRPS0JKMHlXWTdMdHNXRGNRNlRZMTRKQjltOWpZV2NycVZ2XzZXRlQ5UkpLQWN5NVl3b2l4ZWRCX2xCS3NaOFV5U3p1QWRQUDlNZXAwNHJreVZWSDJNYTZDTmdUYi00UWlEcGRvVWRCTVBVd3VGbXVZTnpZdDV4eER0UG5Hc2pEdHBhOElJ0gHYAUFVX3lxTFAxS3dqTEJTTWt2bkJIQ0JVVGd0ZXNvUExIMWhxbkxsZ0VzcVJXM2h6QXNZYnV3bTJaTElSVTVzMXlpYURKc0xkTGktQnpXVml3Q1FEVVU5N2hOLUdCeVRaanBVU1ZRNy1haXB5cmRKelg2aVhtbGVIeU8zdUg5a1JEd2paU2d0ejN1SlRxcEtvVURxNEZjazRSeENmU3BsQmd2UTlqTW5KS0JMSC1lSkVMS3NtOEljSFBLSS1WMnBXcmN0UmM4aFQ1aEdoVHhzWHFWUEZzMFl6ZQ?oc=5",
+      "source": "myMotherLode.com",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051110/sugar-production-shutdown-fears-mount-in-sindh",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZTFmVkJ6RUVYOEpLZk1ta29tbDlYd0pVVVNXRzRCY21KMFNRWjhtYVBDWWJKTDFNaDFidktaZnFrLVJCSDhma0VxUmVpRXRPS0JKMHlXWTdMdHNXRGNRNlRZMTRKQjltOWpZV2NycVZ2XzZXRlQ5UkpLQWN5NVl3b2l4ZWRCX2xCS3NaOFV5U3p1QWRQUDlNZXAwNHJreVZWSDJNYTZDTmdUYi00UWlEcGRvVWRCTVBVd3VGbXVZTnpZdDV4eER0UG5Hc2pEdHBhOElJ0gHYAUFVX3lxTFAxS3dqTEJTTWt2bkJIQ0JVVGd0ZXNvUExIMWhxbkxsZ0VzcVJXM2h6QXNZYnV3bTJaTElSVTVzMXlpYURKc0xkTGktQnpXVml3Q1FEVVU5N2hOLUdCeVRaanBVU1ZRNy1haXB5cmRKelg2aVhtbGVIeU8zdUg5a1JEd2paU2d0ejN1SlRxcEtvVURxNEZjazRSeENmU3BsQmd2UTlqTW5KS0JMSC1lSkVMS3NtOEljSFBLSS1WMnBXcmN0UmM4aFQ1aEdoVHhzWHFWUEZzMFl6ZQ?oc=5"
       },
-      "published": "2026-12-14T03:44:09.000Z",
+      "published": "2026-12-14T15:12:28.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 53,
+      "score": 52,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 16.543462314814814,
-        "focus": 0,
-        "sourceReliability": 6
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.410498819444445,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "operational-disruption"
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -207,7 +293,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.48878638888889,
+        "timeliness": 17.399827523148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -249,7 +335,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.483554907407406,
+        "timeliness": 17.394596041666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -291,7 +377,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.483439166666667,
+        "timeliness": 17.394480300925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -333,7 +419,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.48249009259259,
+        "timeliness": 17.393531226851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -388,7 +474,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.48223546296296,
+        "timeliness": 17.393276597222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -430,7 +516,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.482096574074074,
+        "timeliness": 17.393137708333335,
         "focus": 10,
         "sourceReliability": null
       },
@@ -472,7 +558,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.482073425925925,
+        "timeliness": 17.393114560185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -514,7 +600,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.481865092592592,
+        "timeliness": 17.392906226851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -556,7 +642,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.481865092592592,
+        "timeliness": 17.392906226851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -601,7 +687,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.481772499999998,
+        "timeliness": 17.39281363425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -643,7 +729,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.481471574074074,
+        "timeliness": 17.392512708333335,
         "focus": 10,
         "sourceReliability": null
       },
@@ -688,7 +774,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.48103175925926,
+        "timeliness": 17.392072893518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -733,7 +819,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.480916018518517,
+        "timeliness": 17.391957152777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -775,91 +861,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.480916018518517,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "502f9ca5e73c4f9f9bbf1270",
-      "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - Times-Standard",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdExUSVQtdnM2NV9jT3FOc3dSdnlsSXJCUkQzSXEtNXZ4OVlFSy1jc1FZZ1VPb1AwMngzeV9BNnZXQ09EQUFhMkxMem85VVNZNEVhekxZX2lBT1RyYTF2YVdWQ0FTLUtxUUJqZmxUOVZ3VzZXTGRmN0lvN0RidWMzamR5bm9jZkZRZ2x1Y3E2RzM3eEk?oc=5",
-      "source": "Times-Standard",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdExUSVQtdnM2NV9jT3FOc3dSdnlsSXJCUkQzSXEtNXZ4OVlFSy1jc1FZZ1VPb1AwMngzeV9BNnZXQ09EQUFhMkxMem85VVNZNEVhekxZX2lBT1RyYTF2YVdWQ0FTLUtxUUJqZmxUOVZ3VzZXTGRmN0lvN0RidWMzamR5bm9jZkZRZ2x1Y3E2RzM3eEk?oc=5"
-      },
-      "published": "2026-12-14T14:59:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.480800277777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "1f2a67c8cd583a065854f029",
-      "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - thereporteronline",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0h0b1dnaFNLWXhETXphdmdxdmVabmx3VDQtcW5PRFlGb0RKSDhRcWRZSE5XUFFwMDlaYU1kM0Qtd3dkV0dyTTR0WnExQnNLYzdoMWE0U21uMjhUQlNFcHV4RURwZmFVSnFELV8tU2xjX3daZE5yVkhndDdFeDR2MkJxVm5mY21CWDRIRjB1TGtMZy1WNUdN?oc=5",
-      "source": "thereporteronline",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0h0b1dnaFNLWXhETXphdmdxdmVabmx3VDQtcW5PRFlGb0RKSDhRcWRZSE5XUFFwMDlaYU1kM0Qtd3dkV0dyTTR0WnExQnNLYzdoMWE0U21uMjhUQlNFcHV4RURwZmFVSnFELV8tU2xjX3daZE5yVkhndDdFeDR2MkJxVm5mY21CWDRIRjB1TGtMZy1WNUdN?oc=5"
-      },
-      "published": "2026-12-14T14:58:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.480591944444445,
+        "timeliness": 17.391957152777778,
         "focus": 10,
         "sourceReliability": null
       },
