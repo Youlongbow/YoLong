@@ -13,7 +13,7 @@ function reply(status,data,location,cookies=[]){
  return new Response(JSON.stringify(data),{status,headers});
 }
 async function github(token,path,body){
- const r=await fetch('https://api.github.com'+path,{method:body?'PUT':'GET',redirect:'error',
+ const r=await fetch('https://api.github.com'+path,{method:body?'PUT':'GET',redirect:'manual',
  headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json','User-Agent':'Raven-Journal'},
  body:body?JSON.stringify(body):undefined});
  if(!r.ok)throw Object.assign(new Error(String(r.status)),{step:path==='/user'?'identity':path===repo?'repository':'content',upstream:r.status});
@@ -59,12 +59,13 @@ async function handle(req,env,url){
  if(req.method==='GET'&&action==='callback'){
   const flow=await read('flow');
   if(!flow||flow.state!==q.get('state')||!q.get('code'))return reply(400,{error:'Restart login from the article.'});
-  const r=await fetch('https://github.com/login/oauth/access_token',{method:'POST',redirect:'error',headers:{Accept:'application/json','User-Agent':'Raven-Journal'},
-   body:new URLSearchParams({client_id:client,client_secret:secret,code:q.get('code'),redirect_uri:callback,code_verifier:flow.verifier})});
+  const r=await fetch('https://github.com/login/oauth/access_token',{method:'POST',redirect:'manual',headers:{'Content-Type':'application/x-www-form-urlencoded',Accept:'application/json','User-Agent':'Raven-Journal'},
+   body:new URLSearchParams({client_id:client,client_secret:secret,code:q.get('code'),redirect_uri:callback,code_verifier:flow.verifier}).toString()}).catch(()=>null);
+  if(!r)return reply(502,{error:'exchange connection'});
   if(!r.ok)return reply(502,{error:'oauth',upstream:r.status});
-  const data=await r.json();
+  const data=await r.json().catch(()=>({}));
   if(!data.access_token)return reply(401,{error:'Sign-in failed. Restart from the article.'});
-  await authorize(data.access_token);
+  try{await authorize(data.access_token)}catch(e){return reply(e.message==='403'?403:502,{error:e.step||'identity check',upstream:e.upstream})}
   return reply(303,{},origin+flow.back+'?edit=1',[cookie('flow','',0),await seal('session',{token:data.access_token},Math.min(28500,data.expires_in||28500))]);
  }
  const session=await read('session');
@@ -93,5 +94,5 @@ export default {async fetch(req,env){
  const url=new URL(req.url);
  if(!url.pathname.startsWith(prefix))return env.ASSETS.fetch(req);
  try{return await handle(req,env,url)}
- catch(e){return reply(['401','403','409','422'].includes(e.message)?Number(e.message):502,{error:e.step||'Request failed',upstream:e.upstream})}
+ catch(e){return reply(['401','403','409','422'].includes(e.message)?Number(e.message):502,{error:e.step||'request '+e.name,upstream:e.upstream})}
 }};
