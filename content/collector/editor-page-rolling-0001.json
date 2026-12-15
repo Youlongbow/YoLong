@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49502922773",
+  "collectionRunId": "49522421010",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T09:02:00.402091+00:00",
+  "collectionObservedAt": "2026-12-15T10:49:33.671084+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T10:01:16.571Z",
+  "generated": "2026-12-15T10:53:29.642Z",
   "cohort": "rolling",
   "page": 1,
-  "pages": 146,
+  "pages": 152,
   "queue": [
     {
       "id": "45f03f1be8af8aedb3caaf7f",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.96544039351852,
+        "timeliness": 16.89280199074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.72803298611111,
+        "timeliness": 14.655394583333333,
         "focus": 15,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.10789409722222,
+        "timeliness": 16.035255694444444,
         "focus": 15,
         "sourceReliability": null
       },
@@ -223,7 +223,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.02243113425926,
+        "timeliness": 15.94979273148148,
         "focus": 15,
         "sourceReliability": null
       },
@@ -296,13 +296,56 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.137847800925925,
+        "timeliness": 15.065209398148149,
         "focus": 15,
         "sourceReliability": null
       },
       "signals": [
         "priority-project",
         "violent-incident"
+      ]
+    },
+    {
+      "id": "d2bcf3a5c4f3f42681f37822",
+      "title": "IRGC releases footage of drone attack targeting US military base in Gulf - Roya News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Q2k4cmsta1RIbTB1ZzZzNzhGSlVYOWRzVFBpdTJYLTRXSEUwNzl6anA5TXJiUTBycm8waDFOZFAwTnZXUmJoTQ?oc=5",
+      "source": "Roya News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Q2k4cmsta1RIbTB1ZzZzNzhGSlVYOWRzVFBpdTJYLTRXSEUwNzl6anA5TXJiUTBycm8waDFOZFAwTnZXUmJoTQ?oc=5"
+      },
+      "published": "2026-12-14T10:41:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 73,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 17.983704768518518,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -338,7 +381,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.61456076388889,
+        "timeliness": 16.541922361111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -352,6 +395,115 @@
         "d3144d10ccc7dd08eebffa67",
         "f7030b5ab46d6c1ae7aa3c76",
         "4f42c23130c4f5c6c48d2015"
+      ]
+    },
+    {
+      "id": "60656201f95cf35ff2a97203",
+      "title": "Iranian Drone Strike Targets US Base in Kuwait; Kuwait Condemns Attack, Affirms Right to Self-Defense - Kurdistan TV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EVWpsMlJxNGo2M0syRjN3bzZ6NWRzOGJxbWY3VWlXSDFqUDd0Y2NmazNJb0VqYWZZX3RvSzF6T0h5bzFmT3c4WTYzcmRlZFZVcEF6dFBZaU5MaFR0?oc=5",
+      "source": "Kurdistan TV",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EVWpsMlJxNGo2M0syRjN3bzZ6NWRzOGJxbWY3VWlXSDFqUDd0Y2NmazNJb0VqYWZZX3RvSzF6T0h5bzFmT3c4WTYzcmRlZFZVcEF6dFBZaU5MaFR0?oc=5"
+      },
+      "published": "2026-12-14T10:41:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.983241805555554,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "fce4bbfe0edbaf1c1406b87e",
+      "title": "Pakistan Northwest Attacks Injure Nine in Drone Strike - Times of Islamabad",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG9CQXdySzRuTnV1bmZSYmRuS3NPTldFT0pZdkdYd0JBTlBlOVFCZ2cyaGVOUEk2ZTdnaWozMGJZWDdsdjNDSjQ2YWlNbEhnN3dqMFhmSjlhak1icGJaRkd6WTFYcmpJYzB1YzcyYm0xb25jLTdJdE50OXluRDJrQkFOV2M2V3hLc2UxenY0NXdKcENTNmstOG05dw?oc=5",
+      "source": "Times of Islamabad",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG9CQXdySzRuTnV1bmZSYmRuS3NPTldFT0pZdkdYd0JBTlBlOVFCZ2cyaGVOUEk2ZTdnaWozMGJZWDdsdjNDSjQ2YWlNbEhnN3dqMFhmSjlhak1icGJaRkd6WTFYcmpJYzB1YzcyYm0xb25jLTdJdE50OXluRDJrQkFOV2M2V3hLc2UxenY0NXdKcENTNmstOG05dw?oc=5"
+      },
+      "published": "2026-12-14T10:26:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.96333439814815,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "ad8f7aecc57bca08a5a24f51",
+        "66bc8ebd65222daa346e99b4",
+        "0cf9e1f7f202b7f8c5d97bde",
+        "5d507ae058a74935a69232a8",
+        "a8cc910cdcbb18024d633973",
+        "2b396021841184ed703c510c",
+        "4d6602c85a0953adf88da860",
+        "37bf98d02192172f77d0688c",
+        "2e41fcde3333074ea74a6572",
+        "ec6fd6ae307ac71dde78df6c",
+        "886b4c37cd41b5e9fa5208cf",
+        "eea37a7e1c8c3bf2bfdc66c4",
+        "bbc5159fcbda23d4f7938099",
+        "2943a85753244c23c6f30219",
+        "6e2b08405a0b91fe2f63196d",
+        "28add31114912bf7bc7dfc56",
+        "7c11c6c3b2159e24e7bf5786",
+        "cad0dff3852f879fe9ea3665",
+        "d3232591ef549e1a8f2c1d5c",
+        "e37b8a9e5ac87a31bd8d929f",
+        "93d42a0080177bd21b29f995"
       ]
     },
     {
@@ -387,7 +539,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.926042245370372,
+        "timeliness": 17.85340384259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -430,7 +582,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.856204282407408,
+        "timeliness": 17.78356587962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -473,7 +625,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.847107060185184,
+        "timeliness": 17.774468657407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -516,7 +668,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.786829282407407,
+        "timeliness": 17.71419087962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -559,7 +711,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.786829282407407,
+        "timeliness": 17.71419087962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -602,7 +754,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.780810763888887,
+        "timeliness": 17.70817236111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -645,7 +797,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.714884837962963,
+        "timeliness": 17.642246435185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -688,7 +840,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.594213541666665,
+        "timeliness": 17.52157513888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -731,7 +883,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.957199652777778,
+        "timeliness": 16.88456125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -755,7 +907,7 @@
       "published": "2026-12-13T16:42:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 67,
+      "score": 66,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -774,7 +926,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.557500578703703,
+        "timeliness": 16.484862175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -817,7 +969,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.47382002314815,
+        "timeliness": 16.40118162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -825,145 +977,6 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "4f5afd6af4d29b65f8f2663b",
-      "title": "Houthis claim six children killed in Saudi strike, Riyadh says it rejected drone attack - vijesti.me",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWs3Sm9iUjlRcWZTU3Y1N2RWODB1MHNWcVdiaWo2Wkc5Y2x1SEZrZ0RjTGp5OGdnNnRCWC0wanBhbGRUc1RrcUxXRzBLS1Z3cWJuVmMzZUlncnN0NDQ5c09vZFk1WU1wNWJPNmlZdVRBOERzZUxYRXRVN0JLcFBJSVJsMnYtUnJGVzlxUk5wQ1UzcnkxMzFoMWFxUEk0N1RvWU5HcGFKRkxreW5HdC10R2dOQzBDNGhCc2tJSEN5ZFU3cXE2eHIxcGlDQdIBvAFBVV95cUxQbm5qalh4M2pBT3ZxQUw2R2NkRW5jUHFqdGNuM3R2Z2FhM2JNbVZtdHg4bHBnV1o0WXdLNzJKRlFjb3RnUFpyVDk5UkFKUVNUNlF1TDd2Z0YweExGU25pT1JtYkFJa0syYUdCZjRoT195VUxMZ2haQTRucG9xT3FwYzd0WmVuc0l4NXBGS29hcUpYbl9ac3BKRUcteGFia3ZVbzYzellzOVlsaW44ZXhlaFJleGVLQ0wtaFlJQg?oc=5",
-      "source": "vijesti.me",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWs3Sm9iUjlRcWZTU3Y1N2RWODB1MHNWcVdiaWo2Wkc5Y2x1SEZrZ0RjTGp5OGdnNnRCWC0wanBhbGRUc1RrcUxXRzBLS1Z3cWJuVmMzZUlncnN0NDQ5c09vZFk1WU1wNWJPNmlZdVRBOERzZUxYRXRVN0JLcFBJSVJsMnYtUnJGVzlxUk5wQ1UzcnkxMzFoMWFxUEk0N1RvWU5HcGFKRkxreW5HdC10R2dOQzBDNGhCc2tJSEN5ZFU3cXE2eHIxcGlDQdIBvAFBVV95cUxQbm5qalh4M2pBT3ZxQUw2R2NkRW5jUHFqdGNuM3R2Z2FhM2JNbVZtdHg4bHBnV1o0WXdLNzJKRlFjb3RnUFpyVDk5UkFKUVNUNlF1TDd2Z0YweExGU25pT1JtYkFJa0syYUdCZjRoT195VUxMZ2haQTRucG9xT3FwYzd0WmVuc0l4NXBGS29hcUpYbl9ac3BKRUcteGFia3ZVbzYzellzOVlsaW44ZXhlaFJleGVLQ0wtaFlJQg?oc=5"
-      },
-      "published": "2026-12-13T12:18:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.19169039351852,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "6f2abb61f89b180baf9d5dcb",
-      "title": "Beloved musician killed in drone strike: ‘There was smoke and fire’ - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVEhkbnE3RUtvWHpVNEZOd0Z4XzBoSFdHRWtfZ3phTzRXVktqNUZIN0w2MUFjYTQxZHl0c0RSYXViWXBzazJKUlh2dXI0TFAzMnc0dHR1V3lQbkFnX3dodVNqTnZHOG5qUUlWOEpkeU5vQVJYMXlPVTZWbjFUckdKN1hMeS1LTjdmSGdEeTBTMUVjX1d5U2ZHeA?oc=5",
-      "source": "Yahoo",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVEhkbnE3RUtvWHpVNEZOd0Z4XzBoSFdHRWtfZ3phTzRXVktqNUZIN0w2MUFjYTQxZHl0c0RSYXViWXBzazJKUlh2dXI0TFAzMnc0dHR1V3lQbkFnX3dodVNqTnZHOG5qUUlWOEpkeU5vQVJYMXlPVTZWbjFUckdKN1hMeS1LTjdmSGdEeTBTMUVjX1d5U2ZHeA?oc=5"
-      },
-      "published": "2026-12-13T10:35:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.04865798611111,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "b8f2367fe7efdc8383441e22",
-        "e62ed864dd600ab540d5c455",
-        "0249b9b228543efd5094ad1c"
-      ]
-    },
-    {
-      "id": "0249b9b228543efd5094ad1c",
-      "title": "Beloved musician killed in Russian drone strike: ‘There was smoke and fire’ - NJ.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzA3UkREQnRQaG1hZk4wTklMRE9SY0hSUnpPZWVVbDRqN0oxYTBxRmQ2SnlZT0tfRGp4QTdmRjFmT05hREIyUEtpa1VWdGU2X3JuSTNVS2xtdi1WNXdFSjBMTVNOdExoeWNVeTZQWHJ1cGpUZnFZTEpJbVlOd25yYmdjdG1GVTNibndVUXp2d081UEJtbUN4bkVVcDVuT2k1V2lQOFRPa3ZQSGpwRzQ0?oc=5",
-      "source": "NJ.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzA3UkREQnRQaG1hZk4wTklMRE9SY0hSUnpPZWVVbDRqN0oxYTBxRmQ2SnlZT0tfRGp4QTdmRjFmT05hREIyUEtpa1VWdGU2X3JuSTNVS2xtdi1WNXdFSjBMTVNOdExoeWNVeTZQWHJ1cGpUZnFZTEpJbVlOd25yYmdjdG1GVTNibndVUXp2d081UEJtbUN4bkVVcDVuT2k1V2lQOFRPa3ZQSGpwRzQ0?oc=5"
-      },
-      "published": "2026-12-13T10:35:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.047477430555556,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "6f2abb61f89b180baf9d5dcb",
-        "b8f2367fe7efdc8383441e22",
-        "e62ed864dd600ab540d5c455"
       ]
     }
   ]
