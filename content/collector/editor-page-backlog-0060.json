@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-15T20:19:46.924571+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T20:22:33.739Z",
+  "generated": "2026-12-15T21:13:27.077Z",
   "cohort": "backlog",
   "page": 60,
-  "pages": 1197,
+  "pages": 1198,
   "queue": [
     {
       "id": "13a819593ca60d08f4ab26a8",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.091230347222222,
+        "timeliness": 13.020638240740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.01926275462963,
+        "timeliness": 12.948670648148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -122,7 +122,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.951832199074072,
+        "timeliness": 12.881240092592591,
         "focus": 0,
         "sourceReliability": null
       },
@@ -163,7 +163,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.935234976851852,
+        "timeliness": 12.864642870370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -204,7 +204,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.893452569444445,
+        "timeliness": 12.822860462962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -245,7 +245,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.852804421296295,
+        "timeliness": 12.782212314814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -323,7 +323,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.839702569444444,
+        "timeliness": 12.769110462962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -364,7 +364,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.826392384259258,
+        "timeliness": 12.755800277777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -405,7 +405,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.801160902777777,
+        "timeliness": 12.730568796296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -445,7 +445,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.703915532407407,
+        "timeliness": 12.633323425925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -486,7 +486,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.59449423611111,
+        "timeliness": 12.52390212962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -501,16 +501,16 @@
       ]
     },
     {
-      "id": "9d8d807028c04854533015c0",
-      "title": "Senate passes stopgap funding, narrowly staving off latest government shutdown",
-      "discoveryUrl": "https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown/",
-      "source": "COURTHOUSE",
+      "id": "7c98f122e317896139afcaf4",
+      "title": "Two killed in shooting at Islamic centre in US",
+      "discoveryUrl": "https://www.dawn.com/news/2050686/two-killed-in-shooting-at-islamic-centre-in-us",
+      "source": "DAWN",
       "sourceResolution": {
-        "url": "https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown/",
+        "url": "https://www.dawn.com/news/2050686/two-killed-in-shooting-at-islamic-centre-in-us",
         "method": "direct",
         "verified": false
       },
-      "published": "2026-12-12T02:48:16.000Z",
+      "published": "2026-12-12T03:12:11.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 43,
@@ -519,10 +519,10 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.courthousenews.com",
-        "discoveryDomain": "www.courthousenews.com",
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -530,14 +530,140 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 12.536438680555555,
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 12.499064166666667,
         "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "f6e9b41697517c70020e9789",
+      "title": "Colombian president’s helicopter targeted in ‘terrorist’ drone attack - The Telegraph",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGZPcWNQdGRBaGM4a2JIWUpTN1VWUG5oYXBub3VjYmwtSW9yTEsxajg3YVdmMF9JSC1RbEc4UVFqTlhXd0VTZ3pPYmdhM1NsaU5jdWZKMEFTRnNIT3dnZHlORE5LU2JuUmZjRUxkUUh6bkN2NURrX2FLdmlBMGQ2WE9OcGcyM0M5Z2lYd0pmOW96aTBRTXk0MmxzUEo5R1p4RlYwZjlB?oc=5",
+      "source": "The Telegraph",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGZPcWNQdGRBaGM4a2JIWUpTN1VWUG5oYXBub3VjYmwtSW9yTEsxajg3YVdmMF9JSC1RbEc4UVFqTlhXd0VTZ3pPYmdhM1NsaU5jdWZKMEFTRnNIT3dnZHlORE5LU2JuUmZjRUxkUUh6bkN2NURrX2FLdmlBMGQ2WE9OcGcyM0M5Z2lYd0pmOW96aTBRTXk0MmxzUEo5R1p4RlYwZjlB?oc=5"
+      },
+      "published": "2026-12-10T03:07:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 8.491865092592592,
+        "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption"
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "282a11d26a7756819004feec",
+      "title": "哥伦比亚总统称遭无人机袭击致两死 - 联合早报",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83X0ZaSExkSlR0anNzOF8xS2ZRdWZVX0tmNEJFdEtaNHBCRWgtMVNsaHpTTnZ3Y1RFaHBSdDJuXy0zd0VPZUk0YzBkQWdFdXVEMU91bXBTVEVsVEo5V3pyY2VSU1cxMG5QSHBJ?oc=5",
+      "source": "联合早报",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83X0ZaSExkSlR0anNzOF8xS2ZRdWZVX0tmNEJFdEtaNHBCRWgtMVNsaHpTTnZ3Y1RFaHBSdDJuXy0zd0VPZUk0YzBkQWdFdXVEMU91bXBTVEVsVEo5V3pyY2VSU1cxMG5QSHBJ?oc=5"
+      },
+      "published": "2026-12-10T02:40:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 8.455568796296296,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "b468f48983a5d351c93ed2c8",
+      "title": "Colombia's president says drone attack missed his helicopter and hit a house, killing woman - CBS News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSllBNGJfTUc5RUg0ZVVUcm1uSERDLV9lTnZfZzJuNTRub1BLd2ptMnR4TldPMDNiLWlRdEJjOFRpbkpmSHhDeFpndXhCMW8zX3hHaUloMzdSNm9vaHJmdWcydEl1NzlYVG9obzNfYl9HRHJhejMxbW5qU0NCZGFFS1phWllscURZRENKaEs5aDdfYjVYN2N3X0oydzMxRVdDQ0dITjQyRQ?oc=5",
+      "source": "CBS News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSllBNGJfTUc5RUg0ZVVUcm1uSERDLV9lTnZfZzJuNTRub1BLd2ptMnR4TldPMDNiLWlRdEJjOFRpbkpmSHhDeFpndXhCMW8zX3hHaUloMzdSNm9vaHJmdWcydEl1NzlYVG9obzNfYl9HRHJhejMxbW5qU0NCZGFFS1phWllscURZRENKaEs5aDdfYjVYN2N3X0oydzMxRVdDQ0dITjQyRQ?oc=5"
+      },
+      "published": "2026-12-10T02:32:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 8.443253981481481,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -573,7 +699,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.484679421296297,
+        "timeliness": 8.414087314814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -615,7 +741,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.459309050925926,
+        "timeliness": 8.388716944444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -657,7 +783,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.438938680555557,
+        "timeliness": 8.368346574074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -699,7 +825,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.438938680555557,
+        "timeliness": 8.368346574074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -741,7 +867,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.438846087962963,
+        "timeliness": 8.368253981481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -794,132 +920,6 @@
         "414c8c0c14a6cd6882dff517",
         "0055329033b8ca6dde81a11d",
         "2e3b4b4d2569b49e63327b6c"
-      ]
-    },
-    {
-      "id": "884f8c149a9c16ae0b7e1cc5",
-      "title": "Colombia’s president says he was targeted in a ‘terrorist’ drone attack - The Seattle Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ1ZsYjVFcTNURUZGdno4N180UnJDdHFmc1ZxUGNxOE9DcFFyNEpNczlxRi1hMnBabUFZNEtPb0hsOEs3R3NGQ0ExUmZTUkVEN2UwZ0lydFByTE0tWXFhaXFBU3hnTERWUHRmYlV0R1pnR1g3ejgteXFxaERRLTAxU2hNdEdjRUtYc0xJWWpvQ0loTS1fQi1PdzcwVFpDZ3JqbVJIdDk3b1N2WjhHWjEwa2YydWVnWTBtT3BpODZESF8zZjZaUlE?oc=5",
-      "source": "The Seattle Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ1ZsYjVFcTNURUZGdno4N180UnJDdHFmc1ZxUGNxOE9DcFFyNEpNczlxRi1hMnBabUFZNEtPb0hsOEs3R3NGQ0ExUmZTUkVEN2UwZ0lydFByTE0tWXFhaXFBU3hnTERWUHRmYlV0R1pnR1g3ejgteXFxaERRLTAxU2hNdEdjRUtYc0xJWWpvQ0loTS1fQi1PdzcwVFpDZ3JqbVJIdDk3b1N2WjhHWjEwa2YydWVnWTBtT3BpODZESF8zZjZaUlE?oc=5"
-      },
-      "published": "2026-12-10T00:35:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 8.351392384259258,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "8b9353db483f3b7b9f680235",
-      "title": "乌军袭击导致27名在军工厂组装无人机的人员被送往塔甘罗格的医院，其中10人情况危重，当地卫生部通报称。 ​ - 新浪网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rSG0zS1NNU2xoYVhsbUF3ZVNMRnVkVE1wX3ZWTi1nWU1yTmQwZElPZVRvY0RkY0hRSEw3amd2amxEajZtaGoxUzZoSTBLeHlyaGstMjNGdkdSZmlmS3RCbDV5UQ?oc=5",
-      "source": "新浪网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rSG0zS1NNU2xoYVhsbUF3ZVNMRnVkVE1wX3ZWTi1nWU1yTmQwZElPZVRvY0RkY0hRSEw3amd2amxEajZtaGoxUzZoSTBLeHlyaGstMjNGdkdSZmlmS3RCbDV5UQ?oc=5"
-      },
-      "published": "2026-12-10T00:05:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 8.309679421296297,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3695bb1bca9d70bb6d35089b",
-      "title": "Colombian president claims he was target of drone attack that killed woman, left another wounded | World News - Hindustan Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaW9RRjUwemE3Zm12YzlMZlR1ZGd0MjNUcTFEZ2sxWFAtYmYxRTZUSXlnRjRQbzVEd1E5UkxzbW5laWdvemM3T1Z2VURoSUU0a0JFdWNnWEpkc0lVeW1LaG85YktORXdyMEd5T09OT2lKMzU0OE5IUGVYUENkb25RUkJPclI4SDk2S0pYSkVwY1FvSjlHelV6cXZ2WndaakUxMHJaUlFjTFJxZmljcWhuYzdsTUR6SmpDQ1FRSkdVX2s1RGZ4bERKVUJMMHcxa0pRMlhtNmlZalpfNGJSRkk1TF9mSW9jN3hsQzdsQmpxN2NiLTU3cjIwTEsycXFNNnNaQmQ1ekRMZ0pmdVRGOHZmU9IBlgJBVV95cUxNc2RTNHNMWmVPaVp1blVkOXY0cVk4TFJSZHhCTVc5MVdTVk41cFRWVWYtOEV4ekc3dVdDOWRXN1d4VFZabVAwWmE4b2wwel9kUGJfNFBRdE04dkZiNXU3bF9vcnAyVjlLQW1qZlhGRHY1VGZmOV82UzBlblJyNkZ5TTN4c245TG5XQm5zNDFBR25fcEQ3VGlsWENFcWtxWld2cVgxSmw4OUlHamhvNjVXTVJBb0xHd0U2V3VBaHd4aHYyZWllNm5LXzdkYTA5QXVycmIzWHoxZUE5RGZHdGZrN1R3NjRZbjhqSUl2cFNMUUtCbEhUYmlTeXBfNVFVblktU3FWdmxFdFdQX1lWTFB4TURybVFUZw?oc=5",
-      "source": "Hindustan Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaW9RRjUwemE3Zm12YzlMZlR1ZGd0MjNUcTFEZ2sxWFAtYmYxRTZUSXlnRjRQbzVEd1E5UkxzbW5laWdvemM3T1Z2VURoSUU0a0JFdWNnWEpkc0lVeW1LaG85YktORXdyMEd5T09OT2lKMzU0OE5IUGVYUENkb25RUkJPclI4SDk2S0pYSkVwY1FvSjlHelV6cXZ2WndaakUxMHJaUlFjTFJxZmljcWhuYzdsTUR6SmpDQ1FRSkdVX2s1RGZ4bERKVUJMMHcxa0pRMlhtNmlZalpfNGJSRkk1TF9mSW9jN3hsQzdsQmpxN2NiLTU3cjIwTEsycXFNNnNaQmQ1ekRMZ0pmdVRGOHZmU9IBlgJBVV95cUxNc2RTNHNMWmVPaVp1blVkOXY0cVk4TFJSZHhCTVc5MVdTVk41cFRWVWYtOEV4ekc3dVdDOWRXN1d4VFZabVAwWmE4b2wwel9kUGJfNFBRdE04dkZiNXU3bF9vcnAyVjlLQW1qZlhGRHY1VGZmOV82UzBlblJyNkZ5TTN4c245TG5XQm5zNDFBR25fcEQ3VGlsWENFcWtxWld2cVgxSmw4OUlHamhvNjVXTVJBb0xHd0U2V3VBaHd4aHYyZWllNm5LXzdkYTA5QXVycmIzWHoxZUE5RGZHdGZrN1R3NjRZbjhqSUl2cFNMUUtCbEhUYmlTeXBfNVFVblktU3FWdmxFdFdQX1lWTFB4TURybVFUZw?oc=5"
-      },
-      "published": "2026-12-10T00:04:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 8.30875349537037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
