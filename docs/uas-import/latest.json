@@ -1,23 +1,23 @@
 {
-  "startedAt": "2026-12-15T01:35:12.882221+00:00",
+  "startedAt": "2026-12-15T13:37:20.007411+00:00",
   "downloads": [
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 10864681,
-      "sha256": "f336bf2944fb7a7dbf282c407044f839bc0759f5a0bead8308a7b04988ca4798"
+      "bytes": 10869910,
+      "sha256": "92a3f54ff5d6ee86b88e31ba9e96f14a5651dafb57049cfcebdd10acc916ff18"
     },
     {
       "file": "eodi-unlocated",
       "url": "https://droneobservatory.eu/datos/incidentes_sin_ubicacion.json",
-      "bytes": 1247101,
-      "sha256": "2167b653c8c0201ff50dfe087e90df65b92b5c45efe609ddbc34ae152bc507da"
+      "bytes": 1247081,
+      "sha256": "5a354b4967f68cd4ea7f2ecf4b9b9beb34be6cc863baf62cca90929850aaf35e"
     },
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38082227,
-      "sha256": "fe4937f3c03062151b44cc8ac4220f55fef03550c09948682f7611657877b393"
+      "bytes": 38108749,
+      "sha256": "e862825b8963af4f77ddd7af65397e1de1f19ac66471a55ac6622a7f9d67c7bb"
     },
     {
       "file": "asrs.pdf",
@@ -28,16 +28,16 @@
   ],
   "sources": {
     "EODI": {
-      "downloadedRows": 439,
-      "parsedRecords": 439,
-      "retainedRecords": 440,
+      "downloadedRows": 440,
+      "parsedRecords": 440,
+      "retainedRecords": 441,
       "newRecords": 1
     },
     "EODI conflict reports": {
-      "downloadedRows": 4808,
-      "parsedRecords": 4808,
-      "retainedRecords": 4808,
-      "newRecords": 1
+      "downloadedRows": 4810,
+      "parsedRecords": 4810,
+      "retainedRecords": 4810,
+      "newRecords": 2
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -63,17 +63,17 @@
     },
     {
       "source": "load_ledger",
-      "error": "https://droneincidents.com/api/v1/incidents.json: HTTPSConnectionPool(host='droneincidents.com', port=443): Max retries exceeded with url: /api/v1/incidents.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='droneincidents.com', port=443) at 0x7ff94e0c1df0>, 'Connection to droneincidents.com timed out. (connect timeout=20)'))"
+      "error": "https://droneincidents.com/api/v1/incidents.json: HTTPSConnectionPool(host='droneincidents.com', port=443): Max retries exceeded with url: /api/v1/incidents.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='droneincidents.com', port=443) at 0x7f85e1809f70>, 'Connection to droneincidents.com timed out. (connect timeout=20)'))"
     }
   ],
   "duplicates": [],
   "excluded": [],
-  "completedAt": "2026-12-15T01:36:25.443707+00:00",
-  "downloadedRows": 5297,
-  "parsedRecords": 18415,
+  "completedAt": "2026-12-15T13:38:30.877637+00:00",
+  "downloadedRows": 5300,
+  "parsedRecords": 18418,
   "duplicateCount": 0,
-  "newRecords": 2,
-  "totalRecords": 19329,
+  "newRecords": 3,
+  "totalRecords": 19332,
   "countryCodes": [
     "AE",
     "AF",
@@ -159,8 +159,8 @@
     "2026"
   ],
   "recordKinds": {
-    "aggregate": 4808,
-    "event": 14415,
+    "event": 14416,
+    "aggregate": 4810,
     "report": 106
   }
 }
