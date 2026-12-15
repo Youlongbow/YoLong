@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "observed_at": "2026-12-15T10:51:45.797152+00:00",
-  "window_start": "2026-12-15T09:51:45.797152+00:00",
-  "window_end": "2026-12-15T10:51:45.797152+00:00",
+  "observed_at": "2026-12-15T12:37:28.641205+00:00",
+  "window_start": "2026-12-15T11:37:28.641205+00:00",
+  "window_end": "2026-12-15T12:37:28.641205+00:00",
   "mode": "rolling-observation-not-formal-trial",
   "metric_scope": "Submissions and reviews timestamped within the last hour; separate first-live verification count.",
   "metrics": {
-    "new_candidate_count": 187,
+    "new_candidate_count": 226,
     "deeply_checked": 0,
     "submitted": 0,
     "published": 0,
@@ -19,7 +19,7 @@
     "duplicate_publication_rate": null,
     "effective_candidate_count": null,
     "effective_candidates_confirmed_lower_bound": 0,
-    "candidate_relevance_unreviewed": 187,
+    "candidate_relevance_unreviewed": 226,
     "first_verified_in_window": 0
   },
   "independentAudit": {},
@@ -52,18 +52,18 @@
   ],
   "workflows": {
     "intelligence-shadow.yml": {
-      "id": 49522421010,
+      "id": 49540055609,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-15T10:48:09Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49522421010"
+      "created_at": "2026-12-15T12:28:43Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49540055609"
     },
     "publish-intelligence.yml": {
-      "id": 49522694695,
-      "status": "in_progress",
-      "conclusion": null,
-      "created_at": "2026-12-15T10:49:42Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49522694695"
+      "id": 49540335439,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-15T12:30:16Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/49540335439"
     }
   },
   "remediation": {
@@ -71,5 +71,5 @@
     "publication_failure": "Reconcile per-run receipts and dispatch a bounded correlated retry.",
     "unknown_quality": "Require source and bilingual semantic audit before formal acceptance."
   },
-  "watchdog_run_id": "49522567652"
+  "watchdog_run_id": "49541269053"
 }
