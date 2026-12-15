@@ -1,12 +1,96 @@
 {
-  "collectionRunId": "49464348135",
+  "collectionRunId": "49480748255",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T04:37:31.618595+00:00",
+  "collectionObservedAt": "2026-12-15T06:38:10.336673+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T05:51:21.330Z",
+  "generated": "2026-12-15T06:41:23.997Z",
   "page": 63,
-  "pages": 1395,
+  "pages": 1403,
   "queue": [
+    {
+      "id": "11d13a9e6d60cbcb6435c35f",
+      "title": "BRG Claims Three Killed in Kachhi Drone Attacks",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/brg-claims-three-killed-in-kachhi-drone-attacks/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/brg-claims-three-killed-in-kachhi-drone-attacks/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-10T12:41:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.500971435185185,
+        "focus": 10,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "f0431aefe629e1ce35336f2f",
+      "title": "Ansar Allah (Houthis) Attack Saudi Red Sea Port and Riyadh; Clashes Escalate Amid Threat to Strike Aramco and a Landmark - 파이낸셜뉴스",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VcWxNVFJqVTRYQV92aFpiMlpUWi1WMnlNVk0wMEdZOEU5RW5RQm82R1RsRjQtd1VjVlh2emxnSHQ3aHpGNktXMjlYcDZWSUktMmlWSlBIYlE?oc=5",
+      "source": "파이낸셜뉴스",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VcWxNVFJqVTRYQV92aFpiMlpUWi1WMnlNVk0wMEdZOEU5RW5RQm82R1RsRjQtd1VjVlh2emxnSHQ3aHpGNktXMjlYcDZWSUktMmlWSlBIYlE?oc=5"
+      },
+      "published": "2026-12-05T15:53:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 0.7669668055555547,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
     {
       "id": "db784da156a4a71c9570d4f2",
       "title": "Saudi-led coalition says it thwarted Houthi attack on Farasan power station after strike on port pier - Anadolu Ajansı",
@@ -40,7 +124,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 0.6349095138888892,
+        "timeliness": 0.5653927314814808,
         "focus": 0,
         "sourceReliability": null
       },
@@ -91,7 +175,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 0.6344465509259258,
+        "timeliness": 0.5649297685185175,
         "focus": 0,
         "sourceReliability": null
       },
@@ -142,7 +226,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 0.6196085879629614,
+        "timeliness": 0.5500918055555566,
         "focus": 0,
         "sourceReliability": null
       },
@@ -193,7 +277,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 0.6196085879629614,
+        "timeliness": 0.5500918055555566,
         "focus": 0,
         "sourceReliability": null
       },
@@ -212,23 +296,23 @@
       ]
     },
     {
-      "id": "6f0510dbc9e0a55a8939b357",
-      "title": "Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate - Middle East Eye",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThuVzFiZmFoMUR5Q2dDZmhWRkpDd3RmTVFFQldCM0hoVnRYQ0xiNUt0MVB1QlZHT1FQZHdINGpkeENTTmRMLU5YUFA3enc0Nm1JaUg1TkRvZDZiS3lNUk43V3FUSnJaNU1GNllYWmtSXzZRUWYzZmlEaDNXVnpkdmVqNWdUSndTLWpqQk9haDQxd3FJQUFLOUpUQ3pjOENaWHNWV1E4Y2wtU1Vj?oc=5",
-      "source": "Middle East Eye",
+      "id": "1bb42a6482b4eff572dfa655",
+      "title": "Power Outages Behind Recurring Internet Disruptions Across Pakistan, Government Reveals - PhoneWorld",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGNFOEtHQ29SYTNMV2F3Z1d1c2RrbjN1ZklSMHJsMGlIcmF6OXNGRDlRY2lqRVVoUF9DTGpxSmNMWTFwSk9KMlQtOHl0Q2NoTzkwaWFiLTM4bmM1OVVHOGNzQ25ORUJwZjI4NGRDU21iVVFqazJNdlFiLXI5VEdNTjlmYmFvNm1oQlBzSQ?oc=5",
+      "source": "PhoneWorld",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThuVzFiZmFoMUR5Q2dDZmhWRkpDd3RmTVFFQldCM0hoVnRYQ0xiNUt0MVB1QlZHT1FQZHdINGpkeENTTmRMLU5YUFA3enc0Nm1JaUg1TkRvZDZiS3lNUk43V3FUSnJaNU1GNllYWmtSXzZRUWYzZmlEaDNXVnpkdmVqNWdUSndTLWpqQk9haDQxd3FJQUFLOUpUQ3pjOENaWHNWV1E4Y2wtU1Vj?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGNFOEtHQ29SYTNMV2F3Z1d1c2RrbjN1ZklSMHJsMGlIcmF6OXNGRDlRY2lqRVVoUF9DTGpxSmNMWTFwSk9KMlQtOHl0Q2NoTzkwaWFiLTM4bmM1OVVHOGNzQ25ORUJwZjI4NGRDU21iVVFqazJNdlFiLXI5VEdNTjlmYmFvNm1oQlBzSQ?oc=5"
       },
-      "published": "2026-12-05T12:22:00.000Z",
+      "published": "2026-12-15T06:32:07.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 51,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "backlog",
+      "cohort": "recent",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -242,36 +326,34 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 0.5433354398148147,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.98786958333333,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
+        "operational-disruption"
       ]
     },
     {
-      "id": "ab9647c5509a6b962c8c04a9",
-      "title": "Explosions Rock Russia's Temryuk Port As Ukraine Reports Strike On Oil Terminal And Patrol Boat - Marine Insight",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1g3U3MzNGw5ODB1YVhNTTU1RW5wV0U1bUlRMDEwS2ExS1JpZ3BxRE9EOHdGRTZ1NS1OWlNiZEltX1N0UkswclRYd2QtcHFFeDhVTXVUY1pDd1pPb09wOFhxUDV2dWFGTHJPM1ZEOTVaZlItYVpUbUtwemxjZ3Z2eV84ZlhiY1V0Qkw0LUVZZWZDSG9mRDVaUjZUWWNnbU9WSTBzR0dRSVdOUjZoNmp1RQ?oc=5",
-      "source": "Marine Insight",
+      "id": "6cf8471d893a499f9b4c314c",
+      "title": "UKMTO Reports Projectile Strike on Tanker in Hormuz - News of Bahrain",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVNsS3F2WlZ3dE5XYm92TnRZOVlfNlhQMDAycVV3c2lnNFlBT0dtZTg3eUc2dXN0RDlFbFphM3JRSWhSa0t2c3ZpMnNVazU5X3FlbG1sRDI3QkdrSVNtSnJxOVJJYWtJYzZxSU1yNEJwZzQ1MF9UUzYwQ1pyLXh1bUdmX2N4aHFfVFBVd0dVR0Nsd2lXaEM4?oc=5",
+      "source": "News of Bahrain",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1g3U3MzNGw5ODB1YVhNTTU1RW5wV0U1bUlRMDEwS2ExS1JpZ3BxRE9EOHdGRTZ1NS1OWlNiZEltX1N0UkswclRYd2QtcHFFeDhVTXVUY1pDd1pPb09wOFhxUDV2dWFGTHJPM1ZEOTVaZlItYVpUbUtwemxjZ3Z2eV84ZlhiY1V0Qkw0LUVZZWZDSG9mRDVaUjZUWWNnbU9WSTBzR0dRSVdOUjZoNmp1RQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVNsS3F2WlZ3dE5XYm92TnRZOVlfNlhQMDAycVV3c2lnNFlBT0dtZTg3eUc2dXN0RDlFbFphM3JRSWhSa0t2c3ZpMnNVazU5X3FlbG1sRDI3QkdrSVNtSnJxOVJJYWtJYzZxSU1yNEJwZzQ1MF9UUzYwQ1pyLXh1bUdmX2N4aHFfVFBVd0dVR0Nsd2lXaEM4?oc=5"
       },
-      "published": "2026-12-05T12:00:42.000Z",
+      "published": "2026-12-15T06:12:58.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 51,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "backlog",
+      "cohort": "recent",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -285,61 +367,137 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 0.5137521064814798,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.96127236111111,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ],
-      "crossLanguageReviewIds": [
-        "48e0be47e49954041050cb9b",
-        "75a0a71eab76331c5264bf3d",
-        "240c4eb15d48129d41a7ebf4",
-        "bbc3b730dd7f7d6dae46e51f",
-        "120993d70b2fdcf68e609232",
-        "8dbdf5208952c3cf5b0e30e0",
-        "344e71607d80233acd44a23c",
-        "49141d600562b6c8662243e4",
-        "fa682d23a860907fb7fd1e2b",
-        "e43fb2de9005e5dbf2117ef2",
-        "6058d560a42c44bd73acfb9f",
-        "1aead22dbd5dc69f71820972",
-        "bfc6aceadeab8f251d77b968",
-        "7df7ee22fc60b2f66d82c8cc",
-        "79488f70d0963d1966dc907e",
-        "a4a4093f6e0111f37b8ef92e",
-        "254a4368d4a4b0ecbf0b482b",
-        "8e9485da68f4908c0b78d539",
-        "ffa06c710eae32f23c07b6c4",
-        "6eb29b9b0e6d5d4c47bcc40e",
-        "af5fae25bc8456f3c69e9559",
-        "2cefb14febf8d096637d0560",
-        "064502af431a52e027c6b6c8",
-        "63bf5d1b1897d6504d8f3845",
-        "64f79ecfb052cee35ec127fc",
-        "e5c1f84db54a5baf85eeccbf",
-        "210d765b406da21518f84768",
-        "d9bc7c32f102c385dc95bbed",
-        "34c3b9a740d48914e55ba97a",
-        "d4aa3dd3ece36307d0643343",
-        "e2799aa248362f4d7a1eaca1",
-        "dc7a393ea7cdd0a732d55a85",
-        "063a2e35c9b80bfea28a0a72",
-        "86d0083896c051abe5e62991",
-        "d8d1da1ff334cf5bfdc67a2f",
-        "3493086d34c0deec38bdcfa1",
-        "4eb9cd736bcab3b911b5e7f9",
-        "5edf181490e3d155360c4c30",
-        "d9a35194f7922114e2a54c8c",
-        "ee5f282ed19fbb07713f053f",
-        "cf4b1ad2022c33c8c9e9341c",
-        "1d5f2b220db965e9b8ae61a3",
-        "43f9e3d3695be0ba683dda92"
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "a1f914ecb444249b754131d8",
+      "title": "Court sentences man to 15 years in prison for coordinating Russian strikes on energy infrastructure in Kyiv - The Kyiv Independent",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSG9hUWZVeGZzWFBETHRvand0dW1VWlh6TlFvWEtlbVJmOXZpanQ5N3hOWFdQTDJGRDFlWDJHbllLMVdKQmVRZXpwdnBvQTItZExreC05NVcwWlNtTEp6ZWYxaW5memlvRzhtZnZxYWZ2WUNWZXdMbHJXZW43ejBsYUZZbU9qeXVEMXNwV1JacXBaSzFRS1JnZXljSzdSWjVQdTA3Z0c5SmZYaWpidVRncWlMUlNJTmNlbFphRC05a3dBb0hJckt3em9RaTcxR3c2Vmc?oc=5",
+      "source": "The Kyiv Independent",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSG9hUWZVeGZzWFBETHRvand0dW1VWlh6TlFvWEtlbVJmOXZpanQ5N3hOWFdQTDJGRDFlWDJHbllLMVdKQmVRZXpwdnBvQTItZExreC05NVcwWlNtTEp6ZWYxaW5memlvRzhtZnZxYWZ2WUNWZXdMbHJXZW43ejBsYUZZbU9qeXVEMXNwV1JacXBaSzFRS1JnZXljSzdSWjVQdTA3Z0c5SmZYaWpidVRncWlMUlNJTmNlbFphRC05a3dBb0hJckt3em9RaTcxR3c2Vmc?oc=5"
+      },
+      "published": "2026-12-15T05:45:36.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.923263101851852,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "92bab32faf1169de584a4596",
+      "title": "Israel strikes Hezbollah missile production sites in eastern Lebanon - NewsBytes",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZF9SbWdZU3hVNW9jRTBvWThwLXlLQ2ltYlZhN0VWLUx1OVlyM3RrcVgxZG5sZ29oalVRTDYtWWNndk05c1pLc210UGMzNVpoR3E1eXZNTTNzUHpjenBZaS1tSEJqejd5RG9NVXRLejd3ZWtwTkN5Ums0MS1aelRIVkMtYnA3QVpTSC05NV93R2JJdnltNHlzWUc2QlprQlVWai0yeXBR?oc=5",
+      "source": "NewsBytes",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZF9SbWdZU3hVNW9jRTBvWThwLXlLQ2ltYlZhN0VWLUx1OVlyM3RrcVgxZG5sZ29oalVRTDYtWWNndk05c1pLc210UGMzNVpoR3E1eXZNTTNzUHpjenBZaS1tSEJqejd5RG9NVXRLejd3ZWtwTkN5Ums0MS1aelRIVkMtYnA3QVpTSC05NV93R2JJdnltNHlzWUc2QlprQlVWai0yeXBR?oc=5"
+      },
+      "published": "2026-12-15T05:33:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.906827916666668,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "eb923773e836fc5c90874e43",
+      "title": "Israel Strikes Hezbollah Sites in Lebanon Under Eisenkot - www.suaralandak.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsVllkc2pPTzg2Z0xVU1UyNkp6TEE3Y0pSTDlLSnM4anh6eFhSM3l5WE85Uk1kZnRBRUZ6bUlBYms2ZGlNckFreExJZTR6bGZWcjFwbVFnLXNqLUtIN3liV1BvTUU5bEc0b3g3YnZFeldLbVE?oc=5",
+      "source": "www.suaralandak.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsVllkc2pPTzg2Z0xVU1UyNkp6TEE3Y0pSTDlLSnM4anh6eFhSM3l5WE85Uk1kZnRBRUZ6bUlBYms2ZGlNckFreExJZTR6bGZWcjFwbVFnLXNqLUtIN3liV1BvTUU5bEc0b3g3YnZFeldLbVE?oc=5"
+      },
+      "published": "2026-12-15T05:05:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.867892731481483,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -375,7 +533,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.81831229166667,
+        "timeliness": 19.74879550925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -416,7 +574,48 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.785511365740742,
+        "timeliness": 19.715994583333334,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "a2cdab5eb2b864bb2fa0016a",
+      "title": "Union Warn Dem Prez Candidates to Not Oppose Data Centers -- 25,000 Nurses to Strike over AI -- Biden's Alma Mater Brings in Union Busters - Payday Report",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU0hHRzBYazRSeVRpSUdja1hWaGFLM3Y4ekF2UUFISTc2SEZ0RnlPT05yUVE2NXR5R29MOWJxS3RnQk5ZMXFWVm1kVmk5YldZZ3RSb2pUS2hZNFlKeTZYa3ZsWnFpWlROM2xZMmRiR2FiOG92SFRFWkZJX2tJQ2U5cEtsRzFKVVlrOTZiRHJvODRCZjhFaHBPdXM2amtmdFQzblhsNktiNnVqdFlCendKa2k2UG1JZjlHMzVfakFjZWVaVUREYmFnbXdLU2hIWUt1dVkyeWxLa3NtTWtkR0VSRkltS3Q2aHBOS21odV9R?oc=5",
+      "source": "Payday Report",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU0hHRzBYazRSeVRpSUdja1hWaGFLM3Y4ekF2UUFISTc2SEZ0RnlPT05yUVE2NXR5R29MOWJxS3RnQk5ZMXFWVm1kVmk5YldZZ3RSb2pUS2hZNFlKeTZYa3ZsWnFpWlROM2xZMmRiR2FiOG92SFRFWkZJX2tJQ2U5cEtsRzFKVVlrOTZiRHJvODRCZjhFaHBPdXM2amtmdFQzblhsNktiNnVqdFlCendKa2k2UG1JZjlHMzVfakFjZWVaVUREYmFnbXdLU2hIWUt1dVkyeWxLa3NtTWtkR0VSRkltS3Q2aHBOS21odV9R?oc=5"
+      },
+      "published": "2026-12-15T02:17:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.634096435185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -457,7 +656,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.697247476851853,
+        "timeliness": 19.627730694444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -497,12 +696,96 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.87565025462963,
+        "timeliness": 18.80613347222222,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "c643bfbf84254f2d1c31507b",
+      "title": "Thousands rally in Toronto to honour Chinese immigrant chef killed in New York subway - Toronto Star",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWlpZOGFuWHJwbGszT3BaMzhleE14ZzRZZjZLaDBUaG5XVGh6cE1tWnV5WXZfWU5tZ1liMnBKXzl6dzlOMlcxOVBfNm5NbXFUclo2cjcwYWNIUHRZVmpDcEdfVVZGNUFfd3VOR2ZrRkJ4YTVzQkFra0tGd0lVOEI5d0tCaWZYVk5FdWhFNTZJS19pZ01ZbkVQbGdSTWZ5V1VVc2tjVzZWZ2lUTFNFaVp2SU05MU5nV2Fhb3E2cHlqQ3J0ODFLSi13dlBIcmUxTDNCY0RqWGJ6ZnpxZ2NIc2hJZ3FJYUM2WDVHWXhVMGRZRWtxNDVXbno1ekJONHU?oc=5",
+      "source": "Toronto Star",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWlpZOGFuWHJwbGszT3BaMzhleE14ZzRZZjZLaDBUaG5XVGh6cE1tWnV5WXZfWU5tZ1liMnBKXzl6dzlOMlcxOVBfNm5NbXFUclo2cjcwYWNIUHRZVmpDcEdfVVZGNUFfd3VOR2ZrRkJ4YTVzQkFra0tGd0lVOEI5d0tCaWZYVk5FdWhFNTZJS19pZ01ZbkVQbGdSTWZ5V1VVc2tjVzZWZ2lUTFNFaVp2SU05MU5nV2Fhb3E2cHlqQ3J0ODFLSi13dlBIcmUxTDNCY0RqWGJ6ZnpxZ2NIc2hJZ3FJYUM2WDVHWXhVMGRZRWtxNDVXbno1ekJONHU?oc=5"
+      },
+      "published": "2026-12-13T00:15:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.464096435185185,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "eb24ff2d93a580931fad1e40",
+      "title": "Houthis claim attacks on Saudi port and key oil pipeline as fighting escalates - Israel National News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40YllkSzNxRmxzTkxfa253T3plZU90b2x6UUtBZEdjTnBKZEhDNzB4dG5TRk9TNXJTYVBSbUpldDJiYnhLcVlINTYtY2tfRzRQcGh1a0c0NzU3dw?oc=5",
+      "source": "Israel National News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40YllkSzNxRmxzTkxfa253T3plZU90b2x6UUtBZEdjTnBKZEhDNzB4dG5TRk9TNXJTYVBSbUpldDJiYnhLcVlINTYtY2tfRzRQcGh1a0c0NzU3dw?oc=5"
+      },
+      "published": "2026-12-13T00:00:10.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 15.443494583333333,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -538,7 +821,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.469701180555557,
+        "timeliness": 15.400184398148149,
         "focus": 10,
         "sourceReliability": null
       },
@@ -580,397 +863,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.444724328703703,
+        "timeliness": 15.375207546296295,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "a3d8cc119c4fa04c2ee93206",
-      "title": "Four killed in drone attack on Aden; protests in Tel Aviv - The New Arab",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzUxT3lodEdacDdDXzkyYTV3NVl5RTRrZm1JWXdYd3NJdlFqa1NLUDNrdVZZM3FLZWIycnI3WVdsdDRid0Y2UkxfaG00T3lqeGExc2xJZnRBZjl6enNubFMtME0wekhpWk9HMGdzcGZhcnhNWVhrczdTX0ZlMFJJTDRn?oc=5",
-      "source": "The New Arab",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzUxT3lodEdacDdDXzkyYTV3NVl5RTRrZm1JWXdYd3NJdlFqa1NLUDNrdVZZM3FLZWIycnI3WVdsdDRid0Y2UkxfaG00T3lqeGExc2xJZnRBZjl6enNubFMtME0wekhpWk9HMGdzcGZhcnhNWVhrczdTX0ZlMFJJTDRn?oc=5"
-      },
-      "published": "2026-12-12T21:19:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.290395624999999,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "aa18e8dbcd3cb233f3cb007e"
-      ],
-      "similarHeadlineIds": [
-        "aa18e8dbcd3cb233f3cb007e"
-      ]
-    },
-    {
-      "id": "aa18e8dbcd3cb233f3cb007e",
-      "title": "Four killed in drone attack on Aden; protests in Tel Aviv - The New Arab",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzUxT3lodEdacDdDXzkyYTV3NVl5RTRrZm1JWXdYd3NJdlFqa1NLUDNrdVZZM3FLZWIycnI3WVdsdDRid0Y2UkxfaG00T3lqeGExc2xJZnRBZjl6enNubFMtME0wekhpWk9HMGdzcGZhcnhNWVhrczdTX0ZlMFJJTDRn0gGHAUFVX3lxTFBGU1k1MGtmYUZhdjFvNEtXcS1nNENzVjhCZVJBcHJqZF9lTWdOTVpIWEpIRHNPYzlMNl9McG9xNGswUDdQWDVra0NWelJFNVRFazNFMFEtcDI5RGJsd3RudVFqZVJFN2dvV3dEWkRRUGY3cXY2SlNseEIxczNhSlgxN1lCNmVOOA?oc=5",
-      "source": "The New Arab",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzUxT3lodEdacDdDXzkyYTV3NVl5RTRrZm1JWXdYd3NJdlFqa1NLUDNrdVZZM3FLZWIycnI3WVdsdDRid0Y2UkxfaG00T3lqeGExc2xJZnRBZjl6enNubFMtME0wekhpWk9HMGdzcGZhcnhNWVhrczdTX0ZlMFJJTDRn0gGHAUFVX3lxTFBGU1k1MGtmYUZhdjFvNEtXcS1nNENzVjhCZVJBcHJqZF9lTWdOTVpIWEpIRHNPYzlMNl9McG9xNGswUDdQWDVra0NWelJFNVRFazNFMFEtcDI5RGJsd3RudVFqZVJFN2dvV3dEWkRRUGY3cXY2SlNseEIxczNhSlgxN1lCNmVOOA?oc=5"
-      },
-      "published": "2026-12-12T21:19:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.290395624999999,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "a3d8cc119c4fa04c2ee93206"
-      ],
-      "similarHeadlineIds": [
-        "a3d8cc119c4fa04c2ee93206"
-      ]
-    },
-    {
-      "id": "beb0e45ba57765257964f956",
-      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - The Standard (HK)",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0J3UDVjQXI0S0pwY1Qwc3E4Z09IRnM4YjJfQ25DUTdJUEdzTThWd3pZLVY5S3VNUmRMUTZDZFRRaXl5MUtHZmxPeVF5MHZ3VTJtMlBSUmFiUHE5Nkl1eG9GQ1htRTZUMUR4MnVfeWtDUWdVU0pJaU9SUXc1ZGdhZGVVZGF3M2lLWDVKRVpvU2dVWVM5VFVoMEpUakZtTlZqNXYzT3hMNXVLNFBabUx0d3RjWm84U3BJRVZxRER4U3ctMGZnOXdWRFZIUGMtYUE?oc=5",
-      "source": "The Standard (HK)",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0J3UDVjQXI0S0pwY1Qwc3E4Z09IRnM4YjJfQ25DUTdJUEdzTThWd3pZLVY5S3VNUmRMUTZDZFRRaXl5MUtHZmxPeVF5MHZ3VTJtMlBSUmFiUHE5Nkl1eG9GQ1htRTZUMUR4MnVfeWtDUWdVU0pJaU9SUXc1ZGdhZGVVZGF3M2lLWDVKRVpvU2dVWVM5VFVoMEpUakZtTlZqNXYzT3hMNXVLNFBabUx0d3RjWm84U3BJRVZxRER4U3ctMGZnOXdWRFZIUGMtYUE?oc=5"
-      },
-      "published": "2026-12-12T20:57:52.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.259816921296295,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "3ee95d2137ce5be6ec118cfc",
-        "4f0bf22fd27dc19bd2cc6447",
-        "69ed7952cdc4aff7168b767a",
-        "9ae4c58679faaa30e65b6b24"
-      ]
-    },
-    {
-      "id": "459708da3bd3bea500f80aff",
-      "title": "Former US Marine expresses love for Russia after being saved from a Ukrainian drone attack - Военное дело",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdlBObHFhc2t4Q1U3LW9lZ1Vnd1pyb0hMOTUzbl9wNzEyQUJ2NVVTQlpRU0xSSDJTcVpiV1NESHlZd254WktGc21hN1lJWlF4eTJtbWo1eXlEemU4ZGZPdTdVVzlfWV9ldGc0MGVZWC1ocTFFVWZrZnM2Mml0WTBWWmVsMXc3MGhYMUFMMjlNd2Y4YmZVTGhoR3hTamI2Y2NNU3prVTg0NVgtaFU4MnFrMUtLSDh5VE1QVUszaWh5ZmVvRzNUZENuMFlPVQ?oc=5",
-      "source": "Военное дело",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdlBObHFhc2t4Q1U3LW9lZ1Vnd1pyb0hMOTUzbl9wNzEyQUJ2NVVTQlpRU0xSSDJTcVpiV1NESHlZd254WktGc21hN1lJWlF4eTJtbWo1eXlEemU4ZGZPdTdVVzlfWV9ldGc0MGVZWC1ocTFFVWZrZnM2Mml0WTBWWmVsMXc3MGhYMUFMMjlNd2Y4YmZVTGhoR3hTamI2Y2NNU3prVTg0NVgtaFU4MnFrMUtLSDh5VE1QVUszaWh5ZmVvRzNUZENuMFlPVQ?oc=5"
-      },
-      "published": "2026-12-12T20:38:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.232270625,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "90aad60d5f715889c28083a6",
-      "title": "Demonstrations in America and Canada honoring a Chinese immigrant killed in an attack inside the New York subway - arabcanadanews.ca",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUFB6QWNJUTVmUE1RS01qdFd1VHVsSHd0bFRHTXVXYUx1MW1jSjI2eVpWeEkyUXMwTUxrdDVZMXZzdkhtMU1oelNfYmpVR2Y1NG45anhybmdMcG0wUzlZWUJtT0ZmdlhldGx3NjNHcWRoVjh3XzFOWVZMNEFBVjQ0ZnJFSnVidERtUXdIR3B0RWFiZS1yTVpMYnhDM29jcnpvSTlaRS1UbHdoN2xTRXhlN1hUZVNMS01rcExfV0RyQjhTaElEQXRkODJLb1NJMXFjY250RGF1OXVKYXJFdUQ3UUdyOA?oc=5",
-      "source": "arabcanadanews.ca",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUFB6QWNJUTVmUE1RS01qdFd1VHVsSHd0bFRHTXVXYUx1MW1jSjI2eVpWeEkyUXMwTUxrdDVZMXZzdkhtMU1oelNfYmpVR2Y1NG45anhybmdMcG0wUzlZWUJtT0ZmdlhldGx3NjNHcWRoVjh3XzFOWVZMNEFBVjQ0ZnJFSnVidERtUXdIR3B0RWFiZS1yTVpMYnhDM29jcnpvSTlaRS1UbHdoN2xTRXhlN1hUZVNMS01rcExfV0RyQjhTaElEQXRkODJLb1NJMXFjY250RGF1OXVKYXJFdUQ3UUdyOA?oc=5"
-      },
-      "published": "2026-12-12T20:23:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.211506736111112,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "3ee95d2137ce5be6ec118cfc",
-      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - The Straits Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlVNTGM5RkZIaThINThFWG42V1NjcWN1ZUhFTzB2OG1wYUh6c0M1YVZmeDJlVG9BeDRCT05ERXR2Mm5LelZFeVcwaDd3SVpDNzBueU9RdGZvTHcyUlZqamZneUdySjhZZDBfQ3cwVGFOSk10Z3ZNWGwzX3doT3FZUlVfdkFPaWpTV0NIRDFlNktEa3YyYXlUZGx5V2lURFpDcUdsLUtWaS1VWV9ZdVNubVJDQ2liME0?oc=5",
-      "source": "The Straits Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlVNTGM5RkZIaThINThFWG42V1NjcWN1ZUhFTzB2OG1wYUh6c0M1YVZmeDJlVG9BeDRCT05ERXR2Mm5LelZFeVcwaDd3SVpDNzBueU9RdGZvTHcyUlZqamZneUdySjhZZDBfQ3cwVGFOSk10Z3ZNWGwzX3doT3FZUlVfdkFPaWpTV0NIRDFlNktEa3YyYXlUZGx5V2lURFpDcUdsLUtWaS1VWV9ZdVNubVJDQ2liME0?oc=5"
-      },
-      "published": "2026-12-12T19:17:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.119724328703704,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest"
-      ],
-      "possibleDuplicateIds": [
-        "4f0bf22fd27dc19bd2cc6447",
-        "69ed7952cdc4aff7168b767a"
-      ],
-      "similarHeadlineIds": [
-        "beb0e45ba57765257964f956",
-        "4f0bf22fd27dc19bd2cc6447",
-        "69ed7952cdc4aff7168b767a",
-        "9ae4c58679faaa30e65b6b24"
-      ]
-    },
-    {
-      "id": "4f0bf22fd27dc19bd2cc6447",
-      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - The Straits Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkk1SExzRUJGeWo2WDZTcGY2ekZjYWRqa0hJQndNSnpVNlZsdXVIZVByRFpadXNZa09MbUltR1JRblZ1Sm9OVl9VemMyRS1oY08yTHVHU0ZadlhWejFUWWIyVEQwX2ludFpjOWc3Y09GZTNSWXZhYnA3QnlOeTROUGdjZjJsN044dEZScmIyaFdYNXpkQ1Zob2pRY0NHS0JRU0dQcUJ5VERxUFZyT0Y1UURTNTlEQ2UtTk1wNzZ6SVZ1cUlmazhXbkRJRQ?oc=5",
-      "source": "The Straits Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkk1SExzRUJGeWo2WDZTcGY2ekZjYWRqa0hJQndNSnpVNlZsdXVIZVByRFpadXNZa09MbUltR1JRblZ1Sm9OVl9VemMyRS1oY08yTHVHU0ZadlhWejFUWWIyVEQwX2ludFpjOWc3Y09GZTNSWXZhYnA3QnlOeTROUGdjZjJsN044dEZScmIyaFdYNXpkQ1Zob2pRY0NHS0JRU0dQcUJ5VERxUFZyT0Y1UURTNTlEQ2UtTk1wNzZ6SVZ1cUlmazhXbkRJRQ?oc=5"
-      },
-      "published": "2026-12-12T19:17:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.119724328703704,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest"
-      ],
-      "possibleDuplicateIds": [
-        "3ee95d2137ce5be6ec118cfc",
-        "69ed7952cdc4aff7168b767a"
-      ],
-      "similarHeadlineIds": [
-        "3ee95d2137ce5be6ec118cfc",
-        "beb0e45ba57765257964f956",
-        "69ed7952cdc4aff7168b767a",
-        "9ae4c58679faaa30e65b6b24"
-      ]
-    },
-    {
-      "id": "69ed7952cdc4aff7168b767a",
-      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - The Straits Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTNWb2FtR1NVd2g4V1diTmlDb0JKZmVQT0lNMXoxdndHX3ZDajFibmhvLXVTZndUUzNRbWdMZFFTNUExNW50NWpWVERMdnZOc3FBcHJxRFRJMjZMd0pUcnF1R1lvZWdSWThFR1JQNWF5eGdGYVhEUDhNUDhPR0JiLVdFeTNnckI5dDZRSDNzOS1jMGg5SlJKQmVmQ210aWk5N0FpY0FpcUZSZzVPRy1OLTd2akF3QUJ2RDJrWHVDZ3AxTHdma2c?oc=5",
-      "source": "The Straits Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTNWb2FtR1NVd2g4V1diTmlDb0JKZmVQT0lNMXoxdndHX3ZDajFibmhvLXVTZndUUzNRbWdMZFFTNUExNW50NWpWVERMdnZOc3FBcHJxRFRJMjZMd0pUcnF1R1lvZWdSWThFR1JQNWF5eGdGYVhEUDhNUDhPR0JiLVdFeTNnckI5dDZRSDNzOS1jMGg5SlJKQmVmQ210aWk5N0FpY0FpcUZSZzVPRy1OLTd2akF3QUJ2RDJrWHVDZ3AxTHdma2c?oc=5"
-      },
-      "published": "2026-12-12T19:17:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.119724328703704,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest"
-      ],
-      "possibleDuplicateIds": [
-        "3ee95d2137ce5be6ec118cfc",
-        "4f0bf22fd27dc19bd2cc6447"
-      ],
-      "similarHeadlineIds": [
-        "3ee95d2137ce5be6ec118cfc",
-        "4f0bf22fd27dc19bd2cc6447",
-        "beb0e45ba57765257964f956",
-        "9ae4c58679faaa30e65b6b24"
       ]
     }
   ]
