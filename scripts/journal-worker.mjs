@@ -16,17 +16,14 @@ async function github(token,path,body){
  const r=await fetch('https://api.github.com'+path,{method:body?'PUT':'GET',redirect:'error',
  headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json','User-Agent':'Raven-Journal'},
  body:body?JSON.stringify(body):undefined});
- if(!r.ok)throw new Error(String(r.status));
+ if(!r.ok)throw Object.assign(new Error(String(r.status)),{step:path==='/user'?'identity':path===repo?'repository':'content',upstream:r.status});
  return r.json();
 }
 async function authorize(token){
  const user=await github(token,'/user');
  if(user.id!==owner)throw Error('403');
- const apps=await github(token,'/user/installations');
- const app=apps.installations.find(x=>x.account.id===owner&&x.app_slug==='raven-yolong-publisher'&&x.permissions.contents==='write');
- if(!app)throw Error('403');
- const list=await github(token,'/user/installations/'+app.id+'/repositories');
- if(!list.repositories.some(r=>r.full_name==='Youlongbow/YoLong'))throw Error('403');
+ const project=await github(token,repo);
+ if(project.owner?.id!==owner||project.full_name!=='Youlongbow/YoLong'||!project.permissions?.push)throw Error('403');
 }
 async function handle(req,env,url){
  const action=url.pathname.slice(prefix.length);
@@ -62,8 +59,9 @@ async function handle(req,env,url){
  if(req.method==='GET'&&action==='callback'){
   const flow=await read('flow');
   if(!flow||flow.state!==q.get('state')||!q.get('code'))return reply(400,{error:'Restart login from the article.'});
-  const r=await fetch('https://github.com/login/oauth/access_token',{method:'POST',redirect:'error',headers:{Accept:'application/json'},
+  const r=await fetch('https://github.com/login/oauth/access_token',{method:'POST',redirect:'error',headers:{Accept:'application/json','User-Agent':'Raven-Journal'},
    body:new URLSearchParams({client_id:client,client_secret:secret,code:q.get('code'),redirect_uri:callback,code_verifier:flow.verifier})});
+  if(!r.ok)return reply(502,{error:'oauth',upstream:r.status});
   const data=await r.json();
   if(!data.access_token)return reply(401,{error:'Sign-in failed. Restart from the article.'});
   await authorize(data.access_token);
@@ -95,5 +93,5 @@ export default {async fetch(req,env){
  const url=new URL(req.url);
  if(!url.pathname.startsWith(prefix))return env.ASSETS.fetch(req);
  try{return await handle(req,env,url)}
- catch(e){return reply(['401','403','409','422'].includes(e.message)?Number(e.message):502,{error:'Request failed'})}
+ catch(e){return reply(['401','403','409','422'].includes(e.message)?Number(e.message):502,{error:e.step||'Request failed',upstream:e.upstream})}
 }};
