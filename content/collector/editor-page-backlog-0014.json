@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49522421010",
+  "collectionRunId": "49540055609",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T10:49:33.671084+00:00",
+  "collectionObservedAt": "2026-12-15T12:30:07.433661+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T11:46:44.787Z",
+  "generated": "2026-12-15T12:32:31.463Z",
   "cohort": "backlog",
   "page": 14,
-  "pages": 1173,
+  "pages": 1176,
   "queue": [
     {
       "id": "b13dbecd5617751f70d76370",
@@ -132,7 +132,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.816700069444444,
+        "timeliness": 13.753279583333335,
         "focus": 10,
         "sourceReliability": null
       },
@@ -178,7 +178,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.66811210648148,
+        "timeliness": 13.604691620370371,
         "focus": 10,
         "sourceReliability": null
       },
@@ -186,49 +186,6 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "bfde1530f7f614e90169ca18",
-      "title": "Three Oil Tankers Reportedly Strike Naval Mines in Strait of Hormuz, Explosions Trigger Fires - Hindusthan Samachar English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjlCNDRvVjc3dlo0eDZBeDBaZUZyN0p0eG8xMnluRi01WEE3WEd5a1dJZk5GZWxIUXQ2S2xvZWd6bkN5ZlZTMXBXRW1EelBuSGpGa1lHdC0xNlo1Q0gtb01PQXNaSHZxZGl2NmZuSkxjdk4zLVBtaWlodjlOMTNNaDhLam51bURjZjYwX29tNHh5THM?oc=5",
-      "source": "Hindusthan Samachar English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjlCNDRvVjc3dlo0eDZBeDBaZUZyN0p0eG8xMnluRi01WEE3WEd5a1dJZk5GZWxIUXQ2S2xvZWd6bkN5ZlZTMXBXRW1EelBuSGpGa1lHdC0xNlo1Q0gtb01PQXNaSHZxZGl2NmZuSkxjdk4zLVBtaWlodjlOMTNNaDhLam51bURjZjYwX29tNHh5THM?oc=5"
-      },
-      "published": "2026-12-12T06:17:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 13.542880624999999,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
       ]
     },
     {
@@ -264,12 +221,55 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 9.306977847222221,
+        "timeliness": 9.24355736111111,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "bfde1530f7f614e90169ca18",
+      "title": "Three Oil Tankers Reportedly Strike Naval Mines in Strait of Hormuz, Explosions Trigger Fires - Hindusthan Samachar English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjlCNDRvVjc3dlo0eDZBeDBaZUZyN0p0eG8xMnluRi01WEE3WEd5a1dJZk5GZWxIUXQ2S2xvZWd6bkN5ZlZTMXBXRW1EelBuSGpGa1lHdC0xNlo1Q0gtb01PQXNaSHZxZGl2NmZuSkxjdk4zLVBtaWlodjlOMTNNaDhLam51bURjZjYwX29tNHh5THM?oc=5",
+      "source": "Hindusthan Samachar English",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjlCNDRvVjc3dlo0eDZBeDBaZUZyN0p0eG8xMnluRi01WEE3WEd5a1dJZk5GZWxIUXQ2S2xvZWd6bkN5ZlZTMXBXRW1EelBuSGpGa1lHdC0xNlo1Q0gtb01PQXNaSHZxZGl2NmZuSkxjdk4zLVBtaWlodjlOMTNNaDhLam51bURjZjYwX29tNHh5THM?oc=5"
+      },
+      "published": "2026-12-12T06:17:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 13.47946013888889,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "operational-disruption",
         "industry"
       ]
@@ -307,7 +307,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.689848217592594,
+        "timeliness": 12.626427731481481,
         "focus": 10,
         "sourceReliability": null
       },
@@ -335,9 +335,9 @@
         "0dc36cb7bc14db97d062be2a",
         "3a1fe6191fc53657b7fbdca7",
         "89f0d2d9bbbfc4c0c36215cd",
+        "8e57d59ab9c286ab6cb26886",
         "c10cd21a05e38193f53254c1",
         "b664aedfe7ae0e18d5859f0c",
-        "8e57d59ab9c286ab6cb26886",
         "aba073b5d11a117de31cea68",
         "b6168e47a6c090016d1b5ebd",
         "935b67538da94222d460ba64",
@@ -356,8 +356,8 @@
         "28ce0de34b458a39e4a1606d",
         "99f42d864679fb3a70910f02",
         "9ffa8013a8ade7867975f041",
-        "76c4e7e0c91a9c99be99fb1f",
         "204b7fe60a57a909f1299777",
+        "76c4e7e0c91a9c99be99fb1f",
         "361e4180e9d2861c2a78e274",
         "e92a21e6cb6da67e58352f6d",
         "db679bb4c8a579822b014dca",
@@ -436,7 +436,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.63075099537037,
+        "timeliness": 12.56733050925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -479,7 +479,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.59477877314815,
+        "timeliness": 12.531358287037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -503,7 +503,7 @@
       "published": "2026-12-11T18:00:55.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 63,
+      "score": 62,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -522,7 +522,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.52014914351852,
+        "timeliness": 12.456728657407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -618,7 +618,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.39313525462963,
+        "timeliness": 12.329714768518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -667,7 +667,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.392926921296297,
+        "timeliness": 12.329506435185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -716,7 +716,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.292116736111112,
+        "timeliness": 12.228696249999999,
         "focus": 10,
         "sourceReliability": null
       },
@@ -759,7 +759,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.272880624999999,
+        "timeliness": 12.20946013888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -802,7 +802,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.225820439814814,
+        "timeliness": 12.162399953703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -845,7 +845,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.19961673611111,
+        "timeliness": 12.136196250000001,
         "focus": 10,
         "sourceReliability": null
       },
@@ -888,7 +888,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.167741736111111,
+        "timeliness": 12.104321250000002,
         "focus": 10,
         "sourceReliability": null
       },
@@ -931,7 +931,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.089917662037038,
+        "timeliness": 12.026497175925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -977,7 +977,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.992487106481482,
+        "timeliness": 11.92906662037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1065,7 +1065,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.723042662037036,
+        "timeliness": 11.659622175925927,
         "focus": 10,
         "sourceReliability": null
       },

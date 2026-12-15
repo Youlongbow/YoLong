@@ -1,13 +1,55 @@
 {
-  "collectionRunId": "49522421010",
+  "collectionRunId": "49540055609",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T10:49:33.671084+00:00",
+  "collectionObservedAt": "2026-12-15T12:30:07.433661+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T11:46:44.787Z",
+  "generated": "2026-12-15T12:32:31.463Z",
   "cohort": "backlog",
   "page": 150,
-  "pages": 1173,
+  "pages": 1176,
   "queue": [
+    {
+      "id": "3826fffe8121b062c7e11bc4",
+      "title": "Drone Attack Targets Tanker Carrying 10 Indian Sailors - Demokratis.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01em5La0Z0VjZPLW85c242M0d1Xy12eXJFWlpBa1RFa1cxQ0RMQ1dndW5Mc2hKQXFWaVJGN3diM2FaRlQ3SXloQUpaZllUVEg0TUliRldmUEQ3RDg5aDJ2clQtbUg?oc=5",
+      "source": "Demokratis.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01em5La0Z0VjZPLW85c242M0d1Xy12eXJFWlpBa1RFa1cxQ0RMQ1dndW5Mc2hKQXFWaVJGN3diM2FaRlQ3SXloQUpaZllUVEg0TUliRldmUEQ3RDg5aDJ2clQtbUg?oc=5"
+      },
+      "published": "2026-12-02T01:09:10.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "7b2a3737bc1ffa1e315d7e43",
       "title": "Drone Attack Targets Tanker Carrying 10 Indians in Hormuz - bsinews.id",
@@ -972,48 +1014,6 @@
       "signals": [
         "violent-incident",
         "industry"
-      ]
-    },
-    {
-      "id": "f139b019aeacdf59adb92b48",
-      "title": "Greek agency says Chinese group may be behind cyberattack on gov’t ministries - eKathimerini.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWxSVnNvZ1hkSnFVV3dlaUtYZVpmdFFoMEhpRHNVMlk0NmljZFFWeXFPcFJhRlI1Y1libkRCZlVoOWJramx2bVdVMUpEMlVzbDFyczMyOENkMmJ6Y3J1cTg3YW5RRDRpX1B2ZmVGVGMtaE1YeDBkWWFIV1AtRGZmN2t0ZXl6WnhnUjFiZ1Exd2Z2bjRzVXpLVlhqZFNSN3o0MnEyT1hBaUREOENLVmVfOGVpUHhKNnBJZUVlaE5aMWFRUW56UHpzOURmanZ5dEM4RkZHaQ?oc=5",
-      "source": "eKathimerini.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWxSVnNvZ1hkSnFVV3dlaUtYZVpmdFFoMEhpRHNVMlk0NmljZFFWeXFPcFJhRlI1Y1libkRCZlVoOWJramx2bVdVMUpEMlVzbDFyczMyOENkMmJ6Y3J1cTg3YW5RRDRpX1B2ZmVGVGMtaE1YeDBkWWFIV1AtRGZmN2t0ZXl6WnhnUjFiZ1Exd2Z2bjRzVXpLVlhqZFNSN3o0MnEyT1hBaUREOENLVmVfOGVpUHhKNnBJZUVlaE5aMWFRUW56UHpzOURmanZ5dEM4RkZHaQ?oc=5"
-      },
-      "published": "2026-12-01T13:01:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "chinese-interest"
       ]
     }
   ]

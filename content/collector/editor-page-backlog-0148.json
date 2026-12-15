@@ -1,13 +1,54 @@
 {
-  "collectionRunId": "49522421010",
+  "collectionRunId": "49540055609",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T10:49:33.671084+00:00",
+  "collectionObservedAt": "2026-12-15T12:30:07.433661+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T11:46:44.787Z",
+  "generated": "2026-12-15T12:32:31.463Z",
   "cohort": "backlog",
   "page": 148,
-  "pages": 1173,
+  "pages": 1176,
   "queue": [
+    {
+      "id": "ecb51b2f4b85ec2cd45037de",
+      "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T09:08:20.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "658b1227808a0c043693415a",
       "title": "Iranian Drone That Killed Six US Soldiers In Kuwait Bypassed Defence Systems - Arise News",
@@ -1127,48 +1168,6 @@
         "5798ae8d70b12910549ffcf1",
         "ba02ebad31f872728ed028b9",
         "cecda02e03768427f2825ff0"
-      ]
-    },
-    {
-      "id": "0274026d40ea68d7b68ed128",
-      "title": "One of Russia’s largest gunpowder plants came under a massive drone attack - Українські Національні Новини (УНН)",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjQ5bDA4aFhJV2JsVENrZzl3cWtoVTBtOWN5ZmV1dEZCM0JxZU5CYXQzaGhfcUZjMy10YURGNVZIZTFNOFAxSDQwUDhkMmtBUFZRSnZyazFoS3JiV0FyeUZ6bUtHQVA2VGJjOWpGNDloT29hak81ZG1uQTF5ZTFjaDBpNkRwUzJHRDlHV01wWlFSQlgyYVhPQjN3SWY?oc=5",
-      "source": "Українські Національні Новини (УНН)",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjQ5bDA4aFhJV2JsVENrZzl3cWtoVTBtOWN5ZmV1dEZCM0JxZU5CYXQzaGhfcUZjMy10YURGNVZIZTFNOFAxSDQwUDhkMmtBUFZRSnZyazFoS3JiV0FyeUZ6bUtHQVA2VGJjOWpGNDloT29hak81ZG1uQTF5ZTFjaDBpNkRwUzJHRDlHV01wWlFSQlgyYVhPQjN3SWY?oc=5"
-      },
-      "published": "2026-12-02T05:24:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
