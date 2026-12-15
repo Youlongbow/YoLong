@@ -3,7 +3,7 @@
 const API='https://api.github.com/repos/Youlongbow/YoLong/contents/';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const toBase64=value=>btoa(Array.from(new TextEncoder().encode(value),b=>String.fromCharCode(b)).join(''));
-const fromBase64=value=>new TextDecoder().decode(Uint8Array.from(atob(value.replace(/\\s/g,'')),c=>c.charCodeAt(0)));
+const fromBase64=value=>new TextDecoder().decode(Uint8Array.from(atob(value.replace(/\s/g,'')),c=>c.charCodeAt(0)));
 const style=`
 #raven-editor-launch{position:fixed;right:18px;bottom:18px;z-index:9000;padding:11px 18px;border:1px solid #b93a3a;border-radius:8px;background:#17191b;color:#fff;cursor:pointer;font:600 13px system-ui}
 #raven-editor{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.83);display:grid;place-items:center;padding:15px}
@@ -100,7 +100,7 @@ export function initJournalEditor({lang,slug,record,richBody,onSaved}){
     const item=next.articles.find(x=>x.slug===slug);
     if(!item)throw Error(t('文章记录已被移动','Article not found'));
     item.title=heading.value.trim();item.body=body.value;
-    const updated=await api(encodeURI(path),token,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:'content(journal): update '+slug+' via RAVEN owner editor',content:toBase64(JSON.stringify(next,null,2)+'\\n'),sha:remote.sha,branch:'main'})});
+    const updated=await api(encodeURI(path),token,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:'content(journal): update '+slug+' via RAVEN owner editor',content:toBase64(JSON.stringify(next,null,2)+'\n'),sha:remote.sha,branch:'main'})});
     catalog=next;sha=updated.content.sha;dirty=false;publish.disabled=true;
     status(t('已提交 GitHub，Cloudflare 部署已由提交触发。完成部署后刷新文章查看最新内容。','Committed to GitHub. Deployment is triggered by this commit. Refresh after deployment to view the update.')+' '+updated.commit.sha.slice(0,8),true);
     if(typeof onSaved==='function')onSaved({title:item.title,body:item.body});
