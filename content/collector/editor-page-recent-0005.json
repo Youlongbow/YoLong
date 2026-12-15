@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49480748255",
+  "collectionRunId": "49502922773",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T06:38:10.336673+00:00",
+  "collectionObservedAt": "2026-12-15T09:02:00.402091+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T07:58:20.601Z",
+  "generated": "2026-12-15T09:04:45.629Z",
   "cohort": "recent",
   "page": 5,
-  "pages": 106,
+  "pages": 110,
   "queue": [
     {
       "id": "974092d82cc01b8c4690e18d",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.359893958333334,
+        "timeliness": 19.26771076388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.344361550925925,
+        "timeliness": 19.25217835648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.325264328703703,
+        "timeliness": 19.23308113425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.323782847222223,
+        "timeliness": 19.231599652777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -188,6 +188,7 @@
         "92fdf86fde6318e3c21610e0",
         "65eab017408d64f50a93b047",
         "8e57d59ab9c286ab6cb26886",
+        "63f8b48161481bef1c13a208",
         "8bffa1f7d3ff6bd2eaa065fb",
         "46eb8d24c77c9e668dc45f21",
         "ac8e8313945cb826555be267",
@@ -232,7 +233,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.322393958333333,
+        "timeliness": 19.230210763888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -274,7 +275,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.308227291666668,
+        "timeliness": 19.216044097222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -316,7 +317,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.277347662037037,
+        "timeliness": 19.185164467592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "50fb3dc33931c4466c19e512",
+      "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - KSAT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdjVRZ2hCWWJsc280NGNUVHA5LURtT2M4WmZiUWROSzNjZXFsMnRaTmZEMXg2a0xqdklGV3dBUGZRSzBfbTlJT1J3M1V6RHhsc0VJNWJuYklYdGZCdFNuR3ZLTlRBcm9hZDA2VHBzSFFRVDlGYzctMmFvVU9palUzN2NiMG9nMlVSaDdNMkVjdVg3UTVJaGlEVTYxVDdoNktVWkJCbUduOGM0b2JsbXdodGJDYXlkSlJsZnpiU0FUSUNCUzk0ZGswcldKX0tJMmRxMXQxeVNDcHBONWNx?oc=5",
+      "source": "KSAT",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdjVRZ2hCWWJsc280NGNUVHA5LURtT2M4WmZiUWROSzNjZXFsMnRaTmZEMXg2a0xqdklGV3dBUGZRSzBfbTlJT1J3M1V6RHhsc0VJNWJuYklYdGZCdFNuR3ZLTlRBcm9hZDA2VHBzSFFRVDlGYzctMmFvVU9palUzN2NiMG9nMlVSaDdNMkVjdVg3UTVJaGlEVTYxVDdoNktVWkJCbUduOGM0b2JsbXdodGJDYXlkSlJsZnpiU0FUSUNCUzk0ZGswcldKX0tJMmRxMXQxeVNDcHBONWNx?oc=5"
+      },
+      "published": "2026-12-14T22:56:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 19.15620613425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -358,7 +401,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.245403217592592,
+        "timeliness": 19.153220023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -403,7 +446,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.244616180555557,
+        "timeliness": 19.152432986111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -445,7 +488,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.22991710648148,
+        "timeliness": 19.13773391203704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -487,13 +530,19 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.166838402777778,
+        "timeliness": 19.074655208333333,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "a6138aad06fd4d331822e848"
+      ],
+      "similarHeadlineIds": [
+        "a6138aad06fd4d331822e848"
       ]
     },
     {
@@ -529,7 +578,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.13371340277778,
+        "timeliness": 19.041530208333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -571,7 +620,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.12540321759259,
+        "timeliness": 19.033220023148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -612,7 +661,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.06815784722222,
+        "timeliness": 18.97597465277778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -654,7 +703,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.04519488425926,
+        "timeliness": 18.953011689814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -697,7 +746,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.034245810185187,
+        "timeliness": 18.942062615740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -743,7 +792,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.034245810185187,
+        "timeliness": 18.942062615740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -788,7 +837,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.034245810185187,
+        "timeliness": 18.942062615740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -835,7 +884,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.94595877314815,
+        "timeliness": 18.853775578703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -852,48 +901,6 @@
         "7fe9d60caa519bc40474ecb2",
         "734ad285cc997a10b8e387e4",
         "d31d72cee805916b6b420307"
-      ]
-    },
-    {
-      "id": "b5497622c4c0899bc28c7140",
-      "title": "Jema gas tanker explosion: Security agencies in Bono East Region launch investigation into incident - Modern Ghana",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xWGh1X1NSRnJGRG5aX2EzTjNWM3pHanRtRk1aU190SGxQYnFmalNIR09NRDhVb1djMlA3c2NYY1V3V0gtM2VTaFBYa2lUQzNfQzdEOThBU3JKeFBQbURnWVNLUWXSAVxBVV95cUxOeGJPZXhySnNLOGJsbmxtbkpLNnlSV1gwU3Atb3FkRGxpeHMxWkc2ajlxNzQ1SlVudUhfQ3M0em1OWHBtMmlzaV9vcUpuMDQ3bVFkQU9rNVNPWG5EQw?oc=5",
-      "source": "Modern Ghana",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xWGh1X1NSRnJGRG5aX2EzTjNWM3pHanRtRk1aU190SGxQYnFmalNIR09NRDhVb1djMlA3c2NYY1V3V0gtM2VTaFBYa2lUQzNfQzdEOThBU3JKeFBQbURnWVNLUWXSAVxBVV95cUxOeGJPZXhySnNLOGJsbmxtbkpLNnlSV1gwU3Atb3FkRGxpeHMxWkc2ajlxNzQ1SlVudUhfQ3M0em1OWHBtMmlzaV9vcUpuMDQ3bVFkQU9rNVNPWG5EQw?oc=5"
-      },
-      "published": "2026-12-14T19:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 18.919616180555554,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]
