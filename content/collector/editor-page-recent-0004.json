@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49449170770",
+  "collectionRunId": "49464348135",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T02:45:05.914435+00:00",
+  "collectionObservedAt": "2026-12-15T04:37:31.618595+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T04:11:35.758Z",
+  "generated": "2026-12-15T04:42:24.958Z",
   "cohort": "recent",
   "page": 4,
-  "pages": 114,
+  "pages": 119,
   "queue": [
     {
       "id": "31456f9ac33aa0326c89283f",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.657450925925925,
+        "timeliness": 18.61450175925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -89,7 +89,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.574812037037038,
+        "timeliness": 18.53186287037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -130,7 +130,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.569140740740743,
+        "timeliness": 18.526191574074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -172,49 +172,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.568214814814816,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "9ccfb810a9eeefde82b809dd",
-      "title": "Iran reports fourth oil tanker fire after sea mine strike in Hormuz - Trend News Agency",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMHRHS2o4X1FQR0o0NUs4N2VKUmNYLV9ZYTFvNFJ6S1BCV3psM3lLUnNFWGg2aDRzMXJ5dUhhcW1udG5mSDRMZWhaXzFjZkU?oc=5",
-      "source": "Trend News Agency",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMHRHS2o4X1FQR0o0NUs4N2VKUmNYLV9ZYTFvNFJ6S1BCV3psM3lLUnNFWGg2aDRzMXJ5dUhhcW1udG5mSDRMZWhaXzFjZkU?oc=5"
-      },
-      "published": "2026-12-14T10:41:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 18.541571296296297,
+        "timeliness": 18.52526564814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -255,7 +213,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.346918518518518,
+        "timeliness": 18.30396935185185,
         "focus": 10,
         "sourceReliability": 6
       },
@@ -266,6 +224,48 @@
       "similarHeadlineIds": [
         "f07105efea0b0ac5d681ae8b",
         "253626fbae40e2768675b712"
+      ]
+    },
+    {
+      "id": "9ccfb810a9eeefde82b809dd",
+      "title": "Iran reports fourth oil tanker fire after sea mine strike in Hormuz - Trend News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMHRHS2o4X1FQR0o0NUs4N2VKUmNYLV9ZYTFvNFJ6S1BCV3psM3lLUnNFWGg2aDRzMXJ5dUhhcW1udG5mSDRMZWhaXzFjZkU?oc=5",
+      "source": "Trend News Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMHRHS2o4X1FQR0o0NUs4N2VKUmNYLV9ZYTFvNFJ6S1BCV3psM3lLUnNFWGg2aDRzMXJ5dUhhcW1udG5mSDRMZWhaXzFjZkU?oc=5"
+      },
+      "published": "2026-12-14T10:41:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 18.49862212962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -301,7 +301,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.47004351851852,
+        "timeliness": 18.427094351851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -343,7 +343,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.450367592592592,
+        "timeliness": 18.407418425925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -385,7 +385,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.403214814814817,
+        "timeliness": 18.360265648148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -433,7 +433,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.40302962962963,
+        "timeliness": 18.360080462962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -481,13 +481,67 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.401293518518518,
+        "timeliness": 18.35834435185185,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "775a88b53d2b590b95bc05c5",
+      "title": "Morning Russian drone strike damages food processing facility in Chernivtsi - The New Voice of Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2ozV3RpQzlNekZoZjNBaTk1Q1FXektPRkV0TU5SbndjQURfdDVfYkxGSWtUc2czU1hHTUE0MFJoQkw1NzdlYkFpR0g1LVJFZFg2ejBzR0dmSUdra0dwLU9Ud0RxM3RJLXJzVkdtdHNneHBETnFUMG9RclFyZk91ejZpVzlnSHc1bVBxQ0VOblpUcl9GeDc3MGU5b1FoNUp3TDdMZEpIeVBPd2_SAacBQVVfeXFMTUQzU3ZOT0UtYVNCRGRjenB6R3VhU3Y1dHVWbXVIYnpfVFhZWUcxQzVkYTd0T1hlbExzUUhmUHNYc2ViNlJtSjdaZmF5ZXYzNWNpNEtmZV9wSzBmV1FwTGJIM2QtYTVJVEFFdkVjMUJ6aTBuZjBBbEpOZ2FwcFpIck5CQ0VfWnFOb0d3UmlvT0FqM3FaQzNGdC1wdjUzY1pCV2hyd0pwMjA?oc=5",
+      "source": "The New Voice of Ukraine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2ozV3RpQzlNekZoZjNBaTk1Q1FXektPRkV0TU5SbndjQURfdDVfYkxGSWtUc2czU1hHTUE0MFJoQkw1NzdlYkFpR0g1LVJFZFg2ejBzR0dmSUdra0dwLU9Ud0RxM3RJLXJzVkdtdHNneHBETnFUMG9RclFyZk91ejZpVzlnSHc1bVBxQ0VOblpUcl9GeDc3MGU5b1FoNUp3TDdMZEpIeVBPd2_SAacBQVVfeXFMTUQzU3ZOT0UtYVNCRGRjenB6R3VhU3Y1dHVWbXVIYnpfVFhZWUcxQzVkYTd0T1hlbExzUUhmUHNYc2ViNlJtSjdaZmF5ZXYzNWNpNEtmZV9wSzBmV1FwTGJIM2QtYTVJVEFFdkVjMUJ6aTBuZjBBbEpOZ2FwcFpIck5CQ0VfWnFOb0d3UmlvT0FqM3FaQzNGdC1wdjUzY1pCV2hyd0pwMjA?oc=5"
+      },
+      "published": "2026-12-14T08:52:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 18.347233240740742,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "ffc798e3a22e38a84cd5dcf4",
+        "eb521e5f65c0109d343b7d77",
+        "a3370fc397ad1bb0b443b1cd",
+        "d46819c49c89afc50eae1cbb",
+        "6467b449c57ea99bed9fe45c",
+        "3c622e3635538df31a530a2f",
+        "204b7fe60a57a909f1299777",
+        "245f520148c48b94eed25ce0",
+        "4e3df0f0dd5ff69a79f16b9e",
+        "1a3f694bf301348ed2ec037a"
       ]
     },
     {
@@ -523,7 +577,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.37541388888889,
+        "timeliness": 18.332464722222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -565,7 +619,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.357080555555555,
+        "timeliness": 18.31413138888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -607,7 +661,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.338793518518518,
+        "timeliness": 18.29584435185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -649,7 +703,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.330159259259258,
+        "timeliness": 18.28721009259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -691,7 +745,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.31877037037037,
+        "timeliness": 18.275821203703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -733,7 +787,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.307474074074072,
+        "timeliness": 18.264524907407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -775,7 +829,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.265622222222223,
+        "timeliness": 18.222673055555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -816,58 +870,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.244557407407406,
+        "timeliness": 18.20160824074074,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "de5acc01e58f22290a704628",
-      "title": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5",
-      "source": "Reuters",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5"
-      },
-      "published": "2026-12-14T07:06:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 18.243075925925925,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "99f8756c796eb5a31e612d1a"
       ]
     }
   ]
