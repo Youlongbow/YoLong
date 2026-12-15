@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-15T02:45:05.914435+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T02:47:51.927Z",
+  "generated": "2026-12-15T04:11:35.758Z",
   "page": 18,
   "pages": 1387,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.652338425925926,
+        "timeliness": 19.536085185185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -82,55 +82,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.638241203703704,
+        "timeliness": 19.521987962962964,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "83723861d438b8cc683e735e",
-      "title": "Army drone strikes kill eight civilians in Sudan’s Al Nuhud, rights group says - Sudan Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wR1JlZTdKQVRIV0Nta0tydEIzeVlNTjFackRHcjVOYzlBM3pIUkczOHNlS1J2aFEwTjRnZ00zeWZBWEpVM3VuS0NDWFY4NVlz?oc=5",
-      "source": "Sudan Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wR1JlZTdKQVRIV0Nta0tydEIzeVlNTjFackRHcjVOYzlBM3pIUkczOHNlS1J2aFEwTjRnZ00zeWZBWEpVM3VuS0NDWFY4NVlz?oc=5"
-      },
-      "published": "2026-12-14T21:01:27.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.519560648148147,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     },
     {
@@ -166,7 +124,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.483588425925927,
+        "timeliness": 15.367335185185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -207,7 +165,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.146389351851852,
+        "timeliness": 10.03013611111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -250,7 +208,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.256111574074074,
+        "timeliness": 5.1398583333333345,
         "focus": 0,
         "sourceReliability": null
       },
@@ -292,7 +250,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.159884722222223,
+        "timeliness": 5.043631481481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -302,6 +260,48 @@
       ],
       "crossLanguageReviewIds": [
         "000cfa3ea1904a3b52f28927"
+      ]
+    },
+    {
+      "id": "83723861d438b8cc683e735e",
+      "title": "Army drone strikes kill eight civilians in Sudan’s Al Nuhud, rights group says - Sudan Tribune",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wR1JlZTdKQVRIV0Nta0tydEIzeVlNTjFackRHcjVOYzlBM3pIUkczOHNlS1J2aFEwTjRnZ00zeWZBWEpVM3VuS0NDWFY4NVlz?oc=5",
+      "source": "Sudan Tribune",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wR1JlZTdKQVRIV0Nta0tydEIzeVlNTjFackRHcjVOYzlBM3pIUkczOHNlS1J2aFEwTjRnZ00zeWZBWEpVM3VuS0NDWFY4NVlz?oc=5"
+      },
+      "published": "2026-12-14T21:01:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.403307407407407,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -337,7 +337,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.39215324074074,
+        "timeliness": 19.2759,
         "focus": 0,
         "sourceReliability": null
       },
@@ -379,7 +379,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.39115787037037,
+        "timeliness": 19.27490462962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -421,7 +421,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.368356944444443,
+        "timeliness": 19.252103703703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -463,7 +463,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.28004675925926,
+        "timeliness": 19.163793518518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -514,7 +514,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.246713425925925,
+        "timeliness": 19.130460185185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -556,7 +556,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.189143981481482,
+        "timeliness": 19.07289074074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -598,7 +598,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.168218055555556,
+        "timeliness": 19.051964814814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -640,7 +640,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.099676388888888,
+        "timeliness": 18.983423148148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -682,7 +682,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.9914125,
+        "timeliness": 18.87515925925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -724,7 +724,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.97715324074074,
+        "timeliness": 18.8609,
         "focus": 0,
         "sourceReliability": null
       },
@@ -766,7 +766,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.948495833333332,
+        "timeliness": 18.832242592592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -808,7 +808,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.944028240740742,
+        "timeliness": 18.827775,
         "focus": 0,
         "sourceReliability": null
       },
@@ -850,7 +850,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.938495833333334,
+        "timeliness": 18.82224259259259,
         "focus": 10,
         "sourceReliability": null
       },
