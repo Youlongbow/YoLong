@@ -3,54 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-15T16:38:21.628529+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T16:45:27.524Z",
+  "generated": "2026-12-15T17:04:00.438Z",
   "cohort": "backlog",
   "page": 89,
-  "pages": 1188,
+  "pages": 1189,
   "queue": [
-    {
-      "id": "4db5d6a0bc53c16148075e92",
-      "title": "Houthis Strike Saudi Gas Station as Yemen Fighting Displaces 370000 - SuaraGarut.ID",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mV3dvdFBCVnRfeENSVE5qRlRWdFBXcHNXZHFtR0hSenNPaDFxdGVscnlYczN5ZG1qN3pqeFZLbTZtVHB3VlRoemxGVExPQnVCNE4zeGxTV21CT3JzZWNZWW1lNVdLbGpT?oc=5",
-      "source": "SuaraGarut.ID",
-      "sourceHome": "https://suaragarut.id",
-      "published": "2026-12-01T04:07:04+00:00",
-      "query": "Red Sea maritime incident",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mV3dvdFBCVnRfeENSVE5qRlRWdFBXcHNXZHFtR0hSenNPaDFxdGVscnlYczN5ZG1qN3pqeFZLbTZtVHB3VlRoemxGVExPQnVCNE4zeGxTV21CT3JzZWNZWW1lNVdLbGpT?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "suaragarut.id",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
     {
       "id": "e83015ecb4cd87da7ddf59bd",
       "title": "US kills six in strike on alleged Caribbean drug boat - Port Stephens Examiner",
@@ -944,6 +901,48 @@
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "e5c7624e8bdaaaf716f45826",
+      "title": "Drone strike sparks fire on Dynacom product tanker - TradeWinds News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV0NrSGFCNkFpSk9VTy1DQV9LMk9uOW9DYU9PYmlreVJjZ3RrZVRWZXdYa085akVrbWJFN2RiZjZNS3U5TjFyZTBocFBKakRiam1zNmd2OE40T0tqdncybVYxa19SWm5mVzRkTVZWU05NUGlWVzB1bHp2RnBCcFpINWhpQ01neFl4aFlyVXhlN25ZSGFJTUw2QXd4OWhOakR5U1JSdW90SQ?oc=5",
+      "source": "TradeWinds News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV0NrSGFCNkFpSk9VTy1DQV9LMk9uOW9DYU9PYmlreVJjZ3RrZVRWZXdYa085akVrbWJFN2RiZjZNS3U5TjFyZTBocFBKakRiam1zNmd2OE40T0tqdncybVYxa19SWm5mVzRkTVZWU05NUGlWVzB1bHp2RnBCcFpINWhpQ01neFl4aFlyVXhlN25ZSGFJTUw2QXd4OWhOakR5U1JSdW90SQ?oc=5"
+      },
+      "published": "2026-11-30T17:25:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     }
   ]
