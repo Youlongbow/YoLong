@@ -1,6 +1,7 @@
 import {isDroneAttack,matchesEventCategory} from './security-topics.mjs';
 import { labMarkup, initLab } from './security-lab.js';
 import { initSharing } from './share.js';
+import { initJournalEditor } from './journal-editor.js';
 import { initGoogleAnalytics } from './analytics.js';
 import { renderCourseTable } from './course-tables.js';
 const $ = selector => document.querySelector(selector);
@@ -613,6 +614,7 @@ try{
  if(mediaMap.branding?.mark){const legacy=$('.hero-art .giant-r');if(legacy){const img=document.createElement('img');img.src=mediaMap.branding.mark;img.alt='';img.className='hero-brand-mark';img.setAttribute('aria-hidden','true');legacy.replaceWith(img)}}
  bind();
  if(section==='security'&&!slug)import('./event-map.js').then(m=>m.initEventMap({lang,events:securityData.events.filter(e=>!isUneditedLead(e)),categories:txt.category,onFilter:ids=>document.dispatchEvent(new CustomEvent('raven-map-filter',{detail:ids}))})).catch(console.error);
+ if(section==='journal'&&slug){const record=researchData?.articles.find(a=>a.slug===slug);initJournalEditor({lang,slug,record,richBody,onSaved:updated=>{Object.assign(record,updated);document.title=updated.title+' · RAVEN';}})}
  if(section==='lab')initLab(lang);
  initSharing({lang,events:securityData?.events||[]});
  initGoogleAnalytics(site.analytics, {lang, section});
