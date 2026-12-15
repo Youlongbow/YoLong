@@ -3,52 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-15T00:09:15.857270+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T00:12:33.709Z",
+  "generated": "2026-12-15T00:17:10.268Z",
   "page": 139,
   "pages": 1378,
   "queue": [
-    {
-      "id": "e83015ecb4cd87da7ddf59bd",
-      "title": "US kills six in strike on alleged Caribbean drug boat - Port Stephens Examiner",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUy1TUVB2TzFxbWxWMmpHS2ZTUVN0Q1FQemcwdXZxUm1LbTA2cjl5Z2xQRXVUTHVuOGk2dXN1RlVfbXJNb09YSEpNc3Z4Zk9icUNBRThGclVHTFRLNHNWb19PUHE2blExTHRicXlyOXgzbW80Z0FiQUJWOGVzczBqWDJuQzJXckU1RGhacGxQM0g0OE9kNXJPcm5NeFNsaFV5aTVQSzBSMU5URXpD?oc=5",
-      "source": "Port Stephens Examiner",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUy1TUVB2TzFxbWxWMmpHS2ZTUVN0Q1FQemcwdXZxUm1LbTA2cjl5Z2xQRXVUTHVuOGk2dXN1RlVfbXJNb09YSEpNc3Z4Zk9icUNBRThGclVHTFRLNHNWb19PUHE2blExTHRicXlyOXgzbW80Z0FiQUJWOGVzczBqWDJuQzJXckU1RGhacGxQM0g0OE9kNXJPcm5NeFNsaFV5aTVQSzBSMU5URXpD?oc=5"
-      },
-      "published": "2026-12-01T03:40:10.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
     {
       "id": "04ff626799e9bfe7af1be404",
       "title": "CanAsia Secures Thailand Oil Block as Ghana Faces Strike Threat - www.suaralandak.co.id",
@@ -945,6 +903,49 @@
       },
       "signals": [
         "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "08d3f44f25e7bfc8a7a224f4",
+      "title": "Bomb Debris Points to Chinese Weapons in Somalia Drone Strike - SuaraGarut.ID",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoU2gtd0IxaFVCR3UzQnNDb3E4b0VxNFBfalJKY0ZrYk82R1RNWmVfSUxjUFZBVVM5LXFEZnhiNUZSWS1aZmdWREtWcEFRU05wVzNkT2Y4WHpuQWZVaWxJZ3J6OEFnWTFP?oc=5",
+      "source": "SuaraGarut.ID",
+      "published": "2026-11-30T17:22:00.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoU2gtd0IxaFVCR3UzQnNDb3E4b0VxNFBfalJKY0ZrYk82R1RNWmVfSUxjUFZBVVM5LXFEZnhiNUZSWS1aZmdWREtWcEFRU05wVzNkT2Y4WHpuQWZVaWxJZ3J6OEFnWTFP?oc=5"
+      },
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "chinese-interest",
         "drone-attack-lead"
       ]
     }
