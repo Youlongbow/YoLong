@@ -1,13 +1,58 @@
 {
-  "collectionRunId": "49697351042",
+  "collectionRunId": "49704175284",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T01:59:54.687662+00:00",
+  "collectionObservedAt": "2026-12-16T02:46:43.850183+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T02:45:48.613Z",
+  "generated": "2026-12-16T02:49:34.159Z",
   "cohort": "backlog",
   "page": 87,
   "pages": 1208,
   "queue": [
+    {
+      "id": "376cca7bc4ee48d10e5cf14e",
+      "title": "Violence and drone strike on police substation prompt new US security alert - Yahoo",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1VJQ2FDVEx1WEc3NTd6YkxHRzFMcU9FSmhGcmN6REliNGZ0ZTFKTGxvWWQyNkdQc2N5UGpIR3lkcDhScXBNT0hWbUZTMFpaUW5UU1ZRNWZ4NGY2OEQxWEI4Q0F6TTNob1N1aklfX3lqcklRbV9vajIzYW1tR0lDQVdQeGNYWTJSN01vd2NfMlRqUQ?oc=5",
+      "source": "Yahoo",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1VJQ2FDVEx1WEc3NTd6YkxHRzFMcU9FSmhGcmN6REliNGZ0ZTFKTGxvWWQyNkdQc2N5UGpIR3lkcDhScXBNT0hWbUZTMFpaUW5UU1ZRNWZ4NGY2OEQxWEI4Q0F6TTNob1N1aklfX3lqcklRbV9vajIzYW1tR0lDQVdQeGNYWTJSN01vd2NfMlRqUQ?oc=5"
+      },
+      "published": "2026-12-02T12:32:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "87286d8f716a6dd4358fb5b3"
+      ]
+    },
     {
       "id": "87286d8f716a6dd4358fb5b3",
       "title": "Violence and drone strike on police substation prompt new US security alert - Fox News",
@@ -1280,48 +1325,6 @@
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "f08d8741520c890af8671423",
-      "title": "Global maritime trade set to stagnate as shipping disruptions raise costs - Miller Magazine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhJUkQ3VnkybUR6enFmM0VnOFR5WDRhby1CSHQ3dlJIRXZFZTJSOVYySVZOVHFTMjJPT3dIWnBRU0oxaE9FQ3lXZExtbloxXzZzcy1qSmNfOFN6TjZldTl1SFNzR1NmVUxnUnNnNllzX09OZU8wclo4bHUxMlJURGpyRVVzSWhmbFNiNXlrbUFYYmVVTHNUZFBwck5Lay1VMTZFOHVkWEdtWjMxaU5V?oc=5",
-      "source": "Miller Magazine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhJUkQ3VnkybUR6enFmM0VnOFR5WDRhby1CSHQ3dlJIRXZFZTJSOVYySVZOVHFTMjJPT3dIWnBRU0oxaE9FQ3lXZExtbloxXzZzcy1qSmNfOFN6TjZldTl1SFNzR1NmVUxnUnNnNllzX09OZU8wclo4bHUxMlJURGpyRVVzSWhmbFNiNXlrbUFYYmVVTHNUZFBwck5Lay1VMTZFOHVkWEdtWjMxaU5V?oc=5"
-      },
-      "published": "2026-12-02T07:29:52.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
