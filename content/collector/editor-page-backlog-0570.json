@@ -3,52 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T19:39:09.062797+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T19:43:41.163Z",
+  "generated": "2026-12-16T19:47:45.386Z",
   "cohort": "backlog",
   "page": 570,
   "pages": 1256,
   "queue": [
-    {
-      "id": "383f98b57cf84285720154e5",
-      "title": "‘Chinese group’ likely behind Greek ministries hacking: official - Arab News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMC1mUXd1bld3RmU3R25WNDFjaGJrei1RaXRpRlVKN1lDQjhWRm56eWlJTzFSZWI4Rm10blA1dThRN1NOTkZ3d0p1cktBYUQ2RGxMZ3lxU0RoQXhpVHM0d0xoRDFtV0pUUDIwNkszbUVTbFpfeDJDdC1aUmtoZGxvU0dwN1AtekxjVF9HSW5pczNQNHd3SXFtaVVCVEdZdWR2a1E?oc=5",
-      "source": "Arab News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMC1mUXd1bld3RmU3R25WNDFjaGJrei1RaXRpRlVKN1lDQjhWRm56eWlJTzFSZWI4Rm10blA1dThRN1NOTkZ3d0p1cktBYUQ2RGxMZ3lxU0RoQXhpVHM0d0xoRDFtV0pUUDIwNkszbUVTbFpfeDJDdC1aUmtoZGxvU0dwN1AtekxjVF9HSW5pczNQNHd3SXFtaVVCVEdZdWR2a1E?oc=5"
-      },
-      "published": "2026-12-01T08:55:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
     {
       "id": "c862a79cab5da546bf7cd770",
       "title": "As Kenya Prepares to Ship First Commercial Oil, Tough Questions Remain - Dawan Africa",
@@ -844,6 +803,47 @@
       ],
       "similarHeadlineIds": [
         "3e139d80ef0c1b8a0fc97517"
+      ]
+    },
+    {
+      "id": "2f135c4245060a354c567eeb",
+      "title": "Cameroon - Oil, Agriculture, Trade - Britannica",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uUlhGMExSdTd6Yzl6M1JVcW1BNGV1azZMRUhEbnppWTU5WnY5YUtLX3FETUVSU2E4Z1pnNjNBUEpGcmdZQVhrUFpielVlTVllNnVyUVJLWlpaZWpYVGc?oc=5",
+      "source": "Britannica",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uUlhGMExSdTd6Yzl6M1JVcW1BNGV1azZMRUhEbnppWTU5WnY5YUtLX3FETUVSU2E4Z1pnNjNBUEpGcmdZQVhrUFpielVlTVllNnVyUVJLWlpaZWpYVGc?oc=5"
+      },
+      "published": "2026-12-01T08:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]

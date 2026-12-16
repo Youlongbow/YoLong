@@ -3,52 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T19:39:09.062797+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T19:43:41.163Z",
+  "generated": "2026-12-16T19:47:45.386Z",
   "cohort": "backlog",
   "page": 487,
   "pages": 1256,
   "queue": [
-    {
-      "id": "e3659a758cf590a0258d10f3",
-      "title": "Nvidia \"core\" partner is part-owned by China, has links to its military - CBS News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVhBVkxBZzhrUFc0WXlQZmhwVUN3VVlHVDBVUVRmMmp1S1o0cUE0azNRcktuNThkQVB6ak9LSUZIVlBYYlNxbW1fdldMTkJfZGZ0NGk5WFBfZE1QOVROX2syWVVhT1hhb3ZtLV9iY3JURkpDVElxOUZWd1Bib1d2dk5BWm5IVXBiTHlMcDBnT25tR2EwNmc?oc=5",
-      "source": "CBS News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVhBVkxBZzhrUFc0WXlQZmhwVUN3VVlHVDBVUVRmMmp1S1o0cUE0azNRcktuNThkQVB6ak9LSUZIVlBYYlNxbW1fdldMTkJfZGZ0NGk5WFBfZE1QOVROX2syWVVhT1hhb3ZtLV9iY3JURkpDVElxOUZWd1Bib1d2dk5BWm5IVXBiTHlMcDBnT25tR2EwNmc?oc=5"
-      },
-      "published": "2026-12-04T15:47:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
     {
       "id": "91606ea80017521371b3e230",
       "title": "China-Iran Trade Reroutes Through Central Asia As Border Congestion Mounts - Radio Free Europe/Radio Liberty",
@@ -1179,6 +1138,47 @@
       },
       "signals": [
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "5c42e8b68103cc89761d9f87",
+      "title": "Iran, Senegal sing MOU on oil, gas, refining, petchem cooperation - Tehran Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjZtZFBDbGNkbHk3N0xpc0RJbFR2U2VOUkIxT2pLMFVUWGF4ZFV2UzByZVZDdHZXbEw4QWJsakRraElFbDJkYURiX240ZVJhWHJ0Q0J1LW1wRTZsSEx1RUJfN2tLUmx1cXFJZEpDMHFDaFd5S2Nqa1RhVTFYZkt2Vkw0RFA0eE44ZWRlaVBCeXY4S2poVmhJenJ1WUVHTlNXYUlj?oc=5",
+      "source": "Tehran Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjZtZFBDbGNkbHk3N0xpc0RJbFR2U2VOUkIxT2pLMFVUWGF4ZFV2UzByZVZDdHZXbEw4QWJsakRraElFbDJkYURiX240ZVJhWHJ0Q0J1LW1wRTZsSEx1RUJfN2tLUmx1cXFJZEpDMHFDaFd5S2Nqa1RhVTFYZkt2Vkw0RFA0eE44ZWRlaVBCeXY4S2poVmhJenJ1WUVHTlNXYUlj?oc=5"
+      },
+      "published": "2026-12-04T15:08:22.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]

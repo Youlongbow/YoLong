@@ -3,51 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T19:39:09.062797+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T19:43:41.163Z",
+  "generated": "2026-12-16T19:47:45.386Z",
   "cohort": "backlog",
   "page": 567,
   "pages": 1256,
   "queue": [
-    {
-      "id": "b22b3294294302123692ecd8",
-      "title": "US Natural Gas Hovers Near 1-Week Lows",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/us-natural-gas-hovers-near-1-week-lows/",
-      "source": "HELLENIC",
-      "published": "2026-12-01T11:00:21.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/us-natural-gas-hovers-near-1-week-lows/",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
     {
       "id": "b90fcfaf1a7214d9db021d28",
       "title": "From Railways to Energy: Kyrgyzstan and China Expand Partnership - open.kg",
@@ -847,6 +807,47 @@
       },
       "signals": [
         "industry"
+      ]
+    },
+    {
+      "id": "e105b25029a930b06d6be8cc",
+      "title": "Green energy ties with China could position Namibia as regional manufacturing hub, expert says - Namibia Economist",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm1jOUx0RTJRV2lEeUJkR19IMjg1YWdOSUM5VmtJRGdiS1RZM01BdUpNQnQyS3lHVnVPZnBsYlZWbUpLMmNUQlU3cFkxc1FsRFpxSnh4SUtUU3p5V2NTS19lWmlQMDk4cGZlVjhaZzVYSFZIbEMxZ01ucUZTcFQtZVZ2eFRPMUxaWU9mdXdjdHVlM1p5MHpBQktVRVozMjVscmV2U1hwMEJqUWVMTlpmb25IT2xLWElYTTJN?oc=5",
+      "source": "Namibia Economist",
+      "published": "2026-12-01T10:23:58.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm1jOUx0RTJRV2lEeUJkR19IMjg1YWdOSUM5VmtJRGdiS1RZM01BdUpNQnQyS3lHVnVPZnBsYlZWbUpLMmNUQlU3cFkxc1FsRFpxSnh4SUtUU3p5V2NTS19lWmlQMDk4cGZlVjhaZzVYSFZIbEMxZ01ucUZTcFQtZVZ2eFRPMUxaWU9mdXdjdHVlM1p5MHpBQktVRVozMjVscmV2U1hwMEJqUWVMTlpmb25IT2xLWElYTTJN?oc=5"
+      },
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
       ]
     }
   ]

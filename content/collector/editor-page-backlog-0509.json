@@ -3,52 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T19:39:09.062797+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T19:43:41.163Z",
+  "generated": "2026-12-16T19:47:45.386Z",
   "cohort": "backlog",
   "page": 509,
   "pages": 1256,
   "queue": [
-    {
-      "id": "c90a311a36801d22a2e4927f",
-      "title": "Senate to Examine Threats Posed by China-Linked Organized Crime - Legis1",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nTERxQk9PcWIzTC1wVFF0VXFiTGp4WkFpUFluckprQThxTFZUdG5lYndTeWViME5NdW1KRVpsMjF0OTBnYVdhRHNNOXZVV05RVzlsT3djbWFwMWJ4LW5mcjloVjFCWUU5TGhJbUo4ZHl3alZlcDJR?oc=5",
-      "source": "Legis1",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nTERxQk9PcWIzTC1wVFF0VXFiTGp4WkFpUFluckprQThxTFZUdG5lYndTeWViME5NdW1KRVpsMjF0OTBnYVdhRHNNOXZVV05RVzlsT3djbWFwMWJ4LW5mcjloVjFCWUU5TGhJbUo4ZHl3alZlcDJR?oc=5"
-      },
-      "published": "2026-12-03T16:52:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
     {
       "id": "0a452886c11814e00ab5eaff",
       "title": "Kazakhstan’s President Tokayev Outlines Major Construction Programme and Economic Reforms in State of the Nation Address - Enbekshi QazaQ",
@@ -848,6 +807,47 @@
       },
       "signals": [
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "6813998ebfbd52494ca660c7",
+      "title": "Port Delays Drive Maritime Logistics Costs in Mexico - Mexico Business News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUxfXzFuczl1aHg2QU5OTFJ2elBPV2twUlJYUnhFN1M4bGJhX3hKTnN6aEpNb0djSFNzLXBidVgwbVQxVDNiYXVTVWFFb2loZ0hnd05pMFNKaEVsTEJYaW5BRmh6VC1SZ3pJX1VQdlJjanVCSkFZc1ZyUDlTQnlMUGotY3FqR1ZNM0JGMWQwVnM5cHNKUFpz?oc=5",
+      "source": "Mexico Business News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUxfXzFuczl1aHg2QU5OTFJ2elBPV2twUlJYUnhFN1M4bGJhX3hKTnN6aEpNb0djSFNzLXBidVgwbVQxVDNiYXVTVWFFb2loZ0hnd05pMFNKaEVsTEJYaW5BRmh6VC1SZ3pJX1VQdlJjanVCSkFZc1ZyUDlTQnlMUGotY3FqR1ZNM0JGMWQwVnM5cHNKUFpz?oc=5"
+      },
+      "published": "2026-12-03T15:54:02.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]
