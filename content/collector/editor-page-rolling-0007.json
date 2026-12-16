@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T13:55:48.119832+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T13:59:16.049Z",
+  "generated": "2026-12-16T14:02:45.361Z",
   "cohort": "rolling",
   "page": 7,
   "pages": 227,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.522639074074075,
+        "timeliness": 15.517619537037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,55 +83,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.514004814814815,
+        "timeliness": 15.508985277777779,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "bf4e8ae10c5e9383f436bbad",
-      "title": "Iran Reports Drone Strike on Kuwaiti Airbase - Oz Arab Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzS0Y4ZXpBOGhjVEFGbnYzZU4xN0d5M3Blbk1nOHhpTTc4TGZISHlJYkpGeXA3MTNrY2xFQkt4RWNidWxGZlJjM1RObGRURnNoS3lrSVpmSHZ6YmNYQXNRZUdMNGZ4b1BsbnpHdllPRVdUU3lo?oc=5",
-      "source": "Oz Arab Media",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzS0Y4ZXpBOGhjVEFGbnYzZU4xN0d5M3Blbk1nOHhpTTc4TGZISHlJYkpGeXA3MTNrY2xFQkt4RWNidWxGZlJjM1RObGRURnNoS3lrSVpmSHZ6YmNYQXNRZUdMNGZ4b1BsbnpHdllPRVdUU3lo?oc=5"
-      },
-      "published": "2026-12-14T08:00:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 56,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 15.502615925925927,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     },
     {
@@ -166,13 +124,55 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.978958518518517,
+        "timeliness": 14.973938981481481,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident",
         "industry"
+      ]
+    },
+    {
+      "id": "bf4e8ae10c5e9383f436bbad",
+      "title": "Iran Reports Drone Strike on Kuwaiti Airbase - Oz Arab Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzS0Y4ZXpBOGhjVEFGbnYzZU4xN0d5M3Blbk1nOHhpTTc4TGZISHlJYkpGeXA3MTNrY2xFQkt4RWNidWxGZlJjM1RObGRURnNoS3lrSVpmSHZ6YmNYQXNRZUdMNGZ4b1BsbnpHdllPRVdUU3lo?oc=5",
+      "source": "Oz Arab Media",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzS0Y4ZXpBOGhjVEFGbnYzZU4xN0d5M3Blbk1nOHhpTTc4TGZISHlJYkpGeXA3MTNrY2xFQkt4RWNidWxGZlJjM1RObGRURnNoS3lrSVpmSHZ6YmNYQXNRZUdMNGZ4b1BsbnpHdllPRVdUU3lo?oc=5"
+      },
+      "published": "2026-12-14T08:00:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.497596388888889,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -208,7 +208,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.49131962962963,
+        "timeliness": 15.486300092592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -250,7 +250,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.449467777777777,
+        "timeliness": 15.44444824074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -291,7 +291,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.428402962962963,
+        "timeliness": 15.423383425925927,
         "focus": 0,
         "sourceReliability": null
       },
@@ -333,7 +333,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.426921481481482,
+        "timeliness": 15.421901944444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -378,7 +378,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.425139074074075,
+        "timeliness": 15.420119537037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -420,7 +420,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.42256962962963,
+        "timeliness": 15.417550092592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -462,7 +462,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.419514074074073,
+        "timeliness": 15.414494537037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -507,7 +507,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.399027962962963,
+        "timeliness": 15.394008425925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -549,7 +549,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.392083518518518,
+        "timeliness": 15.387063981481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -591,7 +591,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.383819629629631,
+        "timeliness": 15.378800092592591,
         "focus": 0,
         "sourceReliability": null
       },
@@ -633,7 +633,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.375231666666668,
+        "timeliness": 15.370212129629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -675,7 +675,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.360926111111112,
+        "timeliness": 15.355906574074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -717,7 +717,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.35879648148148,
+        "timeliness": 15.353776944444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -759,7 +759,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.345347407407408,
+        "timeliness": 15.34032787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -805,7 +805,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.344514074074073,
+        "timeliness": 15.339494537037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -851,7 +851,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.341852037037036,
+        "timeliness": 15.3368325,
         "focus": 10,
         "sourceReliability": null
       },

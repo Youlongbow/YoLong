@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T13:55:48.119832+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T13:59:16.049Z",
+  "generated": "2026-12-16T14:02:45.361Z",
   "cohort": "rolling",
   "page": 21,
   "pages": 227,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.583750185185185,
+        "timeliness": 15.578730648148149,
         "focus": 10,
         "sourceReliability": null
       },
@@ -87,7 +87,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.582847407407407,
+        "timeliness": 15.57782787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -132,7 +132,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.574282592592592,
+        "timeliness": 15.569263055555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -174,7 +174,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.55432888888889,
+        "timeliness": 15.549309351851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -252,7 +252,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.550648333333333,
+        "timeliness": 15.545628796296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -297,7 +297,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.54069462962963,
+        "timeliness": 15.535675092592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -339,7 +339,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.538842777777777,
+        "timeliness": 15.533823240740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -381,7 +381,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.536921481481482,
+        "timeliness": 15.531901944444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -423,7 +423,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.530764074074074,
+        "timeliness": 15.525744537037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -472,7 +472,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.530764074074074,
+        "timeliness": 15.525744537037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -521,7 +521,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.527986296296296,
+        "timeliness": 15.522966759259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -563,7 +563,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.521898333333333,
+        "timeliness": 15.516878796296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -605,7 +605,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.520764074074073,
+        "timeliness": 15.515744537037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -656,7 +656,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.520347407407407,
+        "timeliness": 15.51532787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -735,7 +735,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.51756962962963,
+        "timeliness": 15.512550092592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -777,13 +777,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.514305740740742,
+        "timeliness": 15.509286203703702,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "3a8eb9d4cba4e25dbf7d2022",
+      "title": "Sugar production shutdown fears mount in Sindh",
+      "discoveryUrl": "https://www.dawn.com/news/2051110/sugar-production-shutdown-fears-mount-in-sindh",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051110/sugar-production-shutdown-fears-mount-in-sindh",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T03:44:09.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.141438981481482,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -800,7 +840,7 @@
       "published": "2026-12-14T08:01:34.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 51,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -819,7 +859,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.503981666666668,
+        "timeliness": 15.498962129629628,
         "focus": 10,
         "sourceReliability": null
       },
@@ -842,7 +882,7 @@
       "published": "2026-12-14T08:01:34.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 51,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -861,7 +901,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.503981666666668,
+        "timeliness": 15.498962129629628,
         "focus": 10,
         "sourceReliability": null
       },
@@ -884,7 +924,7 @@
       "published": "2026-12-14T08:01:28.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 51,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -903,49 +943,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.503842777777777,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "6e8bd392409033f76166919c",
-      "title": "Police constable among 10 injured in suspected Bannu drone attack - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFVwY19JNDhLU1pRSktKSGhMenJhRk9yQzlFTXVoLTFxdkxobzBWb2dNRzdJTWo5S0xaLUNnU3pmWmFSTDk0Q3NWbXdzbEMtbmFPYW84QkhVUWpzdXR2cUZ3UElzMWg3bFVuS2VZbW1HZEZYU3dRMDBsWDI3SHl3VXU5cmIyUlZnMTlsV2RlZDRsdGgtcV9GYkQ2RGJfWWRoQTNIUNIBrAFBVV95cUxPRnFZNlM1cXhhSDlqWklrYzVrQ1JWVmZ0SzRfVnBaNGJtUnNSTndCSjZxTlZLampHdG15blB6VDVaYk5ockV5cDBMMTlFY2EyMGRsTVF6QTRHZVdxNU0yZC1iUHY2Uk45S2U4UHlUbkpNV2ZBLVF3OW9GR1RZVENsSDNMblZTak5WN0x4aFZjSk5jT240ZnlmUFc1VFNVeEpHUnJfcm5yaFhBVnBN?oc=5",
-      "source": "The Express Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFVwY19JNDhLU1pRSktKSGhMenJhRk9yQzlFTXVoLTFxdkxobzBWb2dNRzdJTWo5S0xaLUNnU3pmWmFSTDk0Q3NWbXdzbEMtbmFPYW84QkhVUWpzdXR2cUZ3UElzMWg3bFVuS2VZbW1HZEZYU3dRMDBsWDI3SHl3VXU5cmIyUlZnMTlsV2RlZDRsdGgtcV9GYkQ2RGJfWWRoQTNIUNIBrAFBVV95cUxPRnFZNlM1cXhhSDlqWklrYzVrQ1JWVmZ0SzRfVnBaNGJtUnNSTndCSjZxTlZLampHdG15blB6VDVaYk5ockV5cDBMMTlFY2EyMGRsTVF6QTRHZVdxNU0yZC1iUHY2Uk45S2U4UHlUbkpNV2ZBLVF3OW9GR1RZVENsSDNMblZTak5WN0x4aFZjSk5jT240ZnlmUFc1VFNVeEpHUnJfcm5yaFhBVnBN?oc=5"
-      },
-      "published": "2026-12-14T08:01:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.503402962962962,
+        "timeliness": 15.498823240740741,
         "focus": 10,
         "sourceReliability": null
       },
