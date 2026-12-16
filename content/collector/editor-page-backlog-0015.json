@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T00:15:19.157707+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T00:17:42.951Z",
+  "generated": "2026-12-16T00:21:15.932Z",
   "cohort": "backlog",
   "page": 15,
   "pages": 1203,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.229963935185184,
+        "timeliness": 11.225152592592591,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.18290375,
+        "timeliness": 11.178092407407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.156700046296296,
+        "timeliness": 11.151888703703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,7 +170,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.124825046296296,
+        "timeliness": 11.120013703703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -213,7 +213,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.047000972222223,
+        "timeliness": 11.04218962962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -259,7 +259,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.949570416666667,
+        "timeliness": 10.944759074074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -347,7 +347,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.680125972222223,
+        "timeliness": 10.67531462962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -355,6 +355,47 @@
         "operational-disruption",
         "industry",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "bc3fa07ad0feae96d44e559d",
+      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
+      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T08:20:22.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 61,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
       ]
     },
     {
@@ -371,7 +412,7 @@
       "published": "2026-12-11T06:20:44.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 61,
+      "score": 60,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -390,7 +431,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.504755601851851,
+        "timeliness": 10.499944259259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -447,47 +488,6 @@
       ]
     },
     {
-      "id": "bc3fa07ad0feae96d44e559d",
-      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage",
-      "discoveryUrl": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048756/sheikh-hasina-to-not-disclose-date-of-return-to-bangladesh-cites-fears-of-sabotage",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T08:20:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 61,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
-      ]
-    },
-    {
       "id": "259f32effbad45df839a2128",
       "title": "Colombian airstrike on Antioquia rebel camp kills 20, president says, days after drone attack on his helicopter - Malay Mail",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdDB0THlZZm5zM2EzWUkzME1xTFJhaEpYTWVnWTlkNklYcmN5UEZYX2k2OF9laFEtVmR4WWNLUWRURklrX1g1OE9sOHVlZmJxUUZGTDlURlRmejl5T3ZqSjYxSmhSaUhNbHY2NG1lT0JGQmpCTV84TnhvYVZ4bTZIcWlZR0VvYlVRSWlpOGJmdWx4UE5oSDRmYVFwbXVpeWNIWXJlY1ZUZ3A5WlBkSzB2N2toMm9XU0Vjd09OTVZJeFo0R2NPai1JRUxPQmRMMUtOVnlMNmN2WTNlQ1libHJLMGs1akxNUWhVZ01XTmZxaHp0NU1wSksw0gH8AUFVX3lxTFBzRlEzQkY3RDhndGEzRVJxdHZ2N2RfUTE3U2V1RjFtYjdZc09qZWdZRzBscmdmVzg1aWIzakR0ZGtXRG9YcE1PRnE4eTlsY2ZIUThrdEQ4cFVWOHg3OEQtemU1TmZLa29lVVF4SjF5OUVCd1A5djI1d1k2Um9BeWhaVVdUNi1pRzJuRWRwa3NCc2RYd25qRGVMOUJXbUkyc283ZGtJLXZNQUNQQmtCUXZEX015N2lUMGJxNHM3VzJWLThEYkRWamJfOVkyNm5qVUhWUjFnbTBGYjJOOE9OT05QZEl2NjZOTDZLZnZpTHpMUHVlU2traGRLbU9FeQ?oc=5",
@@ -520,7 +520,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.497371342592592,
+        "timeliness": 10.49256,
         "focus": 10,
         "sourceReliability": null
       },
@@ -563,7 +563,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.753737083333332,
+        "timeliness": 9.74892574074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -698,7 +698,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.744223194444444,
+        "timeliness": 9.739411851851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -756,10 +756,10 @@
         "a5bbe5059ae67a3f9cbcbda6",
         "e37b8a9e5ac87a31bd8d929f",
         "93d42a0080177bd21b29f995",
-        "86b3dd58265b44adf57b1153",
         "a61bb184f66c4eb2f3a303ad",
         "a93965e63347fbc36112a67e",
         "7f59ab94d2049ad72caf2e40",
+        "86b3dd58265b44adf57b1153",
         "d14fb1aad368500fa782d835",
         "5ab0693f891166363d9e9327",
         "6f5cc6775e9926a798a75471",
@@ -800,7 +800,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.692000972222221,
+        "timeliness": 13.687189629629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -841,7 +841,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.327741712962963,
+        "timeliness": 9.32293037037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -884,7 +884,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.153436157407407,
+        "timeliness": 9.148624814814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -927,7 +927,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.354801898148148,
+        "timeliness": 8.349990555555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -970,7 +970,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.4645241203703705,
+        "timeliness": 3.459712777777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1012,7 +1012,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.3682972685185177,
+        "timeliness": 3.363485925925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1057,7 +1057,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 2.6644546759259278,
+        "timeliness": 2.6596433333333316,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1346,7 +1346,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.563621342592592,
+        "timeliness": 11.55881,
         "focus": 0,
         "sourceReliability": null
       },
