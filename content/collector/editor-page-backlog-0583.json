@@ -3,11 +3,51 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T14:50:49.068742+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T14:53:06.124Z",
+  "generated": "2026-12-16T14:59:08.842Z",
   "cohort": "backlog",
   "page": 583,
   "pages": 1242,
   "queue": [
+    {
+      "id": "00c55f833cc8835fcd83aa0e",
+      "title": "China’s LNG-ready vessel arrivals have quadrupled: Container ships lead the shift",
+      "discoveryUrl": "https://www.hellenicshippingnews.com/chinas-lng-ready-vessel-arrivals-have-quadrupled-container-ships-lead-the-shift/",
+      "source": "HELLENIC",
+      "published": "2026-11-30T22:00:57.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.hellenicshippingnews.com/chinas-lng-ready-vessel-arrivals-have-quadrupled-container-ships-lead-the-shift/",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.hellenicshippingnews.com",
+        "discoveryDomain": "www.hellenicshippingnews.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
     {
       "id": "ece68f66f62c578b2f2cf2f2",
       "title": "After the failure of COP31, the IMO must adopt the Net-Zero Framework to decarbonise shipping",
@@ -801,47 +841,6 @@
       ],
       "similarHeadlineIds": [
         "971fd6b8fd786639a769df7d"
-      ]
-    },
-    {
-      "id": "e62e3ff22a06aa18b9c95cfb",
-      "title": "Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces - USNI News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTZHbllFLTJ0cmdtSmdGeXgya3dPekJIcV9ncncxT2RfV2VZdm80c3A1V0hsbE1COVR2UThDYWViSjN5TVl2dUIybERYdGotVzREZ3FLdUFtYkJ6bzZuV0czekhzUk1USXJtZHZQOVJOa1lBMGZXZ1lEV1l4NkFEUEVjWXpQU3R2OG5Pa2JpLWlTRllhN25RTkxLUl95ZmlLU2lxSk9ubndCVlBn?oc=5",
-      "source": "USNI News",
-      "published": "2026-11-30T21:00:00.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTZHbllFLTJ0cmdtSmdGeXgya3dPekJIcV9ncncxT2RfV2VZdm80c3A1V0hsbE1COVR2UThDYWViSjN5TVl2dUIybERYdGotVzREZ3FLdUFtYkJ6bzZuV0czekhzUk1USXJtZHZQOVJOa1lBMGZXZ1lEV1l4NkFEUEVjWXpQU3R2OG5Pa2JpLWlTRllhN25RTkxLUl95ZmlLU2lxSk9ubndCVlBn?oc=5"
-      },
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
       ]
     }
   ]
