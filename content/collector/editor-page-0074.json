@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "49768200714",
+  "collectionRunId": "49778769222",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T09:51:51.997094+00:00",
+  "collectionObservedAt": "2026-12-16T10:49:41.273802+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T09:59:19.878Z",
+  "generated": "2026-12-16T10:53:01.620Z",
   "page": 74,
-  "pages": 1526,
+  "pages": 1531,
   "queue": [
     {
       "id": "7f942122546264a7f70cd215",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.810515254629628,
+        "timeliness": 18.7359225,
         "focus": 0,
         "sourceReliability": null
       },
@@ -81,7 +81,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.777691180555557,
+        "timeliness": 18.703098425925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -122,7 +122,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.738825439814814,
+        "timeliness": 18.664232685185183,
         "focus": 0,
         "sourceReliability": null
       },
@@ -163,7 +163,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.709843958333334,
+        "timeliness": 18.635251203703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -204,7 +204,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.657853217592592,
+        "timeliness": 18.58326046296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -244,12 +244,142 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.90750599537037,
+        "timeliness": 17.83291324074074,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "afdef1cf22fa7661a816cdea",
+      "title": "Drone attack kills 6 Colombian soldiers in northeast - A News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTldFZzgwMVBMNUd6NVRrXzItMzBUd2M1ckloQWh5aXEtU0x6a2ZGUlB4OGNtSUVjZThtbHNKWUU2a2JPYVRVLTY2X3BVV1lSd19zYVB2djB0WVRlQWNiS0ZSZmg2YU5yNzlsT3RWX1p4bHY5M2RaeGR1cFdsMG5jc1ZDeEZRVUhnQXljR25KVW51N01NN3czcFJ3?oc=5",
+      "source": "A News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTldFZzgwMVBMNUd6NVRrXzItMzBUd2M1ckloQWh5aXEtU0x6a2ZGUlB4OGNtSUVjZThtbHNKWUU2a2JPYVRVLTY2X3BVV1lSd19zYVB2djB0WVRlQWNiS0ZSZmg2YU5yNzlsT3RWX1p4bHY5M2RaeGR1cFdsMG5jc1ZDeEZRVUhnQXljR25KVW51N01NN3czcFJ3?oc=5"
+      },
+      "published": "2026-12-13T16:27:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.465505833333335,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "27754c0de7ee75cb1c669b6f"
+      ]
+    },
+    {
+      "id": "5d7c459f9d7087a9fb2bb8ae",
+      "title": "BLA Releases Video of ‘Economic Blockade’ on Trade Routes",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/bla-releases-video-of-economic-blockade-on-trade-routes/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/bla-releases-video-of-economic-blockade-on-trade-routes/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-13T16:25:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 14.461732685185186,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "d770edb88dd30d659f5afb53",
+      "title": "Separate drone attacks in Colombia kill 6 soldiers and wound 9 others - AP News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHpjMDlKY1o0NGExLVl0bTVUSzJPRE5RR2tPUXYyTUJjVlZRaWFLT051OUd4ckpnZGJrVmlsRHlrY1JEeHNnYXdWaHRYTTRiZ1Y2bG1zREEzS2hTRWlYdk1mN3E1VU0xZ25VdVBHSE5QUUk4cFhLOUpzNFdVSVFubFdXX2lhR21saXcySnNGMVp3S19OOWNr?oc=5",
+      "source": "AP News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHpjMDlKY1o0NGExLVl0bTVUSzJPRE5RR2tPUXYyTUJjVlZRaWFLT051OUd4ckpnZGJrVmlsRHlrY1JEeHNnYXdWaHRYTTRiZ1Y2bG1zREEzS2hTRWlYdk1mN3E1VU0xZ25VdVBHSE5QUUk4cFhLOUpzNFdVSVFubFdXX2lhR21saXcySnNGMVp3S19OOWNr?oc=5"
+      },
+      "published": "2026-12-13T16:01:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.42893175925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "88cfc4256d3dc6663fa0dcab"
       ]
     },
     {
@@ -285,7 +415,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.484658773148148,
+        "timeliness": 14.410066018518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -333,7 +463,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.484658773148148,
+        "timeliness": 14.410066018518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -381,7 +511,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.434334699074075,
+        "timeliness": 14.359741944444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -423,7 +553,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.416117106481483,
+        "timeliness": 14.341524351851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -465,7 +595,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.404936550925925,
+        "timeliness": 14.330343796296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -507,7 +637,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.382135625,
+        "timeliness": 14.30754287037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -549,7 +679,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.326464328703704,
+        "timeliness": 14.251871574074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -591,7 +721,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.32102451388889,
+        "timeliness": 14.24643175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -633,7 +763,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.314265254629628,
+        "timeliness": 14.239672500000001,
         "focus": 10,
         "sourceReliability": null
       },
@@ -675,7 +805,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.312968958333332,
+        "timeliness": 14.238376203703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -717,7 +847,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.310931921296298,
+        "timeliness": 14.236339166666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -727,132 +857,6 @@
       ],
       "similarHeadlineIds": [
         "afdef1cf22fa7661a816cdea"
-      ]
-    },
-    {
-      "id": "f0ef8adb2928ad3bf080534f",
-      "title": "Drone attack targets civilian camp near Hewlêr - ANF | Articles",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzlEbGs3LWhVSThSMHpEYXFabTJQYXR0ZWl2c0JYWDNjQk5CSnFwMlBHZGxiVTJLZmxZNjVvTmNUd1FqM0gxR1Z4VjZ4U0JpYmpjeU9LNHhTMm8xcm1YUVp0WEtfbGd2elBWWFRuY19ERkdxbE1URnRFbGZHbXVaa1cxTDY5TlZJX1M2ZkNQTUZuSzZucmc?oc=5",
-      "source": "ANF | Articles",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzlEbGs3LWhVSThSMHpEYXFabTJQYXR0ZWl2c0JYWDNjQk5CSnFwMlBHZGxiVTJLZmxZNjVvTmNUd1FqM0gxR1Z4VjZ4U0JpYmpjeU9LNHhTMm8xcm1YUVp0WEtfbGd2elBWWFRuY19ERkdxbE1URnRFbGZHbXVaa1cxTDY5TlZJX1M2ZkNQTUZuSzZucmc?oc=5"
-      },
-      "published": "2026-12-13T13:41:33.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.309288402777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "5e9e1936e1a3d7830ffc81a4",
-      "title": "Ukrainian drone attack kills two in Russia’s Belgorod region - TRT World",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ETFl0T2JKTEF2RUw0Vk0tM0RuN1E5dkpibHBUVGh4ajJiWmpOUFM5STJOS2dzVW5FNVlYRmJjRnJpZ1pNWVNQa3NWSWxFUHpGNENGOWJKYlI?oc=5",
-      "source": "TRT World",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ETFl0T2JKTEF2RUw0Vk0tM0RuN1E5dkpibHBUVGh4ajJiWmpOUFM5STJOS2dzVW5FNVlYRmJjRnJpZ1pNWVNQa3NWSWxFUHpGNENGOWJKYlI?oc=5"
-      },
-      "published": "2026-12-13T13:16:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.274797662037038,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "46a09977d74d05785e3ff215",
-      "title": "在苏梅市，一架无人机袭击了购物中心的停车场， 造成两人受伤 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFdrV0pTMXBnOTRBcnhBb3RWcVdPVnB1M0NiSHREejk0ZW9WZ2Npbm5tUFkxRDVLcVVwc2xiLVNjNll4THMyTHJFNmRoN29FN2tUT0tzUURHcjVXN0lwSDhaSktPdG9NcldTNjMzbEpQUHBMYkNaczBHc3hNdDRYN1VvX3JNZWl5eGUtMXNjVnZZV1VqX2g4N3Myc05JSzZTUmp6bzUyN0dSMlFjRTF5MElyYkxOQQ?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFdrV0pTMXBnOTRBcnhBb3RWcVdPVnB1M0NiSHREejk0ZW9WZ2Npbm5tUFkxRDVLcVVwc2xiLVNjNll4THMyTHJFNmRoN29FN2tUT0tzUURHcjVXN0lwSDhaSktPdG9NcldTNjMzbEpQUHBMYkNaczBHc3hNdDRYN1VvX3JNZWl5eGUtMXNjVnZZV1VqX2g4N3Myc05JSzZTUmp6bzUyN0dSMlFjRTF5MElyYkxOQQ?oc=5"
-      },
-      "published": "2026-12-13T13:03:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.25574673611111,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
