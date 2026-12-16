@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49748254720",
+  "collectionRunId": "49758111409",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T07:57:32.517794+00:00",
+  "collectionObservedAt": "2026-12-16T08:56:40.969474+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T08:07:36.816Z",
+  "generated": "2026-12-16T08:59:28.334Z",
   "cohort": "backlog",
   "page": 15,
-  "pages": 1220,
+  "pages": 1222,
   "queue": [
     {
       "id": "e489c0ad800870ba6ca0d095",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.596822476851852,
+        "timeliness": 10.52487125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,99 +84,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.577586365740741,
+        "timeliness": 10.50563513888889,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "bbcfa1f17ab5a265fe3f3067",
-      "title": "Ukrainian drones strike Russia's key Baltic oil export port of Ust-Luga - Hromadske",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHlHVmdKS0VfU0U0Z2NKX1RLNHJmeDFxc2pwN19VZWJta2M4SVE0VzdyY1NubWFCZG9QRm5RMmpxLWtEOGJsTWsyeXJTRTU4NG9WakQ1QXVfNU5lNEpqWDI2NGkzR25zR00zRFFJSFQ2NlFRdTA4WDRSLWZzV2lMNE5QLXFrUm5TQy1Qbl9kVVp5QUtocnA4RVZ3d2cza2pWN2VWdlFmNlVSNnfSAbABQVVfeXFMTWxpWXlaRERnT2xHT1VDZ2F0VmhhOUQ4QzZoLXZEeU5VcFlGaUZHcmcwVkp6c2tSaXYzOW5SRG81SklsTjBOTmNfYko3bU8ydDh1TVNscjc3c083Qk9BdXAta3RucUIwWXJkREY4dTVfVG1qVnEteWdFeWo0eTN5TWgxczlWTGdEZHpJc2NmemZudllablJpNUhsRVQyWUNPR0d3OHNUbUx3TTRDQ0MyTWQ?oc=5",
-      "source": "Hromadske",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHlHVmdKS0VfU0U0Z2NKX1RLNHJmeDFxc2pwN19VZWJta2M4SVE0VzdyY1NubWFCZG9QRm5RMmpxLWtEOGJsTWsyeXJTRTU4NG9WakQ1QXVfNU5lNEpqWDI2NGkzR25zR00zRFFJSFQ2NlFRdTA4WDRSLWZzV2lMNE5QLXFrUm5TQy1Qbl9kVVp5QUtocnA4RVZ3d2cza2pWN2VWdlFmNlVSNnfSAbABQVVfeXFMTWxpWXlaRERnT2xHT1VDZ2F0VmhhOUQ4QzZoLXZEeU5VcFlGaUZHcmcwVkp6c2tSaXYzOW5SRG81SklsTjBOTmNfYko3bU8ydDh1TVNscjc3c083Qk9BdXAta3RucUIwWXJkREY4dTVfVG1qVnEteWdFeWo0eTN5TWgxczlWTGdEZHpJc2NmemZudllablJpNUhsRVQyWUNPR0d3OHNUbUx3TTRDQ0MyTWQ?oc=5"
-      },
-      "published": "2026-12-11T14:29:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 61,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 10.530526180555556,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "40235a2fea301343e56029a3",
-      "title": "Ukrainian drones strike Acron plant and Ust-Luga port - Quantum Commodity Intelligence",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVUwRDZUSWdrS2tBQjZLRjdfeVBmRXFZUkQ1RDM4WWloaUtma2Z6YVVwajliQTJzdlhlc0I4Z00ycmhpR0V5M1I4TTJQVHljSmwtc0gwQTc2ZTZyNFgxTDkzN1pUd1dCQVQxQnFFb1g5ZnIzRUJ5aU5pODRSMHE3YmtWQlBYSDFaNEhLQ2ktaktUVWVNekR2cjdmcTk?oc=5",
-      "source": "Quantum Commodity Intelligence",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVUwRDZUSWdrS2tBQjZLRjdfeVBmRXFZUkQ1RDM4WWloaUtma2Z6YVVwajliQTJzdlhlc0I4Z00ycmhpR0V5M1I4TTJQVHljSmwtc0gwQTc2ZTZyNFgxTDkzN1pUd1dCQVQxQnFFb1g5ZnIzRUJ5aU5pODRSMHE3YmtWQlBYSDFaNEhLQ2ktaktUVWVNekR2cjdmcTk?oc=5"
-      },
-      "published": "2026-12-11T14:10:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 61,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 10.504322476851852,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
         "drone-attack-lead"
       ]
     },
@@ -222,6 +136,92 @@
       ]
     },
     {
+      "id": "bbcfa1f17ab5a265fe3f3067",
+      "title": "Ukrainian drones strike Russia's key Baltic oil export port of Ust-Luga - Hromadske",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHlHVmdKS0VfU0U0Z2NKX1RLNHJmeDFxc2pwN19VZWJta2M4SVE0VzdyY1NubWFCZG9QRm5RMmpxLWtEOGJsTWsyeXJTRTU4NG9WakQ1QXVfNU5lNEpqWDI2NGkzR25zR00zRFFJSFQ2NlFRdTA4WDRSLWZzV2lMNE5QLXFrUm5TQy1Qbl9kVVp5QUtocnA4RVZ3d2cza2pWN2VWdlFmNlVSNnfSAbABQVVfeXFMTWxpWXlaRERnT2xHT1VDZ2F0VmhhOUQ4QzZoLXZEeU5VcFlGaUZHcmcwVkp6c2tSaXYzOW5SRG81SklsTjBOTmNfYko3bU8ydDh1TVNscjc3c083Qk9BdXAta3RucUIwWXJkREY4dTVfVG1qVnEteWdFeWo0eTN5TWgxczlWTGdEZHpJc2NmemZudllablJpNUhsRVQyWUNPR0d3OHNUbUx3TTRDQ0MyTWQ?oc=5",
+      "source": "Hromadske",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHlHVmdKS0VfU0U0Z2NKX1RLNHJmeDFxc2pwN19VZWJta2M4SVE0VzdyY1NubWFCZG9QRm5RMmpxLWtEOGJsTWsyeXJTRTU4NG9WakQ1QXVfNU5lNEpqWDI2NGkzR25zR00zRFFJSFQ2NlFRdTA4WDRSLWZzV2lMNE5QLXFrUm5TQy1Qbl9kVVp5QUtocnA4RVZ3d2cza2pWN2VWdlFmNlVSNnfSAbABQVVfeXFMTWxpWXlaRERnT2xHT1VDZ2F0VmhhOUQ4QzZoLXZEeU5VcFlGaUZHcmcwVkp6c2tSaXYzOW5SRG81SklsTjBOTmNfYko3bU8ydDh1TVNscjc3c083Qk9BdXAta3RucUIwWXJkREY4dTVfVG1qVnEteWdFeWo0eTN5TWgxczlWTGdEZHpJc2NmemZudllablJpNUhsRVQyWUNPR0d3OHNUbUx3TTRDQ0MyTWQ?oc=5"
+      },
+      "published": "2026-12-11T14:29:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.458574953703703,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "40235a2fea301343e56029a3",
+      "title": "Ukrainian drones strike Acron plant and Ust-Luga port - Quantum Commodity Intelligence",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVUwRDZUSWdrS2tBQjZLRjdfeVBmRXFZUkQ1RDM4WWloaUtma2Z6YVVwajliQTJzdlhlc0I4Z00ycmhpR0V5M1I4TTJQVHljSmwtc0gwQTc2ZTZyNFgxTDkzN1pUd1dCQVQxQnFFb1g5ZnIzRUJ5aU5pODRSMHE3YmtWQlBYSDFaNEhLQ2ktaktUVWVNekR2cjdmcTk?oc=5",
+      "source": "Quantum Commodity Intelligence",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVUwRDZUSWdrS2tBQjZLRjdfeVBmRXFZUkQ1RDM4WWloaUtma2Z6YVVwajliQTJzdlhlc0I4Z00ycmhpR0V5M1I4TTJQVHljSmwtc0gwQTc2ZTZyNFgxTDkzN1pUd1dCQVQxQnFFb1g5ZnIzRUJ5aU5pODRSMHE3YmtWQlBYSDFaNEhLQ2ktaktUVWVNekR2cjdmcTk?oc=5"
+      },
+      "published": "2026-12-11T14:10:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.432371250000001,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
       "id": "8385e2739f1877939eb65a17",
       "title": "Belarusian Foreign Ministry: Belarusian Citizen Killed in Drone Strike in Russia’s Bryansk Region - REFORM.news",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd0ZfMi1zWGJjWDd6bUlGUDlRVzhYS1JxLVZVd0N0a1YxRnkzWXF4T3VnbGQ4OEpBNWhoOUVEWHZPVDZJanJQMDNpWGMtdnJ0WDN3RlYwLVB0bzVER2pJMlpyVTZGdWIxemhkc093YTg5ZUg5MUpwQ2JjRzdvSkx2YlA0Z1JXNmdIOFd3SXA5dnJTM1JSaHVVdzVacWNwVm1MdDdCcnV2U0ZKLVhaX01FLWswOVMxc0RLOXRVYtIBwgFBVV95cUxQTjRFOGEzRkhCQzFWblJlYmFOT09zTFpEVTVJVkZ1eU9rbGExYnpuT0g3dWRMRGdTendKRG94dnl1VVNoV0w0ei1FS0J6bk5wbU1LdDdtR1NJRHpCdndSQzA3OFhFUG1MYTc2aFphRzlMX0U3WFRMc2VFUDFXZ29JdXk5eVJuYmwtLXQxbllYd0FVLTliZFUwU1JDLUhLN0tLQXl5SWlmWm45RnZTWkZiX01RUEFYWTZ5ckRFRVdWWGRYUQ?oc=5",
@@ -254,7 +254,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.472447476851853,
+        "timeliness": 10.40049625,
         "focus": 10,
         "sourceReliability": null
       },
@@ -297,7 +297,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.394623402777777,
+        "timeliness": 10.322672175925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -343,7 +343,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.297192847222222,
+        "timeliness": 10.22524162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -431,7 +431,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.027748402777778,
+        "timeliness": 9.955797175925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -474,7 +474,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.852378032407406,
+        "timeliness": 9.780426805555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -563,7 +563,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.844993773148149,
+        "timeliness": 9.773042546296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -606,7 +606,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.10135951388889,
+        "timeliness": 9.029408287037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -643,18 +643,18 @@
         "2630d8ad60ed36e8369addd6",
         "0c9e85ded5e6798bde80e53c",
         "72452f6041b3c41474a66862",
-        "fb2bf840e80bdfc05b2f7b48",
         "076e8c4202b6d81539636724",
         "e9026a0225599f1af47e1e11",
+        "fb2bf840e80bdfc05b2f7b48",
         "c9001d0117439437e1d056f7",
         "13eb59f71c19ffe67f6d349b",
         "226c9e2ea811250d88dbf51f",
         "1977b12474d4e04ffc25a973",
         "644db1dd6cf2a7cc0d088d87",
-        "9112aa4ad90a371d9d39aa20",
-        "73eab5902c8f34732284a7a5",
         "1c12f2a1669d77f4f1592ccc",
         "c03a93022a6a06ab46d96628",
+        "9112aa4ad90a371d9d39aa20",
+        "73eab5902c8f34732284a7a5",
         "28ce0de34b458a39e4a1606d",
         "99f42d864679fb3a70910f02",
         "9ffa8013a8ade7867975f041",
@@ -678,20 +678,20 @@
         "089a293398a6d2dd94cbe982",
         "17b69cd432738ba1fe6512ed",
         "3ccc70a348c3320775d81324",
-        "15e3bafe34d1cb1a1a897f66",
-        "312a31d45a441ec88308710a",
         "ffbe1faee0ea5bf2128d99c2",
         "0bf3565dfd8d8cf53d1d62ab",
         "7110a04a03c91d1bafb113ef",
         "13f36a75fe371f02175b398c",
+        "15e3bafe34d1cb1a1a897f66",
+        "312a31d45a441ec88308710a",
         "296b391056a264553897e71c",
         "744c1f16e13b9138f1450201",
         "5d06c0188c5e49d4909b7e82",
         "7671d52ef756582646434f80",
         "5e5e650a3f142f6362edbe6a",
+        "fcd3ec2cd8384816e25de778",
         "7227af6b67623b3aa91e2e6e",
         "b7a1a48105aabde88fa215a3",
-        "fcd3ec2cd8384816e25de778",
         "1f703565c80130bbe438d829",
         "414bf044645156d835ac351e",
         "ea7b5708a528ad0ec6fd3431",
@@ -741,7 +741,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.091845625,
+        "timeliness": 9.019894398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -843,50 +843,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.67536414351852,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "789694ce0e61292a73e4b795",
-      "title": "Israeli drone strike kills girl and man in Gaza camp as Israel says it killed two Hamas commanders - The Insight International",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEhRQjdFNGhRMVVPaTUyS1p0WjVMN2NLUHVtS2t1X2ZCakYxSzg3ZE1oWXB6amIzXzNvVXJQQnc2NWVVNmpNRVUwZlltRGFnay13UmF5MUJCSmpoNGp0RWJjZVZtcV9CSUp2cEZFMXctUk1sREk4bkJPRVQxQWFJMG52R0FjVjBSUVkwaWxMcnNpRmRhaTVKYkdRRElldkR4NVY0WnFhMXFtRW92SnFOV3NESVJfZHNGaDhQdFB3STVUa1ZHTnRjTEpBQVcwclg3Wk0taXJBb3QtMkd1T1RoaERn?oc=5",
-      "source": "The Insight International",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEhRQjdFNGhRMVVPaTUyS1p0WjVMN2NLUHVtS2t1X2ZCakYxSzg3ZE1oWXB6amIzXzNvVXJQQnc2NWVVNmpNRVUwZlltRGFnay13UmF5MUJCSmpoNGp0RWJjZVZtcV9CSUp2cEZFMXctUk1sREk4bkJPRVQxQWFJMG52R0FjVjBSUVkwaWxMcnNpRmRhaTVKYkdRRElldkR4NVY0WnFhMXFtRW92SnFOV3NESVJfZHNGaDhQdFB3STVUa1ZHTnRjTEpBQVcwclg3Wk0taXJBb3QtMkd1T1RoaERn?oc=5"
-      },
-      "published": "2026-12-10T14:07:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 8.501058587962964,
+        "timeliness": 8.603412916666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -929,12 +886,55 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.039623402777778,
+        "timeliness": 12.967672175925927,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "789694ce0e61292a73e4b795",
+      "title": "Israeli drone strike kills girl and man in Gaza camp as Israel says it killed two Hamas commanders - The Insight International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEhRQjdFNGhRMVVPaTUyS1p0WjVMN2NLUHVtS2t1X2ZCakYxSzg3ZE1oWXB6amIzXzNvVXJQQnc2NWVVNmpNRVUwZlltRGFnay13UmF5MUJCSmpoNGp0RWJjZVZtcV9CSUp2cEZFMXctUk1sREk4bkJPRVQxQWFJMG52R0FjVjBSUVkwaWxMcnNpRmRhaTVKYkdRRElldkR4NVY0WnFhMXFtRW92SnFOV3NESVJfZHNGaDhQdFB3STVUa1ZHTnRjTEpBQVcwclg3Wk0taXJBb3QtMkd1T1RoaERn?oc=5",
+      "source": "The Insight International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEhRQjdFNGhRMVVPaTUyS1p0WjVMN2NLUHVtS2t1X2ZCakYxSzg3ZE1oWXB6amIzXzNvVXJQQnc2NWVVNmpNRVUwZlltRGFnay13UmF5MUJCSmpoNGp0RWJjZVZtcV9CSUp2cEZFMXctUk1sREk4bkJPRVQxQWFJMG52R0FjVjBSUVkwaWxMcnNpRmRhaTVKYkdRRElldkR4NVY0WnFhMXFtRW92SnFOV3NESVJfZHNGaDhQdFB3STVUa1ZHTnRjTEpBQVcwclg3Wk0taXJBb3QtMkd1T1RoaERn?oc=5"
+      },
+      "published": "2026-12-10T14:07:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 8.429107361111113,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -970,7 +970,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.702424328703705,
+        "timeliness": 7.6304731018518535,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1013,7 +1013,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 2.8121465509259274,
+        "timeliness": 2.740195324074076,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1055,7 +1055,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 2.7159196990740746,
+        "timeliness": 2.643968472222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1099,7 +1099,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.69147525462963,
+        "timeliness": 10.619524027777777,
         "focus": 0,
         "sourceReliability": 6
       },

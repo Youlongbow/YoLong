@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49748254720",
+  "collectionRunId": "49758111409",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T07:57:32.517794+00:00",
+  "collectionObservedAt": "2026-12-16T08:56:40.969474+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T08:07:36.816Z",
+  "generated": "2026-12-16T08:59:28.334Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 213,
+  "pages": 216,
   "queue": [
     {
       "id": "0bdea0269525223e4b4ce6f1",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.834692847222222,
+        "timeliness": 15.76274162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.759600254629628,
+        "timeliness": 15.687649027777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.680757662037038,
+        "timeliness": 15.608806435185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -150,8 +150,8 @@
       "published": "2026-12-13T14:16:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
@@ -169,7 +169,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.512470624999999,
+        "timeliness": 14.440519398148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -210,12 +210,96 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.250294699074075,
+        "timeliness": 14.178343472222224,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "ff1ed3cbabca35be3bd9d7e0",
+      "title": "Oil prices edge higher on Middle East supply disruption fears - Anadolu Ajansı",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2Q3UnBfTzNVWmV0STNpS3R3OW1wanNUTXlsd2N2V2RidzhlbkZhWmtlckFVbTJlQVZkWkU4MFdkVEppdGU5cFhmRERXd0NNNUtuaVhZNEtfX2ctRFU1QjhlU2syUHotZWxKTm5md2xfQVlLNEdGUXhRa0ZmTGVGT1JOZndybXRkNTEwS2ZLUEZGZDJrSVJ1SlFVb3c4WHFYZlV1QURR?oc=5",
+      "source": "Anadolu Ajansı",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2Q3UnBfTzNVWmV0STNpS3R3OW1wanNUTXlsd2N2V2RidzhlbkZhWmtlckFVbTJlQVZkWkU4MFdkVEppdGU5cFhmRERXd0NNNUtuaVhZNEtfX2ctRFU1QjhlU2syUHotZWxKTm5md2xfQVlLNEdGUXhRa0ZmTGVGT1JOZndybXRkNTEwS2ZLUEZGZDJrSVJ1SlFVb3c4WHFYZlV1QURR?oc=5"
+      },
+      "published": "2026-12-15T08:52:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.99151476851852,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "19a83a808f0caf346b4de320",
+      "title": "Oil and gas job surge to follow Hormuz disruption, says IEA - Upstream Online",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObER0dTlDc1NwWmpYelZoUlZmbzJ0azZ4dGNDN29SOXVrY3hET0Z5eExaTnlFZjJWWFg1ODJOQjVWVExPdE8zWVNHTTEwMFp6cWpTS19mUWdiai1sM0djTW9QRWRDei1mTmtMQ0dlemlISG9ON0JUcFJ3Y3dRNzZzX0FVU3NOWlZKcWNIWDVES1A4SF9OWWFSS1lxSXpfbDROcVlmYnN0Uzd0d1Yw?oc=5",
+      "source": "Upstream Online",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObER0dTlDc1NwWmpYelZoUlZmbzJ0azZ4dGNDN29SOXVrY3hET0Z5eExaTnlFZjJWWFg1ODJOQjVWVExPdE8zWVNHTTEwMFp6cWpTS19mUWdiai1sM0djTW9QRWRDei1mTmtMQ0dlemlISG9ON0JUcFJ3Y3dRNzZzX0FVU3NOWlZKcWNIWDVES1A4SF9OWWFSS1lxSXpfbDROcVlmYnN0Uzd0d1Yw?oc=5"
+      },
+      "published": "2026-12-15T08:09:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.93202402777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -251,7 +335,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.962470625,
+        "timeliness": 17.890519398148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -273,6 +357,48 @@
         "b4ba857deebc2b9357a5b2dd",
         "204b7fe60a57a909f1299777",
         "1a3f694bf301348ed2ec037a"
+      ]
+    },
+    {
+      "id": "4befcd18418599cff8a904b4",
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government - www.daily-sun.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mS1ZGUWx1MVktWFNkN2hGSTRyWWcyTDZiYUFfbE5rRFRqT3BXT2g5YnRqelZlVW5obWo2ZG9jRlJxV1dpcWZ4bEdkU3BLZlE?oc=5",
+      "source": "www.daily-sun.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mS1ZGUWx1MVktWFNkN2hGSTRyWWcyTDZiYUFfbE5rRFRqT3BXT2g5YnRqelZlVW5obWo2ZG9jRlJxV1dpcWZ4bEdkU3BLZlE?oc=5"
+      },
+      "published": "2026-12-15T06:50:49.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.822209212962964,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
       ]
     },
     {
@@ -308,7 +434,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.894160439814815,
+        "timeliness": 17.822209212962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -350,7 +476,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.859692847222224,
+        "timeliness": 17.78774162037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -392,7 +518,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.747053958333332,
+        "timeliness": 17.67510273148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -434,7 +560,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.707424328703702,
+        "timeliness": 17.63547310185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -476,7 +602,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.705294699074074,
+        "timeliness": 17.633343472222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -518,7 +644,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.691428958333333,
+        "timeliness": 17.61947773148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -560,7 +686,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.579901180555556,
+        "timeliness": 17.507949953703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -583,7 +709,7 @@
       "published": "2026-12-15T02:54:15.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -602,7 +728,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.565595625,
+        "timeliness": 17.49364439814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -625,7 +751,7 @@
       "published": "2026-12-15T02:24:53.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -644,7 +770,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.524808587962962,
+        "timeliness": 17.45285736111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -670,7 +796,7 @@
       "published": "2026-12-15T02:24:53.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -689,7 +815,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.524808587962962,
+        "timeliness": 17.45285736111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -714,47 +840,6 @@
       "published": "2026-12-15T02:22:15.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.521151180555556,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "fb05d41fc60f624d1807fdce",
-      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
-      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-15T00:33:48.000Z",
-      "query": "global-127",
-      "aliasIds": [],
       "score": 57,
       "priority": "P2",
       "priorityOverride": false,
@@ -774,97 +859,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.370526180555554,
+        "timeliness": 17.449199953703705,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "47eedccca0ca28d3ed48cb9c",
-      "title": "Ukrainian Drone Strikes Hit Critical Defense Hub in Taganrog - Azat TV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5",
-      "source": "Azat TV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5"
-      },
-      "published": "2026-12-15T00:30:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.365248402777777,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "393b34e1e450639faf67b18f",
-      "title": "ASX Preview: Australian Shares to Fall on Oil Surplus Fears; Inghams Group Withdraws Fiscal 2027 Earnings Guidance on Woolworths Disruption - Yahoo Finance Australia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5",
-      "source": "Yahoo Finance Australia",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5"
-      },
-      "published": "2026-12-14T22:59:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.239669699074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
