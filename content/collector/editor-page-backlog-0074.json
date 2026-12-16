@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T21:38:41.224545+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T21:42:54.012Z",
+  "generated": "2026-12-16T21:46:22.099Z",
   "cohort": "backlog",
   "page": 74,
   "pages": 1260,
   "queue": [
+    {
+      "id": "f7db17d18948a2135ad216b0",
+      "title": "Oil Steadies After Two-Day Drop as Middle East Tensions Stoke Supply Disruption Fears - bloomingbit",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZWkgtSHNxSWdycGF1U25QeW8yeEN3aXVRWFBSZXlGZEFEVFB2aHRaTWo4MWY0U3g2X1NocFFtWkdmeU1XVnZKd2ZtSGhLaUhUaUVoeQ?oc=5",
+      "source": "bloomingbit",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZWkgtSHNxSWdycGF1U25QeW8yeEN3aXVRWFBSZXlGZEFEVFB2aHRaTWo4MWY0U3g2X1NocFFtWkdmeU1XVnZKd2ZtSGhLaUhUaUVoeQ?oc=5"
+      },
+      "published": "2026-12-07T00:38:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0.23997930555555413,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
     {
       "id": "f1dbde2c3fdccd2aac1da900",
       "title": "Attacks Strike Commercial Ships Near UAE and Strait of Hormuz - bsinews.id",
@@ -41,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 0.24189576388888767,
+        "timeliness": 0.23706263888889012,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +125,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 0.18515965277777724,
+        "timeliness": 0.18032652777777614,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +167,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 0.06606243055555439,
+        "timeliness": 0.06122930555555328,
         "focus": 0,
         "sourceReliability": null
       },
@@ -170,7 +212,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 0.057127245370370616,
+        "timeliness": 0.05229412037036951,
         "focus": 0,
         "sourceReliability": null
       },
@@ -212,7 +254,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 0.024395763888886535,
+        "timeliness": 0.019562638888888984,
         "focus": 0,
         "sourceReliability": null
       },
@@ -855,47 +897,6 @@
       },
       "signals": [
         "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "dec6d0237c2d9222d619c8d2",
-      "title": "BRG Claims Attacks on Mineral Vehicles and Railway Track",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/brg-claims-attacks-on-mineral-vehicles-and-railway-track/",
-      "source": "TBP",
-      "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/brg-claims-attacks-on-mineral-vehicles-and-railway-track/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-06T14:55:31.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 5
-      },
-      "signals": [
-        "violent-incident",
         "industry"
       ]
     }
