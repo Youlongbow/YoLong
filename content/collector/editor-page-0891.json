@@ -3,51 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T03:41:44.608872+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T03:43:42.794Z",
+  "generated": "2026-12-16T03:47:08.115Z",
   "page": 891,
   "pages": 1501,
   "queue": [
-    {
-      "id": "dba7e1ede49fc3264a1548f6",
-      "title": "Third oil tanker explodes after striking naval mine near Iran's Ghanam Island - Rudaw",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QYXRyT1pnVVMwekxscWRXM1VpYTNjZWZzQXdKWGplV05lLXZxVER2c00xWGg0TlltMmNxY2RZWUI3Yk05eWNBNkNLaldCcC1ocVRBZGxablluSkF3Sm11ZzdCNA?oc=5",
-      "source": "Rudaw",
-      "published": "2026-11-29T20:55:13.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QYXRyT1pnVVMwekxscWRXM1VpYTNjZWZzQXdKWGplV05lLXZxVER2c00xWGg0TlltMmNxY2RZWUI3Yk05eWNBNkNLaldCcC1ocVRBZGxablluSkF3Sm11ZzdCNA?oc=5"
-      },
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
     {
       "id": "864c2fc2bdf2275b8663c53b",
       "title": "Bahamian ultra-luxury vessel MV Emerald Kaia makes maiden call at Mombasa port - Citizen Digital",
@@ -854,6 +813,45 @@
       },
       "signals": [
         "industry"
+      ]
+    },
+    {
+      "id": "ebc92fcb24ccaa8adfc9c2be",
+      "title": "Ukraine live: Kyiv hits Putin’s drone unit as Zelensky says he could accept ceasefire - AOL.co.uk",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81NHdGQk5sTDJPUXc4OUZDbWtGUllvT0FpcnJmZjZlU3h0WG1aQ0hJTEhfZnEyRnIxa1gxWEhDZ0N4MjlOQ2I0TG9qLVZvQXRuQUxhU2tEZXRCSGgyNmZqTERwWDFqeXJiLXVFZGEzdno3d0VDc2IyU3l4T2NlVk0?oc=5",
+      "source": "AOL.co.uk",
+      "sourceHome": "https://www.aol.co.uk",
+      "published": "2026-11-29T18:51:31+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "www.aol.co.uk",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "8b1a61dcea050643e6f77801"
       ]
     }
   ]

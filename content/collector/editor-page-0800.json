@@ -3,50 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T03:41:44.608872+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T03:43:42.794Z",
+  "generated": "2026-12-16T03:47:08.115Z",
   "page": 800,
   "pages": 1501,
   "queue": [
-    {
-      "id": "d2a51deafb92a900c1dacc5f",
-      "title": "Oil trades mixed as Hormuz clashes sustain supply concerns, Brent pares gains",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/oil-trades-mixed-as-hormuz-clashes-sustain-supply-concerns-brent-pares-gains/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/oil-trades-mixed-as-hormuz-clashes-sustain-supply-concerns-brent-pares-gains/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T11:00:31.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
     {
       "id": "0275ae6f9b4402ff4cf5f431",
       "title": "Crude Oil Inventories Surge Past Expectations, Impacting Market Sentiment",
@@ -845,6 +805,47 @@
       },
       "signals": [
         "industry"
+      ]
+    },
+    {
+      "id": "48d04330b9ab648e9cae3ae8",
+      "title": "Advice for Addis: A China Strategy for a Successful African COP - The China-Global South Project",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbUJzSTdSY2VMdkkyN0F6OTVIMk4xWktMcG9BY3pibTBySHJybjVoUUFSUmhCS2tpQVMwYlBlZ1dHT252OEU0S0RQVnBIcTZtN0V2Q0lWY3ozSjM0SmJsbTVpenpUTzNZYzNnTTk1VjBVQWVoNUVSaXhBUUtEWGVQQ0RDTENrQQ?oc=5",
+      "source": "The China-Global South Project",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbUJzSTdSY2VMdkkyN0F6OTVIMk4xWktMcG9BY3pibTBySHJybjVoUUFSUmhCS2tpQVMwYlBlZ1dHT252OEU0S0RQVnBIcTZtN0V2Q0lWY3ozSjM0SmJsbTVpenpUTzNZYzNnTTk1VjBVQWVoNUVSaXhBUUtEWGVQQ0RDTENrQQ?oc=5"
+      },
+      "published": "2026-12-03T10:27:16.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
       ]
     }
   ]
