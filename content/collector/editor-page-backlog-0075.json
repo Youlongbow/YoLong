@@ -1,13 +1,55 @@
 {
-  "collectionRunId": "49738634808",
+  "collectionRunId": "49748254720",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T06:54:00.570847+00:00",
+  "collectionObservedAt": "2026-12-16T07:57:32.517794+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T07:01:13.950Z",
+  "generated": "2026-12-16T07:59:55.179Z",
   "cohort": "backlog",
   "page": 75,
-  "pages": 1216,
+  "pages": 1218,
   "queue": [
+    {
+      "id": "d97ae1ee710a15c345cc508f",
+      "title": "Russian Drone Strike Kills Ukrainian Opera Bassist in Kyiv - Peradaban.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IOTlEMEhEZTB2bjhxYVVEcHZTM2ZIamU2T1ZhVUxZTDRIcTVhLUVuUlNTNVhEcFZIRXNvOW41SXRhNW1oc1Y0RkxONUFrY1FEaVptT0VvdkkwTTROU0lDT21vbHBnUVU?oc=5",
+      "source": "Peradaban.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IOTlEMEhEZTB2bjhxYVVEcHZTM2ZIamU2T1ZhVUxZTDRIcTVhLUVuUlNTNVhEcFZIRXNvOW41SXRhNW1oc1Y0RkxONUFrY1FEaVptT0VvdkkwTTROU0lDT21vbHBnUVU?oc=5"
+      },
+      "published": "2026-12-05T05:57:41.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "33e85b7042c25ef212b14ce4",
       "title": "Drone strike hits humanitarian compound in Sudan, raising fears for aid workers - The EastAfrican",
@@ -958,48 +1000,6 @@
         "5104186cb1cbd7f2647af132",
         "2b34bd58d8d69499d5412e76",
         "ab0330c014bdeed15171c943"
-      ]
-    },
-    {
-      "id": "33c47cc0d756e755bb5c2ac9",
-      "title": "Crude Oil Prices 4 Dec 2026: Hormuz Mine Strikes vs Surplus - CMB News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEwtenhFenhBXzFheVBSdGRvWWNUa1h4ejhsM2Z1eDBidTMwU1FhXzNQdjN2T2FVSnBwZFZ6R29JS1Awd2thS1czckhtQS1pMUU5T0ZKanNseDFZWWpGY1J4M3haaEJOM0Q5R2dYSkxwTXczSFk1eTR3am51QWNjQVNFS0NkOHpuNnlwQQ?oc=5",
-      "source": "CMB News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEwtenhFenhBXzFheVBSdGRvWWNUa1h4ejhsM2Z1eDBidTMwU1FhXzNQdjN2T2FVSnBwZFZ6R29JS1Awd2thS1czckhtQS1pMUU5T0ZKanNseDFZWWpGY1J4M3haaEJOM0Q5R2dYSkxwTXczSFk1eTR3am51QWNjQVNFS0NkOHpuNnlwQQ?oc=5"
-      },
-      "published": "2026-12-04T16:12:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]

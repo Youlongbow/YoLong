@@ -1,13 +1,52 @@
 {
-  "collectionRunId": "49738634808",
+  "collectionRunId": "49748254720",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T06:54:00.570847+00:00",
+  "collectionObservedAt": "2026-12-16T07:57:32.517794+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T07:01:13.950Z",
+  "generated": "2026-12-16T07:59:55.179Z",
   "cohort": "backlog",
   "page": 91,
-  "pages": 1216,
+  "pages": 1218,
   "queue": [
+    {
+      "id": "d4f7610adc6e12b60e280457",
+      "title": "Houthis Claim Strikes on Jeddah Port and 2 Aramco Gas Plants After Ras Isa Operation - https://houseofsaud.com/",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IR3lCaURqZFk0RUVvaEFSMC1WVVhyOUxaYVJCTWpMSXd0dk1fdExtVlJhV3FxU09iVXRGd051UTVJWEQtelIwdVVfcjdyaWFRdlZnZTlWS1lUUG9mcnZOOHdpRTBLSFNiQkxXandn?oc=5",
+      "source": "https://houseofsaud.com/",
+      "published": "2026-12-01T01:43:34.000Z",
+      "query": "global-127",
+      "aliasIds": [
+        "e90f6deba73e37b89332a323"
+      ],
+      "sourceHome": "https://houseofsaud.com",
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "houseofsaud.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
     {
       "id": "f39ebde8b698ad294c0cc3f6",
       "title": "Gasoline shortages return to Russia amid renewed Ukrainian strikes on oil refineries - Meduza",
@@ -980,48 +1019,6 @@
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "43378878a62aec169a09c081",
-      "title": "Russia Launches Overnight Drone Strikes on Ukrainian Energy Facilities, Defence Sites and Black Sea Vessel - Aviamost",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzVkcHRXNk5pZ1FGR1RDSDZWNWdvbldMZktndENNM2Z0ejl4UTdUYUFnZ25UQjdkdlAwbXpteEVqQUtwQTU0QUhEbHctdlBqR04xUXZldW05dW5hZ3hGdkFDOEVJS28wb3F6UG84TDZoam5maGRadUdhaXlPR0w3aE9LaF9yOTU0Tmo0bUVEejVUNDhSWGdRX01WTGJvUGE2WHFVandHRC13WG1admxPejdFaFdVVW9oUmVsaEZMejJ2eEFN?oc=5",
-      "source": "Aviamost",
-      "published": "2026-11-30T15:03:57.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzVkcHRXNk5pZ1FGR1RDSDZWNWdvbldMZktndENNM2Z0ejl4UTdUYUFnZ25UQjdkdlAwbXpteEVqQUtwQTU0QUhEbHctdlBqR04xUXZldW05dW5hZ3hGdkFDOEVJS28wb3F6UG84TDZoam5maGRadUdhaXlPR0w3aE9LaF9yOTU0Tmo0bUVEejVUNDhSWGdRX01WTGJvUGE2WHFVandHRC13WG1admxPejdFaFdVVW9oUmVsaEZMejJ2eEFN?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
