@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "49899337853",
+  "collectionRunId": "49910940096",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T20:40:25.622187+00:00",
+  "collectionObservedAt": "2026-12-16T21:38:41.224545+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T20:48:39.700Z",
+  "generated": "2026-12-16T21:42:54.012Z",
   "page": 9,
-  "pages": 1590,
+  "pages": 1593,
   "queue": [
     {
       "id": "e6d071c5f552bbb7c00e5049",
@@ -972,7 +972,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.935982962962962,
+        "timeliness": 8.860506875,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1058,7 +1058,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.850404259259259,
+        "timeliness": 7.774928171296295,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1131,47 +1131,6 @@
       ]
     },
     {
-      "id": "45456b9f13601416086277ef",
-      "title": "Govt says Reko Diq attack planned in Afghanistan as Senate adopts resolution condemning incident",
-      "discoveryUrl": "https://www.dawn.com/news/2049669/govt-says-reko-diq-attack-planned-in-afghanistan-as-senate-adopts-resolution-condemning-incident",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2049669/govt-says-reko-diq-attack-planned-in-afghanistan-as-senate-adopts-resolution-condemning-incident",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-07T15:19:13.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 48,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 1.5432283333333352,
-        "focus": 15,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ]
-    },
-    {
       "id": "5851c8c0e378bd81638386b5",
       "title": "TRAC Review and Assessment of Impact of Reko Diq Attack - Security Risks Asia",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXA1aEpER3FUVElUM2RDYS1WbzhJRnJ0LWN3VGFaSGMwTkFMdF9aTTJneFp0Y2NQVUd5TXZrTjF2M0Ywa0pTT0lTSm1IdTh1LVFQazJsZDFwSDFNeldUWmJRRFlFTGZ4TmRFV1RnWmpubFlXTFItM0ZQRXc3dzFJcWxJb3NQR1B5Z2VYdTZ6czBNdzJUMkE?oc=5",
@@ -1204,7 +1163,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.281654259259261,
+        "timeliness": 7.206178171296296,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1246,7 +1205,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.600126481481482,
+        "timeliness": 6.5246503935185185,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1294,7 +1253,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.594478333333333,
+        "timeliness": 6.5190022453703715,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1307,6 +1266,47 @@
       ],
       "similarHeadlineIds": [
         "0cf34e40e72f2f04e513ce9f"
+      ]
+    },
+    {
+      "id": "45456b9f13601416086277ef",
+      "title": "Govt says Reko Diq attack planned in Afghanistan as Senate adopts resolution condemning incident",
+      "discoveryUrl": "https://www.dawn.com/news/2049669/govt-says-reko-diq-attack-planned-in-afghanistan-as-senate-adopts-resolution-condemning-incident",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049669/govt-says-reko-diq-attack-planned-in-afghanistan-as-senate-adopts-resolution-condemning-incident",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-07T15:19:13.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 1.4677522453703702,
+        "focus": 15,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
       ]
     },
     {
@@ -1341,7 +1341,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.49401537037037,
+        "timeliness": 1.4185392824074086,
         "focus": 15,
         "sourceReliability": 6
       },
@@ -1425,7 +1425,6 @@
         "1f673ea023015e6a73d38e48",
         "7d076160e5bb12bf5412fc78",
         "653f6620d2e548dfd0992b07",
-        "b0b14abac1832257a998a344",
         "999ff0426baa0bb3c8dabed1",
         "1baf55ca027ef3faa616439f",
         "f0ee9ec7af296b284f15918a",
@@ -1459,6 +1458,7 @@
         "b22ac6ce925805f00a4ec498",
         "66d24f406159ac6344883ec3",
         "1776fdd8f52461efcb90a9c5",
+        "b0b14abac1832257a998a344",
         "f0ddae43c2c3c57b003b29c8",
         "4c8f51e5cbaabba133726237",
         "a6c11d35f89abb8e60c8ce87",
@@ -1583,7 +1583,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.4751496296296303,
+        "timeliness": 1.3996735416666688,
         "focus": 15,
         "sourceReliability": 6
       },
@@ -1624,48 +1624,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.3186681481481486,
-        "focus": 15,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "76536adeb7afc132908e32bf",
-      "title": "Reko Diq attack",
-      "discoveryUrl": "https://www.dawn.com/news/2049575/reko-diq-attack",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2049575/reko-diq-attack",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-07T03:35:15.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0.5654968518518508,
+        "timeliness": 1.2431920601851836,
         "focus": 15,
         "sourceReliability": 6
       },
@@ -1707,7 +1666,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.901145,
+        "timeliness": 5.825668912037038,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1749,7 +1708,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.800682037037037,
+        "timeliness": 5.725205949074073,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1791,7 +1750,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.742001481481481,
+        "timeliness": 5.666525393518519,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1839,7 +1798,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.742001481481481,
+        "timeliness": 5.666525393518519,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1887,7 +1846,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.633737592592594,
+        "timeliness": 5.558261504629629,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1904,6 +1863,47 @@
         "4fd0e0e2fdb1062a40c5267d",
         "9606529864a19f6c4b98c2d2",
         "1360f8c41b33d5bc9c039ac0"
+      ]
+    },
+    {
+      "id": "76536adeb7afc132908e32bf",
+      "title": "Reko Diq attack",
+      "discoveryUrl": "https://www.dawn.com/news/2049575/reko-diq-attack",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049575/reko-diq-attack",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-07T03:35:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0.4900207638888894,
+        "focus": 15,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
       ]
     },
     {
