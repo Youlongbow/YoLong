@@ -1,13 +1,280 @@
 {
-  "collectionRunId": "49728324862",
+  "collectionRunId": "49738634808",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T05:41:56.422904+00:00",
+  "collectionObservedAt": "2026-12-16T06:54:00.570847+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T05:47:53.635Z",
+  "generated": "2026-12-16T06:57:40.253Z",
   "cohort": "rolling",
   "page": 25,
-  "pages": 208,
+  "pages": 211,
   "queue": [
+    {
+      "id": "36e69321e2225d4643734a3a",
+      "title": "Iran claims drone attack on Kuwaiti airbase",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T05:35:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.886812962962964,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "78f256beee1737020f5858de",
+        "42dd356eed32428152ed8201",
+        "23ba7488cf7130b5d45794af"
+      ]
+    },
+    {
+      "id": "23ba7488cf7130b5d45794af",
+      "title": "Iran claims drone attack on Kuwaiti airbase - Yahoo",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3FfVTNnZ1BDcVJ1aTE5TDh5YnhiTnQwb1Z6Tk9rc3A0U2Y0ZnNYRXBBbFJMMG9SbUNSREFYakdqWGYtSUl1UFIzeGoyRkZ2aTdtTEd2TUR4NGNLU3k1eGx5TmJTazNuQzV6YnNxaE1IM2g0NVFjU1o4UWZPaHlFTC1ZbjJNaDJGcG9ZQ1J6VkZCUkE?oc=5",
+      "source": "Yahoo",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3FfVTNnZ1BDcVJ1aTE5TDh5YnhiTnQwb1Z6Tk9rc3A0U2Y0ZnNYRXBBbFJMMG9SbUNSREFYakdqWGYtSUl1UFIzeGoyRkZ2aTdtTEd2TUR4NGNLU3k1eGx5TmJTazNuQzV6YnNxaE1IM2g0NVFjU1o4UWZPaHlFTC1ZbjJNaDJGcG9ZQ1J6VkZCUkE?oc=5"
+      },
+      "published": "2026-12-14T05:35:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.886072222222221,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "42dd356eed32428152ed8201",
+        "36e69321e2225d4643734a3a",
+        "9b1eb2a1bfc291ea61fc09b8"
+      ]
+    },
+    {
+      "id": "9b1eb2a1bfc291ea61fc09b8",
+      "title": "Iran claims drone attack on Kuwaiti airbase - Yahoo News Canada",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82T3BHVXJReFMzS3E4UmdOZVEtaXlyTnUwMnNNRkpfczRHRUVoM2FWY0ttdmZDZ0diRWwtYnp3WEVpZWN5LUNFa3RRdVNYYnRmV3oyRU5YdUNkVVpFMVZuVFI0MnJmdzdvbHBwdXl2aktFUW45RXN1dVRiX2ZGUQ?oc=5",
+      "source": "Yahoo News Canada",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82T3BHVXJReFMzS3E4UmdOZVEtaXlyTnUwMnNNRkpfczRHRUVoM2FWY0ttdmZDZ0diRWwtYnp3WEVpZWN5LUNFa3RRdVNYYnRmV3oyRU5YdUNkVVpFMVZuVFI0MnJmdzdvbHBwdXl2aktFUW45RXN1dVRiX2ZGUQ?oc=5"
+      },
+      "published": "2026-12-14T05:35:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.886072222222221,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "23ba7488cf7130b5d45794af"
+      ]
+    },
+    {
+      "id": "d0b01a664cd06e2e82776b5b",
+      "title": "Drones attacked plant in Russia’s Voronezh: one of its workshops is on fire. VIDEO - Цензор.НЕТ",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMHJ1R3d1MzlBb0g2QXpPY2tKZlBYWVpjQkZOcG00RkNfa0RoSk9Kb2ZlQWJsREU1VmM3cHJaQWIwNk1ITXNyT0hnaVQxUmVMbXdBR3lTLV94VFpEWWs2UHRIZHJENFhsSnd5UkhLSnVwdXlqVTRHVUJfUlJjXzBfRVJIeHB3ZWo5WTBDS1NhSE5vSEdpa0NsNGFQTDlMeTFqeERLVHJCMjhyV2FJNVE?oc=5",
+      "source": "Цензор.НЕТ",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMHJ1R3d1MzlBb0g2QXpPY2tKZlBYWVpjQkZOcG00RkNfa0RoSk9Kb2ZlQWJsREU1VmM3cHJaQWIwNk1ITXNyT0hnaVQxUmVMbXdBR3lTLV94VFpEWWs2UHRIZHJENFhsSnd5UkhLSnVwdXlqVTRHVUJfUlJjXzBfRVJIeHB3ZWo5WTBDS1NhSE5vSEdpa0NsNGFQTDlMeTFqeERLVHJCMjhyV2FJNVE?oc=5"
+      },
+      "published": "2026-12-14T05:34:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.884683333333333,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "92207cccfdd6ceaa516501e5",
+      "title": "Six soldiers killed in drone attack near Colombia-Venezuela border - شبكة تواصل الإخبارية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94YXVVaHZ3VVY0dVJ4S0ZlMVVxcUljZzlsWUItY2pDZU9hOXRaZWVpWkdkUGQ4Z3V4NmI1eXB2U3ZjX0FaNkdrVkdVeWY2aDZlclRN?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94YXVVaHZ3VVY0dVJ4S0ZlMVVxcUljZzlsWUItY2pDZU9hOXRaZWVpWkdkUGQ4Z3V4NmI1eXB2U3ZjX0FaNkdrVkdVeWY2aDZlclRN?oc=5"
+      },
+      "published": "2026-12-14T05:28:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.877137037037038,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "0b787814f6bfb1fd5ac5079d",
+      "title": "Chemical Plant Catches Fire In Russia's Voronezh After Drone Attack Media - Mena FN",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3B4QUZHTHVpbEVGMWZlYVdnN0NhdVlNQTk5UXpXVnBqd3A0SmdYSmZfbnBuQXhjUExCOGJqX2VlTk44c0pTSm1FbmFkcGRWTVhyanFuWlRWYlllLVcxS1RkQTdQR0F4b05FMWFtZWp4OUVEajdqcEItSUJIcHg5MmhGNF9vYUFZTk12ajZoMkxOdzhpYUt0clROaXY1RlBYUkFqYQ?oc=5",
+      "source": "Mena FN",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3B4QUZHTHVpbEVGMWZlYVdnN0NhdVlNQTk5UXpXVnBqd3A0SmdYSmZfbnBuQXhjUExCOGJqX2VlTk44c0pTSm1FbmFkcGRWTVhyanFuWlRWYlllLVcxS1RkQTdQR0F4b05FMWFtZWp4OUVEajdqcEItSUJIcHg5MmhGNF9vYUFZTk12ajZoMkxOdzhpYUt0clROaXY1RlBYUkFqYQ?oc=5"
+      },
+      "published": "2026-12-14T05:25:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.873271296296295,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "9b279b29fd856584c8ad4a03"
+      ]
+    },
     {
       "id": "8c4e66959ab40f5e5d1aa499",
       "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - KFOR",
@@ -41,7 +308,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.964382199074073,
+        "timeliness": 15.867808333333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +350,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.961859050925927,
+        "timeliness": 15.865285185185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +392,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.958479421296296,
+        "timeliness": 15.861905555555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -175,7 +442,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.956766458333334,
+        "timeliness": 15.860192592592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -217,7 +484,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.934868310185184,
+        "timeliness": 15.838294444444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -262,7 +529,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.91792386574074,
+        "timeliness": 15.821349999999999,
         "focus": 10,
         "sourceReliability": null
       },
@@ -307,7 +574,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.891743310185184,
+        "timeliness": 15.795169444444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -349,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.85493775462963,
+        "timeliness": 15.758363888888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -398,7 +665,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.851419236111111,
+        "timeliness": 15.75484537037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -446,7 +713,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.851419236111111,
+        "timeliness": 15.75484537037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -494,7 +761,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.831882199074073,
+        "timeliness": 15.735308333333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -536,7 +803,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.793039606481482,
+        "timeliness": 15.696465740740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -590,7 +857,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.78820164351852,
+        "timeliness": 15.691627777777779,
         "focus": 10,
         "sourceReliability": null
       },
@@ -605,8 +872,8 @@
         "2e53ccf73a2d1a3626b65984",
         "48ab7c1ec10301415166e111",
         "54c3442aed9c39e5282c45f9",
-        "9b6c1f4ed1bdbb3afe8b605d",
         "6467b449c57ea99bed9fe45c",
+        "9b6c1f4ed1bdbb3afe8b605d",
         "a7a9ab2f5e342d6c1bec4da3",
         "efe585841b13cf39444228c0",
         "0d86c8289dbe2f3e84dfa214",
@@ -666,270 +933,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.783386828703705,
+        "timeliness": 15.686812962962964,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0d2763480a7ec7467f3154e3",
-      "title": "Six Soldiers Killed in Drone Attack Near Colombia-Venezuela Border - TVC News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnZZU0p0NllsRFIwaXNWaXZCM2VxNHdZMXVhVW5sYVJHbUhZTjdKNjYwM3hVV05qeFlhaS1qUi1KV3M2dGtydGt4TnBNU0NOT0EydGsyekdUQnREMzl6c2NUS1B2dEpuM2ZsR1gxalR5NVVWYTlRUTgyd21CalE5eS1Oa2YtdWlpeTNvS2xvcS1aVTBt?oc=5",
-      "source": "TVC News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnZZU0p0NllsRFIwaXNWaXZCM2VxNHdZMXVhVW5sYVJHbUhZTjdKNjYwM3hVV05qeFlhaS1qUi1KV3M2dGtydGt4TnBNU0NOT0EydGsyekdUQnREMzl6c2NUS1B2dEpuM2ZsR1gxalR5NVVWYTlRUTgyd21CalE5eS1Oa2YtdWlpeTNvS2xvcS1aVTBt?oc=5"
-      },
-      "published": "2026-12-14T03:11:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.782646087962963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "fd3802b8ddddf3b2bb0409db",
-      "title": "Tanker struck in Hormuz as Kuwait responds to hostile drone attacks - Arab News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcHRlb1hmd1daX0xJX1VhWFV2d3ZRaWhhRlp4ay14QmVDUUN6d3ZqemVXNWNrRHdKN0puVVJmWW5aM0R1NG54bUVhU01oY2NYX2lZVXFsYkZHUlplWENraFF2ZERmWlFfSzNVSTlQWTZ4a0VUYUNocWh5LThPc25VOFplNnF6WF9mWExWMTVQeTZYOEE3VnZrd3hteFZNOFlEdW5FUzBBaDBzT1ZWVmZhS1d3?oc=5",
-      "source": "Arab News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcHRlb1hmd1daX0xJX1VhWFV2d3ZRaWhhRlp4ay14QmVDUUN6d3ZqemVXNWNrRHdKN0puVVJmWW5aM0R1NG54bUVhU01oY2NYX2lZVXFsYkZHUlplWENraFF2ZERmWlFfSzNVSTlQWTZ4a0VUYUNocWh5LThPc25VOFplNnF6WF9mWExWMTVQeTZYOEE3VnZrd3hteFZNOFlEdW5FUzBBaDBzT1ZWVmZhS1d3?oc=5"
-      },
-      "published": "2026-12-14T03:06:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.776257199074074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "4b833f33d48656428ee2b2f1"
-      ]
-    },
-    {
-      "id": "4b833f33d48656428ee2b2f1",
-      "title": "Tanker struck in Hormuz as Kuwait responds to hostile drone attacks - Arab News PK",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNemFYZkRjblc5MFpJY0FzbXdyeG1Gb2dsWDNJaEhiS0JjMmRiYXV4bjRPUEVoYjFTTzZzODlGV0M5bmh1d29tT0VjTUpabEV1Z0VVQTFFM2ZMQ3F1Mlc3Q0hpMFRsSVM4c1JIN2d6bnFoMXFiY1kwdG9RaU1EaVR0TGM4MnFHRDNDQkQyWll0Um5LTF9Bb2dmekVxMUdZLTJVN1JDeC1tMVpSajBocUUyeA?oc=5",
-      "source": "Arab News PK",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNemFYZkRjblc5MFpJY0FzbXdyeG1Gb2dsWDNJaEhiS0JjMmRiYXV4bjRPUEVoYjFTTzZzODlGV0M5bmh1d29tT0VjTUpabEV1Z0VVQTFFM2ZMQ3F1Mlc3Q0hpMFRsSVM4c1JIN2d6bnFoMXFiY1kwdG9RaU1EaVR0TGM4MnFHRDNDQkQyWll0Um5LTF9Bb2dmekVxMUdZLTJVN1JDeC1tMVpSajBocUUyeA?oc=5"
-      },
-      "published": "2026-12-14T03:05:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.775655347222223,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "fd3802b8ddddf3b2bb0409db"
-      ]
-    },
-    {
-      "id": "ef220d8b15a77e6f8aa635c6",
-      "title": "Houthis claim attacks on oil facilities in Saudi Arabia - Operativ Məlumat Mərkəzi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmFTUjlDdUQxeW5ZcTFqMDBSeE9yWF9GVDQ5VDV5LWU0WjVZaFp6bDIwS0Rka09JWlF1TDlINDRjSGxYY0s5VHIyclUzVk5pZTh3UnFoR1FmWFNVeWppV2IwNWhhNzlhOUtUQjJvcXRTYkhYZDNWVmRHdU9jSTJ5bk83S3MwSGFDQnlKQ1QtY19HZFZTVFE?oc=5",
-      "source": "Operativ Məlumat Mərkəzi",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmFTUjlDdUQxeW5ZcTFqMDBSeE9yWF9GVDQ5VDV5LWU0WjVZaFp6bDIwS0Rka09JWlF1TDlINDRjSGxYY0s5VHIyclUzVk5pZTh3UnFoR1FmWFNVeWppV2IwNWhhNzlhOUtUQjJvcXRTYkhYZDNWVmRHdU9jSTJ5bk83S3MwSGFDQnlKQ1QtY19HZFZTVFE?oc=5"
-      },
-      "published": "2026-12-14T02:47:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.749984050925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "ef14983f039da9b68fe0a229",
-      "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news - WOWK 13 News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMNIB1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMA?oc=5",
-      "source": "WOWK 13 News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMNIB1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMA?oc=5"
-      },
-      "published": "2026-12-14T02:40:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.739752569444445,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a848bdd7b5b81fcf991dec2c",
-      "title": "Forty Indian coal miners feared trapped after mine explosion",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-14T02:15:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 15.705516458333333,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]
