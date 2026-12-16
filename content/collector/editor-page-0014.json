@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "49824318167",
+  "collectionRunId": "49835626366",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T14:50:49.068742+00:00",
+  "collectionObservedAt": "2026-12-16T15:41:35.637013+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T14:59:08.842Z",
+  "generated": "2026-12-16T15:44:21.171Z",
   "page": 14,
-  "pages": 1554,
+  "pages": 1560,
   "queue": [
     {
       "id": "9a00a61f0730c7fe84a32129",
@@ -935,7 +935,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.112821296296296,
+        "timeliness": 18.049813680555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -982,7 +982,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.111362962962964,
+        "timeliness": 18.048355347222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1029,7 +1029,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.285668518518518,
+        "timeliness": 11.222660902777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1096,7 +1096,7 @@
       "published": "2026-12-15T21:33:24.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 74,
+      "score": 73,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -1115,7 +1115,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.54842314814815,
+        "timeliness": 18.48541553240741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1157,7 +1157,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.19925648148148,
+        "timeliness": 16.13624886574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1200,7 +1200,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.773747222222223,
+        "timeliness": 15.710739606481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1242,13 +1242,56 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.642844444444446,
+        "timeliness": 15.579836828703705,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "72949dc5a8d494296c906f0c",
+      "title": "Iraq calls drone strikes on Basra tankers an attempt to disrupt oil exports - The Jerusalem Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GMFh0SDdueloxYXRFMHd1cHQybmxYWXhLRG1ETF9VWDFlZ1B1dGpNMllaVFgwSFF0YmI5SnB6YXF4cGRVNElDakRacVZTQm1EdXZ2ZGNXcGVXbldp?oc=5",
+      "source": "The Jerusalem Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GMFh0SDdueloxYXRFMHd1cHQybmxYWXhLRG1ETF9VWDFlZ1B1dGpNMllaVFgwSFF0YmI5SnB6YXF4cGRVNElDakRacVZTQm1EdXZ2ZGNXcGVXbldp?oc=5"
+      },
+      "published": "2026-12-16T15:23:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.971156273148146,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
         "drone-attack-lead"
       ]
     },
@@ -1285,7 +1328,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.98578425925926,
+        "timeliness": 19.922776643518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1328,7 +1371,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.941015740740742,
+        "timeliness": 19.878008125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1371,7 +1414,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.689557407407406,
+        "timeliness": 19.626549791666665,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1385,48 +1428,6 @@
       ],
       "similarHeadlineIds": [
         "b9df0cec0f563dc5a0913516"
-      ]
-    },
-    {
-      "id": "f7142c8ea5015478bf8240c2",
-      "title": "British intel warns of rising Russian hybrid warfare across Europe: ‘Espionage, sabotage, assassinations’ - The Week",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYXBRZkRHWTUxeVlDSmM5Qk0zOXc2UFl1RE1CSlpJRHVDRVRSS2w3akRMMWIxQ0JKd2FGc2lBZGluNDBoa05OZk42Qm5pSnlmQUxZeTBnUWZOZ2kxRFBwVmxzSW9PX2pMYV94NW1pNGlacW85T2FnWTBNRHBJc0lCemtQTUVSZ3d5U09MbVVqRDM1d3JuTmMyZVh3UXdRc1JVNGpUTmVEbmtOQTlYYkd0V2F0NF9SSWYtQXUtUW5yTUNJck94ZzVhY1Fhbm50UnlUV210SWpRQmZtYjhHTHJmMW5Oa3TSAeoBQVVfeXFMTXp3Wm1wT1ZfcjF6R1NZMDdtYl9NN0RGRkY2V0tsMDJQTkRpQlUyQ0I0cE5uOFdvcEVqYkduMmE5bjN2TG5OQVktOV9Odkc3SEZ0WC1mdzBQX3kxamtTX0o4Rm16cFphRUV2bGpMa1Z0cmZZcGJyOWQ2b3kxNTB3M2N0Uld0TVE4dGpnUmFaLWsxNkNaR3RqQzNOekJoWXpuYTdSaG96SFkwdGpxczJBWHpzNUtkSkpZMWtDLVVTcTZXSU9tSGJ3dTYteVhKbC1sTzdGdEJ1dGRMMlhjdjQ5ay1Rd2hCUmZrV2NR?oc=5",
-      "source": "The Week",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYXBRZkRHWTUxeVlDSmM5Qk0zOXc2UFl1RE1CSlpJRHVDRVRSS2w3akRMMWIxQ0JKd2FGc2lBZGluNDBoa05OZk42Qm5pSnlmQUxZeTBnUWZOZ2kxRFBwVmxzSW9PX2pMYV94NW1pNGlacW85T2FnWTBNRHBJc0lCemtQTUVSZ3d5U09MbVVqRDM1d3JuTmMyZVh3UXdRc1JVNGpUTmVEbmtOQTlYYkd0V2F0NF9SSWYtQXUtUW5yTUNJck94ZzVhY1Fhbm50UnlUV210SWpRQmZtYjhHTHJmMW5Oa3TSAeoBQVVfeXFMTXp3Wm1wT1ZfcjF6R1NZMDdtYl9NN0RGRkY2V0tsMDJQTkRpQlUyQ0I0cE5uOFdvcEVqYkduMmE5bjN2TG5OQVktOV9Odkc3SEZ0WC1mdzBQX3kxamtTX0o4Rm16cFphRUV2bGpMa1Z0cmZZcGJyOWQ2b3kxNTB3M2N0Uld0TVE4dGpnUmFaLWsxNkNaR3RqQzNOekJoWXpuYTdSaG96SFkwdGpxczJBWHpzNUtkSkpZMWtDLVVTcTZXSU9tSGJ3dTYteVhKbC1sTzdGdEJ1dGRMMlhjdjQ5ay1Rd2hCUmZrV2NR?oc=5"
-      },
-      "published": "2026-12-14T06:53:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 15.326548148148149,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "operational-disruption"
       ]
     }
   ]
