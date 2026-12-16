@@ -1,13 +1,137 @@
 {
-  "collectionRunId": "49778769222",
+  "collectionRunId": "49788611472",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T10:49:41.273802+00:00",
+  "collectionObservedAt": "2026-12-16T11:44:57.663899+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T10:56:18.382Z",
+  "generated": "2026-12-16T11:48:16.126Z",
   "cohort": "rolling",
   "page": 4,
-  "pages": 221,
+  "pages": 223,
   "queue": [
+    {
+      "id": "262b8360bf4e63d84e29443a",
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-15T02:22:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.214715671296297,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "fb05d41fc60f624d1807fdce",
+      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-15T00:33:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.064090671296295,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "47eedccca0ca28d3ed48cb9c",
+      "title": "Ukrainian Drone Strikes Hit Critical Defense Hub in Taganrog - Azat TV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5",
+      "source": "Azat TV",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5"
+      },
+      "published": "2026-12-15T00:30:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.058812893518517,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "393b34e1e450639faf67b18f",
       "title": "ASX Preview: Australian Shares to Fall on Oil Surplus Fears; Inghams Group Withdraws Fiscal 2027 Earnings Guidance on Woolworths Disruption - Yahoo Finance Australia",
@@ -41,7 +165,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.005306319444443,
+        "timeliness": 16.933234189814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +207,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.974010023148146,
+        "timeliness": 16.901937893518518,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +249,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.959912800925927,
+        "timeliness": 16.887840671296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +291,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.84123224537037,
+        "timeliness": 16.76916011574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -209,7 +333,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.75310724537037,
+        "timeliness": 16.68103511574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -257,7 +381,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.713824837962964,
+        "timeliness": 16.641752708333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -299,7 +423,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.71282946759259,
+        "timeliness": 16.640757337962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -341,7 +465,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.690028541666667,
+        "timeliness": 16.61795641203704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -383,7 +507,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.60171835648148,
+        "timeliness": 16.529646226851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -393,6 +517,7 @@
       ],
       "crossLanguageReviewIds": [
         "6296b66ea08c60e6e8b0bcd3",
+        "505874482f7679bc1a9b8fba",
         "0d3da6136ad1191144cfbcc9",
         "4061b0d40bfc4cd3fb03e42e",
         "fd80430646e92ba0a6b9706d",
@@ -408,90 +533,6 @@
         "b4ba857deebc2b9357a5b2dd",
         "204b7fe60a57a909f1299777",
         "1a3f694bf301348ed2ec037a"
-      ]
-    },
-    {
-      "id": "e0710528dd796151c8a235d9",
-      "title": "Yemen: 7 killed in Saudi strike on Hodeida hospital - Nessma TV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeF83cldRZThVenpuaHk0NFNaUngxdmxEWjJzaFcxblB4LWVadTAycjNIbFFPQ25lU2VFSU5abDZWNW9VcXJQOWVfdkd6TmxZUHlNQjB4RUNYWjBGd0ZIc1JqVjNNVEdHaDVfNWRvZ3ByTGptcXBCNGE0V1QzQk1aNkZOR3VTMmdXQ1A4YXdLM1JXNXcwNEZxRdIBngFBVV95cUxNUkkzaDhqcnlZbUxLOGdFTjR6b0hlaC1CVS1NSkJOLVczZVBhUGl2Z242Mk5CeGZTVjFWYzNoOFNkb3NsMWVJUWlmTlVYQXN1MWp6NnZYVDdKYm9tdE5YTXl0TENYMGNnNWdZYXhScHNYcDR4TXBEbjQydlU4V0UzZ2E0WkE5YVd2RlRkSFdITnVXeDN5Z0F0ZXVmb2ROdw?oc=5",
-      "source": "Nessma TV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeF83cldRZThVenpuaHk0NFNaUngxdmxEWjJzaFcxblB4LWVadTAycjNIbFFPQ25lU2VFSU5abDZWNW9VcXJQOWVfdkd6TmxZUHlNQjB4RUNYWjBGd0ZIc1JqVjNNVEdHaDVfNWRvZ3ByTGptcXBCNGE0V1QzQk1aNkZOR3VTMmdXQ1A4YXdLM1JXNXcwNEZxRdIBngFBVV95cUxNUkkzaDhqcnlZbUxLOGdFTjR6b0hlaC1CVS1NSkJOLVczZVBhUGl2Z242Mk5CeGZTVjFWYzNoOFNkb3NsMWVJUWlmTlVYQXN1MWp6NnZYVDdKYm9tdE5YTXl0TENYMGNnNWdZYXhScHNYcDR4TXBEbjQydlU4V0UzZ2E0WkE5YVd2RlRkSFdITnVXeDN5Z0F0ZXVmb2ROdw?oc=5"
-      },
-      "published": "2026-12-14T17:45:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 16.56838502314815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "8999892e54fc8e095aa357f3",
-      "title": "Senators Press Army Nominee Over Kuwait Drone Strike Review - Legis1",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SdE1YYkFVcDRQX3dTOHJUQ2R4ZXpfeVU4UGhMU2FVakJDdHAzdEM5bkEzVVBydmhtcmh5bmI2c0JtekJGdmJ4UjVpX0d2anRoempWX3pxbUJobVZyV0pCWUh6UG5TWUI4cGlfaWhWXzhsX2tfQnZTckhvTQ?oc=5",
-      "source": "Legis1",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SdE1YYkFVcDRQX3dTOHJUQ2R4ZXpfeVU4UGhMU2FVakJDdHAzdEM5bkEzVVBydmhtcmh5bmI2c0JtekJGdmJ4UjVpX0d2anRoempWX3pxbUJobVZyV0pCWUh6UG5TWUI4cGlfaWhWXzhsX2tfQnZTckhvTQ?oc=5"
-      },
-      "published": "2026-12-14T17:03:33.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 16.510815578703703,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     },
     {
@@ -526,7 +567,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.784843356481481,
+        "timeliness": 15.712771226851853,
         "focus": 10,
         "sourceReliability": 6
       },
@@ -537,6 +578,90 @@
       "similarHeadlineIds": [
         "f07105efea0b0ac5d681ae8b",
         "253626fbae40e2768675b712"
+      ]
+    },
+    {
+      "id": "e0710528dd796151c8a235d9",
+      "title": "Yemen: 7 killed in Saudi strike on Hodeida hospital - Nessma TV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeF83cldRZThVenpuaHk0NFNaUngxdmxEWjJzaFcxblB4LWVadTAycjNIbFFPQ25lU2VFSU5abDZWNW9VcXJQOWVfdkd6TmxZUHlNQjB4RUNYWjBGd0ZIc1JqVjNNVEdHaDVfNWRvZ3ByTGptcXBCNGE0V1QzQk1aNkZOR3VTMmdXQ1A4YXdLM1JXNXcwNEZxRdIBngFBVV95cUxNUkkzaDhqcnlZbUxLOGdFTjR6b0hlaC1CVS1NSkJOLVczZVBhUGl2Z242Mk5CeGZTVjFWYzNoOFNkb3NsMWVJUWlmTlVYQXN1MWp6NnZYVDdKYm9tdE5YTXl0TENYMGNnNWdZYXhScHNYcDR4TXBEbjQydlU4V0UzZ2E0WkE5YVd2RlRkSFdITnVXeDN5Z0F0ZXVmb2ROdw?oc=5",
+      "source": "Nessma TV",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeF83cldRZThVenpuaHk0NFNaUngxdmxEWjJzaFcxblB4LWVadTAycjNIbFFPQ25lU2VFSU5abDZWNW9VcXJQOWVfdkd6TmxZUHlNQjB4RUNYWjBGd0ZIc1JqVjNNVEdHaDVfNWRvZ3ByTGptcXBCNGE0V1QzQk1aNkZOR3VTMmdXQ1A4YXdLM1JXNXcwNEZxRdIBngFBVV95cUxNUkkzaDhqcnlZbUxLOGdFTjR6b0hlaC1CVS1NSkJOLVczZVBhUGl2Z242Mk5CeGZTVjFWYzNoOFNkb3NsMWVJUWlmTlVYQXN1MWp6NnZYVDdKYm9tdE5YTXl0TENYMGNnNWdZYXhScHNYcDR4TXBEbjQydlU4V0UzZ2E0WkE5YVd2RlRkSFdITnVXeDN5Z0F0ZXVmb2ROdw?oc=5"
+      },
+      "published": "2026-12-14T17:45:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 56,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 16.496312893518517,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "8999892e54fc8e095aa357f3",
+      "title": "Senators Press Army Nominee Over Kuwait Drone Strike Review - Legis1",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SdE1YYkFVcDRQX3dTOHJUQ2R4ZXpfeVU4UGhMU2FVakJDdHAzdEM5bkEzVVBydmhtcmh5bmI2c0JtekJGdmJ4UjVpX0d2anRoempWX3pxbUJobVZyV0pCWUh6UG5TWUI4cGlfaWhWXzhsX2tfQnZTckhvTQ?oc=5",
+      "source": "Legis1",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SdE1YYkFVcDRQX3dTOHJUQ2R4ZXpfeVU4UGhMU2FVakJDdHAzdEM5bkEzVVBydmhtcmh5bmI2c0JtekJGdmJ4UjVpX0d2anRoempWX3pxbUJobVZyV0pCWUh6UG5TWUI4cGlfaWhWXzhsX2tfQnZTckhvTQ?oc=5"
+      },
+      "published": "2026-12-14T17:03:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 56,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 16.438743449074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -572,7 +697,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.489889652777777,
+        "timeliness": 16.41781752314815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -614,7 +739,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.421347986111112,
+        "timeliness": 16.349275856481484,
         "focus": 0,
         "sourceReliability": null
       },
@@ -656,7 +781,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.313084097222223,
+        "timeliness": 16.24101196759259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -698,7 +823,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.29882483796296,
+        "timeliness": 16.226752708333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -740,139 +865,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.270167430555556,
+        "timeliness": 16.198095300925925,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "60168047135bbfe3002befee",
-      "title": "Iran Didn't See This Coming At All: The U.S. Blockade Has Kept More Than $25 Billion in Iranian Crude Oil From Reaching Buyers - National Security Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXVUeHFVeEdubld4aGJDMUxMRnVTRms0dGloNi1IU0VfNzhhcGNIbDd2bjBxaElEVHFvQWEyRVk4ZUpzbkxPVkxkcHBiX1lfX2JrTWVqVE5UNmhvM29WMFZQRzdvXzJXaWUtTW5UaFRmdlpaVjVNNTVyQkdmTjBjelllNVpaU0otX0pqQkhwckVoWFVpck0zR2k0OVpaeWMzVjV6MHliRDYwZXhvZmdJUmhiOTBIZl9XNFV0NmJFakE5cEdBamtrNGxpZ3pPZ3ZTSTRDcjA3QkQ5QV9hSThOSzliczJ1eE1MMDJvdW52aV8?oc=5",
-      "source": "National Security Journal",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXVUeHFVeEdubld4aGJDMUxMRnVTRms0dGloNi1IU0VfNzhhcGNIbDd2bjBxaElEVHFvQWEyRVk4ZUpzbkxPVkxkcHBiX1lfX2JrTWVqVE5UNmhvM29WMFZQRzdvXzJXaWUtTW5UaFRmdlpaVjVNNTVyQkdmTjBjelllNVpaU0otX0pqQkhwckVoWFVpck0zR2k0OVpaeWMzVjV6MHliRDYwZXhvZmdJUmhiOTBIZl9XNFV0NmJFakE5cEdBamtrNGxpZ3pPZ3ZTSTRDcjA3QkQ5QV9hSThOSzliczJ1eE1MMDJvdW52aV8?oc=5"
-      },
-      "published": "2026-12-14T14:07:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 56,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 16.265699837962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "25d8914490bc0b4de59890ca",
-      "title": "Iran Claims Drone Strike on US Base in Kuwait - cwibc.co.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNEhzaWlTS0U0Y016Z3k1d0ZIX2h0M3RSNFYzcFUtMDFqdHowRmtmVGR6SDhrekxseE8wVU9za1VIZjZ6dXIzT0c0dkZ5Y2FERkVFem9NdUh5VlE?oc=5",
-      "source": "cwibc.co.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNEhzaWlTS0U0Y016Z3k1d0ZIX2h0M3RSNFYzcFUtMDFqdHowRmtmVGR6SDhrekxseE8wVU9za1VIZjZ6dXIzT0c0dkZ5Y2FERkVFem9NdUh5VlE?oc=5"
-      },
-      "published": "2026-12-14T14:03:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 56,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 16.260167430555555,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "1e446a25149641d4380015da",
-      "title": "Petronet LNG Says Qatar Cuts 2027 Gas Supplies by One-Third as Strait of Hormuz Disruption Continues - Kotak Neo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHBtWTdRU090TjJ2YkU1UVFlYm9LOE1jQ0E0NEtrMS1XellYZ1ByNjg2bEtWS1N1VnZEMVZuaXBTZ0VYeEE0dmJOcTVySi1TMzlfM3V0UEh6WEJDejE3MloyVnk5MHNfbjkxdlhxM2dJbHNaVW1BX1ZEdjhDcmtKTVFRdUxuSTlLVnhoWlllQmpfd2V4QnRqZU04Z09Qb1g0QWlMMHI5cUFCVTkwcVFHdm1taXVQdnhTQmNseExtNXRickhhRkxXT1BjaHRaVWpKVkNIag?oc=5",
-      "source": "Kotak Neo",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHBtWTdRU090TjJ2YkU1UVFlYm9LOE1jQ0E0NEtrMS1XellYZ1ByNjg2bEtWS1N1VnZEMVZuaXBTZ0VYeEE0dmJOcTVySi1TMzlfM3V0UEh6WEJDejE3MloyVnk5MHNfbjkxdlhxM2dJbHNaVW1BX1ZEdjhDcmtKTVFRdUxuSTlLVnhoWlllQmpfd2V4QnRqZU04Z09Qb1g0QWlMMHI5cUFCVTkwcVFHdm1taXVQdnhTQmNseExtNXRickhhRkxXT1BjaHRaVWpKVkNIag?oc=5"
-      },
-      "published": "2026-12-14T14:00:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 56,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 16.256880393518518,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
