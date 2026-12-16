@@ -1,55 +1,13 @@
 {
-  "collectionRunId": "49681377577",
+  "collectionRunId": "49697351042",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T00:15:19.157707+00:00",
+  "collectionObservedAt": "2026-12-16T01:59:54.687662+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T01:45:11.559Z",
+  "generated": "2026-12-16T02:02:03.348Z",
   "cohort": "backlog",
   "page": 63,
   "pages": 1206,
   "queue": [
-    {
-      "id": "f5737e0b857d7534fd493cad",
-      "title": "Two Killed in Israeli Apartment Strike as Storms Deepen Gaza Crisis - Palestine Chronicle",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZVRQVTZEOUlDdUs0TUxoU0FkRjZxb3lKNVpMQkxzNzBzRVM3WExRRXlvSHdGdEdOVUFITTlBVnljNnhKTDgwQnNQTHhSLUxTeTM1NmVNZEd0dnFvMDl1ZDYtcWJLaDd4eFdsRnNFdzZ4akFSWm1IbjhqRXpUcUp3dkhqVlhpWEttaHJlVTJmenBab09FZ0dfTWdBT09jQkF4UWpRYXdn?oc=5",
-      "source": "Palestine Chronicle",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZVRQVTZEOUlDdUs0TUxoU0FkRjZxb3lKNVpMQkxzNzBzRVM3WExRRXlvSHdGdEdOVUFITTlBVnljNnhKTDgwQnNQTHhSLUxTeTM1NmVNZEd0dnFvMDl1ZDYtcWJLaDd4eFdsRnNFdzZ4akFSWm1IbjhqRXpUcUp3dkhqVlhpWEttaHJlVTJmenBab09FZ0dfTWdBT09jQkF4UWpRYXdn?oc=5"
-      },
-      "published": "2026-12-07T09:24:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 2.6378956712962953,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
     {
       "id": "2fbb940e65fdeef796566b04",
       "title": "Drone Strike Kills 23 Civilians In Sudan’s West Kordofan - Arise News",
@@ -83,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.612247523148149,
+        "timeliness": 2.5887637268518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -138,7 +96,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 2.5812290046296305,
+        "timeliness": 2.5577452083333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -180,7 +138,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.542340115740739,
+        "timeliness": 2.5188563194444455,
         "focus": 0,
         "sourceReliability": null
       },
@@ -222,13 +180,53 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.52521048611111,
+        "timeliness": 2.501726689814813,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "c5711e7e5c864aec7eedf51f",
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T07:47:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 42,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 12.480083171296297,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -264,7 +262,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.48696974537037,
+        "timeliness": 12.463485949074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -305,7 +303,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.445187337962963,
+        "timeliness": 12.421703541666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -346,7 +344,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.404539189814816,
+        "timeliness": 12.381055393518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -424,7 +422,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.391437337962962,
+        "timeliness": 12.367953541666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -465,7 +463,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.378127152777779,
+        "timeliness": 12.354643356481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -506,7 +504,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.352895671296295,
+        "timeliness": 12.329411875000002,
         "focus": 0,
         "sourceReliability": null
       },
@@ -546,7 +544,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.255650300925925,
+        "timeliness": 12.232166504629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -587,7 +585,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.146229004629628,
+        "timeliness": 12.122745208333335,
         "focus": 0,
         "sourceReliability": null
       },
@@ -633,7 +631,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.088173449074073,
+        "timeliness": 12.064689652777776,
         "focus": 0,
         "sourceReliability": null
       },
@@ -674,7 +672,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.03085863425926,
+        "timeliness": 12.007374837962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -715,7 +713,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.981391041666667,
+        "timeliness": 11.95790724537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -762,7 +760,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.74071974537037,
+        "timeliness": 11.717235949074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -802,7 +800,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.626321597222223,
+        "timeliness": 11.602837800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -880,7 +878,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.609724375,
+        "timeliness": 11.586240578703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -889,17 +887,17 @@
       ]
     },
     {
-      "id": "08f42c794912db6906de8873",
-      "title": "Day after Russia's top general lists bridge strikes to Putin, Russia fires 16 ballistic missiles in under an hour, hits Kyiv's Southern Bridge - Euromaidan Press",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQVV0YlV4T1d4dG5lTDYyY3VxQjlXalRQYmFiQ2FhNTFmNUVUV3pkMWxBVWJDRnBISVkxSVNlS1UyM1ZqZVlRVW9nelNNR2tCWlYtOUlBU2NsZzE3NWVLdzFER3ltMHZTM1k3NE9INUFHQXN1X0dfd2ZLLWQyTkxxZFJoUFJvTkdOaXhoZ2JTQmg5WG93Y2g5aWU1R2hESXAzamNac0NXUmdWVWdTcVFNZ3ZhblZFTWdKY0lkZnZFV0J1WnpRbEw5eXFjQ2txZjItUGRobG81YU1kdmpTdGNSZklBaHc4T1FHVF92ME13d0dRc0xycUxFeVhiWVRGZFQ1S3RnQWJvdnp4QQ?oc=5",
-      "source": "Euromaidan Press",
+      "id": "c5c7fe38f7e3a2ee7d7d411a",
+      "title": "Eight killed, 78 injured in missile and drone attack on Russia’s Taganrog - سانا",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdmpDV0FfTWthLWlfS2Q2cWE2OXVKRWhIYlhDcHVhREF2SkRxb1NUREI3VkNTX09UcWlpN3ltUnp0VVFCV08wdjlwX3dDX1Q4R3ow?oc=5",
+      "source": "سانا",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQVV0YlV4T1d4dG5lTDYyY3VxQjlXalRQYmFiQ2FhNTFmNUVUV3pkMWxBVWJDRnBISVkxSVNlS1UyM1ZqZVlRVW9nelNNR2tCWlYtOUlBU2NsZzE3NWVLdzFER3ltMHZTM1k3NE9INUFHQXN1X0dfd2ZLLWQyTkxxZFJoUFJvTkdOaXhoZ2JTQmg5WG93Y2g5aWU1R2hESXAzamNac0NXUmdWVWdTcVFNZ3ZhblZFTWdKY0lkZnZFV0J1WnpRbEw5eXFjQ2txZjItUGRobG81YU1kdmpTdGNSZklBaHc4T1FHVF92ME13d0dRc0xycUxFeVhiWVRGZFQ1S3RnQWJvdnp4QQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdmpDV0FfTWthLWlfS2Q2cWE2OXVKRWhIYlhDcHVhREF2SkRxb1NUREI3VkNTX09UcWlpN3ltUnp0VVFCV08wdjlwX3dDX1Q4R3ow?oc=5"
       },
-      "published": "2026-12-11T19:56:38.000Z",
+      "published": "2026-12-09T19:44:22.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 42,
@@ -919,14 +917,15 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 11.51646048611111,
-        "focus": 0,
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 7.475939652777777,
+        "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption"
+        "violent-incident",
+        "drone-attack-lead"
       ]
     }
   ]

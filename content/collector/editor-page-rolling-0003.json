@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49681377577",
+  "collectionRunId": "49697351042",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T00:15:19.157707+00:00",
+  "collectionObservedAt": "2026-12-16T01:59:54.687662+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T01:45:11.559Z",
+  "generated": "2026-12-16T02:02:03.348Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 201,
+  "pages": 202,
   "queue": [
     {
       "id": "0bdea0269525223e4b4ce6f1",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.365580856481483,
+        "timeliness": 16.342097060185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.29048826388889,
+        "timeliness": 16.267004467592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.211645671296296,
+        "timeliness": 16.188161875,
         "focus": 0,
         "sourceReliability": null
       },
@@ -169,7 +169,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.04335863425926,
+        "timeliness": 15.019874837962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -210,7 +210,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.781182708333333,
+        "timeliness": 14.757698912037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -250,7 +250,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.901414189814815,
+        "timeliness": 17.87793039351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -292,7 +292,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.896136412037038,
+        "timeliness": 17.87265261574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -334,7 +334,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.770557708333335,
+        "timeliness": 17.747073912037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -376,7 +376,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.739261412037038,
+        "timeliness": 17.71577761574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -418,7 +418,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.725164189814816,
+        "timeliness": 17.70168039351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -460,61 +460,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.60648363425926,
+        "timeliness": 17.582999837962962,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "cfdec99139c0f51f1cbe79ee",
-      "title": "Saudi strike kills 10 in Yemen port city - New Age BD",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pb2xIYi1pOTFaaVpMNW8yWkFEcklxNXo0ZEh5a0ppUmNIUl9Uai1OcG9BcTFTOFZxTDIxMUhLU2I1d2ZrdkFDUjNwdnF5SzdsdU5odE1DNDJsQmI4eDc0NWFUZUpyNHp6UlFOS1Z2N24weVFYWG9zcGFR?oc=5",
-      "source": "New Age BD",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pb2xIYi1pOTFaaVpMNW8yWkFEcklxNXo0ZEh5a0ppUmNIUl9Uai1OcG9BcTFTOFZxTDIxMUhLU2I1d2ZrdkFDUjNwdnF5SzdsdU5odE1DNDJsQmI4eDc0NWFUZUpyNHp6UlFOS1Z2N24weVFYWG9zcGFR?oc=5"
-      },
-      "published": "2026-12-14T19:58:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.518358634259258,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "1af8c0305ca66ce22d339591"
-      ],
-      "similarHeadlineIds": [
-        "1af8c0305ca66ce22d339591"
       ]
     },
     {
@@ -549,7 +501,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.55009474537037,
+        "timeliness": 16.526610949074076,
         "focus": 10,
         "sourceReliability": 6
       },
@@ -560,6 +512,54 @@
       "similarHeadlineIds": [
         "f07105efea0b0ac5d681ae8b",
         "253626fbae40e2768675b712"
+      ]
+    },
+    {
+      "id": "cfdec99139c0f51f1cbe79ee",
+      "title": "Saudi strike kills 10 in Yemen port city - New Age BD",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pb2xIYi1pOTFaaVpMNW8yWkFEcklxNXo0ZEh5a0ppUmNIUl9Uai1OcG9BcTFTOFZxTDIxMUhLU2I1d2ZrdkFDUjNwdnF5SzdsdU5odE1DNDJsQmI4eDc0NWFUZUpyNHp6UlFOS1Z2N24weVFYWG9zcGFR?oc=5",
+      "source": "New Age BD",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pb2xIYi1pOTFaaVpMNW8yWkFEcklxNXo0ZEh5a0ppUmNIUl9Uai1OcG9BcTFTOFZxTDIxMUhLU2I1d2ZrdkFDUjNwdnF5SzdsdU5odE1DNDJsQmI4eDc0NWFUZUpyNHp6UlFOS1Z2N24weVFYWG9zcGFR?oc=5"
+      },
+      "published": "2026-12-14T19:58:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.494874837962964,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "1af8c0305ca66ce22d339591"
+      ],
+      "similarHeadlineIds": [
+        "1af8c0305ca66ce22d339591"
       ]
     },
     {
@@ -595,7 +595,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.479076226851852,
+        "timeliness": 17.455592430555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -637,7 +637,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.478080856481483,
+        "timeliness": 17.454597060185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -679,7 +679,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.455279930555555,
+        "timeliness": 17.43179613425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -721,7 +721,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.36696974537037,
+        "timeliness": 17.343485949074076,
         "focus": 10,
         "sourceReliability": null
       },
@@ -777,7 +777,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.333636412037038,
+        "timeliness": 17.31015261574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -819,7 +819,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.27606696759259,
+        "timeliness": 17.252583171296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -861,7 +861,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.25514104166667,
+        "timeliness": 17.23165724537037,
         "focus": 10,
         "sourceReliability": null
       },
