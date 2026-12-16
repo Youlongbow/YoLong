@@ -1,13 +1,53 @@
 {
-  "collectionRunId": "49711888878",
+  "collectionRunId": "49720409973",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T03:41:44.608872+00:00",
+  "collectionObservedAt": "2026-12-16T04:44:16.102033+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T03:47:08.115Z",
+  "generated": "2026-12-16T04:46:29.985Z",
   "cohort": "backlog",
   "page": 59,
-  "pages": 1210,
+  "pages": 1212,
   "queue": [
+    {
+      "id": "4ac9891826eff080f9921618",
+      "title": "Nine Pakistani Soldiers Reportedly Killed in Lasbela Ambush",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/nine-pakistani-soldiers-reportedly-killed-in-lasbela-ambush/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/nine-pakistani-soldiers-reportedly-killed-in-lasbela-ambush/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T11:38:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 12.573315208333334,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
     {
       "id": "c03115c4daa7f05634f640b5",
       "title": "Pakistan says Hormuz, Bab Al-Mandab disruptions affecting lives and livelihoods worldwide - Arab News PK",
@@ -41,7 +81,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.609833819444443,
+        "timeliness": 12.527273541666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -50,17 +90,16 @@
       ]
     },
     {
-      "id": "2bf38fe87200b85b87d8991b",
-      "title": "Disruptions in Hormuz, Bab el-Mandeb highlight strategic importance of maritime security: PM Shehbaz - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0RDbG40WHQ5bnJHNVY1OFNjM0tsNXkxWHB1bS1rQXJFNHd5aGpzSmlCbjhPQVVaU0VsRXpiZWFGLUlVQnhtcFRyVFNsMlhFcHREME5XcEd3Vm9aSFN1RzBaRk1henlra25ybTd4QWFVY0VNWHBJSG9hcUV5X0NFWkhnWURPUkhnX0owSlQ4LXZ1bHNra0JFTFNmam5WQU42cy1aZVA2aVFsdnBaMWtSSHZFUEUzQU5qNk9fRnZVNEFrbDFCMzN6WTZ6VXB0X1Fo?oc=5",
-      "source": "The Express Tribune",
+      "id": "4040dd2fee783a5ebe42b098",
+      "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+      "discoveryUrl": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+      "source": "DAWN",
       "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0RDbG40WHQ5bnJHNVY1OFNjM0tsNXkxWHB1bS1rQXJFNHd5aGpzSmlCbjhPQVVaU0VsRXpiZWFGLUlVQnhtcFRyVFNsMlhFcHREME5XcEd3Vm9aSFN1RzBaRk1henlra25ybTd4QWFVY0VNWHBJSG9hcUV5X0NFWkhnWURPUkhnX0owSlQ4LXZ1bHNra0JFTFNmam5WQU42cy1aZVA2aVFsdnBaMWtSSHZFUEUzQU5qNk9fRnZVNEFrbDFCMzN6WTZ6VXB0X1Fo?oc=5"
+        "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+        "method": "direct",
+        "verified": false
       },
-      "published": "2026-12-12T10:44:35.000Z",
+      "published": "2026-12-12T10:26:30.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 43,
@@ -69,119 +108,28 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 12.580389375,
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 12.472713356481481,
         "focus": 0,
-        "sourceReliability": null
+        "sourceReliability": 6
       },
       "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "c146adaaea39c3f62688b216"
+        "violent-incident"
       ],
       "similarHeadlineIds": [
-        "c146adaaea39c3f62688b216"
-      ]
-    },
-    {
-      "id": "c146adaaea39c3f62688b216",
-      "title": "Disruptions in Hormuz, Bab el-Mandeb highlight strategic importance of maritime security: PM Shehbaz - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0RDbG40WHQ5bnJHNVY1OFNjM0tsNXkxWHB1bS1rQXJFNHd5aGpzSmlCbjhPQVVaU0VsRXpiZWFGLUlVQnhtcFRyVFNsMlhFcHREME5XcEd3Vm9aSFN1RzBaRk1henlra25ybTd4QWFVY0VNWHBJSG9hcUV5X0NFWkhnWURPUkhnX0owSlQ4LXZ1bHNra0JFTFNmam5WQU42cy1aZVA2aVFsdnBaMWtSSHZFUEUzQU5qNk9fRnZVNEFrbDFCMzN6WTZ6VXB0X1Fo0gHYAUFVX3lxTE1wMmZHaE5DUmVRTURyS3ZaQWtOZnFNSllVOWpmcUdEbDlreUNaWVlRS3loZnBCOTRzNHlPZXZIeGw0N1lVOHg5SlZlLWlQUmdlNFItOTBKQXJPY19SbnppdXk4bGh6QUU0Rk9QNnR3aTV4Q0VTYmFNOGtWVFJGWllIaVNHdVFwNmNlTExaV1ptT1FtNWhENi1kcmlhWktnMmc2ZkdTT2txYzQwV1cyS3c5NUhtRXd2d1FpRGdtWEw4SlNTcndCZUZCbUV0c285dWRGNXY1NndpaQ?oc=5",
-      "source": "The Express Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0RDbG40WHQ5bnJHNVY1OFNjM0tsNXkxWHB1bS1rQXJFNHd5aGpzSmlCbjhPQVVaU0VsRXpiZWFGLUlVQnhtcFRyVFNsMlhFcHREME5XcEd3Vm9aSFN1RzBaRk1henlra25ybTd4QWFVY0VNWHBJSG9hcUV5X0NFWkhnWURPUkhnX0owSlQ4LXZ1bHNra0JFTFNmam5WQU42cy1aZVA2aVFsdnBaMWtSSHZFUEUzQU5qNk9fRnZVNEFrbDFCMzN6WTZ6VXB0X1Fo0gHYAUFVX3lxTE1wMmZHaE5DUmVRTURyS3ZaQWtOZnFNSllVOWpmcUdEbDlreUNaWVlRS3loZnBCOTRzNHlPZXZIeGw0N1lVOHg5SlZlLWlQUmdlNFItOTBKQXJPY19SbnppdXk4bGh6QUU0Rk9QNnR3aTV4Q0VTYmFNOGtWVFJGWllIaVNHdVFwNmNlTExaV1ptT1FtNWhENi1kcmlhWktnMmc2ZkdTT2txYzQwV1cyS3c5NUhtRXd2d1FpRGdtWEw4SlNTcndCZUZCbUV0c285dWRGNXY1NndpaQ?oc=5"
-      },
-      "published": "2026-12-12T10:43:54.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 12.579440300925928,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "2bf38fe87200b85b87d8991b"
-      ],
-      "similarHeadlineIds": [
-        "2bf38fe87200b85b87d8991b"
-      ]
-    },
-    {
-      "id": "7f08caae8c107efba6689ad0",
-      "title": "Russian strikes kill 25 in Ukraine as holiday ceasefire plans emerge - News of Bahrain",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3pCdDluTWhFOW5tdi16TXFtRzVDNWdMdVVZcWQ4SUFHQmdqWmJXSHZxSzlnc2RUMEpoZG1tYmsxSkZTUVhhdElyVDEybF9QbVpCd01yLXZZN3QyTFBCajFuUXJQUThkTnZBdS0tenFqN0JfYVc2WkFfMzRBZzMzTGFSMU9nTk9fSEN0TGtJV1ZHakJrNjg1NEpTYXptdTU3SlJ2VTBuY1FrVDI0cHc?oc=5",
-      "source": "News of Bahrain",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3pCdDluTWhFOW5tdi16TXFtRzVDNWdMdVVZcWQ4SUFHQmdqWmJXSHZxSzlnc2RUMEpoZG1tYmsxSkZTUVhhdElyVDEybF9QbVpCd01yLXZZN3QyTFBCajFuUXJQUThkTnZBdS0tenFqN0JfYVc2WkFfMzRBZzMzTGFSMU9nTk9fSEN0TGtJV1ZHakJrNjg1NEpTYXptdTU3SlJ2VTBuY1FrVDI0cHc?oc=5"
-      },
-      "published": "2026-12-12T10:37:27.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 12.570481967592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
+        "ddd836302827f0e2ae2b681c"
       ]
     },
     {
@@ -216,7 +164,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.360921782407406,
+        "timeliness": 12.278361504629629,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -259,12 +207,54 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 11.952056041666667,
+        "timeliness": 11.869495763888889,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "509c4bbde723ce0f31585497",
+      "title": "Trump vows no more attacks by Israel on Iran gas field after it ‘violently lashed out’ - DD News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdjNRamV4RURSWEpPNEotbU9PS01qMlRLcFlZMmtObVEzQ2lOUVlVNnNOLUJHU28zRkRjMXBmVmljbi1UTTBqZHdXd2p0SW43QndQMFVWWkEydllHVzFLNDA3QlVEa2daTTZOTUNKZEtNLVg3VHNXUGlNQmdCMl80SG5rWXlwOVo1My1sRnFWY3NRRFdUT3dqNENESFZ3Zm40V0NJUTFQbzVXTkk5dksw?oc=5",
+      "source": "DD News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdjNRamV4RURSWEpPNEotbU9PS01qMlRLcFlZMmtObVEzQ2lOUVlVNnNOLUJHU28zRkRjMXBmVmljbi1UTTBqZHdXd2p0SW43QndQMFVWWkEydllHVzFLNDA3QlVEa2daTTZOTUNKZEtNLVg3VHNXUGlNQmdCMl80SG5rWXlwOVo1My1sRnFWY3NRRFdUT3dqNENESFZ3Zm40V0NJUTFQbzVXTkk5dksw?oc=5"
+      },
+      "published": "2026-12-10T09:58:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 8.43347724537037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -300,7 +290,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 8.488977337962963,
+        "timeliness": 8.406417060185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -342,7 +332,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.433745856481481,
+        "timeliness": 8.351185578703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -384,7 +374,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.403190300925926,
+        "timeliness": 8.320630023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -475,7 +465,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.393352337962964,
+        "timeliness": 8.310792060185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -517,7 +507,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.38513474537037,
+        "timeliness": 8.302574467592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -559,7 +549,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.376477337962962,
+        "timeliness": 8.293917060185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -601,7 +591,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.376014374999999,
+        "timeliness": 8.293454097222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -643,7 +633,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.36488011574074,
+        "timeliness": 8.282319837962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -685,7 +675,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 8.336708819444445,
+        "timeliness": 8.254148541666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -727,7 +717,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.293468078703704,
+        "timeliness": 8.210907800925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -769,7 +759,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.292310671296297,
+        "timeliness": 8.209750393518519,
         "focus": 10,
         "sourceReliability": null
       },
@@ -811,7 +801,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.272935671296295,
+        "timeliness": 8.190375393518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -853,7 +843,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.269856967592593,
+        "timeliness": 8.187296689814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -898,7 +888,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.269856967592593,
+        "timeliness": 8.187296689814815,
         "focus": 10,
         "sourceReliability": null
       },

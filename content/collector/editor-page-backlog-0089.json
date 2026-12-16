@@ -1,55 +1,13 @@
 {
-  "collectionRunId": "49711888878",
+  "collectionRunId": "49720409973",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T03:41:44.608872+00:00",
+  "collectionObservedAt": "2026-12-16T04:44:16.102033+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T03:47:08.115Z",
+  "generated": "2026-12-16T04:46:29.985Z",
   "cohort": "backlog",
   "page": 89,
-  "pages": 1210,
+  "pages": 1212,
   "queue": [
-    {
-      "id": "347608693f4eeb9ffa631539",
-      "title": "Drone Strikes Liberia-Flagged Tanker Leaving Hormuz - Wisevoter",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2NucTZqOVliZkNXd0lsTm43MnJEdDAwQTVuWDJUWTZsb2ZwRlBqekx1LWNFN0kwc3RPa0JtUDVOZGM1WnVkaHNWdG8xdS1uZ0xucHlheS1ZbXpCdnJNWW41bndwaXoxWEphcmE3TlFDVEtOSTRWcFFvRzRuSkVXa0lwRjZWaF9o?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-01T12:44:27.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2NucTZqOVliZkNXd0lsTm43MnJEdDAwQTVuWDJUWTZsb2ZwRlBqekx1LWNFN0kwc3RPa0JtUDVOZGM1WnVkaHNWdG8xdS1uZ0xucHlheS1ZbXpCdnJNWW41bndwaXoxWEphcmE3TlFDVEtOSTRWcFFvRzRuSkVXa0lwRjZWaF9o?oc=5"
-      },
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "6074e6fcf347f3c6436c404b",
       "title": "IRGC Reports Third Tanker Mine Strike in Strait of Hormuz - SuaraGarut.ID",
@@ -999,6 +957,48 @@
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "5b77bce0ea0b4aba048525b3",
+      "title": "Powerful Earthquake Strikes Southern Mexico, Pemex Suspends Some Refinery Operations - Arise News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzlZOTZLbWl5SjNEd3g2VjNMU05MaURtbTh0Q1Q1UVA5ZENrSm05amhaUmFBdC1yMy1RVTVWMEplTkFkOE8xazJreWdfX2dsT3hWN3ZaUmJhbDJ4S1J4MFF6eU91OEc4ZXhGcVdRV2E5REMxT3lRWTNQZ0ExYWR4ZXBPV0hJeTJWV1o4VFpIblRUaVRGcm90TXRPRW5uRzJkLXYzdGU1Y0U?oc=5",
+      "source": "Arise News",
+      "published": "2026-12-01T07:51:06.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzlZOTZLbWl5SjNEd3g2VjNMU05MaURtbTh0Q1Q1UVA5ZENrSm05amhaUmFBdC1yMy1RVTVWMEplTkFkOE8xazJreWdfX2dsT3hWN3ZaUmJhbDJ4S1J4MFF6eU91OEc4ZXhGcVdRV2E5REMxT3lRWTNQZ0ExYWR4ZXBPV0hJeTJWV1o4VFpIblRUaVRGcm90TXRPRW5uRzJkLXYzdGU1Y0U?oc=5"
+      },
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     }
   ]
