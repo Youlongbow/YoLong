@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T00:15:19.157707+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T00:21:15.932Z",
+  "generated": "2026-12-16T01:45:11.559Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 199,
+  "pages": 201,
   "queue": [
     {
       "id": "0bdea0269525223e4b4ce6f1",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.482259074074072,
+        "timeliness": 16.365580856481483,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.407166481481482,
+        "timeliness": 16.29048826388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.32832388888889,
+        "timeliness": 16.211645671296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -169,7 +169,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.160036851851853,
+        "timeliness": 15.04335863425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -210,12 +210,95 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.897860925925926,
+        "timeliness": 14.781182708333333,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "fb05d41fc60f624d1807fdce",
+      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-15T00:33:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.901414189814815,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "47eedccca0ca28d3ed48cb9c",
+      "title": "Ukrainian Drone Strikes Hit Critical Defense Hub in Taganrog - Azat TV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5",
+      "source": "Azat TV",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5"
+      },
+      "published": "2026-12-15T00:30:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.896136412037038,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -251,7 +334,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.887235925925925,
+        "timeliness": 17.770557708333335,
         "focus": 0,
         "sourceReliability": null
       },
@@ -293,7 +376,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.85593962962963,
+        "timeliness": 17.739261412037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -335,7 +418,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.84184240740741,
+        "timeliness": 17.725164189814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -377,7 +460,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.723161851851852,
+        "timeliness": 17.60648363425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -419,7 +502,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.63503685185185,
+        "timeliness": 17.518358634259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -432,132 +515,6 @@
       ],
       "similarHeadlineIds": [
         "1af8c0305ca66ce22d339591"
-      ]
-    },
-    {
-      "id": "cb074329200a1cfbd6c33161",
-      "title": "Saudi Arabia strikes Yemen’s Ras Isa oil port for second time in three days - PressTV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVRrM1llYTF1WTJJTm9OY3FSbjkzQjV5QXFKa0FJRm0wbVpoWXhLOEwwazc5Y2c4ekFEYTVyZUFCdVEzWWltX3F4MUtyUXVtRzBMSkFDMkNaZmhELW1oQUFib3hSZmFSNWl5UFVKV2h5aTFQdmRrbTg2ZmtqdGF2eGNWdWIyWE1xN1l3V0tyUnlzNWNMYjl1YVdUbVRXVUQzOUZkQWpYZHJ4bHlzU3pEX3JSZjdYWXlFNDFNTUdaRkFDejRXY0RPV3JR?oc=5",
-      "source": "PressTV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVRrM1llYTF1WTJJTm9OY3FSbjkzQjV5QXFKa0FJRm0wbVpoWXhLOEwwazc5Y2c4ekFEYTVyZUFCdVEzWWltX3F4MUtyUXVtRzBMSkFDMkNaZmhELW1oQUFib3hSZmFSNWl5UFVKV2h5aTFQdmRrbTg2ZmtqdGF2eGNWdWIyWE1xN1l3V0tyUnlzNWNMYjl1YVdUbVRXVUQzOUZkQWpYZHJ4bHlzU3pEX3JSZjdYWXlFNDFNTUdaRkFDejRXY0RPV3JR?oc=5"
-      },
-      "published": "2026-12-14T19:29:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.595754444444445,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "09d0490a935ade4227546021",
-      "title": "Iraq's Kirkuk-Ceyhan Pipeline Faces Fresh Disruption - Crude Oil Prices Today | OilPrice.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUm5BR21TZ2RiN2NwVmtCcU5Oc0Z6VTdVWHZucGhJZzZOeWlqdUJZeUx4b1dGMVJDWkFZYk45aGQtbkxOVVgzQUFnbFJIN0lPb3FUMl9VT0FQcUZ4aGRJSGdNYlRiRjkzaTRKMHBvUWZYTWpkbVlHLXVhS2xsU1NvOEJpUTVjR2VxbXdVOW9nUjZPWmdYX1JDWm1R0gGfAUFVX3lxTE9YM1AxTFBVMHpvLW9xa0pEbllGOEFpWFJFM2FDYnV3MHdtMTNuYkduUXFFUWhYX0g5SkJydmZMQTFocEhRUFFsS0U4ZVN4Si1uWDhMWF9qbGRnczRpS044czBNNkgwaGxFSmV5dmxyZVE0elBSbXIyWUpPdTlxSS1UaXczVFl4Ty1JZmIzekYyWGdpdXRGRzFnZ3VRdlJEWQ?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUm5BR21TZ2RiN2NwVmtCcU5Oc0Z6VTdVWHZucGhJZzZOeWlqdUJZeUx4b1dGMVJDWkFZYk45aGQtbkxOVVgzQUFnbFJIN0lPb3FUMl9VT0FQcUZ4aGRJSGdNYlRiRjkzaTRKMHBvUWZYTWpkbVlHLXVhS2xsU1NvOEJpUTVjR2VxbXdVOW9nUjZPWmdYX1JDWm1R0gGfAUFVX3lxTE9YM1AxTFBVMHpvLW9xa0pEbllGOEFpWFJFM2FDYnV3MHdtMTNuYkduUXFFUWhYX0g5SkJydmZMQTFocEhRUFFsS0U4ZVN4Si1uWDhMWF9qbGRnczRpS044czBNNkgwaGxFSmV5dmxyZVE0elBSbXIyWUpPdTlxSS1UaXczVFl4Ty1JZmIzekYyWGdpdXRGRzFnZ3VRdlJEWQ?oc=5"
-      },
-      "published": "2026-12-14T19:29:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.594759074074073,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "5134afc30869908f919c8dd2",
-      "title": "Mines in Strait of Hormuz strike 6 oil tankers; Bin Salman urges swift global action - وكالة سوا الإخبارية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1dFVTZ3QjgwR002MTA0TGZ4VEFVbm1OSG1NNFNhdm1rU1R0RmJnR29YbzBwTnRldTh0TlR3S3YtckpfQWxqOFpNV0xGOEdudU0yZFVaeVhEdFc2b0xIMmV0cnhtWmpic3lDQXItSmkxaHNYMmRabk1UdzNUZUNybDVUQlhmQmZ5b2lGWUsxSDVXUnBwMlZCdncwb05Gb0xqZkc4NEJSVklfSEpjLTh5d3ZNbGJNR3RLc2c1YkpndFlVdWxPbklGS2pTQQ?oc=5",
-      "source": "وكالة سوا الإخبارية",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1dFVTZ3QjgwR002MTA0TGZ4VEFVbm1OSG1NNFNhdm1rU1R0RmJnR29YbzBwTnRldTh0TlR3S3YtckpfQWxqOFpNV0xGOEdudU0yZFVaeVhEdFc2b0xIMmV0cnhtWmpic3lDQXItSmkxaHNYMmRabk1UdzNUZUNybDVUQlhmQmZ5b2lGWUsxSDVXUnBwMlZCdncwb05Gb0xqZkc4NEJSVklfSEpjLTh5d3ZNbGJNR3RLc2c1YkpndFlVdWxPbklGS2pTQQ?oc=5"
-      },
-      "published": "2026-12-14T19:12:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.57195814814815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     },
     {
@@ -592,7 +549,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.666772962962963,
+        "timeliness": 16.55009474537037,
         "focus": 10,
         "sourceReliability": 6
       },
@@ -603,6 +560,132 @@
       "similarHeadlineIds": [
         "f07105efea0b0ac5d681ae8b",
         "253626fbae40e2768675b712"
+      ]
+    },
+    {
+      "id": "cb074329200a1cfbd6c33161",
+      "title": "Saudi Arabia strikes Yemen’s Ras Isa oil port for second time in three days - PressTV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVRrM1llYTF1WTJJTm9OY3FSbjkzQjV5QXFKa0FJRm0wbVpoWXhLOEwwazc5Y2c4ekFEYTVyZUFCdVEzWWltX3F4MUtyUXVtRzBMSkFDMkNaZmhELW1oQUFib3hSZmFSNWl5UFVKV2h5aTFQdmRrbTg2ZmtqdGF2eGNWdWIyWE1xN1l3V0tyUnlzNWNMYjl1YVdUbVRXVUQzOUZkQWpYZHJ4bHlzU3pEX3JSZjdYWXlFNDFNTUdaRkFDejRXY0RPV3JR?oc=5",
+      "source": "PressTV",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVRrM1llYTF1WTJJTm9OY3FSbjkzQjV5QXFKa0FJRm0wbVpoWXhLOEwwazc5Y2c4ekFEYTVyZUFCdVEzWWltX3F4MUtyUXVtRzBMSkFDMkNaZmhELW1oQUFib3hSZmFSNWl5UFVKV2h5aTFQdmRrbTg2ZmtqdGF2eGNWdWIyWE1xN1l3V0tyUnlzNWNMYjl1YVdUbVRXVUQzOUZkQWpYZHJ4bHlzU3pEX3JSZjdYWXlFNDFNTUdaRkFDejRXY0RPV3JR?oc=5"
+      },
+      "published": "2026-12-14T19:29:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.479076226851852,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "09d0490a935ade4227546021",
+      "title": "Iraq's Kirkuk-Ceyhan Pipeline Faces Fresh Disruption - Crude Oil Prices Today | OilPrice.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUm5BR21TZ2RiN2NwVmtCcU5Oc0Z6VTdVWHZucGhJZzZOeWlqdUJZeUx4b1dGMVJDWkFZYk45aGQtbkxOVVgzQUFnbFJIN0lPb3FUMl9VT0FQcUZ4aGRJSGdNYlRiRjkzaTRKMHBvUWZYTWpkbVlHLXVhS2xsU1NvOEJpUTVjR2VxbXdVOW9nUjZPWmdYX1JDWm1R0gGfAUFVX3lxTE9YM1AxTFBVMHpvLW9xa0pEbllGOEFpWFJFM2FDYnV3MHdtMTNuYkduUXFFUWhYX0g5SkJydmZMQTFocEhRUFFsS0U4ZVN4Si1uWDhMWF9qbGRnczRpS044czBNNkgwaGxFSmV5dmxyZVE0elBSbXIyWUpPdTlxSS1UaXczVFl4Ty1JZmIzekYyWGdpdXRGRzFnZ3VRdlJEWQ?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUm5BR21TZ2RiN2NwVmtCcU5Oc0Z6VTdVWHZucGhJZzZOeWlqdUJZeUx4b1dGMVJDWkFZYk45aGQtbkxOVVgzQUFnbFJIN0lPb3FUMl9VT0FQcUZ4aGRJSGdNYlRiRjkzaTRKMHBvUWZYTWpkbVlHLXVhS2xsU1NvOEJpUTVjR2VxbXdVOW9nUjZPWmdYX1JDWm1R0gGfAUFVX3lxTE9YM1AxTFBVMHpvLW9xa0pEbllGOEFpWFJFM2FDYnV3MHdtMTNuYkduUXFFUWhYX0g5SkJydmZMQTFocEhRUFFsS0U4ZVN4Si1uWDhMWF9qbGRnczRpS044czBNNkgwaGxFSmV5dmxyZVE0elBSbXIyWUpPdTlxSS1UaXczVFl4Ty1JZmIzekYyWGdpdXRGRzFnZ3VRdlJEWQ?oc=5"
+      },
+      "published": "2026-12-14T19:29:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.478080856481483,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "5134afc30869908f919c8dd2",
+      "title": "Mines in Strait of Hormuz strike 6 oil tankers; Bin Salman urges swift global action - وكالة سوا الإخبارية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1dFVTZ3QjgwR002MTA0TGZ4VEFVbm1OSG1NNFNhdm1rU1R0RmJnR29YbzBwTnRldTh0TlR3S3YtckpfQWxqOFpNV0xGOEdudU0yZFVaeVhEdFc2b0xIMmV0cnhtWmpic3lDQXItSmkxaHNYMmRabk1UdzNUZUNybDVUQlhmQmZ5b2lGWUsxSDVXUnBwMlZCdncwb05Gb0xqZkc4NEJSVklfSEpjLTh5d3ZNbGJNR3RLc2c1YkpndFlVdWxPbklGS2pTQQ?oc=5",
+      "source": "وكالة سوا الإخبارية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1dFVTZ3QjgwR002MTA0TGZ4VEFVbm1OSG1NNFNhdm1rU1R0RmJnR29YbzBwTnRldTh0TlR3S3YtckpfQWxqOFpNV0xGOEdudU0yZFVaeVhEdFc2b0xIMmV0cnhtWmpic3lDQXItSmkxaHNYMmRabk1UdzNUZUNybDVUQlhmQmZ5b2lGWUsxSDVXUnBwMlZCdncwb05Gb0xqZkc4NEJSVklfSEpjLTh5d3ZNbGJNR3RLc2c1YkpndFlVdWxPbklGS2pTQQ?oc=5"
+      },
+      "published": "2026-12-14T19:12:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.455279930555555,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -638,7 +721,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.483647962962962,
+        "timeliness": 17.36696974537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -694,7 +777,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.45031462962963,
+        "timeliness": 17.333636412037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -736,7 +819,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.392745185185184,
+        "timeliness": 17.27606696759259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -778,91 +861,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.371819259259258,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c46eecb7e40cc206cf226328",
-      "title": "Metair cuts jobs as Durban port disruption hits profit - thenational.co.za",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0pmQnZVeTU2TExsRlJkVmgzbzY4aFFDUk4wcF9LVEdBM29KVzhlbFJaY2FqRU5KcGo5X0FBQld4NGV3emVKRHlYU081VEFBeFFzc1V1LVN0UXo1Z29XbXoteEk3YTRpR1dfcDlZeFI0ZWI0SnNyWmlQWUxRREVlY255UEN4bnptR1ppajEtSUtDVEJBMGdla1ppUWhfZw?oc=5",
-      "source": "thenational.co.za",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0pmQnZVeTU2TExsRlJkVmgzbzY4aFFDUk4wcF9LVEdBM29KVzhlbFJaY2FqRU5KcGo5X0FBQld4NGV3emVKRHlYU081VEFBeFFzc1V1LVN0UXo1Z29XbXoteEk3YTRpR1dfcDlZeFI0ZWI0SnNyWmlQWUxRREVlY255UEN4bnptR1ppajEtSUtDVEJBMGdla1ppUWhfZw?oc=5"
-      },
-      "published": "2026-12-14T15:59:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.303277592592593,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "9b7892237de8cd2eeaf9a7bf",
-      "title": "Iran Claims Missile and Drone Strike on US Air Base in Kuwait - Caspian Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWkzSDM4LXQyd0FVOHU2U1NmeWU5OVpCZjIxU2h5cTN2c3pLeXd5eVZ2cW8xYXFCUlkzOEpCVno4eUd3WkZCQXBaV0NQV0NzcjZheGFHWVAxY3V1Y2pHZFdRQ09hT2ZWT2NzTkItbFVUYTRzM1ZnMW5VMXR6QUlDOVB5TjZHY08ycnI3V0hLeUZtbkFU?oc=5",
-      "source": "Caspian Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWkzSDM4LXQyd0FVOHU2U1NmeWU5OVpCZjIxU2h5cTN2c3pLeXd5eVZ2cW8xYXFCUlkzOEpCVno4eUd3WkZCQXBaV0NQV0NzcjZheGFHWVAxY3V1Y2pHZFdRQ09hT2ZWT2NzTkItbFVUYTRzM1ZnMW5VMXR6QUlDOVB5TjZHY08ycnI3V0hLeUZtbkFU?oc=5"
-      },
-      "published": "2026-12-14T14:41:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.195013703703705,
+        "timeliness": 17.25514104166667,
         "focus": 10,
         "sourceReliability": null
       },
