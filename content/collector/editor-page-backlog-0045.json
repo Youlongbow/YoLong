@@ -1,13 +1,57 @@
 {
-  "collectionRunId": "49812876880",
+  "collectionRunId": "49824318167",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T13:55:48.119832+00:00",
+  "collectionObservedAt": "2026-12-16T14:50:49.068742+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T14:02:45.361Z",
+  "generated": "2026-12-16T14:53:06.124Z",
   "cohort": "backlog",
   "page": 45,
-  "pages": 1240,
+  "pages": 1242,
   "queue": [
+    {
+      "id": "2ca5233b09d2f7d564941ceb",
+      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T16:27:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 12.131887453703705,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "291127e20d16609c4d071522"
+      ]
+    },
     {
       "id": "6c516adab7d809755bd30095",
       "title": "Senate Panel Questions Nominee Frank on Port Shuaiba Attack That Killed Six U.S. Soldiers - Wisevoter",
@@ -41,7 +85,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.196786203703702,
+        "timeliness": 12.126864305555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +127,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.17211027777778,
+        "timeliness": 12.10218837962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +169,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.166901944444444,
+        "timeliness": 12.096980046296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,7 +214,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.166832500000002,
+        "timeliness": 12.096910601851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -212,7 +256,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.165536203703702,
+        "timeliness": 12.095614305555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -257,7 +301,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.148175092592592,
+        "timeliness": 12.078253194444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -299,7 +343,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 11.799494537037036,
+        "timeliness": 11.72957263888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -395,7 +439,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.782480648148148,
+        "timeliness": 11.71255875,
         "focus": 0,
         "sourceReliability": null
       },
@@ -437,13 +481,100 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 11.578499166666667,
+        "timeliness": 11.508577268518518,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "c505b56bfd318edd69090a33",
+      "title": "Israeli strikes kill 10 in Gaza",
+      "discoveryUrl": "https://www.dawn.com/news/2050691/israeli-strikes-kill-10-in-gaza",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050691/israeli-strikes-kill-10-in-gaza",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T08:19:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 11.454572638888889,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "3863df6b746278c37ffc1b65",
+      "title": "China displays swarm and strike drones at air show as rivals assess capabilities - The Taiwan Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDZqYVA3OG9UVmk0eWlGZ2hTekZLOVNmbWNYOHRFM18ySHRNSUhJcjFvc0dvY2ZZVk9XQkJjVzdzcUxzbV9PV1ZZcTF2UDlSd0xac0Jkbks3ZXVLSUtkaC00UFpCZVhIV3ZGMlh2azZIelc2ZDNDUk5JSzdQWUYtVktJSnNMMUFXX2tpaC11WkVXMnhid19HeDloT0FQMmRua3lZ?oc=5",
+      "source": "The Taiwan Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDZqYVA3OG9UVmk0eWlGZ2hTekZLOVNmbWNYOHRFM18ySHRNSUhJcjFvc0dvY2ZZVk9XQkJjVzdzcUxzbV9PV1ZZcTF2UDlSd0xac0Jkbks3ZXVLSUtkaC00UFpCZVhIV3ZGMlh2azZIelc2ZDNDUk5JSzdQWUYtVktJSnNMMUFXX2tpaC11WkVXMnhid19HeDloT0FQMmRua3lZ?oc=5"
+      },
+      "published": "2026-12-10T08:17:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 7.450568009259259,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "chinese-interest",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "835e70ecc8510f4ffec83bf4",
+        "b9eea9b2f46354abac6f2edd"
       ]
     },
     {
@@ -479,7 +610,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.4964852777777775,
+        "timeliness": 7.426563379629629,
         "focus": 10,
         "sourceReliability": null
       },
@@ -521,7 +652,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.292295462962963,
+        "timeliness": 7.222373564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -563,7 +694,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.274726018518519,
+        "timeliness": 7.204804120370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -608,7 +739,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.246832499999998,
+        "timeliness": 7.176910601851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -650,7 +781,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.224355648148148,
+        "timeliness": 7.154433750000001,
         "focus": 0,
         "sourceReliability": null
       },
@@ -692,7 +823,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.208661203703704,
+        "timeliness": 7.138739305555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -734,7 +865,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.208013055555556,
+        "timeliness": 7.138091157407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -776,142 +907,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.207665833333332,
+        "timeliness": 7.137743935185185,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "9f22e09d08be621d24a9e7c9",
-      "title": "Houthis Strike Riyadh Economic Landmarks and Saudi Oil Facilities - Limapagi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44Z0tCX3ZSVXFOOFl0c1NOd1FSYTd2cmVES19kdGQwZEtSdTZaLWY3T2R4azBtNC05dzZSeU1sZTVNR0JpMVgyWjcxbjNQTmVQaWRNVGZBTmp2QktvNlFvc1dGeEh2ZFFDOGlVajdJWGpCYkVHeUE?oc=5",
-      "source": "Limapagi",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44Z0tCX3ZSVXFOOFl0c1NOd1FSYTd2cmVES19kdGQwZEtSdTZaLWY3T2R4azBtNC05dzZSeU1sZTVNR0JpMVgyWjcxbjNQTmVQaWRNVGZBTmp2QktvNlFvc1dGeEh2ZFFDOGlVajdJWGpCYkVHeUE?oc=5"
-      },
-      "published": "2026-12-10T04:31:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 7.207642685185185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "0a3bc8823f95d8e8458433d8",
-      "title": "Houthis Strike Riyadh Tower and Threaten Saudi Oil Infrastructure - SuaraGarut.ID",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wUW81VzkzTnlGOUxLTThLX01zc1JPRHQ0Yno3UzlWSmJ1YTlVRG4tNHVOcUZBUFprVktDLWd3Rm1DdkhyZzBvRU5ZWDhlVFB3aWlHNkdSQXAyenhzWFJ4em5UMjZWdkE?oc=5",
-      "source": "SuaraGarut.ID",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wUW81VzkzTnlGOUxLTThLX01zc1JPRHQ0Yno3UzlWSmJ1YTlVRG4tNHVOcUZBUFprVktDLWd3Rm1DdkhyZzBvRU5ZWDhlVFB3aWlHNkdSQXAyenhzWFJ4em5UMjZWdkE?oc=5"
-      },
-      "published": "2026-12-10T04:29:33.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 7.2044945370370375,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "e704580a86cfdea52d24a442",
-      "title": "Oil And Gas Markets Adapt To Hormuz Disruption In 2026 - bernama",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUjRYZkVZVldHWFNfNEVoZzc3TEdXMXNBTnJ4T3E1cThMcEFmQWp2dnZYM2haczRqdlZheHZ3dWNIYkhxdkRFZm5KQnhmdFhwcHh4NEhQYVpKUQ?oc=5",
-      "source": "bernama",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUjRYZkVZVldHWFNfNEVoZzc3TEdXMXNBTnJ4T3E1cThMcEFmQWp2dnZYM2haczRqdlZheHZ3dWNIYkhxdkRFZm5KQnhmdFhwcHh4NEhQYVpKUQ?oc=5"
-      },
-      "published": "2026-12-10T04:16:52.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 7.186878796296297,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "38dc524e72e2d5787d032ffd"
       ]
     }
   ]
