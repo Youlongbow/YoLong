@@ -1,13 +1,54 @@
 {
-  "collectionRunId": "49660438993",
+  "collectionRunId": "49681377577",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T22:13:57.089274+00:00",
+  "collectionObservedAt": "2026-12-16T00:15:19.157707+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T22:51:45.081Z",
+  "generated": "2026-12-16T00:17:42.951Z",
   "cohort": "backlog",
   "page": 16,
-  "pages": 1201,
+  "pages": 1203,
   "queue": [
+    {
+      "id": "edaef8cd2da615ca4fc479e0",
+      "title": "US says 2 killed in strike on alleged drug-smuggling vessel in Pacific",
+      "discoveryUrl": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-11T16:24:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 11.343852824074075,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
     {
       "id": "22a7e771851fd5a18792cac8",
       "title": "8-year-old girl reportedly killed by IDF drone strike in Gaza; army says it's unaware of the incident - The Times of Israel",
@@ -41,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.428404189814815,
+        "timeliness": 7.308760231481481,
         "focus": 10,
         "sourceReliability": null
       },
@@ -87,7 +128,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.417246782407409,
+        "timeliness": 7.297602824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -190,7 +231,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.337756041666667,
+        "timeliness": 7.218112083333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -288,7 +329,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.288103263888887,
+        "timeliness": 7.168459305555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -331,7 +372,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.220394930555555,
+        "timeliness": 7.100750972222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -433,7 +474,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.20220048611111,
+        "timeliness": 7.082556527777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -535,7 +576,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.07997826388889,
+        "timeliness": 6.9603343055555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -578,7 +619,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.0242838194444435,
+        "timeliness": 6.904639861111113,
         "focus": 0,
         "sourceReliability": null
       },
@@ -621,7 +662,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 6.9461588194444435,
+        "timeliness": 6.826514861111113,
         "focus": 0,
         "sourceReliability": null
       },
@@ -738,7 +779,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 6.8914828935185195,
+        "timeliness": 6.771838935185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -781,7 +822,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 6.879816226851851,
+        "timeliness": 6.760172268518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -900,7 +941,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 6.701158819444444,
+        "timeliness": 6.581514861111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -943,49 +984,6 @@
       ]
     },
     {
-      "id": "eabaac3eb960b41567020ffb",
-      "title": "Afghanistan Claims 24 ‘Killed or Wounded’ in Retaliatory Drone Strikes on ISI Facility in Pakistan’s Balochistan - Pragativadi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXdUUU5STElOVUFVMktjemJ1dHhyT2pkZDV1RDdLU29vSVJweUlzLXNsU0lESFpPQ0JyMmdpRG94SXY5RXgwZ0Z1NkZ0NlJfYmlfOTBzbmlvOERXel9uVDdpdzRRX1FFenZ2VTk0dmpvSmc5SGtJNVctREI1cWhZaDl6VUcza2pib1FhMWQzSFJJaUpTdlY1OTV6b0phODE2R1FfYi1mXzdtcnNrMV9FQTBRRWdFR2tzQVRIeU92aUxzZnJralFKOS14cUlUanc?oc=5",
-      "source": "Pragativadi",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXdUUU5STElOVUFVMktjemJ1dHhyT2pkZDV1RDdLU29vSVJweUlzLXNsU0lESFpPQ0JyMmdpRG94SXY5RXgwZ0Z1NkZ0NlJfYmlfOTBzbmlvOERXel9uVDdpdzRRX1FFenZ2VTk0dmpvSmc5SGtJNVctREI1cWhZaDl6VUcza2pib1FhMWQzSFJJaUpTdlY1OTV6b0phODE2R1FfYi1mXzdtcnNrMV9FQTBRRWdFR2tzQVRIeU92aUxzZnJralFKOS14cUlUanc?oc=5"
-      },
-      "published": "2026-12-09T05:46:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 6.57632085648148,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
       "id": "2dd58bd82a253d427afc9192",
       "title": "Sabotage nearly half of Nigeria’s oil spills in 2025 – NUPRC - Blueprint Newspapers",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjBnUnh4RkxvbjlJZUhnbE9WM05TbFBYZTN0Y2pZT3VJX2JxWEZlUW1lN3drX1VLYjluTWtuTVJqaWdrNXNnOHA3aFpJVlRQR0hCT1FzNUFnVUMwek5MaUdHb2lsaE54b2hYSG1qSDUwZDNHWTh4NmFfX0VXOWNIY3hkUmYwdw?oc=5",
@@ -1018,7 +1016,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 2.4140986342592576,
+        "timeliness": 2.294454675925927,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1061,7 +1059,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.402455115740741,
+        "timeliness": 11.282811157407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1157,7 +1155,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.285626412037038,
+        "timeliness": 11.165982453703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1198,7 +1196,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 11.219723634259259,
+        "timeliness": 11.100079675925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1241,7 +1239,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 10.87185326388889,
+        "timeliness": 10.752209305555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1282,7 +1280,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 10.768612523148148,
+        "timeliness": 10.648968564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1328,7 +1326,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 10.740047708333334,
+        "timeliness": 10.62040375,
         "focus": 10,
         "sourceReliability": null
       },

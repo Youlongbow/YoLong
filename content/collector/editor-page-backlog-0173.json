@@ -1,13 +1,53 @@
 {
-  "collectionRunId": "49660438993",
+  "collectionRunId": "49681377577",
   "trialId": null,
-  "collectionObservedAt": "2026-12-15T22:13:57.089274+00:00",
+  "collectionObservedAt": "2026-12-16T00:15:19.157707+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-15T22:51:45.081Z",
+  "generated": "2026-12-16T00:17:42.951Z",
   "cohort": "backlog",
   "page": 173,
-  "pages": 1201,
+  "pages": 1203,
   "queue": [
+    {
+      "id": "3749efe2f400fd2b3995327b",
+      "title": "16 terrorists killed in multiple Balochistan IBOs over past 3 days: ISPR",
+      "discoveryUrl": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T07:30:26.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
     {
       "id": "bb468fbf8015f65f442c639e",
       "title": "UN chief calls attack on Iran ‘miscalculation’",
@@ -402,7 +442,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.922038449074075,
+        "timeliness": 9.80239449074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -444,13 +484,136 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.773357893518519,
+        "timeliness": 9.653713935185186,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "834ed745fa6b0037cb607745",
+      "title": "Bahrain Calls on UN Security Council to Enforce Sanctions on Iran, Halt Its Attacks on Regional Countries - وكالة الأنباء السعودية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NbWExakRSQURxRmUxNURmMHkzUkF4Unl3Uk5TeGo5bUxVVWRsR2Jodk5oa2dIamk0RXQ2dU1RMVMxS0U4VXBwUVdR?oc=5",
+      "source": "وكالة الأنباء السعودية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NbWExakRSQURxRmUxNURmMHkzUkF4Unl3Uk5TeGo5bUxVVWRsR2Jodk5oa2dIamk0RXQ2dU1RMVMxS0U4VXBwUVdR?oc=5"
+      },
+      "published": "2026-12-08T17:27:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.430820416666668,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "51646dcf7d4114be2b9cca0e",
+      "title": "Bahrain Urges UN Security Council to Require Iran to Halt Attacks and Strengthen Oversight of Its Nuclear Program - صحيفة سبق الإلكترونية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkVJRlE1VWN6RVFYM2pQSkNybVY3ekUwWjhKOEUtQThLUENyM0drX2tCNGNrRVNlRF9lM2VncTJhUjJ5cmlmTnplelBJN016bzhBTy1uWi1ienNfYlQwTV9qYXFlX2drRFRTYzJmRjAyZDA1V2FhZzNOMk5YMkp0cDdPYndxczZvOHdvRWdJQ3UzdTRxNnphYTdyU1hwSDMxbDRaTHF1eTQzNHBJ?oc=5",
+      "source": "صحيفة سبق الإلكترونية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkVJRlE1VWN6RVFYM2pQSkNybVY3ekUwWjhKOEUtQThLUENyM0drX2tCNGNrRVNlRF9lM2VncTJhUjJ5cmlmTnplelBJN016bzhBTy1uWi1ienNfYlQwTV9qYXFlX2drRFRTYzJmRjAyZDA1V2FhZzNOMk5YMkp0cDdPYndxczZvOHdvRWdJQ3UzdTRxNnphYTdyU1hwSDMxbDRaTHF1eTQzNHBJ?oc=5"
+      },
+      "published": "2026-12-08T17:05:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.400588935185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "2b582d99fa2522431d7bc676",
+      "title": "One killed in Qamishli as Assad anniversary gathering turns into clashes with Kurdish-led security forces - The Insight International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRC0tRDEyOWRFY0hkQVhYOGcya25fcndBSy1lSnpwdkwwNTA2WVdkWS1lZ1RRRHlHeHRqV0FMTTR5cjJENzNIUTBrQ24xekFodFFYYXRLbFJCZUtpNlNzZ0I0c1hPblZfVmFwbmFJQlpoYm9nRW9KX3lOMXB3OEVOWGRtWHBEcTVxUTBOeE54WmN3dG9WS2MtMUpCUlR3NE40RGoxQ3lyanRROFFkLUNQRGNUUkc5WW8?oc=5",
+      "source": "The Insight International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRC0tRDEyOWRFY0hkQVhYOGcya25fcndBSy1lSnpwdkwwNTA2WVdkWS1lZ1RRRHlHeHRqV0FMTTR5cjJENzNIUTBrQ24xekFodFFYYXRLbFJCZUtpNlNzZ0I0c1hPblZfVmFwbmFJQlpoYm9nRW9KX3lOMXB3OEVOWGRtWHBEcTVxUTBOeE54WmN3dG9WS2MtMUpCUlR3NE40RGoxQ3lyanRROFFkLUNQRGNUUkc5WW8?oc=5"
+      },
+      "published": "2026-12-08T17:03:14.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.397116712962962,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -486,7 +649,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.488658819444444,
+        "timeliness": 5.369014861111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -530,7 +693,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.486668078703703,
+        "timeliness": 5.367024120370372,
         "focus": 0,
         "sourceReliability": null
       },
@@ -546,17 +709,17 @@
       ]
     },
     {
-      "id": "62302160717d53fcf474690d",
-      "title": "Standard Chartered Singapore's digital banking services disruption continue into Dec 6, mobile banking app restored - AsiaOne.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVJoS210N19UQU1vYTJOVlcwd09hV3ZtNk1hYXBWQjJxRWlGYnk2aWdLb0huSVJtUnBoRC1PN0RZdUQzV01FUHJ1WWRud2VvV1lmWVlRLXVBUGpZQmEwdENQZFJkLThha0JJMVdNVE1KekpSZXFpUEpXS2t2QjgwMExZa1VjVEVhYjNzX3NEWjkyaTd1d01URzdCWTQ0b0E?oc=5",
-      "source": "AsiaOne.com",
+      "id": "7b37bf1cccbad377e685f3f9",
+      "title": "New aggression on Gaza: 3 Palestinians martyred in a strike targeting a residential apartment in Al-Sahaba neighborhood - جريدة القدس",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVVzT24yLVJQdEFteG9JalN1bWdpT09SWk4yTFVPdnNtVmNKeS1idDBVNlpmNjRURnBqM2xWdkZmaGhqRmcyanRLWTJ1czZWNmhwVFNZbG1tWWVNemhUZVBmNkxBSngtTEh3eVVMODlNLUY1dFdPZXUtNzdRSFE3a1VuNy1Mb1Y1OWVpRE01ZV9jbGUzdFdsTXFGbi1wWFc0MmhRQ1NVVE4?oc=5",
+      "source": "جريدة القدس",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVJoS210N19UQU1vYTJOVlcwd09hV3ZtNk1hYXBWQjJxRWlGYnk2aWdLb0huSVJtUnBoRC1PN0RZdUQzV01FUHJ1WWRud2VvV1lmWVlRLXVBUGpZQmEwdENQZFJkLThha0JJMVdNVE1KekpSZXFpUEpXS2t2QjgwMExZa1VjVEVhYjNzX3NEWjkyaTd1d01URzdCWTQ0b0E?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVVzT24yLVJQdEFteG9JalN1bWdpT09SWk4yTFVPdnNtVmNKeS1idDBVNlpmNjRURnBqM2xWdkZmaGhqRmcyanRLWTJ1czZWNmhwVFNZbG1tWWVNemhUZVBmNkxBSngtTEh3eVVMODlNLUY1dFdPZXUtNzdRSFE3a1VuNy1Mb1Y1OWVpRE01ZV9jbGUzdFdsTXFGbi1wWFc0MmhRQ1NVVE4?oc=5"
       },
-      "published": "2026-12-06T04:02:20.000Z",
+      "published": "2026-12-06T06:04:35.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 30,
@@ -578,7 +741,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 0.43217733796296187,
+        "timeliness": 0.482325046296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -587,17 +750,17 @@
       ]
     },
     {
-      "id": "bde9350a86c055c92364a9f2",
-      "title": "DRC Warplanes Strike Rebel-Held Kamanyola Near Rwanda Border as Battle for Uvira Intensifies - ChimpReports",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDQwYi12dWU2NzA1aW85UEpwaS1oT0FRUElXX2w4akRVSkpCOEdSTEhEMXRqaHlzUk9WYk5veVJjSi1mY1FWQXpGMTFzekNGdWZvRU5YVERtbjdIckhUd0gxc3BodTU0aGZPM2sxd09fcWZXc0F6RFZDbkVoX1B4V21jaG5sakxDM1lVc0xFZWNTTWZ0aU1IQlN4Q3NtenlmUzVLa0VnOTZwSnFZdXNpUk9YMkNXc0tRYmc?oc=5",
-      "source": "ChimpReports",
+      "id": "1020cc3dfcde0111bdb88f5d",
+      "title": "Dairy cooperatives announce highway blockade over milk price dispute - The Himalayan Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yUjlPQmNUcTAxZnZremk5ajE0V1JYMjF4ekljTWMyZjJvaVlfNThKYV9qcDhZVzlBQlBtRjdIdTJDSEszV3NUOEYxVGpqWTFHYzJndmtLR0ZKNC1I0gFcQVVfeXFMTTJSOU9CY1RxMDFmdmt6aTlqMTRXUlgyMXh6SWNNYzJmMm9pWV81OEphX2pwOFlXOUFCUG1GN0h1MkNISzNXc1Q4RjFUampZMUdjMmd2a0tHRko0LUg?oc=5",
+      "source": "The Himalayan Times",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDQwYi12dWU2NzA1aW85UEpwaS1oT0FRUElXX2w4akRVSkpCOEdSTEhEMXRqaHlzUk9WYk5veVJjSi1mY1FWQXpGMTFzekNGdWZvRU5YVERtbjdIckhUd0gxc3BodTU0aGZPM2sxd09fcWZXc0F6RFZDbkVoX1B4V21jaG5sakxDM1lVc0xFZWNTTWZ0aU1IQlN4Q3NtenlmUzVLa0VnOTZwSnFZdXNpUk9YMkNXc0tRYmc?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yUjlPQmNUcTAxZnZremk5ajE0V1JYMjF4ekljTWMyZjJvaVlfNThKYV9qcDhZVzlBQlBtRjdIdTJDSEszV3NUOEYxVGpqWTFHYzJndmtLR0ZKNC1I0gFcQVVfeXFMTTJSOU9CY1RxMDFmdmt6aTlqMTRXUlgyMXh6SWNNYzJmMm9pWV81OEphX2pwOFlXOUFCUG1GN0h1MkNISzNXc1Q4RjFUampZMUdjMmd2a0tHRko0LUg?oc=5"
       },
-      "published": "2026-12-06T03:29:16.000Z",
+      "published": "2026-12-06T05:41:13.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 30,
@@ -619,7 +782,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 0.38625141203703706,
+        "timeliness": 0.44987134259259065,
         "focus": 0,
         "sourceReliability": null
       },
@@ -628,17 +791,17 @@
       ]
     },
     {
-      "id": "0e6a7441d682592d44f8cbb6",
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead, World News - AsiaOne.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0JSWUZ5eVM5Mmg3aXNUVlZuRm1NNGtsQnBUZEx3MHltLXBUVlY1UTJ6ZTV6QklLZndZclkzQlpSZUNCU0wwNE1sQ185NWlleDhZZjk3ZEpzaEE3amZzMEZLbGF2cmNDWEp1R1FoVmF6T1dTNlJDTGpiTmhKY3Z0OG14cWxRckxWVTlVVTk3QWwtMDUzVU5rVDE4Y2paWnRIU25yWXB3?oc=5",
-      "source": "AsiaOne.com",
+      "id": "6c9ffd21d19177c154721002",
+      "title": "Standard Chartered mobile banking service restored after 21-hour disruption - 联合早报",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGZUU1dmaHNzTkxqSndsM2VQb0dpMkVtejFRaVZOblhqam40RzFtWS1vWDFnbGJVOWtzU21vMXIzOHdGYklabm4tUHpnZ25ZTFJsanJEakRlMXlKTkF6NWV4RXQtdldYWEt4dXh0OGZEb2JZQVEzRk85QzdiUmg2Z3hPYk5PUnFtVlJwMkdhNGpDbGJKWFA4bWI0aUZFWWtxdE1iaS0zUU5rNlI2dGMzR0VvUjI4TDdaRHJF?oc=5",
+      "source": "联合早报",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0JSWUZ5eVM5Mmg3aXNUVlZuRm1NNGtsQnBUZEx3MHltLXBUVlY1UTJ6ZTV6QklLZndZclkzQlpSZUNCU0wwNE1sQ185NWlleDhZZjk3ZEpzaEE3amZzMEZLbGF2cmNDWEp1R1FoVmF6T1dTNlJDTGpiTmhKY3Z0OG14cWxRckxWVTlVVTk3QWwtMDUzVU5rVDE4Y2paWnRIU25yWXB3?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGZUU1dmaHNzTkxqSndsM2VQb0dpMkVtejFRaVZOblhqam40RzFtWS1vWDFnbGJVOWtzU21vMXIzOHdGYklabm4tUHpnZ25ZTFJsanJEakRlMXlKTkF6NWV4RXQtdldYWEt4dXh0OGZEb2JZQVEzRk85QzdiUmg2Z3hPYk5PUnFtVlJwMkdhNGpDbGJKWFA4bWI0aUZFWWtxdE1iaS0zUU5rNlI2dGMzR0VvUjI4TDdaRHJF?oc=5"
       },
-      "published": "2026-12-06T02:33:00.000Z",
+      "published": "2026-12-06T05:18:03.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 30,
@@ -660,51 +823,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 0.30810326388888853,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "2aa977ac90d6251decea4593"
-      ]
-    },
-    {
-      "id": "01e098c1986e40d5316ddea4",
-      "title": "Houthis warn Riyadh landmark, Aramco HQ are next if Saudis strike Sanaa - Malay Mail",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFR0MTdyZ3Y4LUpCU0oydERMeFNxaFA5V08zdWRob3FUdkotWEhwRm9DR2xIa0UtcFpsS1M0WTBFazJuR0Fnd3J0ektJRHZ5TmhIYzJjU2JJLVpMdW9ja3NWZERoWHpFMlZSd3hfMDQwcFBTU3o5dlBIMFRDZlBLNVZJYlpUaU9NY0E4a05XVU5YOUVkR2haNTVIcHN4cFRWaXFOckdyLURoM2VmMzR4aFRHTFBZVjBoR25EQllwTkJjeDQyeng0Y9IByAFBVV95cUxNeFR0MTdyZ3Y4LUpCU0oydERMeFNxaFA5V08zdWRob3FUdkotWEhwRm9DR2xIa0UtcFpsS1M0WTBFazJuR0Fnd3J0ektJRHZ5TmhIYzJjU2JJLVpMdW9ja3NWZERoWHpFMlZSd3hfMDQwcFBTU3o5dlBIMFRDZlBLNVZJYlpUaU9NY0E4a05XVU5YOUVkR2haNTVIcHN4cFRWaXFOckdyLURoM2VmMzR4aFRHTFBZVjBoR25EQllwTkJjeDQyeng0Yw?oc=5",
-      "source": "Malay Mail",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFR0MTdyZ3Y4LUpCU0oydERMeFNxaFA5V08zdWRob3FUdkotWEhwRm9DR2xIa0UtcFpsS1M0WTBFazJuR0Fnd3J0ektJRHZ5TmhIYzJjU2JJLVpMdW9ja3NWZERoWHpFMlZSd3hfMDQwcFBTU3o5dlBIMFRDZlBLNVZJYlpUaU9NY0E4a05XVU5YOUVkR2haNTVIcHN4cFRWaXFOckdyLURoM2VmMzR4aFRHTFBZVjBoR25EQllwTkJjeDQyeng0Y9IByAFBVV95cUxNeFR0MTdyZ3Y4LUpCU0oydERMeFNxaFA5V08zdWRob3FUdkotWEhwRm9DR2xIa0UtcFpsS1M0WTBFazJuR0Fnd3J0ektJRHZ5TmhIYzJjU2JJLVpMdW9ja3NWZERoWHpFMlZSd3hfMDQwcFBTU3o5dlBIMFRDZlBLNVZJYlpUaU9NY0E4a05XVU5YOUVkR2haNTVIcHN4cFRWaXFOckdyLURoM2VmMzR4aFRHTFBZVjBoR25EQllwTkJjeDQyeng0Yw?oc=5"
-      },
-      "published": "2026-12-06T01:35:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0.22840418981481392,
+        "timeliness": 0.41769541666666754,
         "focus": 0,
         "sourceReliability": null
       },
@@ -713,17 +832,17 @@
       ]
     },
     {
-      "id": "d53192a8ca8034dee94776b3",
-      "title": "US-Iran war: How has Qatar lost ‘billions and billions’ due to Strait of Hormuz disruption? Minister Al Kaabi explains - Livemint",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbnR6VXYwM3BJWU5BMThZcmJVRHc4Y2FEaEdxcW9udUdieWszR0VQUnlYX2hOSU5YaFBsVXMxdzVBc3daODM3UlFNNVpjR0duczVGUXh1NWRvZGc4VTR0ems4Y3kwcHYzcHVuYnJ5ZWN4MnlCQVJCOV9rT3hvN21Qb2Z5a1E1Y2RyMHFkQ1Jnako5WTQ5TDJQcDZOUk1MNGlaWmJqQ2V1d3pqUHZ1RkI3cEoxbWhZZzJIQ0E4LW1XU0ZxQW1Sc2FJZDZSeE84U2NEYXczLXZLM0xicjNfSk44NE40OHlCNmEzM0t3QlREZVVma192b2tiVFVKQ0lxZ9IBgwJBVV95cUxPbTQ0eVI5VGNsVFh2RE1mR0dUdXhXZ29nMkVQc2FiRFB4XzRONnlKTE9RTWZJUTRranc5a2FUM0VkSTlQS0NMbXc0XzZsNUtSc1dXbURidVBSOVZsdGJUemdZMHFlNEsxVzBQaUVTa3oyZFNKa0Y4N3NLTWVHbFAwNUd6ZE9XbXYxOVlmS043a18tQk1JeWVreW41TkJHRmpIZ3M2UUVweTB0bzM3azhlSURBZk5kU0xzQ3ZYcE5YYURKdXJVd1VnUW5WQ2dpSzRtWFVOR3J2VVFxclA4dUZmU0FXb2xFUW5kUGQxMWtBY19sMEhheTdORjRsV1REMXlEMFJF?oc=5",
-      "source": "Livemint",
+      "id": "be51d39928f0a0de29e759c2",
+      "title": "‘Will Sink The US Fleet’: IRGC Navy Chief Vows To Smash Blockade And Crush America, Israel - The Times of India",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjJ3NXB3VHNaVFZBcVRkWHhSSmZTYUxzTDBENklNSUlkbUl3SVNTSEpYalJ3Q2sxTjBRT1htMkFhVlpOMGF1R0ZzaUJNZkI5TUJkM0Y3Qm5UUF9jZjVjanNLX1UzZ1ctLThKMjZBcEZyRXJUWF9XT2RKWG9qN0RHX0NTUmdsS25ZbjJtMWxlejZNaDVjLUFUTzZ3M09nNUx0TXBLaGRQb3Nodm9QekR4WkFESnA2VHdyY3VrY3ZYc09RMlFvZnViY1dDWkNNOGUwdDQwa1JzVF9xNEtORlVKbHdQb0xnci04ZkhqN2dlMzRldEtFU09zN0x3TdIBgAJBVV95cUxNUkxIQmZyTEpNWXpaOUZUSEJDZmp5dHNpQXNQelZMT0hDNW5lVlh1V2Y0bnhZVDZOdGxmRmphXzVRcFBmM3dOeUtONXpCV1pVa1h0SjU1UC16RWVEZDhENnU3OE5RVWxiSHcxajdMZDRXMVhrb2RrUlBCSFY3VDdxZTEtRUp6emd6Z1Q4M2ZITTBXX3piLWNRTjN2VDlVaGtobTU4V3h0X3JoM0N6Nk8ydGtTNGI2VmppMGRIWkFNbTRTR0tDODM0d3dfUURWVTJuZUN5aGtNel84QVl2SzVfdTVQWDBURGJzd3gyU1dBdGNKS3N0QV9qNEcyN0JDV3FQ?oc=5",
+      "source": "The Times of India",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbnR6VXYwM3BJWU5BMThZcmJVRHc4Y2FEaEdxcW9udUdieWszR0VQUnlYX2hOSU5YaFBsVXMxdzVBc3daODM3UlFNNVpjR0duczVGUXh1NWRvZGc4VTR0ems4Y3kwcHYzcHVuYnJ5ZWN4MnlCQVJCOV9rT3hvN21Qb2Z5a1E1Y2RyMHFkQ1Jnako5WTQ5TDJQcDZOUk1MNGlaWmJqQ2V1d3pqUHZ1RkI3cEoxbWhZZzJIQ0E4LW1XU0ZxQW1Sc2FJZDZSeE84U2NEYXczLXZLM0xicjNfSk44NE40OHlCNmEzM0t3QlREZVVma192b2tiVFVKQ0lxZ9IBgwJBVV95cUxPbTQ0eVI5VGNsVFh2RE1mR0dUdXhXZ29nMkVQc2FiRFB4XzRONnlKTE9RTWZJUTRranc5a2FUM0VkSTlQS0NMbXc0XzZsNUtSc1dXbURidVBSOVZsdGJUemdZMHFlNEsxVzBQaUVTa3oyZFNKa0Y4N3NLTWVHbFAwNUd6ZE9XbXYxOVlmS043a18tQk1JeWVreW41TkJHRmpIZ3M2UUVweTB0bzM3azhlSURBZk5kU0xzQ3ZYcE5YYURKdXJVd1VnUW5WQ2dpSzRtWFVOR3J2VVFxclA4dUZmU0FXb2xFUW5kUGQxMWtBY19sMEhheTdORjRsV1REMXlEMFJF?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjJ3NXB3VHNaVFZBcVRkWHhSSmZTYUxzTDBENklNSUlkbUl3SVNTSEpYalJ3Q2sxTjBRT1htMkFhVlpOMGF1R0ZzaUJNZkI5TUJkM0Y3Qm5UUF9jZjVjanNLX1UzZ1ctLThKMjZBcEZyRXJUWF9XT2RKWG9qN0RHX0NTUmdsS25ZbjJtMWxlejZNaDVjLUFUTzZ3M09nNUx0TXBLaGRQb3Nodm9QekR4WkFESnA2VHdyY3VrY3ZYc09RMlFvZnViY1dDWkNNOGUwdDQwa1JzVF9xNEtORlVKbHdQb0xnci04ZkhqN2dlMzRldEtFU09zN0x3TdIBgAJBVV95cUxNUkxIQmZyTEpNWXpaOUZUSEJDZmp5dHNpQXNQelZMT0hDNW5lVlh1V2Y0bnhZVDZOdGxmRmphXzVRcFBmM3dOeUtONXpCV1pVa1h0SjU1UC16RWVEZDhENnU3OE5RVWxiSHcxajdMZDRXMVhrb2RrUlBCSFY3VDdxZTEtRUp6emd6Z1Q4M2ZITTBXX3piLWNRTjN2VDlVaGtobTU4V3h0X3JoM0N6Nk8ydGtTNGI2VmppMGRIWkFNbTRTR0tDODM0d3dfUURWVTJuZUN5aGtNel84QVl2SzVfdTVQWDBURGJzd3gyU1dBdGNKS3N0QV9qNEcyN0JDV3FQ?oc=5"
       },
-      "published": "2026-12-06T01:27:10.000Z",
+      "published": "2026-12-06T05:05:02.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 30,
@@ -745,168 +864,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 0.21666807870370164,
+        "timeliness": 0.3996167129629633,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "1f8592df785535762dd131f1",
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - The Korea Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODdlOGxaQkc5YWlyenhRTkhfRUpNeFRZRldGMzN5TUhrbWpvTGZBN2h2RzJWTll4T1JkQjNyUUk3bU1KbHVZUHUtdV9EQ3IydEF5ZWZqalgwVWk1SXZrZlgydUpudzV3blJEZG55Q1FjQzFCbUY1R0FOOUk3ZGZDcERGV1l5VTVvT05reGY1VmYzS2tlYWZKQ1FuRmVPOUZVLVpHWXh0MF9Eak5IT3o5TkdrYlBJN1h1ZXNTX3ZhT3NHd9IBwgFBVV95cUxNODdlOGxaQkc5YWlyenhRTkhfRUpNeFRZRldGMzN5TUhrbWpvTGZBN2h2RzJWTll4T1JkQjNyUUk3bU1KbHVZUHUtdV9EQ3IydEF5ZWZqalgwVWk1SXZrZlgydUpudzV3blJEZG55Q1FjQzFCbUY1R0FOOUk3ZGZDcERGV1l5VTVvT05reGY1VmYzS2tlYWZKQ1FuRmVPOUZVLVpHWXh0MF9Eak5IT3o5TkdrYlBJN1h1ZXNTX3ZhT3NHdw?oc=5",
-      "source": "The Korea Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODdlOGxaQkc5YWlyenhRTkhfRUpNeFRZRldGMzN5TUhrbWpvTGZBN2h2RzJWTll4T1JkQjNyUUk3bU1KbHVZUHUtdV9EQ3IydEF5ZWZqalgwVWk1SXZrZlgydUpudzV3blJEZG55Q1FjQzFCbUY1R0FOOUk3ZGZDcERGV1l5VTVvT05reGY1VmYzS2tlYWZKQ1FuRmVPOUZVLVpHWXh0MF9Eak5IT3o5TkdrYlBJN1h1ZXNTX3ZhT3NHd9IBwgFBVV95cUxNODdlOGxaQkc5YWlyenhRTkhfRUpNeFRZRldGMzN5TUhrbWpvTGZBN2h2RzJWTll4T1JkQjNyUUk3bU1KbHVZUHUtdV9EQ3IydEF5ZWZqalgwVWk1SXZrZlgydUpudzV3blJEZG55Q1FjQzFCbUY1R0FOOUk3ZGZDcERGV1l5VTVvT05reGY1VmYzS2tlYWZKQ1FuRmVPOUZVLVpHWXh0MF9Eak5IT3o5TkdrYlBJN1h1ZXNTX3ZhT3NHdw?oc=5"
-      },
-      "published": "2026-12-06T00:02:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0.09845048611111196,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "e71b42493b8e77a5be48a599"
-      ],
-      "similarHeadlineIds": [
-        "71781cc7a0b6c1848f94c9e6",
-        "7fd52c0e84e6da63280e8fad",
-        "e71b42493b8e77a5be48a599",
-        "2aa977ac90d6251decea4593",
-        "a34cd21a131754b5800a77b1",
-        "b3dc1fa6869e6d3472467129"
-      ]
-    },
-    {
-      "id": "71781cc7a0b6c1848f94c9e6",
-      "title": "British spy chief warns of AI's 'catastrophic risks,' cyber disruption ahead - The Korea Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG1GN0kzeXRndklIVmxmQVdVeEo1NEROOXV3eU94TUpkc0tmdThILTNsRWxDZEYtUlBCMllwNzc5akZGN1UxWjBuc2lDaExKTmZwdEwzZ3R4OUMxUkRSMVoweTI1cDFPcFFLdHJtdXVkb3l2SjItWXNWNHc2eDE5bVc3RVFhSS1ySk0wWnZxVmM3YkVfdUpHTTduQlBwUk1BSjRqaXZ1dWZHT3pBMjU0WDd1NUZ6ajTSAbwBQVVfeXFMUDZrdUNxU0xiNlZjMi1fN2w2MnA4RE5BZkpjc0FGRTVsRkU1UDFOVHBydlNUc2dFOWJJUHUyamlaeFVUQUMyb0xEc2txLTR1djdnNkVBbVNpVi1wZUFfYUdaZDJPOTFLYzRQMEs4SFdRYW9FUG91LW1vR1hOWmdpXy1PRjV1VnZjbjRKV3UtN09kNDNibG5JaEpyYzZFMDZ4Y2FXWXB6bmdhM3pWSnJTMFUtNEFzbnlGekk4S08?oc=5",
-      "source": "The Korea Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG1GN0kzeXRndklIVmxmQVdVeEo1NEROOXV3eU94TUpkc0tmdThILTNsRWxDZEYtUlBCMllwNzc5akZGN1UxWjBuc2lDaExKTmZwdEwzZ3R4OUMxUkRSMVoweTI1cDFPcFFLdHJtdXVkb3l2SjItWXNWNHc2eDE5bVc3RVFhSS1ySk0wWnZxVmM3YkVfdUpHTTduQlBwUk1BSjRqaXZ1dWZHT3pBMjU0WDd1NUZ6ajTSAbwBQVVfeXFMUDZrdUNxU0xiNlZjMi1fN2w2MnA4RE5BZkpjc0FGRTVsRkU1UDFOVHBydlNUc2dFOWJJUHUyamlaeFVUQUMyb0xEc2txLTR1djdnNkVBbVNpVi1wZUFfYUdaZDJPOTFLYzRQMEs4SFdRYW9FUG91LW1vR1hOWmdpXy1PRjV1VnZjbjRKV3UtN09kNDNibG5JaEpyYzZFMDZ4Y2FXWXB6bmdhM3pWSnJTMFUtNEFzbnlGekk4S08?oc=5"
-      },
-      "published": "2026-12-06T00:02:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0.09845048611111196,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "7fd52c0e84e6da63280e8fad"
-      ],
-      "similarHeadlineIds": [
-        "1f8592df785535762dd131f1",
-        "7fd52c0e84e6da63280e8fad",
-        "e71b42493b8e77a5be48a599",
-        "a34cd21a131754b5800a77b1",
-        "b3dc1fa6869e6d3472467129",
-        "2aa977ac90d6251decea4593"
-      ]
-    },
-    {
-      "id": "7fd52c0e84e6da63280e8fad",
-      "title": "British spy chief warns of AI's 'catastrophic risks,' cyber disruption ahead - The Korea Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmt1Q3FTTGI2VmMyLV83bDYycDhETkFmSmNzQUZFNWxGRTVQMU5UcHJ2U1RzZ0U5YklQdTJqaVp4VVRBQzJvTERza3EtNHV2N2c2RUFtU2lWLXBlQV9hR1pkMk85MUtjNFAwSzhIV1Fhb0VQb3UtbW9HWE5aZ2lfLU9GNXVWdmNuNEpXdS03T2Q0M2JsbkloSnJjNkUwNnhjYVdZcHpuZ2EzelZKclMwVS00QXNueUZ6SThLT9IBvAFBVV95cUxQNmt1Q3FTTGI2VmMyLV83bDYycDhETkFmSmNzQUZFNWxGRTVQMU5UcHJ2U1RzZ0U5YklQdTJqaVp4VVRBQzJvTERza3EtNHV2N2c2RUFtU2lWLXBlQV9hR1pkMk85MUtjNFAwSzhIV1Fhb0VQb3UtbW9HWE5aZ2lfLU9GNXVWdmNuNEpXdS03T2Q0M2JsbkloSnJjNkUwNnhjYVdZcHpuZ2EzelZKclMwVS00QXNueUZ6SThLTw?oc=5",
-      "source": "The Korea Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmt1Q3FTTGI2VmMyLV83bDYycDhETkFmSmNzQUZFNWxGRTVQMU5UcHJ2U1RzZ0U5YklQdTJqaVp4VVRBQzJvTERza3EtNHV2N2c2RUFtU2lWLXBlQV9hR1pkMk85MUtjNFAwSzhIV1Fhb0VQb3UtbW9HWE5aZ2lfLU9GNXVWdmNuNEpXdS03T2Q0M2JsbkloSnJjNkUwNnhjYVdZcHpuZ2EzelZKclMwVS00QXNueUZ6SThLT9IBvAFBVV95cUxQNmt1Q3FTTGI2VmMyLV83bDYycDhETkFmSmNzQUZFNWxGRTVQMU5UcHJ2U1RzZ0U5YklQdTJqaVp4VVRBQzJvTERza3EtNHV2N2c2RUFtU2lWLXBlQV9hR1pkMk85MUtjNFAwSzhIV1Fhb0VQb3UtbW9HWE5aZ2lfLU9GNXVWdmNuNEpXdS03T2Q0M2JsbkloSnJjNkUwNnhjYVdZcHpuZ2EzelZKclMwVS00QXNueUZ6SThLTw?oc=5"
-      },
-      "published": "2026-12-06T00:02:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0.09845048611111196,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "71781cc7a0b6c1848f94c9e6"
-      ],
-      "similarHeadlineIds": [
-        "1f8592df785535762dd131f1",
-        "71781cc7a0b6c1848f94c9e6",
-        "e71b42493b8e77a5be48a599",
-        "a34cd21a131754b5800a77b1",
-        "b3dc1fa6869e6d3472467129",
-        "2aa977ac90d6251decea4593"
       ]
     }
   ]
