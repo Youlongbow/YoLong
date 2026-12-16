@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "49835626366",
+  "collectionRunId": "49848379133",
   "trialId": null,
-  "collectionObservedAt": "2026-12-16T15:41:35.637013+00:00",
+  "collectionObservedAt": "2026-12-16T16:38:59.345328+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T15:48:45.453Z",
+  "generated": "2026-12-16T16:43:16.960Z",
   "page": 14,
-  "pages": 1560,
+  "pages": 1567,
   "queue": [
     {
       "id": "9a00a61f0730c7fe84a32129",
@@ -919,7 +919,7 @@
       "score": 78,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -935,7 +935,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.04393523148148,
+        "timeliness": 17.968259953703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -966,7 +966,7 @@
       "score": 78,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -982,7 +982,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.04247689814815,
+        "timeliness": 17.96680162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1029,7 +1029,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 11.216782453703704,
+        "timeliness": 11.141107175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1115,7 +1115,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.479537083333334,
+        "timeliness": 18.403861805555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1157,7 +1157,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.130370416666665,
+        "timeliness": 16.05469513888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1200,7 +1200,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.704861157407407,
+        "timeliness": 15.629185879629631,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1210,23 +1210,23 @@
       ]
     },
     {
-      "id": "d2bcf3a5c4f3f42681f37822",
-      "title": "IRGC releases footage of drone attack targeting US military base in Gulf - Roya News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Q2k4cmsta1RIbTB1ZzZzNzhGSlVYOWRzVFBpdTJYLTRXSEUwNzl6anA5TXJiUTBycm8waDFOZFAwTnZXUmJoTQ?oc=5",
-      "source": "Roya News",
+      "id": "52742a34e73d65ba14b5e905",
+      "title": "Drones strike two oil tankers off southern Basra port; armed factions suspected - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05MVNncm9DUmU4WnF0emhEUzRsZU9Bb0JnWmVCQ0JKV1JRa0RWUjIzbVJBUU5PR0QyUm1lZFFMRTZxaG9RQ1NXSmt0STFGT3pxR1VPU1RUbUpMdUhtT05WalhiVQ?oc=5",
+      "source": "Rudaw",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1Q2k4cmsta1RIbTB1ZzZzNzhGSlVYOWRzVFBpdTJYLTRXSEUwNzl6anA5TXJiUTBycm8waDFOZFAwTnZXUmJoTQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05MVNncm9DUmU4WnF0emhEUzRsZU9Bb0JnWmVCQ0JKV1JRa0RWUjIzbVJBUU5PR0QyUm1lZFFMRTZxaG9RQ1NXSmt0STFGT3pxR1VPU1RUbUpMdUhtT05WalhiVQ?oc=5"
       },
-      "published": "2026-12-14T10:41:23.000Z",
+      "published": "2026-12-16T16:24:28.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 71,
+      "score": 70,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "rolling",
+      "cohort": "recent",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -1240,16 +1240,59 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 15.57395837962963,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.97478773148148,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "personnel-security",
-        "violent-incident",
+        "operational-disruption",
+        "industry",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "566bd0be7a2879415189408d",
+      "title": "Oil rises on Iran blockade challenge, tanker attacks off Iraq and Saudi Arabia - Al-Monitor",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTBReTBTWVBYcGRlUnBVMTlMRjUtRTEtMVB3M3NuMWFxakZJZkgtZVd2M0g1emNoZHdHQThLSTRfZ2dXcGswMU1hUFQ1VVJYQU11MkZkYkpac1pEVXVKeGJ1N2RZVDBEN1VLaV9XUFY5OFNXczBJdFdaSHZHdlQ3OTE0bU94SzlJbFYyM19OLVB5QXN4TDBWTnVkZ2VUeUdEd2N2TnRmeTFkWEpGM1E4SmdpNmdwdw?oc=5",
+      "source": "Al-Monitor",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTBReTBTWVBYcGRlUnBVMTlMRjUtRTEtMVB3M3NuMWFxakZJZkgtZVd2M0g1emNoZHdHQThLSTRfZ2dXcGswMU1hUFQ1VVJYQU11MkZkYkpac1pEVXVKeGJ1N2RZVDBEN1VLaV9XUFY5OFNXczBJdFdaSHZHdlQ3OTE0bU94SzlJbFYyM19OLVB5QXN4TDBWTnVkZ2VUeUdEd2N2TnRmeTFkWEpGM1E4SmdpNmdwdw?oc=5"
+      },
+      "published": "2026-12-16T15:54:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 19.932588657407408,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -1285,7 +1328,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.965277824074075,
+        "timeliness": 19.889602546296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1328,7 +1371,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.916898194444446,
+        "timeliness": 19.841222916666666,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1371,7 +1414,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.872129675925926,
+        "timeliness": 19.79645439814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1379,55 +1422,6 @@
         "operational-disruption",
         "industry",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "14380121ec5d3ef8d04d2ed0",
-      "title": "Russian forces launched missile strikes on Dnipro in evening and attack railroad with drone - Regional Military Administration - Ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2V3LS05TFV1U2RmQzk2bnRaaGRuVFJTRW55Z19PMHRTbzNrNThDUXJ1cFFwRW04aEU5MnY3bi0zaEdQMjZQZlI2NVl5eHRwNTBzMlN0ODRoMWt3OVFjTFpwOVk2aXpSWVY2MEdqTHRwUE1uRndValVhYlJnXzFSMHB0aFJEQlNmSDhwcThaUFprTVNFNzBhZGZ6d0pEWHhnSjA5ZEk3U1h3QmdIVUs5d09MbDVfS2VRWW1YV25pZ09MSk14anNF0gHMAUFVX3lxTE5TSnQwTkRPYlE4RG1QUE51S1dsMVBEcjliaUJXXzFjX1JIVElYY1p4aG4zdVVFVGhTMU90U25SaFdHd2VYTjN4VWhhZkhEbVc0bi1OQUcxaGRnN3FNSVV0bjlTc0wyTFpNR2daZjlwN0ZkbUlJb2lXR3U2QWI4dFVCTFh4TUZTSmdpcl9pajRZX2o1TWo5QXlsX1RVcXQxRm5kYXRJeHhVUXh6SV9tcVhzbWtMcHdISGl4bzdneURXRmoyaE1SVzEyRFFpUg?oc=5",
-      "source": "Ukranews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2V3LS05TFV1U2RmQzk2bnRaaGRuVFJTRW55Z19PMHRTbzNrNThDUXJ1cFFwRW04aEU5MnY3bi0zaEdQMjZQZlI2NVl5eHRwNTBzMlN0ODRoMWt3OVFjTFpwOVk2aXpSWVY2MEdqTHRwUE1uRndValVhYlJnXzFSMHB0aFJEQlNmSDhwcThaUFprTVNFNzBhZGZ6d0pEWHhnSjA5ZEk3U1h3QmdIVUs5d09MbDVfS2VRWW1YV25pZ09MSk14anNF0gHMAUFVX3lxTE5TSnQwTkRPYlE4RG1QUE51S1dsMVBEcjliaUJXXzFjX1JIVElYY1p4aG4zdVVFVGhTMU90U25SaFdHd2VYTjN4VWhhZkhEbVc0bi1OQUcxaGRnN3FNSVV0bjlTc0wyTFpNR2daZjlwN0ZkbUlJb2lXR3U2QWI4dFVCTFh4TUZTSmdpcl9pajRZX2o1TWo5QXlsX1RVcXQxRm5kYXRJeHhVUXh6SV9tcVhzbWtMcHdISGl4bzdneURXRmoyaE1SVzEyRFFpUg?oc=5"
-      },
-      "published": "2026-12-16T11:15:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 19.620671342592594,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "b9df0cec0f563dc5a0913516"
-      ],
-      "similarHeadlineIds": [
-        "b9df0cec0f563dc5a0913516"
       ]
     }
   ]
