@@ -3,11 +3,52 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T08:56:40.969474+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T08:59:28.334Z",
+  "generated": "2026-12-16T09:04:15.543Z",
   "cohort": "backlog",
   "page": 155,
   "pages": 1222,
   "queue": [
+    {
+      "id": "456438d89917c6bf48a70a7f",
+      "title": "Oil rebounds as fresh Hormuz attacks offset global supply surplus expectations",
+      "discoveryUrl": "https://www.hellenicshippingnews.com/oil-rebounds-as-fresh-hormuz-attacks-offset-global-supply-surplus-expectations/",
+      "source": "HELLENIC",
+      "published": "2026-12-01T11:00:29.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.hellenicshippingnews.com/oil-rebounds-as-fresh-hormuz-attacks-offset-global-supply-surplus-expectations/",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.hellenicshippingnews.com",
+        "discoveryDomain": "www.hellenicshippingnews.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "01654779a4eb0de6a054f91d",
       "title": "北约预计，未来6个月内，俄罗斯对乌克兰的导弹和无人机袭击将加剧 - Mezha.net",
@@ -1469,48 +1510,6 @@
       ],
       "similarHeadlineIds": [
         "f0fdd1909f496b2387725356"
-      ]
-    },
-    {
-      "id": "fedc333ed03fbbee83acf459",
-      "title": "Oil futures: Crude higher as Iran, Houthi attacks continue - Quantum Commodity Intelligence",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0JlQXY1czFnZzRMV2dON0NBZTByRXhib3U4YlpIRFBQSnRuTkF4d1lTRjY1el9XemwwMXlvVVdnQ0FXaXN5X3lBMnVGSnJjcnJJSXVCN3ZBclFzeTFvdmpwOTlTdkF3MFNpWVFvTVJmTjRxUHAwZlJTVlk5NVFjZC1QNFgxRDdvS0tnM2NVNUNYcW1JWEcyNnB6bjlzNjBD?oc=5",
-      "source": "Quantum Commodity Intelligence",
-      "published": "2026-12-01T07:02:19.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0JlQXY1czFnZzRMV2dON0NBZTByRXhib3U4YlpIRFBQSnRuTkF4d1lTRjY1el9XemwwMXlvVVdnQ0FXaXN5X3lBMnVGSnJjcnJJSXVCN3ZBclFzeTFvdmpwOTlTdkF3MFNpWVFvTVJmTjRxUHAwZlJTVlk5NVFjZC1QNFgxRDdvS0tnM2NVNUNYcW1JWEcyNnB6bjlzNjBD?oc=5"
-      },
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]

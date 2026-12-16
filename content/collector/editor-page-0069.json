@@ -3,53 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T08:56:40.969474+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T08:59:28.334Z",
+  "generated": "2026-12-16T09:04:15.543Z",
   "page": 69,
   "pages": 1522,
   "queue": [
-    {
-      "id": "f0431aefe629e1ce35336f2f",
-      "title": "Ansar Allah (Houthis) Attack Saudi Red Sea Port and Riyadh; Clashes Escalate Amid Threat to Strike Aramco and a Landmark - 파이낸셜뉴스",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VcWxNVFJqVTRYQV92aFpiMlpUWi1WMnlNVk0wMEdZOEU5RW5RQm82R1RsRjQtd1VjVlh2emxnSHQ3aHpGNktXMjlYcDZWSUktMmlWSlBIYlE?oc=5",
-      "source": "파이낸셜뉴스",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VcWxNVFJqVTRYQV92aFpiMlpUWi1WMnlNVk0wMEdZOEU5RW5RQm82R1RsRjQtd1VjVlh2emxnSHQ3aHpGNktXMjlYcDZWSUktMmlWSlBIYlE?oc=5"
-      },
-      "published": "2026-12-05T15:53:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ]
-    },
     {
       "id": "db784da156a4a71c9570d4f2",
       "title": "Saudi-led coalition says it thwarted Houthi attack on Farasan power station after strike on port pier - Anadolu Ajansı",
@@ -1116,6 +1073,49 @@
       "signals": [
         "operational-disruption",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "0f7af81997cddf39957237c9",
+      "title": "A Russian drone attack near the German embassy in Kyiv damaged its facade and shattered windows. But this was not the first time Russian strikes inflicted damage on a foreign embassy. Here’s a look back at previous incidents. #dwnews - Facebook",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa3Z3djBvRHlyUHpCRDRLaXJBZWRxdEgtZVowcjVrb2lsbnlvbWpHNUJaTEtLdV9EdkpGUGxtYVlxV3VhZkx0NjBKZ3ZRS3Vnb0xkREt5VFhtTVV2ZzBocDczSVR3UXNIcWF0ZHBUU19pcTZTQ3M3bzlPcGNWdXRVX3dnVkxjQ2IzZmxXQUFXXzAzT0hKWUtYajRsMmNXX2FFS2FiRHRXeTlVeWcxMVNxX0FET0xsX3BoSFlzZGJoNTBNVGV2RTRPUnlIYW5QVUNkM2ZPV05lVUtxeW5IbG5Taw?oc=5",
+      "source": "Facebook",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa3Z3djBvRHlyUHpCRDRLaXJBZWRxdEgtZVowcjVrb2lsbnlvbWpHNUJaTEtLdV9EdkpGUGxtYVlxV3VhZkx0NjBKZ3ZRS3Vnb0xkREt5VFhtTVV2ZzBocDczSVR3UXNIcWF0ZHBUU19pcTZTQ3M3bzlPcGNWdXRVX3dnVkxjQ2IzZmxXQUFXXzAzT0hKWUtYajRsMmNXX2FFS2FiRHRXeTlVeWcxMVNxX0FET0xsX3BoSFlzZGJoNTBNVGV2RTRPUnlIYW5QVUNkM2ZPV05lVUtxeW5IbG5Taw?oc=5"
+      },
+      "published": "2026-12-04T06:28:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
         "drone-attack-lead"
       ]
     }

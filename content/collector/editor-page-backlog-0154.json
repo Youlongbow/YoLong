@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T08:56:40.969474+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T08:59:28.334Z",
+  "generated": "2026-12-16T09:04:15.543Z",
   "cohort": "backlog",
   "page": 154,
   "pages": 1222,
   "queue": [
+    {
+      "id": "e7e6d953295b936814e8099d",
+      "title": "Oil prices rise as tanker attacks rattle investors - Upstream Online",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0x4NTNkRHlPOUZNdFR4WUVwYUpfcWkxXzlSSDBaRngtMWhTOUk1N2p0bnNpd2lNb1U0dUFBakNXVTdBRTJsbjQ0QW5FRVo2d2hRVThUWFlIM0kwNm92MndKdFZaMU5nZ3kzVE83WnBUZ3RMdXctcVoxSzBsS1NXa3dNWjdnTWdjcTRjemQwSk5aVWJkUTd2MTlQcE9uejBwdHIwaldiMjhoNmxIWUE?oc=5",
+      "source": "Upstream Online",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0x4NTNkRHlPOUZNdFR4WUVwYUpfcWkxXzlSSDBaRngtMWhTOUk1N2p0bnNpd2lNb1U0dUFBakNXVTdBRTJsbjQ0QW5FRVo2d2hRVThUWFlIM0kwNm92MndKdFZaMU5nZ3kzVE83WnBUZ3RMdXctcVoxSzBsS1NXa3dNWjdnTWdjcTRjemQwSk5aVWJkUTd2MTlQcE9uejBwdHIwaldiMjhoNmxIWUE?oc=5"
+      },
+      "published": "2026-12-01T21:17:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "52fe842e5b5272dcad31a962",
       "title": "Aftermath of a Russian missile and drone attack in Kyiv - The Lufkin Daily News",
@@ -1086,47 +1128,6 @@
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "456438d89917c6bf48a70a7f",
-      "title": "Oil rebounds as fresh Hormuz attacks offset global supply surplus expectations",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/oil-rebounds-as-fresh-hormuz-attacks-offset-global-supply-surplus-expectations/",
-      "source": "HELLENIC",
-      "published": "2026-12-01T11:00:29.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/oil-rebounds-as-fresh-hormuz-attacks-offset-global-supply-surplus-expectations/",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]
