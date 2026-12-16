@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-16T20:40:25.622187+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-16T20:44:12.870Z",
+  "generated": "2026-12-16T20:48:39.700Z",
   "cohort": "rolling",
   "page": 11,
   "pages": 248,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.106379467592593,
+        "timeliness": 14.100057037037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -101,7 +101,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.106194282407408,
+        "timeliness": 14.099871851851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -143,7 +143,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.084411875,
+        "timeliness": 14.078089444444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -185,12 +185,99 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.006634097222221,
+        "timeliness": 14.000311666666665,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "1389564f3e662c0118cc7ed5",
+      "title": "Drone attack in southwestern Colombia injures at least 60 - The Joplin Globe",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUpEbHFETHZTR01TODM2QzhfS1J2ZlJULXVTQkdCdUxpZVJRZ0VQUHZNVDBYX0V1ajJ4M2lYTndTMDZkS1hENkFwNVFacm41d09yaDNIYTE0ZTA0Mk9jVVZYOWRobGxSWEctRDdCdkhKVTYzVE15RjFDZ1l4d29xSk1kVzJfRk9YS09Rb0lMdjdBXzZUcHMyeEd4dXFFbVJaN2FiNlR2Y3lNUTJVNjBidEhXMFhFQ1RTblpHVXJ4MjI4dF9TdXQ2Szg3MW1PZVVQLWRDTmVUb19zdw?oc=5",
+      "source": "The Joplin Globe",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUpEbHFETHZTR01TODM2QzhfS1J2ZlJULXVTQkdCdUxpZVJRZ0VQUHZNVDBYX0V1ajJ4M2lYTndTMDZkS1hENkFwNVFacm41d09yaDNIYTE0ZTA0Mk9jVVZYOWRobGxSWEctRDdCdkhKVTYzVE15RjFDZ1l4d29xSk1kVzJfRk9YS09Rb0lMdjdBXzZUcHMyeEd4dXFFbVJaN2FiNlR2Y3lNUTJVNjBidEhXMFhFQ1RTblpHVXJ4MjI4dF9TdXQ2Szg3MW1PZVVQLWRDTmVUb19zdw?oc=5"
+      },
+      "published": "2026-12-15T20:45:10.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.995936666666665,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "b1d120fa1abcff4605d47873"
+      ]
+    },
+    {
+      "id": "e2c9ca09944bc7eb2f6bff59",
+      "title": "Drone attack in southwestern Colombia injures at least 60 - Idaho State Journal",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcUVaWklKTmxfTGhzc1J4Mk1OTFlIZzBfRktNVkktRVczclRjUHZxYVBLN0JoSWtGMWpJQ1NXd0d1S00xR3kydjBqS2VjVmsyeHVrZll4eS1oYkFFMjNhMUIzSjNabUtxVEFvVTEyVElSQTl4U1NQNGhYemczNlVGSTFYZWpLYS15a2NPeEF6QnE5LTRTWXM4eUVJVVZXUU9scnFPMEF3c21DcVFrd09GM1BPSFJ5QlUwNml4clRxX2dUamFleExNeF9aTHFWN1Y0ZGxZTEFZZm92bThqMFcw?oc=5",
+      "source": "Idaho State Journal",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcUVaWklKTmxfTGhzc1J4Mk1OTFlIZzBfRktNVkktRVczclRjUHZxYVBLN0JoSWtGMWpJQ1NXd0d1S00xR3kydjBqS2VjVmsyeHVrZll4eS1oYkFFMjNhMUIzSjNabUtxVEFvVTEyVElSQTl4U1NQNGhYemczNlVGSTFYZWpLYS15a2NPeEF6QnE5LTRTWXM4eUVJVVZXUU9scnFPMEF3c21DcVFrd09GM1BPSFJ5QlUwNml4clRxX2dUamFleExNeF9aTHFWN1Y0ZGxZTEFZZm92bThqMFcw?oc=5"
+      },
+      "published": "2026-12-15T20:45:10.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.995936666666665,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "drone-attack-lead"
       ]
     },
@@ -227,7 +314,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.959458171296298,
+        "timeliness": 17.95313574074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -310,7 +397,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.89839335648148,
+        "timeliness": 17.892070925925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -352,7 +439,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.87091650462963,
+        "timeliness": 17.864594074074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -400,7 +487,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.870083171296297,
+        "timeliness": 17.86376074074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -448,7 +535,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.837259097222223,
+        "timeliness": 17.830936666666666,
         "focus": 10,
         "sourceReliability": null
       },
@@ -490,7 +577,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.828694282407408,
+        "timeliness": 17.82237185185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -532,7 +619,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.815754467592594,
+        "timeliness": 17.809432037037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -574,7 +661,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.812490578703702,
+        "timeliness": 17.80616814814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -616,7 +703,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.811587800925928,
+        "timeliness": 17.80526537037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -694,7 +781,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.777930393518517,
+        "timeliness": 17.771607962962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -736,7 +823,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.770083171296296,
+        "timeliness": 17.76376074074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -778,7 +865,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.76327761574074,
+        "timeliness": 17.756955185185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -820,7 +907,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.737722060185185,
+        "timeliness": 17.731399629629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -866,100 +953,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.731726689814813,
+        "timeliness": 17.72540425925926,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "8e181ff5b408a0447a0b6754",
-      "title": "Colombia: Drone attack during holidays in Inzá leaves at least 63 people injured in Cauca - voz.us",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDVCQ3RyVndWeFJDZlN0dGFDV0VTeVNMOWM0MS1aV2tPTzFib1dtc0Jxd3ZCZ2tSTXg4d0JBMDZlVDlZdjE2WlBENlZxS0NuRlc4cWltSGlMRUlnV0VyaUR0Y2xuR3FKallwREl1aHpfTUdEd1lJZW4xNHc1RVdLVGdtb3VGUFB6VlJhbVBoNWtQNUs1ZkFlbEZmdjBDWGtHbnVCaXBodnBWdUlaOWZQYzNMWFBhcDA3ZXBIaHRUb3owTEpyd3I2cQ?oc=5",
-      "source": "voz.us",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDVCQ3RyVndWeFJDZlN0dGFDV0VTeVNMOWM0MS1aV2tPTzFib1dtc0Jxd3ZCZ2tSTXg4d0JBMDZlVDlZdjE2WlBENlZxS0NuRlc4cWltSGlMRUlnV0VyaUR0Y2xuR3FKallwREl1aHpfTUdEd1lJZW4xNHc1RVdLVGdtb3VGUFB6VlJhbVBoNWtQNUs1ZkFlbEZmdjBDWGtHbnVCaXBodnBWdUlaOWZQYzNMWFBhcDA3ZXBIaHRUb3owTEpyd3I2cQ?oc=5"
-      },
-      "published": "2026-12-15T17:22:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.72029150462963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b1d120fa1abcff4605d47873",
-      "title": "Drone attack in southwestern Colombia injures at least 52 - The Joplin Globe",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb240YWgxTnVMTGtyRVA0Mk10QWthSjZiTE9hVFVBd0hRTlY2YXBvLXE4WDhMZktyajZtNzcxcjVCOVl4NHExT1E1MzFiQTdFelBRUERhM2ZPd25RZzBLSlB1emFoRHh5ZzZKRUFCZkxqR0l0VzRZQmlMdUw3X2tZYV8yUEpjVG1meXBUaDhqSmdoRmdZQjdyOG5PRXN1YkQtcWlFenNMU1hrN19RU1BJMU1WMjZBNXRIdjByXzdaMUpsWGUwRy0wQTdVd0dWNlpJcVJ4YTJlMFJuUQ?oc=5",
-      "source": "The Joplin Globe",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb240YWgxTnVMTGtyRVA0Mk10QWthSjZiTE9hVFVBd0hRTlY2YXBvLXE4WDhMZktyajZtNzcxcjVCOVl4NHExT1E1MzFiQTdFelBRUERhM2ZPd25RZzBLSlB1emFoRHh5ZzZKRUFCZkxqR0l0VzRZQmlMdUw3X2tZYV8yUEpjVG1meXBUaDhqSmdoRmdZQjdyOG5PRXN1YkQtcWlFenNMU1hrN19RU1BJMU1WMjZBNXRIdjByXzdaMUpsWGUwRy0wQTdVd0dWNlpJcVJ4YTJlMFJuUQ?oc=5"
-      },
-      "published": "2026-12-15T16:23:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.63892576388889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "1389564f3e662c0118cc7ed5"
       ]
     }
   ]
