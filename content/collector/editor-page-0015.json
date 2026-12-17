@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50103797031",
+  "collectionRunId": "50114752500",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T16:42:21.195930+00:00",
+  "collectionObservedAt": "2026-12-17T17:33:25.307990+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T17:18:24.574Z",
+  "generated": "2026-12-17T17:36:27.878Z",
   "page": 15,
-  "pages": 1688,
+  "pages": 1693,
   "queue": [
     {
       "id": "9a00a61f0730c7fe84a32129",
@@ -935,7 +935,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.919274120370371,
+        "timeliness": 15.894045162037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -982,7 +982,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.917815787037036,
+        "timeliness": 15.892586828703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1029,7 +1029,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.863718564814814,
+        "timeliness": 19.83848960648148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1055,7 +1055,7 @@
       "published": "2026-12-17T11:30:10.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 75,
+      "score": 74,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -1074,7 +1074,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.517051898148146,
+        "timeliness": 19.491822939814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1119,7 +1119,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.89182041666667,
+        "timeliness": 18.866591458333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1161,7 +1161,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 9.092121342592593,
+        "timeliness": 9.06689238425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1247,7 +1247,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.416218564814816,
+        "timeliness": 16.390989606481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1289,13 +1289,62 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.35487597222222,
+        "timeliness": 16.329647013888888,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "49b520991d3cfe9d617828ff",
+      "title": "Iran strikes 8 oil tankers in 24 hours as attacks escalate across West Asia - Firstpost",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbU54NHVOcGIyVWQtamVjX05zekhwUnMweWgtUmtNRGlTUnEwYjZkSFhqbGhmYjVGR2F0dUNob0N6SmNIeDFHUnBlakxkYnVPRzNvSHR2dG05ckdwT0lCSW5MdGt6WDNoM3B2WlVSUFYzNE1iblNWM3VnUkRZVFlUSHU2bXAtRWpqMkdFZ1htcXFHQUlTMHRVTTU0S20zYTJGTy16NURvellrT2NZSldHdzRMYVdVMTFscDNNZ05B?oc=5",
+      "source": "Firstpost",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbU54NHVOcGIyVWQtamVjX05zekhwUnMweWgtUmtNRGlTUnEwYjZkSFhqbGhmYjVGR2F0dUNob0N6SmNIeDFHUnBlakxkYnVPRzNvSHR2dG05ckdwT0lCSW5MdGt6WDNoM3B2WlVSUFYzNE1iblNWM3VnUkRZVFlUSHU2bXAtRWpqMkdFZ1htcXFHQUlTMHRVTTU0S20zYTJGTy16NURvellrT2NZSldHdzRMYVdVMTFscDNNZ05B?oc=5"
+      },
+      "published": "2026-12-17T16:31:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 19.90976275462963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "ef3cf84734902275c523080f"
+      ],
+      "similarHeadlineIds": [
+        "ef3cf84734902275c523080f"
       ]
     },
     {
@@ -1331,7 +1380,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 19.93499171296296,
+        "timeliness": 19.90976275462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1339,6 +1388,12 @@
         "violent-incident",
         "operational-disruption",
         "industry"
+      ],
+      "possibleDuplicateIds": [
+        "49b520991d3cfe9d617828ff"
+      ],
+      "similarHeadlineIds": [
+        "49b520991d3cfe9d617828ff"
       ]
     },
     {
@@ -1374,7 +1429,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.737237083333333,
+        "timeliness": 19.712008125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1394,49 +1449,6 @@
         "e80ff29e429717f8b16cdbea",
         "11d8348627bf25660e58ee32",
         "b4ba857deebc2b9357a5b2dd"
-      ]
-    },
-    {
-      "id": "6b6c0e0370050770988b22ce",
-      "title": "Rama drone strike killed 14 civilians in Tigray, HRW says - DNE Africa",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJeVk1bWI4eXV6MWt6S3FGTE5iYjctdDBrZTZMOTcxcnZSYVdXd3RGUmUyTlJ4RFZrWHVkNkN1NGo5ZGdwX3BtQ1R3Vldjb0pSeG5ZN0tVTWFJenh1a3pfY0pvMG9nazQ?oc=5",
-      "source": "DNE Africa",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJeVk1bWI4eXV6MWt6S3FGTE5iYjctdDBrZTZMOTcxcnZSYVdXd3RGUmUyTlJ4RFZrWHVkNkN1NGo5ZGdwX3BtQ1R3Vldjb0pSeG5ZN0tVTWFJenh1a3pfY0pvMG9nazQ?oc=5"
-      },
-      "published": "2026-12-17T12:38:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 19.61142689814815,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]

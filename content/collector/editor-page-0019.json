@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50103797031",
+  "collectionRunId": "50114752500",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T16:42:21.195930+00:00",
+  "collectionObservedAt": "2026-12-17T17:33:25.307990+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T17:18:24.574Z",
+  "generated": "2026-12-17T17:36:27.878Z",
   "page": 19,
-  "pages": 1688,
+  "pages": 1693,
   "queue": [
     {
       "id": "bd4679d1d8a345eaabca3a4e",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.97899634259259,
+        "timeliness": 17.953767384259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.913834305555554,
+        "timeliness": 17.88860534722222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -126,7 +126,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.90015375,
+        "timeliness": 17.87492479166667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -169,7 +169,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.78827875,
+        "timeliness": 17.763049791666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -218,7 +218,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.78827875,
+        "timeliness": 17.763049791666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -267,7 +267,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.78450560185185,
+        "timeliness": 17.75927664351852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -310,7 +310,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.76714449074074,
+        "timeliness": 17.741915532407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -353,13 +353,56 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.73163523148148,
+        "timeliness": 17.706406273148147,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "f232215a92735bfecba2cb08",
+      "title": "Israeli Forces Kill Three Palestinians in Jabalia Drone Strike as Eight Countries Condemn Gaza Attacks - NewsCord",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVm40LUxKdGRjU241a0FtbjNQN0RHTnpJTHBHQ05LMURYR3hNbmpwamR0SDlyb19ndmlRX1BZOHBaV2NTMFdlTEpFYjdxd0lrSmc0TERyYlQ4ZHpFeTA3QUFXMHdSZnplMFNrSVNTdXd2d25xdWd5bndkVGpqc19UczZ1Z0tNY0pQNEh6UmowLUw1LWxDOE1lU0R1SkFIeWZUbFAxQ3dtOEtUa0hsdlo4MGc2cEdRQ1R3SDRwa3NYc0NpMGM5aHJIV0ZCOFFnN0th?oc=5",
+      "source": "NewsCord",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVm40LUxKdGRjU241a0FtbjNQN0RHTnpJTHBHQ05LMURYR3hNbmpwamR0SDlyb19ndmlRX1BZOHBaV2NTMFdlTEpFYjdxd0lrSmc0TERyYlQ4ZHpFeTA3QUFXMHdSZnplMFNrSVNTdXd2d25xdWd5bndkVGpqc19UczZ1Z0tNY0pQNEh6UmowLUw1LWxDOE1lU0R1SkFIeWZUbFAxQ3dtOEtUa0hsdlo4MGc2cEdRQ1R3SDRwa3NYc0NpMGM5aHJIV0ZCOFFnN0th?oc=5"
+      },
+      "published": "2026-12-14T11:19:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 13.477285902777776,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -396,7 +439,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.448834305555554,
+        "timeliness": 13.423605347222221,
         "focus": 10,
         "sourceReliability": null
       },
@@ -439,7 +482,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.428926898148148,
+        "timeliness": 13.403697939814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -532,7 +575,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.336079675925927,
+        "timeliness": 13.310850717592594,
         "focus": 10,
         "sourceReliability": null
       },
@@ -575,7 +618,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 13.318996342592591,
+        "timeliness": 13.293767384259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -618,7 +661,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 13.304575046296296,
+        "timeliness": 13.279346087962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -661,7 +704,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.24915837962963,
+        "timeliness": 13.223929421296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -704,7 +747,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.240061157407407,
+        "timeliness": 13.214832199074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -747,7 +790,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.22515375,
+        "timeliness": 13.199924791666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -790,7 +833,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.17978337962963,
+        "timeliness": 13.154554421296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -833,7 +876,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.17978337962963,
+        "timeliness": 13.154554421296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -882,7 +925,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.17978337962963,
+        "timeliness": 13.154554421296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -896,49 +939,6 @@
       ],
       "similarHeadlineIds": [
         "a9fa572c8bfec86bc1329b07"
-      ]
-    },
-    {
-      "id": "a320b485bb953fe4557f13f1",
-      "title": "Israeli drone strike killed at least three Palestinians in northern Jabalia camp - ABNA English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTlwblhJQ1BqTmRFOUdabldROGo0NXZfcHB4TTBSU2p0eGlqdWtVZk9ZbTZwTUlTTV9uTHVSTEJQOTN2LURmRWVQNnhjbm5pSVYtZ2V4R0pyOWtObFpsNm5sdURjRkxmckVReUVEaW52Q1BzbGpLY1lNR0ZDdERkS1JVQjNnR2tUdG5GUlEyM01XckM5cUlNN2VlVWpvNXp4Nkl0Rg?oc=5",
-      "source": "ABNA English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTlwblhJQ1BqTmRFOUdabldROGo0NXZfcHB4TTBSU2p0eGlqdWtVZk9ZbTZwTUlTTV9uTHVSTEJQOTN2LURmRWVQNnhjbm5pSVYtZ2V4R0pyOWtObFpsNm5sdURjRkxmckVReUVEaW52Q1BzbGpLY1lNR0ZDdERkS1JVQjNnR2tUdG5GUlEyM01XckM5cUlNN2VlVWpvNXp4Nkl0Rg?oc=5"
-      },
-      "published": "2026-12-14T07:23:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 13.17376486111111,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
