@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T16:42:21.195930+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T16:46:40.342Z",
+  "generated": "2026-12-17T17:18:24.574Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 225,
+  "pages": 223,
   "queue": [
     {
       "id": "85b64b3482de47807308a9e2",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.119352847222224,
+        "timeliness": 16.07503800925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -87,7 +87,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.117663032407407,
+        "timeliness": 16.073348194444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -133,7 +133,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.082825069444446,
+        "timeliness": 16.03851023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -187,7 +187,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.99863525462963,
+        "timeliness": 15.954320416666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -230,7 +230,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.722246365740741,
+        "timeliness": 15.677931527777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -284,7 +284,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.706158402777778,
+        "timeliness": 15.661843564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -382,7 +382,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.614908402777779,
+        "timeliness": 15.570593564814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -406,7 +406,7 @@
       "published": "2026-12-15T11:00:16.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 66,
+      "score": 65,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -425,7 +425,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 15.519838958333334,
+        "timeliness": 15.47552412037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -535,7 +535,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.364769513888888,
+        "timeliness": 15.320454675925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -578,13 +578,99 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.491088958333332,
+        "timeliness": 14.446774120370371,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "a6d077172cf036d83b21d947",
+      "title": "Iraqi oil tankers targeted by drone attack - کردپرس",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONTc4YU9FbVRiWDNCQkhPMGVqMWdpZkloU1l6bGJzaWVMN2d6aHlHZEhyT0hCbVhHY2psdFRpeFNQVVVyZU03aWJTMmdUSG5HMGp3aU1jejRRM1pudmNwSW1mSFdhcjZaT2I2U1BHQ0pITVoxQ2s5VTFPZUxrNGU2dWFzNHFPV1ZaMmh0NTNRVFJUa01Ja1hNeg?oc=5",
+      "source": "کردپرس",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONTc4YU9FbVRiWDNCQkhPMGVqMWdpZkloU1l6bGJzaWVMN2d6aHlHZEhyT0hCbVhHY2psdFRpeFNQVVVyZU03aWJTMmdUSG5HMGp3aU1jejRRM1pudmNwSW1mSFdhcjZaT2I2U1BHQ0pITVoxQ2s5VTFPZUxrNGU2dWFzNHFPV1ZaMmh0NTNRVFJUa01Ja1hNeg?oc=5"
+      },
+      "published": "2026-12-16T17:06:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.983579675925927,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "bd4679d1d8a345eaabca3a4e",
+      "title": "Drone attacks set two oil tankers ablaze near Iraq's Basra port - Bol News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXJVYlNBdERJTWhTUXRTMlhCa2NSeTZnTkJ4Z3BiLXBlMmJNMnRaVVdETXo2cF85dGJ1UXNBMUl1RDE0VV9GWmpSbjI2VS11OUxKWmI0Z1FMdHZveVdNbVI1dnVweG1jSWF1T09BNDA3OXU5amZpZElzOVRJS0ltRDQ2T3FSaHdIeEl1OXg3eGJLM1duMjFn?oc=5",
+      "source": "Bol News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXJVYlNBdERJTWhTUXRTMlhCa2NSeTZnTkJ4Z3BiLXBlMmJNMnRaVVdETXo2cF85dGJ1UXNBMUl1RDE0VV9GWmpSbjI2VS11OUxKWmI0Z1FMdHZveVdNbVI1dnVweG1jSWF1T09BNDA3OXU5amZpZElzOVRJS0ltRDQ2T3FSaHdIeEl1OXg3eGJLM1duMjFn?oc=5"
+      },
+      "published": "2026-12-16T17:02:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.97899634259259,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
         "drone-attack-lead"
       ]
     },
@@ -621,7 +707,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.95814914351852,
+        "timeliness": 17.913834305555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -664,7 +750,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.944468587962962,
+        "timeliness": 17.90015375,
         "focus": 10,
         "sourceReliability": null
       },
@@ -707,7 +793,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.83259358796296,
+        "timeliness": 17.78827875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -756,7 +842,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.83259358796296,
+        "timeliness": 17.78827875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -805,7 +891,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.828820439814816,
+        "timeliness": 17.78450560185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -848,7 +934,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.811459328703705,
+        "timeliness": 17.76714449074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -891,7 +977,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.775950069444445,
+        "timeliness": 17.73163523148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -934,93 +1020,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.85500099537037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "26bf3d153e77357b97a069dd",
-      "title": "Yemen's Houthis claim attacks on Riyadh landmark, Jeddah port, other Saudi facilities - China Daily",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tS3YyOVdSdmpsOU40bVItcHhRZnV2S096ejF2Q3BEekFWeUl6WS03NXFzTGJKajg1cFM5WUdrVm03NUlhTm0xbXVVY3U2aWoxTEJwTzlEZ1dRNmNVcTVubk9lSTFvdXhVa2RHd3RPcE0wTE5Sakt2ZEhxSm1idw?oc=5",
-      "source": "China Daily",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tS3YyOVdSdmpsOU40bVItcHhRZnV2S096ejF2Q3BEekFWeUl6WS03NXFzTGJKajg1cFM5WUdrVm03NUlhTm0xbXVVY3U2aWoxTEJwTzlEZ1dRNmNVcTVubk9lSTFvdXhVa2RHd3RPcE0wTE5Sakt2ZEhxSm1idw?oc=5"
-      },
-      "published": "2026-12-16T02:05:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 16.776968587962962,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "b274c3fb888eeb4b5d7b51d6",
-      "title": "Oil tanker damaged in drone attack near Iraq's Basra port - Apa.az",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmZ2YkVkNnJxbmFDYjdTZmhsUVlBWklxVGVqaDNEWC16MVV3SWQzY1lLXzFfQmR2LWtjc1pIZzM5UjNTajN6c1NKS3VrRDh6VkY1Tm5Udm9KblBRdUQtZFk3R0dPcmRyNmZJWnYtNUVNMWEyWGtqQ1Q0Q2RyOWFxVUJtQmxocUdMeF9iZS1rZw?oc=5",
-      "source": "Apa.az",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmZ2YkVkNnJxbmFDYjdTZmhsUVlBWklxVGVqaDNEWC16MVV3SWQzY1lLXzFfQmR2LWtjc1pIZzM5UjNTajN6c1NKS3VrRDh6VkY1Tm5Udm9KblBRdUQtZFk3R0dPcmRyNmZJWnYtNUVNMWEyWGtqQ1Q0Q2RyOWFxVUJtQmxocUdMeF9iZS1rZw?oc=5"
-      },
-      "published": "2026-12-15T22:50:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 16.505579699074076,
+        "timeliness": 16.810686157407407,
         "focus": 10,
         "sourceReliability": null
       },
