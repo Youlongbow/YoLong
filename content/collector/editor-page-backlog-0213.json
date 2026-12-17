@@ -1,13 +1,59 @@
 {
-  "collectionRunId": "50174066211",
+  "collectionRunId": "50183567093",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T22:35:31.444719+00:00",
+  "collectionObservedAt": "2026-12-17T23:32:05.384268+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T23:11:48.570Z",
+  "generated": "2026-12-17T23:36:02.340Z",
   "cohort": "backlog",
   "page": 213,
-  "pages": 1416,
+  "pages": 1417,
   "queue": [
+    {
+      "id": "27db213f2470fc1c1ca21a6d",
+      "title": "Israeli settler attacks on West Bank churches spark outcry",
+      "discoveryUrl": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T01:44:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "possibleDuplicateIds": [
+        "275d4c68a507ffb6ca9457d8"
+      ],
+      "similarHeadlineIds": [
+        "275d4c68a507ffb6ca9457d8"
+      ]
+    },
     {
       "id": "150022a7141ed895152453fa",
       "title": "Pakistan sees 12pc decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
@@ -276,13 +322,136 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.13567162037037,
+        "timeliness": 10.10201212962963,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "0457fb0fad65de89756b4896",
+      "title": "Tanker Operators Avoid Hormuz Routes as Iran Escalates Attacks - Peradaban.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13bl9fUWw0TE1ScjhGSFVub3RlMWpXOWFOWTUxaXBLX2hTcEVpcTczdVNSNW02RjVHM0JxZUhselVDVlV3R3dndHA5QTlsaHhBYk9KYzZwdzVmTTF0bDBUamZ2dEUwVWV4ZTB3?oc=5",
+      "source": "Peradaban.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13bl9fUWw0TE1ScjhGSFVub3RlMWpXOWFOWTUxaXBLX2hTcEVpcTczdVNSNW02RjVHM0JxZUhselVDVlV3R3dndHA5QTlsaHhBYk9KYzZwdzVmTTF0bDBUamZ2dEUwVWV4ZTB3?oc=5"
+      },
+      "published": "2026-12-10T17:31:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.493678796296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "37f8a22d05cb948bd78d997c",
+      "title": "Tankers Avoid Hormuz Transfers as Iran Intensifies Maritime Attacks - BeritaJejaring.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92OXZKbWpYc0FidHB4RUZqOF96UW83QjcxR19Xd1pfcnpyREFBcl9kWmlRekZNbU45R1p6dFJPQlViRGVuRV91SW5oVUwxcUYyNkJSVFZJT3RjMVJMQUgxbzFENmk0OHRVcGxiaktKVQ?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92OXZKbWpYc0FidHB4RUZqOF96UW83QjcxR19Xd1pfcnpyREFBcl9kWmlRekZNbU45R1p6dFJPQlViRGVuRV91SW5oVUwxcUYyNkJSVFZJT3RjMVJMQUgxbzFENmk0OHRVcGxiaktKVQ?oc=5"
+      },
+      "published": "2026-12-10T17:24:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.483956574074073,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "cc095edffa6ac25cbb06e7de",
+      "title": "Iran Attacks Push Tankers Away From Strait of Hormuz - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WQUVGSXBGa3Y3MDlVQ05JUml6bl80NVY0RVg3MHp1M2ZIenl6bWdVcmh5UkdDSFRNeGNib0dQZU95NTJyUzY2M2s0dGlMeFhpZDlNN0tOUTdSRDQyTlltVVdkTGM1X0F6NVAwdQ?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WQUVGSXBGa3Y3MDlVQ05JUml6bl80NVY0RVg3MHp1M2ZIenl6bWdVcmh5UkdDSFRNeGNib0dQZU95NTJyUzY2M2s0dGlMeFhpZDlNN0tOUTdSRDQyTlltVVdkTGM1X0F6NVAwdQ?oc=5"
+      },
+      "published": "2026-12-10T17:18:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.47562324074074,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -318,7 +487,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.494745694444445,
+        "timeliness": 5.461086203703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -359,7 +528,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.382662361111111,
+        "timeliness": 5.34900287037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -400,7 +569,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.302060509259258,
+        "timeliness": 5.268401018518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -441,7 +610,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.29555587962963,
+        "timeliness": 5.261896388888887,
         "focus": 0,
         "sourceReliability": null
       },
@@ -482,7 +651,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.261551249999998,
+        "timeliness": 5.2278917592592595,
         "focus": 0,
         "sourceReliability": null
       },
@@ -574,7 +743,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.213449398148148,
+        "timeliness": 5.179789907407406,
         "focus": 0,
         "sourceReliability": null
       },
@@ -615,7 +784,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.196620694444446,
+        "timeliness": 5.162961203703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -656,7 +825,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.108032731481481,
+        "timeliness": 5.074373240740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -697,7 +866,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.0906253240740735,
+        "timeliness": 5.056965833333335,
         "focus": 0,
         "sourceReliability": null
       },
@@ -738,182 +907,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.075046620370371,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "148251bf56b29cfdecac3a4f",
-      "title": "突发，俄罗斯遭大规模袭击；普京谈何时结束特别军事行动 - 每日经济新闻",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tdC00aHJLdTZxUHlvV21vREtyLXJOcGljQ3hRbE5rTmJoM0dtQXFMdEs3VmhaMjZzb3RwMGxXME05VGRGUHpkZVhOQUpiTHJIRWlISV9hU2NrMzdhV1lJSXNGTWN5QQ?oc=5",
-      "source": "每日经济新闻",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tdC00aHJLdTZxUHlvV21vREtyLXJOcGljQ3hRbE5rTmJoM0dtQXFMdEs3VmhaMjZzb3RwMGxXME05VGRGUHpkZVhOQUpiTHJIRWlISV9hU2NrMzdhV1lJSXNGTWN5QQ?oc=5"
-      },
-      "published": "2026-12-10T11:56:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.062060509259259,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "ad1e76223889ebbf4fef4e0a",
-      "title": "视频：博尔霍夫斯基国防工厂遭“海王星” 导弹袭击 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFlUSnFHdVdkTnpINUVsVGZCUFFtaDRfSlR0dXhhTC1TX2M2TnJ5bm5YRG9qOGYwcXVteXR4RkFORlRoRTlqbk9mV1UzbmRsdm56TGlBa1dScHUwZFdlNGpMOHlBaVVkVEpwRXYwVTJmSk5GMXBLM0hhSTlwU0dYQ3hVazFCY0JVcEZydg?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFlUSnFHdVdkTnpINUVsVGZCUFFtaDRfSlR0dXhhTC1TX2M2TnJ5bm5YRG9qOGYwcXVteXR4RkFORlRoRTlqbk9mV1UzbmRsdm56TGlBa1dScHUwZFdlNGpMOHlBaVVkVEpwRXYwVTJmSk5GMXBLM0hhSTlwU0dYQ3hVazFCY0JVcEZydg?oc=5"
-      },
-      "published": "2026-12-10T11:56:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.062060509259259,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "4fd0e0e2fdb1062a40c5267d",
-      "title": "BLA Claims 20 Attacks Across Balochistan; Allegations of Security Personnel Casualties Remain Unverified - Hindusthan Samachar English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmh2d3JGVGF1MUxfVXFlYnQwcndkRElFeUFfMkN3T0t6Q0FweDdmX1Z4d0FBU3ZYUm54VGprRGNKT1BaZmVVY1lrS2E2RURCYlVxVHA0Tm9tZHBoVHIzc1JIandfYVgtUTZyRjA2cEY0MklxWUxDbVh4X2FDdVJ5ZjQzWC1RempPTHdjREU4V2hDM2s?oc=5",
-      "source": "Hindusthan Samachar English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmh2d3JGVGF1MUxfVXFlYnQwcndkRElFeUFfMkN3T0t6Q0FweDdmX1Z4d0FBU3ZYUm54VGprRGNKT1BaZmVVY1lrS2E2RURCYlVxVHA0Tm9tZHBoVHIzc1JIandfYVgtUTZyRjA2cEY0MklxWUxDbVh4X2FDdVJ5ZjQzWC1RempPTHdjREU4V2hDM2s?oc=5"
-      },
-      "published": "2026-12-10T11:35:57.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.034213287037035,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "f8c5fb493ad4b61be4374072",
-        "fb77aeb9472bb84a490034b0",
-        "2bf90f363b440e23f07d280d",
-        "f9a4665a3b236080ddd36502",
-        "8a83bdfca5ba826e4970330f",
-        "ae44814434465053c3010842",
-        "a61bb184f66c4eb2f3a303ad",
-        "a93965e63347fbc36112a67e",
-        "1360f8c41b33d5bc9c039ac0"
-      ]
-    },
-    {
-      "id": "e10d5aec4496604745159545",
-      "title": "哥伦比亚总统称疑似遭未遂恐怖袭击 事件致1死1重伤 - 南美侨报网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORVNRdUtvSjVDRXhVM0IwczU4ZTlyaWphbDdmZ2tDUnlMRUlLOU52TzlyclhWZk1nUXhkUWdGbGxSNXc0VUhPRUliSndQQXR0OVZfb2NkNHlTQjVCRzZTV2NCWEpGTGFxeDBSRFZyWVk1cjZEWU9FVnBqMkVHc2k0NEk0clRKcUloN2c?oc=5",
-      "source": "南美侨报网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORVNRdUtvSjVDRXhVM0IwczU4ZTlyaWphbDdmZ2tDUnlMRUlLOU52TzlyclhWZk1nUXhkUWdGbGxSNXc0VUhPRUliSndQQXR0OVZfb2NkNHlTQjVCRzZTV2NCWEpGTGFxeDBSRFZyWVk1cjZEWU9FVnBqMkVHc2k0NEk0clRKcUloN2c?oc=5"
-      },
-      "published": "2026-12-10T11:34:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.03155125,
+        "timeliness": 5.041387129629628,
         "focus": 0,
         "sourceReliability": null
       },
