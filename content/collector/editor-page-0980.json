@@ -3,51 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T09:47:55.863729+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T09:50:37.417Z",
+  "generated": "2026-12-17T09:54:21.347Z",
   "page": 980,
   "pages": 1644,
   "queue": [
-    {
-      "id": "f46b796076abcadde99ec67d",
-      "title": "Iraqi PM says Baghdad committed to curbing oil smuggling in Macron call - Rudaw",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zTUdyam1FcDVGaWVvb1hlYUNlcWVYNHhNa2h1RklYNE1FaEZ2aXgyZDFiX0JVQnFLcG5BczZXNzNkVmN4TkhoQWF0S3U3T1c5c3htOHdITlN5TWtZdUpvdFNsVQ?oc=5",
-      "source": "Rudaw",
-      "published": "2026-11-28T17:34:57.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zTUdyam1FcDVGaWVvb1hlYUNlcWVYNHhNa2h1RklYNE1FaEZ2aXgyZDFiX0JVQnFLcG5BczZXNzNkVmN4TkhoQWF0S3U3T1c5c3htOHdITlN5TWtZdUpvdFNsVQ?oc=5"
-      },
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
     {
       "id": "66b00708a1d8b72312c37cb0",
       "title": "Argentina loses bid to stop Falklands oil project - DW.com",
@@ -811,6 +770,46 @@
       },
       "signals": [
         "industry"
+      ]
+    },
+    {
+      "id": "f4493f2e2be42e77f7853fd9",
+      "title": "Pakistani leader and army chief speak to first astronaut aboard Chinese craft",
+      "discoveryUrl": "https://www.courthousenews.com/pakistani-leader-and-army-chief-speak-to-first-astronaut-aboard-chinese-craft/",
+      "source": "COURTHOUSE",
+      "published": "2026-11-28T16:15:27.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.courthousenews.com/pakistani-leader-and-army-chief-speak-to-first-astronaut-aboard-chinese-craft/",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.courthousenews.com",
+        "discoveryDomain": "www.courthousenews.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
       ]
     }
   ]

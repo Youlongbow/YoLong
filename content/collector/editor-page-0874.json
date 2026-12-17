@@ -3,51 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T09:47:55.863729+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T09:50:37.417Z",
+  "generated": "2026-12-17T09:54:21.347Z",
   "page": 874,
   "pages": 1644,
   "queue": [
-    {
-      "id": "2a44e6d2591dc8ee32406695",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker - BBC",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44T0pxcVB3TG9KLUE4S2RwTVRFZHJ2NXJDMUlEWVlFSjlZYV8zRkR2blFzZWpqRnRYSHJpMzJvYW5DWm9HUF9CN0hJV0tTVGF3dmpPTFU0NUZWdnc?oc=5",
-      "source": "BBC",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44T0pxcVB3TG9KLUE4S2RwTVRFZHJ2NXJDMUlEWVlFSjlZYV8zRkR2blFzZWpqRnRYSHJpMzJvYW5DWm9HUF9CN0hJV0tTVGF3dmpPTFU0NUZWdnc?oc=5"
-      },
-      "published": "2026-12-03T10:18:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
     {
       "id": "fc3c7dc1239842be73ba2f68",
       "title": "Berlin convoque l'ambassadeur de Russie en Allemagne après une attaque de drones sur son ambassade à Kiev - Ahraminfo",
@@ -842,6 +801,47 @@
       },
       "signals": [
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "8f9cd6c3cd0803630a08897b",
+      "title": "Une « perfidie » : une attaque de drones cible l’ambassade allemande à Kiev, Berlin convoque l’ambassadeur de Russie - La Voix du Nord",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ0k4d1NrNkFQQUIzdlZ5LVkyekxrN255dzByZzhCQlpHQlh2ancxMWlSQWxqYU5SbkYxYm42RkwzNnFsTE56X0NjakE0MkxqdjhUSEhRT0JZeGVONkIxZm5DZHE4c20zeW5KLVlhVXRKc3Q1a2dXbFFOUnpFdG5GaW9VN0JJaDhlaTczc3RRVVR5QnZZYzZhbTlFVUdyWkFMWUxOZ0VTdlc2M29kRU9wdFpIOU8wY1FBVElLOEhoek10OVV5OGZUXw?oc=5",
+      "source": "La Voix du Nord",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ0k4d1NrNkFQQUIzdlZ5LVkyekxrN255dzByZzhCQlpHQlh2ancxMWlSQWxqYU5SbkYxYm42RkwzNnFsTE56X0NjakE0MkxqdjhUSEhRT0JZeGVONkIxZm5DZHE4c20zeW5KLVlhVXRKc3Q1a2dXbFFOUnpFdG5GaW9VN0JJaDhlaTczc3RRVVR5QnZZYzZhbTlFVUdyWkFMWUxOZ0VTdlc2M29kRU9wdFpIOU8wY1FBVElLOEhoek10OVV5OGZUXw?oc=5"
+      },
+      "published": "2026-12-03T09:30:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "drone-attack-lead"
       ]
     }
   ]
