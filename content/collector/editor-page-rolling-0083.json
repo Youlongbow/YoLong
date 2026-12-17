@@ -1,36 +1,36 @@
 {
-  "collectionRunId": "50079725832",
+  "collectionRunId": "50090874894",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T14:49:03.694520+00:00",
+  "collectionObservedAt": "2026-12-17T15:40:34.190992+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T15:21:29.440Z",
+  "generated": "2026-12-17T15:46:06.149Z",
   "cohort": "rolling",
   "page": 83,
-  "pages": 228,
+  "pages": 227,
   "queue": [
     {
-      "id": "3850ff6592d95ccc987fdf21",
-      "title": "OpenAI says it has solved another million-dollar math problem",
-      "discoveryUrl": "https://www.dawn.com/news/2051649/openai-says-it-has-solved-another-million-dollar-math-problem",
-      "source": "DAWN",
+      "id": "dfedd13b24a000293f454ab3",
+      "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051649/openai-says-it-has-solved-another-million-dollar-math-problem",
+        "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
         "method": "direct",
         "verified": false
       },
-      "published": "2026-12-16T10:32:05.000Z",
+      "published": "2026-12-14T21:30:34.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
-      "relevance": "unclassified",
+      "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -39,126 +39,143 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
-        "impact": 0,
-        "timeliness": 17.59891287037037,
+        "impact": 10,
+        "timeliness": 14.47907027777778,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "13b5c06f67312afbce183ba8"
+      ]
     },
     {
-      "id": "87128b74b579d26171066616",
-      "title": "SBP receives $1.2bn disbursement from IMF",
-      "discoveryUrl": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
-      "source": "DAWN",
+      "id": "8214f8f588e2e477cc9eb7aa",
+      "title": "GeoMarineHub extends sealed-bid ship supply to every Egyptian port and the Suez Canal - megaproject.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY05iaXhjMFlkVDMzRVY0U2N2dVZUWEhIQTlGRHgtak0xTFYyMHIxNno3RlI0NGNLbHNjbk5aYzRKVzlOcUhyeVVjUjFNRWc1LUlBSTdkcGxMMDZrVlN5aENOanVtZndoajM4U3dIU1JDNTNNRjl2ZWhhV2MxN3NkaG4yclJONWpDSFVWQUJqeXZUdV8weElsTTRQODY2QkV2dWdXb2MzdGlaLUFhaXhqemFERXZvUWNhT2k1ZjRMaw?oc=5",
+      "source": "megaproject.com",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY05iaXhjMFlkVDMzRVY0U2N2dVZUWEhIQTlGRHgtak0xTFYyMHIxNno3RlI0NGNLbHNjbk5aYzRKVzlOcUhyeVVjUjFNRWc1LUlBSTdkcGxMMDZrVlN5aENOanVtZndoajM4U3dIU1JDNTNNRjl2ZWhhV2MxN3NkaG4yclJONWpDSFVWQUJqeXZUdV8weElsTTRQODY2QkV2dWdXb2MzdGlaLUFhaXhqemFERXZvUWNhT2k1ZjRMaw?oc=5"
       },
-      "published": "2026-12-16T10:17:02.000Z",
+      "published": "2026-12-14T21:23:11.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
-      "relevance": "unclassified",
+      "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
-        "impact": 0,
-        "timeliness": 17.578010092592592,
+        "impact": 10,
+        "timeliness": 14.468815648148148,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "3cc48ba2d783b3316c8def12"
+      ]
     },
     {
-      "id": "c388f3c0d9e1fd7ed923d6fe",
-      "title": "Pakistani national Safdar Parvez appointed ADB director general for Southeast Asia",
-      "discoveryUrl": "https://www.dawn.com/news/2051645/pakistani-national-safdar-parvez-appointed-adb-director-general-for-southeast-asia",
-      "source": "DAWN",
+      "id": "505c380ad77fe28078b7acdc",
+      "title": "Kistos completes 30% Abbey and Baker gas stake acquisition in UK North Sea - megaproject.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbktDcHVYVlUtTmhiamdtT3duYk1sd1hYWjdOekRSWXZDeHVkbG4zc1hoXzVmbGVXSHMwMGFmQkZVNHFwZFNHa1I3NnN3WFFzRk1QZ0x4RElyd0hYNlFQMWM2S082MldZVm9Ld3lqR0tXcHptQWFvVjJjZ2c4SnI5SXpVTzE1U2ktRXFqbTBUVW5nSkNuSFBwWjRrdF9vWVhMNUpXNk9wVUs2dE56dnJ2clhR?oc=5",
+      "source": "megaproject.com",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051645/pakistani-national-safdar-parvez-appointed-adb-director-general-for-southeast-asia",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbktDcHVYVlUtTmhiamdtT3duYk1sd1hYWjdOekRSWXZDeHVkbG4zc1hoXzVmbGVXSHMwMGFmQkZVNHFwZFNHa1I3NnN3WFFzRk1QZ0x4RElyd0hYNlFQMWM2S082MldZVm9Ld3lqR0tXcHptQWFvVjJjZ2c4SnI5SXpVTzE1U2ktRXFqbTBUVW5nSkNuSFBwWjRrdF9vWVhMNUpXNk9wVUs2dE56dnJ2clhR?oc=5"
       },
-      "published": "2026-12-16T10:14:31.000Z",
+      "published": "2026-12-14T21:22:58.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
-      "relevance": "unclassified",
+      "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
-        "impact": 0,
-        "timeliness": 17.574514722222222,
+        "impact": 10,
+        "timeliness": 14.46851472222222,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "industry"
+      ]
     },
     {
-      "id": "b0df6a99c68e19797541f672",
-      "title": "Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR",
-      "discoveryUrl": "https://www.dawn.com/news/2051634/security-forces-kill-11-terrorists-in-north-waziristan-dislodge-prevailing-threat-ispr",
-      "source": "DAWN",
+      "id": "ef366359d5c35b88bb80c014",
+      "title": "Nigeria Oil Recovery Gains Momentum as Pipeline Security Improves - gadget.qoo10.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02VU5kRUVpWnI4dTg5SDJER1Q5VlhFNGU4RFA4bUM2WXdFcFhkbFBHYkhnalFMcGxUQzZocmRtdmI3cFZEdXF1WTIxZGlJendUNll3elN2MkhRYVh4WjJxVWlKNFBJdno0Q09WWHZYdjhnVlVCTDhCMW1OZGFiTzQ?oc=5",
+      "source": "gadget.qoo10.co.id",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051634/security-forces-kill-11-terrorists-in-north-waziristan-dislodge-prevailing-threat-ispr",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02VU5kRUVpWnI4dTg5SDJER1Q5VlhFNGU4RFA4bUM2WXdFcFhkbFBHYkhnalFMcGxUQzZocmRtdmI3cFZEdXF1WTIxZGlJendUNll3elN2MkhRYVh4WjJxVWlKNFBJdno0Q09WWHZYdjhnVlVCTDhCMW1OZGFiTzQ?oc=5"
       },
-      "published": "2026-12-16T09:50:53.000Z",
+      "published": "2026-12-14T21:22:44.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "rolling",
-      "relevance": "unclassified",
+      "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
-        "impact": 0,
-        "timeliness": 17.541690648148148,
+        "impact": 10,
+        "timeliness": 14.468190648148148,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "industry"
+      ]
     },
     {
       "id": "8d3fbe891fa5cb5eaff9895d",
@@ -193,7 +210,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.496019351851853,
+        "timeliness": 14.461616574074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -234,7 +251,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.494630462962963,
+        "timeliness": 14.460227685185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -275,7 +292,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.483357314814814,
+        "timeliness": 14.448954537037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -322,7 +339,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.483287870370372,
+        "timeliness": 14.448885092592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -369,7 +386,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.483195277777778,
+        "timeliness": 14.4487925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -416,7 +433,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.483195277777778,
+        "timeliness": 14.4487925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -463,7 +480,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.482014722222221,
+        "timeliness": 14.447611944444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -510,7 +527,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.470463796296297,
+        "timeliness": 14.436061018518519,
         "focus": 10,
         "sourceReliability": null
       },
@@ -554,7 +571,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.469630462962964,
+        "timeliness": 14.435227685185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -595,7 +612,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.464954537037038,
+        "timeliness": 14.43055175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -640,7 +657,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.446574907407406,
+        "timeliness": 14.412172129629628,
         "focus": 10,
         "sourceReliability": null
       },
@@ -681,7 +698,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.443241574074076,
+        "timeliness": 14.408838796296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -732,7 +749,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.443241574074076,
+        "timeliness": 14.408838796296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -783,7 +800,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.443241574074076,
+        "timeliness": 14.408838796296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -824,7 +841,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.43766287037037,
+        "timeliness": 14.403260092592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -865,7 +882,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.427778611111112,
+        "timeliness": 14.393375833333334,
         "focus": 10,
         "sourceReliability": null
       },
