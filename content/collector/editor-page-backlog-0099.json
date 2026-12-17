@@ -3,11 +3,52 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T22:35:31.444719+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T22:39:20.106Z",
+  "generated": "2026-12-17T22:44:09.999Z",
   "cohort": "backlog",
   "page": 99,
   "pages": 1414,
   "queue": [
+    {
+      "id": "dec6d0237c2d9222d619c8d2",
+      "title": "BRG Claims Attacks on Mineral Vehicles and Railway Track",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/brg-claims-attacks-on-mineral-vehicles-and-railway-track/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/brg-claims-attacks-on-mineral-vehicles-and-railway-track/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-06T14:55:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "b2d7aee8b69121b3cfdf2530",
       "title": "Ukraine Strikes Russian Railway Locomotives in Operation Zoll - SuaraGarut.ID",
@@ -842,51 +883,6 @@
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "b021f5a35d276d8b301db25c",
-      "title": "QatarEnergy mega LNG projects poised for delay amid shipping disruption - Upstream Online",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcUxtalNKYkZCd193SG1VblNONnJIYXQwdW5uTXctVm91elM1NHR1bnRXVlZFSHBjODljV3ZPekFhNXkzR2ExYTRuTm84TTVjaGs0Nk52ZWplNDItdUdYV2Z0TzdXVDlCNW14dWhENktxZ3FGOEJzd21aQ3JmZkZ4RFJXWTM5azZ3ZFRPMUFJWlZPM1RubGlWNHo3YUVPQ2t0LWVLU0lKbzB2SnZTOHlYZGRhZFhWRXlfV0VyYlJrMEQ4b1pWTDZHbUZxczU?oc=5",
-      "source": "Upstream Online",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcUxtalNKYkZCd193SG1VblNONnJIYXQwdW5uTXctVm91elM1NHR1bnRXVlZFSHBjODljV3ZPekFhNXkzR2ExYTRuTm84TTVjaGs0Nk52ZWplNDItdUdYV2Z0TzdXVDlCNW14dWhENktxZ3FGOEJzd21aQ3JmZkZ4RFJXWTM5azZ3ZFRPMUFJWlZPM1RubGlWNHo3YUVPQ2t0LWVLU0lKbzB2SnZTOHlYZGRhZFhWRXlfV0VyYlJrMEQ4b1pWTDZHbUZxczU?oc=5"
-      },
-      "published": "2026-12-06T08:22:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "e3f7de376c032bd48bf2527c"
       ]
     }
   ]
