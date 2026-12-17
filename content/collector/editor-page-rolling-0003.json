@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49961770377",
+  "collectionRunId": "49969316880",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T02:45:56.394133+00:00",
+  "collectionObservedAt": "2026-12-17T03:40:24.800636+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T02:52:59.955Z",
+  "generated": "2026-12-17T03:43:09.046Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 254,
+  "pages": 252,
   "queue": [
     {
       "id": "fce4bbfe0edbaf1c1406b87e",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.630983773148149,
+        "timeliness": 14.561227476851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -65,11 +65,11 @@
         "2b396021841184ed703c510c",
         "4d6602c85a0953adf88da860",
         "37bf98d02192172f77d0688c",
+        "2e41fcde3333074ea74a6572",
+        "ec6fd6ae307ac71dde78df6c",
         "1dc1786f84746a08481e0647",
         "fdaa5474e9f07f877a439a2c",
         "91bbd12f619d5e9a06b6114e",
-        "2e41fcde3333074ea74a6572",
-        "ec6fd6ae307ac71dde78df6c",
         "649fda5d7b51aa1b2cbfc491",
         "e36042dd2b007fa0a8e087e4",
         "4b91ca456e66cf7238fa7ad5",
@@ -109,7 +109,7 @@
       "published": "2026-12-14T09:19:52.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 65,
+      "score": 64,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -128,7 +128,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.538136550925927,
+        "timeliness": 14.46838025462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -152,7 +152,7 @@
       "published": "2026-12-14T09:07:34.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 65,
+      "score": 64,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -171,7 +171,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 14.521053217592591,
+        "timeliness": 14.451296921296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -195,7 +195,7 @@
       "published": "2026-12-14T08:57:11.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 65,
+      "score": 64,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -214,7 +214,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 14.506631921296297,
+        "timeliness": 14.436875624999999,
         "focus": 0,
         "sourceReliability": null
       },
@@ -257,7 +257,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.45121525462963,
+        "timeliness": 14.381458958333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -300,7 +300,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.442118032407407,
+        "timeliness": 14.37236173611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -343,7 +343,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.427210625,
+        "timeliness": 14.357454328703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -386,7 +386,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.38184025462963,
+        "timeliness": 14.312083958333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -429,7 +429,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.38184025462963,
+        "timeliness": 14.312083958333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -478,7 +478,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.38184025462963,
+        "timeliness": 14.312083958333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -527,7 +527,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.37582173611111,
+        "timeliness": 14.306065439814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -570,7 +570,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.309895810185186,
+        "timeliness": 14.240139513888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -613,12 +613,55 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.189224513888888,
+        "timeliness": 14.119468217592594,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "7d83ef7f769a52d558c793d8",
+      "title": "Houthi rebels launched drones to attack Jeddah port and fired missiles at Riyadh. - Vietnam.vn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQUJUVXhCdkFNVDRzb1JNaGt6Y04zT2xnS0FUcVBTemtjN1htUklzZ18zU1BrWUVLUjk1YXA0Tm9qdF96SEJLQl9WUGpua2ZFMjBEQmZPckJDclFYUUZDd0hUSTNGMHFVTENKLWduVE9NSXlXblJwVFVyQmpiV09kMzl2eWtIVm1VbzFvTTRmNHpLdDRQ?oc=5",
+      "source": "Vietnam.vn",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQUJUVXhCdkFNVDRzb1JNaGt6Y04zT2xnS0FUcVBTemtjN1htUklzZ18zU1BrWUVLUjk1YXA0Tm9qdF96SEJLQl9WUGpua2ZFMjBEQmZPckJDclFYUUZDd0hUSTNGMHFVTENKLWduVE9NSXlXblJwVFVyQmpiV09kMzl2eWtIVm1VbzFvTTRmNHpLdDRQ?oc=5"
+      },
+      "published": "2026-12-16T03:01:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.94298673611111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "industry",
         "drone-attack-lead"
       ]
@@ -656,7 +699,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.934710625,
+        "timeliness": 17.864954328703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -699,7 +742,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.66332173611111,
+        "timeliness": 17.593565439814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -742,7 +785,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.573391180555557,
+        "timeliness": 17.50363488425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -783,7 +826,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.439826365740743,
+        "timeliness": 17.370070069444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -832,7 +875,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.438437476851853,
+        "timeliness": 17.368681180555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -881,7 +924,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.38410877314815,
+        "timeliness": 17.31435247685185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -892,49 +935,6 @@
       ],
       "similarHeadlineIds": [
         "ddd19606d470e4e65a2bbce5"
-      ]
-    },
-    {
-      "id": "e46d75d6ae5ccc83eedcb35f",
-      "title": "Russia attacked a railway line in the Dnipropetrovsk region with a drone - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXRUb1dlY2FkbzZWLTVTSWI1enlobHRKdFRXbl9NWEdTcXZkRHVjWmlkRkw5bGN0R3pwTDN3NGtDNUNJLTl1ZGNoMEYzX0plYXpOWkN2MjhnSUtZZEF5eUV2VHQtNGh4djZKQ3owYlF3QzY4NFBvdVdRRHhaSFpmRDFQSVdyTVY0OVJxZzFvQUdXa2JxLUNUdlJB?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXRUb1dlY2FkbzZWLTVTSWI1enlobHRKdFRXbl9NWEdTcXZkRHVjWmlkRkw5bGN0R3pwTDN3NGtDNUNJLTl1ZGNoMEYzX0plYXpOWkN2MjhnSUtZZEF5eUV2VHQtNGh4djZKQ3owYlF3QzY4NFBvdVdRRHhaSFpmRDFQSVdyTVY0OVJxZzFvQUdXa2JxLUNUdlJB?oc=5"
-      },
-      "published": "2026-12-15T19:23:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 17.375937476851853,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
       ]
     }
   ]

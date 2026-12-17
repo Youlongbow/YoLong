@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "49961770377",
+  "collectionRunId": "49969316880",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T02:45:56.394133+00:00",
+  "collectionObservedAt": "2026-12-17T03:40:24.800636+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T02:52:59.955Z",
+  "generated": "2026-12-17T03:43:09.046Z",
   "cohort": "recent",
   "page": 4,
-  "pages": 83,
+  "pages": 84,
   "queue": [
     {
       "id": "3e348b5efd2c2c3ab1e2f40d",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.385891180555557,
+        "timeliness": 18.31613488425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.371400439814813,
+        "timeliness": 18.30164414351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.363483773148147,
+        "timeliness": 18.293727476851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -168,7 +168,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.347858773148147,
+        "timeliness": 18.278102476851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -210,7 +210,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.195266180555556,
+        "timeliness": 18.12550988425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -252,7 +252,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.14167821759259,
+        "timeliness": 18.071921921296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -308,7 +308,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.107766180555554,
+        "timeliness": 18.03800988425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -361,12 +361,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.077858773148147,
+        "timeliness": 18.008102476851853,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "97ab9f613f8198d580f9b990",
+      "title": "UAE Business: Oil prices rise as tanker attacks heighten supply concerns - Gulf Daily News (Bahrain)",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpNbGFDUGtLTTlqX3JQQS1MVk1wTm81cDJYV0x3NV9KRHA4NFR4Z184NDJWaVVTTVZnTEpPM1hSSXJ1dE16N2xvc1p0UHNocVc5cmcta2lRRFIxVHotWThnWlVyVlpNUEdJQUZjOVpUeFg4ZWhJNnBFRFJjWVdCUzNESXNwTDB1RzBabnBlV3FZWjNjbzhTZE5hOGVVeEV0UWc?oc=5",
+      "source": "Gulf Daily News (Bahrain)",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpNbGFDUGtLTTlqX3JQQS1MVk1wTm81cDJYV0x3NV9KRHA4NFR4Z184NDJWaVVTTVZnTEpPM1hSSXJ1dE16N2xvc1p0UHNocVc5cmcta2lRRFIxVHotWThnWlVyVlpNUEdJQUZjOVpUeFg4ZWhJNnBFRFJjWVdCUzNESXNwTDB1RzBabnBlV3FZWjNjbzhTZE5hOGVVeEV0UWc?oc=5"
+      },
+      "published": "2026-12-17T03:04:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 19.947338587962964,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "industry"
       ]
     },
@@ -403,7 +445,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.911539328703704,
+        "timeliness": 19.841783032407406,
         "focus": 0,
         "sourceReliability": null
       },
@@ -445,7 +487,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.884594884259258,
+        "timeliness": 19.814838587962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -487,7 +529,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.85459488425926,
+        "timeliness": 19.784838587962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -529,7 +571,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.823043958333333,
+        "timeliness": 19.75328766203704,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "5dad3e54ff19fa92e5588be2",
+      "title": "Russia's Stavropol region repels drone attack targeting industrial facilities, governor says - Devdiscourse",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMEo4b2dEMHlpZFhTNFBPWmNYMEF4djFObVpUZUxHV1Y4b2Fsc2gwUFdOSUxacEg0SF9VRkVEck5Ta0kzT1ItdjBuem44SlRKWlV6cTFQalA0OHlMZlY4eVZXNVVMWktUekpmSjFmYm5KdU9YX3VfdFJvdml2T1JMeWFnb1RSQlYxRWlHZGNKcFJTNGttU2c0aE9haVZQUHoyOFhJVDVOcXBRTlczc0RxQWQzR2t2MGVnbndVUDhnS1VSRnBWYmstbU1wX1E5QngxSmVvTmNYdGl5aXVkdVRYVzNqWdIB6AFBVV95cUxNam1jUmVuckVHREk1cFdZMGVnT3hOZDVjNlRnZ2Z2ZWdER3JqX3dYdUs2UUNUV0RITFBkMk5RZ1lXeHVKRG5nbkZ6dGpsdzd1MExPaG1PTkNHRkJ4S3FHLUJWT2pfOXduczUzeE4wRXYxSTBTYUQzLVVnZXZ0N3hMdXBZZ29ILUc1SmdZalNPTk1LQVVwdWRfV0pIOVBpRWp4bGhZRzFhNjM1U0ZZdU9LMUpIQU5iUkdsSDZVdWR6aGdMWWJZY0Q1aUt3QkZwcVJiNndHZ3BLZFVjNDRka0R6MzZwSXRBU1Vl?oc=5",
+      "source": "Devdiscourse",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMEo4b2dEMHlpZFhTNFBPWmNYMEF4djFObVpUZUxHV1Y4b2Fsc2gwUFdOSUxacEg0SF9VRkVEck5Ta0kzT1ItdjBuem44SlRKWlV6cTFQalA0OHlMZlY4eVZXNVVMWktUekpmSjFmYm5KdU9YX3VfdFJvdml2T1JMeWFnb1RSQlYxRWlHZGNKcFJTNGttU2c0aE9haVZQUHoyOFhJVDVOcXBRTlczc0RxQWQzR2t2MGVnbndVUDhnS1VSRnBWYmstbU1wX1E5QngxSmVvTmNYdGl5aXVkdVRYVzNqWdIB6AFBVV95cUxNam1jUmVuckVHREk1cFdZMGVnT3hOZDVjNlRnZ2Z2ZWdER3JqX3dYdUs2UUNUV0RITFBkMk5RZ1lXeHVKRG5nbkZ6dGpsdzd1MExPaG1PTkNHRkJ4S3FHLUJWT2pfOXduczUzeE4wRXYxSTBTYUQzLVVnZXZ0N3hMdXBZZ29ILUc1SmdZalNPTk1LQVVwdWRfV0pIOVBpRWp4bGhZRzFhNjM1U0ZZdU9LMUpIQU5iUkdsSDZVdWR6aGdMWWJZY0Q1aUt3QkZwcVJiNndHZ3BLZFVjNDRka0R6MzZwSXRBU1Vl?oc=5"
+      },
+      "published": "2026-12-17T00:24:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 19.72412099537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -571,7 +655,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.792141180555557,
+        "timeliness": 19.72238488425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -613,7 +697,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.771400439814816,
+        "timeliness": 19.701644143518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -658,7 +742,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.760543958333333,
+        "timeliness": 19.69078766203704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -700,7 +784,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.75711803240741,
+        "timeliness": 19.68736173611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -745,7 +829,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.75711803240741,
+        "timeliness": 19.68736173611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -791,101 +875,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.679988402777777,
+        "timeliness": 19.610232106481483,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b7ea4c69121afc011e30a30f",
-      "title": "Sudanese army says it thwarted drone attack launched from Ethiopia on Gedaref - Sudan Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dXJyc0lwTFVBZGwzMFEzcWpnQWRFMXVnQTZUeWo3VTZaYUxuNExZaTZDMkotUDVkU2lveE1GeGJYYUEtdnJFZGQ2T0gtWmtn?oc=5",
-      "source": "Sudan Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dXJyc0lwTFVBZGwzMFEzcWpnQWRFMXVnQTZUeWo3VTZaYUxuNExZaTZDMkotUDVkU2lveE1GeGJYYUEtdnJFZGQ2T0gtWmtn?oc=5"
-      },
-      "published": "2026-12-16T22:52:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 19.66656247685185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "429baaa21b604ec526e681d1",
-        "6131ffca2541b0218ac562c3"
-      ]
-    },
-    {
-      "id": "158c863f05e36df830ec5cbb",
-      "title": "Oil Prices Surge More Than 3% on New Tanker Attacks - Sada Elbalad English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oOHVHZ0tZdFFydl9aUVFXZEtQWldKZ0JycVo3TVhqbWJSMEtJWEdTUHN0MEs3MDNmRng5SXJFeVFkbVIydkx4T3psSW9DR2dHUlRVMHFiTHh5MXhrQ0RMNFRUeW1VSGZwU3A1TFpwMzV6VUxtU2c?oc=5",
-      "source": "Sada Elbalad English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oOHVHZ0tZdFFydl9aUVFXZEtQWldKZ0JycVo3TVhqbWJSMEtJWEdTUHN0MEs3MDNmRng5SXJFeVFkbVIydkx4T3psSW9DR2dHUlRVMHFiTHh5MXhrQ0RMNFRUeW1VSGZwU3A1TFpwMzV6VUxtU2c?oc=5"
-      },
-      "published": "2026-12-16T21:58:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 19.59130784722222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]
