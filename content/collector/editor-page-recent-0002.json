@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50014145508",
+  "collectionRunId": "50023963201",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T08:52:22.876400+00:00",
+  "collectionObservedAt": "2026-12-17T09:47:55.863729+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T08:57:50.406Z",
+  "generated": "2026-12-17T09:50:37.417Z",
   "cohort": "recent",
   "page": 2,
-  "pages": 83,
+  "pages": 84,
   "queue": [
     {
       "id": "b2a9c014e85107128a5187d2",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.44259662037037,
+        "timeliness": 18.369281342592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.191138287037038,
+        "timeliness": 18.117823009259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -98,6 +98,50 @@
       ],
       "similarHeadlineIds": [
         "b9df0cec0f563dc5a0913516"
+      ]
+    },
+    {
+      "id": "d026b9c22580d872ef672a3e",
+      "title": "Nepal demands probe into Israeli strike that killed 4 of its UN peacekeepers in Syria",
+      "discoveryUrl": "https://www.dawn.com/news/2051847/nepal-demands-probe-into-israeli-strike-that-killed-4-of-its-un-peacekeepers-in-syria",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051847/nepal-demands-probe-into-israeli-strike-that-killed-4-of-its-un-peacekeepers-in-syria",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-17T08:51:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 66,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.918725787037037,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "248fd672fcc3136938f73690"
       ]
     },
     {
@@ -132,13 +176,98 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.96449476851852,
+        "timeliness": 19.89117949074074,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "d026b9c22580d872ef672a3e"
+      ]
+    },
+    {
+      "id": "add306a170d92f987c5cfa9d",
+      "title": "Drone attacks target three oil tankers in Iraqi waters - Profit by Pakistan Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHhMLUMxU3AxRXJLZUJuZmF4VEIxWDJJRTJnY09QcXhvRmlJampPTmVTc2lCa3JwRUVFNFVndERQandUNThwT2JrdGZSemR4cTZ3aDJNWFdjeWJPRUJOemNuVncxUXBEcHlTQXFUV1Y1ZWtfR0VUTXY1bVdpOVUxVDQ4Zk5nTGJvdTBRakxYeEktWG1oOGpkbE80SFgtUXBRUzg5QnhUUDdjSDhSaVJvMnBidXhfV2YyR2I3ZDZSbmtpak1QcDdad3RFRVk2aEZHZThYYnFoLW1zZw?oc=5",
+      "source": "Profit by Pakistan Today",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHhMLUMxU3AxRXJLZUJuZmF4VEIxWDJJRTJnY09QcXhvRmlJampPTmVTc2lCa3JwRUVFNFVndERQandUNThwT2JrdGZSemR4cTZ3aDJNWFdjeWJPRUJOemNuVncxUXBEcHlTQXFUV1Y1ZWtfR0VUTXY1bVdpOVUxVDQ4Zk5nTGJvdTBRakxYeEktWG1oOGpkbE80SFgtUXBRUzg5QnhUUDdjSDhSaVJvMnBidXhfV2YyR2I3ZDZSbmtpak1QcDdad3RFRVk2aEZHZThYYnFoLW1zZw?oc=5"
+      },
+      "published": "2026-12-17T08:52:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 65,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 19.920207268518517,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "33fa8987b603a5a247ad7668",
+        "5c3024608cc32c50d20a53ac",
+        "27638a25f01ef75dd6551085",
+        "af7642d3fd698e02203d41a5",
+        "ca5dccb25bdcc9abe1e317c6",
+        "787a5c8a61dd578d5f3be97a",
+        "5a304a20197fd874e3219fc5",
+        "b8c1fc3f3d8ceb5a0456654c",
+        "aedc9c8a758cc04a394a3931",
+        "c11348ca50b11a6fd74c8457",
+        "dcfb37d4fb357be14f211d3e",
+        "26415294117e3a4bccb7f428",
+        "9f0b0cfdd4b9757f503441f8",
+        "773bdfcfc1c300bb693cbf55",
+        "ef4dadb4bfe7c1019177d0fd",
+        "bd24eda6c3672644ae3d54d6",
+        "8a4137b83c0e8afa943ff641",
+        "3b532511c2c076078447b92f",
+        "ffdc1f77ee33f94aef05f029",
+        "7c45de03c5927eebf1997ea9",
+        "4987288e42a8cac2c512f833",
+        "d28a6ceee60d97063acc7fc1",
+        "1dc1786f84746a08481e0647",
+        "fdaa5474e9f07f877a439a2c",
+        "91bbd12f619d5e9a06b6114e",
+        "649fda5d7b51aa1b2cbfc491",
+        "7e96987aa9c5695709faa2e8",
+        "e36042dd2b007fa0a8e087e4",
+        "4b91ca456e66cf7238fa7ad5",
+        "9a27494869f57412f13df33e",
+        "e83c7c0e008086d0e3a7b438",
+        "2fdc901911e716ddb8e94de2",
+        "d17b669465ce1f6d6f6c8afe",
+        "320362ecd67163ddcadc5395",
+        "af6f0499700c844428f03f53",
+        "5f3399a12cfccef06fd5f1d7",
+        "8a7086b4e633ee76f1ffbb6f"
       ]
     },
     {
@@ -174,7 +303,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.67870773148148,
+        "timeliness": 18.605392453703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -217,7 +346,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.674124398148148,
+        "timeliness": 18.60080912037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -260,7 +389,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.60896236111111,
+        "timeliness": 18.535647083333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -303,7 +432,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.595281805555555,
+        "timeliness": 18.521966527777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -346,7 +475,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.483406805555557,
+        "timeliness": 18.410091527777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -395,7 +524,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.483406805555557,
+        "timeliness": 18.410091527777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -444,7 +573,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.47963365740741,
+        "timeliness": 18.40631837962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -487,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.462272546296298,
+        "timeliness": 18.388957268518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -530,13 +659,97 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.426763287037037,
+        "timeliness": 18.35344800925926,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "f8ac2ff277956dee05196324",
+      "title": "Drone strike hits near Moscow - News Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wa3pCbzRZOUJ2OUVWYXM3T3Awb2xFYl8tTkhoN0lhenJYdnhlZU9SenE5bXN0X21TdHZsV2lVbS1tRGpsUW1wNmJlR29VRGxYVG1hTlRaR2dSX1JwWEUwRERrY2UzUHJfSTRqRzNaU01VTzdt?oc=5",
+      "source": "News Today",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wa3pCbzRZOUJ2OUVWYXM3T3Awb2xFYl8tTkhoN0lhenJYdnhlZU9SenE5bXN0X21TdHZsV2lVbS1tRGpsUW1wNmJlR29VRGxYVG1hTlRaR2dSX1JwWEUwRERrY2UzUHJfSTRqRzNaU01VTzdt?oc=5"
+      },
+      "published": "2026-12-17T09:01:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.932660972222223,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "4f99142368c4f28e8061987b",
+      "title": "PARTLY FALSE: These images are not of an Ethiopian government drone strike on a TPLF weapons depot in 2026. - PesaCheck",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzQ0RkpxajFRa3piMmZBeVV4OWlYMUJzc1N4bjVZOGcxX2ROc1NQV0NWbno2Q3VpSlZJdTV1eXQxekJ1QjRBX0VmWlJOaVh6cnBPZVJGdEJfN21ybkRSTFFtRWdLb3E3ZFBqejYzRzA2cE9vX3FyVkd0blY3QWtQeU1rU25YU1p3OTgzOGhoQ05OLXN2RU1PNFktaWhwSE1TaHBGWUktU1VXRFF3UjZya3hXQm1PaWhVQk91VmxDNFVxcnpwbXNB?oc=5",
+      "source": "PesaCheck",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzQ0RkpxajFRa3piMmZBeVV4OWlYMUJzc1N4bjVZOGcxX2ROc1NQV0NWbno2Q3VpSlZJdTV1eXQxekJ1QjRBX0VmWlJOaVh6cnBPZVJGdEJfN21ybkRSTFFtRWdLb3E3ZFBqejYzRzA2cE9vX3FyVkd0blY3QWtQeU1rU25YU1p3OTgzOGhoQ05OLXN2RU1PNFktaWhwSE1TaHBGWUktU1VXRFF3UjZya3hXQm1PaWhVQk91VmxDNFVxcnpwbXNB?oc=5"
+      },
+      "published": "2026-12-17T08:41:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.904003564814815,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -573,7 +786,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.95674013888889,
+        "timeliness": 19.883424861111113,
         "focus": 10,
         "sourceReliability": null
       },
@@ -615,7 +828,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.94773550925926,
+        "timeliness": 19.87442023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -657,7 +870,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.870814212962962,
+        "timeliness": 19.797498935185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -699,175 +912,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.817504027777776,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "4251c39a06ca9599edee3052",
-      "title": "Saudi coalition reports Houthi strike on power plant - Bangladesh Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeDNfS1dKRDRTZjlUUnN0OVZta3ctR3A0Y19KYWdJREFQTmMyLTRyQ0lxVXdKRno2RjB4SnN2SHpCNkdPZkVOZ29rLWRWLVJaWUF2OFR2aGdHejVwTjRTdEYway1CTlg2MXduZlVNRVkya2RyUHlXY1lRN1RpaDN3eVJNN0gtMHdrQV8wdDh4TUFINDlXZzlN?oc=5",
-      "source": "Bangladesh Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeDNfS1dKRDRTZjlUUnN0OVZta3ctR3A0Y19KYWdJREFQTmMyLTRyQ0lxVXdKRno2RjB4SnN2SHpCNkdPZkVOZ29rLWRWLVJaWUF2OFR2aGdHejVwTjRTdEYway1CTlg2MXduZlVNRVkya2RyUHlXY1lRN1RpaDN3eVJNN0gtMHdrQV8wdDh4TUFINDlXZzlN?oc=5"
-      },
-      "published": "2026-12-17T05:27:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.70796699074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "0a960b0663da374c191094c5",
-      "title": "Fires burn in Ryazan after Ukrainian forces launch drone strikes - The Kyiv Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlljelA3bFlCR3J4OEZkVWZmaVRrUUFkMUV3RWFRWktLaS1qTUYwVFFodkIzcmVFMTQxZkJQSDVaWlJPSFQ0MkJqMHRvMGc4UGltUUdkazdlcjZqR3J3dFRFcFRZWGRBZUJ0MThTc2gzeW95MGhlUTFkTDAySXg3aS1FUmN4THpKRnV3aGhNN2RjR0N0UTd1SQ?oc=5",
-      "source": "The Kyiv Independent",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlljelA3bFlCR3J4OEZkVWZmaVRrUUFkMUV3RWFRWktLaS1qTUYwVFFodkIzcmVFMTQxZkJQSDVaWlJPSFQ0MkJqMHRvMGc4UGltUUdkazdlcjZqR3J3dFRFcFRZWGRBZUJ0MThTc2gzeW95MGhlUTFkTDAySXg3aS1FUmN4THpKRnV3aGhNN2RjR0N0UTd1SQ?oc=5"
-      },
-      "published": "2026-12-17T05:10:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.685443842592594,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "949b262b074951a0440b58f4",
-      "title": "Ethiopia: Drone Strike in Tigray Kills Civilians - Human Rights Watch",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMEw2bmRMc2NYWGduWE12Qy1GZEdUNk1ZVjUwOEx1TGtUYTkyOGRoQUMwbzE3elluX3czaDVlcVlYR0U3dWlKRXBEQWg4Z0JjME16VFpFQ1N6bjdIWThnaFFIYnlNYnNFVk0yZVdUMDliX0NUYTBfWTQ2Ml8zRlNNYTBjOExJUUpWZDZz?oc=5",
-      "source": "Human Rights Watch",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMEw2bmRMc2NYWGduWE12Qy1GZEdUNk1ZVjUwOEx1TGtUYTkyOGRoQUMwbzE3elluX3czaDVlcVlYR0U3dWlKRXBEQWg4Z0JjME16VFpFQ1N6bjdIWThnaFFIYnlNYnNFVk0yZVdUMDliX0NUYTBfWTQ2Ml8zRlNNYTBjOExJUUpWZDZz?oc=5"
-      },
-      "published": "2026-12-17T05:00:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.670304953703702,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "f18d977dc5891af724f2a036",
-      "title": "Two Indians Missing as Chinese Ship Sinks After Projectile Strike in Gulf of Aden - Deccan Chronicle",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnhpVmRBdXViWURnWHJILXk3bXFGTU4xaS1aS1ZEUzNqOWVrbTZMZ3dSOUNhUFZ1MWlUNUktS09xQTRodXl2bFM3ZEpzNUdEZEdFaFR0ZzZsdXBsUVdVbUhxS21oQzhuSmNGdVhvWFIzeExCX1RaNlBRY2VhWUVtbnBQUnRweE9fUExWNGE2dTg4elRKdnBmN1BtNkZSWXNreldNOTBfUm80TlN6R3NnbW5xVkZVOVJ3UzJjQWZZc3dNZHRaVDRuUG9CVEtMTWPSAdQBQVVfeXFMTjc2VkIxV0wxNFlRbU5iMmxHNlZISXc0QjI2clpieGtHZVBhUl9fLTNLMU5XSXREWjlrUkpxLVJnN2V1amFINmE0YnZCVHRTRDVzbW1TM0JZZDZZeENaLXNrbjNPSVMxaXJNcnFnTV9XNUVFVXF6Y3F3SFM2Rllxc1c3WFFnakhOdHN5WVo4UDBrOXdvYVdIamZtTWkwQ2RGLXlSSDd5ZmplcUNOTUdmOEtId19xaWV6UW5BRnFBSWNFTTJFaVFIU292ZzZWRl9IcDR0Q3o?oc=5",
-      "source": "Deccan Chronicle",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnhpVmRBdXViWURnWHJILXk3bXFGTU4xaS1aS1ZEUzNqOWVrbTZMZ3dSOUNhUFZ1MWlUNUktS09xQTRodXl2bFM3ZEpzNUdEZEdFaFR0ZzZsdXBsUVdVbUhxS21oQzhuSmNGdVhvWFIzeExCX1RaNlBRY2VhWUVtbnBQUnRweE9fUExWNGE2dTg4elRKdnBmN1BtNkZSWXNreldNOTBfUm80TlN6R3NnbW5xVkZVOVJ3UzJjQWZZc3dNZHRaVDRuUG9CVEtMTWPSAdQBQVVfeXFMTjc2VkIxV0wxNFlRbU5iMmxHNlZISXc0QjI2clpieGtHZVBhUl9fLTNLMU5XSXREWjlrUkpxLVJnN2V1amFINmE0YnZCVHRTRDVzbW1TM0JZZDZZeENaLXNrbjNPSVMxaXJNcnFnTV9XNUVFVXF6Y3F3SFM2Rllxc1c3WFFnakhOdHN5WVo4UDBrOXdvYVdIamZtTWkwQ2RGLXlSSDd5ZmplcUNOTUdmOEtId19xaWV6UW5BRnFBSWNFTTJFaVFIU292ZzZWRl9IcDR0Q3o?oc=5"
-      },
-      "published": "2026-12-17T04:44:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.64833736111111,
+        "timeliness": 19.74418875,
         "focus": 10,
         "sourceReliability": null
       },
