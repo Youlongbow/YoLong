@@ -1,13 +1,138 @@
 {
-  "collectionRunId": "49969316880",
+  "collectionRunId": "49977883177",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T03:40:24.800636+00:00",
+  "collectionObservedAt": "2026-12-17T04:44:56.236855+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T03:46:29.994Z",
+  "generated": "2026-12-17T04:47:27.137Z",
   "cohort": "backlog",
   "page": 27,
-  "pages": 1279,
+  "pages": 1283,
   "queue": [
+    {
+      "id": "92aeea7f61ec56b1f8976a4b",
+      "title": "Gas Leak Explosions Injure Over 14 in Quetta",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/gas-leak-explosions-injure-over-14-in-quetta/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/gas-leak-explosions-injure-over-14-in-quetta/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-13T15:10:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 12.866539791666668,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "738ecf7cabff927e004ba739",
+      "title": "Russian drone strike burns a Sviatohirsk monastery church belonging to Moscow's patriarchate near a town Russia claimed but never captured - Euromaidan Press",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTWltTUhUckVicUMydnphUjN2Z242QTg2WDJUNHUxSjAxX2w2N2NtVVpaZDAyMVNheGwybmgyX2Vycl9PMmh0RHRrcHQ3RjF6WnBFNkhJeWNLaTlkRzVZMG5pamV0UFJRSVhOZVl5d2hER0NiRDZ1ZzdFU3hwSXVSQzNvNkpVLVR3dWRGT0NPTUtGREF5N3dnOFdVd3lLREdJU2dicjZDVHpjZTM0d1d4SjRJYXFlWVhhQ2tzamdhaVdqSHNfQmpMUl9lTUZKcURUUHpTQTcyYjhNTW9FZ0QxY0dTYnIyRHA0YXR1R2ptY2pCWmVOQWFndmNaY0tmLUtqRDhVWXZKZ0Y?oc=5",
+      "source": "Euromaidan Press",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTWltTUhUckVicUMydnphUjN2Z242QTg2WDJUNHUxSjAxX2w2N2NtVVpaZDAyMVNheGwybmgyX2Vycl9PMmh0RHRrcHQ3RjF6WnBFNkhJeWNLaTlkRzVZMG5pamV0UFJRSVhOZVl5d2hER0NiRDZ1ZzdFU3hwSXVSQzNvNkpVLVR3dWRGT0NPTUtGREF5N3dnOFdVd3lLREdJU2dicjZDVHpjZTM0d1d4SjRJYXFlWVhhQ2tzamdhaVdqSHNfQmpMUl9lTUZKcURUUHpTQTcyYjhNTW9FZ0QxY0dTYnIyRHA0YXR1R2ptY2pCWmVOQWFndmNaY0tmLUtqRDhVWXZKZ0Y?oc=5"
+      },
+      "published": "2026-12-13T13:24:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 12.717998125000001,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "60d3f6b9605e7c27a1fdf3a7",
+      "title": "Three oil tankers escorted by US aircraft strike sea mines in Strait of Hormuz - UkrMedia News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUJDNTJPNUxSUnF5dmZjRDBpakJ5VkZsZEtCN014cHdLTS02UlZjVVNSbHBncUJmQzZCbFVnY1cxWDdKdldhWWFla21aMlJMQms0WUhsdlVjZHgzckh6QTlkZWVKVk1peEYtZDdqazhjOXNWWlgxVlptdk5ZOEk0dVo1NXByNXJM?oc=5",
+      "source": "UkrMedia News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUJDNTJPNUxSUnF5dmZjRDBpakJ5VkZsZEtCN014cHdLTS02UlZjVVNSbHBncUJmQzZCbFVnY1cxWDdKdldhWWFla21aMlJMQms0WUhsdlVjZHgzckh6QTlkZWVKVk1peEYtZDdqazhjOXNWWlgxVlptdk5ZOEk0dVo1NXByNXJM?oc=5"
+      },
+      "published": "2026-12-13T12:15:26.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 12.622766643518517,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
     {
       "id": "0565aa5a8ad8dda27819e2f8",
       "title": "Houthis say Saudi strike killed 6 children, and other Mideast news - Sun Sentinel",
@@ -41,7 +166,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.686655324074074,
+        "timeliness": 12.60184071759259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -87,7 +212,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.668599768518519,
+        "timeliness": 12.583785162037039,
         "focus": 10,
         "sourceReliability": null
       },
@@ -135,7 +260,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.668599768518519,
+        "timeliness": 12.583785162037039,
         "focus": 10,
         "sourceReliability": null
       },
@@ -183,7 +308,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 12.620914583333334,
+        "timeliness": 12.536099976851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -225,277 +350,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.611794212962963,
+        "timeliness": 12.526979606481483,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "9b1f3cc106a6a3e621938f7b",
-      "title": "US-Iran War: 55 Killed in Yemen Airstrikes as Iran Targets UAE - Dynamite News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWZIV0xlaFlDQ3YyazJzTU1hdmpfT3hUaFdZaC04X1BkZVdhUU1zQlZES1NjTEJXMzVFVC1LTHhvM2paU0lhYUJuRFFScEdPU2wwWFFVbXpVaVZVWHdRbndyTGZyM3I0MTZlSUQ0b0phTzlFdjhmXzZqTmVPdEZSV3pYWjc1UlNKc3RqQ3p1YXpSMHdpb0ZORmhUbGRvQTlTZHhMel9UeUhxTE1nb1I2YmU5cXhQMmFnMWZWaHZhd09XM0XSAcgBQVVfeXFMTTFVTzgybmt3cWZCamZhQld6a2gwdmhJQl9OYlJVai1tUTM4WnJ5RmQ1c1FMR3ZhRlY3d0F2ODNyU3U4OWJLdFZvaEpMN0c4Mm1PQl9XOXNoVVJlaktWTks5VlZMU3doM0dnd0d1OHpxU1hBbUExbi1CVjJjSUYzX19lY0o0RXMyeGV4TGhER2J0RHd5emhSTVE3eUh4aHprUkp0Q2U2MEdqNHNDSGZ0NEpFRXNka3FsZWZkbV9jMF9IbnVNRGhhYVg?oc=5",
-      "source": "Dynamite News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWZIV0xlaFlDQ3YyazJzTU1hdmpfT3hUaFdZaC04X1BkZVdhUU1zQlZES1NjTEJXMzVFVC1LTHhvM2paU0lhYUJuRFFScEdPU2wwWFFVbXpVaVZVWHdRbndyTGZyM3I0MTZlSUQ0b0phTzlFdjhmXzZqTmVPdEZSV3pYWjc1UlNKc3RqQ3p1YXpSMHdpb0ZORmhUbGRvQTlTZHhMel9UeUhxTE1nb1I2YmU5cXhQMmFnMWZWaHZhd09XM0XSAcgBQVVfeXFMTTFVTzgybmt3cWZCamZhQld6a2gwdmhJQl9OYlJVai1tUTM4WnJ5RmQ1c1FMR3ZhRlY3d0F2ODNyU3U4OWJLdFZvaEpMN0c4Mm1PQl9XOXNoVVJlaktWTks5VlZMU3doM0dnd0d1OHpxU1hBbUExbi1CVjJjSUYzX19lY0o0RXMyeGV4TGhER2J0RHd5emhSTVE3eUh4aHprUkp0Q2U2MEdqNHNDSGZ0NEpFRXNka3FsZWZkbV9jMF9IbnVNRGhhYVg?oc=5"
-      },
-      "published": "2026-12-13T10:42:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 12.57797476851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "a146ed4899831bf9cdecf6bd",
-      "title": "Houthis say Saudi strike killed 6 children, and other Mideast news - WTOP News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODFvb29tR3hlb0kzYkZqUVp3N1J5QTNhajBkc3pvQkNVdWw1dHVMZGV6LW1aZDVmbDlHNHRQc215VWVCajJ0Z3B1eWJ2Y3NJS05PaE9IWnhKWTgtVVdjNVlNa0ZuTThCSXlnN1J4cmM1YUJ5T20weUh1eUZqVGUzemxjMWhTYzJtSHp1XzZDaWNaR0ZvMHlocERjcXBpR2VxWUE?oc=5",
-      "source": "WTOP News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODFvb29tR3hlb0kzYkZqUVp3N1J5QTNhajBkc3pvQkNVdWw1dHVMZGV6LW1aZDVmbDlHNHRQc215VWVCajJ0Z3B1eWJ2Y3NJS05PaE9IWnhKWTgtVVdjNVlNa0ZuTThCSXlnN1J4cmM1YUJ5T20weUh1eUZqVGUzemxjMWhTYzJtSHp1XzZDaWNaR0ZvMHlocERjcXBpR2VxWUE?oc=5"
-      },
-      "published": "2026-12-13T10:33:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 12.566609027777776,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "0565aa5a8ad8dda27819e2f8",
-        "d0f4bf1eac5e7afd11ee790a"
-      ]
-    },
-    {
-      "id": "d0f4bf1eac5e7afd11ee790a",
-      "title": "Houthis say Saudi strike killed 6 children, and other Mideast news - 95.5 WSB",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOHc4Y1JZMDBHNzJLZ3AtTkdGUS01YzlPb1pwNG9iZ0trQzRIbGxlZC13c1VPeDN6ZFo4SGpSYVYxU2dmNi1fem41WU5aNEVoUFJaRENiZHJ6aE9qSVJINXhkOHhueU8yM2t2Q0IwanRlX3VPeTBGaEItSVE2V1ZNRF9UVVlheVhh0gGcAUFVX3lxTE1iOWVWaTVhT2toZE1EY3JQdVRsRTd0eDdubVluLU1kSTFFcW1Xb0hyVW5xZ0t0WVlNaDAxWG5QTlEwZFdsME45WWJKem9FWGswTzZsNjR0eExCZE5ybHhndXRWb2E0aDktdUZ2Y2dKcVpiS0JDUEZQVzdjWnIybXN6SUVDUW14MURhdXVxX2g0ek1yNnVaY3FzVjBHNw?oc=5",
-      "source": "95.5 WSB",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOHc4Y1JZMDBHNzJLZ3AtTkdGUS01YzlPb1pwNG9iZ0trQzRIbGxlZC13c1VPeDN6ZFo4SGpSYVYxU2dmNi1fem41WU5aNEVoUFJaRENiZHJ6aE9qSVJINXhkOHhueU8yM2t2Q0IwanRlX3VPeTBGaEItSVE2V1ZNRF9UVVlheVhh0gGcAUFVX3lxTE1iOWVWaTVhT2toZE1EY3JQdVRsRTd0eDdubVluLU1kSTFFcW1Xb0hyVW5xZ0t0WVlNaDAxWG5QTlEwZFdsME45WWJKem9FWGswTzZsNjR0eExCZE5ybHhndXRWb2E0aDktdUZ2Y2dKcVpiS0JDUEZQVzdjWnIybXN6SUVDUW14MURhdXVxX2g0ek1yNnVaY3FzVjBHNw?oc=5"
-      },
-      "published": "2026-12-13T10:33:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 12.566609027777776,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "0565aa5a8ad8dda27819e2f8",
-        "a146ed4899831bf9cdecf6bd"
-      ]
-    },
-    {
-      "id": "88ea151a002d1d75a3d2a551",
-      "title": "Iraq orders closure of unofficial roads in Kirkuk to curb oil smuggling - A News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQXk4MkY2ZVFwZmFXVDkyTjNsbWpYeDEwQjE4bVJJODV3LTkyR24zSWRLZHJFSTFTNVNPYTFBUkJDeUN1U1FGdVViZ2FsRFpZNWpzLUN0eGY5Zi1rc25IRlJRWWJtNUt4QkZwWU1mSzhOVXZuUzZzQmVjNlNKQTNZTGVBaDF5NFFfWkhJX29vN2RDY0NFSHRIZ1diT1U5ZjZPanBNT2hMODVIWGNlOXlvQTZqbzZjRmozY3ZlSnVRVDk?oc=5",
-      "source": "A News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQXk4MkY2ZVFwZmFXVDkyTjNsbWpYeDEwQjE4bVJJODV3LTkyR24zSWRLZHJFSTFTNVNPYTFBUkJDeUN1U1FGdVViZ2FsRFpZNWpzLUN0eGY5Zi1rc25IRlJRWWJtNUt4QkZwWU1mSzhOVXZuUzZzQmVjNlNKQTNZTGVBaDF5NFFfWkhJX29vN2RDY0NFSHRIZ1diT1U5ZjZPanBNT2hMODVIWGNlOXlvQTZqbzZjRmozY3ZlSnVRVDk?oc=5"
-      },
-      "published": "2026-12-13T10:17:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.543692361111113,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "a1daf0c9f158d6adcf8b1c98",
-        "206360d431f9daf5a458e05a"
-      ]
-    },
-    {
-      "id": "012afbacaf708f49c36c03ce",
-      "title": "Iran: Three Tankers Strike Mines in Strait of Hormuz... - Jordan News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5",
-      "source": "Jordan News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5"
-      },
-      "published": "2026-12-13T09:54:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.511794212962965,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "ebbe01ef52a81f5519eea1aa",
-      "title": "A hangar caught fire after a drone strike: emergency services report two fires in Mykolaiv region in 24 hours - Корабелов.ІНФО",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnBiTk11dVNHcnNxVlR6VjQ4RzJqd2dWN2ZyUnNlTFFLY2Mwc0tUWEVvWEJvVjNSMDRJTmZFQkJhMmp2MUxsc2tDUC1VNTM4a0RDdmpCcXhqNG1YSEZlbHZVQkZVQ2h6UW1QN3VQU3VrZGxEa3o4T1Y2cmdnUWdfX3Z1NkswdjNsYVNhZ1ItbHh5czVSM19GelROQWtQWHRwejMwTkphOXF1LVZ3TXB3MjBHZmRpd0p4V1g3R3ljNWw1cHhTYmJmR2xZNjhjY1BESlRmR3hTR0ZSUU1kMEZWYzB3cGY?oc=5",
-      "source": "Корабелов.ІНФО",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnBiTk11dVNHcnNxVlR6VjQ4RzJqd2dWN2ZyUnNlTFFLY2Mwc0tUWEVvWEJvVjNSMDRJTmZFQkJhMmp2MUxsc2tDUC1VNTM4a0RDdmpCcXhqNG1YSEZlbHZVQkZVQ2h6UW1QN3VQU3VrZGxEa3o4T1Y2cmdnUWdfX3Z1NkswdjNsYVNhZ1ItbHh5czVSM19GelROQWtQWHRwejMwTkphOXF1LVZ3TXB3MjBHZmRpd0p4V1g3R3ljNWw1cHhTYmJmR2xZNjhjY1BESlRmR3hTR0ZSUU1kMEZWYzB3cGY?oc=5"
-      },
-      "published": "2026-12-13T09:50:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 12.506609027777777,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     },
     {
@@ -531,7 +392,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 8.462396064814813,
+        "timeliness": 8.377581458333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -572,7 +433,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 8.359155324074074,
+        "timeliness": 8.274340717592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -618,7 +479,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 8.33059050925926,
+        "timeliness": 8.245775902777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -664,7 +525,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 8.321655324074074,
+        "timeliness": 8.236840717592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -707,7 +568,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 8.04885439814815,
+        "timeliness": 7.964039791666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -754,7 +615,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 8.04885439814815,
+        "timeliness": 7.964039791666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -801,7 +662,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 3.446886805555554,
+        "timeliness": 3.362072199074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -850,8 +711,8 @@
         "b2d91787816b68461bfc9389",
         "090299135ec7d5275ad090b2",
         "1f673ea023015e6a73d38e48",
-        "7d076160e5bb12bf5412fc78",
         "ce1bf71ddc8918fa8c1f4cd9",
+        "7d076160e5bb12bf5412fc78",
         "653f6620d2e548dfd0992b07",
         "b0b14abac1832257a998a344",
         "f0ddae43c2c3c57b003b29c8",
@@ -882,8 +743,8 @@
         "f563f92259f559838f9b2bf4",
         "bba85df594d985ed4c8f1cca",
         "1e507d299231a93af171809d",
-        "6cf5c6bdfd33ed7dc5058099",
         "86b3dd58265b44adf57b1153",
+        "6cf5c6bdfd33ed7dc5058099",
         "3ac4508ee41cc8303efcc14c",
         "5590564ec42129c3b3ddc92b",
         "906c4b4e29f39fe636da7d37",
@@ -938,7 +799,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.417974768518519,
+        "timeliness": 3.3331601620370357,
         "focus": 10,
         "sourceReliability": null
       },
@@ -981,7 +842,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 3.398900694444446,
+        "timeliness": 3.314086087962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1030,8 +891,8 @@
         "b2d91787816b68461bfc9389",
         "090299135ec7d5275ad090b2",
         "1f673ea023015e6a73d38e48",
-        "7d076160e5bb12bf5412fc78",
         "ce1bf71ddc8918fa8c1f4cd9",
+        "7d076160e5bb12bf5412fc78",
         "653f6620d2e548dfd0992b07",
         "b0b14abac1832257a998a344",
         "f0ddae43c2c3c57b003b29c8",
@@ -1062,8 +923,8 @@
         "f563f92259f559838f9b2bf4",
         "bba85df594d985ed4c8f1cca",
         "1e507d299231a93af171809d",
-        "6cf5c6bdfd33ed7dc5058099",
         "86b3dd58265b44adf57b1153",
+        "6cf5c6bdfd33ed7dc5058099",
         "3ac4508ee41cc8303efcc14c",
         "5590564ec42129c3b3ddc92b",
         "906c4b4e29f39fe636da7d37",
@@ -1084,6 +945,238 @@
         "fa3a09b2c5caf673c579e84b",
         "72ff1fb3ac47a0f8fad39710",
         "86ff7b7e08d4dca285232af6"
+      ]
+    },
+    {
+      "id": "93e4a608ffd7e2ac54a8686b",
+      "title": "Pakistan kills more than 36 in air strike on Afghanistan in response to deadly attack on gold mine - Morning Star | The People’s Daily",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajVnLWxjX1MtbUhHSU9YcXFPNncxNVpBdlQzR0ljU3BiX29HTndjMGNiUk1wV0lGRUNBQ3ZaSzJFR2N5QVJQNUlyTVFXVmhPWk9nYlZiUTNCcW9weXJCMjZjNFROYTAxY1ZKQ0RYdVNvbnVaZFlISVU0V1NwTkRPUlAwbnJ3UmpTXzRIUWlKT2t4X095WGxnaDh1cGx5bVJPQWNNaUhsVml5NzUxY1RhMTE2WGtzRlZyLVE?oc=5",
+      "source": "Morning Star | The People’s Daily",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajVnLWxjX1MtbUhHSU9YcXFPNncxNVpBdlQzR0ljU3BiX29HTndjMGNiUk1wV0lGRUNBQ3ZaSzJFR2N5QVJQNUlyTVFXVmhPWk9nYlZiUTNCcW9weXJCMjZjNFROYTAxY1ZKQ0RYdVNvbnVaZFlISVU0V1NwTkRPUlAwbnJ3UmpTXzRIUWlKT2t4X095WGxnaDh1cGx5bVJPQWNNaUhsVml5NzUxY1RhMTE2WGtzRlZyLVE?oc=5"
+      },
+      "published": "2026-12-08T20:19:06.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 3.294525902777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "708afff0620e5a9edc93d830",
+        "faf5059a5c01a05a9f131546",
+        "2ed70ea96eb5df367b37ec65",
+        "4929f5a047bee4f111950a53",
+        "f3754da398d8277e75518a4e",
+        "8d6c60f98eddb691e03bea29",
+        "82744c527ef5ddaf0d4660f4",
+        "61568efb2aff74f22ed80a9c",
+        "0e1de65f1189fa2d01ba5d62",
+        "cb8d5b39d7ca5986203fc064",
+        "a430c7bfedebfa5dd254e440",
+        "eaead87dc8acab4c02d2d1fa",
+        "d1518c50b811fe29f66072cd",
+        "65dc2d0c6c004da6e759b7c1",
+        "7ae8974b804035c921417717",
+        "0b8c3c4f6e379c1319f09a7c",
+        "89d9a1069dc9790445db1592",
+        "f1a7e874ae0d47f07cb9de68",
+        "213c74ddeef0c246c292f8aa",
+        "be167627f9fc555c85867ac9",
+        "3d3b5aec05cdedbbda612da3",
+        "1336e9a7782a08c192d01741",
+        "3541e9fbfb07487333de5c97",
+        "158bc1d45cd1d48466761ae9",
+        "7292bde3d086f1e5c140ef25",
+        "0ff93fd16cdae6ffb1cb144c",
+        "0ee5a13e9fc00bd50cd51007",
+        "0c114635ee822e5cdf93ef67",
+        "5d6533b6f7549a6ded750cc4",
+        "c348b0d30bb13e7b5e2b0145",
+        "ffa58496b5782bb317c48f02",
+        "168846884e4442ae56ca38b5",
+        "bd3674cf2c23e392019f4d52",
+        "3564c371d756e8d715047a28",
+        "29a33a80f97bf27611bdff76",
+        "a4225780b3920506dd112ff3",
+        "b2d91787816b68461bfc9389",
+        "090299135ec7d5275ad090b2",
+        "1f673ea023015e6a73d38e48",
+        "ce1bf71ddc8918fa8c1f4cd9",
+        "7d076160e5bb12bf5412fc78",
+        "653f6620d2e548dfd0992b07",
+        "b0b14abac1832257a998a344",
+        "f0ddae43c2c3c57b003b29c8",
+        "4c8f51e5cbaabba133726237",
+        "a6c11d35f89abb8e60c8ce87",
+        "711cf28df2d8414677ef6789",
+        "75a52ec84bfea5fe595abe50",
+        "ba3c170054ed8f7b71593ef1",
+        "222ce0abdd2fa911940daa5b",
+        "d644dc5b697fa6c5a38d2c43",
+        "b0e1cfe44ab42f9f2d53d8ae",
+        "70c49696d388ce810107a107",
+        "c52132aa78972fd134189f6c",
+        "d637dc2223f1f495ea4315d8",
+        "3a1b1e2c3dfccd93694298bf",
+        "56aa4429425b8d137b93b214",
+        "fd565f63da16d0538fbe2412",
+        "f3b8594d5b2ba2e63a76273e",
+        "9675072c6c66ece3a3f5d077",
+        "8a83bdfca5ba826e4970330f",
+        "983bda5cbc227cf500e434d9",
+        "0d10720a4a7333d13726b088",
+        "dac5537dc718d7d7aeb2310e",
+        "a5bbe5059ae67a3f9cbcbda6",
+        "7f10475e64ca03f7a610ef20",
+        "08feacf9467835fa436748fa",
+        "b3683aedbf1a3ad1296ce343",
+        "2c828d6a4200fe1ece28378d",
+        "410f88b4c46cb850b858610a",
+        "f6e8e8a99cbd6dce2b8a258d",
+        "dd0ddf9aea69e06b80c5c3a8",
+        "f563f92259f559838f9b2bf4",
+        "bba85df594d985ed4c8f1cca",
+        "1e507d299231a93af171809d",
+        "0e8ef2a065eaf89a8a769b7e",
+        "86b3dd58265b44adf57b1153",
+        "6cf5c6bdfd33ed7dc5058099",
+        "3ac4508ee41cc8303efcc14c",
+        "5590564ec42129c3b3ddc92b",
+        "906c4b4e29f39fe636da7d37",
+        "224f2fe5c6f70306b93c613b",
+        "2ac8ba91ed578f900a6154ee",
+        "7e263bfe1909ecbf93379947",
+        "f7b5779a1c4d91bcb17d7fae",
+        "d021f0866a9e0b9e54f921c8",
+        "566ffa60e1a502d83b8de31b",
+        "2e0dad16c2ba09ce01765537",
+        "4312bc0c5cf52e2fbd115e20",
+        "d84443e4656fd8d56d90111b",
+        "288c0aca035a06c44c08faab",
+        "612165590611da163f15b3ec",
+        "1892180dec62f16dcba93d52",
+        "6f5cc6775e9926a798a75471",
+        "e265e27a175540cc92375bae",
+        "1360f8c41b33d5bc9c039ac0",
+        "49c5efa82f94aa63261220f0",
+        "a6f7ed609fe742b5257f796f",
+        "f54f3b463ba3920f2bf1a5d5",
+        "fa3a09b2c5caf673c579e84b",
+        "72ff1fb3ac47a0f8fad39710",
+        "86ff7b7e08d4dca285232af6"
+      ]
+    },
+    {
+      "id": "3572a6b46642692862553da0",
+      "title": "Arab states, MWL condemn Houthi drone strike on Saudi Arabia’s Khamis Mushait gas facility - Arab News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkQxRmxmUGNMRVFFTzlwMjRmcmM0Y0J6a0V4VnE0bVBCR0VLRDlIY2tSSTdrMHh6NTZSRkZzSVB2STdCLVNCV05vdTJVNHZ0SWd4dnRhaFBoek9ZZTBpYlE0OXJnLTlRamFuZzRZZ2NCaVl2WFNvTXQ1Znp1eGFMbm9zamFMd0ctOG1Nc3dQS0wwMlFYSEl5eGhFRzdyZG5Zdm5YZ3k2SW5Ua29mRVE5cHhRcDBiWVlGMEJ4NTBaeEVzS1NIdDhkSGp3UWJGZw?oc=5",
+      "source": "Arab News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkQxRmxmUGNMRVFFTzlwMjRmcmM0Y0J6a0V4VnE0bVBCR0VLRDlIY2tSSTdrMHh6NTZSRkZzSVB2STdCLVNCV05vdTJVNHZ0SWd4dnRhaFBoek9ZZTBpYlE0OXJnLTlRamFuZzRZZ2NCaVl2WFNvTXQ1Znp1eGFMbm9zamFMd0ctOG1Nc3dQS0wwMlFYSEl5eGhFRzdyZG5Zdm5YZ3k2SW5Ua29mRVE5cHhRcDBiWVlGMEJ4NTBaeEVzS1NIdDhkSGp3UWJGZw?oc=5"
+      },
+      "published": "2026-12-08T17:45:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 3.0811694212962983,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "9b1f3cc106a6a3e621938f7b",
+      "title": "US-Iran War: 55 Killed in Yemen Airstrikes as Iran Targets UAE - Dynamite News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWZIV0xlaFlDQ3YyazJzTU1hdmpfT3hUaFdZaC04X1BkZVdhUU1zQlZES1NjTEJXMzVFVC1LTHhvM2paU0lhYUJuRFFScEdPU2wwWFFVbXpVaVZVWHdRbndyTGZyM3I0MTZlSUQ0b0phTzlFdjhmXzZqTmVPdEZSV3pYWjc1UlNKc3RqQ3p1YXpSMHdpb0ZORmhUbGRvQTlTZHhMel9UeUhxTE1nb1I2YmU5cXhQMmFnMWZWaHZhd09XM0XSAcgBQVVfeXFMTTFVTzgybmt3cWZCamZhQld6a2gwdmhJQl9OYlJVai1tUTM4WnJ5RmQ1c1FMR3ZhRlY3d0F2ODNyU3U4OWJLdFZvaEpMN0c4Mm1PQl9XOXNoVVJlaktWTks5VlZMU3doM0dnd0d1OHpxU1hBbUExbi1CVjJjSUYzX19lY0o0RXMyeGV4TGhER2J0RHd5emhSTVE3eUh4aHprUkp0Q2U2MEdqNHNDSGZ0NEpFRXNka3FsZWZkbV9jMF9IbnVNRGhhYVg?oc=5",
+      "source": "Dynamite News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWZIV0xlaFlDQ3YyazJzTU1hdmpfT3hUaFdZaC04X1BkZVdhUU1zQlZES1NjTEJXMzVFVC1LTHhvM2paU0lhYUJuRFFScEdPU2wwWFFVbXpVaVZVWHdRbndyTGZyM3I0MTZlSUQ0b0phTzlFdjhmXzZqTmVPdEZSV3pYWjc1UlNKc3RqQ3p1YXpSMHdpb0ZORmhUbGRvQTlTZHhMel9UeUhxTE1nb1I2YmU5cXhQMmFnMWZWaHZhd09XM0XSAcgBQVVfeXFMTTFVTzgybmt3cWZCamZhQld6a2gwdmhJQl9OYlJVai1tUTM4WnJ5RmQ1c1FMR3ZhRlY3d0F2ODNyU3U4OWJLdFZvaEpMN0c4Mm1PQl9XOXNoVVJlaktWTks5VlZMU3doM0dnd0d1OHpxU1hBbUExbi1CVjJjSUYzX19lY0o0RXMyeGV4TGhER2J0RHd5emhSTVE3eUh4aHprUkp0Q2U2MEdqNHNDSGZ0NEpFRXNka3FsZWZkbV9jMF9IbnVNRGhhYVg?oc=5"
+      },
+      "published": "2026-12-13T10:42:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 12.493160162037036,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
       ]
     }
   ]
