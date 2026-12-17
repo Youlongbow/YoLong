@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T15:40:34.190992+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T15:46:06.149Z",
+  "generated": "2026-12-17T16:17:16.452Z",
   "cohort": "backlog",
   "page": 32,
-  "pages": 1375,
+  "pages": 1379,
   "queue": [
     {
       "id": "6a08c5e8a0032d2a9dae77aa",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 7.462866574074075,
+        "timeliness": 7.419587291666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 7.359625833333332,
+        "timeliness": 7.3163465509259265,
         "focus": 10,
         "sourceReliability": null
       },
@@ -128,7 +128,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 7.331061018518518,
+        "timeliness": 7.287781736111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -174,7 +174,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 7.322125833333333,
+        "timeliness": 7.278846550925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -217,7 +217,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 7.049324907407408,
+        "timeliness": 7.0060456250000005,
         "focus": 0,
         "sourceReliability": null
       },
@@ -264,7 +264,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 7.049324907407408,
+        "timeliness": 7.0060456250000005,
         "focus": 0,
         "sourceReliability": null
       },
@@ -311,7 +311,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.4473573148148127,
+        "timeliness": 2.4040780324074085,
         "focus": 0,
         "sourceReliability": null
       },
@@ -448,7 +448,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.418445277777778,
+        "timeliness": 2.37516599537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -491,7 +491,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.399371203703705,
+        "timeliness": 2.356091921296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -629,7 +629,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.37981101851852,
+        "timeliness": 2.336531736111109,
         "focus": 0,
         "sourceReliability": null
       },
@@ -776,13 +776,97 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.166454537037037,
+        "timeliness": 2.123175254629629,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "012afbacaf708f49c36c03ce",
+      "title": "Iran: Three Tankers Strike Mines in Strait of Hormuz... - Jordan News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5",
+      "source": "Jordan News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5"
+      },
+      "published": "2026-12-13T09:54:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 11.468985439814814,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "ebbe01ef52a81f5519eea1aa",
+      "title": "A hangar caught fire after a drone strike: emergency services report two fires in Mykolaiv region in 24 hours - Корабелов.ІНФО",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnBiTk11dVNHcnNxVlR6VjQ4RzJqd2dWN2ZyUnNlTFFLY2Mwc0tUWEVvWEJvVjNSMDRJTmZFQkJhMmp2MUxsc2tDUC1VNTM4a0RDdmpCcXhqNG1YSEZlbHZVQkZVQ2h6UW1QN3VQU3VrZGxEa3o4T1Y2cmdnUWdfX3Z1NkswdjNsYVNhZ1ItbHh5czVSM19GelROQWtQWHRwejMwTkphOXF1LVZ3TXB3MjBHZmRpd0p4V1g3R3ljNWw1cHhTYmJmR2xZNjhjY1BESlRmR3hTR0ZSUU1kMEZWYzB3cGY?oc=5",
+      "source": "Корабелов.ІНФО",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnBiTk11dVNHcnNxVlR6VjQ4RzJqd2dWN2ZyUnNlTFFLY2Mwc0tUWEVvWEJvVjNSMDRJTmZFQkJhMmp2MUxsc2tDUC1VNTM4a0RDdmpCcXhqNG1YSEZlbHZVQkZVQ2h6UW1QN3VQU3VrZGxEa3o4T1Y2cmdnUWdfX3Z1NkswdjNsYVNhZ1ItbHh5czVSM19GelROQWtQWHRwejMwTkphOXF1LVZ3TXB3MjBHZmRpd0p4V1g3R3ljNWw1cHhTYmJmR2xZNjhjY1BESlRmR3hTR0ZSUU1kMEZWYzB3cGY?oc=5"
+      },
+      "published": "2026-12-13T09:50:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 11.46380025462963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -819,7 +903,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.472010092592592,
+        "timeliness": 11.428730810185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -861,7 +945,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.444139722222223,
+        "timeliness": 11.400860439814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -909,7 +993,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.444116574074075,
+        "timeliness": 11.400837291666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -957,7 +1041,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.4400425,
+        "timeliness": 11.396763217592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -999,7 +1083,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.430991574074074,
+        "timeliness": 11.387712291666666,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1041,7 +1125,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.397773981481482,
+        "timeliness": 11.354494699074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1083,97 +1167,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.388630462962963,
+        "timeliness": 11.345351180555555,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c161ab28b0484a67de0bf056",
-      "title": "Two strikes, 21 days apart: Oil tanker carrying 19 Indians hit again in Strait of Hormuz, all safe - Moneycontrol.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUWhCdVlUU2RyMm5hdEVZU1poZEhlaDZMOE5Bd09YRzZMSzRzZm1PUURpUUNlMF8tTVFiQVJJYmZXUldpbXRqSkFxU2R5REVCWGt0MEhXRmxReTVScE1iZGFsUTFMQWxTbzlPYks3ZVUxOWVFd2NqOUdMUGtPSzZuT1NFTHpHcG10WThYaFQ4cHVuNkVYcXZNTjlRRUU0NmxjT2NYd1dMSWYzMEtrSGxRbTdvTksxbWYwUG5yN3JWRjVxbXZpSWxSSHlKcjlGTGdXNkxTb3A1ejlfZkg2amkwQXZfY9IB6AFBVV95cUxOeHJFdTdVOXhTVnNTY3AxRHdDclBiUjhvUDZlemU1MVhLandGWlI3TzdIaWZTdDdFNzlHMFExRmNnYzNpdVBXTTgxWi1LNTdmdWFuVXBxa0ZmQUZNV3ZDS1Z5MUdCVTMyT0ZkYU93cEtBOEpvc2lXbEs0MEhmMWU4a0lKV2NtNmI5SWU0aFQ0dGo2ZzVQMGphY21zLUlGYzQyYnpLS3BZQW5DZzlwczBEWXpmLWhUMm5tNHdoWC1YTnVmVEp0c2dNMTlxLV9yUF9id1QtV0RfOENVc1pBTzhfeDR4UkV1bzdN?oc=5",
-      "source": "Moneycontrol.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUWhCdVlUU2RyMm5hdEVZU1poZEhlaDZMOE5Bd09YRzZMSzRzZm1PUURpUUNlMF8tTVFiQVJJYmZXUldpbXRqSkFxU2R5REVCWGt0MEhXRmxReTVScE1iZGFsUTFMQWxTbzlPYks3ZVUxOWVFd2NqOUdMUGtPSzZuT1NFTHpHcG10WThYaFQ4cHVuNkVYcXZNTjlRRUU0NmxjT2NYd1dMSWYzMEtrSGxRbTdvTksxbWYwUG5yN3JWRjVxbXZpSWxSSHlKcjlGTGdXNkxTb3A1ejlfZkg2amkwQXZfY9IB6AFBVV95cUxOeHJFdTdVOXhTVnNTY3AxRHdDclBiUjhvUDZlemU1MVhLandGWlI3TzdIaWZTdDdFNzlHMFExRmNnYzNpdVBXTTgxWi1LNTdmdWFuVXBxa0ZmQUZNV3ZDS1Z5MUdCVTMyT0ZkYU93cEtBOEpvc2lXbEs0MEhmMWU4a0lKV2NtNmI5SWU0aFQ0dGo2ZzVQMGphY21zLUlGYzQyYnpLS3BZQW5DZzlwczBEWXpmLWhUMm5tNHdoWC1YTnVmVEp0c2dNMTlxLV9yUF9id1QtV0RfOENVc1pBTzhfeDR4UkV1bzdN?oc=5"
-      },
-      "published": "2026-12-13T07:02:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 11.273653611111111,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "c1ea2d87f9a14c5f7d02a0b9",
-      "title": "Houthis Strike Saudi Ports and Oil Pipeline - Times of Islamabad",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVAtVFJLaVMxSnlYUVRHOWVwd2EyNVZEaFlmTndpc2dOSGs0OE9WSi1uZWViLUsxaWw1RExyTFlaUk9qQzV1UV8ycVJqajluWU9WSHQzZC0xX1ltYnY3S3c2cElxXzZJenJrd0JNZmRqaVdvMEZvalc0YWFjRFBwR1pWSWxKYjBkaExKcw?oc=5",
-      "source": "Times of Islamabad",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVAtVFJLaVMxSnlYUVRHOWVwd2EyNVZEaFlmTndpc2dOSGs0OE9WSi1uZWViLUsxaWw1RExyTFlaUk9qQzV1UV8ycVJqajluWU9WSHQzZC0xX1ltYnY3S3c2cElxXzZJenJrd0JNZmRqaVdvMEZvalc0YWFjRFBwR1pWSWxKYjBkaExKcw?oc=5"
-      },
-      "published": "2026-12-13T04:29:46.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 11.0612925,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]

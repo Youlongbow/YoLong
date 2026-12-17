@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T15:40:34.190992+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T15:46:06.149Z",
+  "generated": "2026-12-17T16:17:16.452Z",
   "page": 23,
   "pages": 1682,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.06302861111111,
+        "timeliness": 19.019749328703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.926894351851853,
+        "timeliness": 18.883615069444446,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.897750833333333,
+        "timeliness": 18.854471550925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -172,7 +172,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.85302861111111,
+        "timeliness": 18.809749328703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -214,7 +214,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.746963796296296,
+        "timeliness": 18.703684513888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -256,54 +256,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.618514722222223,
+        "timeliness": 18.575235439814815,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "2000d4d79e6bbbae8fbc54ca",
-      "title": "Middle East gas disruptions and tight seaborne supply lift coal prices",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/middle-east-gas-disruptions-and-tight-seaborne-supply-lift-coal-prices/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/middle-east-gas-disruptions-and-tight-seaborne-supply-lift-coal-prices/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-16T22:00:31.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 18.520667500000002,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     },
     {
@@ -339,7 +298,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.175273981481482,
+        "timeliness": 14.131994699074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -366,7 +325,7 @@
       "score": 59,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -382,7 +341,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.014556388888888,
+        "timeliness": 13.97127710648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -425,7 +384,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.568561018518519,
+        "timeliness": 13.525281736111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -468,7 +427,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.484440648148148,
+        "timeliness": 9.441161365740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -514,7 +473,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.335852685185186,
+        "timeliness": 9.292573402777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -557,12 +516,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 9.210621203703703,
+        "timeliness": 9.167341921296297,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "2000d4d79e6bbbae8fbc54ca",
+      "title": "Middle East gas disruptions and tight seaborne supply lift coal prices",
+      "discoveryUrl": "https://www.hellenicshippingnews.com/middle-east-gas-disruptions-and-tight-seaborne-supply-lift-coal-prices/",
+      "source": "HELLENIC",
+      "sourceResolution": {
+        "url": "https://www.hellenicshippingnews.com/middle-east-gas-disruptions-and-tight-seaborne-supply-lift-coal-prices/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-16T22:00:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.hellenicshippingnews.com",
+        "discoveryDomain": "www.hellenicshippingnews.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 18.477388217592594,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
         "operational-disruption",
         "industry"
       ]
@@ -600,7 +600,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.472727685185184,
+        "timeliness": 18.429448402777776,
         "focus": 0,
         "sourceReliability": null
       },
@@ -642,7 +642,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.402496203703702,
+        "timeliness": 18.359216921296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -684,7 +684,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.37842212962963,
+        "timeliness": 18.335142847222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -726,7 +726,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.37152398148148,
+        "timeliness": 18.328244699074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -768,7 +768,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.311616574074073,
+        "timeliness": 18.26833729166667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -816,7 +816,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.311616574074073,
+        "timeliness": 18.26833729166667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -864,7 +864,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.292658240740742,
+        "timeliness": 18.249378958333335,
         "focus": 0,
         "sourceReliability": null
       },
