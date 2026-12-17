@@ -3,22 +3,23 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T04:44:56.236855+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T04:47:27.137Z",
+  "generated": "2026-12-17T04:53:47.799Z",
   "cohort": "rolling",
   "page": 104,
   "pages": 252,
   "queue": [
     {
-      "id": "beb8eae9a3a9950cda6f3e34",
-      "title": "ETF trading simplified",
-      "discoveryUrl": "https://www.dawn.com/news/2051530/etf-trading-simplified",
-      "source": "DAWN",
+      "id": "515c324965ae76d85648df9f",
+      "title": "Sudan army says RSF militia drones from Ethiopia hit Khartoum - DNE Africa",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SYzhnelh3SjBnaExFc2N2Z29jbllFdXF5d0JYMjlLek44elFVN01FZ3pCS05FUDZFd2lwQkx4bDZDOV9fcW5VdHZqbW15cEJNaG1hTlliTWt6M29tcFdzbFoyQVdmdjVtN3hKN1J2a0NKUQ?oc=5",
+      "source": "DNE Africa",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051530/etf-trading-simplified",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SYzhnelh3SjBnaExFc2N2Z29jbllFdXF5d0JYMjlLek44elFVN01FZ3pCS05FUDZFd2lwQkx4bDZDOV9fcW5VdHZqbW15cEJNaG1hTlliTWt6M29tcFdzbFoyQVdmdjVtN3hKN1J2a0NKUQ?oc=5"
       },
-      "published": "2026-12-15T23:02:38.000Z",
+      "published": "2026-12-14T10:49:44.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 24,
@@ -27,24 +28,67 @@
       "cohort": "rolling",
       "relevance": "unclassified",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.521655532407408,
-        "focus": 0,
-        "sourceReliability": 6
+        "timeliness": 14.495241412037036,
+        "focus": 10,
+        "sourceReliability": null
       },
-      "signals": []
+      "signals": [
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "b021c0be72cb946d558fbb32",
+      "title": "An oil tanker was struck by an unidentified projectile off the coast of Oman, sparking a fire on board - شبكة يافا الإخبارية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Oc3hHYV9sbGZZNkM5bk5vMVQ2d3RxNkc4VVhOb01hZDNmSThGNTVzUmIyblRTSi1BN3ZCcVZtbHdOQmZMWnlSVEdPNTFCUkhj?oc=5",
+      "source": "شبكة يافا الإخبارية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Oc3hHYV9sbGZZNkM5bk5vMVQ2d3RxNkc4VVhOb01hZDNmSThGNTVzUmIyblRTSi1BN3ZCcVZtbHdOQmZMWnlSVEdPNTFCUkhj?oc=5"
+      },
+      "published": "2026-12-14T10:49:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 24,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.495148819444445,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
     },
     {
       "id": "9024110ee3c642e41f9ec68e",
@@ -79,7 +123,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.499873125,
+        "timeliness": 14.491375671296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -123,7 +167,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.496076828703703,
+        "timeliness": 14.487579375,
         "focus": 0,
         "sourceReliability": null
       },
@@ -172,7 +216,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.495474976851852,
+        "timeliness": 14.486977523148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -213,7 +257,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.492095347222222,
+        "timeliness": 14.483597893518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -254,7 +298,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.491678680555555,
+        "timeliness": 14.483181226851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -295,7 +339,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.49160923611111,
+        "timeliness": 14.48311178240741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -336,7 +380,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.487442569444443,
+        "timeliness": 14.47894511574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -377,7 +421,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.487442569444443,
+        "timeliness": 14.47894511574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -418,7 +462,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.487049050925926,
+        "timeliness": 14.478551597222221,
         "focus": 0,
         "sourceReliability": null
       },
@@ -459,7 +503,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.486771273148147,
+        "timeliness": 14.478273819444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -500,7 +544,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.484988865740739,
+        "timeliness": 14.476491412037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -541,7 +585,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.475150902777777,
+        "timeliness": 14.466653449074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -582,7 +626,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.473067569444446,
+        "timeliness": 14.464570115740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -623,7 +667,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.472164791666668,
+        "timeliness": 14.463667337962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -664,7 +708,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.467211087962962,
+        "timeliness": 14.458713634259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -705,7 +749,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.460544421296298,
+        "timeliness": 14.452046967592594,
         "focus": 10,
         "sourceReliability": null
       },
@@ -752,7 +796,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.457002754629631,
+        "timeliness": 14.448505300925927,
         "focus": 0,
         "sourceReliability": null
       },
@@ -796,53 +840,12 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.450683310185184,
+        "timeliness": 14.44218585648148,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "64ebfc45432aebb65b3a0cca",
-      "title": "Iraq busts Baghdad workshop making fake motor oil, seizes over 8,000 counterfeit bottles - وكالة فيديو الإخبارية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53aHBjUVAyRnd1QVlxeHBpSXFPZ1ZzM3E2Z1BjM3VBSFZTTG5QSDBtTkRSRC04SVJXSHZPeDEyaVZzX0Joa09CSTA3Qk5FV1VjNUdLNQ?oc=5",
-      "source": "وكالة فيديو الإخبارية",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53aHBjUVAyRnd1QVlxeHBpSXFPZ1ZzM3E2Z1BjM3VBSFZTTG5QSDBtTkRSRC04SVJXSHZPeDEyaVZzX0Joa09CSTA3Qk5FV1VjNUdLNQ?oc=5"
-      },
-      "published": "2026-12-14T10:10:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 24,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.448715717592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
       ]
     }
   ]
