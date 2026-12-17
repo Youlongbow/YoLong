@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T13:56:56.535035+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T14:00:36.827Z",
+  "generated": "2026-12-17T14:27:03.855Z",
   "page": 20,
   "pages": 1672,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.735900625,
+        "timeliness": 16.699501828703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,110 +83,12 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.645970069444445,
+        "timeliness": 16.60957127314815,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
-      ]
-    },
-    {
-      "id": "58e1379d94c1dc7e6d9e5746",
-      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5",
-      "source": "Rudaw",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5"
-      },
-      "published": "2026-12-15T20:09:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 16.51240525462963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "22ad5d642cb672c58688dc32"
-      ],
-      "similarHeadlineIds": [
-        "22ad5d642cb672c58688dc32"
-      ]
-    },
-    {
-      "id": "22ad5d642cb672c58688dc32",
-      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5",
-      "source": "Rudaw",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5"
-      },
-      "published": "2026-12-15T20:08:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 16.51101636574074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "58e1379d94c1dc7e6d9e5746"
-      ],
-      "similarHeadlineIds": [
-        "58e1379d94c1dc7e6d9e5746"
       ]
     },
     {
@@ -222,7 +124,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.225090439814814,
+        "timeliness": 12.188691643518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -265,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.14140988425926,
+        "timeliness": 12.105011087962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -308,7 +210,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.85928025462963,
+        "timeliness": 11.822881458333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -351,7 +253,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.716247847222222,
+        "timeliness": 11.679849050925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -399,7 +301,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.715067291666667,
+        "timeliness": 11.67866849537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -447,7 +349,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.715067291666667,
+        "timeliness": 11.67866849537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -495,7 +397,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.715067291666667,
+        "timeliness": 11.67866849537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -508,49 +410,6 @@
         "6f2abb61f89b180baf9d5dcb",
         "0249b9b228543efd5094ad1c",
         "b8f2367fe7efdc8383441e22"
-      ]
-    },
-    {
-      "id": "557fbe51eb56a87bc686958d",
-      "title": "US Blockade of Iran’s Oil Exports Puts China’s Energy Trade Under Pressure as Middle East Shipping Crisis Deepens - Business Upturn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUHh4cjU0aDdwUE1qUlBqWEQ4UmFMSENBb0MtZFdyMXVPQ05kMUlaczFwMER4UERrekhoTmhJT01WbVkzUjhQU282TFZmX0QwYVpOcTVrenRqWWhnOHh5R1J5LWVHTUxqVWY3bzFrdkM4VWJoTUZxZmhiWk1uc3pJNmpFeDhKa3dSamhDOGcwQkpQZkRfTF93SnlCNnNNSE80V0xsSnhxUkdpUU5KT0pTWmZGOG51dGNBUTN0OWRMS1otem0yV1BqZUloS3VsMm5TZ0lCU0J3LVVLb0FFVEdVU29zNmtvTUl5UlZ3Z184dWJhRmxHV2VF?oc=5",
-      "source": "Business Upturn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUHh4cjU0aDdwUE1qUlBqWEQ4UmFMSENBb0MtZFdyMXVPQ05kMUlaczFwMER4UERrekhoTmhJT01WbVkzUjhQU282TFZmX0QwYVpOcTVrenRqWWhnOHh5R1J5LWVHTUxqVWY3bzFrdkM4VWJoTUZxZmhiWk1uc3pJNmpFeDhKa3dSamhDOGcwQkpQZkRfTF93SnlCNnNNSE80V0xsSnhxUkdpUU5KT0pTWmZGOG51dGNBUTN0OWRMS1otem0yV1BqZUloS3VsMm5TZ0lCU0J3LVVLb0FFVEdVU29zNmtvTUl5UlZ3Z184dWJhRmxHV2VF?oc=5"
-      },
-      "published": "2026-12-13T08:05:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 11.507312662037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "chinese-interest"
       ]
     },
     {
@@ -586,7 +445,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 6.941178402777778,
+        "timeliness": 6.9047796064814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -596,6 +455,104 @@
       ],
       "similarHeadlineIds": [
         "9c2236c29b839b6af9b3eebc"
+      ]
+    },
+    {
+      "id": "58e1379d94c1dc7e6d9e5746",
+      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5"
+      },
+      "published": "2026-12-15T20:09:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 61,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.476006458333334,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "22ad5d642cb672c58688dc32"
+      ],
+      "similarHeadlineIds": [
+        "22ad5d642cb672c58688dc32"
+      ]
+    },
+    {
+      "id": "22ad5d642cb672c58688dc32",
+      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5"
+      },
+      "published": "2026-12-15T20:08:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 61,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.474617569444444,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "58e1379d94c1dc7e6d9e5746"
+      ],
+      "similarHeadlineIds": [
+        "58e1379d94c1dc7e6d9e5746"
       ]
     },
     {
@@ -631,7 +588,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.456687662037037,
+        "timeliness": 16.42028886574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -677,7 +634,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.44851636574074,
+        "timeliness": 16.412117569444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -720,7 +677,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.350206180555556,
+        "timeliness": 16.31380738425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -763,7 +720,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.256340439814814,
+        "timeliness": 16.219941643518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -812,7 +769,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.254488587962964,
+        "timeliness": 16.218089791666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -855,7 +812,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.25078488425926,
+        "timeliness": 16.214386087962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -904,7 +861,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.20636358796296,
+        "timeliness": 16.169964791666665,
         "focus": 10,
         "sourceReliability": null
       },
@@ -912,6 +869,49 @@
         "violent-incident",
         "industry",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "557fbe51eb56a87bc686958d",
+      "title": "US Blockade of Iran’s Oil Exports Puts China’s Energy Trade Under Pressure as Middle East Shipping Crisis Deepens - Business Upturn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUHh4cjU0aDdwUE1qUlBqWEQ4UmFMSENBb0MtZFdyMXVPQ05kMUlaczFwMER4UERrekhoTmhJT01WbVkzUjhQU282TFZmX0QwYVpOcTVrenRqWWhnOHh5R1J5LWVHTUxqVWY3bzFrdkM4VWJoTUZxZmhiWk1uc3pJNmpFeDhKa3dSamhDOGcwQkpQZkRfTF93SnlCNnNNSE80V0xsSnhxUkdpUU5KT0pTWmZGOG51dGNBUTN0OWRMS1otem0yV1BqZUloS3VsMm5TZ0lCU0J3LVVLb0FFVEdVU29zNmtvTUl5UlZ3Z184dWJhRmxHV2VF?oc=5",
+      "source": "Business Upturn",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUHh4cjU0aDdwUE1qUlBqWEQ4UmFMSENBb0MtZFdyMXVPQ05kMUlaczFwMER4UERrekhoTmhJT01WbVkzUjhQU282TFZmX0QwYVpOcTVrenRqWWhnOHh5R1J5LWVHTUxqVWY3bzFrdkM4VWJoTUZxZmhiWk1uc3pJNmpFeDhKa3dSamhDOGcwQkpQZkRfTF93SnlCNnNNSE80V0xsSnhxUkdpUU5KT0pTWmZGOG51dGNBUTN0OWRMS1otem0yV1BqZUloS3VsMm5TZ0lCU0J3LVVLb0FFVEdVU29zNmtvTUl5UlZ3Z184dWJhRmxHV2VF?oc=5"
+      },
+      "published": "2026-12-13T08:05:25.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 61,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 11.47091386574074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "chinese-interest"
       ]
     }
   ]
