@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T14:49:03.694520+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T14:53:17.748Z",
+  "generated": "2026-12-17T15:21:29.440Z",
   "page": 262,
   "pages": 1676,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.543298912037038,
+        "timeliness": 5.504098055555554,
         "focus": 0,
         "sourceReliability": null
       },
@@ -52,47 +52,6 @@
       ],
       "similarHeadlineIds": [
         "40b21a91cbd091eb24d07058"
-      ]
-    },
-    {
-      "id": "c2804d80db67ce73b6795ec6",
-      "title": "Russian Attacks Kill 2, Injure Dozens in Sloviansk and Chernihiv, Damage Kyiv Homes - Kyiv Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96N0dBa1BTTS1LOXBCMU5rYkZlMUJoUVJPUnpJYzNQZS1DZTg2SDNlMGZXQjduZG1vRXNkQk8xNjRvc2hzeTY1NEYtSQ?oc=5",
-      "source": "Kyiv Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96N0dBa1BTTS1LOXBCMU5rYkZlMUJoUVJPUnpJYzNQZS1DZTg2SDNlMGZXQjduZG1vRXNkQk8xNjRvc2hzeTY1NEYtSQ?oc=5"
-      },
-      "published": "2026-12-10T09:04:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.5160535416666665,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
       ]
     },
     {
@@ -993,12 +952,53 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 19.968576689814814,
+        "timeliness": 19.929375833333335,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "industry"
+      ]
+    },
+    {
+      "id": "41ec3fc54795ca7bb46e55b3",
+      "title": "China saving lives and promoting development in southern Africa - Friends of Socialist China",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNldoOTZqQlpMUUwwdngwcWZxblpmNGprYm5ucGxvOWFqTUtZTFZRY1F6b2hUZklaYjBLckdoeDJmSlhkdDVZTmplbjFMSUZnSjdyanZkLVIyYlhDUG1BakpYSmh0M3c0T3lJY3pNcmItQ19BUUozelpic0VxZXF5VHB4YUJEZHdKWGtHNENfUkhFTUZ4N0RuNlMtSmRJaTlKb1RrQg?oc=5",
+      "source": "Friends of Socialist China",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNldoOTZqQlpMUUwwdngwcWZxblpmNGprYm5ucGxvOWFqTUtZTFZRY1F6b2hUZklaYjBLckdoeDJmSlhkdDVZTmplbjFMSUZnSjdyanZkLVIyYlhDUG1BakpYSmh0M3c0T3lJY3pNcmItQ19BUUozelpic0VxZXF5VHB4YUJEZHdKWGtHNENfUkhFTUZ4N0RuNlMtSmRJaTlKb1RrQg?oc=5"
+      },
+      "published": "2026-12-17T14:27:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 19.92629712962963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
       ]
     }
   ]
