@@ -1,13 +1,102 @@
 {
-  "collectionRunId": "50128842502",
+  "collectionRunId": "50140659859",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T18:42:37.017862+00:00",
+  "collectionObservedAt": "2026-12-17T19:41:20.454839+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T18:52:04.490Z",
+  "generated": "2026-12-17T19:45:22.048Z",
   "cohort": "backlog",
   "page": 98,
-  "pages": 1397,
+  "pages": 1402,
   "queue": [
+    {
+      "id": "bac879244dc84a8cfcc7f135",
+      "title": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "source": "Al Jazeera",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5"
+      },
+      "published": "2026-12-06T20:26:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "7a283cb6d81dcfe1eef647c9"
+      ]
+    },
+    {
+      "id": "7a283cb6d81dcfe1eef647c9",
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-06T20:24:16.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "bac879244dc84a8cfcc7f135"
+      ]
+    },
     {
       "id": "9fca3a97959ca4f6bcc3985e",
       "title": "Saudi Civil Defense Reports Drone Strike on Riyadh Office Tower - Global Arab Network",
@@ -772,90 +861,6 @@
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "5285a9b95845db47b629641c",
-      "title": "Gasoline prices in Russia increase rapidly amid intensified Ukrainian strikes on oil refineries — ISW - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYjJTMHh2Y3N5dDVRMlpiUTVhd1AwRjVpRl9JakZCSlhjSVNNamE3X0l6c0MzMVVBM2hib2c2RGJtZlZ4QVBrSHJ2d1Q4VElXNVcwempkWF9PcGRoNlp6eVFlYVJmWTc5Yjdmd1lucW1WcXJBYjd0ZDRmQUVVck40UWdPQXBKZWFQSVNrLWNPMS1yZi1mZGM4d2dUd094bmZNMHRiREpOSXdIM2NiTkdvVkdFd1BLam41TDRHZXBrVFBfMmFtdTBGVDJ6UWctNzBEeGpsVlA0UUxxZTJvc1dSM3RDNGhpNzc30gHuAUFVX3lxTE9tNGJqRVl4c01ZY25pcVZiYzM0d1pSYy1YSEV2YlhrUUhtSlFGQ1dLZnQyWlEyYXRiSVR6bm1TWmUtMXNfb0NvMGo2SWR0cm1NMThrNER5Y04xbUZlQ1RHcEpPN2dnUFZjcUlQZHZ1Z0ZkVEtfZThmb3dubVpuYkJzeVdqNFk5aUZ1YnIzbS1zNFhVRkt5MmR0T0tJZWFGcURKd1dIcl9vOEdLWXczV25Ed1hhMEdmMXFQRFdoM3ZpeFN4SVZYbVhjc2xOdmhBRC1RcXRreEl4d25nMUhRNWhPUVpKOGQ3bi1lNlp3SXc?oc=5",
-      "source": "Ukrinform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYjJTMHh2Y3N5dDVRMlpiUTVhd1AwRjVpRl9JakZCSlhjSVNNamE3X0l6c0MzMVVBM2hib2c2RGJtZlZ4QVBrSHJ2d1Q4VElXNVcwempkWF9PcGRoNlp6eVFlYVJmWTc5Yjdmd1lucW1WcXJBYjd0ZDRmQUVVck40UWdPQXBKZWFQSVNrLWNPMS1yZi1mZGM4d2dUd094bmZNMHRiREpOSXdIM2NiTkdvVkdFd1BLam41TDRHZXBrVFBfMmFtdTBGVDJ6UWctNzBEeGpsVlA0UUxxZTJvc1dSM3RDNGhpNzc30gHuAUFVX3lxTE9tNGJqRVl4c01ZY25pcVZiYzM0d1pSYy1YSEV2YlhrUUhtSlFGQ1dLZnQyWlEyYXRiSVR6bm1TWmUtMXNfb0NvMGo2SWR0cm1NMThrNER5Y04xbUZlQ1RHcEpPN2dnUFZjcUlQZHZ1Z0ZkVEtfZThmb3dubVpuYkJzeVdqNFk5aUZ1YnIzbS1zNFhVRkt5MmR0T0tJZWFGcURKd1dIcl9vOEdLWXczV25Ed1hhMEdmMXFQRFdoM3ZpeFN4SVZYbVhjc2xOdmhBRC1RcXRreEl4d25nMUhRNWhPUVpKOGQ3bi1lNlp3SXc?oc=5"
-      },
-      "published": "2026-12-06T11:59:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "66d8ea262fe09de5f132ca6f",
-      "title": "U.S. Strikes Iranian Launchers Near Strait of Hormuz, Sending Oil Prices Higher - EnergyNow.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3lMX2xwQTg0NDVFSDJjdDllakhqR3BrOUhuZHJoQ0RFUWtKX2theG9mWkpmaVBQRkozWllaWS11RlY0Q3U4QTZhZjBrM3hDUkdIZEc4ejBGWThvMlRTejFTZVFNUHQ1VmFEemtfZVI5bUgwOF9MTEh1WVFVXzQzMGllZEYwdnFkT1IxUmVXNHJfODRsZ29WNVR0RlRya0ZmS1B5ZUk1YmRwdTZu?oc=5",
-      "source": "EnergyNow.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3lMX2xwQTg0NDVFSDJjdDllakhqR3BrOUhuZHJoQ0RFUWtKX2theG9mWkpmaVBQRkozWllaWS11RlY0Q3U4QTZhZjBrM3hDUkdIZEc4ejBGWThvMlRTejFTZVFNUHQ1VmFEemtfZVI5bUgwOF9MTEh1WVFVXzQzMGllZEYwdnFkT1IxUmVXNHJfODRsZ29WNVR0RlRya0ZmS1B5ZUk1YmRwdTZu?oc=5"
-      },
-      "published": "2026-12-06T10:51:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]

@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50128842502",
+  "collectionRunId": "50140659859",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T18:42:37.017862+00:00",
+  "collectionObservedAt": "2026-12-17T19:41:20.454839+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T18:52:04.490Z",
+  "generated": "2026-12-17T19:45:22.048Z",
   "page": 26,
-  "pages": 1699,
+  "pages": 1706,
   "queue": [
     {
       "id": "0639f9c7c3056f9c4ec77b0d",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.682413634259261,
+        "timeliness": 7.60859625,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.635353449074074,
+        "timeliness": 7.561536064814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -126,7 +126,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 7.609149745370372,
+        "timeliness": 7.535332361111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -169,12 +169,223 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.577274745370369,
+        "timeliness": 7.50345736111111,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "1133a860050d1e0b84695b78",
+      "title": "Russian drone strikes hit residential areas in Kharkiv, leaving one dead and 13 injured - UkrMedia News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TY05GS3YtNjU4MFROLUZWM1pIeHhyQTdFdFlpVGJPRHFScDhqQktRY1I5RHc4UEJuUWxCYnpZZDU3aXZHcTVrRnBwc2lMT0doNm9OR0ViLXdkanY1TGVlZlZJWlNOajJzLXE1Zk4zNnN1YW9mT0w1Q0VIZw?oc=5",
+      "source": "UkrMedia News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TY05GS3YtNjU4MFROLUZWM1pIeHhyQTdFdFlpVGJPRHFScDhqQktRY1I5RHc4UEJuUWxCYnpZZDU3aXZHcTVrRnBwc2lMT0doNm9OR0ViLXdkanY1TGVlZlZJWlNOajJzLXE1Zk4zNnN1YW9mT0w1Q0VIZw?oc=5"
+      },
+      "published": "2026-12-16T13:40:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.49412865740741,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "59bc79e9ea154543b8e74623",
+      "title": "Ukraine confirms attacks on Russian ships off Libya, Russia vows continued strikes - Modern Ghana",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0waWRmd0NCVU9HWWYwQ0RRZkNNTzZZU0ZLSG1UNXBIMTktUEtLTzU4Y1BJYmRlTHpTME1aZGY1ZXdhaTNwMGFfTndxanFGdHg1RnItM2d4YWg0SXYxTG9OatIBXEFVX3lxTE9yRXN6RXY0QzlkSl92T1pYV2dMVFJfZjJJVjNiUEVCVEhGSGVkZENDMDNZWG8xblloNVNsVGNjRldSTEdMLUpTTkV3VnFZeGZCMTVaSTlVVW5QM3NM?oc=5",
+      "source": "Modern Ghana",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0waWRmd0NCVU9HWWYwQ0RRZkNNTzZZU0ZLSG1UNXBIMTktUEtLTzU4Y1BJYmRlTHpTME1aZGY1ZXdhaTNwMGFfTndxanFGdHg1RnItM2d4YWg0SXYxTG9OatIBXEFVX3lxTE9yRXN6RXY0QzlkSl92T1pYV2dMVFJfZjJJVjNiUEVCVEhGSGVkZENDMDNZWG8xblloNVNsVGNjRldSTEdMLUpTTkV3VnFZeGZCMTVaSTlVVW5QM3NM?oc=5"
+      },
+      "published": "2026-12-16T13:33:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.483827731481483,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "107a19a53e94da2c4336bd30"
+      ],
+      "crossLanguageReviewIds": [
+        "3c05904b6ddc65cef9866efb",
+        "6296b66ea08c60e6e8b0bcd3",
+        "505874482f7679bc1a9b8fba",
+        "0d3da6136ad1191144cfbcc9",
+        "4ce600845c2c64032edd2c4a",
+        "c5811d622bce3fef225cdade",
+        "05661b6e6ac49eedf4f1141a",
+        "c157447c971b949b607bc5f3",
+        "f7dcbcda077c000dc87b9b10",
+        "a99d6f9c2bd6980468ee0fc5",
+        "f8c1b7565e480c8957982bef",
+        "705cf2736c05c26ab8b9ced6",
+        "d3716ff34299e62c3619dfe1",
+        "82d721a165805eb990c593cb",
+        "80903f66af106c19d09e4a00",
+        "2e53ccf73a2d1a3626b65984",
+        "48ab7c1ec10301415166e111",
+        "73450ccf091ce34198c50e58",
+        "79097ee5d5537c71b09b123f",
+        "54c3442aed9c39e5282c45f9",
+        "9b6c1f4ed1bdbb3afe8b605d",
+        "697bc0590d052216ecd92fe4",
+        "65eab017408d64f50a93b047",
+        "58bbf900771fe301f5caf06f",
+        "1ff148ff35f20eafc756dbc1",
+        "107a19a53e94da2c4336bd30",
+        "51cef01ce71dcba14662f220",
+        "3bf575d8ae82cf1bfbe2bfad",
+        "60e828d8224350292b00b123",
+        "55e592b3aa05443ce4d4dd49",
+        "cbc28df2698c486f26f0a701",
+        "072948c813f0e94e72087c51",
+        "59faa76eef7af6096a5cf18b",
+        "63ce2e44613b51cce4c68c9c",
+        "7fe5645ae371318848e4b46d",
+        "63f8b48161481bef1c13a208",
+        "8bffa1f7d3ff6bd2eaa065fb",
+        "46eb8d24c77c9e668dc45f21"
+      ]
+    },
+    {
+      "id": "b609e9eff7a7c7d4d51645b2",
+      "title": "Iran says tanker catches fire in Strait of Hormuz after mine strike (PHOTO) - Trend News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EZE9ZVnhyRlVIWHFkTUJtWG1OWDlPTnAzV0dEX0ZqRGtRSm9uazQzbEtCVVBVb04xUW53NW83emFBdkR3Yml5aW9RLUlBcm8?oc=5",
+      "source": "Trend News Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EZE9ZVnhyRlVIWHFkTUJtWG1OWDlPTnAzV0dEX0ZqRGtRSm9uazQzbEtCVVBVb04xUW53NW83emFBdkR3Yml5aW9RLUlBcm8?oc=5"
+      },
+      "published": "2026-12-16T13:14:26.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.45797125,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "5c8ff1d6ea0e4c918249a7af",
+      "title": "Drones strike two vessels off Iraq - Naharnet",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZTENGWDVQM1RWSGg1YXZnRTA1M1Z0THhQTnE1Z0EyVkZXclA5ME9OUUN1WWEtdmtDS2FYZmYzbmh4dUN1eTZPLXNOektWcG5PLS1kUnp0Rk4wbGh4MVhEbVFoemlIeEZRcldmSlYwTlc4VW4wcEdfT0ZwQ2s4dw?oc=5",
+      "source": "Naharnet",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZTENGWDVQM1RWSGg1YXZnRTA1M1Z0THhQTnE1Z0EyVkZXclA5ME9OUUN1WWEtdmtDS2FYZmYzbmh4dUN1eTZPLXNOektWcG5PLS1kUnp0Rk4wbGh4MVhEbVFoemlIeEZRcldmSlYwTlc4VW4wcEdfT0ZwQ2s4dw?oc=5"
+      },
+      "published": "2026-12-16T13:10:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.451813842592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
         "operational-disruption",
         "drone-attack-lead"
       ]
@@ -212,7 +423,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.498825671296295,
+        "timeliness": 17.425008287037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -254,7 +465,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.487946041666667,
+        "timeliness": 17.414128657407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -296,7 +507,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.480746967592594,
+        "timeliness": 17.406929583333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -348,7 +559,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.43227474537037,
+        "timeliness": 17.35845736111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -390,7 +601,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.385839560185186,
+        "timeliness": 17.312022175925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -486,7 +697,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.38088585648148,
+        "timeliness": 17.307068472222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -528,7 +739,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.363686782407406,
+        "timeliness": 17.28986939814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -570,7 +781,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.27989048611111,
+        "timeliness": 17.206073101851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -612,7 +823,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.251626597222224,
+        "timeliness": 17.177809212962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -654,7 +865,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.234288634259258,
+        "timeliness": 17.16047125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -696,7 +907,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.19655715277778,
+        "timeliness": 17.122739768518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -738,7 +949,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.192969189814814,
+        "timeliness": 17.119151805555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -803,174 +1014,6 @@
         "63f8b48161481bef1c13a208",
         "8bffa1f7d3ff6bd2eaa065fb",
         "46eb8d24c77c9e668dc45f21"
-      ]
-    },
-    {
-      "id": "19c97d0ae2daa4805ccc1515",
-      "title": "Russians launched two missile strikes on Kharkiv; one person was killed and others were injured - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1ktMDZQS3BsU2Mxb1pFWkpZVmRUVE9iNGJXNUdpbHFybWJ5dXE0RG1vcTFqSkRGVmZxajlaUXhCVnNfbW9JaC11eEdPSU8zOGhoUzh4Mmc2LUY0TjRxdXdySWlkLUpNaTNfX25tc3NGQjZXOWRNRG1WRnZrZXUxMVZvTXlRSmVibkRuTlpOb3lDLUhYdy15SGNkTng?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1ktMDZQS3BsU2Mxb1pFWkpZVmRUVE9iNGJXNUdpbHFybWJ5dXE0RG1vcTFqSkRGVmZxajlaUXhCVnNfbW9JaC11eEdPSU8zOGhoUzh4Mmc2LUY0TjRxdXdySWlkLUpNaTNfX25tc3NGQjZXOWRNRG1WRnZrZXUxMVZvTXlRSmVibkRuTlpOb3lDLUhYdy15SGNkTng?oc=5"
-      },
-      "published": "2026-12-16T08:54:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.170492337962962,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "6af05c51cd6c1f1ec0240d97",
-      "title": "Yemeni Forces Say Jizan Strike Killed Saudi Soldiers in Six Saudi Operations: who 8 outlets blamed - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQlhxR0VTVEJQaW1KblpwNXlNX3djTXpzMk02dWdBWDVVd1NrNDNUbk1ZLTRpVzUtbHROSm1IRGY0czB2WkxyZjA2UXdqcjFiWm5ESGtuMmpUV3k3QmJ5eFV2cTNjZkRYNWNjWUw5b24yR0JWQUQtd3dfekZoT0pIQlAwamZfWjFLbDFObm03dUdNejY1RzVFdjdqZGRWcXN1N1NsaGRTSWlaVm9Xamo0U0ZPSmpXNlhJTDZxZjhUTG5WUzZBS1ZadU1BYnNGeHBDdXhELThpbElFUlB3N21zZkxXMzA?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQlhxR0VTVEJQaW1KblpwNXlNX3djTXpzMk02dWdBWDVVd1NrNDNUbk1ZLTRpVzUtbHROSm1IRGY0czB2WkxyZjA2UXdqcjFiWm5ESGtuMmpUV3k3QmJ5eFV2cTNjZkRYNWNjWUw5b24yR0JWQUQtd3dfekZoT0pIQlAwamZfWjFLbDFObm03dUdNejY1RzVFdjdqZGRWcXN1N1NsaGRTSWlaVm9Xamo0U0ZPSmpXNlhJTDZxZjhUTG5WUzZBS1ZadU1BYnNGeHBDdXhELThpbElFUlB3N21zZkxXMzA?oc=5"
-      },
-      "published": "2026-12-16T08:38:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.148663634259258,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "911db6b4e77e044d1fa7d55f",
-      "title": "Oil tanker Lilac sinks off Djibouti after strike, leaving 19 crew rescued and search ongoing for missing - UkrMedia News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43SnlpOVNrcnJYaklZSUVwWTVhTlBZT3FqSklOYUpJOW50ZGFwSDVCaWlNNHdHYlVoQm8tcEN5Qk9xSGZzRTlQZHZBSGRhZ0d6Rlhrd2xwMUxpbzFLa2EzR2hrU1dFbEk3T2hnOUZZSF9MWTd0Ny00QnlieFc?oc=5",
-      "source": "UkrMedia News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43SnlpOVNrcnJYaklZSUVwWTVhTlBZT3FqSklOYUpJOW50ZGFwSDVCaWlNNHdHYlVoQm8tcEN5Qk9xSGZzRTlQZHZBSGRhZ0d6Rlhrd2xwMUxpbzFLa2EzR2hrU1dFbEk3T2hnOUZZSF9MWTd0Ny00QnlieFc?oc=5"
-      },
-      "published": "2026-12-16T08:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.095075671296296,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "3e348b5efd2c2c3ab1e2f40d",
-      "title": "“To shut off this flow, you have to hit the hubs”: Defence Forces strike Russia’s Nikolskoye oil pumping station - АрміяInform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWTRmbEF1VXVkZXNmcnVJZnpia25HQWpTQ3R1eFVJRFBNNzREX1o2LWlXV2Y1V0tVRk10azdrc01sQWxEckxPaDBXNDEwdlRBT005bGwtRnFLTGpoTkc1YUQ5ZDNoV0ZRZnN4VExtdVJDSTNmVm9PZkVicmRNUm1DRHViY19STk02bWxRZXMyUFcyRUE4TmFrZTRPTlByb0Zhd0VpbnNIbHNDbzN4Z0VFbGZyY0ZmNFhkV3dVZ0llZVQtS0pGUzIwWGw0OE1RbTFjZ2lYMFd3ZEtNS3JuOEtESFB3?oc=5",
-      "source": "АрміяInform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWTRmbEF1VXVkZXNmcnVJZnpia25HQWpTQ3R1eFVJRFBNNzREX1o2LWlXV2Y1V0tVRk10azdrc01sQWxEckxPaDBXNDEwdlRBT005bGwtRnFLTGpoTkc1YUQ5ZDNoV0ZRZnN4VExtdVJDSTNmVm9PZkVicmRNUm1DRHViY19STk02bWxRZXMyUFcyRUE4TmFrZTRPTlByb0Zhd0VpbnNIbHNDbzN4Z0VFbGZyY0ZmNFhkV3dVZ0llZVQtS0pGUzIwWGw0OE1RbTFjZ2lYMFd3ZEtNS3JuOEtESFB3?oc=5"
-      },
-      "published": "2026-12-16T07:30:15.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.053756226851853,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
