@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50163505159",
+  "collectionRunId": "50174066211",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T21:38:52.773945+00:00",
+  "collectionObservedAt": "2026-12-17T22:35:31.444719+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T22:10:57.081Z",
+  "generated": "2026-12-17T22:39:20.106Z",
   "page": 51,
-  "pages": 1714,
+  "pages": 1719,
   "queue": [
     {
       "id": "1f673ea023015e6a73d38e48",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 3.258736111111112,
+        "timeliness": 3.2194192361111114,
         "focus": 0,
         "sourceReliability": null
       },
@@ -142,7 +142,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.1365138888888886,
+        "timeliness": 3.097197013888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -185,7 +185,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 3.080819444444444,
+        "timeliness": 3.041502569444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -228,7 +228,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 3.002694444444444,
+        "timeliness": 2.963377569444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -345,7 +345,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.94801851851852,
+        "timeliness": 2.908701643518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -388,7 +388,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.9363518518518497,
+        "timeliness": 2.8970349768518524,
         "focus": 0,
         "sourceReliability": null
       },
@@ -507,7 +507,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.757694444444443,
+        "timeliness": 2.7183775694444456,
         "focus": 10,
         "sourceReliability": null
       },
@@ -582,7 +582,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 2.6328564814814825,
+        "timeliness": 2.5935396064814817,
         "focus": 10,
         "sourceReliability": null
       },
@@ -590,6 +590,174 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "eb2a336ecf5c96974fc5c30d",
+      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade - Financial Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3FoOFNIU1U0VFdLbTBGanpzQ0taUk1PMnR2WW9WQmt6Mm9HbnhPemNGVndqLW0xSnRRUXJTcHhXOWlCZ2pwaElsR2k4dnJaTVpydS1VLXExaDB1Y3d4OS1pQkR1R0tneVhsRnNvV1MwbmQ4UnB4eTlNNWFZXzJCekZPYk4?oc=5",
+      "source": "Financial Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3FoOFNIU1U0VFdLbTBGanpzQ0taUk1PMnR2WW9WQmt6Mm9HbnhPemNGVndqLW0xSnRRUXJTcHhXOWlCZ2pwaElsR2k4dnJaTVpydS1VLXExaDB1Y3d4OS1pQkR1R0tneVhsRnNvV1MwbmQ4UnB4eTlNNWFZXzJCekZPYk4?oc=5"
+      },
+      "published": "2026-12-16T16:36:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.49691923611111,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "52f14346708b9eeb0118e684",
+      "title": "What Went Wrong? Assessing the Iranian Drone Attack Disaster in Kuwait - The Foundation for Defense of Democracies",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVHlxcl9VajZjY21Idm1kWWtnR1dkdWxmOGhVOV94MmpOcmZienBPS3dGeG1NdkVlRG14c0hjQVhJT2F6ampxOXZDVHVYRURNdkVob2dCZEJzeC1Ub2FXUC00RFlVSFZmT0NqU3ROb1A3N3FtMU5xbzlYZk53WDhxaGFMWjRZbDQ1OGlKMWlTN1E3d1VVR0t0X1psdWlEa2g3?oc=5",
+      "source": "The Foundation for Defense of Democracies",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVHlxcl9VajZjY21Idm1kWWtnR1dkdWxmOGhVOV94MmpOcmZienBPS3dGeG1NdkVlRG14c0hjQVhJT2F6ampxOXZDVHVYRURNdkVob2dCZEJzeC1Ub2FXUC00RFlVSFZmT0NqU3ROb1A3N3FtMU5xbzlYZk53WDhxaGFMWjRZbDQ1OGlKMWlTN1E3d1VVR0t0X1psdWlEa2g3?oc=5"
+      },
+      "published": "2026-12-16T16:34:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.49444238425926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "cb48362e6cc5e2f90ad869df",
+      "title": "Communities fighting copper mining in Amazon targeted with legal attacks - Global Witness",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0NLbFlkdWJqTGFhSldQVVdDMUFUSVlZSWxwM3dJTDNKQXVUNVI2OVgwSmctSnp4alFOTjVKOFhEQmY1OGVBNjRJZlk2UEJ6RTlLYmZXaWtyRC1wOVpFNnA1WFJ0aVozQkE5NnhNNWZPWlc5VURURVR0Q3FacWpSQWZYVU9tRUR1Z3k4b0V1c1ljeHZqTUJ5OHVFOTRRa0lGb0JWcTdPSEUybkc5ZHE3TmdiRFU3YnRMdlZXbFdNMXM0cVRxQmZYQlMwbw?oc=5",
+      "source": "Global Witness",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb0NLbFlkdWJqTGFhSldQVVdDMUFUSVlZSWxwM3dJTDNKQXVUNVI2OVgwSmctSnp4alFOTjVKOFhEQmY1OGVBNjRJZlk2UEJ6RTlLYmZXaWtyRC1wOVpFNnA1WFJ0aVozQkE5NnhNNWZPWlc5VURURVR0Q3FacWpSQWZYVU9tRUR1Z3k4b0V1c1ljeHZqTUJ5OHVFOTRRa0lGb0JWcTdPSEUybkc5ZHE3TmdiRFU3YnRMdlZXbFdNMXM0cVRxQmZYQlMwbw?oc=5"
+      },
+      "published": "2026-12-16T16:27:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.484627569444445,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "2e989a2584a71e4b0a04f147",
+      "title": "Canada's cyber agency warns Russia and China are positioning for attacks on infrastructure - Daily Voice Of Asia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMy1YbzM0YS04QlJ1UlRod0d2ZlUyUnJycEdqVUxsZVhUWjBMOGlwVkN3NS1INXUxaXp0c0FtUXNZSGVBZVgzYjVFQV9jdFdsLVExTk1hX1R6WmNQV3FMMHFWQnY1Vk4zYXlNSVdhdDhJUWs1ZV9ZRTB1WEVzT3hKRHJ3cjVNRFVSQnFmSEtsejRKR0UzRXRUZE1jbW9UOEYyUkFwZnZmUXlkTjJPT005XzNtUW5xQ3c1MlQ2WVo0MEpJUFk?oc=5",
+      "source": "Daily Voice Of Asia",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMy1YbzM0YS04QlJ1UlRod0d2ZlUyUnJycEdqVUxsZVhUWjBMOGlwVkN3NS1INXUxaXp0c0FtUXNZSGVBZVgzYjVFQV9jdFdsLVExTk1hX1R6WmNQV3FMMHFWQnY1Vk4zYXlNSVdhdDhJUWs1ZV9ZRTB1WEVzT3hKRHJ3cjVNRFVSQnFmSEtsejRKR0UzRXRUZE1jbW9UOEYyUkFwZnZmUXlkTjJPT005XzNtUW5xQ3c1MlQ2WVo0MEpJUFk?oc=5"
+      },
+      "published": "2026-12-16T16:18:25.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.471734050925924,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
       ]
     },
     {
@@ -625,7 +793,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.48572685185185,
+        "timeliness": 17.446409976851854,
         "focus": 0,
         "sourceReliability": null
       },
@@ -648,6 +816,7 @@
         "5a304a20197fd874e3219fc5",
         "b8c1fc3f3d8ceb5a0456654c",
         "c11348ca50b11a6fd74c8457",
+        "f24e1b601d9657f8e2258ef9",
         "d993a63a59852a52a08c2b73",
         "dcfb37d4fb357be14f211d3e",
         "26415294117e3a4bccb7f428",
@@ -722,7 +891,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.481699074074076,
+        "timeliness": 17.442382199074075,
         "focus": 10,
         "sourceReliability": null
       },
@@ -764,7 +933,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.48165277777778,
+        "timeliness": 17.442335902777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -806,7 +975,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.481305555555554,
+        "timeliness": 17.441988680555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -848,7 +1017,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.480912037037037,
+        "timeliness": 17.441595162037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -890,7 +1059,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.47785648148148,
+        "timeliness": 17.43853960648148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -932,7 +1101,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.426606481481482,
+        "timeliness": 17.38728960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -974,175 +1143,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.382347222222222,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "d2357573c51fef626d86576e",
-      "title": "Baghdad denied the claim of a drone attack on Saudi Arabia from Iraqi territory - کردپرس",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXhTc05ZejAwUTFXXy1rSWVnVy1nN1kzcVdrUHNtU0VfdlJRUzBuMWZtNXBLU0l6d3Q2a3E1QklCc2NsTXpkSURUZ1BJTVNRMlc2ckZ2blQ2RGFEMGhNRXYwc0sxalpyX21xZHJnRGtGNWxRTXBMQmlESklGbS03SDl5YmYyWXVfVHFoLUZZeFl2SnFUQ1hGRnYydzZlWlNNRGFEM3FSeVBiNU4zcXlNMDlUNXM0QWU2a2pHUw?oc=5",
-      "source": "کردپرس",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXhTc05ZejAwUTFXXy1rSWVnVy1nN1kzcVdrUHNtU0VfdlJRUzBuMWZtNXBLU0l6d3Q2a3E1QklCc2NsTXpkSURUZ1BJTVNRMlc2ckZ2blQ2RGFEMGhNRXYwc0sxalpyX21xZHJnRGtGNWxRTXBMQmlESklGbS03SDl5YmYyWXVfVHFoLUZZeFl2SnFUQ1hGRnYydzZlWlNNRGFEM3FSeVBiNU4zcXlNMDlUNXM0QWU2a2pHUw?oc=5"
-      },
-      "published": "2026-12-16T14:35:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.368458333333333,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "fb593477fce11a2627cd51a1",
-      "title": "Israel Iran war: Two foreign tankers get attacked by drones in Iraqi waters as ship catches fire after mis - The Economic Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPWjBnOHExX3F3empmSEV4NFEzVmMwUmVtMTZEZEJpS2Y2dUozazBGdTlqcnFoQWxIQUkwcEszbUlpU3N5a3JPc1YxZERQakJJaFE0VWFTX1Y3WXhVT21iYmlwNGd6dXZQLTlYYklJSDI2dDNiOW9DVnIzMUd0ZDBpcjFqSWt1X0t0REJDcmtBYk1HZ0szWUJkQVlTMV9XNG9jWUYxRmJhUngtZWVzS3lNQi1ILWROMnkzSGRqM3U2dEo2UXlJNDNtcEhuMGlDbVZsMzEzTzJvQmVfa3pDQW93d3Yxa1oybHlfY18wUXJ5TldzMUo0OTZzczRValZEM0NpSTVLbzJkalN3TVpzUHRtQVpiWU5nRUtXamIxRDRabG10UdIBpwJBVV95cUxNLWFWYndadlZlc0pKOW15Snk2ZmhBYWJQbjRIRWtMWnEzZXo4MnNabzExZlE2VDJ1TkZ1VmQzZmNzUDJzM3EwSGFxZzg5NUk4eHNaaWpsaTlyc0ktZlZWVmRBd3NWWVFHbmlxSldUM3g0YktUcDQtR0pVNUxGWjBSRnBFNTZRd01LeHFXQ3Zvb3plVW80Z2wyUHNld0hTaGZKTlRPS2hHeVVaZU5TNklzaVVUdzRKSEQ3UTgzQzNMT1ZwdHpOVlFQUldTZnpZdjA1LXhOcF82dzhJMzZyaV9mcGVSdjNKdW53aHRxOUd5MnJqLUlOV2RDZHlWYWZxQjlSS3BzU0poRGRIOGRmcE5YRmMtNmUwcmhoa1NySG84elB6Z3dBRU1J?oc=5",
-      "source": "The Economic Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPWjBnOHExX3F3empmSEV4NFEzVmMwUmVtMTZEZEJpS2Y2dUozazBGdTlqcnFoQWxIQUkwcEszbUlpU3N5a3JPc1YxZERQakJJaFE0VWFTX1Y3WXhVT21iYmlwNGd6dXZQLTlYYklJSDI2dDNiOW9DVnIzMUd0ZDBpcjFqSWt1X0t0REJDcmtBYk1HZ0szWUJkQVlTMV9XNG9jWUYxRmJhUngtZWVzS3lNQi1ILWROMnkzSGRqM3U2dEo2UXlJNDNtcEhuMGlDbVZsMzEzTzJvQmVfa3pDQW93d3Yxa1oybHlfY18wUXJ5TldzMUo0OTZzczRValZEM0NpSTVLbzJkalN3TVpzUHRtQVpiWU5nRUtXamIxRDRabG10UdIBpwJBVV95cUxNLWFWYndadlZlc0pKOW15Snk2ZmhBYWJQbjRIRWtMWnEzZXo4MnNabzExZlE2VDJ1TkZ1VmQzZmNzUDJzM3EwSGFxZzg5NUk4eHNaaWpsaTlyc0ktZlZWVmRBd3NWWVFHbmlxSldUM3g0YktUcDQtR0pVNUxGWjBSRnBFNTZRd01LeHFXQ3Zvb3plVW80Z2wyUHNld0hTaGZKTlRPS2hHeVVaZU5TNklzaVVUdzRKSEQ3UTgzQzNMT1ZwdHpOVlFQUldTZnpZdjA1LXhOcF82dzhJMzZyaV9mcGVSdjNKdW53aHRxOUd5MnJqLUlOV2RDZHlWYWZxQjlSS3BzU0poRGRIOGRmcE5YRmMtNmUwcmhoa1NySG84elB6Z3dBRU1J?oc=5"
-      },
-      "published": "2026-12-16T14:25:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.354824074074074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b9143ae5f42376316a499aff",
-      "title": "波斯湾一艘油轮遭袭，伊拉克巴士拉附近船只遭无人机袭击——The War Zone - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkdaNHNsRnYtdjZGMHVfYlJMMTZON29XODhlUHBld19NZHk3aVk1dW9obUU5ai1zSXV3ZFBkZ1RiZHMxMk9ZWGlVT3drQ0xWNHBNWk9OSkRXT3JWU1ZfV1dBY3lDSHh1STlFQnNrSElEMXpYN1I2cXg4WDhFM3YzbUl2QWlEQWk4RHZYcmk0bVgxNDJuaUIwOWFGcW51ejRkclRwQTNlVUh2bWdDLTdrQjVDUDlERVI0ZlZ4VDYwWE5pd1ZTU2c?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkdaNHNsRnYtdjZGMHVfYlJMMTZON29XODhlUHBld19NZHk3aVk1dW9obUU5ai1zSXV3ZFBkZ1RiZHMxMk9ZWGlVT3drQ0xWNHBNWk9OSkRXT3JWU1ZfV1dBY3lDSHh1STlFQnNrSElEMXpYN1I2cXg4WDhFM3YzbUl2QWlEQWk4RHZYcmk0bVgxNDJuaUIwOWFGcW51ejRkclRwQTNlVUh2bWdDLTdrQjVDUDlERVI0ZlZ4VDYwWE5pd1ZTU2c?oc=5"
-      },
-      "published": "2026-12-16T14:15:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.33963888888889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "463d8c3f228a7a614fae166d",
-      "title": "Three crew missing in attack on VLCC, drone hits tanker off Basrah - Seatrade Maritime News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpJRXl2Y0UtUzgybkdJal84YzJOZC1LeWJQcFN5ZjhXVk16SHRucU5sMWtYUGZjd2pTajh4QUpBbTE0RGtXUE5vTXVGM3lFT1RXVC0tcEtlelkxT2NDWWRGczBZcmFCaFVPc0Y4aW9FVGdrcE5WNWZTck5RaHBndnN3?oc=5",
-      "source": "Seatrade Maritime News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpJRXl2Y0UtUzgybkdJal84YzJOZC1LeWJQcFN5ZjhXVk16SHRucU5sMWtYUGZjd2pTajh4QUpBbTE0RGtXUE5vTXVGM3lFT1RXVC0tcEtlelkxT2NDWWRGczBZcmFCaFVPc0Y4aW9FVGdrcE5WNWZTck5RaHBndnN3?oc=5"
-      },
-      "published": "2026-12-16T13:53:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 17.309199074074073,
+        "timeliness": 17.34303034722222,
         "focus": 10,
         "sourceReliability": null
       },

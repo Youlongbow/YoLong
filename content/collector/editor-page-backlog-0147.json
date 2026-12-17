@@ -1,13 +1,93 @@
 {
-  "collectionRunId": "50163505159",
+  "collectionRunId": "50174066211",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T21:38:52.773945+00:00",
+  "collectionObservedAt": "2026-12-17T22:35:31.444719+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T22:10:57.081Z",
+  "generated": "2026-12-17T22:39:20.106Z",
   "cohort": "backlog",
   "page": 147,
-  "pages": 1412,
+  "pages": 1414,
   "queue": [
+    {
+      "id": "6ee53eb06a16cedcdddbc9bc",
+      "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+      "discoveryUrl": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-06T17:59:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "673507b4077fdf35854e2199",
+      "title": "Karachi commuters face traffic diversions, road closures for Sindh Culture Day rallies",
+      "discoveryUrl": "https://www.dawn.com/news/2049412/karachi-commuters-face-traffic-diversions-road-closures-for-sindh-culture-day-rallies",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049412/karachi-commuters-face-traffic-diversions-road-closures-for-sindh-culture-day-rallies",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-06T09:11:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
     {
       "id": "8a75f8f317dfed6dc6f59b68",
       "title": "JUI-F protests across Sindh, threatens nationwide blockades from Dec 7",
@@ -49,6 +129,47 @@
       ]
     },
     {
+      "id": "a4dc6865210dc6034877b827",
+      "title": "胡塞武装袭击不断，沙特王储取消出席G20峰会计划 - 新浪网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBneE5ycDN4UkFLUlpOd29RY1V2c3YtQ3lVUVJvV3U0bEdpTUl3UTVEbFlveW1xZHlsLTZrVmdJdmcwY1ZlUi1RU2VJM3hKT1VtZ3RPaE02ZWVNY01NZ0RiaGpCT3YyTHZQRUYtQ0g0NlREUQ?oc=5",
+      "source": "新浪网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBneE5ycDN4UkFLUlpOd29RY1V2c3YtQ3lVUVJvV3U0bEdpTUl3UTVEbFlveW1xZHlsLTZrVmdJdmcwY1ZlUi1RU2VJM3hKT1VtZ3RPaE02ZWVNY01NZ0RiaGpCT3YyTHZQRUYtQ0g0NlREUQ?oc=5"
+      },
+      "published": "2026-12-13T04:32:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.491525717592593,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
       "id": "e1455b7b2b12b2530f4f67fa",
       "title": "US weighs extending air defenses to Fujairah after Iran attacks – FT - Iran International",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hT1Z4QUVMSkhzTnpNbHFLWlJrcERHREVaTjBqQ0I3SzNLckF4NkhGRDk2UDJnWlRzTDJYc3o5cHJQdnh0eVpPeUdvS1M?oc=5",
@@ -81,7 +202,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.350356481481482,
+        "timeliness": 10.311039606481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -122,7 +243,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.339986111111111,
+        "timeliness": 10.30066923611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -220,7 +341,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.260842592592592,
+        "timeliness": 10.221525717592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -261,7 +382,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.044662037037037,
+        "timeliness": 10.005345162037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -302,7 +423,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.023435185185186,
+        "timeliness": 9.984118310185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -348,7 +469,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.955796296296297,
+        "timeliness": 9.916479421296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -389,7 +510,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.894800925925926,
+        "timeliness": 9.855484050925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -430,7 +551,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.869638888888888,
+        "timeliness": 9.830322013888889,
         "focus": 15,
         "sourceReliability": null
       },
@@ -473,7 +594,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.826398148148149,
+        "timeliness": 9.787081273148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -555,7 +676,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.807231481481482,
+        "timeliness": 9.767914606481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -596,7 +717,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.78825,
+        "timeliness": 9.748933124999999,
         "focus": 0,
         "sourceReliability": null
       },
@@ -636,7 +757,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.647787037037038,
+        "timeliness": 9.608470162037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -677,7 +798,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.603527777777778,
+        "timeliness": 9.564210902777779,
         "focus": 0,
         "sourceReliability": null
       },
@@ -756,7 +877,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.570194444444445,
+        "timeliness": 9.530877569444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -797,7 +918,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.562902777777778,
+        "timeliness": 9.523585902777777,
         "focus": 0,
         "sourceReliability": null
       },
@@ -806,156 +927,17 @@
       ]
     },
     {
-      "id": "54dd1f9eec814a9fd1bf0f11",
-      "title": "Four killed, two missing in Houthi attack on Coast Guard headquarters in Aden - مركز سوث24",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vbk40VVVHX1NyazJQdEJWVy1HYWRpUWdYcDBDOU1ha0tXOXUxemZSdklKWXFSVXJjWDh4UUF6ZmEzVTNrVzV6Nk9ZRTFfU0JhNzkwd0VB?oc=5",
-      "source": "مركز سوث24",
+      "id": "897e00c2a5790357154eeff9",
+      "title": "Hormuz disruption puts food-importing countries under pressure - Data Portuaria",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ZISktOREQ5ZS14TVdqTGxPWEJ1MUEyZExwMFhUMThTY3JzcGdXaGFQWldLUWQ0dk1vZUlEX2FuWUFTZkJCSXduaVFGX2o1X09WQkwtallkR0J5SlZTSmFCUlhZbWd5MmVJSDZWMUNpZmdxNUdUZ3U1TGhlSVBTRS05WTN0NldSZzBycDRhSDR4UUoyT2RHYzV0QlNzeTV1YTJvbHpqNThEWWxudXBVMDUwQmZwWnRwRkFNaWVn?oc=5",
+      "source": "Data Portuaria",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vbk40VVVHX1NyazJQdEJWVy1HYWRpUWdYcDBDOU1ha0tXOXUxemZSdklKWXFSVXJjWDh4UUF6ZmEzVTNrVzV6Nk9ZRTFfU0JhNzkwd0VB?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2ZISktOREQ5ZS14TVdqTGxPWEJ1MUEyZExwMFhUMThTY3JzcGdXaGFQWldLUWQ0dk1vZUlEX2FuWUFTZkJCSXduaVFGX2o1X09WQkwtallkR0J5SlZTSmFCUlhZbWd5MmVJSDZWMUNpZmdxNUdUZ3U1TGhlSVBTRS05WTN0NldSZzBycDRhSDR4UUoyT2RHYzV0QlNzeTV1YTJvbHpqNThEWWxudXBVMDUwQmZwWnRwRkFNaWVn?oc=5"
       },
-      "published": "2026-12-12T16:33:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.531814814814815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "9c7732de5482ba78e46946d0",
-      "title": "Strait of Hormuz disruptions threaten global food security as shipping costs rise: UN analysis - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQm9qTllHN0hfWkpibE1jdXVOcHNudGMwdy04dEhQeVpGcFh5ei1aNWtUMlJDOWNVNHZRd3k3WThROTVxR3BEdmkxLUdNa3JLaHUzc3Y1TGYyV2NETk50WnNtMndQYVd3M1RZRWM3TUk4UFc4N1NpdmJNVERmZldwS3J1V2FtYVRINEJqSE1XaHZpNjR3dEZnbEFobmVIQUotdzcyRmFVMUVlNTdmeWN4eFZyY1hFTUNlTHRGdTZRclhkQ1RMbEY4cWlUbnhWSGtKZDJVTFNVZ2FSaWtrOGc?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQm9qTllHN0hfWkpibE1jdXVOcHNudGMwdy04dEhQeVpGcFh5ei1aNWtUMlJDOWNVNHZRd3k3WThROTVxR3BEdmkxLUdNa3JLaHUzc3Y1TGYyV2NETk50WnNtMndQYVd3M1RZRWM3TUk4UFc4N1NpdmJNVERmZldwS3J1V2FtYVRINEJqSE1XaHZpNjR3dEZnbEFobmVIQUotdzcyRmFVMUVlNTdmeWN4eFZyY1hFTUNlTHRGdTZRclhkQ1RMbEY4cWlUbnhWSGtKZDJVTFNVZ2FSaWtrOGc?oc=5"
-      },
-      "published": "2026-12-10T15:24:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 5.435935185185185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "commentary"
-      ],
-      "possibleDuplicateIds": [
-        "2a894bf9cdffa9656c96a2ea"
-      ],
-      "similarHeadlineIds": [
-        "2a894bf9cdffa9656c96a2ea"
-      ]
-    },
-    {
-      "id": "2a894bf9cdffa9656c96a2ea",
-      "title": "Strait of Hormuz disruptions threaten global food security as shipping costs rise: UN analysis - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQxRXkzdTBLd2lVbEJyRk02Y3M5X1ZYVzFvWWttSWxscDZuQkk0dmNvQjgtNW1jWjRab2hBVVYzeHpYcHkyaTZNc0xnWGNyNkdhSlFWRUs3ZEdvWnNQV21nQkItZWxPZ0g5WDFTaWRQTFJCV0FRMHVrU2huRnZlODB0bHdlUmR4d2tRenZPZ3F1d01YbnBjdmJOd2VVTG9STURWNm15RUM4eC1rdEZtWllIMTdYZmpvbjFjZTJweDRwTWJnTnJZdWZVVmtGakZGUFlwRnVQMTg?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQxRXkzdTBLd2lVbEJyRk02Y3M5X1ZYVzFvWWttSWxscDZuQkk0dmNvQjgtNW1jWjRab2hBVVYzeHpYcHkyaTZNc0xnWGNyNkdhSlFWRUs3ZEdvWnNQV21nQkItZWxPZ0g5WDFTaWRQTFJCV0FRMHVrU2huRnZlODB0bHdlUmR4d2tRenZPZ3F1d01YbnBjdmJOd2VVTG9STURWNm15RUM4eC1rdEZtWllIMTdYZmpvbjFjZTJweDRwTWJnTnJZdWZVVmtGakZGUFlwRnVQMTg?oc=5"
-      },
-      "published": "2026-12-10T15:23:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 5.4350555555555555,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "commentary"
-      ],
-      "possibleDuplicateIds": [
-        "9c7732de5482ba78e46946d0"
-      ],
-      "similarHeadlineIds": [
-        "9c7732de5482ba78e46946d0"
-      ]
-    },
-    {
-      "id": "9b115769bf21923a5b30b732",
-      "title": "Zelensky Calls for Stronger Air Defense After Deadly Chernihiv Mall Strike - Kyiv Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zblFjdl9Ib0VUdzJHeTZuTklZRWotVU54UzFkT1RHS1lieTdPb05WQTZYU0pIYUxwX2NnbGd3MWdpNWxwa3JVRUV1NA?oc=5",
-      "source": "Kyiv Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zblFjdl9Ib0VUdzJHeTZuTklZRWotVU54UzFkT1RHS1lieTdPb05WQTZYU0pIYUxwX2NnbGd3MWdpNWxwa3JVRUV1NA?oc=5"
-      },
-      "published": "2026-12-10T14:54:22.000Z",
+      "published": "2026-12-10T16:35:13.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 35,
@@ -977,7 +959,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.394314814814814,
+        "timeliness": 5.49506738425926,
         "focus": 0,
         "sourceReliability": null
       },

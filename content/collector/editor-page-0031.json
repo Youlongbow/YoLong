@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50163505159",
+  "collectionRunId": "50174066211",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T21:38:52.773945+00:00",
+  "collectionObservedAt": "2026-12-17T22:35:31.444719+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T22:10:57.081Z",
+  "generated": "2026-12-17T22:39:20.106Z",
   "page": 31,
-  "pages": 1714,
+  "pages": 1719,
   "queue": [
     {
       "id": "0fac83d32fbcd2be4359252c",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.160472222222221,
+        "timeliness": 15.121155347222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.145194444444446,
+        "timeliness": 15.105877569444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.134083333333333,
+        "timeliness": 15.094766458333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -177,7 +177,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.132000000000001,
+        "timeliness": 15.092683125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -219,7 +219,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.102069444444446,
+        "timeliness": 15.062752569444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -261,7 +261,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.096583333333333,
+        "timeliness": 15.057266458333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -303,7 +303,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.09336574074074,
+        "timeliness": 15.05404886574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -345,7 +345,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.085009259259259,
+        "timeliness": 15.045692384259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -387,7 +387,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.036513888888889,
+        "timeliness": 14.99719701388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -429,7 +429,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.996560185185185,
+        "timeliness": 14.957243310185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -471,7 +471,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.892023148148148,
+        "timeliness": 14.852706273148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -513,13 +513,113 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.832532407407406,
+        "timeliness": 14.793215532407409,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "a5aa3be023252b04203458fd",
+      "title": "Ukraine increases long-range strikes inside Russia by 2.5 times with 250 attacks in four months - UkrMedia News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlQyTTZyRnhjWERsLUxEeVlNV25BMlNNRVZySWgyN2gwR1F1RnJ2VkpjVWNLVmVJWGYxS0p4NlNJM3FmOXE5bnowU1oxaUpON2N1SDcxaE5RbXBHalBiMDBXOHAxeVVXOEREdERoY3plWmxBOHNIcUR2ZWRkU05tQVMwM0VvNmc?oc=5",
+      "source": "UkrMedia News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlQyTTZyRnhjWERsLUxEeVlNV25BMlNNRVZySWgyN2gwR1F1RnJ2VkpjVWNLVmVJWGYxS0p4NlNJM3FmOXE5bnowU1oxaUpON2N1SDcxaE5RbXBHalBiMDBXOHAxeVVXOEREdERoY3plWmxBOHNIcUR2ZWRkU05tQVMwM0VvNmc?oc=5"
+      },
+      "published": "2026-12-15T08:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 14.779488680555556,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ],
+      "crossLanguageReviewIds": [
+        "3c05904b6ddc65cef9866efb",
+        "6296b66ea08c60e6e8b0bcd3",
+        "59bc79e9ea154543b8e74623",
+        "505874482f7679bc1a9b8fba",
+        "0d3da6136ad1191144cfbcc9",
+        "05661b6e6ac49eedf4f1141a",
+        "c157447c971b949b607bc5f3",
+        "f7dcbcda077c000dc87b9b10",
+        "a99d6f9c2bd6980468ee0fc5",
+        "f8c1b7565e480c8957982bef",
+        "705cf2736c05c26ab8b9ced6",
+        "d3716ff34299e62c3619dfe1",
+        "eb521e5f65c0109d343b7d77",
+        "82d721a165805eb990c593cb",
+        "80903f66af106c19d09e4a00",
+        "2e53ccf73a2d1a3626b65984",
+        "005d71086e4a152c0c34e4fc",
+        "48ab7c1ec10301415166e111",
+        "73450ccf091ce34198c50e58",
+        "ccd6b30a15927580e9d9c6a9",
+        "79097ee5d5537c71b09b123f",
+        "54c3442aed9c39e5282c45f9",
+        "9b6c1f4ed1bdbb3afe8b605d",
+        "697bc0590d052216ecd92fe4",
+        "efe585841b13cf39444228c0",
+        "0d86c8289dbe2f3e84dfa214",
+        "a8eaa33826192147a838dbcc",
+        "133eb69f280e8aa23bc804ee",
+        "88d10a7ca51853c9e37fe04a",
+        "0b1950c04e0d3e95bbb4b967",
+        "9b3c7f09deec9a2d3f5bd7fa",
+        "6ead2a25c2617cc171ba7944",
+        "6696f16e8f1d93437c4f197d",
+        "92fdf86fde6318e3c21610e0",
+        "8e57d59ab9c286ab6cb26886",
+        "65eab017408d64f50a93b047",
+        "1ff148ff35f20eafc756dbc1",
+        "107a19a53e94da2c4336bd30",
+        "9cead5f5d98f32521e3b6b51",
+        "51cef01ce71dcba14662f220",
+        "3bf575d8ae82cf1bfbe2bfad",
+        "60e828d8224350292b00b123",
+        "55e592b3aa05443ce4d4dd49",
+        "cbc28df2698c486f26f0a701",
+        "072948c813f0e94e72087c51",
+        "59faa76eef7af6096a5cf18b",
+        "7fe5645ae371318848e4b46d",
+        "63f8b48161481bef1c13a208",
+        "8bffa1f7d3ff6bd2eaa065fb",
+        "46eb8d24c77c9e668dc45f21",
+        "b4b7cbb1cfeca947288e6152",
+        "ac8e8313945cb826555be267",
+        "c34ced55d9b736bc0ecc62e8",
+        "7fd6fcee8b45cda2dd2e5597",
+        "0c31889fdf647558d3e59069",
+        "31580690ac7dbb4425a3a4ee"
       ]
     },
     {
@@ -555,7 +655,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.791027777777778,
+        "timeliness": 14.751710902777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -615,7 +715,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.722717592592591,
+        "timeliness": 14.683400717592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -660,7 +760,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.722717592592591,
+        "timeliness": 14.683400717592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -702,7 +802,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.722717592592591,
+        "timeliness": 14.683400717592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -747,7 +847,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.702254629629628,
+        "timeliness": 14.662937754629631,
         "focus": 0,
         "sourceReliability": null
       },
@@ -789,7 +889,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.68825,
+        "timeliness": 14.648933125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -831,49 +931,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.595101851851851,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "ca07747988be576da1c49d24",
-      "title": "How War and Blockade will change Iran’s Oil Sales: Destination to Landing Port - Informed Comment",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVHFfRGFIMnBkSnVyNGtfNUVsWU5aUDViYmE0VDgtRTZneTRCUG9SbGNlN09reUhOeHpQbXFsOHZ4Y3dsR0VZSnlFdENyaDhWTlJZSW1hWXV6VWhMc3FobnYwdk4tbjdVbjF5Mnl2ay0ycVNH?oc=5",
-      "source": "Informed Comment",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVHFfRGFIMnBkSnVyNGtfNUVsWU5aUDViYmE0VDgtRTZneTRCUG9SbGNlN09reUhOeHpQbXFsOHZ4Y3dsR0VZSnlFdENyaDhWTlJZSW1hWXV6VWhMc3FobnYwdk4tbjdVbjF5Mnl2ay0ycVNH?oc=5"
-      },
-      "published": "2026-12-15T05:04:54.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 14.575611111111112,
+        "timeliness": 14.55578497685185,
         "focus": 0,
         "sourceReliability": null
       },
