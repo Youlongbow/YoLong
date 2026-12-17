@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50056304881",
+  "collectionRunId": "50069149040",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T12:49:12.083676+00:00",
+  "collectionObservedAt": "2026-12-17T13:56:56.535035+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T13:40:04.733Z",
+  "generated": "2026-12-17T14:00:36.827Z",
   "cohort": "rolling",
   "page": 19,
-  "pages": 229,
+  "pages": 230,
   "queue": [
     {
       "id": "8baec74b95de29750c1d5664",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.153432083333332,
+        "timeliness": 14.124696921296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.15336263888889,
+        "timeliness": 14.124627476851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -128,7 +128,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.151742268518518,
+        "timeliness": 14.12300710648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,7 +170,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.134195972222223,
+        "timeliness": 14.105460810185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -212,7 +212,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.129172824074075,
+        "timeliness": 14.100437662037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -257,7 +257,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.118501527777777,
+        "timeliness": 14.08976636574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -299,7 +299,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.118501527777777,
+        "timeliness": 14.08976636574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -346,7 +346,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.113270046296297,
+        "timeliness": 14.08453488425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -388,7 +388,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.113154305555554,
+        "timeliness": 14.08441914351852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "dda379ba50300e4901125e6d",
+      "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - The Times Herald",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWRidHZ3WlFreE52U01CYXllWHdRVmEtQzVSb3JJWDdNMkxfRmhMYzRZU0xjanIzLXNSelk1d3ZlUmoxQi1HV0VtaExQSjRUUTRGSXZmTGRHNl80MVJ1a3A3aEhrTkNRWlpFSFJyOGl6THgyTVc1SHp6dW9OS0duSmd2Wkx1bmtSX1E3V3k3VQ?oc=5",
+      "source": "The Times Herald",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWRidHZ3WlFreE52U01CYXllWHdRVmEtQzVSb3JJWDdNMkxfRmhMYzRZU0xjanIzLXNSelk1d3ZlUmoxQi1HV0VtaExQSjRUUTRGSXZmTGRHNl80MVJ1a3A3aEhrTkNRWlpFSFJyOGl6THgyTVc1SHp6dW9OS0duSmd2Wkx1bmtSX1E3V3k3VQ?oc=5"
+      },
+      "published": "2026-12-14T15:00:20.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.083585810185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -430,7 +472,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.112205231481482,
+        "timeliness": 14.083470069444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -439,6 +481,7 @@
         "drone-attack-lead"
       ],
       "similarHeadlineIds": [
+        "a462f6765d41608a042da466",
         "97520265396312ee6b261a38",
         "e0de35d534ce44356526f3dc",
         "8f1b8f16edd7a2ab3c049ad6",
@@ -487,7 +530,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.111950601851852,
+        "timeliness": 14.083215439814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -529,7 +572,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.111811712962965,
+        "timeliness": 14.083076550925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -571,7 +614,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.111788564814816,
+        "timeliness": 14.083053402777779,
         "focus": 10,
         "sourceReliability": null
       },
@@ -613,7 +656,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.111580231481483,
+        "timeliness": 14.082845069444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -655,7 +698,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.111580231481483,
+        "timeliness": 14.082845069444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -700,7 +743,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.111487638888889,
+        "timeliness": 14.082752476851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -742,7 +785,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.111186712962962,
+        "timeliness": 14.082451550925924,
         "focus": 10,
         "sourceReliability": null
       },
@@ -787,7 +830,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.110746898148147,
+        "timeliness": 14.08201173611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -832,49 +875,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.110746898148147,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "65ab5200c59aa74917099613",
-      "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - Longmont Times-Call",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTU5PYXRzVUtZRkp4RmhjMU5OUy1mcG56TmxBb1NoM2Npa3paVC1vSVJQXzBiR3dUenl4Q0tRQ1dxMUVDa1ctTFZUR29lUVhCUml6TkZVM3VwbWt3T0tGZGE0NmpKUDZtU3hfRjJPek9jWnpWUnNFRkZoMXQyYnEzeGVvY2FCM1dwQ2FkVg?oc=5",
-      "source": "Longmont Times-Call",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTU5PYXRzVUtZRkp4RmhjMU5OUy1mcG56TmxBb1NoM2Npa3paVC1vSVJQXzBiR3dUenl4Q0tRQ1dxMUVDa1ctTFZUR29lUVhCUml6TkZVM3VwbWt3T0tGZGE0NmpKUDZtU3hfRjJPek9jWnpWUnNFRkZoMXQyYnEzeGVvY2FCM1dwQ2FkVg?oc=5"
-      },
-      "published": "2026-12-14T14:59:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.110631157407408,
+        "timeliness": 14.08201173611111,
         "focus": 10,
         "sourceReliability": null
       },
