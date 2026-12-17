@@ -3,50 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T20:37:37.350483+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T20:41:26.005Z",
+  "generated": "2026-12-17T20:48:35.513Z",
   "page": 958,
   "pages": 1709,
   "queue": [
-    {
-      "id": "e571926ac04c0b6c2aed8905",
-      "title": "Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy",
-      "discoveryUrl": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-01T16:08:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
     {
       "id": "5440f2f1b477f84d7f804a11",
       "title": "PHL slump exceeds estimates of oil shock impact–study - BusinessMirror",
@@ -858,6 +818,47 @@
       "similarHeadlineIds": [
         "57bc37a1fc24b0c8d801c5ed",
         "e329054d4a1fa0df9bc67ab6"
+      ]
+    },
+    {
+      "id": "04716bcceb4e7b3bdfffe1a0",
+      "title": "Tanzania Railway at Risk as DRC Rebels Advance - Uchumi360",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDlaTkR3dEhrZGZ5eFZhUDJHY1lJQUJnVllxVEtvMlM3YTN3dU1TeHU4M1hjX0VYUDV6NHd4RXJSZjUzUS1mc1lPMEstOUJsQ2YxdmlsOWZKREZKcHRjWVpGODcyd2hPMWY5bmlRS1hvU3NpTjRfei1KaFMtQmxKQTExTlkyMWFrUTdZ?oc=5",
+      "source": "Uchumi360",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDlaTkR3dEhrZGZ5eFZhUDJHY1lJQUJnVllxVEtvMlM3YTN3dU1TeHU4M1hjX0VYUDV6NHd4RXJSZjUzUS1mc1lPMEstOUJsQ2YxdmlsOWZKREZKcHRjWVpGODcyd2hPMWY5bmlRS1hvU3NpTjRfei1KaFMtQmxKQTExTlkyMWFrUTdZ?oc=5"
+      },
+      "published": "2026-12-01T15:27:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]
