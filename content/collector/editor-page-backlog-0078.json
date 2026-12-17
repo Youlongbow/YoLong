@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T01:52:11.602687+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T01:55:58.790Z",
+  "generated": "2026-12-17T01:59:36.439Z",
   "cohort": "backlog",
   "page": 78,
-  "pages": 1271,
+  "pages": 1272,
   "queue": [
-    {
-      "id": "01216c6e9dad9476179e0087",
-      "title": "Russian Jet-Powered Drone Strike Kills 2 in Kharkiv Region’s Merefa - Kyiv Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NVnMxUlE0dHZCdHVyZk9lcnpqYm5mMTF5bUdHWnN5WU11VnBKVF8wTmhZM2RDUUN5S2dianU3TnZfNnE5Z1hMU3hhSQ?oc=5",
-      "source": "Kyiv Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NVnMxUlE0dHZCdHVyZk9lcnpqYm5mMTF5bUdHWnN5WU11VnBKVF8wTmhZM2RDUUN5S2dianU3TnZfNnE5Z1hMU3hhSQ?oc=5"
-      },
-      "published": "2026-12-05T08:09:52.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "f31e04558155e22ee62a37c1",
       "title": "Russian Drone Strike Sets Residential Building Ablaze In Pyriatyn, Injures Three - Mena FN",
@@ -950,6 +908,48 @@
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "7c32e061e6d1eacc43e2f586",
+      "title": "Ukraine's defense intelligence strikes Russian port and explosives plant - RBC-Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmVwMEtKNmluM19LV0J5QW5ra0NSZ2JfSzFNZVNidThhY0lfQmNFVkIxak90ZTJUN3VCOXp6Y3phM1ZpbnYxNHBBVjA0RlN5bHF6SXppUEV6WmU5WW9vNzZONUV2UWJpd2s5MjdVcEFPYzJmNDJJN0h3VExROUF3NmxkTmZPVnV3azZlNlJmSEFGWHoxX2FxZmN3?oc=5",
+      "source": "RBC-Ukraine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmVwMEtKNmluM19LV0J5QW5ra0NSZ2JfSzFNZVNidThhY0lfQmNFVkIxak90ZTJUN3VCOXp6Y3phM1ZpbnYxNHBBVjA0RlN5bHF6SXppUEV6WmU5WW9vNzZONUV2UWJpd2s5MjdVcEFPYzJmNDJJN0h3VExROUF3NmxkTmZPVnV3azZlNlJmSEFGWHoxX2FxZmN3?oc=5"
+      },
+      "published": "2026-12-04T17:11:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     }
   ]
