@@ -3,54 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-17T10:42:47.233666+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T10:46:20.740Z",
+  "generated": "2026-12-17T10:50:19.434Z",
   "page": 281,
   "pages": 1653,
   "queue": [
-    {
-      "id": "05eb1cfa329989102737be0a",
-      "title": "Iran Threatens to Strike AI Data Centers, and Some Americans Are Reportedly Helping Identify Targets - Gadget Review",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbEwwUVVnMkdueTdKaGtKTDlEUlpXNEpRajFkQmxHQUgzeXZFbGhsMk5oS1BTNEFueDFheW5oNWV0WkM4dmNnT1FLd3d2V3JQVE54RG90M1ZuRWphS3VKTnV5bW53eG5LeFIweXVDVnpEZTRpME45YjNhS1VaYU5OLTlObVNKTnF1YnpUY2dxQ2FpNFh0SUFLZUF4VjJSS2E0T3poSTcwVEk5ZmdINVIyRF9mM3lHWnVvRFkxOXp2bVRCblA1N2hz?oc=5",
-      "source": "Gadget Review",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbEwwUVVnMkdueTdKaGtKTDlEUlpXNEpRajFkQmxHQUgzeXZFbGhsMk5oS1BTNEFueDFheW5oNWV0WkM4dmNnT1FLd3d2V3JQVE54RG90M1ZuRWphS3VKTnV5bW53eG5LeFIweXVDVnpEZTRpME45YjNhS1VaYU5OLTlObVNKTnF1YnpUY2dxQ2FpNFh0SUFLZUF4VjJSS2E0T3poSTcwVEk5ZmdINVIyRF9mM3lHWnVvRFkxOXp2bVRCblA1N2hz?oc=5"
-      },
-      "published": "2026-12-02T19:14:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "8b5a2f71308b61ef646da80a"
-      ]
-    },
     {
       "id": "8b5a2f71308b61ef646da80a",
       "title": "Iran Threatens to Strike AI Data Centers, and Some Americans Are Reportedly Helping Identify Targets - Yahoo",
@@ -1040,6 +996,46 @@
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "27535d367c3d45359e7a9e30",
+      "title": "Pakistan Military Claims 16 Fighters Killed in Balochistan, Confirms Six ANF Deaths",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/pakistan-military-claims-16-fighters-killed-in-balochistan-confirms-six-anf-deaths/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/pakistan-military-claims-16-fighters-killed-in-balochistan-confirms-six-anf-deaths/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T13:47:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
       ]
     }
   ]
