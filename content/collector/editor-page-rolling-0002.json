@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50033927674",
+  "collectionRunId": "50043648883",
   "trialId": null,
-  "collectionObservedAt": "2026-12-17T10:42:47.233666+00:00",
+  "collectionObservedAt": "2026-12-17T11:38:18.918330+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-17T10:50:19.434Z",
+  "generated": "2026-12-17T11:42:41.617Z",
   "cohort": "rolling",
   "page": 2,
-  "pages": 237,
+  "pages": 236,
   "queue": [
     {
       "id": "ae5f7fd704bc18c988f8d1ab",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.893948726851853,
+        "timeliness": 16.821301828703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -64,7 +64,7 @@
       "published": "2026-12-14T17:22:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.544782060185184,
+        "timeliness": 14.472135162037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -126,13 +126,62 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.119272800925927,
+        "timeliness": 14.046625902777777,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "14380121ec5d3ef8d04d2ed0",
+      "title": "Russian forces launched missile strikes on Dnipro in evening and attack railroad with drone - Regional Military Administration - Ukranews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2V3LS05TFV1U2RmQzk2bnRaaGRuVFJTRW55Z19PMHRTbzNrNThDUXJ1cFFwRW04aEU5MnY3bi0zaEdQMjZQZlI2NVl5eHRwNTBzMlN0ODRoMWt3OVFjTFpwOVk2aXpSWVY2MEdqTHRwUE1uRndValVhYlJnXzFSMHB0aFJEQlNmSDhwcThaUFprTVNFNzBhZGZ6d0pEWHhnSjA5ZEk3U1h3QmdIVUs5d09MbDVfS2VRWW1YV25pZ09MSk14anNF0gHMAUFVX3lxTE5TSnQwTkRPYlE4RG1QUE51S1dsMVBEcjliaUJXXzFjX1JIVElYY1p4aG4zdVVFVGhTMU90U25SaFdHd2VYTjN4VWhhZkhEbVc0bi1OQUcxaGRnN3FNSVV0bjlTc0wyTFpNR2daZjlwN0ZkbUlJb2lXR3U2QWI4dFVCTFh4TUZTSmdpcl9pajRZX2o1TWo5QXlsX1RVcXQxRm5kYXRJeHhVUXh6SV9tcVhzbWtMcHdISGl4bzdneURXRmoyaE1SVzEyRFFpUg?oc=5",
+      "source": "Ukranews",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2V3LS05TFV1U2RmQzk2bnRaaGRuVFJTRW55Z19PMHRTbzNrNThDUXJ1cFFwRW04aEU5MnY3bi0zaEdQMjZQZlI2NVl5eHRwNTBzMlN0ODRoMWt3OVFjTFpwOVk2aXpSWVY2MEdqTHRwUE1uRndValVhYlJnXzFSMHB0aFJEQlNmSDhwcThaUFprTVNFNzBhZGZ6d0pEWHhnSjA5ZEk3U1h3QmdIVUs5d09MbDVfS2VRWW1YV25pZ09MSk14anNF0gHMAUFVX3lxTE5TSnQwTkRPYlE4RG1QUE51S1dsMVBEcjliaUJXXzFjX1JIVElYY1p4aG4zdVVFVGhTMU90U25SaFdHd2VYTjN4VWhhZkhEbVc0bi1OQUcxaGRnN3FNSVV0bjlTc0wyTFpNR2daZjlwN0ZkbUlJb2lXR3U2QWI4dFVCTFh4TUZTSmdpcl9pajRZX2o1TWo5QXlsX1RVcXQxRm5kYXRJeHhVUXh6SV9tcVhzbWtMcHdISGl4bzdneURXRmoyaE1SVzEyRFFpUg?oc=5"
+      },
+      "published": "2026-12-16T11:15:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.962436087962963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "b9df0cec0f563dc5a0913516"
+      ],
+      "similarHeadlineIds": [
+        "b9df0cec0f563dc5a0913516"
       ]
     },
     {
@@ -168,7 +217,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.204990393518518,
+        "timeliness": 17.13234349537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -211,7 +260,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.97369409722222,
+        "timeliness": 16.901047199074075,
         "focus": 10,
         "sourceReliability": null
       },
@@ -254,7 +303,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 16.752791319444444,
+        "timeliness": 16.680144421296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -297,7 +346,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.740592245370372,
+        "timeliness": 16.667945347222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -346,7 +395,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.728022800925928,
+        "timeliness": 16.655375902777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -397,7 +446,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.72672650462963,
+        "timeliness": 16.65407960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -446,7 +495,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.72672650462963,
+        "timeliness": 16.65407960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -495,7 +544,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.683879282407407,
+        "timeliness": 16.61123238425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -538,7 +587,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.662490393518517,
+        "timeliness": 16.58984349537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -589,7 +638,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.662490393518517,
+        "timeliness": 16.58984349537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -640,7 +689,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.61411076388889,
+        "timeliness": 16.54146386574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -686,7 +735,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.612420949074075,
+        "timeliness": 16.539774050925928,
         "focus": 10,
         "sourceReliability": null
       },
@@ -732,7 +781,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.57758298611111,
+        "timeliness": 16.504936087962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -786,7 +835,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.493393171296297,
+        "timeliness": 16.420746273148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -829,7 +878,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.21700428240741,
+        "timeliness": 16.14435738425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -883,7 +932,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.200916319444445,
+        "timeliness": 16.128269421296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -896,6 +945,7 @@
         "6296b66ea08c60e6e8b0bcd3",
         "505874482f7679bc1a9b8fba",
         "0d3da6136ad1191144cfbcc9",
+        "4ce600845c2c64032edd2c4a",
         "c5811d622bce3fef225cdade",
         "05661b6e6ac49eedf4f1141a",
         "c157447c971b949b607bc5f3",
@@ -940,49 +990,6 @@
         "c34ced55d9b736bc0ecc62e8",
         "7fd6fcee8b45cda2dd2e5597",
         "0c31889fdf647558d3e59069"
-      ]
-    },
-    {
-      "id": "99d62f1d0a3cc48a8e2f7fa6",
-      "title": "Ukrainian Forces Strike Oil Pipeline Station, Radar Facility, and Drone Command Post - Inkorr",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDQ1VmlpWnBCcHRodFhSVUhxVnloMkt3S2NncWpubUg3NWpNTFhTT01WeF9ubkNpVnY2cklUUGViUDM2ZXJHVURlZ2tOODYyeWJLd3AxWU4zWHBFMTVmbGw2a2c3VVNyWjJ6ajQxMnhqZll3bDJMMHNZeEJTdEEta19fNjVpLU8zQk9BdWhOLXlBU3ZBcnhJSFB2RnJJNlQ0eWNhT2VpamZIZ0hfNjd6VjNGUmFJSGw2cHlVbmZQRDhqWXNvV2l2QWN3RzJrZUFSdzA40gHYAUFVX3lxTE0xZGJXQjRiZGlVdTdjQnBkbm5CSUNYa0xiTmJsWTVaSXpGTTY0X09jLW0zRFpPTFRmUklYclRsQU1FRmhIeV9UZ1cwc3IyNnNka1hOSWlFRVF4YUpnRm1JTElNaGpSWUZBY2dIbjU3MldhcGpWUE9QU29pRUE2TTVHQzFjemRtV2otTG5uNU52eDZBMGExdFFOWENoU2RrcTRnVUVGTFl4WUFGdVdhbVQ5LVhhR2tVcnNKSjRxNlREcFJHSEhZajRNOXprRnoyOW81XzFyRlAybA?oc=5",
-      "source": "Inkorr",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDQ1VmlpWnBCcHRodFhSVUhxVnloMkt3S2NncWpubUg3NWpNTFhTT01WeF9ubkNpVnY2cklUUGViUDM2ZXJHVURlZ2tOODYyeWJLd3AxWU4zWHBFMTVmbGw2a2c3VVNyWjJ6ajQxMnhqZll3bDJMMHNZeEJTdEEta19fNjVpLU8zQk9BdWhOLXlBU3ZBcnhJSFB2RnJJNlQ0eWNhT2VpamZIZ0hfNjd6VjNGUmFJSGw2cHlVbmZQRDhqWXNvV2l2QWN3RzJrZUFSdzA40gHYAUFVX3lxTE0xZGJXQjRiZGlVdTdjQnBkbm5CSUNYa0xiTmJsWTVaSXpGTTY0X09jLW0zRFpPTFRmUklYclRsQU1FRmhIeV9UZ1cwc3IyNnNka1hOSWlFRVF4YUpnRm1JTElNaGpSWUZBY2dIbjU3MldhcGpWUE9QU29pRUE2TTVHQzFjemRtV2otTG5uNU52eDZBMGExdFFOWENoU2RrcTRnVUVGTFl4WUFGdVdhbVQ5LVhhR2tVcnNKSjRxNlREcFJHSEhZajRNOXprRnoyOW81XzFyRlAybA?oc=5"
-      },
-      "published": "2026-12-15T12:08:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 66,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 16.109666319444443,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
       ]
     }
   ]
