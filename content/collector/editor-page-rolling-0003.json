@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50287267789",
+  "collectionRunId": "50298411765",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T11:39:59.009564+00:00",
+  "collectionObservedAt": "2026-12-18T12:50:12.005249+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T12:19:19.698Z",
+  "generated": "2026-12-18T12:57:56.459Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 219,
+  "pages": 221,
   "queue": [
     {
       "id": "5e1e0c6f917758b5af03d6f2",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.831909606481481,
+        "timeliness": 14.778307777777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,13 +83,56 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.77056701388889,
+        "timeliness": 14.716965185185185,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "6b6c0e0370050770988b22ce",
+      "title": "Rama drone strike killed 14 civilians in Tigray, HRW says - DNE Africa",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJeVk1bWI4eXV6MWt6S3FGTE5iYjctdDBrZTZMOTcxcnZSYVdXd3RGUmUyTlJ4RFZrWHVkNkN1NGo5ZGdwX3BtQ1R3Vldjb0pSeG5ZN0tVTWFJenh1a3pfY0pvMG9nazQ?oc=5",
+      "source": "DNE Africa",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJeVk1bWI4eXV6MWt6S3FGTE5iYjctdDBrZTZMOTcxcnZSYVdXd3RGUmUyTlJ4RFZrWHVkNkN1NGo5ZGdwX3BtQ1R3Vldjb0pSeG5ZN0tVTWFJenh1a3pfY0pvMG9nazQ?oc=5"
+      },
+      "published": "2026-12-17T12:38:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.97351611111111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -125,7 +168,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.940844791666667,
+        "timeliness": 17.88724296296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -143,6 +186,7 @@
         "4061b0d40bfc4cd3fb03e42e",
         "fd80430646e92ba0a6b9706d",
         "a07cf19670e6da4c02de9d20",
+        "735063c757a0c57cbf105b87",
         "4fd34a89d2c85c1525c54984",
         "e80ff29e429717f8b16cdbea",
         "11d8348627bf25660e58ee32",
@@ -182,7 +226,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.85832164351852,
+        "timeliness": 17.804719814814813,
         "focus": 10,
         "sourceReliability": null
       },
@@ -225,7 +269,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.855196643518518,
+        "timeliness": 17.801594814814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -268,7 +312,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.833229050925926,
+        "timeliness": 17.77962722222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -311,7 +355,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.823946643518518,
+        "timeliness": 17.770344814814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -354,7 +398,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.816469791666666,
+        "timeliness": 17.762867962962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -368,6 +412,49 @@
       ],
       "similarHeadlineIds": [
         "b2a9c014e85107128a5187d2"
+      ]
+    },
+    {
+      "id": "c13840f9d434488af6392a55",
+      "title": "Drones Reportedly Strike Railway Traction Substation in Russia’s Ryazan - Мілітарний",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FTzI3LVoyS1J5UzJGbmpxVGFOWXdlWVF1X0RqOENFQVo2bFF2WnA3T3h2QU5fRVZlcl9PWVVYUWp6dkhaZV9xWFZPM3oxQmE5elktelJIaVN3eXFfMmlCUzh0eWNLNlJvdHVSODVFd1pkOFBpQ3lYdkV2eGk?oc=5",
+      "source": "Мілітарний",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FTzI3LVoyS1J5UzJGbmpxVGFOWXdlWVF1X0RqOENFQVo2bFF2WnA3T3h2QU5fRVZlcl9PWVVYUWp6dkhaZV9xWFZPM3oxQmE5elktelJIaVN3eXFfMmlCUzh0eWNLNlJvdHVSODVFd1pkOFBpQ3lYdkV2eGk?oc=5"
+      },
+      "published": "2026-12-17T09:07:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.680992962962964,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
       ]
     },
     {
@@ -403,7 +490,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.687071643518518,
+        "timeliness": 17.633469814814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -446,7 +533,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.424178125,
+        "timeliness": 17.370576296296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -489,7 +576,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.42482627314815,
+        "timeliness": 16.371224444444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -540,7 +627,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.341585532407407,
+        "timeliness": 16.287983703703702,
         "focus": 10,
         "sourceReliability": null
       },
@@ -591,7 +678,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.341492939814813,
+        "timeliness": 16.28789111111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -642,7 +729,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 16.29929386574074,
+        "timeliness": 16.24569203703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -685,7 +772,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.25630775462963,
+        "timeliness": 16.202705925925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -728,7 +815,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.207928125,
+        "timeliness": 16.154326296296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -771,7 +858,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.163159606481482,
+        "timeliness": 16.109557777777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -820,7 +907,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.911701273148148,
+        "timeliness": 15.858099444444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -834,92 +921,6 @@
       ],
       "similarHeadlineIds": [
         "b9df0cec0f563dc5a0913516"
-      ]
-    },
-    {
-      "id": "425f87c36265e021a970613d",
-      "title": "Sinopec reports China's oil demand fell a record 8 percent in 2026 amid Iran war disruption and energy transition - Energies Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02U3lhSlJBZXdldUNvS0JVLWktQ2F5QTBMM1hMWS1Palhlc1N2Mi12ZllYNHdYT0lMeEVpUGg4LTF0TmJ3LUNzNW5JbE9qeEFBcFpxRGhQQks5NmZ5UFpTX2trTV82Rzg?oc=5",
-      "source": "Energies Media",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02U3lhSlJBZXdldUNvS0JVLWktQ2F5QTBMM1hMWS1Palhlc1N2Mi12ZllYNHdYT0lMeEVpUGg4LTF0TmJ3LUNzNW5JbE9qeEFBcFpxRGhQQks5NmZ5UFpTX2trTV82Rzg?oc=5"
-      },
-      "published": "2026-12-16T01:17:21.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 65,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 15.081608680555554,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "0b00dff2383c68991f45a8af",
-      "title": "Eight people killed in drone strike on monastery in Ethiopia - СПЖ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHI3eUM4VjNDa3h0VkxOc21kemxFX0QycUxqcjdKbjc1ZHBSVEdEd2ZiYmJWNGoxRzJ1b3RxaE9zMUthZUtPTlpaLWhJdjZIUVpJaFpmNlc2Nm1qcEdLN0lLeEY5NjJkTW9DYWpodTVxRV9BLVVoT2xBQzhxUVEzcEtOT2NCTkFpdENuM2QySEgxU1I30gGaAUFVX3lxTE56anBwTFJCRlkzQXBRV2thZk50TTRMWUJMbmlFX1RZTXNTUjlpZkZEcDZuX3hPV09aZG5oNXdfQnI0TTdLT1V3eG5BanNXQ0Z2eUlsZS1KVzhNSkNMV0xVVEViNWVqemdMbHNOQy03ZmlHbThURlhiU3MtT3VxdElKYklfSFp6LVd0SjE5TFlSN0QtWFd6cW1ZT2c?oc=5",
-      "source": "СПЖ",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHI3eUM4VjNDa3h0VkxOc21kemxFX0QycUxqcjdKbjc1ZHBSVEdEd2ZiYmJWNGoxRzJ1b3RxaE9zMUthZUtPTlpaLWhJdjZIUVpJaFpmNlc2Nm1qcEdLN0lLeEY5NjJkTW9DYWpodTVxRV9BLVVoT2xBQzhxUVEzcEtOT2NCTkFpdENuM2QySEgxU1I30gGaAUFVX3lxTE56anBwTFJCRlkzQXBRV2thZk50TTRMWUJMbmlFX1RZTXNTUjlpZkZEcDZuX3hPV09aZG5oNXdfQnI0TTdLT1V3eG5BanNXQ0Z2eUlsZS1KVzhNSkNMV0xVVEViNWVqemdMbHNOQy03ZmlHbThURlhiU3MtT3VxdElKYklfSFp6LVd0SjE5TFlSN0QtWFd6cW1ZT2c?oc=5"
-      },
-      "published": "2026-12-15T22:30:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 65,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.850312384259258,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
