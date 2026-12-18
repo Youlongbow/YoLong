@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T12:50:12.005249+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T12:57:56.459Z",
+  "generated": "2026-12-18T13:35:26.863Z",
   "cohort": "backlog",
   "page": 69,
-  "pages": 1486,
+  "pages": 1489,
   "queue": [
     {
       "id": "711cf28df2d8414677ef6789",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 0.8287012962962983,
+        "timeliness": 0.7767152777777788,
         "focus": 10,
         "sourceReliability": null
       },
@@ -179,7 +179,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 0.7676827777777788,
+        "timeliness": 0.7156967592592594,
         "focus": 10,
         "sourceReliability": null
       },
@@ -224,12 +224,138 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.659835555555556,
+        "timeliness": 13.607849537037037,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "7d376c68827c2b07910a7f55",
+      "title": "Ukrainian BARS drone missile manufacturer hit by cyberattack in Germany - Beinsure",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXdnekNBQnB0SXBPMkR5WGFWSjJOQW9xWUh2cGlsa3lub2ZSZHZOaG5iVVkyaWVwWnRPZzdqU3J6WlZhMmpyTEtDTnlPbXNkUXFCbmtteGZsZnphUks4MUs2NjBTNnk5Y0FZSGZLdzFDdnNrMzVrWTRVQndGVDRGVFFtOTlERG5xZm1yMHdob0pTMmdO?oc=5",
+      "source": "Beinsure",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXdnekNBQnB0SXBPMkR5WGFWSjJOQW9xWUh2cGlsa3lub2ZSZHZOaG5iVVkyaWVwWnRPZzdqU3J6WlZhMmpyTEtDTnlPbXNkUXFCbmtteGZsZnphUks4MUs2NjBTNnk5Y0FZSGZLdzFDdnNrMzVrWTRVQndGVDRGVFFtOTlERG5xZm1yMHdob0pTMmdO?oc=5"
+      },
+      "published": "2026-12-13T19:26:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.489030092592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "259d8a198e451e88440da143",
+      "title": "哥伦比亚东北部无人机袭击 六名军人死亡 - 香港電台",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDlGZHQza1NYYWRYajl4bjc5Mlh4VHdXSVl3MEFWTjdDN0ZUMzdiVEZWOVJQS3QyNy1aUUlzVVdTaTluMFc2ekhfLUVvbGNYNFZWSkp2NFZHLVFmUm1PUXR4QUJSTGp0WkI2akhIR2FEQlRDUllZZmxzVXR6Z0dIOTU3V1VVSzRCdnNz?oc=5",
+      "source": "香港電台",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDlGZHQza1NYYWRYajl4bjc5Mlh4VHdXSVl3MEFWTjdDN0ZUMzdiVEZWOVJQS3QyNy1aUUlzVVdTaTluMFc2ekhfLUVvbGNYNFZWSkp2NFZHLVFmUm1PUXR4QUJSTGp0WkI2akhIR2FEQlRDUllZZmxzVXR6Z0dIOTU3V1VVSzRCdnNz?oc=5"
+      },
+      "published": "2026-12-13T19:26:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.488034722222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ce1a6e993e5dc340590e46b0",
+      "title": "哥伦比亚东北部无人机袭击 六名军人死亡 - 香港電台",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbm5LREFwWGlFbWRZWVdNck1yNkROa1Z2V1pHUVdQQnhqN3YxbURpTnRPMWt1cVdWNmtKcGF5bUVvemxYLXp5UE5pejgyMWpnRGhFM0F4NExmaFEzaXNYOUJ0WWQtR0JUZ2Q0aVdXRXVFNFVoSHB2ZEt3NlZwR0F4am9NbTFGMzNBcGVBUF91UUI3VFM0NWV4RE05T1lnaFI3RXVB?oc=5",
+      "source": "香港電台",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbm5LREFwWGlFbWRZWVdNck1yNkROa1Z2V1pHUVdQQnhqN3YxbURpTnRPMWt1cVdWNmtKcGF5bUVvemxYLXp5UE5pejgyMWpnRGhFM0F4NExmaFEzaXNYOUJ0WWQtR0JUZ2Q0aVdXRXVFNFVoSHB2ZEt3NlZwR0F4am9NbTFGMzNBcGVBUF91UUI3VFM0NWV4RE05T1lnaFI3RXVB?oc=5"
+      },
+      "published": "2026-12-13T19:26:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.488034722222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -265,7 +391,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.483076296296296,
+        "timeliness": 10.431090277777779,
         "focus": 10,
         "sourceReliability": null
       },
@@ -307,7 +433,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.457428148148148,
+        "timeliness": 10.405442129629629,
         "focus": 10,
         "sourceReliability": null
       },
@@ -349,7 +475,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.430298518518518,
+        "timeliness": 10.3783125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -391,7 +517,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.42453462962963,
+        "timeliness": 10.372548611111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -433,7 +559,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.395252222222222,
+        "timeliness": 10.343266203703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -475,7 +601,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.394789259259259,
+        "timeliness": 10.342803240740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -517,7 +643,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.392080925925926,
+        "timeliness": 10.340094907407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -559,7 +685,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.354719814814816,
+        "timeliness": 10.302733796296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -601,7 +727,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.347914259259259,
+        "timeliness": 10.295928240740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -643,7 +769,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.328631851851851,
+        "timeliness": 10.276645833333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -685,7 +811,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.292428148148149,
+        "timeliness": 10.24044212962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -729,7 +855,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.288655,
+        "timeliness": 10.23666898148148,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -770,7 +896,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.255854074074074,
+        "timeliness": 10.203868055555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -815,7 +941,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.236988333333334,
+        "timeliness": 10.185002314814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -828,138 +954,6 @@
       ],
       "similarHeadlineIds": [
         "3d72de3210e0b1e2ede16669"
-      ]
-    },
-    {
-      "id": "3d72de3210e0b1e2ede16669",
-      "title": "2 killed, 16 injured in Ukrainian drone attack on Belgorod region - A News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1BPVHRTbUlsVS1qekFqNDNPVGJZdXJRLTVwTmJXck5ySHZSUUpEaFNlTV9raXVzdzlJUExFaTlXMzJHbjBWeFF1b095UDRNUEhzSlN2d05kSnVMNmhDQzJIMmtVQW80LURCZG85YVZzZGlLaHhHOTU4ekJSMS02RC1EZjFVZEhtLVdyd0JNQ3h2ZGhKVjFlRF91UkQwVXpTb0JpZWJqRlJSeHhGQWtB?oc=5",
-      "source": "A News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1BPVHRTbUlsVS1qekFqNDNPVGJZdXJRLTVwTmJXck5ySHZSUUpEaFNlTV9raXVzdzlJUExFaTlXMzJHbjBWeFF1b095UDRNUEhzSlN2d05kSnVMNmhDQzJIMmtVQW80LURCZG85YVZzZGlLaHhHOTU4ekJSMS02RC1EZjFVZEhtLVdyd0JNQ3h2ZGhKVjFlRF91UkQwVXpTb0JpZWJqRlJSeHhGQWtB?oc=5"
-      },
-      "published": "2026-12-13T15:47:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.236988333333334,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "0b8932f5e2803d98571ccacc"
-      ],
-      "similarHeadlineIds": [
-        "0b8932f5e2803d98571ccacc"
-      ]
-    },
-    {
-      "id": "e72d2c46c0aac38a87d84b23",
-      "title": "哥伦比亚东北部无人机袭击致6名军人死亡 - 凤凰网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQXZQQkZRUDRHR2tBSzJKWlFOUHpfWWl4UDhqOHZJN0V3QlAxcHNoc0lITHFzMzRmN2cyS1BfMlU0c2h1U2RWWWo4eEk?oc=5",
-      "source": "凤凰网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQXZQQkZRUDRHR2tBSzJKWlFOUHpfWWl4UDhqOHZJN0V3QlAxcHNoc0lITHFzMzRmN2cyS1BfMlU0c2h1U2RWWWo4eEk?oc=5"
-      },
-      "published": "2026-12-13T15:11:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.18666425925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "d53bf39ce3c6f1a28d01e288",
-      "title": "Drone attack in Colombia kills six soldiers — Anadolu Agency - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNOanBneWtBTEl6SnF5d2c5ZzNWTXkwckFKZVoybzM4VDZwOFVBZWN0emVYUG1hem9yRWM0UDhOUzgtZHRFalpFdHc1WlhFTnlZY2pzMWlLV1ZzY1Q2S3g3bTlNMmE3UnU5SVdiVV9NT2JlaWtKdkZIaDR2WWhiVUNrUU1NUjFxVEhRajc0RUVNbUw1RlhsWHl0dmVCZDRxV2VuNXRhd0RzT0E?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNOanBneWtBTEl6SnF5d2c5ZzNWTXkwckFKZVoybzM4VDZwOFVBZWN0emVYUG1hem9yRWM0UDhOUzgtZHRFalpFdHc1WlhFTnlZY2pzMWlLV1ZzY1Q2S3g3bTlNMmE3UnU5SVdiVV9NT2JlaWtKdkZIaDR2WWhiVUNrUU1NUjFxVEhRajc0RUVNbUw1RlhsWHl0dmVCZDRxV2VuNXRhd0RzT0E?oc=5"
-      },
-      "published": "2026-12-13T14:58:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.168446666666666,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]
