@@ -1,9 +1,9 @@
 {
-  "collectionRunId": "50328530710",
+  "collectionRunId": "50339709281",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T15:39:31.003548+00:00",
+  "collectionObservedAt": "2026-12-18T16:37:47.116689+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T16:16:02.522Z",
+  "generated": "2026-12-18T16:42:45.092Z",
   "cohort": "rolling",
   "page": 28,
   "pages": 222,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.593601967592592,
+        "timeliness": 15.556835092592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.564990856481483,
+        "timeliness": 15.528223981481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -123,12 +123,52 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.554574189814815,
+        "timeliness": 15.517807314814814,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "ac5a1a4253fa3598320fc194",
+      "title": "A week on, mystery shrouds Bank of Khyber cyberattack",
+      "discoveryUrl": "https://www.dawn.com/news/2051486/a-week-on-mystery-shrouds-bank-of-khyber-cyberattack",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051486/a-week-on-mystery-shrouds-bank-of-khyber-cyberattack",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-16T05:13:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 15.044057314814815,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -145,7 +185,7 @@
       "published": "2026-12-16T10:38:38.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 46,
+      "score": 45,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -164,7 +204,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.532097337962963,
+        "timeliness": 15.495330462962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -186,7 +226,7 @@
       "published": "2026-12-16T10:29:14.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 46,
+      "score": 45,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -205,7 +245,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.519041782407406,
+        "timeliness": 15.482274907407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -247,7 +287,7 @@
       "published": "2026-12-16T10:28:05.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 46,
+      "score": 45,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -266,52 +306,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.517444560185186,
+        "timeliness": 15.480677685185185,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "ac5a1a4253fa3598320fc194",
-      "title": "A week on, mystery shrouds Bank of Khyber cyberattack",
-      "discoveryUrl": "https://www.dawn.com/news/2051486/a-week-on-mystery-shrouds-bank-of-khyber-cyberattack",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051486/a-week-on-mystery-shrouds-bank-of-khyber-cyberattack",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-16T05:13:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 15.080824189814816,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
       ]
     },
     {
@@ -347,7 +347,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.485152893518517,
+        "timeliness": 15.44838601851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -388,7 +388,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.484111226851851,
+        "timeliness": 15.447344351851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -429,7 +429,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.402166782407408,
+        "timeliness": 15.365399907407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -476,7 +476,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.395801041666665,
+        "timeliness": 15.359034166666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -517,7 +517,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.381310300925925,
+        "timeliness": 15.344543425925927,
         "focus": 0,
         "sourceReliability": null
       },
@@ -558,7 +558,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.352004745370369,
+        "timeliness": 15.315237870370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -599,7 +599,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.33364826388889,
+        "timeliness": 15.296881388888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -640,7 +640,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.326194560185186,
+        "timeliness": 15.289427685185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -681,7 +681,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.316101967592592,
+        "timeliness": 15.279335092592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -722,7 +722,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.311773263888888,
+        "timeliness": 15.27500638888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -763,7 +763,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.311773263888888,
+        "timeliness": 15.27500638888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -804,7 +804,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.308949189814815,
+        "timeliness": 15.272182314814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -851,7 +851,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 15.294527893518518,
+        "timeliness": 15.257761018518519,
         "focus": 0,
         "sourceReliability": null
       },
