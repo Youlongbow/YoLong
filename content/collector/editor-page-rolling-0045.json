@@ -1,13 +1,95 @@
 {
-  "collectionRunId": "50350907403",
+  "collectionRunId": "50363473372",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T17:37:00.177530+00:00",
+  "collectionObservedAt": "2026-12-18T18:45:17.779468+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T18:10:06.564Z",
+  "generated": "2026-12-18T18:49:27.701Z",
   "cohort": "rolling",
   "page": 45,
-  "pages": 220,
+  "pages": 221,
   "queue": [
+    {
+      "id": "873d3b8e136fac5e2e1b12d4",
+      "title": "Ogra notifies 8pc cut in RLNG rate due to easing oil prices",
+      "discoveryUrl": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-17T14:17:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 34,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 17.62297337962963,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "f7b483868c091b2bf6cdf1b8",
+      "title": "Trump says US seeking deal with China to refine American oil - Maliweb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2E3cW5LOXc0VUJ2ZmttUFFrX0pxZ1k2ak1BaFp1YWMwZFFXV1dzeE95U0ZFU3l1OXFuMlNNeUdhOHAzZmRTc3piRE5tclI4ekc1UGVPZFNHYjVSdEd5YXRORmlRSDhrQzhtWmtpcDVpTFhEc1RUclZtSjZpYWU5RUZJcTJleFBOcUZsT1MwUU01blI3?oc=5",
+      "source": "Maliweb",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2E3cW5LOXc0VUJ2ZmttUFFrX0pxZ1k2ak1BaFp1YWMwZFFXV1dzeE95U0ZFU3l1OXFuMlNNeUdhOHAzZmRTc3piRE5tclI4ekc1UGVPZFNHYjVSdEd5YXRORmlRSDhrQzhtWmtpcDVpTFhEc1RUclZtSjZpYWU5RUZJcTJleFBOcUZsT1MwUU01blI3?oc=5"
+      },
+      "published": "2026-12-15T22:02:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 34,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 14.268806712962963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
     {
       "id": "d6cdbc2cf34f5320022fb425",
       "title": "Warri, Port Harcourt Refineries: Chinese firm gets 51% stake, NNPC retains 49% - PM News Nigeria",
@@ -41,7 +123,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.221369305555555,
+        "timeliness": 14.16646875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,49 +165,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.077202638888888,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "dcb1fa4473afee505f914a8a",
-      "title": "Tanker hit by drone while loading fuel near Iraqi port - Baird Maritime",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzNHZ3BQVm1Ta0UtOU1DUHVyQkJRVGs5SW5mT3F3TWswdjBCTEZaNkZ6bEZUeVNZTHJXYnVFZ3VTd3p4ZjZWcVd6QUZoa1FaQ2RtcU5HY0p3Ylo2a3dvR0pCSXM5SVp2R3VRbURRWXdWaE82eXRiNDRlTkNQR0tUbHJRZ2FUVHhFaHNBYVZrNzRHZVVxYjBCQmRqZGxaTEJsN3ZncmxERGlKZHZKa3VKaEZBcFpTQdIBwwFBVV95cUxOaUVLYWRJd0xxc1FYcEhTbkw1algzVnQzQ1RtdXhZemkzMllsRXRaVjFtYU5vYTRlLVlsVWNNZG5XejR2cVdtbW1BamI1M2l0MDJ6Yzc0anZXNXU4S2FCMnVpc19xZEhOanlVTkNmeWFlZUhaQWtaazdOeERwZE90bUhscnlyaURBZ012d0ZxUWZhaXB6djFpRnNISjlnVmNEWjRwSHcwX0xrOHhXM3gwMHIySVZoNkVUN1djRUNCOXRXekE?oc=5",
-      "source": "Baird Maritime",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzNHZ3BQVm1Ta0UtOU1DUHVyQkJRVGs5SW5mT3F3TWswdjBCTEZaNkZ6bEZUeVNZTHJXYnVFZ3VTd3p4ZjZWcVd6QUZoa1FaQ2RtcU5HY0p3Ylo2a3dvR0pCSXM5SVp2R3VRbURRWXdWaE82eXRiNDRlTkNQR0tUbHJRZ2FUVHhFaHNBYVZrNzRHZVVxYjBCQmRqZGxaTEJsN3ZncmxERGlKZHZKa3VKaEZBcFpTQdIBwwFBVV95cUxOaUVLYWRJd0xxc1FYcEhTbkw1algzVnQzQ1RtdXhZemkzMllsRXRaVjFtYU5vYTRlLVlsVWNNZG5XejR2cVdtbW1BamI1M2l0MDJ6Yzc0anZXNXU4S2FCMnVpc19xZEhOanlVTkNmeWFlZUhaQWtaazdOeERwZE90bUhscnlyaURBZ012d0ZxUWZhaXB6djFpRnNISjlnVmNEWjRwSHcwX0xrOHhXM3gwMHIySVZoNkVUN1djRUNCOXRXekE?oc=5"
-      },
-      "published": "2026-12-15T18:19:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 34,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 14.013591527777777,
+        "timeliness": 14.022302083333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -166,7 +206,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.377619305555555,
+        "timeliness": 17.32271875,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -206,7 +246,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.20419337962963,
+        "timeliness": 17.149292824074074,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -247,7 +287,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.483846157407406,
+        "timeliness": 17.42894560185185,
         "focus": 15,
         "sourceReliability": null
       },
@@ -288,7 +328,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 17.03171652777778,
+        "timeliness": 16.976815972222223,
         "focus": 15,
         "sourceReliability": null
       },
@@ -329,7 +369,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 16.86278134259259,
+        "timeliness": 16.807880787037035,
         "focus": 15,
         "sourceReliability": null
       },
@@ -369,7 +409,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 15.661253564814814,
+        "timeliness": 15.606353009259259,
         "focus": 10,
         "sourceReliability": 6
       },
@@ -409,7 +449,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.997735046296295,
+        "timeliness": 14.94283449074074,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -449,7 +489,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 14.956785972222221,
+        "timeliness": 14.901885416666666,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -493,7 +533,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 14.058012824074073,
+        "timeliness": 14.003112268518517,
         "focus": 15,
         "sourceReliability": null
       },
@@ -503,17 +543,17 @@
       ]
     },
     {
-      "id": "06a771bc29acaf428e7a678f",
-      "title": "CMA CGM Adds Karachi Port to Key European and Mediterranean Shipping Route - Times of Islamabad",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWlkS3FMckFQS2FtZEpNY3B4Q1VrUFNNU1BzUVlvOXVtOERjeGNZU3B1T0tJb2VwTFZxWWVrTmhlS1N4bjJzMzR1dlJHd2xWY3JFRzA5UGdxcU9XSGRMTGpaQ1RHUlM5MlhibXdsOXFoMlBpUDNsQWhMcDZjOVQ4cDg1QVZmNmR1VUVUUTFrWkFQQzE0c3FINGlabExEZDBvTDR6cWlJQ213T3llUVpOUlpCSkJUUQ?oc=5",
-      "source": "Times of Islamabad",
+      "id": "9e6e0af6f0661e27b20d45a9",
+      "title": "Tanzania’s Mining Ambitions Pivot On $1 Billion Uranium Mine - Forbes Africa",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZnB5Ump0YlU0OW84dXkzRzVEZm9MQTNTSFdrcThBb1lhMzZLYXZkVjR3UFMyX0kxSjNzRGZBV2ZSaWJrR1hVdFdrMG4zcHNTQmNzMHdJQlk3bjRGeG9GXzBOb1lVVWFZazBHOTRsamtQN2FEeHdqUF84aVRieEVNWGpxZFRONGwzSGRlYnZMV3NGTktFYWl0SFM3c1JnRnhYX0hWcnZ6V1NtUVpMb1pzQ3lIbXMzQQ?oc=5",
+      "source": "Forbes Africa",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWlkS3FMckFQS2FtZEpNY3B4Q1VrUFNNU1BzUVlvOXVtOERjeGNZU3B1T0tJb2VwTFZxWWVrTmhlS1N4bjJzMzR1dlJHd2xWY3JFRzA5UGdxcU9XSGRMTGpaQ1RHUlM5MlhibXdsOXFoMlBpUDNsQWhMcDZjOVQ4cDg1QVZmNmR1VUVUUTFrWkFQQzE0c3FINGlabExEZDBvTDR6cWlJQ213T3llUVpOUlpCSkJUUQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZnB5Ump0YlU0OW84dXkzRzVEZm9MQTNTSFdrcThBb1lhMzZLYXZkVjR3UFMyX0kxSjNzRGZBV2ZSaWJrR1hVdFdrMG4zcHNTQmNzMHdJQlk3bjRGeG9GXzBOb1lVVWFZazBHOTRsamtQN2FEeHdqUF84aVRieEVNWGpxZFRONGwzSGRlYnZMV3NGTktFYWl0SFM3c1JnRnhYX0hWcnZ6V1NtUVpMb1pzQ3lIbXMzQQ?oc=5"
       },
-      "published": "2026-12-17T18:08:01.000Z",
+      "published": "2026-12-17T18:48:14.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 28,
@@ -535,7 +575,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.99805912037037,
+        "timeliness": 17.999015046296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -544,17 +584,17 @@
       ]
     },
     {
-      "id": "2978a870786b6a0974773b0c",
-      "title": "Ctg port secures second consecutive ‘Zero Observation’ security milestone - Daily Times Of Bangladesh",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSVQtNi1PYUtnaHR3cVBGaHUwVS1XNXlMMGZYTU9YUVVQTXFrR2NuM3RkblBvMG1DM29XLUFLbWtKSWVIQlJmV3oxWktDcTU5UGlqcncyc3htc1R4T0RUVWRwNFdJb19zVHBmRjJQQW1vSHZXcUUtWWowUVcwamxyUUlJUG9PdGdfSFBucFVHb3p1YUk?oc=5",
-      "source": "Daily Times Of Bangladesh",
+      "id": "692bc6bd2475ec7f967d5ffd",
+      "title": "Peru raises mining investment by 39.4% through October, with Arequipa leading - Demócrata",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVFNX1kwSFp0WUxUaFBYQTVGM1cwNEc0MFJ2TkZMQ2tHQmVYUUc4S1E5ZFJsNm02Wm00YzJnMTh6QUMyOE91SnpmZm5mZnl5eXFpd2RuZzVvNWhJLWY3TU00SElsekxuT2xfMGV2dkwzMXUxUEVpdm00VjlWSEc3VVBuOURrVnVlenR3eEFtc09PaVNyY3JPcU9RTVJVbjc5Snc4SThHM09QR2VNSDd2cnRn0gG3AUFVX3lxTE8wSzNfSnJ6dExLWlBFSVZLYmJEUVZsUFZWbmJ3Ql83TW8wZ3Y1Njl0a1MxaHVlNXJ3WkxUU3VGZHE0TXZIU3lMRFBTYWdKRDB3aUpNOTE5UVVyU0RVWDFlVEtlTUo3a1dURC1qNExRRVBPb18wM1p5T3pXYjhGX1FnTUVLd2lnbDREX0VmWXFVdVJTc1lXa3pNeEExcmw3SXJwYlRSYkR6SDljLVVWY1lfMWhiSFVuMA?oc=5",
+      "source": "Demócrata",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSVQtNi1PYUtnaHR3cVBGaHUwVS1XNXlMMGZYTU9YUVVQTXFrR2NuM3RkblBvMG1DM29XLUFLbWtKSWVIQlJmV3oxWktDcTU5UGlqcncyc3htc1R4T0RUVWRwNFdJb19zVHBmRjJQQW1vSHZXcUUtWWowUVcwamxyUUlJUG9PdGdfSFBucFVHb3p1YUk?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVFNX1kwSFp0WUxUaFBYQTVGM1cwNEc0MFJ2TkZMQ2tHQmVYUUc4S1E5ZFJsNm02Wm00YzJnMTh6QUMyOE91SnpmZm5mZnl5eXFpd2RuZzVvNWhJLWY3TU00SElsekxuT2xfMGV2dkwzMXUxUEVpdm00VjlWSEc3VVBuOURrVnVlenR3eEFtc09PaVNyY3JPcU9RTVJVbjc5Snc4SThHM09QR2VNSDd2cnRn0gG3AUFVX3lxTE8wSzNfSnJ6dExLWlBFSVZLYmJEUVZsUFZWbmJ3Ql83TW8wZ3Y1Njl0a1MxaHVlNXJ3WkxUU3VGZHE0TXZIU3lMRFBTYWdKRDB3aUpNOTE5UVVyU0RVWDFlVEtlTUo3a1dURC1qNExRRVBPb18wM1p5T3pXYjhGX1FnTUVLd2lnbDREX0VmWXFVdVJTc1lXa3pNeEExcmw3SXJwYlRSYkR6SDljLVVWY1lfMWhiSFVuMA?oc=5"
       },
-      "published": "2026-12-17T18:04:49.000Z",
+      "published": "2026-12-17T18:44:36.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 28,
@@ -576,7 +616,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.993614675925926,
+        "timeliness": 17.99396875,
         "focus": 0,
         "sourceReliability": null
       },
@@ -585,17 +625,17 @@
       ]
     },
     {
-      "id": "68d1937bea90ab3b7f5ca33c",
-      "title": "Chile charges Anglo American over Los Bronces discharges - Mining.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXppSGlfbWxnQ0FjTm1tSy1ZY0ZmYVlnM09MalpRdTBMZUFvVkIzX1RaeURhYUlONmdXTWUyN0t3OTJ4ZV9ZLVZJWmtIMktRTnMtYXhFRGJ3bEIzQVUtM09SellLT1FQdTF5b1JXV2NRT2RKdEhEZ2I0SUR6RjBLWFp4akdtLWM?oc=5",
-      "source": "Mining.com",
+      "id": "3dc843473ddfa94f58664772",
+      "title": "Peru seals $2 billion financing deal for oil producer Petroperu - TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUVMS3h2Y3ljSVdvbExZYVZPTWdGck9WeFd6aFlWdkZET0hFUHgybUxfVlRNMmJQRnN1TmlUSmlhZzBzMDJNSDdaeGtLUG5jcFpPak8zRVpEeThzY0VkS0o2X2Z4YjQyQVV5QloxTmR3c1Y2VVFLTEpsZFY5eEVqRHdGTVo1aG9JODlXREdvY2p5Ym4zSlZvNXdzcEtQaGhQeEJWVWduVl84Um9yVFQ2MGh2dkFuWjgxZUpGa3lidmtlY1NrQVZ1eXdjbmg?oc=5",
+      "source": "TradingView",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXppSGlfbWxnQ0FjTm1tSy1ZY0ZmYVlnM09MalpRdTBMZUFvVkIzX1RaeURhYUlONmdXTWUyN0t3OTJ4ZV9ZLVZJWmtIMktRTnMtYXhFRGJ3bEIzQVUtM09SellLT1FQdTF5b1JXV2NRT2RKdEhEZ2I0SUR6RjBLWFp4akdtLWM?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUVMS3h2Y3ljSVdvbExZYVZPTWdGck9WeFd6aFlWdkZET0hFUHgybUxfVlRNMmJQRnN1TmlUSmlhZzBzMDJNSDdaeGtLUG5jcFpPak8zRVpEeThzY0VkS0o2X2Z4YjQyQVV5QloxTmR3c1Y2VVFLTEpsZFY5eEVqRHdGTVo1aG9JODlXREdvY2p5Ym4zSlZvNXdzcEtQaGhQeEJWVWduVl84Um9yVFQ2MGh2dkFuWjgxZUpGa3lidmtlY1NrQVZ1eXdjbmg?oc=5"
       },
-      "published": "2026-12-17T18:04:46.000Z",
+      "published": "2026-12-17T18:34:58.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 28,
@@ -617,7 +657,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.99354523148148,
+        "timeliness": 17.98058912037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -626,177 +666,17 @@
       ]
     },
     {
-      "id": "61d9c59eb539beb3d9c299a7",
-      "title": "Iran Says Two Tankers Hit Mines during Oil Transfers as Part of New Hormuz Management Phase",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T18:00:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.98819800925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "6a74a4786d8d58049bd633df",
-      "title": "Georgia Ports Authority orders four Konecranes Ship-to-Shore cranes to Port of Savannah",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/georgia-ports-authority-orders-four-konecranes-ship-to-shore-cranes-to-port-of-savannah/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/georgia-ports-authority-orders-four-konecranes-ship-to-shore-cranes-to-port-of-savannah/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T18:00:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.98805912037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "1854e262e5ea25910463996c",
-      "title": "US fuel oil supply drops in December",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/us-fuel-oil-supply-drops-in-december/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/us-fuel-oil-supply-drops-in-december/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T18:00:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.988012824074076,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "419fbf611a2617d51b1f4f22",
-      "title": "Natural gas storage sees unexpected decline, impacting market dynamics",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T18:00:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 28,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 17.98796652777778,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "41eaa699f28088c8b7e24704",
-      "title": "A Paris trial targets French businessman over alleged Africa campaign corruption for port deals - Cecil Daily",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZ09FVUg4RlUtelpETUVLNGR4anZoUENWQk1vQm1pU290N3JTMnBpelVuTWp0UTZGYVVqVGNCYmRhNkdra290YldLWnhXaTI0MXRqVmtCOG1IUnBNck1Fd3ZodWtDTlZoVE1XMUc4bmNTb3RmT2lOSVRydHFkUlRueWpKQ0JFcDBYMF9lOER0YTlYV1hZRDJaTHVTZm5HbGpIb1l5ZXJsWk5ZU1ZTMHQzMDlnOHFzUlB4MVl6WGRtTEhHSnRZZHVrRGZsVkdoRkQxaU9oSmVTQVVYYWJDc2diY29VM1FBVDhhZVZxTWlkQWpXV0FIREdZSkFBTkZHbzNBazllVkxFNFhmWkV2bnc?oc=5",
-      "source": "Cecil Daily",
+      "id": "faba7bc4a06b710d4753f7d1",
+      "title": "Bengal Coal Mine Tragedy: Why Safety Standards Keep Failing Workers - Dainik Jagran MP CG",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGFSbDI1ZG1vOU8tMjBoaGI5ejNDWkM0SmN5UzRlQ3Vid3JKQ3pUNFY4UXVkWWVsUHg5bjNrZ0tZalFxcTdYT0szNW1ZMHlBYlA1dHlaUUFHck80NkV2U2pJcHRQR1FkQnpFTzlXemltbHM0MmkwMWlfZHdyX20yUnBTenR3Q2tjVTRvSUZ4dERmRkkxNGJ0QzZHNVFIbmFraGxvQkVkaU5uUHdYcmxZSA?oc=5",
+      "source": "Dainik Jagran MP CG",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZ09FVUg4RlUtelpETUVLNGR4anZoUENWQk1vQm1pU290N3JTMnBpelVuTWp0UTZGYVVqVGNCYmRhNkdra290YldLWnhXaTI0MXRqVmtCOG1IUnBNck1Fd3ZodWtDTlZoVE1XMUc4bmNTb3RmT2lOSVRydHFkUlRueWpKQ0JFcDBYMF9lOER0YTlYV1hZRDJaTHVTZm5HbGpIb1l5ZXJsWk5ZU1ZTMHQzMDlnOHFzUlB4MVl6WGRtTEhHSnRZZHVrRGZsVkdoRkQxaU9oSmVTQVVYYWJDc2diY29VM1FBVDhhZVZxTWlkQWpXV0FIREdZSkFBTkZHbzNBazllVkxFNFhmWkV2bnc?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGFSbDI1ZG1vOU8tMjBoaGI5ejNDWkM0SmN5UzRlQ3Vid3JKQ3pUNFY4UXVkWWVsUHg5bjNrZ0tZalFxcTdYT0szNW1ZMHlBYlA1dHlaUUFHck80NkV2U2pJcHRQR1FkQnpFTzlXemltbHM0MmkwMWlfZHdyX20yUnBTenR3Q2tjVTRvSUZ4dERmRkkxNGJ0QzZHNVFIbmFraGxvQkVkaU5uUHdYcmxZSA?oc=5"
       },
-      "published": "2026-12-17T17:52:33.000Z",
+      "published": "2026-12-17T18:30:54.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 28,
@@ -818,12 +698,135 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 17.976577638888887,
+        "timeliness": 17.97494097222222,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "industry"
+      ]
+    },
+    {
+      "id": "564fb57315a173c2d2df4e7c",
+      "title": "Three ‘violating’ oil tankers ablaze in Hormuz Strait: Iran's armed forces - The Hawk",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdadnZOTDU5SUZHa0NvRjRfZlY3M2xMX1hrMUFoTDk4Qzd2S0ZSYVpEbHhSWkRrU3BaQjlQU2o4XzhJM0hwVTlpX2UwRkdoRHBQZzl2WjJ1YXJocC1rcnFUUXNSMkJpMjFUZEQ4MmtpWjA1c2R4T2hnUElCdXRqbFU1dFByZkFjSHZEOGpzMWNqUjZRdG9nbmprLWFoYTRyUDF3SHlkbkxkT3BqdVdZbGlDVm11NVE?oc=5",
+      "source": "The Hawk",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXdadnZOTDU5SUZHa0NvRjRfZlY3M2xMX1hrMUFoTDk4Qzd2S0ZSYVpEbHhSWkRrU3BaQjlQU2o4XzhJM0hwVTlpX2UwRkdoRHBQZzl2WjJ1YXJocC1rcnFUUXNSMkJpMjFUZEQ4MmtpWjA1c2R4T2hnUElCdXRqbFU1dFByZkFjSHZEOGpzMWNqUjZRdG9nbmprLWFoYTRyUDF3SHlkbkxkT3BqdVdZbGlDVm11NVE?oc=5"
+      },
+      "published": "2026-12-17T18:29:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 28,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 17.972788194444444,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "ac448ef60e453389d29430ed",
+      "title": "US Congress Approves Bill to Ban Chinese Cars Until at Least 2042 - Freedom Online",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3VYRkVzWi1hUkRZTmtud1lFNmtlSl91LWZKMmN2R2JJWjg2UFh6WFMtcE90Qi16bTVJb0dFSnVCeTF5R0lPdVFkb28yX2FVQUk5TXQzSHI5c1dXVE9ZLWRFc1NRWGU3ZkxiaWNfSFd5NlhnR1JCOGZIZnlsSnlsVDdZU1VuT0tKajVwQWR3QWZtQmNOczd2SlFiWQ?oc=5",
+      "source": "Freedom Online",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3VYRkVzWi1hUkRZTmtud1lFNmtlSl91LWZKMmN2R2JJWjg2UFh6WFMtcE90Qi16bTVJb0dFSnVCeTF5R0lPdVFkb28yX2FVQUk5TXQzSHI5c1dXVE9ZLWRFc1NRWGU3ZkxiaWNfSFd5NlhnR1JCOGZIZnlsSnlsVDdZU1VuT0tKajVwQWR3QWZtQmNOczd2SlFiWQ?oc=5"
+      },
+      "published": "2026-12-17T18:22:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 28,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 17.96334375,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "ebc443d66edf29f8abc04ac4",
+      "title": "China Supplies First Frigate for Mozambique's Navy - The Maritime Executive",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1RQY0MtaVpHMEtfS2JoY21yWXJkbUZhMDJHNGhCWmhvWmdteW1oNnVNQk9KR1dhdjc3N0xoY2J5XzJqN2ZHV2p1R1FPUk5wV3NYNm1fcElzQzFfNjFpR2NqdDFNMy1QVjhCT2ZNLUlQTHVQNnZjaDFULTdqNXVhSjV0bVZJR0ZCUHBHeGVyc0x2LUU?oc=5",
+      "source": "The Maritime Executive",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1RQY0MtaVpHMEtfS2JoY21yWXJkbUZhMDJHNGhCWmhvWmdteW1oNnVNQk9KR1dhdjc3N0xoY2J5XzJqN2ZHV2p1R1FPUk5wV3NYNm1fcElzQzFfNjFpR2NqdDFNMy1QVjhCT2ZNLUlQTHVQNnZjaDFULTdqNXVhSjV0bVZJR0ZCUHBHeGVyc0x2LUU?oc=5"
+      },
+      "published": "2026-12-17T18:22:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 28,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 17.96257986111111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
       ]
     }
   ]
