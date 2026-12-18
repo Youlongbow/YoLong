@@ -3,51 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T08:01:11.858528+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T08:04:43.621Z",
+  "generated": "2026-12-18T08:09:10.868Z",
   "page": 906,
   "pages": 1755,
   "queue": [
-    {
-      "id": "e2e2bc490c656bffc16f85f4",
-      "title": "Mining draws Upper East youth from farms, Atanga warns - NewsGhana",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmVtb3lTZzVGN25ORWpobUFyR0JqMVd5SmhZNWx4V2FpMUlpRjU0bTNlazBXanEwRTVFZDNGRXZXZ0tGOVF1WHY4bWc3SG10Q0FQc2N6Um0wQlQxWV9TMURoWUVsUzFlVHpEaTh5VEFmWE51RGJTNGtQQjNWMExiYXpHU0o5UQ?oc=5",
-      "source": "NewsGhana",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmVtb3lTZzVGN25ORWpobUFyR0JqMVd5SmhZNWx4V2FpMUlpRjU0bTNlazBXanEwRTVFZDNGRXZXZ0tGOVF1WHY4bWc3SG10Q0FQc2N6Um0wQlQxWV9TMURoWUVsUzFlVHpEaTh5VEFmWE51RGJTNGtQQjNWMExiYXpHU0o5UQ?oc=5"
-      },
-      "published": "2026-12-05T05:55:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
     {
       "id": "01d3aecf84917ab115bae636",
       "title": "PINL honours security firm for outstanding pipeline protection - Blueprint Newspapers",
@@ -876,6 +835,46 @@
       "similarHeadlineIds": [
         "a6c158ad8a1f3e922e22e0ff",
         "aee7d1e5e8ff69ac36a9db72"
+      ]
+    },
+    {
+      "id": "2f032095b6dd8ea59a89ee99",
+      "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T04:42:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
       ]
     }
   ]

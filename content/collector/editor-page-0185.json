@@ -3,53 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T08:01:11.858528+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T08:04:43.621Z",
+  "generated": "2026-12-18T08:09:10.868Z",
   "page": 185,
   "pages": 1755,
   "queue": [
-    {
-      "id": "ddd836302827f0e2ae2b681c",
-      "title": "Cop martyred, child injured as gunmen attack on polio security team in KP's Bajaur",
-      "discoveryUrl": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-on-polio-security-team-in-kps-bajaur",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-on-polio-security-team-in-kps-bajaur",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-12T08:06:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 8.00351150462963,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "4040dd2fee783a5ebe42b098"
-      ]
-    },
     {
       "id": "7c98f122e317896139afcaf4",
       "title": "Two killed in shooting at Islamic centre in US",
@@ -82,12 +39,54 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.59464576388889,
+        "timeliness": 7.588198402777778,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "1f7aa007a9d12ba4295fd42f",
+      "title": "Colombia’s president says deadly drone attack in Pasto targeted his helicopter - The Insight International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb0x1TXVhNGJEa1VMcGdCYy0tMVhZVUVrSDlqY2xiNE95dGpsX09wMTRXd21vckxwZjBtRjJrd25mNkNFX1Qzdlo4YkwtaEJFSHh6QjRTT05nVWVYZ0J4eTNncGxWRHVseGJPcVhVeldRVElWS2FNMms4c0hKWkpPV0x5STlWelg0UU82S0xlWEVNM25HZmtFVTllY0I0TmV0WHBjN0lkaW5GNGZ3a1k4WTdoWEF1TnNaNy0ybVdLQk9PZWpKdEN2RGZDVms?oc=5",
+      "source": "The Insight International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb0x1TXVhNGJEa1VMcGdCYy0tMVhZVUVrSDlqY2xiNE95dGpsX09wMTRXd21vckxwZjBtRjJrd25mNkNFX1Qzdlo4YkwtaEJFSHh6QjRTT05nVWVYZ0J4eTNncGxWRHVseGJPcVhVeldRVElWS2FNMms4c0hKWkpPV0x5STlWelg0UU82S0xlWEVNM25HZmtFVTllY0I0TmV0WHBjN0lkaW5GNGZ3a1k4WTdoWEF1TnNaNy0ybVdLQk9PZWpKdEN2RGZDVms?oc=5"
+      },
+      "published": "2026-12-10T14:07:45.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 4.498707662037036,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -123,7 +122,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 4.453974467592593,
+        "timeliness": 4.4475271064814805,
         "focus": 0,
         "sourceReliability": null
       },
@@ -165,7 +164,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.402724467592593,
+        "timeliness": 4.396277106481483,
         "focus": 10,
         "sourceReliability": null
       },
@@ -207,7 +206,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.397655023148149,
+        "timeliness": 4.391207662037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -249,7 +248,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.3957800231481485,
+        "timeliness": 4.389332662037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -291,7 +290,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.366289282407408,
+        "timeliness": 4.3598419212962956,
         "focus": 10,
         "sourceReliability": null
       },
@@ -333,7 +332,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.296867986111112,
+        "timeliness": 4.290420625000001,
         "focus": 10,
         "sourceReliability": null
       },
@@ -425,7 +424,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.28189113425926,
+        "timeliness": 4.275443773148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -517,7 +516,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 4.26612724537037,
+        "timeliness": 4.259679884259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -627,7 +626,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 4.265224467592594,
+        "timeliness": 4.258777106481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -731,7 +730,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.245849467592592,
+        "timeliness": 4.23940210648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -773,7 +772,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.243580949074074,
+        "timeliness": 4.237133587962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -815,7 +814,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 4.15862724537037,
+        "timeliness": 4.15217988425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -857,7 +856,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 4.131567060185185,
+        "timeliness": 4.125119699074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -899,7 +898,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.076335578703704,
+        "timeliness": 4.069888217592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -941,7 +940,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.045780023148147,
+        "timeliness": 4.0393326620370384,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1032,7 +1031,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.035942060185185,
+        "timeliness": 4.029494699074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1074,7 +1073,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.027724467592593,
+        "timeliness": 4.021277106481483,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1116,7 +1115,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.019067060185186,
+        "timeliness": 4.012619699074074,
         "focus": 10,
         "sourceReliability": null
       },

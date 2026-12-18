@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T08:01:11.858528+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T08:04:43.621Z",
+  "generated": "2026-12-18T08:09:10.868Z",
   "cohort": "backlog",
   "page": 121,
-  "pages": 1453,
+  "pages": 1454,
   "queue": [
+    {
+      "id": "3d736ddc944f0613ebc22f3a",
+      "title": "Ghana warns of cyberattacks on financial system amid banking disruptions - The Record from Recorded Future News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5penVKQlRveTZhZjFzZ0ZlYTRhd2tNVGpoQTN4dmQtdjVwZFZZalZpT0FVdkhsYnBrbHc5aFdEajBESHZxS0UyOXFlRDcxUERPNllwdzNvRXR6dUVJWHoxV1pyc2FJRTUwS3c?oc=5",
+      "source": "The Record from Recorded Future News",
+      "published": "2026-11-30T21:23:39.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5penVKQlRveTZhZjFzZ0ZlYTRhd2tNVGpoQTN4dmQtdjVwZFZZalZpT0FVdkhsYnBrbHc5aFdEajBESHZxS0UyOXFlRDcxUERPNllwdzNvRXR6dUVJWHoxV1pyc2FJRTUwS3c?oc=5"
+      },
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
     {
       "id": "ed205057bca185acf30f8ee4",
       "title": "Zelenskyy Bans Reporting on Strike Damage, Infrastructure Repairs and Protective Structure Construction - EMPR.media",
@@ -937,43 +979,6 @@
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "483e593a55d264ca0a2c3219",
-      "title": "French tug crews to strike over EU flag challenge - Port Technology",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjFOMU5vUHhxNFluazNIY3NHc0p4ejhpT1hqSk5xVG5KLThjTG5YeDNGNEx3SGlNVXBqWmZNWlYxbzNjWUtCMlU4UkI2dXBIb21mTGJBeGVSUUxmOEJseTN2TWc0SHVmbGQtdkZIVWZBVTU5QVdKSWhmN2ctMHJXa2M2NktGY3RZVGhlY1V0cjUzZw?oc=5",
-      "source": "Port Technology",
-      "sourceHome": "https://www.porttechnology.org",
-      "published": "2026-11-30T13:34:53+00:00",
-      "query": "global port strike disruption",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "www.porttechnology.org",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]

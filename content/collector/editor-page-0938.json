@@ -3,50 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T08:01:11.858528+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T08:04:43.621Z",
+  "generated": "2026-12-18T08:09:10.868Z",
   "page": 938,
   "pages": 1755,
   "queue": [
-    {
-      "id": "6285051aaf345dbe06f5c6ad",
-      "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
-      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-03T17:11:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
     {
       "id": "4e7515ac9fd0e64750874e5f",
       "title": "The New York Times. . The debate over how to win the A.I. race has divided the Trump administration. Our White House and national security correspondent David Sanger explains why some federal officials favor caution in engaging with China, while others argue that making the world reliant on U.S. technology is the best strategy. https://nytimes.visitlink.me/cygvjo - Facebook",
@@ -846,6 +806,47 @@
       },
       "signals": [
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "beaf3802c48e0b2e271f657f",
+      "title": "Ghana Targets 100,000 Hectares of Commercial Oil Palm Plantations to Reduce Imports - GBC Ghana Online",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUDhyZTRWT1FQdVZHQ2tPamh2WmpYUG9FWlAxeUdlMHI0TnhOZ2hjc3dUeTBHY1Y1YnNTYS02X3VOcVB2dUpGVGgtS3dwUjlDRmg3bUw5RkFrZ3ZTdXF0LVBkQUF2T2lVVE85YkVXN0l0UHFhMDZZTmp4RHdnY1lsMHNKVDBteDRtTVJBOFFpN1IyMzhweGNPMjJNRm1BQkVzS21UanZsanNZWUNFUlpoUnBjMWh2bW9lenMyQnRxbTBtY0gx?oc=5",
+      "source": "GBC Ghana Online",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUDhyZTRWT1FQdVZHQ2tPamh2WmpYUG9FWlAxeUdlMHI0TnhOZ2hjc3dUeTBHY1Y1YnNTYS02X3VOcVB2dUpGVGgtS3dwUjlDRmg3bUw5RkFrZ3ZTdXF0LVBkQUF2T2lVVE85YkVXN0l0UHFhMDZZTmp4RHdnY1lsMHNKVDBteDRtTVJBOFFpN1IyMzhweGNPMjJNRm1BQkVzS21UanZsanNZWUNFUlpoUnBjMWh2bW9lenMyQnRxbTBtY0gx?oc=5"
+      },
+      "published": "2026-12-03T16:19:09.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]
