@@ -1,12 +1,484 @@
 {
-  "collectionRunId": "50233979643",
+  "collectionRunId": "50243558205",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T05:42:06.428338+00:00",
+  "collectionObservedAt": "2026-12-18T06:55:02.400328+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T05:51:47.027Z",
+  "generated": "2026-12-18T06:58:39.025Z",
   "page": 61,
-  "pages": 1744,
+  "pages": 1749,
   "queue": [
+    {
+      "id": "403cefaad6f24cd35c29ccaf",
+      "title": "OpenAI identifies Chinese AI models as a possible source of cyberattacks in Australia - TechCentral.ie",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRy1sbFB5Rk9iT0NRZER4ck9yS0VLSGprdXZvT05JR3F2TENMV013UTFCOWE5U2dJOWl2ak01WWRucHZJMmxUdXRNSFBYQjhOd1lwOEdiVFlQS2xKU0dFb0VnNFlWZWRsemp1YmRuSnFOR3VlUFBiUlM2Nm5Qb2pTamRxcGd1MjJ4TkRRSlREY2hRcTlIdWhQd1VRWEtzTHhIRWYzQXBDQlRRT2h5dDVhZUxUaw?oc=5",
+      "source": "TechCentral.ie",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRy1sbFB5Rk9iT0NRZER4ck9yS0VLSGprdXZvT05JR3F2TENMV013UTFCOWE5U2dJOWl2ak01WWRucHZJMmxUdXRNSFBYQjhOd1lwOEdiVFlQS2xKU0dFb0VnNFlWZWRsemp1YmRuSnFOR3VlUFBiUlM2Nm5Qb2pTamRxcGd1MjJ4TkRRSlREY2hRcTlIdWhQd1VRWEtzTHhIRWYzQXBDQlRRT2h5dDVhZUxUaw?oc=5"
+      },
+      "published": "2026-12-15T17:53:06.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.90965648148148,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "ccdb3c784b70da47cb15693d",
+      "title": "Drone attack sparks fire at industrial zone in southern Russia - New Age BD",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByUDFXcEtpUkUtbGh1b2QwVC1nejlfYmxtUW9ib1A5MHY2b1FNS1ZGbDZSTnRQb0g2c1pEUU1FVzBFME9JdzhyTmVWNEYyYjVxSmZaTWxIaXNYS2ZTbHdBUG5oTzlIVU5EbHQ5cG1BV1ktemJC?oc=5",
+      "source": "New Age BD",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByUDFXcEtpUkUtbGh1b2QwVC1nejlfYmxtUW9ib1A5MHY2b1FNS1ZGbDZSTnRQb0g2c1pEUU1FVzBFME9JdzhyTmVWNEYyYjVxSmZaTWxIaXNYS2ZTbHdBUG5oTzlIVU5EbHQ5cG1BV1ktemJC?oc=5"
+      },
+      "published": "2026-12-15T17:35:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.884517592592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "9ec54b3bf8e2cd4b9ac31461",
+      "title": "Saudi Arabia’s crude oil output falls over 10% in November amid escalating Houthi attacks - Polymerupdate",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0YkJiOFJjTVJFRXhOTWZiZTNLZDRabHBPN1liWkFVNHZqdVFKZGFQU25aOExMVVMzWjBrZHRLSThpMzl6ZHVRbXBwWDBocGRpbU92ZjMzSHZUb2ktQXA0?oc=5",
+      "source": "Polymerupdate",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0YkJiOFJjTVJFRXhOTWZiZTNLZDRabHBPN1liWkFVNHZqdVFKZGFQU25aOExMVVMzWjBrZHRLSThpMzl6ZHVRbXBwWDBocGRpbU92ZjMzSHZUb2ktQXA0?oc=5"
+      },
+      "published": "2026-12-15T17:34:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.884100925925924,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "d09efe16a90bc9766db50a55",
+        "61ca35f7873f11e6f9aab431"
+      ]
+    },
+    {
+      "id": "232c2a23c3946209ba316f6d",
+      "title": "Drone Attack Hits Village Festival in Colombia - Al Arabiya English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUV1dlBsV0JVN2ZWR0ZZem1ucl9FYkJ0MzN6cXJiMFZXWXhUY0VRRVU1WG9fd2lneXpLVXZ2RVJMZ19TWi03MUtIejJneDFvak95ZURlemd5UEhxenAwR3JNekg2SkUtMjlQV2FzZVpPTDFyLVN3X0xTTTdGX2FQYm5JT2x4aV9BMlgxX0hEWGRiZzNhWTk4aERVbVFBeFdF0gGmAUFVX3lxTE95c3h4YkJUcWpwOUlPZURIWG5KVkpSVk1QbmNFcjVaS2FYQzNtcFhGNzM4VU5zZG9zOWpSajgzWngyejh4MHhWODM4eDBVcjRPTmlOTEZRR2RMSXNoTVFBUW1VWmFxSlhFVkdCUjNBdzlQTzZDM09INXZLNlkzSDB5V0pxXzRkVDhfVHBQa2x1c2tBR2lnRXlIaVBWN1Bmc3AyanpzZHc?oc=5",
+      "source": "Al Arabiya English",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUV1dlBsV0JVN2ZWR0ZZem1ucl9FYkJ0MzN6cXJiMFZXWXhUY0VRRVU1WG9fd2lneXpLVXZ2RVJMZ19TWi03MUtIejJneDFvak95ZURlemd5UEhxenAwR3JNekg2SkUtMjlQV2FzZVpPTDFyLVN3X0xTTTdGX2FQYm5JT2x4aV9BMlgxX0hEWGRiZzNhWTk4aERVbVFBeFdF0gGmAUFVX3lxTE95c3h4YkJUcWpwOUlPZURIWG5KVkpSVk1QbmNFcjVaS2FYQzNtcFhGNzM4VU5zZG9zOWpSajgzWngyejh4MHhWODM4eDBVcjRPTmlOTEZRR2RMSXNoTVFBUW1VWmFxSlhFVkdCUjNBdzlQTzZDM09INXZLNlkzSDB5V0pxXzRkVDhfVHBQa2x1c2tBR2lnRXlIaVBWN1Bmc3AyanpzZHc?oc=5"
+      },
+      "published": "2026-12-15T17:30:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.878105555555557,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8e181ff5b408a0447a0b6754",
+      "title": "Colombia: Drone attack during holidays in Inzá leaves at least 63 people injured in Cauca - voz.us",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDVCQ3RyVndWeFJDZlN0dGFDV0VTeVNMOWM0MS1aV2tPTzFib1dtc0Jxd3ZCZ2tSTXg4d0JBMDZlVDlZdjE2WlBENlZxS0NuRlc4cWltSGlMRUlnV0VyaUR0Y2xuR3FKallwREl1aHpfTUdEd1lJZW4xNHc1RVdLVGdtb3VGUFB6VlJhbVBoNWtQNUs1ZkFlbEZmdjBDWGtHbnVCaXBodnBWdUlaOWZQYzNMWFBhcDA3ZXBIaHRUb3owTEpyd3I2cQ?oc=5",
+      "source": "voz.us",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDVCQ3RyVndWeFJDZlN0dGFDV0VTeVNMOWM0MS1aV2tPTzFib1dtc0Jxd3ZCZ2tSTXg4d0JBMDZlVDlZdjE2WlBENlZxS0NuRlc4cWltSGlMRUlnV0VyaUR0Y2xuR3FKallwREl1aHpfTUdEd1lJZW4xNHc1RVdLVGdtb3VGUFB6VlJhbVBoNWtQNUs1ZkFlbEZmdjBDWGtHbnVCaXBodnBWdUlaOWZQYzNMWFBhcDA3ZXBIaHRUb3owTEpyd3I2cQ?oc=5"
+      },
+      "published": "2026-12-15T17:22:09.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.866670370370372,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "700141a7e4f8a04600523b35",
+      "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping - gCaptain",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVROVUROY1JtT1U5dGwwcHZBemJqUWthUndwaHhCdDQ4RjFxVTNwR192aVFQNFlXMkNERHRBd2l3bmd6RlNRcmJPTU0wSnRsSm9oeXo3bHRxYldZRkQzaERyN2RjNG5HQkNWQktSTm9NZGxXallpeEE0V1dSS2JmR2Y0X28tNG9SSkhKRw?oc=5",
+      "source": "gCaptain",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVROVUROY1JtT1U5dGwwcHZBemJqUWthUndwaHhCdDQ4RjFxVTNwR192aVFQNFlXMkNERHRBd2l3bmd6RlNRcmJPTU0wSnRsSm9oeXo3bHRxYldZRkQzaERyN2RjNG5HQkNWQktSTm9NZGxXallpeEE0V1dSS2JmR2Y0X28tNG9SSkhKRw?oc=5"
+      },
+      "published": "2026-12-15T17:03:09.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.840281481481481,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "b1d120fa1abcff4605d47873",
+      "title": "Drone attack in southwestern Colombia injures at least 52 - The Joplin Globe",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb240YWgxTnVMTGtyRVA0Mk10QWthSjZiTE9hVFVBd0hRTlY2YXBvLXE4WDhMZktyajZtNzcxcjVCOVl4NHExT1E1MzFiQTdFelBRUERhM2ZPd25RZzBLSlB1emFoRHh5ZzZKRUFCZkxqR0l0VzRZQmlMdUw3X2tZYV8yUEpjVG1meXBUaDhqSmdoRmdZQjdyOG5PRXN1YkQtcWlFenNMU1hrN19RU1BJMU1WMjZBNXRIdjByXzdaMUpsWGUwRy0wQTdVd0dWNlpJcVJ4YTJlMFJuUQ?oc=5",
+      "source": "The Joplin Globe",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb240YWgxTnVMTGtyRVA0Mk10QWthSjZiTE9hVFVBd0hRTlY2YXBvLXE4WDhMZktyajZtNzcxcjVCOVl4NHExT1E1MzFiQTdFelBRUERhM2ZPd25RZzBLSlB1emFoRHh5ZzZKRUFCZkxqR0l0VzRZQmlMdUw3X2tZYV8yUEpjVG1meXBUaDhqSmdoRmdZQjdyOG5PRXN1YkQtcWlFenNMU1hrN19RU1BJMU1WMjZBNXRIdjByXzdaMUpsWGUwRy0wQTdVd0dWNlpJcVJ4YTJlMFJuUQ?oc=5"
+      },
+      "published": "2026-12-15T16:23:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.785304629629628,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "1389564f3e662c0118cc7ed5"
+      ]
+    },
+    {
+      "id": "eeaedc1b6de2342ed90b15de",
+      "title": "Drone attack in southwestern Colombia injures at least 52 - Herald Bulletin",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMDMwaW5GR3UzTDNmeGI5ZmhLSjl6Z0pzLWhmTjMweGJPVHFHNGZUbWt6emNUX05vbnNncU5wc3hqd00wVEZSeDd2Y0ZhM1R2dnZTZ05ybnhwUFZzQm53N1BudmpDRGxSSG1Qb0cydWlIS29lcGZ4SHo5NHFPNDlBVl94SW9mMVJmWl9WTHVNQWpXTWwwd1F4X3E3aXRhNmtpaGxLR1JRSGQtelIxSGpOUnZCOWRHU20yU19JLTZNc1E4cVhiTGFxcG5Fc05jSEQySWRLQkU5TWJXNnY4MEEwUjNWRVd3cDRLQzNrYg?oc=5",
+      "source": "Herald Bulletin",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMDMwaW5GR3UzTDNmeGI5ZmhLSjl6Z0pzLWhmTjMweGJPVHFHNGZUbWt6emNUX05vbnNncU5wc3hqd00wVEZSeDd2Y0ZhM1R2dnZTZ05ybnhwUFZzQm53N1BudmpDRGxSSG1Qb0cydWlIS29lcGZ4SHo5NHFPNDlBVl94SW9mMVJmWl9WTHVNQWpXTWwwd1F4X3E3aXRhNmtpaGxLR1JRSGQtelIxSGpOUnZCOWRHU20yU19JLTZNc1E4cVhiTGFxcG5Fc05jSEQySWRLQkU5TWJXNnY4MEEwUjNWRVd3cDRLQzNrYg?oc=5"
+      },
+      "published": "2026-12-15T16:23:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.785304629629628,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "5cf78e00a8416fdfb133710d",
+      "title": "Drone attack in southwestern Colombia injures at least 52 - AP News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVTY2aFM3VW5meWcteXJPMXRRbWZJSXRxYVRMVjVTQlpreFdkQ2hOT2tBMVRvUzJIS1VvM3BXSkwzd3dwQXhEY1h1aGNrbzdwTE93M0JoOXUzZmlIaUJlLXZ3UWh1T3FyUi0tdVJXeDdnMlNFVHdFYkNnMXJzQkd4cTRjNjNuSlh5Tkw1dmR3dkRjenpqaEtZM1pFS0FqWEh6Z2poaFkzNjJtdGI2bWpZZW9ybGtNNUk?oc=5",
+      "source": "AP News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVTY2aFM3VW5meWcteXJPMXRRbWZJSXRxYVRMVjVTQlpreFdkQ2hOT2tBMVRvUzJIS1VvM3BXSkwzd3dwQXhEY1h1aGNrbzdwTE93M0JoOXUzZmlIaUJlLXZ3UWh1T3FyUi0tdVJXeDdnMlNFVHdFYkNnMXJzQkd4cTRjNjNuSlh5Tkw1dmR3dkRjenpqaEtZM1pFS0FqWEh6Z2poaFkzNjJtdGI2bWpZZW9ybGtNNUk?oc=5"
+      },
+      "published": "2026-12-15T16:23:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.784517592592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "4d84eb184510c826063cf5f5"
+      ]
+    },
+    {
+      "id": "5fb4be021de0de2e818c28cb",
+      "title": "Drone attack in southwestern Colombia injures at least 60 - Toronto Star",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSDBwdWVZUFNXRVZ1YTVkV3pPeVBtX1JPcE9BdVNsLTZNTXFVYnNRbmg5NGEtWDVkWXNwR0t5YWkxakZnTGdVVUdOQ0pEajR5Q0RNb1lBaUxwN0liWU9ZWnFNclkzakVMYkRhM2ZKUV80WkZGQlVHUG5wYlZxT2FKX1VqYjR3YnkzS0FVNUtOWkRXVXBOTmkwZ252c0VGRDJqc2pNTnFJOXJEY08yX0cxSWZWUDlQNTFrQWF6clBNWVFRcnBMdE5BX0tBMGlvTkpoVW10elVqWlNQSHQzMG4yd2pyM3pkZw?oc=5",
+      "source": "Toronto Star",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSDBwdWVZUFNXRVZ1YTVkV3pPeVBtX1JPcE9BdVNsLTZNTXFVYnNRbmg5NGEtWDVkWXNwR0t5YWkxakZnTGdVVUdOQ0pEajR5Q0RNb1lBaUxwN0liWU9ZWnFNclkzakVMYkRhM2ZKUV80WkZGQlVHUG5wYlZxT2FKX1VqYjR3YnkzS0FVNUtOWkRXVXBOTmkwZ252c0VGRDJqc2pNTnFJOXJEY08yX0cxSWZWUDlQNTFrQWF6clBNWVFRcnBMdE5BX0tBMGlvTkpoVW10elVqWlNQSHQzMG4yd2pyM3pkZw?oc=5"
+      },
+      "published": "2026-12-15T16:20:45.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.781392592592592,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "1acbcf9dede0450e82c7d755",
+      "title": "俄称克里米亚大桥遭袭 多地遭无人机袭击 - TDM",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sSE1KcE83WTh6OTRNaVZBX1BfdlJYSmJYQmM0Si1mQmo5cWY5Y2QySnB0NzhvQTNSUXlibGhiemozTk1Wd3E4WWtORmlxV2FDWHVpN1NMYVhTU3diVl8w?oc=5",
+      "source": "TDM",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sSE1KcE83WTh6OTRNaVZBX1BfdlJYSmJYQmM0Si1mQmo5cWY5Y2QySnB0NzhvQTNSUXlibGhiemozTk1Wd3E4WWtORmlxV2FDWHVpN1NMYVhTU3diVl8w?oc=5"
+      },
+      "published": "2026-12-15T16:13:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 14.771786111111112,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "856a80f7068777b399ab775f",
       "title": "More than 50 injured in Inzá drone attack - Antigua News",
@@ -40,7 +512,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.851047407407407,
+        "timeliness": 14.757897222222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -82,7 +554,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.828547407407406,
+        "timeliness": 14.735397222222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -129,7 +601,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.81887148148148,
+        "timeliness": 14.725721296296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -171,7 +643,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.809565925925927,
+        "timeliness": 14.71641574074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -213,7 +685,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.809079814814815,
+        "timeliness": 14.71592962962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -255,7 +727,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.789658518518518,
+        "timeliness": 14.696508333333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -302,7 +774,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.78602425925926,
+        "timeliness": 14.692874074074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -350,7 +822,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.762783518518518,
+        "timeliness": 14.669633333333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -397,584 +869,12 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.731834444444445,
+        "timeliness": 14.63868425925926,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "e0f694a9b66a7de04801e0cd",
-      "title": "一架俄罗斯无人机袭击了尼古拉耶夫州的一个村庄，一名13 岁的男孩受伤 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0tMN0t3MmE0anVNRzhFLUNRVkU4SGZNdmJQUWN6YTljZzltZDlueG9nMXBPSlRETmZ4Si0wLUp2V3k1enhjektCdlRCZGtTcXZNYkEwNERVY1ROTnJQY3FtcFBaeFViLXRwejdFbUJfbkxJYnFkcjR6anZrOEJwV3lCYm1LOXZqeXZUeG8wcmhZRGNIRnpTdVpxT0tZaEhhdVBsRzFLODhsRm94bGc?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0tMN0t3MmE0anVNRzhFLUNRVkU4SGZNdmJQUWN6YTljZzltZDlueG9nMXBPSlRETmZ4Si0wLUp2V3k1enhjektCdlRCZGtTcXZNYkEwNERVY1ROTnJQY3FtcFBaeFViLXRwejdFbUJfbkxJYnFkcjR6anZrOEJwV3lCYm1LOXZqeXZUeG8wcmhZRGNIRnpTdVpxT0tZaEhhdVBsRzFLODhsRm94bGc?oc=5"
-      },
-      "published": "2026-12-15T14:21:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.708223333333333,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "6131ffca2541b0218ac562c3",
-      "title": "Sudan: Woman Killed, Several Injured in RSF Drone Attack on Khartoum – Medics - Medafrica Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcU1ZeGVNSl9reVF0TUtqaHZsX01JUG95YkVBUmhoaEN1SEVQa0FnbjdSSTIxMldwTUQ5UzQzWnBhZTJnRGVkMjBydVN3eFNMUVpOQmd4V1pDdXY1SVpWY0lhRjJ0dDYwbTVWemcwME5zcm9GclFob1pfVk80UEZHWVh0NHlrbkhSZG1oanlKMWNXWTBfTHdqYlBCSUpLX0I1LUpvQ2VMUUZuMVpzY3ZBSw?oc=5",
-      "source": "Medafrica Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcU1ZeGVNSl9reVF0TUtqaHZsX01JUG95YkVBUmhoaEN1SEVQa0FnbjdSSTIxMldwTUQ5UzQzWnBhZTJnRGVkMjBydVN3eFNMUVpOQmd4V1pDdXY1SVpWY0lhRjJ0dDYwbTVWemcwME5zcm9GclFob1pfVk80UEZHWVh0NHlrbkhSZG1oanlKMWNXWTBfTHdqYlBCSUpLX0I1LUpvQ2VMUUZuMVpzY3ZBSw?oc=5"
-      },
-      "published": "2026-12-15T14:11:10.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.694565925925925,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "e5423b80a7e8a381da4ba1c2",
-        "b7ea4c69121afc011e30a30f",
-        "62ff51cd194d8fdabde2f3fa",
-        "429baaa21b604ec526e681d1",
-        "b577dac14030582200322ee4",
-        "94fda3374a7b633324b058ea",
-        "de07c475438fe3129cf76851",
-        "fb497f4d2ac63e9c7d1c119d",
-        "d3a645dc604288573c78e91b",
-        "376a0ad83aa0a767df835a2c",
-        "1d3558805a0226bc76154ea5",
-        "91c57762af2ba1bc88c1045d",
-        "c3e496e41d31c5c6d86175ac",
-        "593fce9d6b7abe8d1a932f1c",
-        "7fe9d60caa519bc40474ecb2",
-        "734ad285cc997a10b8e387e4",
-        "10049b73893592730f3554ab",
-        "d31d72cee805916b6b420307"
-      ]
-    },
-    {
-      "id": "a5017a6be78d73d010be4b41",
-      "title": "无人机袭击伊拉克巴士拉石油港附近油轮——Cyprus Mail - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZno5Rk1qdWJodkhqT2Q4QjFqZkZORk5UY1c2SDRwT1B4ajU2TWw5cEFTR013N0o0eC0yT0U4QzY1QWVMbzY3OW5GcEdGeUdsV3kyTDBVRl9QZGVyUVRHWTl2OERWeFE4V1lHdzZ2WC1kNG8xTVdRUXZSQThBNG9fclJEal9NdnJJd1JnUW1ReXlScGlFOWdhdWFnSkZuVGp2Y0hj?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZno5Rk1qdWJodkhqT2Q4QjFqZkZORk5UY1c2SDRwT1B4ajU2TWw5cEFTR013N0o0eC0yT0U4QzY1QWVMbzY3OW5GcEdGeUdsV3kyTDBVRl9QZGVyUVRHWTl2OERWeFE4V1lHdzZ2WC1kNG8xTVdRUXZSQThBNG9fclJEal9NdnJJd1JnUW1ReXlScGlFOWdhdWFnSkZuVGp2Y0hj?oc=5"
-      },
-      "published": "2026-12-15T13:25:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.630445555555557,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "61ca35f7873f11e6f9aab431",
-      "title": "Petrochemical News - Saudi Arabia’s crude oil output falls over 10% in November amid escalating Houthi attacks - Polymerupdate",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZ212MDB3V2pWVlBTdnowc0w3R09PMW5mMnloVnE4UExKM1RKUHZkV1M3REIzbjdsc2lGMFppS0k0VU95amhIOVNDTU1BVUdrWXFyUHB0TVJMOUFPejNZR0V0NFduQnNlV0VBeg?oc=5",
-      "source": "Polymerupdate",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZ212MDB3V2pWVlBTdnowc0w3R09PMW5mMnloVnE4UExKM1RKUHZkV1M3REIzbjdsc2lGMFppS0k0VU95amhIOVNDTU1BVUdrWXFyUHB0TVJMOUFPejNZR0V0NFduQnNlV0VBeg?oc=5"
-      },
-      "published": "2026-12-15T12:25:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.54713537037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "d09efe16a90bc9766db50a55"
-      ],
-      "similarHeadlineIds": [
-        "d09efe16a90bc9766db50a55",
-        "9ec54b3bf8e2cd4b9ac31461"
-      ]
-    },
-    {
-      "id": "d09efe16a90bc9766db50a55",
-      "title": "Petrochemical News - Saudi Arabia’s crude oil output falls over 10% in November amid escalating Houthi attacks - Polymerupdate",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRVF1RzdNX2RJeXhDZFhQUy1CZklpbE8wdDlkRkJZaFdlZTlycFhPSWlJU0VPM0J6NUItel9acnpNWWRGbks1Zzg4UUhlU1luSVdwV3hvakZBd1J3U2hj?oc=5",
-      "source": "Polymerupdate",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRVF1RzdNX2RJeXhDZFhQUy1CZklpbE8wdDlkRkJZaFdlZTlycFhPSWlJU0VPM0J6NUItel9acnpNWWRGbks1Zzg4UUhlU1luSVdwV3hvakZBd1J3U2hj?oc=5"
-      },
-      "published": "2026-12-15T12:25:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.54713537037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "61ca35f7873f11e6f9aab431"
-      ],
-      "similarHeadlineIds": [
-        "9ec54b3bf8e2cd4b9ac31461",
-        "61ca35f7873f11e6f9aab431"
-      ]
-    },
-    {
-      "id": "e0d8b223c28a337469aa3f7e",
-      "title": "Massive drone attack kills two in Moscow - New Age BD",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96Yk1tNjA3TDFxU2JFRTZRNWdheEJlR2JtNzJKWEF3ekluWmRMU240VEptVjlicXJwTTBOQWg0djN1OU1wQ1NIc050U3VsRFFKWXFrOXRKYi1RZFgtUkJocmd2cHdXWnhkYS0w?oc=5",
-      "source": "New Age BD",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96Yk1tNjA3TDFxU2JFRTZRNWdheEJlR2JtNzJKWEF3ekluWmRMU240VEptVjlicXJwTTBOQWg0djN1OU1wQ1NIc050U3VsRFFKWXFrOXRKYi1RZFgtUkJocmd2cHdXWnhkYS0w?oc=5"
-      },
-      "published": "2026-12-15T12:20:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.540167777777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "2e53ccf73a2d1a3626b65984",
-      "title": "一架俄罗斯无人机袭击了乌克兰南部乌克兰能源公司的维修队 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENMenVzZUt2WjhnZi1fTzlFTjBTOVBkUG9CeEJVVFRHRDhuOWlSX0MzUU8wQnVGSTZxX0ZXbUVvU3BFdEJwUjkweFM5M0pFb19oQjlrU3RlX1FTLU9lS2s0LTRRRXZkbkNTcHY3eEhtMkhCd28xdkdlMFM5Y3Z3SVk0d3BZUjB6VHNMYVhLbklValVZd2VMUDRWZ2hGcnc?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENMenVzZUt2WjhnZi1fTzlFTjBTOVBkUG9CeEJVVFRHRDhuOWlSX0MzUU8wQnVGSTZxX0ZXbUVvU3BFdEJwUjkweFM5M0pFb19oQjlrU3RlX1FTLU9lS2s0LTRRRXZkbkNTcHY3eEhtMkhCd28xdkdlMFM5Y3Z3SVk0d3BZUjB6VHNMYVhLbklValVZd2VMUDRWZ2hGcnc?oc=5"
-      },
-      "published": "2026-12-15T12:13:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.530445555555556,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "3c05904b6ddc65cef9866efb",
-        "6296b66ea08c60e6e8b0bcd3",
-        "59bc79e9ea154543b8e74623",
-        "505874482f7679bc1a9b8fba",
-        "0d3da6136ad1191144cfbcc9",
-        "573a26cbaad91834f0228ea7",
-        "a5aa3be023252b04203458fd",
-        "4ce600845c2c64032edd2c4a",
-        "9f1af5e05f3f431992d874ab",
-        "c5811d622bce3fef225cdade",
-        "c11adf333af617dc6357f011",
-        "05661b6e6ac49eedf4f1141a",
-        "c157447c971b949b607bc5f3",
-        "f7dcbcda077c000dc87b9b10",
-        "a99d6f9c2bd6980468ee0fc5",
-        "f8c1b7565e480c8957982bef",
-        "705cf2736c05c26ab8b9ced6",
-        "eb521e5f65c0109d343b7d77",
-        "d3716ff34299e62c3619dfe1",
-        "82d721a165805eb990c593cb",
-        "80903f66af106c19d09e4a00",
-        "005d71086e4a152c0c34e4fc",
-        "48ab7c1ec10301415166e111",
-        "73450ccf091ce34198c50e58",
-        "ccd6b30a15927580e9d9c6a9",
-        "79097ee5d5537c71b09b123f",
-        "22deee8f6e82a517fe6695cb",
-        "54c3442aed9c39e5282c45f9",
-        "9b6c1f4ed1bdbb3afe8b605d",
-        "697bc0590d052216ecd92fe4",
-        "efe585841b13cf39444228c0",
-        "0d86c8289dbe2f3e84dfa214",
-        "a8eaa33826192147a838dbcc",
-        "133eb69f280e8aa23bc804ee",
-        "88d10a7ca51853c9e37fe04a",
-        "0b1950c04e0d3e95bbb4b967",
-        "9b3c7f09deec9a2d3f5bd7fa",
-        "6ead2a25c2617cc171ba7944",
-        "6696f16e8f1d93437c4f197d",
-        "92fdf86fde6318e3c21610e0",
-        "65eab017408d64f50a93b047",
-        "58bbf900771fe301f5caf06f",
-        "d11db1eba98ee7fb02597a27",
-        "1ff148ff35f20eafc756dbc1",
-        "107a19a53e94da2c4336bd30",
-        "9cead5f5d98f32521e3b6b51",
-        "51cef01ce71dcba14662f220",
-        "3bf575d8ae82cf1bfbe2bfad",
-        "60e828d8224350292b00b123",
-        "55e592b3aa05443ce4d4dd49",
-        "cbc28df2698c486f26f0a701",
-        "072948c813f0e94e72087c51",
-        "59faa76eef7af6096a5cf18b",
-        "7fe5645ae371318848e4b46d",
-        "63f8b48161481bef1c13a208",
-        "8bffa1f7d3ff6bd2eaa065fb",
-        "46eb8d24c77c9e668dc45f21",
-        "b4b7cbb1cfeca947288e6152",
-        "ac8e8313945cb826555be267",
-        "c34ced55d9b736bc0ecc62e8",
-        "7fd6fcee8b45cda2dd2e5597",
-        "0c31889fdf647558d3e59069"
-      ]
-    },
-    {
-      "id": "f4db8c043762f142490928ba",
-      "title": "Iran Claims Two Oil Tankers Disabled in Mine Explosions in Strait of Hormuz - Aik News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9scElMYW5IYTg5VlZGb09lQnhRLVdwMHhneWVKSlFpSlVld1RodGtDNksxVnFGR1RUMHVVTFZCN1BTR1o0RU94djVzanBTRi1M?oc=5",
-      "source": "Aik News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9scElMYW5IYTg5VlZGb09lQnhRLVdwMHhneWVKSlFpSlVld1RodGtDNksxVnFGR1RUMHVVTFZCN1BTR1o0RU94djVzanBTRi1M?oc=5"
-      },
-      "published": "2026-12-15T12:02:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.515862222222221,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "08660847c55d3de6e771f926",
-      "title": "Russia Launches Drone Strikes on Three Cargo Ships in the Black Sea Near Odesa - BGNES",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmpYZlBudzItXzJ2ajRXdHloM0Noa1FJN1QxR1NfblZjSVNLMUlWbHVyb0V5UWQ4VUZwM3RidmkzM0pLb0thdlROczBVUElJUWtFS1I4aXNtSDYzZk4yWUl3NFNhWHo4N2gwam8xR1l0aXJRSEtfY01zc2ppUG1oSzk5TWxGLVRlaTR0djhqN0V3VFVzQXRWV0thZmZHVHZMZUZYa0N5Qll2cHl6X1E?oc=5",
-      "source": "BGNES",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmpYZlBudzItXzJ2ajRXdHloM0Noa1FJN1QxR1NfblZjSVNLMUlWbHVyb0V5UWQ4VUZwM3RidmkzM0pLb0thdlROczBVUElJUWtFS1I4aXNtSDYzZk4yWUl3NFNhWHo4N2gwam8xR1l0aXJRSEtfY01zc2ppUG1oSzk5TWxGLVRlaTR0djhqN0V3VFVzQXRWV0thZmZHVHZMZUZYa0N5Qll2cHl6X1E?oc=5"
-      },
-      "published": "2026-12-13T11:47:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.494843703703703,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "81e8ff20aa10a8d6bcbf5d03"
-      ],
-      "similarHeadlineIds": [
-        "81e8ff20aa10a8d6bcbf5d03"
-      ]
-    },
-    {
-      "id": "81e8ff20aa10a8d6bcbf5d03",
-      "title": "Russia Launches Drone Strikes on Three Cargo Ships in the Black Sea Near Odesa - BGNES",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUxucE5ldnVQWXVZV0dnekxCblp1eTZkWVdsTUw0WWhsamd2TldvNlk0MktTZWxsX3pwbDRkSVJWWEV4aEdlZUc2SU9OUmlwUXZLQjdJaWJuOG9aQlFkQnMwT05XbnF0ekxGX3BJSDNxUzc2aFZCODZWaXNLYW85VlhrN0JJOHQtYmwxaVVyeW9vVi1HcmgyeENpclV3Z1Jid256VkhqT05Bckx6MG40?oc=5",
-      "source": "BGNES",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUxucE5ldnVQWXVZV0dnekxCblp1eTZkWVdsTUw0WWhsamd2TldvNlk0MktTZWxsX3pwbDRkSVJWWEV4aEdlZUc2SU9OUmlwUXZLQjdJaWJuOG9aQlFkQnMwT05XbnF0ekxGX3BJSDNxUzc2aFZCODZWaXNLYW85VlhrN0JJOHQtYmwxaVVyeW9vVi1HcmgyeENpclV3Z1Jid256VkhqT05Bckx6MG40?oc=5"
-      },
-      "published": "2026-12-13T11:47:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.494843703703703,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "08660847c55d3de6e771f926"
-      ],
-      "similarHeadlineIds": [
-        "08660847c55d3de6e771f926"
-      ]
-    },
-    {
-      "id": "650b4ee61138cb873cf192a8",
-      "title": "US Special Forces to Get Helsing HX-2 Strike Drones in First US Order - The Defense Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmhpNUZBbU9HNElDc2tlYnlUVnQ0N1JkS1VGeDlZTG1TSURUWDhTdUFqQUgtNDdZblF6cjJhZjN5UlJLbnl4dzEwQjRmaDNmYjJ2V2JvdXpMZC1EZC1PZ0l5R1Y1cV9xWXZiVDNETVJJMnFnNHZEVmJtNXhwSE84Rm9nUnNLUGljbWM2TXFLZkRRV0dsYTV3QUQxLUd5TEN0cVdQUXFqTUthRDRl?oc=5",
-      "source": "The Defense Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmhpNUZBbU9HNElDc2tlYnlUVnQ0N1JkS1VGeDlZTG1TSURUWDhTdUFqQUgtNDdZblF6cjJhZjN5UlJLbnl4dzEwQjRmaDNmYjJ2V2JvdXpMZC1EZC1PZ0l5R1Y1cV9xWXZiVDNETVJJMnFnNHZEVmJtNXhwSE84Rm9nUnNLUGljbWM2TXFLZkRRV0dsYTV3QUQxLUd5TEN0cVdQUXFqTUthRDRl?oc=5"
-      },
-      "published": "2026-12-13T11:13:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.447158518518519,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
         "drone-attack-lead"
       ]
     }
