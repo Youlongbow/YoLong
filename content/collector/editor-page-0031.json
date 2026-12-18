@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50308844128",
+  "collectionRunId": "50318528492",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T13:53:03.917137+00:00",
+  "collectionObservedAt": "2026-12-18T14:46:40.606267+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T14:26:24.378Z",
+  "generated": "2026-12-18T14:51:09.272Z",
   "page": 31,
-  "pages": 1790,
+  "pages": 1796,
   "queue": [
     {
       "id": "7281047c4f3d2a12d103e87a",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.811605462962962,
+        "timeliness": 19.77713550925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.796327685185187,
+        "timeliness": 19.76185773148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.791350833333333,
+        "timeliness": 19.75688087962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -166,7 +166,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.79128138888889,
+        "timeliness": 19.756811435185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -208,7 +208,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.78938324074074,
+        "timeliness": 19.754913287037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -250,7 +250,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.746327685185186,
+        "timeliness": 19.71185773148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -279,6 +279,7 @@
         "f8c1b7565e480c8957982bef",
         "705cf2736c05c26ab8b9ced6",
         "d3716ff34299e62c3619dfe1",
+        "2f55a350acc66d33a5ec8483",
         "efaaa024fbc52686f131b36a",
         "29f0065b0f7bc7cc8956d753",
         "f058316b5a793ee9d7e1d5f9",
@@ -328,7 +329,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.730586944444443,
+        "timeliness": 19.69611699074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -370,7 +371,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.717207314814814,
+        "timeliness": 19.682737361111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -411,7 +412,49 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.714938796296295,
+        "timeliness": 19.680468842592592,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "8582aa72948ee03f8496f28e",
+      "title": "Conflict escalates in Hormuz, 6 oil tankers attacked - Pamfleti",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTlwekxGYWdWellWeFZRQmtHWV9Db2V0c1BNZFVOX1dmVnNVcEI1QnBnU0loR2JBbTRBaFpaSEFiM2t2ZGh5eURBTUdycGlKZ2tLVTBuclh4dmN4cHJtNll4ZWxsamtZcHRrU1J5amJUbnVLazhwRkU5b1BaUThPX3dQYVBpcXA3SU03c2FRS2pVTHFsUGpVYkduNy1TVWFY?oc=5",
+      "source": "Pamfleti",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTlwekxGYWdWellWeFZRQmtHWV9Db2V0c1BNZFVOX1dmVnNVcEI1QnBnU0loR2JBbTRBaFpaSEFiM2t2ZGh5eURBTUdycGlKZ2tLVTBuclh4dmN4cHJtNll4ZWxsamtZcHRrU1J5amJUbnVLazhwRkU5b1BaUThPX3dQYVBpcXA3SU03c2FRS2pVTHFsUGpVYkduNy1TVWFY?oc=5"
+      },
+      "published": "2026-12-18T10:52:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 19.668802175925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -453,7 +496,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.66438324074074,
+        "timeliness": 19.629913287037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -495,7 +538,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.654661018518517,
+        "timeliness": 19.620191064814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -543,7 +586,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.654661018518517,
+        "timeliness": 19.620191064814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -591,7 +634,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.644961944444443,
+        "timeliness": 19.61049199074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -601,23 +644,23 @@
       ]
     },
     {
-      "id": "6e6cb97efec6d295564cc651",
-      "title": "Oil prices set for 5% weekly gain as Iran attacks raise supply concerns - Businessamlive",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGNmZ2g4TkU3Z0pVOWtUdUVZa2xSdE1xWWZKbG85anFnSExBUVZYemhjdV9NZ01mVzV6NFRQRTJLLUFGb1VkWWxkbl9kQm5TMFpUWWdjVWlUWkZtMFVIYUlkaUI2THpLLVZiRU14dDZCWWVhNWFYNTR6QlY1TGtzSTVjTnQ3SE9pNFlEcE9oTGdVa1JWeUdJc05WanAyN0k?oc=5",
-      "source": "Businessamlive",
+      "id": "6af05c51cd6c1f1ec0240d97",
+      "title": "Yemeni Forces Say Jizan Strike Killed Saudi Soldiers in Six Saudi Operations: who 8 outlets blamed - NewsCord",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQlhxR0VTVEJQaW1KblpwNXlNX3djTXpzMk02dWdBWDVVd1NrNDNUbk1ZLTRpVzUtbHROSm1IRGY0czB2WkxyZjA2UXdqcjFiWm5ESGtuMmpUV3k3QmJ5eFV2cTNjZkRYNWNjWUw5b24yR0JWQUQtd3dfekZoT0pIQlAwamZfWjFLbDFObm03dUdNejY1RzVFdjdqZGRWcXN1N1NsaGRTSWlaVm9Xamo0U0ZPSmpXNlhJTDZxZjhUTG5WUzZBS1ZadU1BYnNGeHBDdXhELThpbElFUlB3N21zZkxXMzA?oc=5",
+      "source": "NewsCord",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGNmZ2g4TkU3Z0pVOWtUdUVZa2xSdE1xWWZKbG85anFnSExBUVZYemhjdV9NZ01mVzV6NFRQRTJLLUFGb1VkWWxkbl9kQm5TMFpUWWdjVWlUWkZtMFVIYUlkaUI2THpLLVZiRU14dDZCWWVhNWFYNTR6QlY1TGtzSTVjTnQ3SE9pNFlEcE9oTGdVa1JWeUdJc05WanAyN0k?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQlhxR0VTVEJQaW1KblpwNXlNX3djTXpzMk02dWdBWDVVd1NrNDNUbk1ZLTRpVzUtbHROSm1IRGY0czB2WkxyZjA2UXdqcjFiWm5ESGtuMmpUV3k3QmJ5eFV2cTNjZkRYNWNjWUw5b24yR0JWQUQtd3dfekZoT0pIQlAwamZfWjFLbDFObm03dUdNejY1RzVFdjdqZGRWcXN1N1NsaGRTSWlaVm9Xamo0U0ZPSmpXNlhJTDZxZjhUTG5WUzZBS1ZadU1BYnNGeHBDdXhELThpbElFUlB3N21zZkxXMzA?oc=5"
       },
-      "published": "2026-12-18T08:48:11.000Z",
+      "published": "2026-12-16T08:38:35.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 55,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -632,34 +675,34 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 10,
-        "timeliness": 19.531304537037038,
+        "impact": 15,
+        "timeliness": 15.48350125,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "industry"
+        "operational-disruption"
       ]
     },
     {
-      "id": "54701c8eb8d20271d02ba587",
-      "title": "Oil Prices Set for Weekly Gains of More Than 5% as Iran's Tanker Attacks Raise Supply Fears - newsnote",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkREb01kSlpBa05YdFNxTk1TNl9JNDZVVG44UUZNZ1NKcGJ4cllnQ0Rhak1aNVd1MUQ4MDkwZTZib0UwWDRSZUdhcHJ2Z0h6S3RoYUNBVng0akpETGlrMGUxbWd2VG5UWmpjVmZZX1VkZldCekhzS2FtOTNIaFlhei10bHZUVnQzQW9xdUJrRGhSMUR2Z2tCSE0xUkc1M2UxdTlNZjVBajhIcHlyOEJweXRKZw?oc=5",
-      "source": "newsnote",
+      "id": "7c7dabcf7e1105647e929a8d",
+      "title": "Atomic Eagle strikes ‘strongest’ uranium hit at Chisebuka - Mining.com.au",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDdSNnVqSWdxOXZqSmlhekw1enBhOHNrc0RjajRyUTI1NUhoYzlVSlBTM1lsSFc0UXFaeEFoWi14THdFaU04eURtNnpzV0hoamNseXBzVUl2aS1DNXFGWGtIQ2llaU11cTQ1MGFjU1VHQkFmbzNDeGhpdHNQM2lVVl93eVo?oc=5",
+      "source": "Mining.com.au",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkREb01kSlpBa05YdFNxTk1TNl9JNDZVVG44UUZNZ1NKcGJ4cllnQ0Rhak1aNVd1MUQ4MDkwZTZib0UwWDRSZUdhcHJ2Z0h6S3RoYUNBVng0akpETGlrMGUxbWd2VG5UWmpjVmZZX1VkZldCekhzS2FtOTNIaFlhei10bHZUVnQzQW9xdUJrRGhSMUR2Z2tCSE0xUkc1M2UxdTlNZjVBajhIcHlyOEJweXRKZw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDdSNnVqSWdxOXZqSmlhekw1enBhOHNrc0RjajRyUTI1NUhoYzlVSlBTM1lsSFc0UXFaeEFoWi14THdFaU04eURtNnpzV0hoamNseXBzVUl2aS1DNXFGWGtIQ2llaU11cTQ1MGFjU1VHQkFmbzNDeGhpdHNQM2lVVl93eVo?oc=5"
       },
-      "published": "2026-12-18T08:46:24.000Z",
+      "published": "2026-12-16T08:28:50.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 55,
       "priority": "P2",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -673,98 +716,14 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 19.528827685185185,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 15.469959583333335,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "60534c90a15c501f249063b9",
-      "title": "Oil prices head for 5% weekly gain amid Iran’s attacks — The National - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWlFMbnl4R1pIVDRpTkZkZUJMTUc3c25VejVscjZWeVRGdThZd3JOdzdQWFpFLVVHRWZJcC1QRzdKU2ppSHI5ME5IQkFzUWZZYWMwYVZJTFlzaUNYUHdzcU1rUjJ4ZTVrT0RxV01yMTJZYUlCbEJRZWhGM3JxSERXTUJKSzBQbjhEdHgzZVdnWlF0ems3dHJxV1NIQ1FicllFMWtiN0dZQnZ4ZDI5bHY3QVcweE85UmxIUElJ?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWlFMbnl4R1pIVDRpTkZkZUJMTUc3c25VejVscjZWeVRGdThZd3JOdzdQWFpFLVVHRWZJcC1QRzdKU2ppSHI5ME5IQkFzUWZZYWMwYVZJTFlzaUNYUHdzcU1rUjJ4ZTVrT0RxV01yMTJZYUlCbEJRZWhGM3JxSERXTUJKSzBQbjhEdHgzZVdnWlF0ems3dHJxV1NIQ1FicllFMWtiN0dZQnZ4ZDI5bHY3QVcweE85UmxIUElJ?oc=5"
-      },
-      "published": "2026-12-18T08:42:06.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 19.522855462962962,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "47a53ce08b104f79635804f6",
-      "title": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks - The National",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlU4TDdtM25MblZiejFvM0lPN0tTcVNTR3ljQVRUWEZvQ0d2TXBHRVBfNjlDYmZKdVhNTEZHdTdtc0FiOEZSOXFPRjVMNWJVWk1qaTBidHVnMVJUTElPQVNRRG9DMEdoSEd5c29USlFEbFJtMVV5WFpvaGF2WjloOTVfdHdNclhLZzlFdG15S2VjUkNZLVBJUVo1WTY3QlRwaGJTU181akY0WWR4VjU1Z3VqblU2cXlvYlREZlJNb3Q4aHhENUtrQ1FmdHppVm1NVjJHRw?oc=5",
-      "source": "The National",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlU4TDdtM25MblZiejFvM0lPN0tTcVNTR3ljQVRUWEZvQ0d2TXBHRVBfNjlDYmZKdVhNTEZHdTdtc0FiOEZSOXFPRjVMNWJVWk1qaTBidHVnMVJUTElPQVNRRG9DMEdoSEd5c29USlFEbFJtMVV5WFpvaGF2WjloOTVfdHdNclhLZzlFdG15S2VjUkNZLVBJUVo1WTY3QlRwaGJTU181akY0WWR4VjU1Z3VqblU2cXlvYlREZlJNb3Q4aHhENUtrQ1FmdHppVm1NVjJHRw?oc=5"
-      },
-      "published": "2026-12-18T08:41:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 19.52250824074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
+        "operational-disruption",
         "industry"
       ]
     },
@@ -801,7 +760,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.46438324074074,
+        "timeliness": 15.429913287037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -843,7 +802,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 15.423063796296297,
+        "timeliness": 15.388593842592591,
         "focus": 0,
         "sourceReliability": null
       },
@@ -885,13 +844,56 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.408573055555555,
+        "timeliness": 15.374103101851851,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "50ac89a5e9c2c17b931125d7",
+      "title": "China Delivers Long Range Recon-Strike Drones with Air-to-Air Missile Capabilities to Ethiopia - Military Watch Magazine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2lrMHdRNjZEd3I1QTYzcTFmQU9JYzJHRFRVT2xBLTZmU2VUY2drSTU5RVIzT015TVJyYU1Kb3ZsWkkwNmtuck54RGhnQ3liM0g1RllUVW1vaThHQV9DZ1pTVUVnRUVBTGtzZXNZcFNLU0k1ZUhsTDNvZEh1MFNMTU5lSkdHUGJ6V1h5ZENGRzByVzUwM3RuaGwwN3I?oc=5",
+      "source": "Military Watch Magazine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2lrMHdRNjZEd3I1QTYzcTFmQU9JYzJHRFRVT2xBLTZmU2VUY2drSTU5RVIzT015TVJyYU1Kb3ZsWkkwNmtuck54RGhnQ3liM0g1RllUVW1vaThHQV9DZ1pTVUVnRUVBTGtzZXNZcFNLU0k1ZUhsTDNvZEh1MFNMTU5lSkdHUGJ6V1h5ZENGRzByVzUwM3RuaGwwN3I?oc=5"
+      },
+      "published": "2026-12-16T07:14:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 15.366186435185185,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "chinese-interest",
+        "drone-attack-lead"
       ]
     }
   ]
