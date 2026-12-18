@@ -1,9 +1,9 @@
 {
-  "collectionRunId": "50402166190",
+  "collectionRunId": "50410434739",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T22:33:25.799577+00:00",
+  "collectionObservedAt": "2026-12-18T23:30:10.881442+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T23:12:04.598Z",
+  "generated": "2026-12-18T23:33:47.249Z",
   "cohort": "rolling",
   "page": 11,
   "pages": 219,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.611333240740741,
+        "timeliness": 14.581040416666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -64,7 +64,7 @@
       "published": "2026-12-16T05:13:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -83,13 +83,55 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.502259166666665,
+        "timeliness": 14.47196634259259,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "89e24e34a728b5ac70d90611",
+      "title": "Iran threatens to strike oil terminals across Middle East - Modern Ghana",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CblQ0Tlc2WEVRSU1vUTVWaWdRV3pPNUJFVFVOSWlVLUwxczVTSWg2TWhOdTBGY1pyX1RRTTNMNUpYZGgwYnFfS1VIZHp1dE5qVWtDck5MN1dTR2xlc0xaS9IBXEFVX3lxTFBBSjlnTndNWEtXT1RuMWgtOGJtSTJXX0JSRlpmRGdxb3NyOE54Sk80UjF4NkpKZ2tZbzR2R01oeUlSYWhpb24za2lWNkkwa09xT0M3TjlvZjZFVVg4?oc=5",
+      "source": "Modern Ghana",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CblQ0Tlc2WEVRSU1vUTVWaWdRV3pPNUJFVFVOSWlVLUwxczVTSWg2TWhOdTBGY1pyX1RRTTNMNUpYZGgwYnFfS1VIZHp1dE5qVWtDck5MN1dTR2xlc0xaS9IBXEFVX3lxTFBBSjlnTndNWEtXT1RuMWgtOGJtSTJXX0JSRlpmRGdxb3NyOE54Sk80UjF4NkpKZ2tZbzR2R01oeUlSYWhpb24za2lWNkkwa09xT0M3TjlvZjZFVVg4?oc=5"
+      },
+      "published": "2026-12-16T04:41:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 14.42823949074074,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -125,7 +167,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.448671203703704,
+        "timeliness": 14.41837837962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -183,7 +225,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.414759166666666,
+        "timeliness": 14.384466342592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -238,7 +280,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.38485175925926,
+        "timeliness": 14.354558935185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -280,7 +322,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.295407314814813,
+        "timeliness": 14.26511449074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -290,20 +332,20 @@
       ]
     },
     {
-      "id": "afec67a519706b8723aadf71",
-      "title": "Ukraine Strikes Russian Oil Facility as Allies Defend Crimea - bsinews.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BLWs4TTFhWDM0RlNUNUdrTVJYeUowZi1KbUZZUmR4M1NqMDNSUWI1NE5OSlZ4QkRhaDFsMk50MnlENlpWblVLaXlhbEhCNGlPUERuNzRVOVI1ckxjS2pNM09TVWhDZWc1V0E?oc=5",
-      "source": "bsinews.id",
+      "id": "591b67ec9c30859da7fa26fa",
+      "title": "Oil jumps 4% as tanker attacks fuel supply fears - The Star",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkZpNDJPdy15ZkxGR012enJVM283cUh6WHFRMkYtd1pvSFFIdnZSdk9xUi1vNjhUU19iR3lWR3JkaHFYQjNPbkFya1hMbk5jd1UyeEtGNklHdU9mNzVIX3pLOXNsbTc0RGZRTlhGbFZjMF9lOTU2WXBSQ3U1ZmRRbzEtNHpYdElUQklEUGJ0RExRNjk0Mnkxb3FB?oc=5",
+      "source": "The Star",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BLWs4TTFhWDM0RlNUNUdrTVJYeUowZi1KbUZZUmR4M1NqMDNSUWI1NE5OSlZ4QkRhaDFsMk50MnlENlpWblVLaXlhbEhCNGlPUERuNzRVOVI1ckxjS2pNM09TVWhDZWc1V0E?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkZpNDJPdy15ZkxGR012enJVM283cUh6WHFRMkYtd1pvSFFIdnZSdk9xUi1vNjhUU19iR3lWR3JkaHFYQjNPbkFya1hMbk5jd1UyeEtGNklHdU9mNzVIX3pLOXNsbTc0RGZRTlhGbFZjMF9lOTU2WXBSQ3U1ZmRRbzEtNHpYdElUQklEUGJ0RExRNjk0Mnkxb3FB?oc=5"
       },
-      "published": "2026-12-15T23:21:00.000Z",
+      "published": "2026-12-17T23:28:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 54,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -320,60 +362,15 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 14.013370277777778,
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.992799675925927,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
+        "violent-incident",
         "industry"
-      ]
-    },
-    {
-      "id": "20fb2d4b4ab4ffa1585c801c",
-      "title": "Ukraine Strikes Russian Oil Facility as Crimea Summit Backs Sovereignty - Demokratis.co.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WNU0tRGg0Q3U0V1VKS3QxdHVpN1JZMzZEMFBObmZ1U25uYm5mTmFtN3F3YTh3TktpcVV3UGNPMFBJWEVHdFRyUHJBbFVrQVBja0J2eHNVUDhlTXNNcmtfUFRCOFpKSGlLeEVhcjVrUGdDR202?oc=5",
-      "source": "Demokratis.co.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WNU0tRGg0Q3U0V1VKS3QxdHVpN1JZMzZEMFBObmZ1U25uYm5mTmFtN3F3YTh3TktpcVV3UGNPMFBJWEVHdFRyUHJBbFVrQVBja0J2eHNVUDhlTXNNcmtfUFRCOFpKSGlLeEVhcjVrUGdDR202?oc=5"
-      },
-      "published": "2026-12-15T23:16:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 14.006425833333335,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "ea687e3e412c83751494a85c"
       ]
     },
     {
@@ -409,7 +406,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.90883324074074,
+        "timeliness": 17.878540416666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -451,7 +448,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.849018425925927,
+        "timeliness": 17.818725601851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -497,7 +494,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.8024675,
+        "timeliness": 17.772174675925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -539,7 +536,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.767027685185184,
+        "timeliness": 17.73673486111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -581,7 +578,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.718925833333333,
+        "timeliness": 17.68863300925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -623,7 +620,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.661032314814815,
+        "timeliness": 17.63073949074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -665,7 +662,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.630083240740742,
+        "timeliness": 17.599790416666668,
         "focus": 0,
         "sourceReliability": null
       },
@@ -707,7 +704,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.62506009259259,
+        "timeliness": 17.594767268518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -749,7 +746,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.584898055555556,
+        "timeliness": 17.55460523148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -786,6 +783,7 @@
         "c2886508baff04bb949f9b02",
         "82d721a165805eb990c593cb",
         "80903f66af106c19d09e4a00",
+        "47b2d19c235a61d9b4030a35",
         "7d1a019efb6d2e1550467be9",
         "2f55a350acc66d33a5ec8483",
         "efaaa024fbc52686f131b36a",
@@ -842,7 +840,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.559157314814815,
+        "timeliness": 17.52886449074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -879,6 +877,7 @@
         "c2886508baff04bb949f9b02",
         "82d721a165805eb990c593cb",
         "80903f66af106c19d09e4a00",
+        "47b2d19c235a61d9b4030a35",
         "7d1a019efb6d2e1550467be9",
         "2f55a350acc66d33a5ec8483",
         "efaaa024fbc52686f131b36a",
@@ -900,48 +899,6 @@
         "cbc28df2698c486f26f0a701",
         "072948c813f0e94e72087c51",
         "63ce2e44613b51cce4c68c9c"
-      ]
-    },
-    {
-      "id": "a2aac9943352f891d100b1d3",
-      "title": "Oil Climbs as Persian Gulf Tanker Attacks Shift Market Focus - Dosya Haber",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWlJNklMVzBhVkpBaUVfcjNPZE9Fb2l4WjZ4UnVYQ1oyMjUzdUVaUGpYTzBQZFZNUzFuekNTcXlRZ2VaUlk4MzdMOGxEYVpVYk8tZVBYazByMU5kSnc1VjFXVnhRdGVxN3JxbjRpSWJrck5rMlFhZEpuMWxjS050SmRNR2R0RmZHQ1lwbDZCSVh2UUNreGNxaGhqN2RxaGxsaHZsTlp3?oc=5",
-      "source": "Dosya Haber",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWlJNklMVzBhVkpBaUVfcjNPZE9Fb2l4WjZ4UnVYQ1oyMjUzdUVaUGpYTzBQZFZNUzFuekNTcXlRZ2VaUlk4MzdMOGxEYVpVYk8tZVBYazByMU5kSnc1VjFXVnhRdGVxN3JxbjRpSWJrck5rMlFhZEpuMWxjS050SmRNR2R0RmZHQ1lwbDZCSVh2UUNreGNxaGhqN2RxaGxsaHZsTlp3?oc=5"
-      },
-      "published": "2026-12-17T17:29:23.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 17.525013796296296,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     },
     {
@@ -976,12 +933,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.563833240740742,
+        "timeliness": 16.533540416666668,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "a2aac9943352f891d100b1d3",
+      "title": "Oil Climbs as Persian Gulf Tanker Attacks Shift Market Focus - Dosya Haber",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWlJNklMVzBhVkpBaUVfcjNPZE9Fb2l4WjZ4UnVYQ1oyMjUzdUVaUGpYTzBQZFZNUzFuekNTcXlRZ2VaUlk4MzdMOGxEYVpVYk8tZVBYazByMU5kSnc1VjFXVnhRdGVxN3JxbjRpSWJrck5rMlFhZEpuMWxjS050SmRNR2R0RmZHQ1lwbDZCSVh2UUNreGNxaGhqN2RxaGxsaHZsTlp3?oc=5",
+      "source": "Dosya Haber",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWlJNklMVzBhVkpBaUVfcjNPZE9Fb2l4WjZ4UnVYQ1oyMjUzdUVaUGpYTzBQZFZNUzFuekNTcXlRZ2VaUlk4MzdMOGxEYVpVYk8tZVBYazByMU5kSnc1VjFXVnhRdGVxN3JxbjRpSWJrck5rMlFhZEpuMWxjS050SmRNR2R0RmZHQ1lwbDZCSVh2UUNreGNxaGhqN2RxaGxsaHZsTlp3?oc=5"
+      },
+      "published": "2026-12-17T17:29:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.494720972222222,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     }
   ]

@@ -1,9 +1,9 @@
 {
-  "collectionRunId": "50402166190",
+  "collectionRunId": "50410434739",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T22:33:25.799577+00:00",
+  "collectionObservedAt": "2026-12-18T23:30:10.881442+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T23:12:04.598Z",
+  "generated": "2026-12-18T23:33:47.249Z",
   "cohort": "rolling",
   "page": 22,
   "pages": 219,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.2230925,
+        "timeliness": 14.192799675925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -86,7 +86,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.206425833333334,
+        "timeliness": 14.17613300925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -128,7 +128,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.164134166666667,
+        "timeliness": 14.133841342592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,13 +170,95 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.117861018518518,
+        "timeliness": 14.087568194444444,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "53c761d8398085090b0f6510",
+      "title": "Russian Strike Damages Dnipro Cathedral, School, Injures 3 - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kT0dBeHBpTmdCT2E4ZkUyanJ6aVJKaEZYWmlvcVBfU0llRGVSdlRwTHFJNm1qZjMxbUtsTTJfMnFKRGdGVl9Bd2Vpaw?oc=5",
+      "source": "Kyiv Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kT0dBeHBpTmdCT2E4ZkUyanJ6aVJKaEZYWmlvcVBfU0llRGVSdlRwTHFJNm1qZjMxbUtsTTJfMnFKRGdGVl9Bd2Vpaw?oc=5"
+      },
+      "published": "2026-12-17T23:29:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 48,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.994813564814816,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "0727b23c189a03d08c1a0b2c",
+      "title": "Russian strikes cause outages in seven Ukrainian regions and halt industrial operations. - Ukraine Business News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZtQ0hHMmlrOEpUdVdRSGNBZUpuY3lROUJYMi1JQU9QMGw4SGhqdi1yV181NDFRc2hYQXFUOHpkaUlHWmtmUWllZi1IenB5X3hhWUVHVnVWTmVCT2VrRUlmVkdySnBReWhWa1A1bmg5THhUS19SSXUwV1BMRTJ6MV9lUHBlcWhnM2JpMVYzRnBLQXlGcmFfWktYM2xlcUpKRzlfX3FSUE3SAbABQVVfeXFMUGhzUVVuOXJnUWFvX1hJTW9YdWlxMjhzN3ZIc2l6X0NqTEhza1habG9hT01XTGNDX0FxMnFOR1poazNWUEJwUHNuZmNmcWJQT1JwWWc5cjVNaWI2T21EQXhlQzBWaDctY0RybXp4WWI2T2l2Q0dWYU1pUU9vYmFDaURSbk4zTDJfOXc3UjNCcjNxM3dkbFFRRHlpZG5ZVGNHZVVJRWl1ZkVMZXlfdmNFMEk?oc=5",
+      "source": "Ukraine Business News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZtQ0hHMmlrOEpUdVdRSGNBZUpuY3lROUJYMi1JQU9QMGw4SGhqdi1yV181NDFRc2hYQXFUOHpkaUlHWmtmUWllZi1IenB5X3hhWUVHVnVWTmVCT2VrRUlmVkdySnBReWhWa1A1bmg5THhUS19SSXUwV1BMRTJ6MV9lUHBlcWhnM2JpMVYzRnBLQXlGcmFfWktYM2xlcUpKRzlfX3FSUE3SAbABQVVfeXFMUGhzUVVuOXJnUWFvX1hJTW9YdWlxMjhzN3ZIc2l6X0NqTEhza1habG9hT01XTGNDX0FxMnFOR1poazNWUEJwUHNuZmNmcWJQT1JwWWc5cjVNaWI2T21EQXhlQzBWaDctY0RybXp4WWI2T2l2Q0dWYU1pUU9vYmFDaURSbk4zTDJfOXc3UjNCcjNxM3dkbFFRRHlpZG5ZVGNHZVVJRWl1ZkVMZXlfdmNFMEk?oc=5"
+      },
+      "published": "2026-12-17T23:14:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 48,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.97437375,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -212,7 +294,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.973300833333333,
+        "timeliness": 17.94300800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -253,7 +335,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.775870277777777,
+        "timeliness": 17.745577453703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -300,7 +382,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.775870277777777,
+        "timeliness": 17.745577453703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -347,7 +429,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.72135638888889,
+        "timeliness": 17.691063564814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -388,7 +470,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.718925833333333,
+        "timeliness": 17.68863300925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -429,7 +511,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.70374064814815,
+        "timeliness": 17.673447824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -470,7 +552,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.660152685185185,
+        "timeliness": 17.62985986111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -517,7 +599,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.597675833333334,
+        "timeliness": 17.56738300925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -558,7 +640,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.53760638888889,
+        "timeliness": 17.507313564814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -598,7 +680,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.535800833333333,
+        "timeliness": 17.50550800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -626,7 +708,7 @@
       "published": "2026-12-17T17:15:01.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 48,
+      "score": 47,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -645,7 +727,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.505060092592593,
+        "timeliness": 17.47476726851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -667,7 +749,7 @@
       "published": "2026-12-17T17:14:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 48,
+      "score": 47,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -686,7 +768,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.503648055555555,
+        "timeliness": 17.47335523148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -733,7 +815,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.47718972222222,
+        "timeliness": 17.446896898148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -774,89 +856,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.442814722222224,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "d0dea2c4399a1dd110ccd004",
-      "title": "Kenya Aviation workers threaten Christmas travel disruption over stalled labour agreements - Mjengo Hub",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb2c3cFVEZE45ZnFXMlc1d0hPalpfeUFWdUlQZy1zSU45S3FtSzF4V2lySHRUSUxLUEFhcUZ6alJvaDdpXzBDZlBrUlRsa2NjbDdIcXdBLXZRREpBMXFHcVlPMXBVUDg1ZFlQV3EwY0V2ZGhsTjZzY29WUng5YnBEUFpYYk1JcDgzSDZySWlROVpYNW5wU1V0S0tqb1BkM0ZGNkdZeEJpcWNyMFJET0Zja0tmVzhlZ01zbUViZUFRY3B4RExhYW0xcWYxRkw4OHB6Q0RQSE5rLU0?oc=5",
-      "source": "Mjengo Hub",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb2c3cFVEZE45ZnFXMlc1d0hPalpfeUFWdUlQZy1zSU45S3FtSzF4V2lySHRUSUxLUEFhcUZ6alJvaDdpXzBDZlBrUlRsa2NjbDdIcXdBLXZRREpBMXFHcVlPMXBVUDg1ZFlQV3EwY0V2ZGhsTjZzY29WUng5YnBEUFpYYk1JcDgzSDZySWlROVpYNW5wU1V0S0tqb1BkM0ZGNkdZeEJpcWNyMFJET0Zja0tmVzhlZ01zbUViZUFRY3B4RExhYW0xcWYxRkw4OHB6Q0RQSE5rLU0?oc=5"
-      },
-      "published": "2026-12-17T16:21:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.430731388888887,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "102d0784bdfcb7ad1619a41a",
-      "title": "Mexico and Arizona Strike New Deal to Boost US Chip Industry - Newsweek",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDVsZnRXTGRXSU9NQlpZUk5CY1lSS2k4Q2lfYVpUUWxyTEJibFE2UDNfVkNIN19ETmxuWDgzUExZZVh3MVk3M3RJU3ZsS2NHSkhRZjBUdFVfOUMweWdSTlZXRmcwZFZ2eTVnUUlCaXBuNWUwRU1tazZybHRxclIzLWY3ZUZpQng4YThjb3d2clJkQzZ1cklpYTZB?oc=5",
-      "source": "Newsweek",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDVsZnRXTGRXSU9NQlpZUk5CY1lSS2k4Q2lfYVpUUWxyTEJibFE2UDNfVkNIN19ETmxuWDgzUExZZVh3MVk3M3RJU3ZsS2NHSkhRZjBUdFVfOUMweWdSTlZXRmcwZFZ2eTVnUUlCaXBuNWUwRU1tazZybHRxclIzLWY3ZUZpQng4YThjb3d2clJkQzZ1cklpYTZB?oc=5"
-      },
-      "published": "2026-12-17T16:13:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 47,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.418925833333333,
+        "timeliness": 17.41252189814815,
         "focus": 0,
         "sourceReliability": null
       },
