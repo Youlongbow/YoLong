@@ -3,51 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T19:43:49.361720+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T19:48:58.010Z",
+  "generated": "2026-12-18T19:54:39.225Z",
   "page": 302,
   "pages": 1822,
   "queue": [
-    {
-      "id": "9da0342c820a0ce79f03450d",
-      "title": "Ukraine, European Commission coordinating efforts to safeguard food security amid Russia's naval blockade – Zelenskyy - Interfax-Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uakx3emxydWFBT3NBYWVYZlBtSGM4SWpDVllxRzA3NU5RckRKSktmVlR2NUVTc1JfSmM1MTlqU2I3VWNfVDh6VV9MZXAzSjZ1NGJWNnh5QnI2U3JxSVJ5SW1zeVg5RFnSAWdBVV95cUxNbmpMd3pscnVhQU9zQWFlWGZQbUhjOElqQ1ZZcUcwNzVOUXJESkpLZlZUdjVFU3NSX0pjNTE5alNiN1VjX1Q4elVfTGVwM0o2dTRiVjZ4eUJyNlNycUlSeUltc3lYOURZ?oc=5",
-      "source": "Interfax-Ukraine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uakx3emxydWFBT3NBYWVYZlBtSGM4SWpDVllxRzA3NU5RckRKSktmVlR2NUVTc1JfSmM1MTlqU2I3VWNfVDh6VV9MZXAzSjZ1NGJWNnh5QnI2U3JxSVJ5SW1zeVg5RFnSAWdBVV95cUxNbmpMd3pscnVhQU9zQWFlWGZQbUhjOElqQ1ZZcUcwNzVOUXJESkpLZlZUdjVFU3NSX0pjNTE5alNiN1VjX1Q4elVfTGVwM0o2dTRiVjZ4eUJyNlNycUlSeUltc3lYOURZ?oc=5"
-      },
-      "published": "2026-12-04T17:06:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
     {
       "id": "2ba1cf3303a29be222c0ca11",
       "title": "Malian Armed Forces and Russian Africa Corps carry out airstrikes on militants in two regions - Maliweb",
@@ -863,6 +822,46 @@
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "52ef375b51d7813038a7bc43",
+      "title": "Two Alleged State-Backed Group Members Killed in Balochistan",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/two-alleged-state-backed-group-members-killed-in-balochistan/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/two-alleged-state-backed-group-members-killed-in-balochistan/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-04T11:02:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
       ]
     }
   ]

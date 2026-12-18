@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T19:43:49.361720+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T19:48:58.010Z",
+  "generated": "2026-12-18T19:54:39.225Z",
   "cohort": "rolling",
   "page": 12,
   "pages": 220,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.696957939814816,
+        "timeliness": 17.688824097222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.689457939814815,
+        "timeliness": 17.681324097222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.66237460648148,
+        "timeliness": 17.65424076388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.655823680555557,
+        "timeliness": 17.647689837962965,
         "focus": 0,
         "sourceReliability": null
       },
@@ -212,7 +212,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.655823680555557,
+        "timeliness": 17.647689837962965,
         "focus": 0,
         "sourceReliability": null
       },
@@ -257,7 +257,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.623092199074073,
+        "timeliness": 17.61495835648148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -299,7 +299,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.61154127314815,
+        "timeliness": 17.603407430555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -341,7 +341,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.556657013888888,
+        "timeliness": 17.548523171296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -383,55 +383,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.55154127314815,
+        "timeliness": 17.543407430555554,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "17dbc2234217f86ad5c4370a",
-      "title": "Houthi attack targets power plant in Jazan as Saudi energy infrastructure comes under fire - International Business Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16cWM5WmdJbUZnQjcwLUl0Rm42akhKSmlFMjRTV1F5RkdvTWFGSmZZakNta2VLM19ubUU2Vmo2bFJyWEhjNlRQbkhvWjlUMUpUTWFEdUxKem53U1hHS1BPSTktT3hNai11bXFv?oc=5",
-      "source": "International Business Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16cWM5WmdJbUZnQjcwLUl0Rm42akhKSmlFMjRTV1F5RkdvTWFGSmZZakNta2VLM19ubUU2Vmo2bFJyWEhjNlRQbkhvWjlUMUpUTWFEdUxKem53U1hHS1BPSTktT3hNai11bXFv?oc=5"
-      },
-      "published": "2026-12-17T13:51:36.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 17.504689421296295,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     },
     {
@@ -466,12 +424,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.845985717592594,
+        "timeliness": 16.837851875,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "17dbc2234217f86ad5c4370a",
+      "title": "Houthi attack targets power plant in Jazan as Saudi energy infrastructure comes under fire - International Business Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16cWM5WmdJbUZnQjcwLUl0Rm42akhKSmlFMjRTV1F5RkdvTWFGSmZZakNta2VLM19ubUU2Vmo2bFJyWEhjNlRQbkhvWjlUMUpUTWFEdUxKem53U1hHS1BPSTktT3hNai11bXFv?oc=5",
+      "source": "International Business Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16cWM5WmdJbUZnQjcwLUl0Rm42akhKSmlFMjRTV1F5RkdvTWFGSmZZakNta2VLM19ubUU2Vmo2bFJyWEhjNlRQbkhvWjlUMUpUTWFEdUxKem53U1hHS1BPSTktT3hNai11bXFv?oc=5"
+      },
+      "published": "2026-12-17T13:51:36.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.496555578703703,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -507,7 +507,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.47936534722222,
+        "timeliness": 17.47123150462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -549,7 +549,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.451286643518518,
+        "timeliness": 17.443152800925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -591,7 +591,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.442351458333334,
+        "timeliness": 17.434217615740742,
         "focus": 0,
         "sourceReliability": null
       },
@@ -633,7 +633,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.435360717592594,
+        "timeliness": 17.427226875,
         "focus": 0,
         "sourceReliability": null
       },
@@ -675,7 +675,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.428856087962963,
+        "timeliness": 17.42072224537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -717,7 +717,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.38841627314815,
+        "timeliness": 17.380282430555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -759,7 +759,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.375337569444444,
+        "timeliness": 17.36720372685185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -801,7 +801,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.370661643518517,
+        "timeliness": 17.362527800925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -906,7 +906,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.370059791666666,
+        "timeliness": 17.361925949074074,
         "focus": 10,
         "sourceReliability": null
       },
