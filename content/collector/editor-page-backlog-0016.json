@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50318528492",
+  "collectionRunId": "50328530710",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T14:46:40.606267+00:00",
+  "collectionObservedAt": "2026-12-18T15:39:31.003548+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T15:21:18.672Z",
+  "generated": "2026-12-18T15:43:39.125Z",
   "cohort": "backlog",
   "page": 16,
-  "pages": 1498,
+  "pages": 1501,
   "queue": [
     {
       "id": "a320b485bb953fe4557f13f1",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.336519305555555,
+        "timeliness": 11.305530046296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.270593379629629,
+        "timeliness": 11.239604120370371,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,56 +127,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.149922083333333,
+        "timeliness": 11.118932824074074,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b20deaee985ebecdbe583276",
-      "title": "Guji drone strike: residents say army drone killed four from one family in Oromia’s Uraga district - Mereja",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5",
-      "source": "Mereja",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5"
-      },
-      "published": "2026-12-13T21:30:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 61,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 10.512908194444444,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -222,6 +179,49 @@
       ]
     },
     {
+      "id": "b20deaee985ebecdbe583276",
+      "title": "Guji drone strike: residents say army drone killed four from one family in Oromia’s Uraga district - Mereja",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5",
+      "source": "Mereja",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5"
+      },
+      "published": "2026-12-13T21:30:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 10.481918935185185,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
       "id": "c478ee18b55f65acd0fb4b9f",
       "title": "Ukraine strikes drone factories and an oil refinery in Russia - BurgasMedia",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTlhdktEU2QwLXk4T0F0bWlobUFkWFEwRFBfMG1idVllbTJ4NDRlTTRacjUwMmt4elIzaHphLWRlcHZkbkNjMlJkV1VjbDNydXdKU0dkTm1COGNkd3hXdnFXVnZNNWRtSi1VMGxMcHFaangzZnNKVlNnTEpRZ2lLbm5FZ002Ykl1SXZTdDYtbUowNGh4cUNzWnI4b1N2Qk5UaVE3VXNsRmczX2R3M3NzeDBfbmRVVmNZM2c2WDYySdIBxAFBVV95cUxNaFdQVV9SYjBac2x0WThBejhteGVSYkhtdzYyOV9RZk01U3ZkMFgyQ0prNFdteWhjTThiN3NxaGtzUGxpdWc2Ylh6WldlcEtTR3hhZ1M1T2hfV3VWNndOdHN6WlpOZVhGM19qaFhqUHJhVmhEYlF2X01WQUdGb3VSZ2Y5d3VCU3loVG9WSnJSUUZOVUhuYmZ3U3QwOXdqUXhvbExRNnhHSlRpbnhFZkZLU2czUWk1ZjlvTS1BOWU3R1FXa3kx?oc=5",
@@ -254,7 +254,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.113209120370371,
+        "timeliness": 10.082219861111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -297,7 +297,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.029528564814814,
+        "timeliness": 9.998539305555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -340,7 +340,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.747398935185185,
+        "timeliness": 9.716409675925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -383,7 +383,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.604366527777778,
+        "timeliness": 9.573377268518518,
         "focus": 10,
         "sourceReliability": null
       },
@@ -431,7 +431,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.603185972222223,
+        "timeliness": 9.572196712962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -479,7 +479,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.603185972222223,
+        "timeliness": 9.572196712962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -527,7 +527,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.603185972222223,
+        "timeliness": 9.572196712962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -575,7 +575,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 4.829297083333332,
+        "timeliness": 4.798307824074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -620,7 +620,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.911033194444446,
+        "timeliness": 13.880043935185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -661,7 +661,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.763278564814815,
+        "timeliness": 13.732289305555554,
         "focus": 0,
         "sourceReliability": null
       },
@@ -702,7 +702,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.395431342592593,
+        "timeliness": 9.364442083333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -745,7 +745,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 4.005871157407407,
+        "timeliness": 3.9748818981481477,
         "focus": 0,
         "sourceReliability": null
       },
@@ -790,7 +790,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.733232268518517,
+        "timeliness": 3.7022430092592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -832,7 +832,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 12.658834120370372,
+        "timeliness": 12.627844861111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -875,7 +875,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 8.397746157407406,
+        "timeliness": 8.366756898148148,
         "focus": 10,
         "sourceReliability": null
       },
