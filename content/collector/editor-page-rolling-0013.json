@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T17:37:00.177530+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T17:41:27.488Z",
+  "generated": "2026-12-18T18:10:06.564Z",
   "cohort": "rolling",
   "page": 13,
-  "pages": 222,
+  "pages": 220,
   "queue": [
     {
       "id": "bc8fbdf2d1cab868e6f45ce2",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.552225671296295,
+        "timeliness": 17.51257300925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.54754974537037,
+        "timeliness": 17.507897083333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -188,7 +188,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.546947893518517,
+        "timeliness": 17.507295231481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -205,6 +205,46 @@
       ]
     },
     {
+      "id": "58d40f3c8ab90f9ad356c55e",
+      "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
+      "discoveryUrl": "https://www.dawn.com/news/2051847/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051847/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-17T05:57:20.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 16.983221157407407,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
       "id": "573a26cbaad91834f0228ea7",
       "title": "Ukraine attacks Russia's Ryazan refinery, says crude units hit - Quantum Commodity Intelligence",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3k0M0ZaZkJSSjA2QWFOMTlTZlpBcmg0Zm5DNXFKRTBUMzBlbGZrMmlNcFVYOHdzbGk3R1g5ZXNaV0lmOG5kbW40ZnBNTncyeUM5SlZOQ2xKUFBOaEx5QmhvR0xQMm1xNkxwYnRRMWlHYVNRVHpZQTlHbkFjYlBwWUtBTUQ3SnVSNG9VcXB6Z0xjeldTRF9MX2tuX3l3d01HZW1lZDBTYw?oc=5",
@@ -218,7 +258,7 @@
       "published": "2026-12-17T11:58:38.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 53,
+      "score": 52,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -237,7 +277,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.524679375,
+        "timeliness": 17.485026712962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -309,7 +349,7 @@
       "published": "2026-12-17T11:57:55.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 53,
+      "score": 52,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -328,7 +368,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.52368400462963,
+        "timeliness": 17.484031342592594,
         "focus": 10,
         "sourceReliability": null
       },
@@ -338,46 +378,6 @@
       ],
       "similarHeadlineIds": [
         "3a901e9e3f9ff97d53432084"
-      ]
-    },
-    {
-      "id": "58d40f3c8ab90f9ad356c55e",
-      "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
-      "discoveryUrl": "https://www.dawn.com/news/2051847/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051847/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T05:57:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.022873819444445,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "operational-disruption"
       ]
     },
     {
@@ -413,7 +413,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.474401597222222,
+        "timeliness": 17.434748935185183,
         "focus": 0,
         "sourceReliability": null
       },
@@ -455,7 +455,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.463035856481483,
+        "timeliness": 17.423383194444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -497,7 +497,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.445003449074076,
+        "timeliness": 17.405350787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -587,7 +587,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.44382289351852,
+        "timeliness": 17.40417023148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -629,7 +629,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.442364560185187,
+        "timeliness": 17.402711898148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -671,7 +671,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.44180900462963,
+        "timeliness": 17.402156342592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -713,7 +713,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.414424745370372,
+        "timeliness": 17.374772083333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -755,7 +755,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.406484930555557,
+        "timeliness": 17.366832268518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -797,7 +797,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.406484930555557,
+        "timeliness": 17.366832268518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -845,7 +845,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.406484930555557,
+        "timeliness": 17.366832268518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -893,7 +893,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.40470252314815,
+        "timeliness": 17.36504986111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -935,7 +935,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.372989560185186,
+        "timeliness": 17.333336898148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -986,7 +986,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.371832152777777,
+        "timeliness": 17.332179490740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1028,7 +1028,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.34606826388889,
+        "timeliness": 17.306415601851853,
         "focus": 10,
         "sourceReliability": null
       },
