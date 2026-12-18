@@ -3,51 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T22:33:25.799577+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T22:37:55.884Z",
+  "generated": "2026-12-18T22:43:55.994Z",
   "page": 300,
   "pages": 1836,
   "queue": [
-    {
-      "id": "6c9ffd21d19177c154721002",
-      "title": "Standard Chartered mobile banking service restored after 21-hour disruption - 联合早报",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGZUU1dmaHNzTkxqSndsM2VQb0dpMkVtejFRaVZOblhqam40RzFtWS1vWDFnbGJVOWtzU21vMXIzOHdGYklabm4tUHpnZ25ZTFJsanJEakRlMXlKTkF6NWV4RXQtdldYWEt4dXh0OGZEb2JZQVEzRk85QzdiUmg2Z3hPYk5PUnFtVlJwMkdhNGpDbGJKWFA4bWI0aUZFWWtxdE1iaS0zUU5rNlI2dGMzR0VvUjI4TDdaRHJF?oc=5",
-      "source": "联合早报",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGZUU1dmaHNzTkxqSndsM2VQb0dpMkVtejFRaVZOblhqam40RzFtWS1vWDFnbGJVOWtzU21vMXIzOHdGYklabm4tUHpnZ25ZTFJsanJEakRlMXlKTkF6NWV4RXQtdldYWEt4dXh0OGZEb2JZQVEzRk85QzdiUmg2Z3hPYk5PUnFtVlJwMkdhNGpDbGJKWFA4bWI0aUZFWWtxdE1iaS0zUU5rNlI2dGMzR0VvUjI4TDdaRHJF?oc=5"
-      },
-      "published": "2026-12-06T05:18:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
     {
       "id": "be51d39928f0a0de29e759c2",
       "title": "‘Will Sink The US Fleet’: IRGC Navy Chief Vows To Smash Blockade And Crush America, Israel - The Times of India",
@@ -898,6 +857,46 @@
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "0dfaaf9271c582ed19533746",
+      "title": "Five Killed in Three Shootings Across Balochistan",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/five-killed-in-three-shootings-across-balochistan/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/five-killed-in-three-shootings-across-balochistan/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T18:12:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
       ]
     }
   ]

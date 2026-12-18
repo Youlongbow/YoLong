@@ -3,50 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T22:33:25.799577+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T22:37:55.884Z",
+  "generated": "2026-12-18T22:43:55.994Z",
   "page": 286,
   "pages": 1836,
   "queue": [
-    {
-      "id": "c9e23c3e0e98eb4a9e806a92",
-      "title": "2 killed, 10 injured as bus plunges into ravine in KP's Haripur",
-      "discoveryUrl": "https://www.dawn.com/news/2049621/2-killed-10-injured-as-bus-plunges-into-ravine-in-kps-haripur",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2049621/2-killed-10-injured-as-bus-plunges-into-ravine-in-kps-haripur",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-07T06:29:13.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
     {
       "id": "8ffc0627ecd3622d0acee5e3",
       "title": "2 killed as Karachi witnesses first spell of winter rainfall",
@@ -865,7 +825,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.98787652777778,
+        "timeliness": 19.97946423611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -906,7 +866,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.986279305555556,
+        "timeliness": 19.97786701388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -947,7 +907,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 19.95859412037037,
+        "timeliness": 19.950181828703705,
         "focus": 0,
         "sourceReliability": null
       },
@@ -987,12 +947,53 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.951279305555556,
+        "timeliness": 19.94286701388889,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "be92d5ba311e4ec8d79153ca",
+      "title": "Man in court over alleged gold digging near railway line - Herald.co.zw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlNkOF9DeVN6X25kcGRON2FyZy03V1kwM3FKRWhObGVTSkU3NGh0ZHFwRURQVWtxYm9EM21aQ3dqbDVDRGVqQnBNUTZTdkNQS2stVWhWWi1Sc2dlVmJDT04waHRiWVFXYU82VG4tQl9pWHVTakNWLUl1QXhtdEh2aHctMEFkelhTUWtMSElFWWpVdw?oc=5",
+      "source": "Herald.co.zw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlNkOF9DeVN6X25kcGRON2FyZy03V1kwM3FKRWhObGVTSkU3NGh0ZHFwRURQVWtxYm9EM21aQ3dqbDVDRGVqQnBNUTZTdkNQS2stVWhWWi1Sc2dlVmJDT04waHRiWVFXYU82VG4tQl9pWHVTakNWLUl1QXhtdEh2aHctMEFkelhTUWtMSElFWWpVdw?oc=5"
+      },
+      "published": "2026-12-18T22:01:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 19.94221886574074,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]
