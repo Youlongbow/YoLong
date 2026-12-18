@@ -1,24 +1,25 @@
 {
-  "collectionRunId": "50219273205",
+  "collectionRunId": "50226961647",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T03:45:11.073175+00:00",
+  "collectionObservedAt": "2026-12-18T04:47:01.702381+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T03:53:23.999Z",
+  "generated": "2026-12-18T04:50:44.470Z",
   "cohort": "backlog",
   "page": 70,
-  "pages": 1432,
+  "pages": 1435,
   "queue": [
     {
-      "id": "3e02f75d92416a536c6cb06b",
-      "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
-      "discoveryUrl": "https://www.dawn.com/news/2050781/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say",
-      "source": "DAWN",
+      "id": "ea5ca90ba16e6b3f8b25fb45",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Trentonian",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWDRDQ1NRWGFDUV85dU1za1JtdDRLNTZPUk5xcUFzRHJkUW9UNV80eVZBMVc4X1VCcG1uNi05X0hGTEVza1dSVXk5blV4SU40V2h5Z21qemdXRko4VDRoRm5DZFExWElUY2tSWjBDX2d3V0V1Z1FHTUVESllMQ0k?oc=5",
+      "source": "Trentonian",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050781/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWDRDQ1NRWGFDUV85dU1za1JtdDRLNTZPUk5xcUFzRHJkUW9UNV80eVZBMVc4X1VCcG1uNi05X0hGTEVza1dSVXk5blV4SU40V2h5Z21qemdXRko4VDRoRm5DZFExWElUY2tSWjBDX2d3V0V1Z1FHTUVESllMQ0k?oc=5"
       },
-      "published": "2026-12-12T15:19:08.000Z",
+      "published": "2026-12-10T22:28:22.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 45,
@@ -27,25 +28,431 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 8.953105671296298,
-        "focus": 0,
-        "sourceReliability": 6
+        "timeliness": 5.469650671296295,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "operational-disruption"
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "8097542939c83a0d41aac042",
+        "617ceda47f7d6fc347ac7e86",
+        "ed86e8d5ec7c15a831d8f936",
+        "f7e169325fc6f12d2bafadca",
+        "f8365be0e33de054e7b0d0f6",
+        "b996750a6a932f5e6f07d347",
+        "7da35a6a416444fe18e68170",
+        "662935dc84bc04d03ded1559",
+        "6b81134d75c82bf76ee03567",
+        "6cba9545397606a84e9e346c",
+        "cbcf74cf49970c7e9cc7eac0",
+        "140ee2dc77eea20ef9d2b806",
+        "3c859bb98516d0a63d6e3801",
+        "4ee9ccdbe387edbfb72f1f7d",
+        "7d2214908d08bda98f4bb5b4",
+        "9d0ac57461e02332672fb14f",
+        "a4403926e081eaffb05f709c",
+        "e04b518bea9b32d0f0579b48",
+        "e6c330ecd7ba41be252de8df",
+        "1100efdc3913d86c4f1faaba",
+        "1f522d5acaddb6c5d3f7a99e",
+        "21df109bdabe1f4adcf28911",
+        "2880905e8f89a452867cffcc",
+        "63ef43f5fc9608de920e4248",
+        "a4b70e9a753ee652ed8e3a52",
+        "ac807a5d9ed2bb0472da8bb0",
+        "b1f25bea8d667d2808f6a277"
+      ]
+    },
+    {
+      "id": "9033b20cab57343cbb4801c2",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - ABC News - Breaking News, Latest News and Videos",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHo0aVVlR3VnUFRMWUNKUlRTTUxieFEzR3h3bmE1dG8wUE1ETThTRFFDaFpUY0lrRHJtMTFFUEVod1BRMjE2TGZKbGU0dkdUTGV1X3BQZUc4ME5NMmxuQlFpMUhnSlo4cTBidEgxUXFVZTdRTHktU3E3eXkzZnhhaTQ2MWFzZWQ4a3NuSnlXMmxmTFBLNmFuUThqTmpLMTJi0gGmAUFVX3lxTE5GQjRTQmpEcnpwTjRQZmNpYnF6MWllMjV6UERVR2Rxek84amFlSnptaDZaMzBWN3A4cWFITmlGbzNTSGV4bUlYa1FPSUZJRFFzYXI2bFNqblZ4UEM4eTJVZ3ZrQ1NzTkxiS1lBS2ZrOU1XV21wc2J2aWdjQmprdVhIQ1NCc3hRZngtTXN3bEljWUlPcWhDSFllc29NcWptSVNSRU44R3c?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHo0aVVlR3VnUFRMWUNKUlRTTUxieFEzR3h3bmE1dG8wUE1ETThTRFFDaFpUY0lrRHJtMTFFUEVod1BRMjE2TGZKbGU0dkdUTGV1X3BQZUc4ME5NMmxuQlFpMUhnSlo4cTBidEgxUXFVZTdRTHktU3E3eXkzZnhhaTQ2MWFzZWQ4a3NuSnlXMmxmTFBLNmFuUThqTmpLMTJi0gGmAUFVX3lxTE5GQjRTQmpEcnpwTjRQZmNpYnF6MWllMjV6UERVR2Rxek84amFlSnptaDZaMzBWN3A4cWFITmlGbzNTSGV4bUlYa1FPSUZJRFFzYXI2bFNqblZ4UEM4eTJVZ3ZrQ1NzTkxiS1lBS2ZrOU1XV21wc2J2aWdjQmprdVhIQ1NCc3hRZngtTXN3bEljWUlPcWhDSFllc29NcWptSVNSRU44R3c?oc=5"
+      },
+      "published": "2026-12-10T22:25:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.465067337962964,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "b1f25bea8d667d2808f6a277"
+      ]
+    },
+    {
+      "id": "b996750a6a932f5e6f07d347",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Saratogian",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0bUkxemR4eTczeENFaV9veFZMX003U1JmdEZiZnRudlc3ZF9lT2wyU1ZFZ0VZcDlrS2ZQNGRidFBUSFlCWnFGQTZQQXcwdkwyRDU2YThIY0k2SmllUWY2a2loVzhVOEdvMXdROEpUcnFucWo5by04aWJGRjBSYzg?oc=5",
+      "source": "Saratogian",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0bUkxemR4eTczeENFaV9veFZMX003U1JmdEZiZnRudlc3ZF9lT2wyU1ZFZ0VZcDlrS2ZQNGRidFBUSFlCWnFGQTZQQXcwdkwyRDU2YThIY0k2SmllUWY2a2loVzhVOEdvMXdROEpUcnFucWo5by04aWJGRjBSYzg?oc=5"
+      },
+      "published": "2026-12-10T22:19:58.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.45798400462963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "8097542939c83a0d41aac042",
+        "617ceda47f7d6fc347ac7e86",
+        "ed86e8d5ec7c15a831d8f936",
+        "ea5ca90ba16e6b3f8b25fb45",
+        "f7e169325fc6f12d2bafadca",
+        "cbcf74cf49970c7e9cc7eac0",
+        "e04b518bea9b32d0f0579b48",
+        "e6c330ecd7ba41be252de8df",
+        "f8365be0e33de054e7b0d0f6",
+        "7da35a6a416444fe18e68170",
+        "662935dc84bc04d03ded1559",
+        "6b81134d75c82bf76ee03567",
+        "6cba9545397606a84e9e346c",
+        "140ee2dc77eea20ef9d2b806",
+        "3c859bb98516d0a63d6e3801",
+        "4ee9ccdbe387edbfb72f1f7d",
+        "7d2214908d08bda98f4bb5b4",
+        "9d0ac57461e02332672fb14f",
+        "a4403926e081eaffb05f709c",
+        "1100efdc3913d86c4f1faaba",
+        "1f522d5acaddb6c5d3f7a99e",
+        "21df109bdabe1f4adcf28911",
+        "2880905e8f89a452867cffcc",
+        "63ef43f5fc9608de920e4248",
+        "a4b70e9a753ee652ed8e3a52",
+        "ac807a5d9ed2bb0472da8bb0",
+        "b1f25bea8d667d2808f6a277"
+      ]
+    },
+    {
+      "id": "7da35a6a416444fe18e68170",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - The Oakland Press",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWk93R3NCZ0NsaDZjSExidXNBWlRDbkdqa1ctUG9QaWZlX0ZyT1BZNFFvSWgydzhzU2pCVjY3X1Z6b2FqeWhlaEswb21ma09UVzdXRHlsV254WGxDM3ZKR1JwYTQ4c2JLa0M1dUZPUFRHWEV3NTdnVHYxeWtCVE8tYmZxWXU4dw?oc=5",
+      "source": "The Oakland Press",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWk93R3NCZ0NsaDZjSExidXNBWlRDbkdqa1ctUG9QaWZlX0ZyT1BZNFFvSWgydzhzU2pCVjY3X1Z6b2FqeWhlaEswb21ma09UVzdXRHlsV254WGxDM3ZKR1JwYTQ4c2JLa0M1dUZPUFRHWEV3NTdnVHYxeWtCVE8tYmZxWXU4dw?oc=5"
+      },
+      "published": "2026-12-10T22:19:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.457798819444443,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "617ceda47f7d6fc347ac7e86",
+        "8097542939c83a0d41aac042",
+        "ed86e8d5ec7c15a831d8f936",
+        "ea5ca90ba16e6b3f8b25fb45",
+        "b996750a6a932f5e6f07d347",
+        "f7e169325fc6f12d2bafadca",
+        "cbcf74cf49970c7e9cc7eac0",
+        "a4403926e081eaffb05f709c",
+        "e6c330ecd7ba41be252de8df",
+        "a4b70e9a753ee652ed8e3a52",
+        "ac807a5d9ed2bb0472da8bb0",
+        "b1f25bea8d667d2808f6a277",
+        "f8365be0e33de054e7b0d0f6",
+        "6b81134d75c82bf76ee03567",
+        "6cba9545397606a84e9e346c",
+        "140ee2dc77eea20ef9d2b806",
+        "3c859bb98516d0a63d6e3801",
+        "1100efdc3913d86c4f1faaba",
+        "1f522d5acaddb6c5d3f7a99e",
+        "21df109bdabe1f4adcf28911",
+        "2880905e8f89a452867cffcc",
+        "63ef43f5fc9608de920e4248"
+      ]
+    },
+    {
+      "id": "662935dc84bc04d03ded1559",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Los Angeles Daily News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PYUZUa2ZuR0JWMkR5ZzZBaWRuWW9SY1BDT1NoU0ZnNHlLYzkzQVZRTm5PTTJLeF9FdlVfWks1UFlja3l3RzRVaTRTQmthY3I5NmxNNXlQOXU4dTJZQndZRDRWSGhtNjdVa2ZmUnhFc3o0b2l5NHlZd3FBTWpfZw?oc=5",
+      "source": "Los Angeles Daily News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PYUZUa2ZuR0JWMkR5ZzZBaWRuWW9SY1BDT1NoU0ZnNHlLYzkzQVZRTm5PTTJLeF9FdlVfWks1UFlja3l3RzRVaTRTQmthY3I5NmxNNXlQOXU4dTJZQndZRDRWSGhtNjdVa2ZmUnhFc3o0b2l5NHlZd3FBTWpfZw?oc=5"
+      },
+      "published": "2026-12-10T22:14:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.450576597222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "617ceda47f7d6fc347ac7e86",
+        "ed86e8d5ec7c15a831d8f936",
+        "ea5ca90ba16e6b3f8b25fb45",
+        "b996750a6a932f5e6f07d347",
+        "f7e169325fc6f12d2bafadca",
+        "7d2214908d08bda98f4bb5b4",
+        "9d0ac57461e02332672fb14f",
+        "a4403926e081eaffb05f709c",
+        "e04b518bea9b32d0f0579b48",
+        "a4b70e9a753ee652ed8e3a52",
+        "ac807a5d9ed2bb0472da8bb0",
+        "b1f25bea8d667d2808f6a277",
+        "f8365be0e33de054e7b0d0f6",
+        "3c859bb98516d0a63d6e3801",
+        "1100efdc3913d86c4f1faaba",
+        "21df109bdabe1f4adcf28911",
+        "2880905e8f89a452867cffcc",
+        "63ef43f5fc9608de920e4248"
+      ]
+    },
+    {
+      "id": "6b81134d75c82bf76ee03567",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Pioneer Press",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iOGppcGIyMGIwd3Z2Qms0cHJIaFdsTld0RzhLb2dDODl1bHFEeEZ6eE1ETlV6TUxSWmVQTVlxVGpMRHNUQ1E3N2ZnOUFHbnk0NWdNcm5NT21TdmJZdGFnUHBSQVZQcXpyY0dVT3dWQjJxTUdSUWhXY2M2LVNmT00?oc=5",
+      "source": "Pioneer Press",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iOGppcGIyMGIwd3Z2Qms0cHJIaFdsTld0RzhLb2dDODl1bHFEeEZ6eE1ETlV6TUxSWmVQTVlxVGpMRHNUQ1E3N2ZnOUFHbnk0NWdNcm5NT21TdmJZdGFnUHBSQVZQcXpyY0dVT3dWQjJxTUdSUWhXY2M2LVNmT00?oc=5"
+      },
+      "published": "2026-12-10T22:14:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.450576597222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "617ceda47f7d6fc347ac7e86",
+        "8097542939c83a0d41aac042",
+        "ed86e8d5ec7c15a831d8f936",
+        "ea5ca90ba16e6b3f8b25fb45",
+        "b996750a6a932f5e6f07d347",
+        "7da35a6a416444fe18e68170",
+        "6cba9545397606a84e9e346c",
+        "f7e169325fc6f12d2bafadca",
+        "cbcf74cf49970c7e9cc7eac0",
+        "a4403926e081eaffb05f709c",
+        "e6c330ecd7ba41be252de8df",
+        "a4b70e9a753ee652ed8e3a52",
+        "ac807a5d9ed2bb0472da8bb0",
+        "b1f25bea8d667d2808f6a277",
+        "f8365be0e33de054e7b0d0f6",
+        "140ee2dc77eea20ef9d2b806",
+        "3c859bb98516d0a63d6e3801",
+        "1100efdc3913d86c4f1faaba",
+        "1f522d5acaddb6c5d3f7a99e",
+        "21df109bdabe1f4adcf28911",
+        "2880905e8f89a452867cffcc",
+        "63ef43f5fc9608de920e4248"
+      ]
+    },
+    {
+      "id": "6cba9545397606a84e9e346c",
+      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Reading Eagle",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmNRV3RhSUpFVmd2WF9RUDFZRnVvaDJvWktFcHhUUkhyb3AwZjBjOEZDUUpheDVzbmFkVnlLMnZmZElNLTdwRng5eFQ2S0tLXzJNVzgwb1hjYk5Nb1pib1Ixd3hKUTBYeUI5NTNibF9OSnVlak0wSElldXFoTVQwTVd3?oc=5",
+      "source": "Reading Eagle",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmNRV3RhSUpFVmd2WF9RUDFZRnVvaDJvWktFcHhUUkhyb3AwZjBjOEZDUUpheDVzbmFkVnlLMnZmZElNLTdwRng5eFQ2S0tLXzJNVzgwb1hjYk5Nb1pib1Ixd3hKUTBYeUI5NTNibF9OSnVlak0wSElldXFoTVQwTVd3?oc=5"
+      },
+      "published": "2026-12-10T22:14:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.450576597222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "617ceda47f7d6fc347ac7e86",
+        "6b81134d75c82bf76ee03567",
+        "8097542939c83a0d41aac042",
+        "ed86e8d5ec7c15a831d8f936",
+        "ea5ca90ba16e6b3f8b25fb45",
+        "b996750a6a932f5e6f07d347",
+        "7da35a6a416444fe18e68170",
+        "f7e169325fc6f12d2bafadca",
+        "cbcf74cf49970c7e9cc7eac0",
+        "a4403926e081eaffb05f709c",
+        "e6c330ecd7ba41be252de8df",
+        "a4b70e9a753ee652ed8e3a52",
+        "ac807a5d9ed2bb0472da8bb0",
+        "b1f25bea8d667d2808f6a277",
+        "f8365be0e33de054e7b0d0f6",
+        "140ee2dc77eea20ef9d2b806",
+        "3c859bb98516d0a63d6e3801",
+        "1100efdc3913d86c4f1faaba",
+        "1f522d5acaddb6c5d3f7a99e",
+        "21df109bdabe1f4adcf28911",
+        "2880905e8f89a452867cffcc",
+        "63ef43f5fc9608de920e4248"
       ]
     },
     {
@@ -81,7 +488,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.464031597222222,
+        "timeliness": 5.384419189814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -123,7 +530,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.448753819444443,
+        "timeliness": 5.369141412037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -165,7 +572,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.427480671296296,
+        "timeliness": 5.3478682638888895,
         "focus": 10,
         "sourceReliability": null
       },
@@ -207,7 +614,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.4135917824074085,
+        "timeliness": 5.333979375,
         "focus": 10,
         "sourceReliability": null
       },
@@ -278,7 +685,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.413198263888889,
+        "timeliness": 5.333585856481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -344,7 +751,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -410,7 +817,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -478,7 +885,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -533,7 +940,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -592,7 +999,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -652,7 +1059,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -723,7 +1130,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -781,7 +1188,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.411577893518519,
+        "timeliness": 5.331965486111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -813,442 +1220,6 @@
         "a4b70e9a753ee652ed8e3a52",
         "ac807a5d9ed2bb0472da8bb0",
         "b1f25bea8d667d2808f6a277"
-      ]
-    },
-    {
-      "id": "1100efdc3913d86c4f1faaba",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - The Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFUzR21TdkJNcVB5TDZDVDdiZFBnSTY5TWV3Qk41cXZablJON25kRHUxTGo1OUhSTTlGQ3g1WDU0ektxS1lVUENYOWVoZmh4a0dKbS1IMlVxTDZnMERJS24tRHFOdGEtbktWeDlMMHV4OEhyUG45ZVd0MHVPMmg2S1NtaVk1NndJclduYXRPV2laUVlGUl9PQkxBaGFVMGtRVEdIcldVRUZXUjB0MUZ2WC1icmc3dGNXRlAw?oc=5",
-      "source": "The Independent",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFUzR21TdkJNcVB5TDZDVDdiZFBnSTY5TWV3Qk41cXZablJON25kRHUxTGo1OUhSTTlGQ3g1WDU0ektxS1lVUENYOWVoZmh4a0dKbS1IMlVxTDZnMERJS24tRHFOdGEtbktWeDlMMHV4OEhyUG45ZVd0MHVPMmg2S1NtaVk1NndJclduYXRPV2laUVlGUl9PQkxBaGFVMGtRVEdIcldVRUZXUjB0MUZ2WC1icmc3dGNXRlAw?oc=5"
-      },
-      "published": "2026-12-10T20:49:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.411253819444445,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "8097542939c83a0d41aac042",
-        "ed86e8d5ec7c15a831d8f936",
-        "617ceda47f7d6fc347ac7e86",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "7da35a6a416444fe18e68170",
-        "662935dc84bc04d03ded1559",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "f7e169325fc6f12d2bafadca",
-        "cbcf74cf49970c7e9cc7eac0",
-        "140ee2dc77eea20ef9d2b806",
-        "3c859bb98516d0a63d6e3801",
-        "4ee9ccdbe387edbfb72f1f7d",
-        "7d2214908d08bda98f4bb5b4",
-        "9d0ac57461e02332672fb14f",
-        "a4403926e081eaffb05f709c",
-        "e04b518bea9b32d0f0579b48",
-        "e6c330ecd7ba41be252de8df",
-        "1f522d5acaddb6c5d3f7a99e",
-        "21df109bdabe1f4adcf28911",
-        "2880905e8f89a452867cffcc",
-        "63ef43f5fc9608de920e4248",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277",
-        "f8365be0e33de054e7b0d0f6"
-      ]
-    },
-    {
-      "id": "1f522d5acaddb6c5d3f7a99e",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - The Tribune-Democrat",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNXk4RTZDdF94RWxYZ2VDTWpJdmxLXzkxT3VZUi02M0x1eURHLWxJY3RCX085OEVuWk1pS1U1LVB5Q0J0UXRDSGU0ZHlIOTNXVk9BN0s0MEZTS3UyNmY4ZVJCYjBnVTgwdVZuWHhNTURTenNidWdJS3dxcjY3eEtEUTBSVkZyQ3RzSXlPQ3c3RmJYU1k0Y3NoaXFtUS1UYzFRTUFZVXltVzRLT2xWUEN0U3JkRS1VZ0JsQWc0UXR0ZS1tZ1ZtVzVrMzFNb1AydjVVUk5mTGtQdy1DOG4yQmhBbjdMNW14UmFJbVo4TDh3SWEyT0k4?oc=5",
-      "source": "The Tribune-Democrat",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNXk4RTZDdF94RWxYZ2VDTWpJdmxLXzkxT3VZUi02M0x1eURHLWxJY3RCX085OEVuWk1pS1U1LVB5Q0J0UXRDSGU0ZHlIOTNXVk9BN0s0MEZTS3UyNmY4ZVJCYjBnVTgwdVZuWHhNTURTenNidWdJS3dxcjY3eEtEUTBSVkZyQ3RzSXlPQ3c3RmJYU1k0Y3NoaXFtUS1UYzFRTUFZVXltVzRLT2xWUEN0U3JkRS1VZ0JsQWc0UXR0ZS1tZ1ZtVzVrMzFNb1AydjVVUk5mTGtQdy1DOG4yQmhBbjdMNW14UmFJbVo4TDh3SWEyT0k4?oc=5"
-      },
-      "published": "2026-12-10T20:49:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.411253819444445,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "140ee2dc77eea20ef9d2b806",
-        "1100efdc3913d86c4f1faaba",
-        "8097542939c83a0d41aac042",
-        "ed86e8d5ec7c15a831d8f936",
-        "617ceda47f7d6fc347ac7e86",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "7da35a6a416444fe18e68170",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "f7e169325fc6f12d2bafadca",
-        "cbcf74cf49970c7e9cc7eac0",
-        "3c859bb98516d0a63d6e3801",
-        "a4403926e081eaffb05f709c",
-        "e6c330ecd7ba41be252de8df",
-        "21df109bdabe1f4adcf28911",
-        "2880905e8f89a452867cffcc",
-        "63ef43f5fc9608de920e4248",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277",
-        "f8365be0e33de054e7b0d0f6"
-      ]
-    },
-    {
-      "id": "21df109bdabe1f4adcf28911",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Audacy",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNmg2S01HMkJZMWJmOW1Zbi1WWWNNVmhVcFliZ1NrYWNBV05lOFk4eUUxc3RYaTVaZVZBOUhqQWttTk1rYXc0SU12SjdkNi1iWEt1VVNYOENaOEtoTzhyU3JCYzd0QUpBRzA5aU5fbHQxNFQxajlxZ08zRWZqSlpaNXJtSHJaT2tRUXBrdkJsMW1GQkpObEdXQkpWWkVoaTRocWRmYlhSYjBrSVMwLXZOYjJpUVpUdw?oc=5",
-      "source": "Audacy",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNmg2S01HMkJZMWJmOW1Zbi1WWWNNVmhVcFliZ1NrYWNBV05lOFk4eUUxc3RYaTVaZVZBOUhqQWttTk1rYXc0SU12SjdkNi1iWEt1VVNYOENaOEtoTzhyU3JCYzd0QUpBRzA5aU5fbHQxNFQxajlxZ08zRWZqSlpaNXJtSHJaT2tRUXBrdkJsMW1GQkpObEdXQkpWWkVoaTRocWRmYlhSYjBrSVMwLXZOYjJpUVpUdw?oc=5"
-      },
-      "published": "2026-12-10T20:49:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.411253819444445,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "63ef43f5fc9608de920e4248",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "f8365be0e33de054e7b0d0f6"
-      ],
-      "similarHeadlineIds": [
-        "140ee2dc77eea20ef9d2b806",
-        "1100efdc3913d86c4f1faaba",
-        "1f522d5acaddb6c5d3f7a99e",
-        "8097542939c83a0d41aac042",
-        "ed86e8d5ec7c15a831d8f936",
-        "617ceda47f7d6fc347ac7e86",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "7da35a6a416444fe18e68170",
-        "662935dc84bc04d03ded1559",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "f7e169325fc6f12d2bafadca",
-        "cbcf74cf49970c7e9cc7eac0",
-        "3c859bb98516d0a63d6e3801",
-        "4ee9ccdbe387edbfb72f1f7d",
-        "7d2214908d08bda98f4bb5b4",
-        "9d0ac57461e02332672fb14f",
-        "a4403926e081eaffb05f709c",
-        "e04b518bea9b32d0f0579b48",
-        "e6c330ecd7ba41be252de8df",
-        "2880905e8f89a452867cffcc",
-        "63ef43f5fc9608de920e4248",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277",
-        "f8365be0e33de054e7b0d0f6"
-      ]
-    },
-    {
-      "id": "2880905e8f89a452867cffcc",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Spectrum News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSEg5c2ZaTGQ0MFU0VzJlNUEyMHQ5N2tLZnZxYjQxcWV3XzBLb2paTm1JQUxBX19SeGQzZ0V2T1ZpOEllZ2NsNlZnSTBJN3VKMUFwR2hJNDRxcllnNG5qR0dMcGxFdE9IQnBIbVNXOVd5eFhvd1d6N3lIamVpRDFuM3BHWF9LQlRJbXpDZlBpRkRqcnNPa2txUVF1RUVOYl9QSmZjME9WMHlSSEtGMGRaaFR5cVRBbFozZDRlOW1td1FaUWEwUFUtOVRjaXNHaHNpUVdwempPbUlyNTlGVGpV?oc=5",
-      "source": "Spectrum News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSEg5c2ZaTGQ0MFU0VzJlNUEyMHQ5N2tLZnZxYjQxcWV3XzBLb2paTm1JQUxBX19SeGQzZ0V2T1ZpOEllZ2NsNlZnSTBJN3VKMUFwR2hJNDRxcllnNG5qR0dMcGxFdE9IQnBIbVNXOVd5eFhvd1d6N3lIamVpRDFuM3BHWF9LQlRJbXpDZlBpRkRqcnNPa2txUVF1RUVOYl9QSmZjME9WMHlSSEtGMGRaaFR5cVRBbFozZDRlOW1td1FaUWEwUFUtOVRjaXNHaHNpUVdwempPbUlyNTlGVGpV?oc=5"
-      },
-      "published": "2026-12-10T20:49:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.411253819444445,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "140ee2dc77eea20ef9d2b806",
-        "1100efdc3913d86c4f1faaba",
-        "1f522d5acaddb6c5d3f7a99e",
-        "21df109bdabe1f4adcf28911",
-        "8097542939c83a0d41aac042",
-        "ed86e8d5ec7c15a831d8f936",
-        "617ceda47f7d6fc347ac7e86",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "7da35a6a416444fe18e68170",
-        "662935dc84bc04d03ded1559",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "f7e169325fc6f12d2bafadca",
-        "cbcf74cf49970c7e9cc7eac0",
-        "3c859bb98516d0a63d6e3801",
-        "a4403926e081eaffb05f709c",
-        "e04b518bea9b32d0f0579b48",
-        "e6c330ecd7ba41be252de8df",
-        "63ef43f5fc9608de920e4248",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277",
-        "f8365be0e33de054e7b0d0f6"
-      ]
-    },
-    {
-      "id": "63ef43f5fc9608de920e4248",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Audacy",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm1Jdl9mOEZQU0hhTXBRSTc2NTV1bUI0eC1sM2Q0S3F4MHhBRzRyV3IyNzZTZDFBYjNkbnhnaE1laVAtMy1Ta25JRnhDX2pPd0EtWUhUUFRscFJ2eXE0NjZEdXZSSElvX25sb3Rtc0d0QVQ2Z2lUcEsxMmllUF9IQzZVb3A4UVV0c2V2dEUyb3p4Ykhnb0YtMEhFdG5WYWI1ODZXZndEaUdkQ183QVlDTVBIMThnZw?oc=5",
-      "source": "Audacy",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm1Jdl9mOEZQU0hhTXBRSTc2NTV1bUI0eC1sM2Q0S3F4MHhBRzRyV3IyNzZTZDFBYjNkbnhnaE1laVAtMy1Ta25JRnhDX2pPd0EtWUhUUFRscFJ2eXE0NjZEdXZSSElvX25sb3Rtc0d0QVQ2Z2lUcEsxMmllUF9IQzZVb3A4UVV0c2V2dEUyb3p4Ykhnb0YtMEhFdG5WYWI1ODZXZndEaUdkQ183QVlDTVBIMThnZw?oc=5"
-      },
-      "published": "2026-12-10T20:49:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.411253819444445,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "21df109bdabe1f4adcf28911",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "f8365be0e33de054e7b0d0f6"
-      ],
-      "similarHeadlineIds": [
-        "617ceda47f7d6fc347ac7e86",
-        "140ee2dc77eea20ef9d2b806",
-        "3c859bb98516d0a63d6e3801",
-        "4ee9ccdbe387edbfb72f1f7d",
-        "1100efdc3913d86c4f1faaba",
-        "1f522d5acaddb6c5d3f7a99e",
-        "21df109bdabe1f4adcf28911",
-        "2880905e8f89a452867cffcc",
-        "8097542939c83a0d41aac042",
-        "ed86e8d5ec7c15a831d8f936",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "7da35a6a416444fe18e68170",
-        "662935dc84bc04d03ded1559",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "f7e169325fc6f12d2bafadca",
-        "cbcf74cf49970c7e9cc7eac0",
-        "7d2214908d08bda98f4bb5b4",
-        "9d0ac57461e02332672fb14f",
-        "a4403926e081eaffb05f709c",
-        "e04b518bea9b32d0f0579b48",
-        "e6c330ecd7ba41be252de8df",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277",
-        "f8365be0e33de054e7b0d0f6"
-      ]
-    },
-    {
-      "id": "a4b70e9a753ee652ed8e3a52",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Audacy",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUlDMHUzZXh5Z1ZWMTJINEVXdF9KSmRzR3lPNzhYa2V4eU1jNXk0STBoSC0tckVCLUxjbGZRUGxqZ3RDdG1LMXlXRnFRSl8zWFRVOUlIdVFtbUN6bHRNeTg3bzAtcW5hM3liLTRaNS1xWVNzd250WEtTR0dDc3dHUTlnQkNKa3FLcmN6TmY5UHJmQi1hQ2VjXzhEREJWd2dIOVlGbHpGZHR1aVZLREdQUThPSkx0RzNVcDhwXzNrN0c?oc=5",
-      "source": "Audacy",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUlDMHUzZXh5Z1ZWMTJINEVXdF9KSmRzR3lPNzhYa2V4eU1jNXk0STBoSC0tckVCLUxjbGZRUGxqZ3RDdG1LMXlXRnFRSl8zWFRVOUlIdVFtbUN6bHRNeTg3bzAtcW5hM3liLTRaNS1xWVNzd250WEtTR0dDc3dHUTlnQkNKa3FLcmN6TmY5UHJmQi1hQ2VjXzhEREJWd2dIOVlGbHpGZHR1aVZLREdQUThPSkx0RzNVcDhwXzNrN0c?oc=5"
-      },
-      "published": "2026-12-10T20:49:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.411253819444445,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "21df109bdabe1f4adcf28911",
-        "63ef43f5fc9608de920e4248",
-        "ac807a5d9ed2bb0472da8bb0",
-        "f8365be0e33de054e7b0d0f6"
-      ],
-      "similarHeadlineIds": [
-        "8097542939c83a0d41aac042",
-        "617ceda47f7d6fc347ac7e86",
-        "7da35a6a416444fe18e68170",
-        "662935dc84bc04d03ded1559",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "140ee2dc77eea20ef9d2b806",
-        "3c859bb98516d0a63d6e3801",
-        "4ee9ccdbe387edbfb72f1f7d",
-        "7d2214908d08bda98f4bb5b4",
-        "9d0ac57461e02332672fb14f",
-        "a4403926e081eaffb05f709c",
-        "1100efdc3913d86c4f1faaba",
-        "1f522d5acaddb6c5d3f7a99e",
-        "21df109bdabe1f4adcf28911",
-        "2880905e8f89a452867cffcc",
-        "63ef43f5fc9608de920e4248",
-        "ed86e8d5ec7c15a831d8f936",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "f7e169325fc6f12d2bafadca",
-        "cbcf74cf49970c7e9cc7eac0",
-        "e04b518bea9b32d0f0579b48",
-        "e6c330ecd7ba41be252de8df",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277",
-        "f8365be0e33de054e7b0d0f6"
       ]
     }
   ]
