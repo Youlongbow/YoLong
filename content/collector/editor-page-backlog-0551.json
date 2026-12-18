@@ -3,49 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T02:46:28.377724+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T02:49:22.931Z",
+  "generated": "2026-12-18T02:53:31.269Z",
   "cohort": "backlog",
   "page": 551,
   "pages": 1428,
   "queue": [
-    {
-      "id": "f03d3a527155cadcc5fb9055",
-      "title": "BYC Says Ali Wazir’s Sentence Criminalises Political Dissent",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/byc-says-ali-wazirs-sentence-criminalises-political-dissent/",
-      "source": "TBP",
-      "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/byc-says-ali-wazirs-sentence-criminalises-political-dissent/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-10T12:32:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 4.810943726851852,
-        "focus": 0,
-        "sourceReliability": 5
-      },
-      "signals": []
-    },
     {
       "id": "32b07cb8b3e2db863c1ce2db",
       "title": "BYC Alleges Extrajudicial Killings of Three Baloch Men",
@@ -78,7 +40,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 4.779832615740739,
+        "timeliness": 4.773965185185185,
         "focus": 0,
         "sourceReliability": 5
       },
@@ -837,6 +799,47 @@
         "b187af73fc1ca9007e54b9ca",
         "e188e35d9fc3e7c35deddfd4",
         "247a0fc06ddbe4dde20c917b"
+      ]
+    },
+    {
+      "id": "e9b2e4c507d05ec3b8af10bc",
+      "title": "Peru’s Port of Chancay connects South America with Asian markets - DatamarNews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1MzZmphQ0xmSXVVRE9NTy1QUUw5WHEzRk5FVHNzME1hUUFmWF8xTlJCWVRuX1NwY1EzbGNaYXF4S1JaUFBMNU9COUZyTGVreW00bEVjdEZwLS1pSkNCejlzdGVnZ3Y0TGtCY3lLV05Uc05QcWxqQ2xWOGdreE00TUI2dkVzU3V5Y3JhVkxMLU9tR2gxOHJqZC1mQUEyQQ?oc=5",
+      "source": "DatamarNews",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1MzZmphQ0xmSXVVRE9NTy1QUUw5WHEzRk5FVHNzME1hUUFmWF8xTlJCWVRuX1NwY1EzbGNaYXF4S1JaUFBMNU9COUZyTGVreW00bEVjdEZwLS1pSkNCejlzdGVnZ3Y0TGtCY3lLV05Uc05QcWxqQ2xWOGdreE00TUI2dkVzU3V5Y3JhVkxMLU9tR2gxOHJqZC1mQUEyQQ?oc=5"
+      },
+      "published": "2026-12-07T19:05:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]
