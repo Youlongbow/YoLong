@@ -1,12 +1,239 @@
 {
-  "collectionRunId": "50204546397",
+  "collectionRunId": "50211723670",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T01:52:42.952682+00:00",
+  "collectionObservedAt": "2026-12-18T02:46:28.377724+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T02:01:38.749Z",
+  "generated": "2026-12-18T02:49:22.931Z",
   "page": 47,
-  "pages": 1729,
+  "pages": 1731,
   "queue": [
+    {
+      "id": "f2e0836aa8eae0f5ee79a3d3",
+      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-16T23:57:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.762124282407406,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "1e9f7a060dab4eefb6abfae3",
+        "8ef8084dc831509c8ebc6d8d"
+      ]
+    },
+    {
+      "id": "7bf46fcfb26bae80050b55a3",
+      "title": "[朝闻天下]两艘油轮在伊拉克领海遭无人机袭击 - CCTV节目官网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UaEI3ZjdoZm5lVzYyVUhFQzNaT2Z3aHdnLUpabDBUNVlDaHllWG9GdUY0SlVYV3BQRjJ6SlFkSm1UQVo1XzAzT1o2WVVWa1BGcjlvNTdDZm9EYXVGNHVHaU5sekJnZ1JWNUdaTzVpS0xMd24tZEE?oc=5",
+      "source": "CCTV节目官网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UaEI3ZjdoZm5lVzYyVUhFQzNaT2Z3aHdnLUpabDBUNVlDaHllWG9GdUY0SlVYV3BQRjJ6SlFkSm1UQVo1XzAzT1o2WVVWa1BGcjlvNTdDZm9EYXVGNHVHaU5sekJnZ1JWNUdaTzVpS0xMd24tZEE?oc=5"
+      },
+      "published": "2026-12-16T23:02:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.684994652777778,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "b7ea4c69121afc011e30a30f",
+      "title": "Sudanese army says it thwarted drone attack launched from Ethiopia on Gedaref - Sudan Tribune",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dXJyc0lwTFVBZGwzMFEzcWpnQWRFMXVnQTZUeWo3VTZaYUxuNExZaTZDMkotUDVkU2lveE1GeGJYYUEtdnJFZGQ2T0gtWmtn?oc=5",
+      "source": "Sudan Tribune",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dXJyc0lwTFVBZGwzMFEzcWpnQWRFMXVnQTZUeWo3VTZaYUxuNExZaTZDMkotUDVkU2lveE1GeGJYYUEtdnJFZGQ2T0gtWmtn?oc=5"
+      },
+      "published": "2026-12-16T22:52:20.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.671568726851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "e5423b80a7e8a381da4ba1c2",
+        "62ff51cd194d8fdabde2f3fa",
+        "429baaa21b604ec526e681d1",
+        "6131ffca2541b0218ac562c3"
+      ]
+    },
+    {
+      "id": "6fd90b46b6b0f4c08d465c9a",
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - The Business Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWJTT2k1Vm1RMWI0X2FBZTVIcURVVWlRbzFBUFp1TFEwSTRVOXFyZWsyYTJrcDlnSldQVnVXNkxUVUtQQXdmbHVQdW9LMmxSQ3lWQ1FYNnhkVVk1aTk4X2tDZ1Z3NTlDWmJQZGMzT0szRW96R3lTT0dkdHZDTUlVeUpFUUZNRWQwZzRkaGtnMFVMdzB5Qjk3c0xaS2RtbDdWOGZvcFh4eUlWNEZtdVcwZUw5TGtsblUyNjdQdndMdHV6WHpaN1FDY2F2ZWdzdlJSZzlydElGSQ?oc=5",
+      "source": "The Business Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWJTT2k1Vm1RMWI0X2FBZTVIcURVVWlRbzFBUFp1TFEwSTRVOXFyZWsyYTJrcDlnSldQVnVXNkxUVUtQQXdmbHVQdW9LMmxSQ3lWQ1FYNnhkVVk1aTk4X2tDZ1Z3NTlDWmJQZGMzT0szRW96R3lTT0dkdHZDTUlVeUpFUUZNRWQwZzRkaGtnMFVMdzB5Qjk3c0xaS2RtbDdWOGZvcFh4eUlWNEZtdVcwZUw5TGtsblUyNjdQdndMdHV6WHpaN1FDY2F2ZWdzdlJSZzlydElGSQ?oc=5"
+      },
+      "published": "2026-12-16T22:37:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.650272430555557,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "2164b8d19f56adf7acdd28be",
+        "ac6be8961e989cfba6393dac",
+        "f6c08f311f0d43734aafaf7c",
+        "b5004b40ce4ff7cc38b97800",
+        "e1207e24d63fce18416654ed",
+        "d1118391e0da016c97f46337"
+      ]
+    },
+    {
+      "id": "478ea5ab107f423180092602",
+      "title": "Recent Ukrainian Attacks Have Reduced Russia’s Oil Processing Capacity by 30%, Sources Say - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmU1aVJkeXAzcWZ6WVRfQndReFE4MkYyVnJTR0NBZm01N2NZeU5vRlpYdXF1VkdoNFNyY2lUY3VZLWhoNlh6M3VHNU91dFJVTzV2T0oyRV81SnI5OE9xci1yUkxjRmJvUzE2ZGhZekpQbkxPV0FaQmN4aUt0UHFYUWstN2xzZXc0Y3pLYWszcGVEeU4tdUE5SkxvUEx6TEZHUVpzXzVBZjdNSTlteGVrRGVSc3lWQXpCcGc?oc=5",
+      "source": "EnergyNow.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmU1aVJkeXAzcWZ6WVRfQndReFE4MkYyVnJTR0NBZm01N2NZeU5vRlpYdXF1VkdoNFNyY2lUY3VZLWhoNlh6M3VHNU91dFJVTzV2T0oyRV81SnI5OE9xci1yUkxjRmJvUzE2ZGhZekpQbkxPV0FaQmN4aUt0UHFYUWstN2xzZXc0Y3pLYWszcGVEeU4tdUE5SkxvUEx6TEZHUVpzXzVBZjdNSTlteGVrRGVSc3lWQXpCcGc?oc=5"
+      },
+      "published": "2026-12-16T22:29:12.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.639439097222223,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "b6f896c5d1b51e3cd1f59f39",
       "title": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz - Anadolu Ajansı",
@@ -40,7 +267,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.68897090277778,
+        "timeliness": 17.622656689814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -88,7 +315,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.667396828703705,
+        "timeliness": 17.60108261574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -130,7 +357,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.667396828703705,
+        "timeliness": 17.60108261574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -172,7 +399,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.662628310185184,
+        "timeliness": 17.596314097222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -214,7 +441,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.655892199074074,
+        "timeliness": 17.58957798611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -263,7 +490,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.634248680555555,
+        "timeliness": 17.567934467592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -362,7 +589,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.241193125,
+        "timeliness": 17.174878912037038,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -403,7 +630,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.498531087962963,
+        "timeliness": 13.432216875000002,
         "focus": 10,
         "sourceReliability": null
       },
@@ -445,7 +672,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.495753310185187,
+        "timeliness": 13.429439097222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -493,7 +720,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.456470902777777,
+        "timeliness": 13.390156689814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -535,7 +762,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.455475532407409,
+        "timeliness": 13.389161319444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -577,7 +804,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.43267460648148,
+        "timeliness": 13.36636039351852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -619,7 +846,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.344364421296298,
+        "timeliness": 13.278050208333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -681,7 +908,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.311031087962963,
+        "timeliness": 13.244716875000002,
         "focus": 0,
         "sourceReliability": null
       },
@@ -723,231 +950,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 13.25346164351852,
+        "timeliness": 13.187147430555555,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c0a802adb4ba62f2b6fcebb7",
-      "title": "Iran Claims US Drone Control Centre Destroyed in Kuwait Airbase Strike - Bloom Pakistan",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SDNsTnNGSEREN2FmT2Nacks2Sy1BOElPLVlabkVnMjNNZUUtcUl3R2lxbVQ0cGxMaVYtYVpUNXIwbFNWc3BWbWZNTGNVUW1xb24ydnFuZWNCQVBNUncyQUFNLWMxZ1ZJVW5wV05R?oc=5",
-      "source": "Bloom Pakistan",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SDNsTnNGSEREN2FmT2Nacks2Sy1BOElPLVlabkVnMjNNZUUtcUl3R2lxbVQ0cGxMaVYtYVpUNXIwbFNWc3BWbWZNTGNVUW1xb24ydnFuZWNCQVBNUncyQUFNLWMxZ1ZJVW5wV05R?oc=5"
-      },
-      "published": "2026-12-14T16:53:23.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.239341273148149,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "33fa8987b603a5a247ad7668",
-        "fce4bbfe0edbaf1c1406b87e",
-        "6a048d2debf268c1afa896ee",
-        "2e41fcde3333074ea74a6572",
-        "ec6fd6ae307ac71dde78df6c",
-        "886b4c37cd41b5e9fa5208cf"
-      ]
-    },
-    {
-      "id": "8745c1bd06a5aa4b3777e47d",
-      "title": "Iran claims drone strike on Kuwaiti air base used by U.S. forces - The Hindu",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlE3SDkzblo2YUtRMFJ6dnJldnlEXzF3UTRyS0Q1ZldDUTZMMW9lMnVDUllkSVR4OXI2VW9FNEtqNmFBUmZvYkR2WTJ2RUE3XzRQODNFX3dXTjJYTFcxTXVHczVXVmh5b0stcDNUa0J5TmZvdEs4T1AtUDdlRmg4WHVfRUk0R3J4MHlqVVRrSzF5YVhhaUYyM25EQTc5MXdidTVYcU9Vc2JOTXpaanBrZFRlVjFpUUVySGYyONIBwwFBVV95cUxOY3FnS1NwT0Vac0RiSVZ2aENtbUl6cURlbGg4c0NObDdVNG1yUHJsSHRNSy1GNThmeG1kRlRQUXg2RFBSY3ZYb1dnRWo0M0hZMXJ2Xzg4MkdjY2IxazI1eG1tTUg0bk5hc2N4R09ZSmxxOGNlSm1KS1JtZnFxbHRDeTVGcGt3SGV0WGtFYjkzRmRFdjcyLW9PZWdNbkZHcEpjMURpU2U2ejh2cUtlVDlfV1ZoajEyUk5SRWs4U3VhYmc1bDQ?oc=5",
-      "source": "The Hindu",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlE3SDkzblo2YUtRMFJ6dnJldnlEXzF3UTRyS0Q1ZldDUTZMMW9lMnVDUllkSVR4OXI2VW9FNEtqNmFBUmZvYkR2WTJ2RUE3XzRQODNFX3dXTjJYTFcxTXVHczVXVmh5b0stcDNUa0J5TmZvdEs4T1AtUDdlRmg4WHVfRUk0R3J4MHlqVVRrSzF5YVhhaUYyM25EQTc5MXdidTVYcU9Vc2JOTXpaanBrZFRlVjFpUUVySGYyONIBwwFBVV95cUxOY3FnS1NwT0Vac0RiSVZ2aENtbUl6cURlbGg4c0NObDdVNG1yUHJsSHRNSy1GNThmeG1kRlRQUXg2RFBSY3ZYb1dnRWo0M0hZMXJ2Xzg4MkdjY2IxazI1eG1tTUg0bk5hc2N4R09ZSmxxOGNlSm1KS1JtZnFxbHRDeTVGcGt3SGV0WGtFYjkzRmRFdjcyLW9PZWdNbkZHcEpjMURpU2U2ejh2cUtlVDlfV1ZoajEyUk5SRWs4U3VhYmc1bDQ?oc=5"
-      },
-      "published": "2026-12-14T16:48:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.232535717592594,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c46eecb7e40cc206cf226328",
-      "title": "Metair cuts jobs as Durban port disruption hits profit - thenational.co.za",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0pmQnZVeTU2TExsRlJkVmgzbzY4aFFDUk4wcF9LVEdBM29KVzhlbFJaY2FqRU5KcGo5X0FBQld4NGV3emVKRHlYU081VEFBeFFzc1V1LVN0UXo1Z29XbXoteEk3YTRpR1dfcDlZeFI0ZWI0SnNyWmlQWUxRREVlY255UEN4bnptR1ppajEtSUtDVEJBMGdla1ppUWhfZw?oc=5",
-      "source": "thenational.co.za",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0pmQnZVeTU2TExsRlJkVmgzbzY4aFFDUk4wcF9LVEdBM29KVzhlbFJaY2FqRU5KcGo5X0FBQld4NGV3emVKRHlYU081VEFBeFFzc1V1LVN0UXo1Z29XbXoteEk3YTRpR1dfcDlZeFI0ZWI0SnNyWmlQWUxRREVlY255UEN4bnptR1ppajEtSUtDVEJBMGdla1ppUWhfZw?oc=5"
-      },
-      "published": "2026-12-14T15:59:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 13.163994050925925,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "9b7892237de8cd2eeaf9a7bf",
-      "title": "Iran Claims Missile and Drone Strike on US Air Base in Kuwait - Caspian Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWkzSDM4LXQyd0FVOHU2U1NmeWU5OVpCZjIxU2h5cTN2c3pLeXd5eVZ2cW8xYXFCUlkzOEpCVno4eUd3WkZCQXBaV0NQV0NzcjZheGFHWVAxY3V1Y2pHZFdRQ09hT2ZWT2NzTkItbFVUYTRzM1ZnMW5VMXR6QUlDOVB5TjZHY08ycnI3V0hLeUZtbkFU?oc=5",
-      "source": "Caspian Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWkzSDM4LXQyd0FVOHU2U1NmeWU5OVpCZjIxU2h5cTN2c3pLeXd5eVZ2cW8xYXFCUlkzOEpCVno4eUd3WkZCQXBaV0NQV0NzcjZheGFHWVAxY3V1Y2pHZFdRQ09hT2ZWT2NzTkItbFVUYTRzM1ZnMW5VMXR6QUlDOVB5TjZHY08ycnI3V0hLeUZtbkFU?oc=5"
-      },
-      "published": "2026-12-14T14:41:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 13.055730162037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "38351856f7c92dea4edc441c",
-      "title": "“Super El Niño” Disruption Hits Mining Drilling: Eduardo Caputo’s Assessment and the Challenges for 2027 - Panorama Minero",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdi0zeElHMUJQcGxqbThkMVNKQVZoRnJlbEo3clBoNmV5em5yMEVMQWVONHNLWXZQa2JRcnpJUFdUQjItXzNoaWN6c21YRU96SHZwM08zdEZVeEJUa3MteV9LZkZLOGhoMzZCNzA0dVZZdXJlUFkzSXVxejQ2N05LZFhfZ1VYeWp3emJOLUZocVliOWs4NUIyVF95TXhEeWtZdklZc204WENBUWFiR3hDMWV2NkJvMWtwWllXemJPUHNQUDAtMVh4QzhFYzRkM0JfWkxMU1BET3Q?oc=5",
-      "source": "Panorama Minero",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdi0zeElHMUJQcGxqbThkMVNKQVZoRnJlbEo3clBoNmV5em5yMEVMQWVONHNLWXZQa2JRcnpJUFdUQjItXzNoaWN6c21YRU96SHZwM08zdEZVeEJUa3MteV9LZkZLOGhoMzZCNzA0dVZZdXJlUFkzSXVxejQ2N05LZFhfZ1VYeWp3emJOLUZocVliOWs4NUIyVF95TXhEeWtZdklZc204WENBUWFiR3hDMWV2NkJvMWtwWllXemJPUHNQUDAtMVh4QzhFYzRkM0JfWkxMU1BET3Q?oc=5"
-      },
-      "published": "2026-12-14T14:30:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 13.041470902777778,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
