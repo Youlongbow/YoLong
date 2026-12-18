@@ -1,13 +1,100 @@
 {
-  "collectionRunId": "50392974610",
+  "collectionRunId": "50402166190",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T21:35:49.672154+00:00",
+  "collectionObservedAt": "2026-12-18T22:33:25.799577+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T22:11:55.356Z",
+  "generated": "2026-12-18T22:37:55.884Z",
   "cohort": "backlog",
   "page": 36,
-  "pages": 1535,
+  "pages": 1536,
   "queue": [
+    {
+      "id": "edaef8cd2da615ca4fc479e0",
+      "title": "US says 2 killed in strike on alleged drug-smuggling vessel in Pacific",
+      "discoveryUrl": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-11T16:24:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 5.48273763888889,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "22a7e771851fd5a18792cac8",
+      "title": "8-year-old girl reportedly killed by IDF drone strike in Gaza; army says it's unaware of the incident - The Times of Israel",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1ZvOU5OOFFaNDBQUzNJSTFyTjVfeVhoRmVwRnVYTmV3a054UnNLZld2QVZrV05LZkFRM1RUTUFuUUdlOEJSaFVSSzkwbjFLSWZicDVINmc3MXJvTlpiTDJkU05UWExsaGd3ZDUzRlBZVm9GTFRSQ19EdElwOXltNVdEc3hiS05Rb2ZNakUyRVpTdEY4Qlg3cWFxN2pLUFdWVUo0Z25KZnNwQUkwRHlIM1RJQXdsNjJKR0IzZnhCN3U3Qmc0Qk1PUUVtWDRLZjFyVzlJ?oc=5",
+      "source": "The Times of Israel",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1ZvOU5OOFFaNDBQUzNJSTFyTjVfeVhoRmVwRnVYTmV3a054UnNLZld2QVZrV05LZkFRM1RUTUFuUUdlOEJSaFVSSzkwbjFLSWZicDVINmc3MXJvTlpiTDJkU05UWExsaGd3ZDUzRlBZVm9GTFRSQ19EdElwOXltNVdEc3hiS05Rb2ZNakUyRVpTdEY4Qlg3cWFxN2pLUFdWVUo0Z25KZnNwQUkwRHlIM1RJQXdsNjJKR0IzZnhCN3U3Qmc0Qk1PUUVtWDRLZjFyVzlJ?oc=5"
+      },
+      "published": "2026-12-09T15:59:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 1.447645046296298,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "4e4de8d4316964d015504e2f"
+      ]
+    },
     {
       "id": "a4225780b3920506dd112ff3",
       "title": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack - Reuters",
@@ -41,7 +128,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.4727728935185205,
+        "timeliness": 1.436487638888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -144,7 +231,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.3932821527777755,
+        "timeliness": 1.3569968981481502,
         "focus": 0,
         "sourceReliability": null
       },
@@ -242,7 +329,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 1.343629374999999,
+        "timeliness": 1.3073441203703702,
         "focus": 10,
         "sourceReliability": null
       },
@@ -285,7 +372,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.2759210416666669,
+        "timeliness": 1.239635787037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -387,7 +474,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.25772659722222,
+        "timeliness": 1.2214413425925947,
         "focus": 0,
         "sourceReliability": null
       },
@@ -489,7 +576,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 1.135504375,
+        "timeliness": 1.0992191203703712,
         "focus": 10,
         "sourceReliability": null
       },
@@ -532,7 +619,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.0798099305555553,
+        "timeliness": 1.0435246759259265,
         "focus": 0,
         "sourceReliability": null
       },
@@ -575,7 +662,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.0016849305555553,
+        "timeliness": 0.9653996759259265,
         "focus": 0,
         "sourceReliability": null
       },
@@ -692,7 +779,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 0.9470090046296313,
+        "timeliness": 0.9107237499999989,
         "focus": 0,
         "sourceReliability": null
       },
@@ -735,7 +822,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 0.9353423379629611,
+        "timeliness": 0.8990570833333322,
         "focus": 0,
         "sourceReliability": null
       },
@@ -854,7 +941,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 0.7566849305555543,
+        "timeliness": 0.7203996759259255,
         "focus": 10,
         "sourceReliability": null
       },
@@ -929,7 +1016,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 0.6318469675925904,
+        "timeliness": 0.5955617129629651,
         "focus": 10,
         "sourceReliability": null
       },
@@ -937,6 +1024,48 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "74030148b5d86f3d69c55b10",
+      "title": "Houthis Claim Five Strikes on Saudi Oil Pipeline, Jeddah Port and Riyadh Financial Hub - The SOFX Report",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUNmUjFqdVBkeDJ0RDMyT0Ezek95SVpyTllhYlRsYy1sc3hqdWZ1UklCYjVLSGdZRGRtWmZMcWc4LXNiZEQ3Y1p0RS1WYThEX1lOTWZLQzRvalREMUhJeEd4eldBa2tjaWVXZGhzaXM3QkEtdG13OFg4OEZQNXhMUmc0OXJwSm5Ic0Q5WC0tYkg5YWY3bTg5ZWNhbjYwdm5yM0M4dUp5NWZIc1E?oc=5",
+      "source": "The SOFX Report",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUNmUjFqdVBkeDJ0RDMyT0Ezek95SVpyTllhYlRsYy1sc3hqdWZ1UklCYjVLSGdZRGRtWmZMcWc4LXNiZEQ3Y1p0RS1WYThEX1lOTWZLQzRvalREMUhJeEd4eldBa2tjaWVXZGhzaXM3QkEtdG13OFg4OEZQNXhMUmc0OXJwSm5Ic0Q5WC0tYkg5YWY3bTg5ZWNhbjYwdm5yM0M4dUp5NWZIc1E?oc=5"
+      },
+      "published": "2026-12-14T04:19:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.47586263888889,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -972,7 +1101,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.474671041666666,
+        "timeliness": 10.438385787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1014,7 +1143,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.446962708333333,
+        "timeliness": 10.410677453703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1056,7 +1185,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.443397893518519,
+        "timeliness": 10.407112638888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1098,7 +1227,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.193675671296296,
+        "timeliness": 10.157390416666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1140,175 +1269,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.159208078703704,
+        "timeliness": 10.122922824074074,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a3370fc397ad1bb0b443b1cd",
-      "title": "Drones strike Russian factory supplying defense industry in Voronezh - RBC-Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbWViVmxIcXJJQ2YzRFBSSGZDQ2cxQ2NIYVR3MzgwOElLblE3VEFVVFBpNVhuV3dJdGZ4N2VibWNPMnMxcld0R3FreDZfQ2hkWE5oTXFuLThqbkhmdG1HaGF2Z0toSFNraVdaV1hKZmFMQmFZcUJXNDlydVlTMkZrM08tdndDMlV1WnRfclpwdWJZRmp0eFFWZ2g1OA?oc=5",
-      "source": "RBC-Ukraine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbWViVmxIcXJJQ2YzRFBSSGZDQ2cxQ2NIYVR3MzgwOElLblE3VEFVVFBpNVhuV3dJdGZ4N2VibWNPMnMxcld0R3FreDZfQ2hkWE5oTXFuLThqbkhmdG1HaGF2Z0toSFNraVdaV1hKZmFMQmFZcUJXNDlydVlTMkZrM08tdndDMlV1WnRfclpwdWJZRmp0eFFWZ2g1OA?oc=5"
-      },
-      "published": "2026-12-13T22:38:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.037240486111111,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "6296b66ea08c60e6e8b0bcd3",
-        "4061b0d40bfc4cd3fb03e42e",
-        "fd80430646e92ba0a6b9706d",
-        "a07cf19670e6da4c02de9d20",
-        "35e6dcf59ad94da9d75e0392",
-        "ffc798e3a22e38a84cd5dcf4",
-        "eb521e5f65c0109d343b7d77",
-        "775a88b53d2b590b95bc05c5",
-        "d46819c49c89afc50eae1cbb",
-        "6467b449c57ea99bed9fe45c",
-        "3c622e3635538df31a530a2f",
-        "204b7fe60a57a909f1299777",
-        "245f520148c48b94eed25ce0",
-        "4e3df0f0dd5ff69a79f16b9e",
-        "9fee08d6ae94b95a307ebca0",
-        "1a3f694bf301348ed2ec037a"
-      ]
-    },
-    {
-      "id": "1a4040b795a47eef4a9bd3d9",
-      "title": "Iran claims strike on US drone command center in Kuwait - Global Village Space",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkwyeGtva1loTWhlYmdqM3lFdHhwd0YtUWFLZTBCdW54Z1U4a0hvNjBfS1Vrckk0UmYwbmxrRDNseFpCbnNfb0ttZEtqUXBUQW1LbDZsbk05MjZLZF84WkZmdThPb2FOOGtCLV9tZnJHd1B3RUp4Wmw2czlScXJEdFhSbFdDZVBTYlp0SUNBQ1RjV0JNZ2c?oc=5",
-      "source": "Global Village Space",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkwyeGtva1loTWhlYmdqM3lFdHhwd0YtUWFLZTBCdW54Z1U4a0hvNjBfS1Vrckk0UmYwbmxrRDNseFpCbnNfb0ttZEtqUXBUQW1LbDZsbk05MjZLZF84WkZmdThPb2FOOGtCLV9tZnJHd1B3RUp4Wmw2czlScXJEdFhSbFdDZVBTYlp0SUNBQ1RjV0JNZ2c?oc=5"
-      },
-      "published": "2026-12-13T22:20:21.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 10.012726597222223,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "d46819c49c89afc50eae1cbb",
-      "title": "A Russian drone strike damages a hospital in Ukraine's Zaporizhzhia, injuring - Al Arabiya English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR3FWSW44SDk4Ykh0MTBLenlvRGxhblFScFl2eDBYQ19qU2RJOWZWc1BzcjJQTzJKTmI3UXQ5eXJEQXZIN05La2ZtR3NiQ2hCM3Izb2xCb0NqZHFlZENVNHl5MUpnUld2U1d5cEQ2WXo0ZnlDRTJrNWl1UE5nbzFwRDRkeEZhMG1naTdvY09CWUFSOGo1S3NSN1JPU1ZaZWVNb2YtYWRna1UzUEFsQ1J4M2t5dG5CNy1BUEJFNGNpM2psaXFzZW400gHMAUFVX3lxTFBKOFA5Y05SMDN4c3QyZkZCS2czUkNacVpfRVNYYkZOUmM3SlEwU0Q0U0dzaFV5ZzVXcHl5ei1NczdVVENFaUVZVzdCbHBIUXhrY0dZa3VpWUFwellMY1p6WXRmTExoaW1yMjF6eFNDMWNaclVjTVd2TjZOZ2ozeUd4UVQtWmQtaEQxdW9TOTNTeDFudUx6US1wWEhoZWI3a3JCSklVdFFMWWc0cEN5eUllM2EzcHZZUWxGWnBUR3VyWlNOOWgtdVBOSzFVTw?oc=5",
-      "source": "Al Arabiya English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR3FWSW44SDk4Ykh0MTBLenlvRGxhblFScFl2eDBYQ19qU2RJOWZWc1BzcjJQTzJKTmI3UXQ5eXJEQXZIN05La2ZtR3NiQ2hCM3Izb2xCb0NqZHFlZENVNHl5MUpnUld2U1d5cEQ2WXo0ZnlDRTJrNWl1UE5nbzFwRDRkeEZhMG1naTdvY09CWUFSOGo1S3NSN1JPU1ZaZWVNb2YtYWRna1UzUEFsQ1J4M2t5dG5CNy1BUEJFNGNpM2psaXFzZW400gHMAUFVX3lxTFBKOFA5Y05SMDN4c3QyZkZCS2czUkNacVpfRVNYYkZOUmM3SlEwU0Q0U0dzaFV5ZzVXcHl5ei1NczdVVENFaUVZVzdCbHBIUXhrY0dZa3VpWUFwellMY1p6WXRmTExoaW1yMjF6eFNDMWNaclVjTVd2TjZOZ2ozeUd4UVQtWmQtaEQxdW9TOTNTeDFudUx6US1wWEhoZWI3a3JCSklVdFFMWWc0cEN5eUllM2EzcHZZUWxGWnBUR3VyWlNOOWgtdVBOSzFVTw?oc=5"
-      },
-      "published": "2026-12-13T22:00:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 9.984647893518519,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "6296b66ea08c60e6e8b0bcd3",
-        "4061b0d40bfc4cd3fb03e42e",
-        "fd80430646e92ba0a6b9706d",
-        "a07cf19670e6da4c02de9d20",
-        "35e6dcf59ad94da9d75e0392",
-        "ffc798e3a22e38a84cd5dcf4",
-        "eb521e5f65c0109d343b7d77",
-        "775a88b53d2b590b95bc05c5",
-        "a3370fc397ad1bb0b443b1cd",
-        "6467b449c57ea99bed9fe45c",
-        "3c622e3635538df31a530a2f",
-        "204b7fe60a57a909f1299777",
-        "245f520148c48b94eed25ce0",
-        "4e3df0f0dd5ff69a79f16b9e",
-        "9fee08d6ae94b95a307ebca0",
-        "1a3f694bf301348ed2ec037a"
       ]
     }
   ]
