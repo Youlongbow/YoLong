@@ -1,13 +1,53 @@
 {
-  "collectionRunId": "50382719722",
+  "collectionRunId": "50392974610",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T20:35:02.546939+00:00",
+  "collectionObservedAt": "2026-12-18T21:35:49.672154+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T21:14:29.158Z",
+  "generated": "2026-12-18T21:40:03.145Z",
   "cohort": "backlog",
   "page": 73,
-  "pages": 1530,
+  "pages": 1532,
   "queue": [
+    {
+      "id": "5d7c459f9d7087a9fb2bb8ae",
+      "title": "BLA Releases Video of ‘Economic Blockade’ on Trade Routes",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/bla-releases-video-of-economic-blockade-on-trade-routes/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/bla-releases-video-of-economic-blockade-on-trade-routes/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-13T16:25:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 9.563383379629629,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
     {
       "id": "d770edb88dd30d659f5afb53",
       "title": "Separate drone attacks in Colombia kill 6 soldiers and wound 9 others - AP News",
@@ -41,7 +81,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.566139305555556,
+        "timeliness": 9.530582453703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -86,7 +126,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.547273564814814,
+        "timeliness": 9.511716712962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -134,7 +174,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.547273564814814,
+        "timeliness": 9.511716712962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -147,6 +187,132 @@
       ],
       "similarHeadlineIds": [
         "0b8932f5e2803d98571ccacc"
+      ]
+    },
+    {
+      "id": "88854e2c2ab1e133408cba5f",
+      "title": "Drone Strike Damages Around 100 Apartments in Russia's Bryansk - Caspian Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVJfcHlYaHlPUjZQeFdibjU2clFzdGRCU2c2UXBYWk9BWlllellidVo0d19jNm9nVEstMkl6enV5Y01RNUFCbFlkNlZzOFFaaGlVQ2Z5THE2Tkp0MkVNWjNWWGtkQzRxd3FlQ1FnZ3NrOTJFTVdDNFlpZDlSRXh2SC05TzVvMkVFeUdlMHdkMGRMUEVVWk8tWFVn?oc=5",
+      "source": "Caspian Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVJfcHlYaHlPUjZQeFdibjU2clFzdGRCU2c2UXBYWk9BWlllellidVo0d19jNm9nVEstMkl6enV5Y01RNUFCbFlkNlZzOFFaaGlVQ2Z5THE2Tkp0MkVNWjNWWGtkQzRxd3FlQ1FnZ3NrOTJFTVdDNFlpZDlSRXh2SC05TzVvMkVFeUdlMHdkMGRMUEVVWk8tWFVn?oc=5"
+      },
+      "published": "2026-12-11T15:30:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.488175046296297,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "1c4ee581e77d0092f6c08a55",
+      "title": "Ukraine strikes Russian fuel facility supplying military at Baltic Sea port - The New Voice of Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWEVsSkI0bTdyLVl1dGpoQm5EUHNfN2NNWG1lUTFnQjdwUnczZlQ0M1RDeVM2LWFxNjVacUhDZXB5ZUVfeHd2WlV0ODlYQ2Zsd05JMWxoN3pEdXpGZzNaelhKdUMyU3F3bWVMclBralZOWEVpTXptdlVHTTRJOWRpVi1JU3dYTFctRjhydWw1dEk4TXIwZk5IX0g4SGRVQ1U5WENIeXRVdGllR3VjTFBycldJRzh3cUdwWjlqaVJ30gGzAUFVX3lxTFBTN1V3cEgyV3pBWmlzVG5HQlVlcG5lcHByTXk0YlJ4czY2YWhXUmQtSDBEM2xQRUFXTXFwTS1DYUJUMFBmaU9yS1ZvSk1KV3NOOTZmLVBldXN2eHlDY0hLQmJ3SHhoSk5ZZ3FpV3pweFRHaWNPSU5JQjMwOFhJR3NhdG93NVRkcUNWNjlQd194eVU4TlFNbTI1T0lwT2lLLTZwdTBSTmUwVlRod29lTFFYVC13?oc=5",
+      "source": "The New Voice of Ukraine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWEVsSkI0bTdyLVl1dGpoQm5EUHNfN2NNWG1lUTFnQjdwUnczZlQ0M1RDeVM2LWFxNjVacUhDZXB5ZUVfeHd2WlV0ODlYQ2Zsd05JMWxoN3pEdXpGZzNaelhKdUMyU3F3bWVMclBralZOWEVpTXptdlVHTTRJOWRpVi1JU3dYTFctRjhydWw1dEk4TXIwZk5IX0g4SGRVQ1U5WENIeXRVdGllR3VjTFBycldJRzh3cUdwWjlqaVJ30gGzAUFVX3lxTFBTN1V3cEgyV3pBWmlzVG5HQlVlcG5lcHByTXk0YlJ4czY2YWhXUmQtSDBEM2xQRUFXTXFwTS1DYUJUMFBmaU9yS1ZvSk1KV3NOOTZmLVBldXN2eHlDY0hLQmJ3SHhoSk5ZZ3FpV3pweFRHaWNPSU5JQjMwOFhJR3NhdG93NVRkcUNWNjlQd194eVU4TlFNbTI1T0lwT2lLLTZwdTBSTmUwVlRod29lTFFYVC13?oc=5"
+      },
+      "published": "2026-12-11T15:30:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 5.486971342592591,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "d7f02cbd5c55622973ffd9ff",
+      "title": "Pentagon Faces Scrutiny Over Redacted Casualty Figures in Iranian Strike That Killed Six US Soldiers in Kuwait - Republic World",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTFRwY0piNEVEaUUzUkJ6cVg3SERFdVhmYTc5UXhlUkJ1RVh3Z1hRVGdhSmNoeDFXLWJ1cWplcjl2cHVKU2REU0Ytc3pSU3VyMEl0VjloY013ckZVeWVoRnUxSmRJci1PVGFWNmNDRTFCZkx4NkUxNzNLUnQ5cWhwYzF6QkU4eXpid2lLUlZGUW5SOWtEcTRHaWxHR2VsT2hGWkJfWF9BbVFXNzlsT3hydC1vX0RFaXRQd01SRWpOdGRrLWhZQndlYlZTOFItQjRyd1VZRng1ek45X1lQMVMzb2pvc0N0M090ZlF5TWxjSUM0RDV5ZExNNXFGbVkyZ9IBgwJBVV95cUxQMUZqZnlFV3NtNUkwY3dHZFd0UW1LT0RNUnh2TzZxcFRIVmx1WUxFQ1plbkFVczQ3bjM2Qi01b29LUEdaai1LTnIzQVFqMXBLeWxYanBJdllUUjdoc0tPY0lZU0tQeDY5ZVppRExHc2dXXzZyUFVSdUVTZ0F5VFpWRnFpR0NrS3JrcWZqazVzbGF5S0NIVEkwMnh6TS1PNU9rdUQwVU9HcHl0R3VPSk0xb0RSY2hnb2hkdmJUeHRWbVhoV3JsVFhLakZaYUdIdFV4TmZMbFdoNUNsdHR3ZVRxOV9qUGNiamNUZzBIVDdJUlBKWEZzVTV1RDNIakVORkdSVmpB?oc=5",
+      "source": "Republic World",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTFRwY0piNEVEaUUzUkJ6cVg3SERFdVhmYTc5UXhlUkJ1RVh3Z1hRVGdhSmNoeDFXLWJ1cWplcjl2cHVKU2REU0Ytc3pSU3VyMEl0VjloY013ckZVeWVoRnUxSmRJci1PVGFWNmNDRTFCZkx4NkUxNzNLUnQ5cWhwYzF6QkU4eXpid2lLUlZGUW5SOWtEcTRHaWxHR2VsT2hGWkJfWF9BbVFXNzlsT3hydC1vX0RFaXRQd01SRWpOdGRrLWhZQndlYlZTOFItQjRyd1VZRng1ek45X1lQMVMzb2pvc0N0M090ZlF5TWxjSUM0RDV5ZExNNXFGbVkyZ9IBgwJBVV95cUxQMUZqZnlFV3NtNUkwY3dHZFd0UW1LT0RNUnh2TzZxcFRIVmx1WUxFQ1plbkFVczQ3bjM2Qi01b29LUEdaai1LTnIzQVFqMXBLeWxYanBJdllUUjdoc0tPY0lZU0tQeDY5ZVppRExHc2dXXzZyUFVSdUVTZ0F5VFpWRnFpR0NrS3JrcWZqazVzbGF5S0NIVEkwMnh6TS1PNU9rdUQwVU9HcHl0R3VPSk0xb0RSY2hnb2hkdmJUeHRWbVhoV3JsVFhLakZaYUdIdFV4TmZMbFdoNUNsdHR3ZVRxOV9qUGNiamNUZzBIVDdJUlBKWEZzVTV1RDNIakVORkdSVmpB?oc=5"
+      },
+      "published": "2026-12-11T15:24:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 5.479656527777777,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
       ]
     },
     {
@@ -182,7 +348,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.490537453703704,
+        "timeliness": 5.454980601851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -224,7 +390,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 5.4866717129629645,
+        "timeliness": 5.45111486111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -266,7 +432,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.480861527777778,
+        "timeliness": 5.445304675925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -308,7 +474,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.467968009259259,
+        "timeliness": 5.432411157407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -394,7 +560,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.454472638888889,
+        "timeliness": 5.418915787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -436,7 +602,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 5.452227268518518,
+        "timeliness": 5.416670416666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -478,7 +644,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.448731898148148,
+        "timeliness": 5.4131750462962955,
         "focus": 0,
         "sourceReliability": null
       },
@@ -523,7 +689,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.434403194444444,
+        "timeliness": 5.398846342592591,
         "focus": 0,
         "sourceReliability": null
       },
@@ -609,7 +775,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.421370787037036,
+        "timeliness": 5.385813935185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -651,7 +817,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 5.413268935185185,
+        "timeliness": 5.377712083333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -693,7 +859,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.384565231481481,
+        "timeliness": 5.34900837962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -735,7 +901,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.383639305555555,
+        "timeliness": 5.348082453703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -824,7 +990,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.383639305555555,
+        "timeliness": 5.348082453703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -878,186 +1044,6 @@
         "7110a04a03c91d1bafb113ef",
         "13f36a75fe371f02175b398c",
         "1a3f694bf301348ed2ec037a"
-      ]
-    },
-    {
-      "id": "a61f78d465cfede05b1062a1",
-      "title": "How many troops were wounded in the Kuwait drone strike? At least 43, an unredacted Army report shows - Nacionale",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFg0VFI2UEprbnNEMGR5Um9GX1JOVkV1MDAwNGNXU21wMDBpR3FfVlVYZHFUdEVnN25WaUJOQ3ZQNUdpR0twcXlkcUpvdmdoV2N4Z2JnM1h3MEtYeTFPSVVaNjEza3BXSXRqZGZ0UmwtNlMzR2tFd2plazVjbi1Jekh3Z3ZTTVg4NWZSSlFzcFd1OVYtOXcwdm5DZW40V3JaanAxSXYzSEV3c0Q0VThHNGVmOUFaTm9Ub3c?oc=5",
-      "source": "Nacionale",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFg0VFI2UEprbnNEMGR5Um9GX1JOVkV1MDAwNGNXU21wMDBpR3FfVlVYZHFUdEVnN25WaUJOQ3ZQNUdpR0twcXlkcUpvdmdoV2N4Z2JnM1h3MEtYeTFPSVVaNjEza3BXSXRqZGZ0UmwtNlMzR2tFd2plazVjbi1Jekh3Z3ZTTVg4NWZSSlFzcFd1OVYtOXcwdm5DZW40V3JaanAxSXYzSEV3c0Q0VThHNGVmOUFaTm9Ub3c?oc=5"
-      },
-      "published": "2026-12-11T13:27:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.352111527777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b2f1446b0bcd8e621024cbb6",
-      "title": "43 US Troops Wounded In Iran's Kuwait Drone Strike, Pentagon Faces 'Cover-Up' Storm Over Casualties - The Times of India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLU1ORExMMTFCU0JKWmlEeF9fdUJCN3ZqUUlfNUNJLWNCLVZ1VENyS1VsN18xLUM3WkRZT1FFbUlmT3ZuNjJ3LVVaRlhpYUQzRVdDSHRqZGE3OU5Ebm9FYzFiMk8xdS1vbG0wYmNGSnJELUZ6UzJsenlOR3BYejJndDQ3TDZMYW5NaHNUNTFWNHpzM1hpQlRXSTlLV0Z2UW8yRFRJSWE3b24xeDA1RkFvNFQ1NDJMWExUVGR2UTBLbUI2dm1wUEdDb1A2VG92dlo2d3V5RUduM3NZSkFkTERRV1NxN1RxaE5ZMEFCY2ZPa2RaZlZSdm9TTWRqTS1iZUhaajdJaVYtc9IB8AFBVV95cUxOZFhMZV83N2ozN24tS0FMWWVweXdJS1l6eFpsS3lIQ21Rc0Z3LXJ3ZXRqOGllTkNEa3ZybzZrSGpoYUxaV21QY1pZLUtVSXlaM296MlZaWDBROTFhTUNOeGlPTDdvb2lHVGd2OXdRZ1VDcTVrV2sxTUF4bVByZlV1MXpIYXo3QTFJQ05FRnZ5dnNENFhESWVoT29OYUFoM1dSYS15RnpIM0NReUd0UUFyYzlnT0JwYVRxeUxYX0FPcUpXRzc1QzlpdUdnQXhwYkp5ZEJndm1UQWlVZ3RnOGdRcUFISFAwV3Q3LTBfM2dEeFA?oc=5",
-      "source": "The Times of India",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLU1ORExMMTFCU0JKWmlEeF9fdUJCN3ZqUUlfNUNJLWNCLVZ1VENyS1VsN18xLUM3WkRZT1FFbUlmT3ZuNjJ3LVVaRlhpYUQzRVdDSHRqZGE3OU5Ebm9FYzFiMk8xdS1vbG0wYmNGSnJELUZ6UzJsenlOR3BYejJndDQ3TDZMYW5NaHNUNTFWNHpzM1hpQlRXSTlLV0Z2UW8yRFRJSWE3b24xeDA1RkFvNFQ1NDJMWExUVGR2UTBLbUI2dm1wUEdDb1A2VG92dlo2d3V5RUduM3NZSkFkTERRV1NxN1RxaE5ZMEFCY2ZPa2RaZlZSdm9TTWRqTS1iZUhaajdJaVYtc9IB8AFBVV95cUxOZFhMZV83N2ozN24tS0FMWWVweXdJS1l6eFpsS3lIQ21Rc0Z3LXJ3ZXRqOGllTkNEa3ZybzZrSGpoYUxaV21QY1pZLUtVSXlaM296MlZaWDBROTFhTUNOeGlPTDdvb2lHVGd2OXdRZ1VDcTVrV2sxTUF4bVByZlV1MXpIYXo3QTFJQ05FRnZ5dnNENFhESWVoT29OYUFoM1dSYS15RnpIM0NReUd0UUFyYzlnT0JwYVRxeUxYX0FPcUpXRzc1QzlpdUdnQXhwYkp5ZEJndm1UQWlVZ3RnOGdRcUFISFAwV3Q3LTBfM2dEeFA?oc=5"
-      },
-      "published": "2026-12-11T13:26:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.35032912037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "ca97a85b63c0d93cf0d6f5d7"
-      ],
-      "similarHeadlineIds": [
-        "ca97a85b63c0d93cf0d6f5d7"
-      ]
-    },
-    {
-      "id": "ca97a85b63c0d93cf0d6f5d7",
-      "title": "43 US Troops Wounded In Iran's Kuwait Drone Strike, Pentagon Faces 'Cover-Up' Storm Over Casualties - The Times of India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU0Z3RnhQUDVZUUtvU3ByYVB3WFk3WXZvT0l0cWdZamdKYUlDSXhLVTZrTmNnRm5SblFUYVhqVzZPTlh3MDRnTlkzOU4zTEc0X2wzWElpZWZLaWxtWU5YM1hEbGxSUzA1MmtYYWxSZThIN0lSa0F3S1FkcHdwVUpicnpXUWF5c3V2b3RJUmxrbmpmQm9LZ1JPRXlCSU9XSURFN2d5a0ZaTmRhZGhKN0lIRGd0NGtpYmVrVWNMcGtCR3FEb2NwSHZZYzlwRkxOMW5QT3c5RFVjNWNhYlJQTDFvUmJwSjNUeGpob0Fz0gHwAUFVX3lxTE5kWExlXzc3ajM3bi1LQUxZZXB5d0lLWXp4WmxLeUhDbVFzRnctcndldGo4aWVOQ0RrdnJvNmtIamhhTFpXbVBjWlktS1VJeVozb3oyVlpYMFE5MWFNQ054aU9MN29vaUdUZ3Y5d1FnVUNxNWtXazFNQXhtUHJmVXUxekhhejdBMUlDTkVGdnl2c0Q0WERJZWhPb05hQWgzV1JhLXlGekgzQ1F5R3RRQXJjOWdPQnBhVHF5TFhfQU9xSldHNzVDOWl1R2dBeHBiSnlkQmd2bVRBaVVndGc4Z1FxQUhIUDBXdDctMF8zZ0R4UA?oc=5",
-      "source": "The Times of India",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU0Z3RnhQUDVZUUtvU3ByYVB3WFk3WXZvT0l0cWdZamdKYUlDSXhLVTZrTmNnRm5SblFUYVhqVzZPTlh3MDRnTlkzOU4zTEc0X2wzWElpZWZLaWxtWU5YM1hEbGxSUzA1MmtYYWxSZThIN0lSa0F3S1FkcHdwVUpicnpXUWF5c3V2b3RJUmxrbmpmQm9LZ1JPRXlCSU9XSURFN2d5a0ZaTmRhZGhKN0lIRGd0NGtpYmVrVWNMcGtCR3FEb2NwSHZZYzlwRkxOMW5QT3c5RFVjNWNhYlJQTDFvUmJwSjNUeGpob0Fz0gHwAUFVX3lxTE5kWExlXzc3ajM3bi1LQUxZZXB5d0lLWXp4WmxLeUhDbVFzRnctcndldGo4aWVOQ0RrdnJvNmtIamhhTFpXbVBjWlktS1VJeVozb3oyVlpYMFE5MWFNQ054aU9MN29vaUdUZ3Y5d1FnVUNxNWtXazFNQXhtUHJmVXUxekhhejdBMUlDTkVGdnl2c0Q0WERJZWhPb05hQWgzV1JhLXlGekgzQ1F5R3RRQXJjOWdPQnBhVHF5TFhfQU9xSldHNzVDOWl1R2dBeHBiSnlkQmd2bVRBaVVndGc4Z1FxQUhIUDBXdDctMF8zZ0R4UA?oc=5"
-      },
-      "published": "2026-12-11T13:26:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.35032912037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "b2f1446b0bcd8e621024cbb6"
-      ],
-      "similarHeadlineIds": [
-        "b2f1446b0bcd8e621024cbb6"
-      ]
-    },
-    {
-      "id": "18845316b4691b9090608f44",
-      "title": "Vladimir Putin Rocked by Brutal Double Drone Strike Nightmare - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmpXWW1lZjdPUmJUaEdDYUxDNmN5SUhQbS05OWdIeFNzOU5VVG8wdHNHSFp3REtBZzhEcTUwOXJJVEJGaHNuMlRxdWtvaFByajUtMHRKUzBCUkxOR0ZYVGg4aTYzanlfRG94YXFMOExjalhqVmVZbUFsLUhUVVpHeTdoVXdlWEhwQjVIX2ZDXzB2TUtNT0lJ?oc=5",
-      "source": "Yahoo",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmpXWW1lZjdPUmJUaEdDYUxDNmN5SUhQbS05OWdIeFNzOU5VVG8wdHNHSFp3REtBZzhEcTUwOXJJVEJGaHNuMlRxdWtvaFByajUtMHRKUzBCUkxOR0ZYVGg4aTYzanlfRG94YXFMOExjalhqVmVZbUFsLUhUVVpHeTdoVXdlWEhwQjVIX2ZDXzB2TUtNT0lJ?oc=5"
-      },
-      "published": "2026-12-11T12:53:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.305514305555555,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
