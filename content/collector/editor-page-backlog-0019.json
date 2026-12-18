@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T18:45:17.779468+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T18:49:27.701Z",
+  "generated": "2026-12-18T18:54:51.092Z",
   "cohort": "backlog",
   "page": 19,
   "pages": 1520,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 5.580890046296297,
+        "timeliness": 5.573735138888887,
         "focus": 10,
         "sourceReliability": null
       },
@@ -49,52 +49,6 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "4e4de8d4316964d015504e2f",
-      "title": "8-year-old girl reportedly killed by IDF drone strike in Gaza; army says it's unaware of the incident - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oQ2dUcmhYaWNYX2ltcnRjUGViUE9zUGhRSURiY1MxMFJQclBXOUk5RkYyYTRtcDVPYVRYRWg0WmY2Y0RuN2h4TzF0QlBrRDZHeVlYRWZfREprdFN0RTYtU2VTWFkzWFN1ZVRDVzhscjh0amRhREpkZHVfSkNmaWc?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oQ2dUcmhYaWNYX2ltcnRjUGViUE9zUGhRSURiY1MxMFJQclBXOUk5RkYyYTRtcDVPYVRYRWg0WmY2Y0RuN2h4TzF0QlBrRDZHeVlYRWZfREprdFN0RTYtU2VTWFkzWFN1ZVRDVzhscjh0amRhREpkZHVfSkNmaWc?oc=5"
-      },
-      "published": "2026-12-11T12:51:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 56,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 5.503065972222222,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "22a7e771851fd5a18792cac8"
       ]
     },
     {
@@ -130,12 +84,58 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 9.620913194444444,
+        "timeliness": 9.613758287037037,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "4e4de8d4316964d015504e2f",
+      "title": "8-year-old girl reportedly killed by IDF drone strike in Gaza; army says it's unaware of the incident - NewsCord",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oQ2dUcmhYaWNYX2ltcnRjUGViUE9zUGhRSURiY1MxMFJQclBXOUk5RkYyYTRtcDVPYVRYRWg0WmY2Y0RuN2h4TzF0QlBrRDZHeVlYRWZfREprdFN0RTYtU2VTWFkzWFN1ZVRDVzhscjh0amRhREpkZHVfSkNmaWc?oc=5",
+      "source": "NewsCord",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oQ2dUcmhYaWNYX2ltcnRjUGViUE9zUGhRSURiY1MxMFJQclBXOUk5RkYyYTRtcDVPYVRYRWg0WmY2Y0RuN2h4TzF0QlBrRDZHeVlYRWZfREprdFN0RTYtU2VTWFkzWFN1ZVRDVzhscjh0amRhREpkZHVfSkNmaWc?oc=5"
+      },
+      "published": "2026-12-11T12:51:09.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 5.495911064814814,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "22a7e771851fd5a18792cac8"
       ]
     },
     {
@@ -171,7 +171,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 5.405635416666668,
+        "timeliness": 5.39848050925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -259,7 +259,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 5.136190972222222,
+        "timeliness": 5.129036064814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -302,7 +302,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 4.960820601851852,
+        "timeliness": 4.953665694444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -391,7 +391,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 4.953436342592594,
+        "timeliness": 4.946281435185185,
         "focus": 10,
         "sourceReliability": null
       },

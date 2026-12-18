@@ -3,11 +3,64 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T18:45:17.779468+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T18:49:27.701Z",
+  "generated": "2026-12-18T18:54:51.092Z",
   "cohort": "backlog",
   "page": 225,
   "pages": 1520,
   "queue": [
+    {
+      "id": "5a8fd819cb41ba5f58de652a",
+      "title": "2 cops martyred as armed men attack police station in Balochistan's Musakhel: official",
+      "discoveryUrl": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
+      "source": "DAWN",
+      "published": "2026-11-30T09:38:47.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "afc6be61fd2efdcf623d6df9",
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "bc67cdcb47ad58d4646bb2b7",
+        "40bb7e4e0acc8a4b8453cabb",
+        "0a29eff3cf836cb4d63da4ed",
+        "8874d2b69faa0bb5d66b68d4",
+        "75fe774f8457b66d72af2129",
+        "9a12354eb6d3934d9e38b103",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "eac76b505887b742c479520c"
+      ]
+    },
     {
       "id": "aa5220277d7d72c204e13ac9",
       "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
@@ -81,7 +134,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.046653935185185,
+        "timeliness": 10.039499027777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -122,13 +175,57 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.740241898148147,
+        "timeliness": 9.733086990740741,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "1d3ac3aa1830f58746fd166b",
+      "title": "Cyberdefenders must harness AI to fight increasingly sophisticated attacks: Josephine Teo - The Business Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0ZRZS13QzRjYll0NmU2TzMySVNYYW5TYUJydWJ1aGtCekNsZnI3dUxnZHNma0tVRFJ6YW5iOTBYV2xXb0tqMzlXYllHZVpabmJqdnFPR2lmZ055ei1DZy1mRGwyS2VxQjBTU1pjYk5nc2NfV1d2X0RsZUlXZ25SQW02a0wyS0N6azY0MUhzalpzNjk5d1dVaFZCcHhuei1ERkJGMEVjdHc1MjFsUmZQdnU4N1N6WjFRRUYxSVVPQ3UwU2w0OU5J?oc=5",
+      "source": "The Business Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0ZRZS13QzRjYll0NmU2TzMySVNYYW5TYUJydWJ1aGtCekNsZnI3dUxnZHNma0tVRFJ6YW5iOTBYV2xXb0tqMzlXYllHZVpabmJqdnFPR2lmZ055ei1DZy1mRGwyS2VxQjBTU1pjYk5nc2NfV1d2X0RsZUlXZ25SQW02a0wyS0N6azY0MUhzalpzNjk5d1dVaFZCcHhuei1ERkJGMEVjdHc1MjFsUmZQdnU4N1N6WjFRRUYxSVVPQ3UwU2w0OU5J?oc=5"
+      },
+      "published": "2026-12-11T12:49:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.492924953703705,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "similarHeadlineIds": [
+        "fbd768c6256406199ff1fe54"
       ]
     },
     {
@@ -164,7 +261,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.480288194444446,
+        "timeliness": 5.473133287037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -213,7 +310,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.479246527777777,
+        "timeliness": 5.472091620370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -262,7 +359,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.479246527777777,
+        "timeliness": 5.472091620370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -309,7 +406,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.432024305555556,
+        "timeliness": 5.424869398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -353,7 +450,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.432024305555556,
+        "timeliness": 5.424869398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -398,7 +495,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.41785763888889,
+        "timeliness": 5.41070273148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -451,7 +548,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.397093750000002,
+        "timeliness": 5.389938842592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -492,7 +589,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.387579861111112,
+        "timeliness": 5.380424953703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -533,7 +630,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.387302083333333,
+        "timeliness": 5.380147175925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -586,7 +683,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.376468750000001,
+        "timeliness": 5.369313842592591,
         "focus": 0,
         "sourceReliability": null
       },
@@ -627,7 +724,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.375380787037038,
+        "timeliness": 5.3682258796296285,
         "focus": 0,
         "sourceReliability": null
       },
@@ -668,7 +765,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.369524305555556,
+        "timeliness": 5.362369398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -721,7 +818,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.369524305555556,
+        "timeliness": 5.362369398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -762,7 +859,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.36007986111111,
+        "timeliness": 5.352924953703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -803,99 +900,12 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.35845949074074,
+        "timeliness": 5.351304583333333,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident"
-      ]
-    },
-    {
-      "id": "a7c9d1b5c00957c691cfccc7",
-      "title": "ABS Acquires Majority Stake in River Academy to Help Build the Skilled Crews European Inland Navigation Needs",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/abs-acquires-majority-stake-in-river-academy-to-help-build-the-skilled-crews-european-inland-navigation-needs/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/abs-acquires-majority-stake-in-river-academy-to-help-build-the-skilled-crews-european-inland-navigation-needs/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-11T11:00:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.349686342592593,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "1a241ffdaac4f42df792044f",
-      "title": "Tanker attacked in Gulf of Aden, leaders congratulate Israel’s new PM, and more Mideast news - WSAV-TV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjBEbjhZeThfUktiaEFBTzctV18yQ0cxdTJrTk8tMUpINmh4a3YxTlVNeFQwREZ4NTNLZ0ltMk5VdnpWOGdaaHp2b1cwelg0QVJJN1gtNXZrVS03WWZwVXozT3l2ZTdrUmE5M2hMaFFDaUU0UzJ5bWtGdjZfRkJTZm5rQ2hCaFRtM2FRQWVPQVBtZWRrajRmdndpY2NZMG5nMTM1RWNYZXAxaE1yOGpsSWhqVnNZNzFKbFFwUmgweEI0ZkhGeTNDUWpOd1o2TW9PRWRWdGx3UVAwbWYtRWdrWnducDdrQdIB5gFBVV95cUxPZjBEbjhZeThfUktiaEFBTzctV18yQ0cxdTJrTk8tMUpINmh4a3YxTlVNeFQwREZ4NTNLZ0ltMk5VdnpWOGdaaHp2b1cwelg0QVJJN1gtNXZrVS03WWZwVXozT3l2ZTdrUmE5M2hMaFFDaUU0UzJ5bWtGdjZfRkJTZm5rQ2hCaFRtM2FRQWVPQVBtZWRrajRmdndpY2NZMG5nMTM1RWNYZXAxaE1yOGpsSWhqVnNZNzFKbFFwUmgweEI0ZkhGeTNDUWpOd1o2TW9PRWRWdGx3UVAwbWYtRWdrWnducDdrQQ?oc=5",
-      "source": "WSAV-TV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjBEbjhZeThfUktiaEFBTzctV18yQ0cxdTJrTk8tMUpINmh4a3YxTlVNeFQwREZ4NTNLZ0ltMk5VdnpWOGdaaHp2b1cwelg0QVJJN1gtNXZrVS03WWZwVXozT3l2ZTdrUmE5M2hMaFFDaUU0UzJ5bWtGdjZfRkJTZm5rQ2hCaFRtM2FRQWVPQVBtZWRrajRmdndpY2NZMG5nMTM1RWNYZXAxaE1yOGpsSWhqVnNZNzFKbFFwUmgweEI0ZkhGeTNDUWpOd1o2TW9PRWRWdGx3UVAwbWYtRWdrWnducDdrQdIB5gFBVV95cUxPZjBEbjhZeThfUktiaEFBTzctV18yQ0cxdTJrTk8tMUpINmh4a3YxTlVNeFQwREZ4NTNLZ0ltMk5VdnpWOGdaaHp2b1cwelg0QVJJN1gtNXZrVS03WWZwVXozT3l2ZTdrUmE5M2hMaFFDaUU0UzJ5bWtGdjZfRkJTZm5rQ2hCaFRtM2FRQWVPQVBtZWRrajRmdndpY2NZMG5nMTM1RWNYZXAxaE1yOGpsSWhqVnNZNzFKbFFwUmgweEI0ZkhGeTNDUWpOd1o2TW9PRWRWdGx3UVAwbWYtRWdrWnducDdrQQ?oc=5"
-      },
-      "published": "2026-12-11T10:54:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.341445601851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "12e540e82f87733515224a0c",
-        "eb7ad5e6b05eae5430682a2f",
-        "77742dc45a47e55a5e6769ed",
-        "071ca71e7f666ab8a4056cac"
       ]
     }
   ]

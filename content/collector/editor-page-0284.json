@@ -3,50 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T18:45:17.779468+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T18:49:27.701Z",
+  "generated": "2026-12-18T18:54:51.092Z",
   "page": 284,
   "pages": 1817,
   "queue": [
-    {
-      "id": "3759b5bc645a97ca96bad41d",
-      "title": "Israeli prime ministerial hopeful Eisenkot open to attacking Iran, party says",
-      "discoveryUrl": "https://www.dawn.com/news/2049654/israeli-prime-ministerial-hopeful-eisenkot-open-to-attacking-iran-party-says",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2049654/israeli-prime-ministerial-hopeful-eisenkot-open-to-attacking-iran-party-says",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-07T12:05:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
     {
       "id": "c9e23c3e0e98eb4a9e806a92",
       "title": "2 killed, 10 injured as bus plunges into ravine in KP's Haripur",
@@ -905,7 +865,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.98595949074074,
+        "timeliness": 19.978804583333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -946,7 +906,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.953528935185187,
+        "timeliness": 19.94637402777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -987,12 +947,53 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.941746527777777,
+        "timeliness": 19.93459162037037,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "20113d135719da3f95cebcca",
+      "title": "Malawian entrepreneur powers cooking stoves with old engine oil - DW.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGZ3U1g3eVotS2RIRWp1UEZiQTlzeWxka25UdUtIU2J1dzVsOFJmUnBDak1iSmRERVBsVHhJdGZjenV1UkJEUXkyTkVxM2NQaGk0ZTNnOUl0MmlzNVg3cEZnbnc1SmZCT1RMTHJYSmE2MnhRMW00NkZJcEdTTDNRb2w3X0phb29zVjhYNzVMcUdUdUF4N0R6SkJqd0tQNWo5cVNZ?oc=5",
+      "source": "DW.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGZ3U1g3eVotS2RIRWp1UEZiQTlzeWxka25UdUtIU2J1dzVsOFJmUnBDak1iSmRERVBsVHhJdGZjenV1UkJEUXkyTkVxM2NQaGk0ZTNnOUl0MmlzNVg3cEZnbnc1SmZCT1RMTHJYSmE2MnhRMW00NkZJcEdTTDNRb2w3X0phb29zVjhYNzVMcUdUdUF4N0R6SkJqd0tQNWo5cVNZ?oc=5"
+      },
+      "published": "2026-12-18T18:03:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 19.929753657407407,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
       ]
     }
   ]
