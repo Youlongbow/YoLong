@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50374069121",
+  "collectionRunId": "50382719722",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T19:43:49.361720+00:00",
+  "collectionObservedAt": "2026-12-18T20:35:02.546939+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T19:54:39.225Z",
+  "generated": "2026-12-18T20:40:29.744Z",
   "cohort": "backlog",
   "page": 17,
-  "pages": 1525,
+  "pages": 1527,
   "queue": [
     {
       "id": "b20deaee985ebecdbe583276",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.133222245370371,
+        "timeliness": 10.069933888888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.733523171296296,
+        "timeliness": 9.670234814814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.64984261574074,
+        "timeliness": 9.586554259259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -135,6 +135,104 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "58e1379d94c1dc7e6d9e5746",
+      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5"
+      },
+      "published": "2026-12-15T20:09:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.957549629629629,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "22ad5d642cb672c58688dc32"
+      ],
+      "similarHeadlineIds": [
+        "22ad5d642cb672c58688dc32"
+      ]
+    },
+    {
+      "id": "22ad5d642cb672c58688dc32",
+      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5"
+      },
+      "published": "2026-12-15T20:08:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.956160740740742,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "58e1379d94c1dc7e6d9e5746"
+      ],
+      "similarHeadlineIds": [
+        "58e1379d94c1dc7e6d9e5746"
       ]
     },
     {
@@ -170,7 +268,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.965120393518518,
+        "timeliness": 13.901832037037035,
         "focus": 10,
         "sourceReliability": null
       },
@@ -216,7 +314,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.956949097222221,
+        "timeliness": 13.893660740740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -259,7 +357,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.858638912037037,
+        "timeliness": 13.795350555555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -302,7 +400,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.764773171296298,
+        "timeliness": 13.701484814814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -351,7 +449,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.762921319444445,
+        "timeliness": 13.699632962962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -394,7 +492,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.759217615740742,
+        "timeliness": 13.695929259259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -443,7 +541,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.714796319444446,
+        "timeliness": 13.651507962962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -451,47 +549,6 @@
         "violent-incident",
         "industry",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3175f1b3af2b52bbeb7a9a3d",
-      "title": "Two abducted people released unharmed in Kajo-Keji County - Eye Radio",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVhWMVAxdGJWdDM4cW92cVk4TkVmNWtOTmdYcW5mdXJsVjNKNkU5S2ctSjNtUFhxblZmb09Gdnhkck1oLW1ic3BpY080V2dLam4wWUN4YUhmQ1AwMUFkSXlWX1VoQVVUZGpWcVFMX1RzUEFtQ3VadTF5SXFYbG5JZWo1cTVzQdIBiwFBVV95cUxOd2I1VlNQVGpQWC1tTGp4RWNXRWlmakJla1FLMUFETXIzVXhodEtWN2ttQmlsall5aWF6bU9tdzFlSVpvQUJtSVdSalZqblI3RHlZRDVlRFl0c0xJa2JOMFZjbXhVMVBaTEE3X1B6Vlp6VnhpUDBmTkdxbU8xcnR2SkRST3JYbW1NdlEw?oc=5",
-      "source": "Eye Radio",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVhWMVAxdGJWdDM4cW92cVk4TkVmNWtOTmdYcW5mdXJsVjNKNkU5S2ctSjNtUFhxblZmb09Gdnhkck1oLW1ic3BpY080V2dLam4wWUN4YUhmQ1AwMUFkSXlWX1VoQVVUZGpWcVFMX1RzUEFtQ3VadTF5SXFYbG5JZWo1cTVzQdIBiwFBVV95cUxOd2I1VlNQVGpQWC1tTGp4RWNXRWlmakJla1FLMUFETXIzVXhodEtWN2ttQmlsall5aWF6bU9tdzFlSVpvQUJtSVdSalZqblI3RHlZRDVlRFl0c0xJa2JOMFZjbXhVMVBaTEE3X1B6Vlp6VnhpUDBmTkdxbU8xcnR2SkRST3JYbW1NdlEw?oc=5"
-      },
-      "published": "2026-12-15T14:16:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 13.53134724537037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
       ]
     },
     {
@@ -527,7 +584,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.36771298611111,
+        "timeliness": 9.30442462962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -570,7 +627,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.224680578703705,
+        "timeliness": 9.161392222222224,
         "focus": 10,
         "sourceReliability": null
       },
@@ -618,7 +675,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.223500023148148,
+        "timeliness": 9.160211666666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -666,7 +723,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.223500023148148,
+        "timeliness": 9.160211666666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -714,7 +771,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.223500023148148,
+        "timeliness": 9.160211666666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -762,7 +819,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.01574539351852,
+        "timeliness": 8.952457037037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -805,7 +862,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 4.449611134259259,
+        "timeliness": 4.386322777777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -850,7 +907,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.6261852083333324,
+        "timeliness": 3.56289685185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -860,47 +917,6 @@
       ],
       "similarHeadlineIds": [
         "96e7c61a5c7bbc8fdc8ae3ac"
-      ]
-    },
-    {
-      "id": "7d4cdd25f6d24c743618b5b8",
-      "title": "Bangladesh border guard wounded in clash with insurgents amid hostage crisis - The Week",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNnZZbnNOZFNfRHFxNnlYZE5fdGltUmEzR3hTV0FlTkE5bkZfaDF6cnVWQVZXZlNKb2E1NjVTMVozOWZkOFo4ZHdWYTBHdnJlVEhWWVU5djB6clNtVlVzTTlFa3lLdlZjeENUSU1DbHdocGlpeFJHbXZraXJTNXNvcG1YWGY2QWxxUlFjX25Rems2enUySjRuREM5NGRwemxwQk43X3RyMnplalNWRVRldjJUX2hkbVFWTXcxa3laSWVqX0RJNEdNNV9yU3lxT2owNkFrU1NZN1QzQXpYdzVV0gHfAUFVX3lxTE02dlluc05kU19EcXE2eVhkTl90aW1SYTNHeFNXQWVOQTluRl9oMXpydVZBVldmU0pvYTU2NVMxWjM5ZmQ4Wjhkd1ZhMEd2cmVUSFZZVTl2MHpyU21WVXNNOUVreUt2VmN4Q1RJTUNsd2hwaWl4UkdtdmtpclM1c29wbVhYZjZBbHFSUWNfblF6azZ6dTJKNG5EQzk0ZHB6bHBCTjdfdHIyemVqU1ZFVGV2MlRfaGRtUVZNdzFreVpJZWpfREk0R001X3JTeXFPajA2QWtTU1k3VDNBelh3NVU?oc=5",
-      "source": "The Week",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNnZZbnNOZFNfRHFxNnlYZE5fdGltUmEzR3hTV0FlTkE5bkZfaDF6cnVWQVZXZlNKb2E1NjVTMVozOWZkOFo4ZHdWYTBHdnJlVEhWWVU5djB6clNtVlVzTTlFa3lLdlZjeENUSU1DbHdocGlpeFJHbXZraXJTNXNvcG1YWGY2QWxxUlFjX25Rems2enUySjRuREM5NGRwemxwQk43X3RyMnplalNWRVRldjJUX2hkbVFWTXcxa3laSWVqX0RJNEdNNV9yU3lxT2owNkFrU1NZN1QzQXpYdzVV0gHfAUFVX3lxTE02dlluc05kU19EcXE2eVhkTl90aW1SYTNHeFNXQWVOQTluRl9oMXpydVZBVldmU0pvYTU2NVMxWjM5ZmQ4Wjhkd1ZhMEd2cmVUSFZZVTl2MHpyU21WVXNNOUVreUt2VmN4Q1RJTUNsd2hwaWl4UkdtdmtpclM1c29wbVhYZjZBbHFSUWNfblF6azZ6dTJKNG5EQzk0ZHB6bHBCTjdfdHIyemVqU1ZFVGV2MlRfaGRtUVZNdzFreVpJZWpfREk0R001X3JTeXFPajA2QWtTU1k3VDNBelh3NVU?oc=5"
-      },
-      "published": "2026-12-15T12:30:16.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 13.383592615740742,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
       ]
     }
   ]
