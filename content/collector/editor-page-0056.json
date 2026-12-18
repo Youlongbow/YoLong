@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50243558205",
+  "collectionRunId": "50252600416",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T06:55:02.400328+00:00",
+  "collectionObservedAt": "2026-12-18T08:01:11.858528+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T07:04:17.623Z",
+  "generated": "2026-12-18T08:04:43.621Z",
   "page": 56,
-  "pages": 1749,
+  "pages": 1755,
   "queue": [
     {
       "id": "74030148b5d86f3d69c55b10",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.772791180555556,
+        "timeliness": 11.68874298611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.735314328703703,
+        "timeliness": 11.65126613425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.70760599537037,
+        "timeliness": 11.623557800925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -166,12 +166,53 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.704041180555555,
+        "timeliness": 11.61999298611111,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "fc2539b006fb3c3fb57c3a89",
+      "title": "Three gas explosions injure 13 in Quetta",
+      "discoveryUrl": "https://www.dawn.com/news/2051102/three-gas-explosions-injure-13-in-quetta",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051102/three-gas-explosions-injure-13-in-quetta",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T01:43:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.471543912037037,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
         "industry"
       ]
     },
@@ -208,7 +249,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 6.999434699074074,
+        "timeliness": 6.91538650462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -249,7 +290,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 6.718624513888889,
+        "timeliness": 6.634576319444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -345,7 +386,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 6.601795810185186,
+        "timeliness": 6.51774761574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -354,17 +395,17 @@
       ]
     },
     {
-      "id": "36f8848a3586d7f955b11742",
-      "title": "Drones attack port of Ust-Luga and \"Acron\" Chemical Plant in russia: fires broke out at facilities - Ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQUtHZTdzQ1R1RC1taEZMWU1SOFhOQnZHY3lmeGtSZC1hRVVOX1dGVmVlaUJ0bmwxYWtLdjkyanhVRFFJbHJsdE4wdktnbHdlbXpIS1NwMlk1cktxSW9ZVV94eEpYNVRpd1Zrb1dTN2s1bVBmZHhkWGhzaE0xbkd2RjJoTWg3ZEpRcUNWcksyYThmMnRDTHVwRUU0Z2VWeG1wQ2t3TlRZMURsOU0xSThPRDFqeXQxNFhXUEpGaHNXZHJKcDBqZUlLVDNoWDlhcGg5THJCUnhR0gHWAUFVX3lxTE9BS0dlN3NDVHVELW1oRkxZTVI4WE5CdkdjeWZ4a1JkLWFFVU5fV0ZWZWVpQnRubDFha0t2OTJqeFVEUUlscmx0TjB2S2dsd2VtekhLU3AyWTVyS3FJb1lVX3h4Slg1VGl3VmtvV1M3azVtUGZkeGRYaHNoTTFuR3ZGMmhNaDdkSlFxQ1ZySzJhOGYydENMdXBFRTRnZVZ4bXBDa3dOVFkxRGw5TTFJOE9EMWp5dDE0WFdQSkZoc1dkckpwMGplSUtUM2hYOWFwaDlMckJSeFE?oc=5",
-      "source": "Ukranews",
+      "id": "090299135ec7d5275ad090b2",
+      "title": "Taliban-run Afghanistan claims strikes on Pakistan after deadly attack on mining project - AOL.ca",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnFudXlEbGJfWmEwMjJrVDZYbXNsTjRwUkppYkROZ1ltWXdCQVNyTlFGR1ZDcEw3ZjFMU1ppcnVwajFHUzBrV1paS3cwMF9BdFVRcjFiVDRWb240VG16UzNkZlFLazUxakJOQkR6UkRoVVZhUHVybkk0V1FPQk1pUDhFekZielUy?oc=5",
+      "source": "AOL.ca",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQUtHZTdzQ1R1RC1taEZMWU1SOFhOQnZHY3lmeGtSZC1hRVVOX1dGVmVlaUJ0bmwxYWtLdjkyanhVRFFJbHJsdE4wdktnbHdlbXpIS1NwMlk1cktxSW9ZVV94eEpYNVRpd1Zrb1dTN2s1bVBmZHhkWGhzaE0xbkd2RjJoTWg3ZEpRcUNWcksyYThmMnRDTHVwRUU0Z2VWeG1wQ2t3TlRZMURsOU0xSThPRDFqeXQxNFhXUEpGaHNXZHJKcDBqZUlLVDNoWDlhcGg5THJCUnhR0gHWAUFVX3lxTE9BS0dlN3NDVHVELW1oRkxZTVI4WE5CdkdjeWZ4a1JkLWFFVU5fV0ZWZWVpQnRubDFha0t2OTJqeFVEUUlscmx0TjB2S2dsd2VtekhLU3AyWTVyS3FJb1lVX3h4Slg1VGl3VmtvV1M3azVtUGZkeGRYaHNoTTFuR3ZGMmhNaDdkSlFxQ1ZySzJhOGYydENMdXBFRTRnZVZ4bXBDa3dOVFkxRGw5TTFJOE9EMWp5dDE0WFdQSkZoc1dkckpwMGplSUtUM2hYOWFwaDlMckJSeFE?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnFudXlEbGJfWmEwMjJrVDZYbXNsTjRwUkppYkROZ1ltWXdCQVNyTlFGR1ZDcEw3ZjFMU1ppcnVwajFHUzBrV1paS3cwMF9BdFVRcjFiVDRWb240VG16UzNkZlFLazUxakJOQkR6UkRoVVZhUHVybkk0V1FPQk1pUDhFekZielUy?oc=5"
       },
-      "published": "2026-12-11T13:29:22.000Z",
+      "published": "2026-12-09T13:29:51.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 52,
@@ -385,15 +426,176 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 10,
-        "timeliness": 6.535893032407408,
-        "focus": 10,
+        "impact": 25,
+        "timeliness": 2.452516134259259,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "industry",
-        "drone-attack-lead"
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "708afff0620e5a9edc93d830",
+        "faf5059a5c01a05a9f131546",
+        "2ed70ea96eb5df367b37ec65",
+        "4929f5a047bee4f111950a53",
+        "f3754da398d8277e75518a4e",
+        "8d6c60f98eddb691e03bea29",
+        "82744c527ef5ddaf0d4660f4",
+        "61568efb2aff74f22ed80a9c",
+        "0e1de65f1189fa2d01ba5d62",
+        "cb8d5b39d7ca5986203fc064",
+        "a430c7bfedebfa5dd254e440",
+        "80fbcc2d74c4405fbb3e5d94",
+        "be167627f9fc555c85867ac9",
+        "213c74ddeef0c246c292f8aa",
+        "3d3b5aec05cdedbbda612da3",
+        "1336e9a7782a08c192d01741",
+        "3541e9fbfb07487333de5c97",
+        "158bc1d45cd1d48466761ae9",
+        "7292bde3d086f1e5c140ef25",
+        "0ff93fd16cdae6ffb1cb144c",
+        "0ee5a13e9fc00bd50cd51007",
+        "0c114635ee822e5cdf93ef67",
+        "6a9092b39079b4a6327957e1",
+        "a4225780b3920506dd112ff3",
+        "b2d91787816b68461bfc9389",
+        "1f673ea023015e6a73d38e48",
+        "7d076160e5bb12bf5412fc78",
+        "653f6620d2e548dfd0992b07",
+        "b0b14abac1832257a998a344",
+        "f0ddae43c2c3c57b003b29c8",
+        "4c8f51e5cbaabba133726237",
+        "a6c11d35f89abb8e60c8ce87",
+        "93e4a608ffd7e2ac54a8686b",
+        "711cf28df2d8414677ef6789",
+        "75a52ec84bfea5fe595abe50",
+        "ba3c170054ed8f7b71593ef1",
+        "70c49696d388ce810107a107",
+        "c52132aa78972fd134189f6c",
+        "f9c9a8d101c4f5b818c1f2fa",
+        "3a1b1e2c3dfccd93694298bf",
+        "56aa4429425b8d137b93b214",
+        "fd565f63da16d0538fbe2412",
+        "f3b8594d5b2ba2e63a76273e",
+        "9675072c6c66ece3a3f5d077",
+        "8a83bdfca5ba826e4970330f",
+        "983bda5cbc227cf500e434d9",
+        "0d10720a4a7333d13726b088",
+        "dac5537dc718d7d7aeb2310e",
+        "a5bbe5059ae67a3f9cbcbda6",
+        "7f10475e64ca03f7a610ef20",
+        "08feacf9467835fa436748fa",
+        "86b3dd58265b44adf57b1153",
+        "d14fb1aad368500fa782d835",
+        "5ab0693f891166363d9e9327",
+        "6f5cc6775e9926a798a75471",
+        "e265e27a175540cc92375bae",
+        "1360f8c41b33d5bc9c039ac0"
+      ]
+    },
+    {
+      "id": "1f673ea023015e6a73d38e48",
+      "title": "Afghanistan claims strikes on Pakistan after deadly mine attack - Euronews.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3ZxUmFGMzdaOUwwWGE1UHl1WVhnaGd2MGZBMlFjdjJncGNiRm5mZ0FodV8ySnNiaXVNWE5fd21Uck5wMDljd2tnRDZpVkc1OWJRWjhfSUQwRW1GamFDSWJHMjdaVW1ZN3k0OXY4aEVOQm56N2M4U2cyQzFPOHhhMTRjbTNNUHhzbnB4TWhtM3lTNk5VM2x0eWEyVFR3eGdSejdQZXI4R1BxOHp3Ny0zSWliNGYxMGFOM1VFa2R5aWNxUQ?oc=5",
+      "source": "Euronews.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3ZxUmFGMzdaOUwwWGE1UHl1WVhnaGd2MGZBMlFjdjJncGNiRm5mZ0FodV8ySnNiaXVNWE5fd21Uck5wMDljd2tnRDZpVkc1OWJRWjhfSUQwRW1GamFDSWJHMjdaVW1ZN3k0OXY4aEVOQm56N2M4U2cyQzFPOHhhMTRjbTNNUHhzbnB4TWhtM3lTNk5VM2x0eWEyVFR3eGdSejdQZXI4R1BxOHp3Ny0zSWliNGYxMGFOM1VFa2R5aWNxUQ?oc=5"
+      },
+      "published": "2026-12-09T13:16:45.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 2.4343216898148157,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "708afff0620e5a9edc93d830",
+        "faf5059a5c01a05a9f131546",
+        "2ed70ea96eb5df367b37ec65",
+        "4929f5a047bee4f111950a53",
+        "f3754da398d8277e75518a4e",
+        "8d6c60f98eddb691e03bea29",
+        "82744c527ef5ddaf0d4660f4",
+        "61568efb2aff74f22ed80a9c",
+        "0e1de65f1189fa2d01ba5d62",
+        "cb8d5b39d7ca5986203fc064",
+        "a430c7bfedebfa5dd254e440",
+        "80fbcc2d74c4405fbb3e5d94",
+        "be167627f9fc555c85867ac9",
+        "213c74ddeef0c246c292f8aa",
+        "3d3b5aec05cdedbbda612da3",
+        "1336e9a7782a08c192d01741",
+        "3541e9fbfb07487333de5c97",
+        "158bc1d45cd1d48466761ae9",
+        "7292bde3d086f1e5c140ef25",
+        "0ff93fd16cdae6ffb1cb144c",
+        "0ee5a13e9fc00bd50cd51007",
+        "0c114635ee822e5cdf93ef67",
+        "6a9092b39079b4a6327957e1",
+        "a4225780b3920506dd112ff3",
+        "b2d91787816b68461bfc9389",
+        "090299135ec7d5275ad090b2",
+        "7d076160e5bb12bf5412fc78",
+        "653f6620d2e548dfd0992b07",
+        "b0b14abac1832257a998a344",
+        "f0ddae43c2c3c57b003b29c8",
+        "4c8f51e5cbaabba133726237",
+        "a6c11d35f89abb8e60c8ce87",
+        "93e4a608ffd7e2ac54a8686b",
+        "711cf28df2d8414677ef6789",
+        "75a52ec84bfea5fe595abe50",
+        "ba3c170054ed8f7b71593ef1",
+        "70c49696d388ce810107a107",
+        "c52132aa78972fd134189f6c",
+        "f9c9a8d101c4f5b818c1f2fa",
+        "3a1b1e2c3dfccd93694298bf",
+        "56aa4429425b8d137b93b214",
+        "fd565f63da16d0538fbe2412",
+        "f3b8594d5b2ba2e63a76273e",
+        "9675072c6c66ece3a3f5d077",
+        "8a83bdfca5ba826e4970330f",
+        "983bda5cbc227cf500e434d9",
+        "0d10720a4a7333d13726b088",
+        "dac5537dc718d7d7aeb2310e",
+        "a5bbe5059ae67a3f9cbcbda6",
+        "7f10475e64ca03f7a610ef20",
+        "08feacf9467835fa436748fa",
+        "86b3dd58265b44adf57b1153",
+        "d14fb1aad368500fa782d835",
+        "5ab0693f891166363d9e9327",
+        "6f5cc6775e9926a798a75471",
+        "e265e27a175540cc92375bae",
+        "1360f8c41b33d5bc9c039ac0"
       ]
     },
     {
@@ -429,7 +631,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.3961476620370377,
+        "timeliness": 2.312099467592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -472,7 +674,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.340453217592593,
+        "timeliness": 2.2564050231481474,
         "focus": 0,
         "sourceReliability": null
       },
@@ -515,7 +717,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.262328217592593,
+        "timeliness": 2.1782800231481474,
         "focus": 0,
         "sourceReliability": null
       },
@@ -632,7 +834,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.2076522916666654,
+        "timeliness": 2.1236040972222234,
         "focus": 0,
         "sourceReliability": null
       },
@@ -675,7 +877,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 2.1959856250000023,
+        "timeliness": 2.1119374305555567,
         "focus": 0,
         "sourceReliability": null
       },
@@ -794,7 +996,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.017328217592592,
+        "timeliness": 1.9332800231481464,
         "focus": 10,
         "sourceReliability": null
       },
@@ -869,7 +1071,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 1.8924902546296316,
+        "timeliness": 1.808442060185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -912,7 +1114,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.672073587962963,
+        "timeliness": 1.5880253935185173,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1046,7 +1248,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.6335550694444443,
+        "timeliness": 1.5495068750000023,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1147,17 +1349,17 @@
       ]
     },
     {
-      "id": "08cafdd6d30efbd61244a83b",
-      "title": "Russian Drone Attack On Kharkiv Causes Casualties - Mena FN",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcGhDOVFjbWhLZzRNMFM0RE9fazdtWGw2MThhZGtQR2p2bE9WWlE3SHJWaTZYOHB5Y2lEVmZKWkFQeE82TEptUFZPZ1hzN21HX1pvYWUyLWtnRFgwTTE5Nk0waXNJX1FvLVhKOFJRQ1FGQmoyN3pvS0k5aERGTEFGU2I5RmlYdw?oc=5",
-      "source": "Mena FN",
+      "id": "463d8c3f228a7a614fae166d",
+      "title": "Three crew missing in attack on VLCC, drone hits tanker off Basrah - Seatrade Maritime News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpJRXl2Y0UtUzgybkdJal84YzJOZC1LeWJQcFN5ZjhXVk16SHRucU5sMWtYUGZjd2pTajh4QUpBbTE0RGtXUE5vTXVGM3lFT1RXVC0tcEtlelkxT2NDWWRGczBZcmFCaFVPc0Y4aW9FVGdrcE5WNWZTck5RaHBndnN3?oc=5",
+      "source": "Seatrade Maritime News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcGhDOVFjbWhLZzRNMFM0RE9fazdtWGw2MThhZGtQR2p2bE9WWlE3SHJWaTZYOHB5Y2lEVmZKWkFQeE82TEptUFZPZ1hzN21HX1pvYWUyLWtnRFgwTTE5Nk0waXNJX1FvLVhKOFJRQ1FGQmoyN3pvS0k5aERGTEFGU2I5RmlYdw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpJRXl2Y0UtUzgybkdJal84YzJOZC1LeWJQcFN5ZjhXVk16SHRucU5sMWtYUGZjd2pTajh4QUpBbTE0RGtXUE5vTXVGM3lFT1RXVC0tcEtlelkxT2NDWWRGczBZcmFCaFVPc0Y4aW9FVGdrcE5WNWZTck5RaHBndnN3?oc=5"
       },
-      "published": "2026-12-16T13:02:53.000Z",
+      "published": "2026-12-16T13:53:05.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 51,
@@ -1179,103 +1381,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.499110625,
+        "timeliness": 16.484784652777776,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "bc99b9a454a8876b322a9361"
-      ]
-    },
-    {
-      "id": "4383cfb1184751dcff886852",
-      "title": "Shafaq News..Two foreign tankers attacked by drones off Iraq's Basra - شفق نيوز",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3N3N1RrWXM3bVFwYi1pSXBEYTcyTUhSYjIzVHFkM2FLMm1ULWd4NmwtbUdIbzdsdU9yQUVzakNhRVdjUXdqRC1PODZzdi1pTEJtdHF2cFZ3NzV4N3BDdjI0YmkzRktmNWIxWDFMV2hFUHhTZDF6SEtqcUFoUTBoNWNZT19TZVFKQklGanBMVQ?oc=5",
-      "source": "شفق نيوز",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3N3N1RrWXM3bVFwYi1pSXBEYTcyTUhSYjIzVHFkM2FLMm1ULWd4NmwtbUdIbzdsdU9yQUVzakNhRVdjUXdqRC1PODZzdi1pTEJtdHF2cFZ3NzV4N3BDdjI0YmkzRktmNWIxWDFMV2hFUHhTZDF6SEtqcUFoUTBoNWNZT19TZVFKQklGanBMVQ?oc=5"
-      },
-      "published": "2026-12-16T12:54:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.486934699074073,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "bc99b9a454a8876b322a9361",
-      "title": "Russian drone attack on Kharkiv causes casualties - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmJtbVhRamdWSjZGUVQyNC1oQTlDTFA3cTJpdXdtRktaV24xOGV1ZGVsSUNQUmx1aXo0c0FyeGVlQ042bjNuYkFDZWxJMEF5TldoTnVzYi1oYjdfa0RZeU5rcnFzV1QwSTBZY0x3NmhOOTY1QXpDUTBRTHo3dllxZjgzaWRPZkpKVnlUNldHSFB6eFFBLURSYXA3WTd3M0pm0gGmAUFVX3lxTFBHSndINFY4WXl5RUQ5VzVsS20wakw0RnZLaVJsTjFmbDFvZE5Ic1ZqMDYtTmNuMkNqM3BNd3BRWXlRYU1Ba0FzUXRiNWozT2l2TFNKa091QlNSVC0wMjkyVU5MeGxOVDc3OXRLaHFhc1ZpYUpuLVRFTVpnMDMwcUw1b1MyQWxOOGJLTHlXT05CSWc5cF9GM0c3bFFObnVqQlhWaXU3N3c?oc=5",
-      "source": "Ukrinform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmJtbVhRamdWSjZGUVQyNC1oQTlDTFA3cTJpdXdtRktaV24xOGV1ZGVsSUNQUmx1aXo0c0FyeGVlQ042bjNuYkFDZWxJMEF5TldoTnVzYi1oYjdfa0RZeU5rcnFzV1QwSTBZY0x3NmhOOTY1QXpDUTBRTHo3dllxZjgzaWRPZkpKVnlUNldHSFB6eFFBLURSYXA3WTd3M0pm0gGmAUFVX3lxTFBHSndINFY4WXl5RUQ5VzVsS20wakw0RnZLaVJsTjFmbDFvZE5Ic1ZqMDYtTmNuMkNqM3BNd3BRWXlRYU1Ba0FzUXRiNWozT2l2TFNKa091QlNSVC0wMjkyVU5MeGxOVDc3OXRLaHFhc1ZpYUpuLVRFTVpnMDMwcUw1b1MyQWxOOGJLTHlXT05CSWc5cF9GM0c3bFFObnVqQlhWaXU3N3c?oc=5"
-      },
-      "published": "2026-12-16T12:27:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 16.44927266203704,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "08cafdd6d30efbd61244a83b"
       ]
     }
   ]

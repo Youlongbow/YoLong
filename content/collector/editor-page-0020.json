@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50243558205",
+  "collectionRunId": "50252600416",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T06:55:02.400328+00:00",
+  "collectionObservedAt": "2026-12-18T08:01:11.858528+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T07:04:17.623Z",
+  "generated": "2026-12-18T08:04:43.621Z",
   "page": 20,
-  "pages": 1749,
+  "pages": 1755,
   "queue": [
     {
       "id": "a6d077172cf036d83b21d947",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.83686525462963,
+        "timeliness": 16.752817060185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.832281921296296,
+        "timeliness": 16.74823372685185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -126,7 +126,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.76711988425926,
+        "timeliness": 16.683071689814817,
         "focus": 10,
         "sourceReliability": null
       },
@@ -169,7 +169,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.753439328703703,
+        "timeliness": 16.66939113425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -212,7 +212,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.641564328703705,
+        "timeliness": 16.55751613425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -261,7 +261,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.641564328703705,
+        "timeliness": 16.55751613425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -310,7 +310,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.637791180555556,
+        "timeliness": 16.55374298611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -353,7 +353,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.620430069444446,
+        "timeliness": 16.536381875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -396,13 +396,99 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.584920810185185,
+        "timeliness": 16.50087261574074,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "2ee221f1b0c717d2e323f517",
+      "title": "Russian Double-Tap Drone Strike Burns Zaporizhzhia Shipping Museum and Its Irreplaceable Cossack Boats - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84bG5KSGFfVTlxYVJUeWNEcFd4a1pvRmVSY05KaDN5bzZlckxLSDRxNGdnaHZjek91QjdoelViWXFOREZRYm5VTmU3SQ?oc=5",
+      "source": "Kyiv Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84bG5KSGFfVTlxYVJUeWNEcFd4a1pvRmVSY05KaDN5bzZlckxLSDRxNGdnaHZjek91QjdoelViWXFOREZRYm5VTmU3SQ?oc=5"
+      },
+      "published": "2026-12-14T13:31:51.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 62,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 12.455293912037035,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "acbf6dcf5e6362a7b5064d7f",
+      "title": "Ukrainian Teacher Killed in Dnipropetrovsk Region During Online Lesson by Russian Drone Strike - UNITED24 Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ24wRDhrdVRhcTNrVmstbzg1bkJwNGxhOXA4eS1xT0Q2RXF2cTdWcHhZVUlmOFMwWjNaRFlPaFdZU0g2TEpvUXFTMkxZeGhTMDJLQmI3a3RXZUx2bzV5S1JTYjlvcHVoWTlEM2U2RXVybUI5QndmYmh2dzhYZkVERVNYNTRYRWRZZHRsNGNBTjdFMV8yek15MVhoeGFQbDFCUFlzNXk5czVaZTB2NVJTa2RqSWhmSFFoSXBXMDMxbGN1dWZkNUo2aW5adUlTbnAtUjRoM010bXA?oc=5",
+      "source": "UNITED24 Media",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ24wRDhrdVRhcTNrVmstbzg1bkJwNGxhOXA4eS1xT0Q2RXF2cTdWcHhZVUlmOFMwWjNaRFlPaFdZU0g2TEpvUXFTMkxZeGhTMDJLQmI3a3RXZUx2bzV5S1JTYjlvcHVoWTlEM2U2RXVybUI5QndmYmh2dzhYZkVERVNYNTRYRWRZZHRsNGNBTjdFMV8yek15MVhoeGFQbDFCUFlzNXk5czVaZTB2NVJTa2RqSWhmSFFoSXBXMDMxbGN1dWZkNUo2aW5adUlTbnAtUjRoM010bXA?oc=5"
+      },
+      "published": "2026-12-14T13:10:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 62,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 12.425571689814817,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -439,7 +525,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.40510599537037,
+        "timeliness": 12.321057800925924,
         "focus": 10,
         "sourceReliability": null
       },
@@ -482,7 +568,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.355800439814814,
+        "timeliness": 12.271752245370369,
         "focus": 10,
         "sourceReliability": null
       },
@@ -525,7 +611,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.302119884259259,
+        "timeliness": 12.218071689814813,
         "focus": 10,
         "sourceReliability": null
       },
@@ -568,7 +654,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.282212476851853,
+        "timeliness": 12.198164282407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -615,9 +701,9 @@
         "2fdc901911e716ddb8e94de2",
         "d17b669465ce1f6d6f6c8afe",
         "320362ecd67163ddcadc5395",
+        "886b4c37cd41b5e9fa5208cf",
         "af6f0499700c844428f03f53",
         "5f3399a12cfccef06fd5f1d7",
-        "886b4c37cd41b5e9fa5208cf",
         "742a78181f77b4c53e3a7633",
         "dfc1d7ab5cbff405ff7e49bc",
         "386030c3ede76445910f96f2",
@@ -668,7 +754,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.189365254629628,
+        "timeliness": 12.105317060185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -711,7 +797,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 12.172281921296296,
+        "timeliness": 12.08823372685185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -754,7 +840,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 12.157860625000001,
+        "timeliness": 12.073812430555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -797,7 +883,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.102443958333332,
+        "timeliness": 12.01839576388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -840,99 +926,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.093346736111112,
+        "timeliness": 12.009298541666666,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c40b67e3e7336bb758743188",
-      "title": "Ukraine's drone forces strikes Druzhba oil pipeline station in Russia, fire breaks out - RBC-Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY2hwYkhZYjZXRkFxWnpjYnBLcmVHQWZLeGpjR1VMYjR3cnJRNTBSVWZmMHpMT2FqaUJBM3g0bmxRR1NqY2p5VjlSbUVFTjl6TndZR0xnTkJUYVZHbW5YZE9yTG13VUVWTDhGX19RSHBYMmR1YnJyR0ZfbDY4czh2RFRUYU55aU01WkMtekRHdEg2V3FZ?oc=5",
-      "source": "RBC-Ukraine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY2hwYkhZYjZXRkFxWnpjYnBLcmVHQWZLeGpjR1VMYjR3cnJRNTBSVWZmMHpMT2FqaUJBM3g0bmxRR1NqY2p5VjlSbUVFTjl6TndZR0xnTkJUYVZHbW5YZE9yTG13VUVWTDhGX19RSHBYMmR1YnJyR0ZfbDY4czh2RFRUYU55aU01WkMtekRHdEg2V3FZ?oc=5"
-      },
-      "published": "2026-12-14T08:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.078439328703702,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "669d59a54d6d8c7eb6f6de6c",
-      "title": "Kuwait Intercepts Iranian Drone Attack, Condemns 'Criminal' Strikes - The Asian Age",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnlqUmFjaDNveHBiWDlVRllUazN1c0NBMk5UeXRUVDZreXJFN1VuYzZRTnRYYjk5WEJOdFZYVWFST3g4bUlsbkhEaWVOVS1Fb25JSkZkOVEzdDlheURSdWhiTlMyMlhtYy1sMl9GZnEwX1RKSDZXWTZiNmM3anhlLWd3emtkdnN2TEV6LWZGb0hPTDlrcjlFc2VWV1dDU2tVMDZpZUdUQ2tHVU3SAasBQVVfeXFMT055alJhY2gzb3hwYlg5VUZZVGszdXNDQTJOVHl0VFQ2a3lyRTdVbmM2UU50WGI5OVhCTnRWWFVhUk94OG1JbG5IRGllTlUtRW9uSUpGZDlRM3Q5YXlEUnVoYk5TMjJYbWMtbDJfRmZxMF9USkg2V1k2YjZjN2p4ZS1nd3prZHZzdkxFei1mRm9IT0w5a3I5RXNlVldXQ1NrVTA2aWVHVENrR1VN?oc=5",
-      "source": "The Asian Age",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnlqUmFjaDNveHBiWDlVRllUazN1c0NBMk5UeXRUVDZreXJFN1VuYzZRTnRYYjk5WEJOdFZYVWFST3g4bUlsbkhEaWVOVS1Fb25JSkZkOVEzdDlheURSdWhiTlMyMlhtYy1sMl9GZnEwX1RKSDZXWTZiNmM3anhlLWd3emtkdnN2TEV6LWZGb0hPTDlrcjlFc2VWV1dDU2tVMDZpZUdUQ2tHVU3SAasBQVVfeXFMT055alJhY2gzb3hwYlg5VUZZVGszdXNDQTJOVHl0VFQ2a3lyRTdVbmM2UU50WGI5OVhCTnRWWFVhUk94OG1JbG5IRGllTlUtRW9uSUpGZDlRM3Q5YXlEUnVoYk5TMjJYbWMtbDJfRmZxMF9USkg2V1k2YjZjN2p4ZS1nd3prZHZzdkxFei1mRm9IT0w5a3I5RXNlVldXQ1NrVTA2aWVHVENrR1VN?oc=5"
-      },
-      "published": "2026-12-14T07:27:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 62,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 12.033068958333335,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
         "drone-attack-lead"
       ]
     }
