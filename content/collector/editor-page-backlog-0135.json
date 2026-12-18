@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-18T20:35:02.546939+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T20:52:34.301Z",
+  "generated": "2026-12-18T21:14:29.158Z",
   "cohort": "backlog",
   "page": 135,
-  "pages": 1528,
+  "pages": 1530,
   "queue": [
+    {
+      "id": "549922f31453b717f56ffc16",
+      "title": "Israeli drone strike kills two MSF staff in Gaza City - Doctors Without Borders",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3RWQy1nbHVFb0FtMm1fSmJlMXIxd0RqeHllQURuNkN6SkI3TzNJMmRQUjJoNDdkNnJldmZjS2x4MThqUlViU2hzU2dVekUyUEtFSzRKNF9sdFk4cXdVZjRsdDNGQXFISWpveDc1R0IteTNJVlFTX0twTXpoOFpvWDIwSGR0SWpnZWFZdnVBMXpJR0JlRUdrY3piTQ?oc=5",
+      "source": "Doctors Without Borders",
+      "published": "2026-11-28T16:35:34.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3RWQy1nbHVFb0FtMm1fSmJlMXIxd0RqeHllQURuNkN6SkI3TzNJMmRQUjJoNDdkNnJldmZjS2x4MThqUlViU2hzU2dVekUyUEtFSzRKNF9sdFk4cXdVZjRsdDNGQXFISWpveDc1R0IteTNJVlFTX0twTXpoOFpvWDIwSGR0SWpnZWFZdnVBMXpJR0JlRUdrY3piTQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "27b77abd568da8c84931d899",
       "title": "US military says it disabled another ship that tried to breach naval blockade on Iranian ports - WHEC.com",
@@ -696,6 +738,47 @@
       ]
     },
     {
+      "id": "d84f522c50aca8834511fa3a",
+      "title": "Canada Warns of AI Cyberattacks and Digital Payment Risks - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBISkt5NXJ3WEJTdi1fMnJlSlp3UE53eVBtdTZ5OTBvR080LUk3c25YcHFSdFpfQWdLN1RQUTB4eWU4WC1JcVhWdHdpejcyRWs0MzlPcXQ4YVltelZQM0xTV1h3?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBISkt5NXJ3WEJTdi1fMnJlSlp3UE53eVBtdTZ5OTBvR080LUk3c25YcHFSdFpfQWdLN1RQUTB4eWU4WC1JcVhWdHdpejcyRWs0MzlPcXQ4YVltelZQM0xTV1h3?oc=5"
+      },
+      "published": "2026-12-15T21:02:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.983639305555556,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
       "id": "62052d15dfddfcf52dcc6d6f",
       "title": "Mitchell rejects warnings New Zealand not well prepared for cyber security attacks - RNZ",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWWxCcE9abnBKMXphTktkTXptSFJXVFFTV2k3aVVkbGkyLXo5amZEcU1FY2JNNkpoTFVxZzNvRWhpdFh3Q0otTDE1ZFc3SzRCbHluVnZ6Y0tscTRyelFPNkdqTGJtVE9Mb0lNNXRRZFB1bEJ5emtFTHduQW1tU08tTmgwM2dlRzh0dWNKNnJRWTA2ZVdTMFo0YjA1UzA4bXAzWVJ1RkVKVWtUTkpHeFZFWHZ6MkwyRFRtT1JwVS1sRnhnNGs2?oc=5",
@@ -728,7 +811,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.99909511574074,
+        "timeliness": 13.968546712962961,
         "focus": 0,
         "sourceReliability": null
       },
@@ -772,7 +855,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.99909511574074,
+        "timeliness": 13.968546712962961,
         "focus": 0,
         "sourceReliability": null
       },
@@ -781,91 +864,6 @@
       ],
       "similarHeadlineIds": [
         "62052d15dfddfcf52dcc6d6f"
-      ]
-    },
-    {
-      "id": "fd9fa8fe716f4428008b298a",
-      "title": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence - Lokmat Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdUtrVEpaNnROOFU0MEpNeEhVREM1V0VCc0RoaXRjNWxiWVBLbFNLWl9JMHlNV2VaZ1JGMHY2UC1LdVAtcDZzdk9GQlVNZ1VvYjB6OXlHZjVZNXJ6ZjJpTUE0NS1wSnRuTHc5UXhVR1NlNEZ6LVJpRlYyWkxPblBGcV9RcWJIRFRnczNzZmNiTjFNUGpwVXN2dFV3LVBKWWJkQzZuVzVSZC15ODFSazdIY2o3bU4wQTU1WlhRNkNZLXJPcXZpb25zZTlnQXRMRG9ITUxYSzVjcWlsU2VCcXfSAeMBQVVfeXFMTWJCNEw2LXdVMjhyYTJXblBkaHJ0WHllUGNHUzd6VHNaRWFlUWRqOXFDd08tWkcyY19mYzNQREZsVE93Q0R3aTk0bExSQTdjeXVrX01ZTDExSWdQbXE5WjdRYUEzOFBzREhsSmJFN3NqbS1FVEtpcVEtVGZiaWIwNXFTVjFFNUQ4MUFRRVBEa1ZucDVaVnVzUkZDSGFaYjRSZzJ3M3gyVkxNUXRCY1NyeG43ZzYxY2RBYjZXNmhSem12bm1mVmQzMzlpQTk4bDdBQnNqdXQya0NpVzZ1OWpKbDlKZmM?oc=5",
-      "source": "Lokmat Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdUtrVEpaNnROOFU0MEpNeEhVREM1V0VCc0RoaXRjNWxiWVBLbFNLWl9JMHlNV2VaZ1JGMHY2UC1LdVAtcDZzdk9GQlVNZ1VvYjB6OXlHZjVZNXJ6ZjJpTUE0NS1wSnRuTHc5UXhVR1NlNEZ6LVJpRlYyWkxPblBGcV9RcWJIRFRnczNzZmNiTjFNUGpwVXN2dFV3LVBKWWJkQzZuVzVSZC15ODFSazdIY2o3bU4wQTU1WlhRNkNZLXJPcXZpb25zZTlnQXRMRG9ITUxYSzVjcWlsU2VCcXfSAeMBQVVfeXFMTWJCNEw2LXdVMjhyYTJXblBkaHJ0WHllUGNHUzd6VHNaRWFlUWRqOXFDd08tWkcyY19mYzNQREZsVE93Q0R3aTk0bExSQTdjeXVrX01ZTDExSWdQbXE5WjdRYUEzOFBzREhsSmJFN3NqbS1FVEtpcVEtVGZiaWIwNXFTVjFFNUQ4MUFRRVBEa1ZucDVaVnVzUkZDSGFaYjRSZzJ3M3gyVkxNUXRCY1NyeG43ZzYxY2RBYjZXNmhSem12bm1mVmQzMzlpQTk4bDdBQnNqdXQya0NpVzZ1OWpKbDlKZmM?oc=5"
-      },
-      "published": "2026-12-15T20:51:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.99900252314815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "d8f948f342b6f08d0a95eafb"
-      ]
-    },
-    {
-      "id": "684c1ff5fa42dd2ef9cde782",
-      "title": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence - ANI News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY2RzOEVid1RDSm5nU3JqRlRrbzNyRWhQUTFRejQxeDhSSTMwVnJXMW5fR3NWbGhMVEM4UzhsemhEZ1BaVzBVYWFiVHhpdF96Sk95TThqOFE0Qlk2a3NRNmxNWGZJVjdYdGlyZnNRejJMM3dfZGJoc0ZhY2hXQ2NQTTVmcHhJaVZJdTR6TFgtNGlJbXNwWGF0Tk1YblZCNkJWdHNDbTVkdVlwSzNIYUxEWnRHaUdzRkxaeTNmbjRXYWcwMWJRdTUtcFk5MzZVSDRIS3l5djFFZG9jVFFRMG1LUw?oc=5",
-      "source": "ANI News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY2RzOEVid1RDSm5nU3JqRlRrbzNyRWhQUTFRejQxeDhSSTMwVnJXMW5fR3NWbGhMVEM4UzhsemhEZ1BaVzBVYWFiVHhpdF96Sk95TThqOFE0Qlk2a3NRNmxNWGZJVjdYdGlyZnNRejJMM3dfZGJoc0ZhY2hXQ2NQTTVmcHhJaVZJdTR6TFgtNGlJbXNwWGF0Tk1YblZCNkJWdHNDbTVkdVlwSzNIYUxEWnRHaUdzRkxaeTNmbjRXYWcwMWJRdTUtcFk5MzZVSDRIS3l5djFFZG9jVFFRMG1LUw?oc=5"
-      },
-      "published": "2026-12-15T20:51:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.998909930555556,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
       ]
     }
   ]
