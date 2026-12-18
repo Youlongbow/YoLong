@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50298411765",
+  "collectionRunId": "50308844128",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T12:50:12.005249+00:00",
+  "collectionObservedAt": "2026-12-18T13:53:03.917137+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T13:35:26.863Z",
+  "generated": "2026-12-18T13:58:40.015Z",
   "cohort": "backlog",
   "page": 36,
-  "pages": 1489,
+  "pages": 1491,
   "queue": [
     {
       "id": "d1739ef868f2278d19bfc69d",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.579747685185184,
+        "timeliness": 9.547371203703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,12 +83,101 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 9.570604166666667,
+        "timeliness": 9.538227685185186,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "52a5c5822c5cef3ac1f97554",
+      "title": "Drones attack Russia's Ust-Luga port, explosives-producing chemical plant – media - Ukrinform",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVJUNS1MMHFHN0lkU3F2bTFEbk5oS0dfU3A4NmJvbkwyYnNMY0lrQjFnMzhycnVLc0Z5MmU5dDVkSmhXTEhWSmNCU3JtSGw0ZGxYLVZOLWRpZnBKekN2OGJIMmVpRE5lZnVmd3hGcG5XckEtbmMxUzhZNGpnZWk1Q1FPZEtCQkF1ZXRDVDZ4Y0o0blVTMmp1b3NOYmZ0aUwteWxoNkkwWEVSeUtMRDRMcF9YaC1faDVGeERUV0xFQjIxdFnSAcgBQVVfeXFMUGk4T3Zyd2xwODNwODhST05pdk9uX1RHYkpIVlMxRnhXMWNXLU1Wd014X1g1S1YzUWw5WHIxMWNyQU5zTEdKWjN3V2N1bjBiT3Uyb1BxUHNBTUM3QVhUc1NfOEY5VGxsVTNRT1hFZ0ZlNnV0OTRfcVhvNHIxdldETzFIdTdyWjh3QkFGZmVwVTFkQjQwLWY3Si1VV1oyUHVLRFlIMUFOMEQ0NWJCMC1ZYkNYdTdzVDFjTUpTYnlWWW9sRjVXVlNacHY?oc=5",
+      "source": "Ukrinform",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVJUNS1MMHFHN0lkU3F2bTFEbk5oS0dfU3A4NmJvbkwyYnNMY0lrQjFnMzhycnVLc0Z5MmU5dDVkSmhXTEhWSmNCU3JtSGw0ZGxYLVZOLWRpZnBKekN2OGJIMmVpRE5lZnVmd3hGcG5XckEtbmMxUzhZNGpnZWk1Q1FPZEtCQkF1ZXRDVDZ4Y0o0blVTMmp1b3NOYmZ0aUwteWxoNkkwWEVSeUtMRDRMcF9YaC1faDVGeERUV0xFQjIxdFnSAcgBQVVfeXFMUGk4T3Zyd2xwODNwODhST05pdk9uX1RHYkpIVlMxRnhXMWNXLU1Wd014X1g1S1YzUWw5WHIxMWNyQU5zTEdKWjN3V2N1bjBiT3Uyb1BxUHNBTUM3QVhUc1NfOEY5VGxsVTNRT1hFZ0ZlNnV0OTRfcVhvNHIxdldETzFIdTdyWjh3QkFGZmVwVTFkQjQwLWY3Si1VV1oyUHVLRFlIMUFOMEQ0NWJCMC1ZYkNYdTdzVDFjTUpTYnlWWW9sRjVXVlNacHY?oc=5"
+      },
+      "published": "2026-12-11T07:44:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 5.480658240740739,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "6dfe7eb69afe3e38671ba08f"
+      ]
+    },
+    {
+      "id": "2de7db862f41c57fb6ce2665",
+      "title": "Drones Attack Acron Chemical Plant in Russian Veliky Novgorod and Ust-Luga Port - Мілітарний",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jS1ZzNTB2Z3M4N0d1Zmw0bWVlYndmMnNzMW9leldiQXR0ZGg5X05wcjBCLTdIbkJVcUFNN1d0VUV5ckczekl4bldXT0lHdjZVRzBHSmQ4N2k4SzRtTW1yR2ZleUVzMDQ2R3UxY3MwN0JmclFSa2xsZXVuRG5tUQ?oc=5",
+      "source": "Мілітарний",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jS1ZzNTB2Z3M4N0d1Zmw0bWVlYndmMnNzMW9leldiQXR0ZGg5X05wcjBCLTdIbkJVcUFNN1d0VUV5ckczekl4bldXT0lHdjZVRzBHSmQ4N2k4SzRtTW1yR2ZleUVzMDQ2R3UxY3MwN0JmclFSa2xsZXVuRG5tUQ?oc=5"
+      },
+      "published": "2026-12-11T07:37:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 5.471723055555556,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
         "drone-attack-lead"
       ]
     },
@@ -125,7 +214,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 5.231298611111113,
+        "timeliness": 5.198922129629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -172,7 +261,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 5.231298611111113,
+        "timeliness": 5.198922129629629,
         "focus": 0,
         "sourceReliability": null
       },
@@ -219,7 +308,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 0.3484282407407413,
+        "timeliness": 0.31605175925925977,
         "focus": 10,
         "sourceReliability": null
       },
@@ -858,95 +947,6 @@
       ],
       "similarHeadlineIds": [
         "f3a1d6851f13af6de37d9c60"
-      ]
-    },
-    {
-      "id": "f3a1d6851f13af6de37d9c60",
-      "title": "Ukrainian Drones Strike Russian Railway Locomotives in Operation Zoll - cwibc.co.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE95d1lPcV9YV2xRVzk2ZHdJbXZxYmlETTBsdUhnSllEd0FqVHRFbm44NzVwdDA3VEtTaTlOVFdSa2xvSS1jMV9kckdTTmxUQzVPY3k3aVZQSmZfYTNueGZJVnBBMHRlZTlVQjRCVENYMjZNZw?oc=5",
-      "source": "cwibc.co.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE95d1lPcV9YV2xRVzk2ZHdJbXZxYmlETTBsdUhnSllEd0FqVHRFbm44NzVwdDA3VEtTaTlOVFdSa2xvSS1jMV9kckdTTmxUQzVPY3k3aVZQSmZfYTNueGZJVnBBMHRlZTlVQjRCVENYMjZNZw?oc=5"
-      },
-      "published": "2026-12-06T13:57:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "1734df21df5266230ee8acfe"
-      ]
-    },
-    {
-      "id": "50834adda0f059351c89ff11",
-      "title": "Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXl4NE9CYThNR3hEN296SGFXVS0xRmItUjFHSGV0OGEtdG9PMXlMQVpzZGJYVzFUX05HWFZva2pSakNiUWdSbzVFUzJ0Qjc0U0I3THVBbGVrU1Z1TV91d2FVYXp6Z25KYzRmbTJtdTlyNUl3TU82TGRZdFhuWk11UXJLUzRLYjNzTGY0Mkl4ZXhndkdxVTJ5bjNWdUF0VVplZ1E?oc=5",
-      "source": "EnergyNow.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXl4NE9CYThNR3hEN296SGFXVS0xRmItUjFHSGV0OGEtdG9PMXlMQVpzZGJYVzFUX05HWFZva2pSakNiUWdSbzVFUzJ0Qjc0U0I3THVBbGVrU1Z1TV91d2FVYXp6Z25KYzRmbTJtdTlyNUl3TU82TGRZdFhuWk11UXJLUzRLYjNzTGY0Mkl4ZXhndkdxVTJ5bjNWdUF0VVplZ1E?oc=5"
-      },
-      "published": "2026-12-06T13:13:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
       ]
     }
   ]
