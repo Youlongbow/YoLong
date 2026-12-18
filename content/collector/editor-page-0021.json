@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50269084485",
+  "collectionRunId": "50278278162",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T09:47:01.148303+00:00",
+  "collectionObservedAt": "2026-12-18T10:43:41.877866+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T09:54:50.611Z",
+  "generated": "2026-12-18T10:46:34.057Z",
   "page": 21,
-  "pages": 1764,
+  "pages": 1770,
   "queue": [
     {
       "id": "a9fa572c8bfec86bc1329b07",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.796226875,
+        "timeliness": 11.72400738425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -89,7 +89,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.796226875,
+        "timeliness": 11.72400738425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -138,7 +138,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.79020835648148,
+        "timeliness": 11.717988865740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -181,7 +181,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.724282430555556,
+        "timeliness": 11.652062939814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -224,12 +224,98 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.603611134259259,
+        "timeliness": 11.53139164351852,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "fb46caf47f74dd33a36f38e7",
+      "title": "Energy briefs–gains for oil, Iranian drone attack and BP slashes costs - Oklahoma Energy Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjhhSFBhc3Mtd3ZQSC1hd2ozZFFVR01QYUhiaU5tdXlDd05yajRLalkyUXZGQWc2U0J1cTFmMVJaTV9HQlJlNWpUUWNtYUh3WkxmeHZJXzRmUngxWElNQ3JaMHZQSm5vdUZQQkhBeUh6X3NaYWtrMmlwMUZEelA1b1ZHMExCNE1mYk5HVXl2SWJWbzdEaWxtSDYwZDMta0ZpVDZrbnVURQ?oc=5",
+      "source": "Oklahoma Energy Today",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjhhSFBhc3Mtd3ZQSC1hd2ozZFFVR01QYUhiaU5tdXlDd05yajRLalkyUXZGQWc2U0J1cTFmMVJaTV9HQlJlNWpUUWNtYUh3WkxmeHZJXzRmUngxWElNQ3JaMHZQSm5vdUZQQkhBeUh6X3NaYWtrMmlwMUZEelA1b1ZHMExCNE1mYk5HVXl2SWJWbzdEaWxtSDYwZDMta0ZpVDZrbnVURQ?oc=5"
+      },
+      "published": "2026-12-16T16:15:51.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 61,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.458058310185187,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "f538e13122935cfce08c90b3",
+      "title": "Iraq Vows Action After Drone Attacks Target Oil Tankers Carrying Iraqi Crude - باسنیوز",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04UjZ4LUg2QUJDTjhjV2Z1OGV6dHM0T0tEeDhGYUc5cFp2Q3NPYVltY3gzSndacHlYWVhmTWZoeERIVTRjbW5vNXYxMDFBN3JX?oc=5",
+      "source": "باسنیوز",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04UjZ4LUg2QUJDTjhjV2Z1OGV6dHM0T0tEeDhGYUc5cFp2Q3NPYVltY3gzSndacHlYWVhmTWZoeERIVTRjbW5vNXYxMDFBN3JX?oc=5"
+      },
+      "published": "2026-12-16T16:06:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 61,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.44437775462963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "industry",
         "drone-attack-lead"
       ]
@@ -267,7 +353,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.40472224537037,
+        "timeliness": 16.33250275462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -316,7 +402,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.40472224537037,
+        "timeliness": 16.33250275462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -365,7 +451,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.400949097222224,
+        "timeliness": 16.32872960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -408,7 +494,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.38358798611111,
+        "timeliness": 16.31136849537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -451,7 +537,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.348078726851853,
+        "timeliness": 16.27585923611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -494,56 +580,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.966597245370371,
+        "timeliness": 10.894377754629629,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c478ee18b55f65acd0fb4b9f",
-      "title": "Ukraine strikes drone factories and an oil refinery in Russia - BurgasMedia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTlhdktEU2QwLXk4T0F0bWlobUFkWFEwRFBfMG1idVllbTJ4NDRlTTRacjUwMmt4elIzaHphLWRlcHZkbkNjMlJkV1VjbDNydXdKU0dkTm1COGNkd3hXdnFXVnZNNWRtSi1VMGxMcHFaangzZnNKVlNnTEpRZ2lLbm5FZ002Ykl1SXZTdDYtbUowNGh4cUNzWnI4b1N2Qk5UaVE3VXNsRmczX2R3M3NzeDBfbmRVVmNZM2c2WDYySdIBxAFBVV95cUxNaFdQVV9SYjBac2x0WThBejhteGVSYkhtdzYyOV9RZk01U3ZkMFgyQ0prNFdteWhjTThiN3NxaGtzUGxpdWc2Ylh6WldlcEtTR3hhZ1M1T2hfV3VWNndOdHN6WlpOZVhGM19qaFhqUHJhVmhEYlF2X01WQUdGb3VSZ2Y5d3VCU3loVG9WSnJSUUZOVUhuYmZ3U3QwOXdqUXhvbExRNnhHSlRpbnhFZkZLU2czUWk1ZjlvTS1BOWU3R1FXa3kx?oc=5",
-      "source": "BurgasMedia",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTlhdktEU2QwLXk4T0F0bWlobUFkWFEwRFBfMG1idVllbTJ4NDRlTTRacjUwMmt4elIzaHphLWRlcHZkbkNjMlJkV1VjbDNydXdKU0dkTm1COGNkd3hXdnFXVnZNNWRtSi1VMGxMcHFaangzZnNKVlNnTEpRZ2lLbm5FZ002Ykl1SXZTdDYtbUowNGh4cUNzWnI4b1N2Qk5UaVE3VXNsRmczX2R3M3NzeDBfbmRVVmNZM2c2WDYySdIBxAFBVV95cUxNaFdQVV9SYjBac2x0WThBejhteGVSYkhtdzYyOV9RZk01U3ZkMFgyQ0prNFdteWhjTThiN3NxaGtzUGxpdWc2Ylh6WldlcEtTR3hhZ1M1T2hfV3VWNndOdHN6WlpOZVhGM19qaFhqUHJhVmhEYlF2X01WQUdGb3VSZ2Y5d3VCU3loVG9WSnJSUUZOVUhuYmZ3U3QwOXdqUXhvbExRNnhHSlRpbnhFZkZLU2czUWk1ZjlvTS1BOWU3R1FXa3kx?oc=5"
-      },
-      "published": "2026-12-13T16:42:13.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 61,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 10.566898171296296,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
         "drone-attack-lead"
       ]
     },
@@ -589,6 +632,90 @@
       ]
     },
     {
+      "id": "4ea70865e4f54836451446fc",
+      "title": "ONGC Videsh, Repsol and Reliance strike US$7.5 billion oil deal with PDVSA - Latin Lawyer",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVZfY3ZqMEJMdjNEZ1E1Q0trajYwSFVCVU14Mm85QnQwMTc3WGpQYm1xeEFpaVZCUS1SQnpHZUQtMnNWTi1na1BKQUxjU3gtQTV2RUJIZV9CcUJEZXFqQkhpQmFkckZYUUViNkNNMWNBVWF2eG9Zb2dTYjZqX3g1Uk44TURqT0xsVXNOUjFVLXZTVEZWSVU1ZVZPT0s2Rmc?oc=5",
+      "source": "Latin Lawyer",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVZfY3ZqMEJMdjNEZ1E1Q0trajYwSFVCVU14Mm85QnQwMTc3WGpQYm1xeEFpaVZCUS1SQnpHZUQtMnNWTi1na1BKQUxjU3gtQTV2RUJIZV9CcUJEZXFqQkhpQmFkckZYUUViNkNNMWNBVWF2eG9Zb2dTYjZqX3g1Uk44TURqT0xsVXNOUjFVLXZTVEZWSVU1ZVZPT0s2Rmc?oc=5"
+      },
+      "published": "2026-12-18T10:28:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.976044421296297,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "0c9bf71c3b165555e7f29769",
+      "title": "AI Cyberattack Warning: Canada Tells Citizens to Prepare for Banking and Power Disruptions - International Business Times, Singapore Edition",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTJzSDJLNkdDZk50NzRPeENRSlhoeF9YblE1dklSbEdITktXTVBISzZrSFBpR2lHbHhJRkJickdySl9ldjhEd1hpMmhMSGpDYmpMS2RTelJfdEl1cmZtOFR0OUNKV1hLY0hhaHVXa1MybUl4RFdvZkRYenhsejRXUTFyRUE0WXk0SWhEWkptTWhzbVctUHl1RjNQakFSMzdlS0NiMXNXWTVUeHc?oc=5",
+      "source": "International Business Times, Singapore Edition",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTJzSDJLNkdDZk50NzRPeENRSlhoeF9YblE1dklSbEdITktXTVBISzZrSFBpR2lHbHhJRkJickdySl9ldjhEd1hpMmhMSGpDYmpMS2RTelJfdEl1cmZtOFR0OUNKV1hLY0hhaHVXa1MybUl4RFdvZkRYenhsejRXUTFyRUE0WXk0SWhEWkptTWhzbVctUHl1RjNQakFSMzdlS0NiMXNXWTVUeHc?oc=5"
+      },
+      "published": "2026-12-18T09:13:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.871391643518518,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
       "id": "7ab17508149a6dcc350b74ac",
       "title": "Russian Drone Strike Destroys Three Historic Ukrainian Warships - اسلام تايمز",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODM1MDZKMEFBUDJMTG13c1oycG4xdWJxejdycmw2VkJDdmRPWW9lckhCUDJLUldGMGd3c21CLVY4SGJtTzN2c3JPbTJOODN3dmYtcm9JQmlKT05qR1pfSG5DZ3R0RWFpRWJERy1QN0JfS2JrUjlSQTdmQmZsWGo2TTA3S2VkVlVpc2U5R181S3hNSXNsanJsUVZlTU85TUpDVnkzcTJnMXpuQQ?oc=5",
@@ -621,7 +748,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.82321761574074,
+        "timeliness": 19.750998125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -663,7 +790,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.771180578703703,
+        "timeliness": 19.698961087962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -705,7 +832,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.764629652777778,
+        "timeliness": 19.69241016203704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -747,139 +874,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.73773150462963,
+        "timeliness": 19.66551201388889,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3c86f144305053cfbe1785b1",
-      "title": "Drones strike Lypetsk-2 air base housing Su-34, Su-35 and MiG-31 jets - UkrMedia News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWnJpcVRDMWN3UnJwbWQ5S2FvMzA4N2c1bGRVdVNYZW9rQmw1MEQ5N0pNR1ViVGR6ekhqdTZSaWxQQlVtaXZPWHlTMDVyby10V2RuUUF0V0Q0aDNiWlpqU0RRNHBPTW9zTHJocmhoSQ?oc=5",
-      "source": "UkrMedia News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWnJpcVRDMWN3UnJwbWQ5S2FvMzA4N2c1bGRVdVNYZW9rQmw1MEQ5N0pNR1ViVGR6ekhqdTZSaWxQQlVtaXZPWHlTMDVyby10V2RuUUF0V0Q0aDNiWlpqU0RRNHBPTW9zTHJocmhoSQ?oc=5"
-      },
-      "published": "2026-12-18T06:22:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.705902800925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "d8d0dff9c5b81a27c1e9f5d1",
-      "title": "Russian drone strike near Moscow Patriarchate cathedral in Dnipro injures three - Головне в Україні",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOek9mR3R5bUs1VDdoTHZ2TXhpNk51SkdycklGTWtXaEhGV2lKWEFkWjg0WWVuTlljZlFrX3p3NHZBSUdVN0N0Sm42dHh3MXZ2TGtEOUhuRzAwUFhOcXBuekd4eW5ZN2p6cEpuOGxHZmh1LW9JeHI3NkdZZGNXMzJCdFA1YndKOU5QYWV2S2FpZFpvU0xpT0hjZHhxUFVlZG9rSjJwV0lqM3pVMzZsSWd4eGRTLVHSAboBQVVfeXFMT1dSakJKUmNweTRoeEZrN1dqOWJfU0RmVElQZ0J3SnFORVEteG00NER0Y1RSODNqWFpoM1o1SG9SU0ZOQVNSMzVvc1VrNGpkeVNtcXdkMlgzQmJsRmhqeUxZQ3JEaHlmTzBxYlhLbVdpSUczSXhIVGZrZlRudFRoYm9Ec0dySmZ6R1l2eFRnc19XdlFjanBzenktS205NGIxWXVTQ3VpWmRvMDVfc3NGQmRqTy03WlpsMHB3?oc=5",
-      "source": "Головне в Україні",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOek9mR3R5bUs1VDdoTHZ2TXhpNk51SkdycklGTWtXaEhGV2lKWEFkWjg0WWVuTlljZlFrX3p3NHZBSUdVN0N0Sm42dHh3MXZ2TGtEOUhuRzAwUFhOcXBuekd4eW5ZN2p6cEpuOGxHZmh1LW9JeHI3NkdZZGNXMzJCdFA1YndKOU5QYWV2S2FpZFpvU0xpT0hjZHhxUFVlZG9rSjJwV0lqM3pVMzZsSWd4eGRTLVHSAboBQVVfeXFMT1dSakJKUmNweTRoeEZrN1dqOWJfU0RmVElQZ0J3SnFORVEteG00NER0Y1RSODNqWFpoM1o1SG9SU0ZOQVNSMzVvc1VrNGpkeVNtcXdkMlgzQmJsRmhqeUxZQ3JEaHlmTzBxYlhLbVdpSUczSXhIVGZrZlRudFRoYm9Ec0dySmZ6R1l2eFRnc19XdlFjanBzenktS205NGIxWXVTQ3VpWmRvMDVfc3NGQmRqTy03WlpsMHB3?oc=5"
-      },
-      "published": "2026-12-18T05:47:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.65687502314815,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0d9dbcb1f8d6b02ad33a4266",
-      "title": "Iran Strikes Eight Oil Tankers in a Day as Gulf Shipping Crisis Escalates - Ships & Ports",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1FRRTJIQ2ZUdGlPNWt5WThZdzJrRUVYY0hkTDRGTVB0YmFSUExhbGQxTzJYb0dCTzlBanhYaE9UOWY0TGl4aHptenEySWVPMzlzUXppaHVoR1owNS1Bb01OV0xzTjhRUlN3V3FUTzc0Wm1DQjViRkkyd19FMlYxVDEwY2NiZzhRU3hMTWVSV2JicVg5WDZ1dDFLSFJhTGlmUVZicjFn?oc=5",
-      "source": "Ships & Ports",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1FRRTJIQ2ZUdGlPNWt5WThZdzJrRUVYY0hkTDRGTVB0YmFSUExhbGQxTzJYb0dCTzlBanhYaE9UOWY0TGl4aHptenEySWVPMzlzUXppaHVoR1owNS1Bb01OV0xzTjhRUlN3V3FUTzc0Wm1DQjViRkkyd19FMlYxVDEwY2NiZzhRU3hMTWVSV2JicVg5WDZ1dDFLSFJhTGlmUVZicjFn?oc=5"
-      },
-      "published": "2026-12-18T05:33:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.63844909722222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]

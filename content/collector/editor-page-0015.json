@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50269084485",
+  "collectionRunId": "50278278162",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T09:47:01.148303+00:00",
+  "collectionObservedAt": "2026-12-18T10:43:41.877866+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-18T09:54:50.611Z",
+  "generated": "2026-12-18T10:46:34.057Z",
   "page": 15,
-  "pages": 1764,
+  "pages": 1770,
   "queue": [
     {
       "id": "9db713274d35755ef75b176f",
@@ -2893,7 +2893,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.691574097222222,
+        "timeliness": 19.619354606481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2903,50 +2903,44 @@
       ]
     },
     {
-      "id": "cc63fba2cce5451f66c35378",
-      "title": "Drone attack strikes tanker near Iraq's Basra oil port, sources say - StreetInsider",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOUNTNDRNcE1DT0NnUGlNU2ZPUElfR1hMQ3Y0QjVBRkYzTnpBWmFxbUMxR1gzWWVGWUE2eEJlMkdyQnhpZzNvWTczVU9rSzUzYjU3NmZlR0Jtal9SaHlyVmEwa2otTzlyM2ZQTXFxYVlhLWRCWFY4ZXRVTTJhek9vOW5IOEVVOU5ldUt6Z24tVEtuaDhmTzJLbXFUTEd1RjJseTJrc3FhaWk2TlRubDNtaUFWMUlSbzRHeFZhNA?oc=5",
-      "source": "StreetInsider",
+      "id": "f4f40da55c7d3d10b82e9ff7",
+      "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOUNTNDRNcE1DT0NnUGlNU2ZPUElfR1hMQ3Y0QjVBRkYzTnpBWmFxbUMxR1gzWWVGWUE2eEJlMkdyQnhpZzNvWTczVU9rSzUzYjU3NmZlR0Jtal9SaHlyVmEwa2otTzlyM2ZQTXFxYVlhLWRCWFY4ZXRVTTJhek9vOW5IOEVVOU5ldUt6Z24tVEtuaDhmTzJLbXFUTEd1RjJseTJrc3FhaWk2TlRubDNtaUFWMUlSbzRHeFZhNA?oc=5"
+        "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+        "method": "direct",
+        "verified": false
       },
-      "published": "2026-12-15T16:19:46.000Z",
+      "published": "2026-12-18T03:39:16.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 75,
+      "score": 74,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "rolling",
+      "cohort": "recent",
       "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
+        "type": "unrated",
         "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
+        "severity": 30,
         "impact": 25,
-        "timeliness": 14.53571761574074,
-        "focus": 10,
+        "timeliness": 19.407248125,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "4e4304822fadbba84f652264"
+        "personnel-security",
+        "operational-disruption"
       ]
     }
   ]
