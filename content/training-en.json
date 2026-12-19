@@ -2,7 +2,7 @@
   "lang": "en",
   "total": 11,
   "curriculum": "HEAT",
-  "version": "2026-12-19.1",
+  "version": "2026-12-19.2",
   "updatedAt": "2026-12-19",
   "programme": {
     "selfStudyHours": 10,
@@ -1384,8 +1384,8 @@
       "prompt": "[Transfer] A half-day visit becomes two days. What needs updating first?",
       "options": [
         "Accommodation, medicines, supplies, contact and return arrangements",
-        "Change only the end date in the original briefing",
-        "Extend the receiver’s waiting time and retain everything else"
+        "Book two nights first and carry over the half-day travel arrangements",
+        "Replenish personal supplies and discuss contact and return arrangements on arrival"
       ],
       "explanation": "Duration changes basic support needs. Update and confirm the affected stages, rather than simply editing a date."
     },
@@ -1399,8 +1399,8 @@
       "prompt": "[Transfer] Your verified alternate route is now covered by a new weather warning. What next?",
       "options": [
         "Reassess route conditions using the warning and update the choice",
-        "Use it because it was verified previously",
-        "Notify a later arrival without reviewing the route"
+        "Ask whether the driver knows the road and base departure mainly on that experience",
+        "Leave earlier on the original backup route to try to pass before conditions change"
       ],
       "explanation": "Verification has a time context. New relevant conditions require a fresh route and return assessment."
     },
@@ -1414,8 +1414,8 @@
       "prompt": "[Transfer] A companion sees smoke at an exit and the leader is unreachable. What should you do?",
       "options": [
         "Raise the alarm, use a viable safe route and then report",
-        "Gather at that exit until the leader makes a decision",
-        "Call every contact before assessing the immediate scene"
+        "Complete a headcount at the original assembly point before checking an exit route",
+        "Record photographs and locations first so the leader can decide when reachable"
       ],
       "explanation": "Immediate danger requires prompt protective action. Communications must support that action rather than delay it."
     },
@@ -1429,8 +1429,8 @@
       "prompt": "[Transfer] An important venue is temporarily inaccessible. What is a complete alternative?",
       "options": [
         "Give the alternative place, timing, return arrangements and review point",
-        "Suggest another place and arrange the return after arrival",
-        "Start the activity and leave remaining conditions to participants"
+        "Confirm that the alternative venue can host the activity and arrange transport on arrival",
+        "Keep the timetable, circulate the new address and leave return arrangements to individuals"
       ],
       "explanation": "A complete alternative covers reaching it, returning and the point at which changes are reviewed."
     },
@@ -1444,8 +1444,8 @@
       "prompt": "[Transfer] Someone proposes more equipment after a communication failure. What should be established first?",
       "options": [
         "Whether the failure involved device, service, receiver or agreed action",
-        "Which device has the largest battery",
-        "Buy more identical devices before examining the cause"
+        "Compare coverage specifications and first select the technically strongest device",
+        "Give everyone another device on the same service and extend check-in intervals"
       ],
       "explanation": "Identify the failed link before choosing a remedy. More identical equipment may retain the same dependency or receiver problem."
     },
@@ -1609,8 +1609,8 @@
       "prompt": "[Transfer] Both phones use the same network. What needs checking?",
       "options": [
         "Whether a usable contact method has different dependencies",
-        "Whether the screens are the same size",
-        "Whether different brands alone provide independence"
+        "Charge both phones and copy the contact list to both devices",
+        "Prepare another SIM from the same operator as the main backup for a local network outage"
       ],
       "explanation": "Separate devices may share one network. Test the fallback against the actual failure path."
     },
@@ -1624,8 +1624,8 @@
       "prompt": "[Transfer] Your phone is lost on arrival and pickup details were stored on it. Which preparation restores the handover?",
       "options": [
         "Printed operator contact, booking reference and waiting point",
-        "Buy a blank replacement phone before contacting reception",
-        "Accept any driver at the exit who knows the flight number"
+        "Sync pickup details to a cloud account whose sign-in needs approval on the original phone",
+        "Ask the driver to resend the plate and waiting point to the original phone chat on arrival"
       ],
       "explanation": "Offline reception details allow contact through a borrowed phone or service desk. A new device alone lacks those details."
     },
@@ -1639,8 +1639,8 @@
       "prompt": "[Transfer] A companion has limited mobility and the meeting point requires stairs. What should change before departure?",
       "options": [
         "Confirm an accessible route, suitable meeting point and helper",
-        "Keep the point and allocate help during an incident",
-        "Simply allow them more time to manage alone"
+        "Keep the assembly point and ask a physically able companion to improvise assistance",
+        "Allow more assembly time and ask about accessible entry on the departure day"
       ],
       "explanation": "Support needs a usable route, location and person, verified through a walk-through or equivalent check."
     },
@@ -1654,8 +1654,8 @@
       "prompt": "[Transfer] A travel group requests everyone’s passports and health details. What is a better approach?",
       "options": [
         "Share necessary details only with appropriate support recipients",
-        "Upload everything so any group member can view it",
-        "Delete all copies and recreate them during each assistance request"
+        "Send complete records to the group and delete them after the trip",
+        "Encrypt the records and share both the archive and password with the same travel group"
       ],
       "explanation": "Useful records and appropriate sharing are compatible. A general group needs shared activity information, not full personal files."
     },
@@ -1669,8 +1669,8 @@
       "prompt": "[Transfer] All boxes are checked, but one person cannot explain lost-contact actions. How should readiness be assessed?",
       "options": [
         "Rehearse until they can explain and perform the action",
-        "Accept the signed checklist regardless of understanding",
-        "Transfer their contacts to someone else and close the item"
+        "Send a more detailed procedure and count receipt as completion",
+        "Delegate the contact task to a companion and use that companion’s answer to sign off the group"
       ],
       "explanation": "Assess usable ability; a signature or another person holding contacts does not establish understanding."
     },
@@ -1834,8 +1834,8 @@
       "prompt": "[Transfer] The receiver reads your position back incorrectly and is arranging a car. What next?",
       "options": [
         "Correct the entrance and landmark, then request another readback",
-        "Let the car depart and explain the difference later",
-        "Repeat only “the place I just said”"
+        "Send the vehicle toward the general area and clarify the entrance later by live location",
+        "Send a photograph and ask the receiver to infer which entrance it shows"
       ],
       "explanation": "Correct shared understanding first; otherwise assistance goes to the wrong place."
     },
@@ -1849,8 +1849,8 @@
       "prompt": "[Transfer] Several shops close unusually early. How should you use that observation?",
       "options": [
         "Compare with the local baseline, check the cause and review your route",
-        "Publish a definite prediction of an imminent attack",
-        "Retain every plan if even one shop remains open"
+        "Change the plan based on the first shopkeeper’s account and circulate it as confirmed",
+        "Check yesterday’s city risk rating first and use that rating to decide whether to continue"
       ],
       "explanation": "The change deserves checking and may affect choices, but does not establish its cause by itself."
     },
@@ -1864,8 +1864,8 @@
       "prompt": "[Transfer] You are alone with no buddy to manage contact. How can you adapt the method?",
       "options": [
         "Arrange a trusted contact and communicate from safety before moving",
-        "Omit contact because division of tasks only applies to groups",
-        "Send continuous messages while crossing a complex junction"
+        "Leave live location sharing on and assume someone will monitor it",
+        "Send a full itinerary record at day’s end instead of the agreed contact during movement"
       ],
       "explanation": "Solo travellers preserve the function through sequencing and an outside contact."
     },
@@ -1879,8 +1879,8 @@
       "prompt": "[Transfer] A panicked companion repeatedly asks what to do. Which instruction helps most?",
       "options": [
         "Come with me to reception; then we will contact our receiver",
-        "Calm down and think through every problem",
-        "Decide yourself while I handle several other matters"
+        "Explain the desk, vehicle, contact and backup route at once and ask them to choose",
+        "Ask for a complete account of events before deciding the next action"
       ],
       "explanation": "One brief achievable action provides direction; add further tasks after that."
     },
@@ -1894,8 +1894,8 @@
       "prompt": "[Transfer] A stranger claiming to be staff asks for every companion’s room number. What should you do?",
       "options": [
         "Direct the request through reception and contact reception independently",
-        "Provide all room numbers because they are not identity documents",
-        "Ask for one correct name before sharing everything"
+        "Check the badge and hand over the room list, then verify with reception later",
+        "Call the supervisor number supplied by the stranger before sharing the room list"
       ],
       "explanation": "Room numbers reveal people’s locations. Independent verification and appropriate sharing outperform a single-name check."
     },
@@ -2059,8 +2059,8 @@
       "prompt": "[Transfer] Alone in a dispute without a shared language, which approach is workable?",
       "options": [
         "Move to staff support and use the booking record and interpretation",
-        "Stay in an isolated place and speak louder until understood",
-        "Accept all terms immediately and check the record later"
+        "Stay in place and keep explaining through an app, seeking staff after agreement",
+        "Let a willing stranger negotiate the terms and review the record afterwards"
       ],
       "explanation": "Verifiable records, language support and a suitable location improve resolution together."
     },
@@ -2074,8 +2074,8 @@
       "prompt": "[Transfer] A calm discussion changes when someone throws objects. How does your goal change?",
       "options": [
         "Disengage from immediate danger, then use an appropriate channel",
-        "Continue until your entire explanation is accepted",
-        "Have a louder companion continue the argument in place"
+        "Finish explaining the disputed charge before a companion leads everyone away",
+        "Approach the organiser to seek a pause in throwing and then resume the discussion"
       ],
       "explanation": "The new hazard changes priorities; the dispute can be handled once suitable conditions return."
     },
@@ -2089,8 +2089,8 @@
       "prompt": "[Transfer] The interpreter renders 15:00 as 05:00. How should you correct it?",
       "options": [
         "Write the 24-hour time and zone and ask both sides to read back",
-        "Tell the interpreter it was wrong and move on",
-        "Send a longer voice explanation without reconfirming"
+        "Send the correct time only to the interpreter and leave both notifications to them",
+        "Repeat the time verbally and treat a nod as confirmation"
       ],
       "explanation": "Critical numbers need one explicit final version understood by both sides."
     },
@@ -2104,8 +2104,8 @@
       "prompt": "[Transfer] You face an immediate weapon threat while a fee’s legitimacy is unclear. What takes priority?",
       "options": [
         "Preserve life with predictable actions; seek help and record facts afterwards",
-        "Insist on auditing all fee documents before responding",
-        "Suddenly reach for a phone to record the person"
+        "Explain payment authority first and seek identity and fee verification",
+        "Seek verbal agreement to call a friend immediately to assess whether the charge is legitimate"
       ],
       "explanation": "An immediate weapon threat changes priorities. Verification and reporting should occur under safer conditions."
     },
@@ -2119,8 +2119,8 @@
       "prompt": "[Transfer] After a dispute is resolved, which lesson is most useful next time?",
       "options": [
         "Confirm fee items, payment records and dispute contacts in advance",
-        "Treat every service provider in the region as untrustworthy",
-        "Remember only the loudest statements"
+        "Keep the complaint reference and ask about the fee basis when another dispute occurs",
+        "Record the explanation that persuaded the other person and use the same wording next time"
       ],
       "explanation": "Transferable learning becomes preparation and action; broad labels do not improve capability."
     },
@@ -2284,8 +2284,8 @@
       "prompt": "[Transfer] A 90-minute extension would exceed the return window. What is the best adjustment?",
       "options": [
         "Shorten the visit or use confirmed accommodation and update contacts",
-        "Ask the driver to recover 90 minutes on the return",
-        "Change the calendar end time and retain travel arrangements"
+        "Complete the activity and notify a late return, checking conditions during the journey",
+        "Depart as planned and decide on accommodation when the return window approaches"
       ],
       "explanation": "Activity timing and movement conditions are linked. Adjust the activity or stay, rather than compensating through speed."
     },
@@ -2299,8 +2299,8 @@
       "prompt": "[Transfer] A companion is overdue beyond the coverage gap. What should the contact do?",
       "options": [
         "Follow agreed checks with traveller, companions and host; escalate on emergency indicators",
-        "Assume a coverage issue and automatically wait until tomorrow",
-        "Immediately publish full identity and itinerary publicly"
+        "Treat the old location as evidence of continued signal loss and wait for the next routine check-in",
+        "Look for public reports of an incident before contacting the traveller and host"
       ],
       "explanation": "The agreed process addresses expected failures and warning signs while protecting information."
     },
@@ -2314,8 +2314,8 @@
       "prompt": "[Transfer] Engine smoke develops after a breakdown. How does the earlier stay-inside decision change?",
       "options": [
         "Reassess smoke and traffic and move to a viable safer position",
-        "Stay inside because that was the original decision",
-        "Have everyone stand behind the vehicle to photograph smoke"
+        "Ask roadside assistance to diagnose the smoke before deciding whether people should move",
+        "Move luggage and supplies first, then move everyone out together"
       ],
       "explanation": "A new internal hazard requires reassessing position while considering traffic exposure."
     },
@@ -2329,8 +2329,8 @@
       "prompt": "[Transfer] You do not share a language with checkpoint staff. What improves accuracy?",
       "options": [
         "Use one speaker, simple wording and available interpretation",
-        "Have everyone display separate phone translations simultaneously",
-        "Repeat the same long sentence faster"
+        "Have two fluent people explain separately so they can add more detail at once",
+        "Present a long translated explanation and infer understanding from the response"
       ],
       "explanation": "One concise, confirmable message supports accurate understanding."
     },
@@ -2344,8 +2344,8 @@
       "prompt": "[Transfer] The return uses a different driver and vehicle. What should be repeated?",
       "options": [
         "Relevant driver and vehicle checks, route briefing and reception confirmation",
-        "Only count bags because morning checks remain valid",
-        "Only confirm the driver knows the hotel name"
+        "Confirm the original operator assigned the driver and carry over the morning checks and briefing",
+        "Confirm destination and fare and leave route and receiving contacts to the new driver"
       ],
       "explanation": "Readiness applies to particular people, vehicles and routes; verify again after critical changes."
     },
@@ -2509,8 +2509,8 @@
       "prompt": "[Transfer] The accommodation is affordable but has no night reception and a faulty lock. What should you do?",
       "options": [
         "Request repair or a suitable room and use an alternative if necessary",
-        "Treat luggage against the door as a complete solution",
-        "Leave a poor review but retain the arrangement"
+        "Accept a repair promise for the morning and use telephone check-ins for support tonight",
+        "Check for a safe, secure valuables and continue the stay"
       ],
       "explanation": "Restore critical conditions; reviews or improvised luggage placement do not equal functioning access and support."
     },
@@ -2524,8 +2524,8 @@
       "prompt": "[Transfer] A companion cannot use stairs and the plan shows only ordinary stairs. What should happen at check-in?",
       "options": [
         "Confirm practical evacuation assistance and suitable accommodation with staff",
-        "Agree to use an ordinary passenger lift during a fire",
-        "Keep them in the room to reduce outings"
+        "Add the assistance need to the booking notes and wait for staff instructions during an alarm",
+        "Choose a room nearest the stairs and ask companions to improvise assistance during an alarm"
       ],
       "explanation": "Accessible evacuation needs a practical arrangement; an ordinary lift or fewer outings does not resolve it."
     },
@@ -2539,8 +2539,8 @@
       "prompt": "[Transfer] A crowd occupies your original pickup point after an event. How do you arrange handover?",
       "options": [
         "Verify a new pickup point from a suitable position and read it back before moving",
-        "Send companions to separate junctions to find transport",
-        "Stand in moving traffic to be seen"
+        "Let the driver choose the nearest stopping place while the group walks toward the vehicle location",
+        "Post a new pickup point and move immediately, checking driver receipt after arrival"
       ],
       "explanation": "Reconfirming the point and maintaining contact reduce separation and traffic exposure."
     },
@@ -2554,8 +2554,8 @@
       "prompt": "[Transfer] Crowd pressure builds and your bag catches on a barrier. What is the priority?",
       "options": [
         "Release the obstructing item and preserve footing and breathing space",
-        "Bend down to free the bag from the barrier",
-        "Ask everyone to stop while you sort belongings"
+        "Hold the railing to stay in place and wait for pressure to ease before releasing the bag",
+        "Ask others to shield you while you first work the bag free"
       ],
       "explanation": "Preserving movement and balance takes priority over belongings and reduces falls and compression."
     },
@@ -2569,8 +2569,8 @@
       "prompt": "[Transfer] A power warning predicts an overnight outage while accommodation is currently suitable. How do you prepare?",
       "options": [
         "Check lighting, communication power, medicine storage and essentials",
-        "Immediately travel in search of a more distant property",
-        "Charge only the phone and review other needs after the outage"
+        "Buy more food and water first and check equipment and medicine needs after the outage begins",
+        "Reserve alternative lodging and consider how to reach it once lighting is completely lost"
       ],
       "explanation": "Checking dependencies establishes whether staying remains workable and when alternatives are needed."
     },
@@ -2734,8 +2734,8 @@
       "prompt": "[Transfer] A companion wants their laptop while a safe exit is available. What should you do?",
       "options": [
         "Urge them briefly to leave together and use the route promptly",
-        "Go back together to maintain group cohesion",
-        "Wait in place until retrieval is finished"
+        "Let the companion retrieve the laptop alone while the others wait at the exit by phone",
+        "Complete a headcount where you are before moving together to the safe exit"
       ],
       "explanation": "Encourage departure and leave promptly so belongings do not delay the group’s escape."
     },
@@ -2749,8 +2749,8 @@
       "prompt": "[Transfer] Smoke enters the shelter room and a clear safe exit is available on the other side. What adjustment is needed?",
       "options": [
         "Use the safe exit in response to the new hazard and update location",
-        "Stay because the room was judged safe earlier",
-        "Open the door towards the threat for ventilation"
+        "Describe the smoke to the contact and wait for confirmation before changing location",
+        "Monitor the smoke from the room and reserve the exit for further deterioration"
       ],
       "explanation": "Protective choices change with the source of danger; smoke invalidates the earlier assessment."
     },
@@ -2764,8 +2764,8 @@
       "prompt": "[Transfer] A suspicious item is near the original assembly point. Where should people go?",
       "options": [
         "Use a viable safer location away from it and notify the receiver",
-        "Use the original point because it is on the plan",
-        "Send a companion to inspect the item closely first"
+        "Count everyone at the edge of the original assembly point before selecting another",
+        "Seek approval for the change and keep moving toward the original point while waiting"
       ],
       "explanation": "Assembly serves safety; change and communicate the location when actual danger affects it."
     },
@@ -2779,8 +2779,8 @@
       "prompt": "[Transfer] A responder asks for visible hands and you need medicine. What comes first?",
       "options": [
         "Keep hands visible, explain the need and location, then follow instructions",
-        "Reach rapidly into the bag to demonstrate the need",
-        "Have every companion search the bag together"
+        "Ask a companion to take out the medicine first, then explain to responders",
+        "Turn to indicate the bag while explaining the health need"
       ],
       "explanation": "Explain the need before moving so medical support and predictable behaviour work together."
     },
@@ -2794,8 +2794,8 @@
       "prompt": "[Transfer] It is quiet outside and the accommodation asks you to return. What should be confirmed?",
       "options": [
         "Usable site and route conditions, people’s status and reception",
-        "Treat a few quiet minutes as full recovery",
-        "Check only cancellation and refund availability"
+        "Use the lodging’s resumption of check-in as the basis for returning",
+        "Use clear traffic on the map to select the fastest route and update the contact on the way"
       ],
       "explanation": "Quiet is one observation; resuming movement needs reliable route and reception information."
     },
@@ -2959,8 +2959,8 @@
       "prompt": "[Transfer] A solo traveller’s daily contact will be unavailable for a day. What adjustment is needed?",
       "options": [
         "Arrange a substitute, hand over itinerary and overdue actions and test contact",
-        "Keep sending to the original person regardless of receipt",
-        "Drop all outside contact that day and catch up later"
+        "Keep messaging the original contact and enable location history for later review",
+        "Add the friend to a group and ask available members to watch the itinerary"
       ],
       "explanation": "Support requires an available receiver with a clear role; sending alone is insufficient."
     },
@@ -2974,8 +2974,8 @@
       "prompt": "[Transfer] Someone displays your name and demands that you follow immediately; you can still wait at a service desk. What should you do?",
       "options": [
         "Verify through the independent booking channel from the service desk",
-        "Leave because the sign has the correct information",
-        "Follow if they fluently describe the vehicle colour"
+        "Ask to see a chat screenshot matching the booking before following",
+        "Call the dispatch number supplied by the person and follow after verbal confirmation"
       ],
       "explanation": "Knowing a name does not establish pickup authority; an independent channel checks the arrangement."
     },
@@ -2989,8 +2989,8 @@
       "prompt": "[Transfer] A foreign-national companion is detained. Which information should you organise for assistance?",
       "options": [
         "Last confirmed time and place, authority, health needs and contacts made",
-        "Only social-media discussions and speculation",
-        "Record only passport expiry and leave other facts unrecorded"
+        "Complete a full account before requesting assistance",
+        "Collect companions’ views of the reason for detention and present a shared explanation"
       ],
       "explanation": "Facts and health needs support coordination of legal, consular and other applicable assistance."
     },
@@ -3004,8 +3004,8 @@
       "prompt": "[Transfer] Several relatives receive different messages. How should they coordinate?",
       "options": [
         "Use one coordinator for original records and updates with specialist support",
-        "Have everyone reply publicly to increase response chances",
-        "Keep only the latest message and overwrite earlier records"
+        "Have relatives communicate separately by region and combine records in the evening",
+        "Rewrite messages into one summary and remove duplicate or conflicting original wording"
       ],
       "explanation": "A unified record preserves chronology and exact wording, reduces contradictory contact and supports specialist judgement."
     },
@@ -3019,8 +3019,8 @@
       "prompt": "[Transfer] The person does not want to recount events yet but needs medical care. How should you help?",
       "options": [
         "Arrange care, respect disclosure choices and offer trusted accompaniment",
-        "Require a full account before offering help",
-        "Stop all contact and support because they are quiet"
+        "Have a familiar person provide the complete account before arranging medical and other support",
+        "Wait until the person is ready to describe events before discussing medical care and accompaniment"
       ],
       "explanation": "Care can begin immediately while agency and privacy remain part of recovery."
     },
@@ -3184,8 +3184,8 @@
       "prompt": "[Transfer] Two bystanders offer help. How should you allocate tasks?",
       "options": [
         "Assign one to call and one to supplies and guidance while you start care",
-        "Shout for somebody to get help without assigning anyone",
-        "Have everyone search for identification"
+        "Send both helpers for supplies, make the call yourself and then begin care",
+        "Let each helper choose a familiar task and consolidate progress afterwards"
       ],
       "explanation": "Specific assignments and reporting reduce missed tasks while care proceeds."
     },
@@ -3199,8 +3199,8 @@
       "prompt": "[Transfer] You are applying pressure and someone else is calling emergency help. What next?",
       "options": [
         "Maintain effective pressure, monitor condition and prepare handover",
-        "Stop pressure to check whether the call connected",
-        "Give the person a drink before resuming pressure"
+        "Release pressure completely at intervals to inspect blood loss before pressing again",
+        "Pause pressure to take over the call and explain the situation, then resume care"
       ],
       "explanation": "Maintain bleeding control while another person handles contact; parallel tasks avoid interrupting critical care."
     },
@@ -3214,8 +3214,8 @@
       "prompt": "[Transfer] A heat-affected person has impaired consciousness and a companion wants to give water. What should you choose?",
       "options": [
         "Give nothing by mouth, continue cooling and obtain emergency help",
-        "Lift the head and rapidly give large amounts of water",
-        "Wait for spontaneous recovery before contacting care"
+        "Rest the person and watch for recovery before deciding whether to call emergency care",
+        "Take the person back to lodging for cooling and assess medical needs on arrival"
       ],
       "explanation": "Impaired consciousness or swallowing creates aspiration risk; cooling and emergency help should proceed promptly."
     },
@@ -3229,8 +3229,8 @@
       "prompt": "[Transfer] The ambulance reaches a different entrance. How should you correct the handover?",
       "options": [
         "Confirm entrance and landmark by callback and arrange a safe guide",
-        "Have the casualty walk to the ambulance alone",
-        "Repeat only “we are here” and keep waiting"
+        "Send a live-location screenshot and ask the crew to work out the nearest entrance",
+        "Send all companions to the other entrance and leave the casualty waiting alone"
       ],
       "explanation": "Precise location and guidance resolve the final handover; casualty movement depends on condition."
     },
@@ -3244,8 +3244,8 @@
       "prompt": "[Transfer] Weeks later, a companion has persistent insomnia and cannot function normally. How can you support them?",
       "options": [
         "Help them access professional support and adjust practical arrangements",
-        "Tell them enough time has passed to be recovered",
-        "Use repeated intense scenarios as the sole remedy"
+        "Arrange a period entirely alone and decide about support after the break",
+        "Increase activity first and use uninterrupted task completion as the main recovery check"
       ],
       "explanation": "Persistent impairment calls for professional support alongside practical care."
     },
@@ -3409,8 +3409,8 @@
       "prompt": "[Transfer] Both contact methods fail and a fixed rendezvous fallback was agreed. What should you do?",
       "options": [
         "Reassess current route and location conditions, then use the agreement or its safe alternative",
-        "Go to the point regardless of new hazards",
-        "Ignore the agreement and search randomly for signal"
+        "Each person searches for signal first and discusses the meeting once contact returns",
+        "Follow the original place and time and leave route checks until underway"
       ],
       "explanation": "A fixed action provides shared expectations while remaining subject to current hazards."
     },
@@ -3424,8 +3424,8 @@
       "prompt": "[Transfer] Four of five people reply directly; the fifth has only an old location. How should you report?",
       "options": [
         "Four confirmed, one unconfirmed, with the last reliable lead",
-        "Everyone is nearby, so report all safe",
-        "Report four and temporarily remove the fifth from the roster"
+        "Report four replies and one normal location, then close the accountability check",
+        "Report five people with no help requests and wait for the next routine headcount"
       ],
       "explanation": "Separate status directs checking to the right person while preserving the full roster."
     },
@@ -3439,8 +3439,8 @@
       "prompt": "[Transfer] Smoke develops at the staying location while conditions outside remain unstable. How should you reassess?",
       "options": [
         "Compare usable escape routes with the immediate hazard and move to a safer position promptly",
-        "Always remain in the same room because outside is unstable",
-        "Follow the original stay decision without checking exits"
+        "Complete external contact and receiving confirmation before considering leaving the smoky room",
+        "Continue using the external risk rating until the shelter instruction is formally changed"
       ],
       "explanation": "Internal danger changes the basis for staying; act using current route conditions."
     },
@@ -3454,8 +3454,8 @@
       "prompt": "[Transfer] Transport arrives but nobody has confirmed reception. How should the plan be completed?",
       "options": [
         "While safe to wait, confirm reception and a fallback destination before updating departure",
-        "Leave because transport exists and search for accommodation on arrival",
-        "Stop further contact and leave the route to the driver"
+        "Depart to maintain mobility and ask the driver to find a receiving location underway",
+        "Treat a map listing showing open lodging as confirmation and arrange acceptance on arrival"
       ],
       "explanation": "When safe waiting is available, confirming reception reduces exposure and stranding on arrival."
     },
@@ -3469,8 +3469,8 @@
       "prompt": "[Transfer] After relocation, one person needs medicine and another lost a phone. How should recovery be organised?",
       "options": [
         "Assign medical and contact support by need and set the next update",
-        "Require the same lengthy form before any assistance",
-        "Address only luggage and postpone health and contact until tomorrow"
+        "Complete all arrival procedures in order and address individual needs afterwards",
+        "Restore everyone’s communications first and defer medication and care until the next update"
       ],
       "explanation": "Organise recovery around urgent needs, restoring care and communication promptly."
     },

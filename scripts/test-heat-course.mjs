@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-19.1');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-19.2');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));

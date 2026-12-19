@@ -13,7 +13,7 @@ The public course teaches awareness, experience-based judgement and practical pe
 
 ## Assessment
 
-The bilingual bank has 200 aligned records: 100 scenario decisions, 50 sequencing exercises and 50 separate transfer questions. Each topic supplies 15 practice questions and five integrated questions. Question and option presentation are shuffled; scoring uses the underlying option identity. Every question links to a taught skill and includes an explanation.
+The bilingual bank has 200 aligned records: 100 scenario decisions, 50 sequencing exercises and 50 separate transfer questions. Each topic supplies 15 practice questions and five integrated questions. The 50 transfer items use plausible competing actions, including delayed verification, incomplete handovers and applying an earlier decision after conditions change. Question and option presentation are shuffled; scoring uses the underlying option identity. Every question links to a taught skill and includes an explanation.
 
 Knowledge self-assessment requires 80% overall and 60% in every topic (3/5). The UI keeps knowledge results distinct from observed practical competence. It does not issue an accredited certificate or claim third-party course accreditation. Existing external quiz links in the learning content are replaced by integrated practice on the main site; the separate quiz subdomain is not modified by this release.
 
