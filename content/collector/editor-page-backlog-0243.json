@@ -3,11 +3,51 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T08:40:03.541328+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T08:44:21.778Z",
+  "generated": "2026-12-19T08:49:10.987Z",
   "cohort": "backlog",
   "page": 243,
   "pages": 1578,
   "queue": [
+    {
+      "id": "0dfaaf9271c582ed19533746",
+      "title": "Five Killed in Three Shootings Across Balochistan",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/five-killed-in-three-shootings-across-balochistan/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/five-killed-in-three-shootings-across-balochistan/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T18:12:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
     {
       "id": "7024899b3861712f49744298",
       "title": "British Spy Chief Warns of AI's 'Catastrophic Risks' and Cyber Disruption Ahead - Broadband Breakfast",
@@ -814,47 +854,6 @@
       ],
       "similarHeadlineIds": [
         "f3a7021f0c46e0e3b7c94550"
-      ]
-    },
-    {
-      "id": "440026d3fbb2492a8530fde6",
-      "title": "Qatar says Hormuz disruption cost 'billions,' expects full Ras Laffan LNG recovery by 2029 - MLQ.ai",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0NCZjdrcUN3VzVMUjhsTG1wQUxCanFaWWgtdm92QmtERjBLZzFxOU5sUWdnelZ3eE1yWjNNbW0xcjcyeTlrNml5ZFZTNF9IUnJoSmN6clFSYnVjeGZ5aVlVM1JnQ2V5Y1hrY29DZDBqN3hsTjZCSExuMXRlbmkxYXUyR3hIZC1mUTJzdmgwRmNZdnRRd0VzQ3ZYOVlmQXdYaFlIWVREcllWY2Rr?oc=5",
-      "source": "MLQ.ai",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0NCZjdrcUN3VzVMUjhsTG1wQUxCanFaWWgtdm92QmtERjBLZzFxOU5sUWdnelZ3eE1yWjNNbW0xcjcyeTlrNml5ZFZTNF9IUnJoSmN6clFSYnVjeGZ5aVlVM1JnQ2V5Y1hrY29DZDBqN3hsTjZCSExuMXRlbmkxYXUyR3hIZC1mUTJzdmgwRmNZdnRRd0VzQ3ZYOVlmQXdYaFlIWVREcllWY2Rr?oc=5"
-      },
-      "published": "2026-12-05T12:37:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
       ]
     }
   ]

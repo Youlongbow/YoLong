@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T08:40:03.541328+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T08:44:21.778Z",
+  "generated": "2026-12-19T08:49:10.987Z",
   "cohort": "rolling",
   "page": 12,
   "pages": 220,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.037345555555557,
+        "timeliness": 14.030322592592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -166,13 +166,97 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.014868703703705,
+        "timeliness": 14.007845740740741,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "6e6cb97efec6d295564cc651",
+      "title": "Oil prices set for 5% weekly gain as Iran attacks raise supply concerns - Businessamlive",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGNmZ2g4TkU3Z0pVOWtUdUVZa2xSdE1xWWZKbG85anFnSExBUVZYemhjdV9NZ01mVzV6NFRQRTJLLUFGb1VkWWxkbl9kQm5TMFpUWWdjVWlUWkZtMFVIYUlkaUI2THpLLVZiRU14dDZCWWVhNWFYNTR6QlY1TGtzSTVjTnQ3SE9pNFlEcE9oTGdVa1JWeUdJc05WanAyN0k?oc=5",
+      "source": "Businessamlive",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGNmZ2g4TkU3Z0pVOWtUdUVZa2xSdE1xWWZKbG85anFnSExBUVZYemhjdV9NZ01mVzV6NFRQRTJLLUFGb1VkWWxkbl9kQm5TMFpUWWdjVWlUWkZtMFVIYUlkaUI2THpLLVZiRU14dDZCWWVhNWFYNTR6QlY1TGtzSTVjTnQ3SE9pNFlEcE9oTGdVa1JWeUdJc05WanAyN0k?oc=5"
+      },
+      "published": "2026-12-18T08:48:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.99935037037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "54701c8eb8d20271d02ba587",
+      "title": "Oil Prices Set for Weekly Gains of More Than 5% as Iran's Tanker Attacks Raise Supply Fears - newsnote",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkREb01kSlpBa05YdFNxTk1TNl9JNDZVVG44UUZNZ1NKcGJ4cllnQ0Rhak1aNVd1MUQ4MDkwZTZib0UwWDRSZUdhcHJ2Z0h6S3RoYUNBVng0akpETGlrMGUxbWd2VG5UWmpjVmZZX1VkZldCekhzS2FtOTNIaFlhei10bHZUVnQzQW9xdUJrRGhSMUR2Z2tCSE0xUkc1M2UxdTlNZjVBajhIcHlyOEJweXRKZw?oc=5",
+      "source": "newsnote",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkREb01kSlpBa05YdFNxTk1TNl9JNDZVVG44UUZNZ1NKcGJ4cllnQ0Rhak1aNVd1MUQ4MDkwZTZib0UwWDRSZUdhcHJ2Z0h6S3RoYUNBVng0akpETGlrMGUxbWd2VG5UWmpjVmZZX1VkZldCekhzS2FtOTNIaFlhei10bHZUVnQzQW9xdUJrRGhSMUR2Z2tCSE0xUkc1M2UxdTlNZjVBajhIcHlyOEJweXRKZw?oc=5"
+      },
+      "published": "2026-12-18T08:46:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.99687351851852,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -208,7 +292,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.99792425925926,
+        "timeliness": 17.990901296296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -250,7 +334,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.997577037037036,
+        "timeliness": 17.990554074074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -292,7 +376,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.99313259259259,
+        "timeliness": 17.98610962962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -334,7 +418,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.965840925925924,
+        "timeliness": 17.958817962962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -376,7 +460,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.946396481481482,
+        "timeliness": 17.93937351851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -421,7 +505,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.93667425925926,
+        "timeliness": 17.929651296296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -463,7 +547,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.93329462962963,
+        "timeliness": 17.926271666666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -566,7 +650,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.93329462962963,
+        "timeliness": 17.926271666666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -669,7 +753,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.91653537037037,
+        "timeliness": 17.90951240740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -718,7 +802,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.907507592592594,
+        "timeliness": 17.90048462962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -805,7 +889,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.89778537037037,
+        "timeliness": 17.890762407407408,
         "focus": 0,
         "sourceReliability": null
       },
@@ -847,7 +931,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.88528537037037,
+        "timeliness": 17.87826240740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -889,7 +973,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.86829462962963,
+        "timeliness": 17.861271666666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -934,7 +1018,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.843711296296295,
+        "timeliness": 17.836688333333335,
         "focus": 0,
         "sourceReliability": null
       },
@@ -975,7 +1059,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.828827037037037,
+        "timeliness": 17.821804074074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -1021,94 +1105,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.814752962962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "896279df1c5bd0ab17605c78",
-      "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Business Day",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQTJ1TjBaaU1WSEJLM2p3UHVRdl9nMF9XNDRDcG9kcUEwdFZvYkxRWUw5LXRFWFJ6YmtVdWxWRWVGSmRMTHRwbmNKLWhteE1BTTQ2NGpwa1IwRXJpYzRVMUdxV1hmcUtKRVd6MUo1OXo0cEY2VW9QdlM3NW9IX09rWFlfUVJEcTZrWnB5Yzd3eEZnZ3psZHVWbndpbEdvX1RxVl9iYnNYV3FLems2b2MyeGRJM3NJa283MmtJdzY4OGxJZmpOeVE?oc=5",
-      "source": "Business Day",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQTJ1TjBaaU1WSEJLM2p3UHVRdl9nMF9XNDRDcG9kcUEwdFZvYkxRWUw5LXRFWFJ6YmtVdWxWRWVGSmRMTHRwbmNKLWhteE1BTTQ2NGpwa1IwRXJpYzRVMUdxV1hmcUtKRVd6MUo1OXo0cEY2VW9QdlM3NW9IX09rWFlfUVJEcTZrWnB5Yzd3eEZnZ3psZHVWbndpbEdvX1RxVl9iYnNYV3FLems2b2MyeGRJM3NJa283MmtJdzY4OGxJZmpOeVE?oc=5"
-      },
-      "published": "2026-12-18T06:16:27.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 17.795632592592593,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "750b1f782511df7fcc159e00"
-      ]
-    },
-    {
-      "id": "62a4e798c77f952a4ebe435c",
-      "title": "Beirut Port Explosion: Missing Docs in Judicial File - Daily Beirut",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWNvTWpvU1VJSHpybGE4a2p3UmRQOE5RcTQ5bDRUZVlVcTJJTjVPYUs2VFpzTWwwNFJqMDN3dW1DWFMzajdIM3pBYzRHVHFhcDNlQ3h6blZ0Xy15U2NsR1FsLUhUOVhFblBJTWhhanQ2ZERRZUx2OFhRN1dXQ3ZtMU84N0xlSHAtU25iOFJ1VC13UjlhLXJITHpYVW5XUFNyOEJvY3Nn?oc=5",
-      "source": "Daily Beirut",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWNvTWpvU1VJSHpybGE4a2p3UmRQOE5RcTQ5bDRUZVlVcTJJTjVPYUs2VFpzTWwwNFJqMDN3dW1DWFMzajdIM3pBYzRHVHFhcDNlQ3h6blZ0Xy15U2NsR1FsLUhUOVhFblBJTWhhanQ2ZERRZUx2OFhRN1dXQ3ZtMU84N0xlSHAtU25iOFJ1VC13UjlhLXJITHpYVW5XUFNyOEJvY3Nn?oc=5"
-      },
-      "published": "2026-12-18T06:06:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 53,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 17.782391851851852,
+        "timeliness": 17.80773,
         "focus": 0,
         "sourceReliability": null
       },
