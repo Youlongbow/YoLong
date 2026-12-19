@@ -1,13 +1,425 @@
 {
-  "collectionRunId": "50488584930",
+  "collectionRunId": "50494030343",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T12:43:18.153230+00:00",
+  "collectionObservedAt": "2026-12-19T13:39:53.367480+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T12:51:35.823Z",
+  "generated": "2026-12-19T13:42:37.389Z",
   "cohort": "backlog",
   "page": 100,
-  "pages": 1603,
+  "pages": 1608,
   "queue": [
+    {
+      "id": "5bb4ea7193491760e59435a7",
+      "title": "2 polio workers shot dead in KP’s Bajaur as district’s vaccination drive comes under attack again",
+      "discoveryUrl": "https://www.dawn.com/news/2051172/2-polio-workers-shot-dead-in-kps-bajaur-as-districts-vaccination-drive-comes-under-attack-again",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051172/2-polio-workers-shot-dead-in-kps-bajaur-as-districts-vaccination-drive-comes-under-attack-again",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T10:46:50.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 9.756644583333333,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "3ee95d2137ce5be6ec118cfc",
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlVNTGM5RkZIaThINThFWG42V1NjcWN1ZUhFTzB2OG1wYUh6c0M1YVZmeDJlVG9BeDRCT05ERXR2Mm5LelZFeVcwaDd3SVpDNzBueU9RdGZvTHcyUlZqamZneUdySjhZZDBfQ3cwVGFOSk10Z3ZNWGwzX3doT3FZUlVfdkFPaWpTV0NIRDFlNktEa3YyYXlUZGx5V2lURFpDcUdsLUtWaS1VWV9ZdVNubVJDQ2liME0?oc=5",
+      "source": "The Straits Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlVNTGM5RkZIaThINThFWG42V1NjcWN1ZUhFTzB2OG1wYUh6c0M1YVZmeDJlVG9BeDRCT05ERXR2Mm5LelZFeVcwaDd3SVpDNzBueU9RdGZvTHcyUlZqamZneUdySjhZZDBfQ3cwVGFOSk10Z3ZNWGwzX3doT3FZUlVfdkFPaWpTV0NIRDFlNktEa3YyYXlUZGx5V2lURFpDcUdsLUtWaS1VWV9ZdVNubVJDQ2liME0?oc=5"
+      },
+      "published": "2026-12-12T19:17:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.465209398148147,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ],
+      "possibleDuplicateIds": [
+        "4f0bf22fd27dc19bd2cc6447",
+        "69ed7952cdc4aff7168b767a"
+      ],
+      "similarHeadlineIds": [
+        "beb0e45ba57765257964f956",
+        "4f0bf22fd27dc19bd2cc6447",
+        "69ed7952cdc4aff7168b767a",
+        "9ae4c58679faaa30e65b6b24"
+      ]
+    },
+    {
+      "id": "4f0bf22fd27dc19bd2cc6447",
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkk1SExzRUJGeWo2WDZTcGY2ekZjYWRqa0hJQndNSnpVNlZsdXVIZVByRFpadXNZa09MbUltR1JRblZ1Sm9OVl9VemMyRS1oY08yTHVHU0ZadlhWejFUWWIyVEQwX2ludFpjOWc3Y09GZTNSWXZhYnA3QnlOeTROUGdjZjJsN044dEZScmIyaFdYNXpkQ1Zob2pRY0NHS0JRU0dQcUJ5VERxUFZyT0Y1UURTNTlEQ2UtTk1wNzZ6SVZ1cUlmazhXbkRJRQ?oc=5",
+      "source": "The Straits Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkk1SExzRUJGeWo2WDZTcGY2ekZjYWRqa0hJQndNSnpVNlZsdXVIZVByRFpadXNZa09MbUltR1JRblZ1Sm9OVl9VemMyRS1oY08yTHVHU0ZadlhWejFUWWIyVEQwX2ludFpjOWc3Y09GZTNSWXZhYnA3QnlOeTROUGdjZjJsN044dEZScmIyaFdYNXpkQ1Zob2pRY0NHS0JRU0dQcUJ5VERxUFZyT0Y1UURTNTlEQ2UtTk1wNzZ6SVZ1cUlmazhXbkRJRQ?oc=5"
+      },
+      "published": "2026-12-12T19:17:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.465209398148147,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ],
+      "possibleDuplicateIds": [
+        "3ee95d2137ce5be6ec118cfc",
+        "69ed7952cdc4aff7168b767a"
+      ],
+      "similarHeadlineIds": [
+        "3ee95d2137ce5be6ec118cfc",
+        "beb0e45ba57765257964f956",
+        "69ed7952cdc4aff7168b767a",
+        "9ae4c58679faaa30e65b6b24"
+      ]
+    },
+    {
+      "id": "69ed7952cdc4aff7168b767a",
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTNWb2FtR1NVd2g4V1diTmlDb0JKZmVQT0lNMXoxdndHX3ZDajFibmhvLXVTZndUUzNRbWdMZFFTNUExNW50NWpWVERMdnZOc3FBcHJxRFRJMjZMd0pUcnF1R1lvZWdSWThFR1JQNWF5eGdGYVhEUDhNUDhPR0JiLVdFeTNnckI5dDZRSDNzOS1jMGg5SlJKQmVmQ210aWk5N0FpY0FpcUZSZzVPRy1OLTd2akF3QUJ2RDJrWHVDZ3AxTHdma2c?oc=5",
+      "source": "The Straits Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTNWb2FtR1NVd2g4V1diTmlDb0JKZmVQT0lNMXoxdndHX3ZDajFibmhvLXVTZndUUzNRbWdMZFFTNUExNW50NWpWVERMdnZOc3FBcHJxRFRJMjZMd0pUcnF1R1lvZWdSWThFR1JQNWF5eGdGYVhEUDhNUDhPR0JiLVdFeTNnckI5dDZRSDNzOS1jMGg5SlJKQmVmQ210aWk5N0FpY0FpcUZSZzVPRy1OLTd2akF3QUJ2RDJrWHVDZ3AxTHdma2c?oc=5"
+      },
+      "published": "2026-12-12T19:17:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.465209398148147,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ],
+      "possibleDuplicateIds": [
+        "3ee95d2137ce5be6ec118cfc",
+        "4f0bf22fd27dc19bd2cc6447"
+      ],
+      "similarHeadlineIds": [
+        "3ee95d2137ce5be6ec118cfc",
+        "4f0bf22fd27dc19bd2cc6447",
+        "beb0e45ba57765257964f956",
+        "9ae4c58679faaa30e65b6b24"
+      ]
+    },
+    {
+      "id": "9ae4c58679faaa30e65b6b24",
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+      "source": "Reuters",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5"
+      },
+      "published": "2026-12-12T19:16:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.464815879629631,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "3ee95d2137ce5be6ec118cfc",
+        "4f0bf22fd27dc19bd2cc6447",
+        "69ed7952cdc4aff7168b767a",
+        "beb0e45ba57765257964f956"
+      ]
+    },
+    {
+      "id": "b664564c4265fe045257bed8",
+      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway - NPR",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRmdCLU1ZQm83WW02UGN5Y0JDT09QNjR5UDk2ZVBUaU91Rk9tZ1JYLV8zNFUzVVVwNkFuVC1pLS03cFFZWDBoaHhVQ0stQ2VlNk5oWmVuUDV6Ty1GdDVYSmRTRWlTLTd2S1lsOWRvZTJlN1dzejFB?oc=5",
+      "source": "NPR",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRmdCLU1ZQm83WW02UGN5Y0JDT09QNjR5UDk2ZVBUaU91Rk9tZ1JYLV8zNFUzVVVwNkFuVC1pLS03cFFZWDBoaHhVQ0stQ2VlNk5oWmVuUDV6Ty1GdDVYSmRTRWlTLTd2S1lsOWRvZTJlN1dzejFB?oc=5"
+      },
+      "published": "2026-12-12T18:21:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.387987175925927,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "52c5be5e791a5a8caad04a2d",
+      "title": "Rallies across US honor Jacky Liang, Brooklyn chef killed in subway attack, as his family arrives from China - Yahoo",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdlg0SkVsMTJvdjlsQnVLODZLcmhXellsc0plUEhMSEhESy1TWVAwSDFUUFF3NkVuZnVIMmJubW40TXNfTzIwUm0yMlJyYW1JVFA2OWVBQ2k4VTJpVHNMYlR4d21IUTFZTVF5QUVxOEFUdFVtNjBZZXFCUnhFTEYzWFFETVdITHdCRlp0ei1GVExuWjYyOXRCRTJjd3ExUG9qWHptSkEtcW9IcEJQZUNoSXhKeDlESlh3eXlfZW5QWVI1QThLZXVIUE9mYXl2b1dQbGl3eFBaYlplc2ZZaUxhRzN0bmVCZWhNeUgwZV9TZmZFVk5McEE?oc=5",
+      "source": "Yahoo",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdlg0SkVsMTJvdjlsQnVLODZLcmhXellsc0plUEhMSEhESy1TWVAwSDFUUFF3NkVuZnVIMmJubW40TXNfTzIwUm0yMlJyYW1JVFA2OWVBQ2k4VTJpVHNMYlR4d21IUTFZTVF5QUVxOEFUdFVtNjBZZXFCUnhFTEYzWFFETVdITHdCRlp0ei1GVExuWjYyOXRCRTJjd3ExUG9qWHptSkEtcW9IcEJQZUNoSXhKeDlESlh3eXlfZW5QWVI1QThLZXVIUE9mYXl2b1dQbGl3eFBaYlplc2ZZaUxhRzN0bmVCZWhNeUgwZV9TZmZFVk5McEE?oc=5"
+      },
+      "published": "2026-12-12T18:20:10.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.386274212962961,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "89a4e0d7d07eb5eefbb4a3d1",
+      "title": "Oil tanker carrying 19 Indian seafarers targeted in Strait of Hormuz attack, all crew safe: Sonowal - The New Indian Express",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ2xRVGtCRTJoV3pZZHEwbVo0VE44NWdqcVRiZkpYR1FjN1Z5a2s5SFBmVXZ0MjM3S21kcXpNb0tXVGJ0b1FiamN2eWg4dDN0LWNYTlB2NWVxSVZQQ2hSOUlUd0puakUzMXpEaG1WaEJwWmJHbms0Z3NDOG9oUjA2YkRaOUE3VlQyLXRaUmxCSlFLU0xEZU5kTGZReDA0OTJ1Y3pad3dGV0V1cWNQUWlsNlhreUdoN0R0UkFIV0Z2WElLbjNjU3htTG9vYWNkMXJNY2pZLU5UTlZPZzJrU2dYTUlB0gHvAUFVX3lxTE85UWdBbWlpWElqM2d5eUY2bjV3a0t1UlJDYktJbVk5UXk3UG1RUURsektIMlh5dnVRalE0dkJyLUZfRldyRFBnMWh1bVBXamV3YWpDMDdqSXBnZWQxWXdQcmhtZ1RBdENEOHFoV0Z0QlplU2hUaVduQ3d3X0tRSllJUlZOeTY5WXRINWxyRldyeXdNdi1hcUtQODBwUENCcWlTQVZpcXdCNlpkUkZlOG9kRkRSdWhwMC1neF84WjE3NkVZUzVIamlEdXc4Mi1NT0xUN3R0cDhtaU5TR3dZc2lmX0o1NnNuR3k4bjM4NUVJ?oc=5",
+      "source": "The New Indian Express",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ2xRVGtCRTJoV3pZZHEwbVo0VE44NWdqcVRiZkpYR1FjN1Z5a2s5SFBmVXZ0MjM3S21kcXpNb0tXVGJ0b1FiamN2eWg4dDN0LWNYTlB2NWVxSVZQQ2hSOUlUd0puakUzMXpEaG1WaEJwWmJHbms0Z3NDOG9oUjA2YkRaOUE3VlQyLXRaUmxCSlFLU0xEZU5kTGZReDA0OTJ1Y3pad3dGV0V1cWNQUWlsNlhreUdoN0R0UkFIV0Z2WElLbjNjU3htTG9vYWNkMXJNY2pZLU5UTlZPZzJrU2dYTUlB0gHvAUFVX3lxTE85UWdBbWlpWElqM2d5eUY2bjV3a0t1UlJDYktJbVk5UXk3UG1RUURsektIMlh5dnVRalE0dkJyLUZfRldyRFBnMWh1bVBXamV3YWpDMDdqSXBnZWQxWXdQcmhtZ1RBdENEOHFoV0Z0QlplU2hUaVduQ3d3X0tRSllJUlZOeTY5WXRINWxyRldyeXdNdi1hcUtQODBwUENCcWlTQVZpcXdCNlpkUkZlOG9kRkRSdWhwMC1neF84WjE3NkVZUzVIamlEdXc4Mi1NT0xUN3R0cDhtaU5TR3dZc2lmX0o1NnNuR3k4bjM4NUVJ?oc=5"
+      },
+      "published": "2026-12-12T17:59:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 6.35694550925926,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "297d5fdfac42aeba641d0860",
+      "title": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack - Audacy",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXpwRExGbV9PTDRMRlJHT1QxdjJKcXh2SXdEOU44YjJuNGk1UkR5cXI0WTRlZzNIeDFzb2twYlBLNFNoREZ6elZzZHdoZEZlMjRFTjdabXc3clBRZWcwQW55dXpiWGRUblRTRTVIMURFQ3hhS1lzY1lpU2ZyWFF6ZkVLOC1UQ1JKbWY2cHJRam1lLWx1bkltR1VrZk4tMUFrek5HQXE0SUtrSzdRaEd0M2N3?oc=5",
+      "source": "Audacy",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXpwRExGbV9PTDRMRlJHT1QxdjJKcXh2SXdEOU44YjJuNGk1UkR5cXI0WTRlZzNIeDFzb2twYlBLNFNoREZ6elZzZHdoZEZlMjRFTjdabXc3clBRZWcwQW55dXpiWGRUblRTRTVIMURFQ3hhS1lzY1lpU2ZyWFF6ZkVLOC1UQ1JKbWY2cHJRam1lLWx1bkltR1VrZk4tMUFrek5HQXE0SUtrSzdRaEd0M2N3?oc=5"
+      },
+      "published": "2026-12-12T17:29:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 41,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.3152093981481485,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "chinese-interest"
+      ]
+    },
     {
       "id": "666d07ba0968b4076c0666d2",
       "title": "Indian Crew Safe After Oil Tanker Attack in Strait of Hormuz - Rediff MoneyWiz",
@@ -41,7 +453,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 6.379535347222223,
+        "timeliness": 6.308589027777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +495,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.305901087962964,
+        "timeliness": 6.234954768518518,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +539,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.300901087962963,
+        "timeliness": 6.2299547685185175,
         "focus": 10,
         "sourceReliability": null
       },
@@ -172,7 +584,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 6.295877939814815,
+        "timeliness": 6.22493162037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -214,7 +626,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.271202013888889,
+        "timeliness": 6.200255694444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -256,7 +668,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.265993680555555,
+        "timeliness": 6.19504736111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -301,7 +713,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.265924236111111,
+        "timeliness": 6.194977916666666,
         "focus": 10,
         "sourceReliability": null
       },
@@ -343,7 +755,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.264627939814815,
+        "timeliness": 6.19368162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -388,7 +800,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 6.247266828703703,
+        "timeliness": 6.176320509259261,
         "focus": 0,
         "sourceReliability": null
       },
@@ -430,7 +842,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.8985862731481475,
+        "timeliness": 5.827639953703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -527,433 +939,12 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 5.881572384259259,
+        "timeliness": 5.810626064814814,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "f2845052aa4851ce12c551be",
-      "title": "乌军大规模袭击：乌军动用 600 余架无人机试图袭击莫斯科 - QQ News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XZ3V0SmRZdmp5NDVyYjhyTEJJb0hKZEpDSlR0U29DNmxYOU5ZSVBoZWt3Q19hZlFSLXlQQWQwcHdaLXRQTEdtNWEwTWR2c1lTcXBjVkt3?oc=5",
-      "source": "QQ News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XZ3V0SmRZdmp5NDVyYjhyTEJJb0hKZEpDSlR0U29DNmxYOU5ZSVBoZWt3Q19hZlFSLXlQQWQwcHdaLXRQTEdtNWEwTWR2c1lTcXBjVkt3?oc=5"
-      },
-      "published": "2026-12-12T08:58:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.677590902777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0e372e1b80bc6e0fb5aba7ba",
-      "title": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1pjUFFIR2d4ckNHVjN3dW1Zb2dmQnVjWm91cWh6TEYtSGhISjFTME84Qms4ejVpN3hBY3VrbjFhejFCZG83dFNvYk5ZWFJwVV9kakxjSTJ1dS1OSF9yRWtBamRIZmFuQ1lHeVBkUnVzUHM0OUF6YXdfbjFBMDU2anpLNGQ4aWR3UE8xb1oycnNxZjVOVG5iVXpiRUtReVkzc3BmRXRFUENBSVNSMXRPNnNneFZxb2dnZjlXWmh6QndNbjIta29NQnRB?oc=5",
-      "source": "Reuters",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1pjUFFIR2d4ckNHVjN3dW1Zb2dmQnVjWm91cWh6TEYtSGhISjFTME84Qms4ejVpN3hBY3VrbjFhejFCZG83dFNvYk5ZWFJwVV9kakxjSTJ1dS1OSF9yRWtBamRIZmFuQ1lHeVBkUnVzUHM0OUF6YXdfbjFBMDU2anpLNGQ4aWR3UE8xb1oycnNxZjVOVG5iVXpiRUtReVkzc3BmRXRFUENBSVNSMXRPNnNneFZxb2dnZjlXWmh6QndNbjIta29NQnRB?oc=5"
-      },
-      "published": "2026-12-12T08:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 5.595877939814814,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "crossLanguageReviewIds": [
-        "708afff0620e5a9edc93d830",
-        "0cf9e1f7f202b7f8c5d97bde",
-        "9915ebf4ab5576c8c365679a",
-        "838fcbde0ba048a07944866f",
-        "5d507ae058a74935a69232a8",
-        "9f048b987a8b167b0e2bb6ee",
-        "ddc6017b0c00a404196c94b8",
-        "80fbcc2d74c4405fbb3e5d94",
-        "213c74ddeef0c246c292f8aa",
-        "9c505b8f3f3a8bbf5b709cb1",
-        "6a9092b39079b4a6327957e1",
-        "75a52ec84bfea5fe595abe50",
-        "2bf90f363b440e23f07d280d",
-        "f9a4665a3b236080ddd36502",
-        "f9c9a8d101c4f5b818c1f2fa",
-        "3a1b1e2c3dfccd93694298bf",
-        "56aa4429425b8d137b93b214",
-        "fd565f63da16d0538fbe2412",
-        "f3b8594d5b2ba2e63a76273e",
-        "9675072c6c66ece3a3f5d077",
-        "bbc5159fcbda23d4f7938099",
-        "2943a85753244c23c6f30219",
-        "7ac175f8471481c64f1dccd3",
-        "6e2b08405a0b91fe2f63196d",
-        "28add31114912bf7bc7dfc56",
-        "7c11c6c3b2159e24e7bf5786",
-        "cad0dff3852f879fe9ea3665",
-        "d3232591ef549e1a8f2c1d5c",
-        "e37b8a9e5ac87a31bd8d929f",
-        "93d42a0080177bd21b29f995",
-        "a61bb184f66c4eb2f3a303ad",
-        "a93965e63347fbc36112a67e",
-        "7f59ab94d2049ad72caf2e40",
-        "d14fb1aad368500fa782d835",
-        "5ab0693f891166363d9e9327"
-      ]
-    },
-    {
-      "id": "d9a22cd80520652b1b86ede1",
-      "title": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5",
-      "source": "Haaretz",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5"
-      },
-      "published": "2026-12-12T06:55:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 5.505600162037036,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "b3a8cee4a45c6620f0d9e86b",
-      "title": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
-      "discoveryUrl": "https://www.dawn.com/news/2050600/ali-twins-strike-double-gold-as-pakistan-finish-runners-up-at-asian-mma-championships",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050600/ali-twins-strike-double-gold-as-pakistan-finish-runners-up-at-asian-mma-championships",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-11T18:54:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 4.505183495370369,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "crossLanguageReviewIds": [
-        "9c505b8f3f3a8bbf5b709cb1",
-        "886b4c37cd41b5e9fa5208cf",
-        "0e8ef2a065eaf89a8a769b7e"
-      ]
-    },
-    {
-      "id": "7fb92f21aecefba9ea1116cf",
-      "title": "DR Congo: US Demands Rwandan Troop Withdrawal, Calls on Kinshasa to Halt Drone Strikes - ChimpReports",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2FuZElxT3BLSEJDOVNtdVdIdWhhSWNGNTIybGhpeVI3YmlYWWJPY3lyUzM2S3c5Rm53U2ctaFpsMjNnZmt3RkJ3N09hSzVzYU9mODFoc0dlSEg0M0N6RWVjNWpQUjB6OUxqSXFXM2FCWlpaSHF1VDRrbDZ4YXEta0NjdDl1ODZDR0FzZ3p6M0tYMmIzcnM4aGFGejQwbzA5bDdjaFhvNEJoX25PWXJn?oc=5",
-      "source": "ChimpReports",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2FuZElxT3BLSEJDOVNtdVdIdWhhSWNGNTIybGhpeVI3YmlYWWJPY3lyUzM2S3c5Rm53U2ctaFpsMjNnZmt3RkJ3N09hSzVzYU9mODFoc0dlSEg0M0N6RWVjNWpQUjB6OUxqSXFXM2FCWlpaSHF1VDRrbDZ4YXEta0NjdDl1ODZDR0FzZ3p6M0tYMmIzcnM4aGFGejQwbzA5bDdjaFhvNEJoX25PWXJn?oc=5"
-      },
-      "published": "2026-12-10T05:32:46.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 1.3913871990740745,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "38dc524e72e2d5787d032ffd",
-      "title": "Oil And Gas Markets Adapt To Hormuz Disruption In 2026 - BernamaBiz",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LV3c2UGlibm5US0JVT3dCSnhzQUVxeS02TE02WEkya0hFNzdBQkNVRVNSeUxtaVhvZFlfSV90dVYxNVg4UGhLdTlYeDE3bkRSVVAtaQ?oc=5",
-      "source": "BernamaBiz",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LV3c2UGlibm5US0JVT3dCSnhzQUVxeS02TE02WEkya0hFNzdBQkNVRVNSeUxtaVhvZFlfSV90dVYxNVg4UGhLdTlYeDE3bkRSVVAtaQ?oc=5"
-      },
-      "published": "2026-12-10T05:20:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 1.3738177546296306,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "e704580a86cfdea52d24a442"
-      ]
-    },
-    {
-      "id": "9964449885bcdf1bfdeed340",
-      "title": "Russia Says Drone Strikes Hit Ukraine’s Grid and Ships - Военное дело",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3N2RnpzcjBSR2ZscVYzZl9XWEo3T2hDcHA5NjBhSW80U3Vmb3p0SlpfRU9sQW5BMTBtRUdqT2hxM3ZTYnlzVG5Ga3VaRE9iVjZiUGF0MUVFWFpDdlliYkNsVkJZMTc4eFVRWGFVeE1zZW9lb1ZxeVJpQnRlSUt1NTJ5bVJtd1dfT1ViUnc4enJBdDFFWnpqRjhIUQ?oc=5",
-      "source": "Военное дело",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3N2RnpzcjBSR2ZscVYzZl9XWEo3T2hDcHA5NjBhSW80U3Vmb3p0SlpfRU9sQW5BMTBtRUdqT2hxM3ZTYnlzVG5Ga3VaRE9iVjZiUGF0MUVFWFpDdlliYkNsVkJZMTc4eFVRWGFVeE1zZW9lb1ZxeVJpQnRlSUt1NTJ5bVJtd1dfT1ViUnc4enJBdDFFWnpqRjhIUQ?oc=5"
-      },
-      "published": "2026-12-10T05:00:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 1.345924236111113,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "5f5beb28afd32fef5477c193",
-      "title": "Houthis Strike Riyadh Tower Amid Saudi Oil Threats - Peradaban.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSGdHcVJHU3ZhT2M2dkJSVjhxMEd5WE5ocUxiYmV5dnV1Y2lkM0d4UWUwXzBJczh2UURYN0dWdGt6U25BVE5veVJUNFQyOWhJQzlHN2RtUTdyUG4tcU9YOUVZMmJZT0hkSm1r?oc=5",
-      "source": "Peradaban.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSGdHcVJHU3ZhT2M2dkJSVjhxMEd5WE5ocUxiYmV5dnV1Y2lkM0d4UWUwXzBJczh2UURYN0dWdGt6U25BVE5veVJUNFQyOWhJQzlHN2RtUTdyUG4tcU9YOUVZMmJZT0hkSm1r?oc=5"
-      },
-      "published": "2026-12-10T04:43:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 1.3234473842592571,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "02c359aebddb4adda3b343ee",
-      "title": "Houthis Strike Riyadh Kingdom Tower Amid Saudi Oil Threats - bsinews.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRVkxTVdMSFczRVVyUFZRcVRnSHR1RFI2Z3hmOVJBeE1wdXNMaHhIQUJOblpvd3h4ZGxDM180YnhvTl9ibUxCZV9pbGtaZWw2Mnc3LW9PNVZiZWRNNG80STEzNEdqQU5YUjJHZ0Eyd2Q3ZldKUTNqbXkzTDJFZnBxNEcyeVhPYVU?oc=5",
-      "source": "bsinews.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRVkxTVdMSFczRVVyUFZRcVRnSHR1RFI2Z3hmOVJBeE1wdXNMaHhIQUJOblpvd3h4ZGxDM180YnhvTl9ibUxCZV9pbGtaZWw2Mnc3LW9PNVZiZWRNNG80STEzNEdqQU5YUjJHZ0Eyd2Q3ZldKUTNqbXkzTDJFZnBxNEcyeVhPYVU?oc=5"
-      },
-      "published": "2026-12-10T04:32:33.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 41,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 1.307752939814815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
         "industry"
       ]
     }

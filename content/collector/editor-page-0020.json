@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50488584930",
+  "collectionRunId": "50494030343",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T12:43:18.153230+00:00",
+  "collectionObservedAt": "2026-12-19T13:39:53.367480+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T12:51:35.823Z",
+  "generated": "2026-12-19T13:42:37.389Z",
   "page": 20,
-  "pages": 1888,
+  "pages": 1892,
   "queue": [
     {
       "id": "80996703ddc916f271fd8fb2",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.718100162037036,
+        "timeliness": 18.647153842592594,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,13 +83,56 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.628609421296296,
+        "timeliness": 18.55766310185185,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "c6e522c4ff50b3fe805d35ae",
+      "title": "Two People Killed in Russian Drone Strike on Car in Poltava Region - Полтавська Хвиля | Новини Полтави",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXZaNDh2MlN4YV9fYXUwaE9VcHZ5Q0hhalBPVlFXWFFOUk03TFlUVE5SWWVXOUl4VTZCcjRfWjl0czdiOHR0aV83cTRBaG5RYUlqMmtIa3ZBWWhyTlpjU1Zjdmg2Vktxdi01bG1aUnI2ZmZrLWpOaV9fbC1fMWFKbUFiNDNuWEtxdWhuNjhuT2lHRUt4c1MtSG54UFlxLWZRc2hKRlh5Q1JiMlVxN2RNZA?oc=5",
+      "source": "Полтавська Хвиля | Новини Полтави",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXZaNDh2MlN4YV9fYXUwaE9VcHZ5Q0hhalBPVlFXWFFOUk03TFlUVE5SWWVXOUl4VTZCcjRfWjl0czdiOHR0aV83cTRBaG5RYUlqMmtIa3ZBWWhyTlpjU1Zjdmg2Vktxdi01bG1aUnI2ZmZrLWpOaV9fbC1fMWFKbUFiNDNuWEtxdWhuNjhuT2lHRUt4c1MtSG54UFlxLWZRc2hKRlh5Q1JiMlVxN2RNZA?oc=5"
+      },
+      "published": "2026-12-16T18:57:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 14.437593657407408,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -126,7 +169,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.379859421296295,
+        "timeliness": 14.308913101851854,
         "focus": 10,
         "sourceReliability": null
       },
@@ -177,7 +220,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.296618680555557,
+        "timeliness": 14.225672361111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -228,7 +271,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.296526087962963,
+        "timeliness": 14.225579768518518,
         "focus": 10,
         "sourceReliability": null
       },
@@ -279,7 +322,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 14.25432701388889,
+        "timeliness": 14.183380694444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -322,7 +365,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.211340902777778,
+        "timeliness": 14.140394583333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -365,7 +408,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.162961273148149,
+        "timeliness": 14.092014953703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -408,7 +451,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.118192754629629,
+        "timeliness": 14.047246435185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -457,7 +500,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.866734421296297,
+        "timeliness": 13.795788101851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -506,7 +549,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.595877939814816,
+        "timeliness": 13.52493162037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -514,6 +557,48 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "f7142c8ea5015478bf8240c2",
+      "title": "British intel warns of rising Russian hybrid warfare across Europe: ‘Espionage, sabotage, assassinations’ - The Week",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYXBRZkRHWTUxeVlDSmM5Qk0zOXc2UFl1RE1CSlpJRHVDRVRSS2w3akRMMWIxQ0JKd2FGc2lBZGluNDBoa05OZk42Qm5pSnlmQUxZeTBnUWZOZ2kxRFBwVmxzSW9PX2pMYV94NW1pNGlacW85T2FnWTBNRHBJc0lCemtQTUVSZ3d5U09MbVVqRDM1d3JuTmMyZVh3UXdRc1JVNGpUTmVEbmtOQTlYYkd0V2F0NF9SSWYtQXUtUW5yTUNJck94ZzVhY1Fhbm50UnlUV210SWpRQmZtYjhHTHJmMW5Oa3TSAeoBQVVfeXFMTXp3Wm1wT1ZfcjF6R1NZMDdtYl9NN0RGRkY2V0tsMDJQTkRpQlUyQ0I0cE5uOFdvcEVqYkduMmE5bjN2TG5OQVktOV9Odkc3SEZ0WC1mdzBQX3kxamtTX0o4Rm16cFphRUV2bGpMa1Z0cmZZcGJyOWQ2b3kxNTB3M2N0Uld0TVE4dGpnUmFaLWsxNkNaR3RqQzNOekJoWXpuYTdSaG96SFkwdGpxczJBWHpzNUtkSkpZMWtDLVVTcTZXSU9tSGJ3dTYteVhKbC1sTzdGdEJ1dGRMMlhjdjQ5ay1Rd2hCUmZrV2NR?oc=5",
+      "source": "The Week",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYXBRZkRHWTUxeVlDSmM5Qk0zOXc2UFl1RE1CSlpJRHVDRVRSS2w3akRMMWIxQ0JKd2FGc2lBZGluNDBoa05OZk42Qm5pSnlmQUxZeTBnUWZOZ2kxRFBwVmxzSW9PX2pMYV94NW1pNGlacW85T2FnWTBNRHBJc0lCemtQTUVSZ3d5U09MbVVqRDM1d3JuTmMyZVh3UXdRc1JVNGpUTmVEbmtOQTlYYkd0V2F0NF9SSWYtQXUtUW5yTUNJck94ZzVhY1Fhbm50UnlUV210SWpRQmZtYjhHTHJmMW5Oa3TSAeoBQVVfeXFMTXp3Wm1wT1ZfcjF6R1NZMDdtYl9NN0RGRkY2V0tsMDJQTkRpQlUyQ0I0cE5uOFdvcEVqYkduMmE5bjN2TG5OQVktOV9Odkc3SEZ0WC1mdzBQX3kxamtTX0o4Rm16cFphRUV2bGpMa1Z0cmZZcGJyOWQ2b3kxNTB3M2N0Uld0TVE4dGpnUmFaLWsxNkNaR3RqQzNOekJoWXpuYTdSaG96SFkwdGpxczJBWHpzNUtkSkpZMWtDLVVTcTZXSU9tSGJ3dTYteVhKbC1sTzdGdEJ1dGRMMlhjdjQ5ay1Rd2hCUmZrV2NR?oc=5"
+      },
+      "published": "2026-12-14T06:53:39.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 9.432778842592592,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
       ]
     },
     {
@@ -549,7 +634,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.182868680555554,
+        "timeliness": 18.111922361111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -576,7 +661,7 @@
       "score": 63,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -592,7 +677,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 18.001688125,
+        "timeliness": 17.930741805555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -633,7 +718,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.92541497685185,
+        "timeliness": 17.85446865740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -676,7 +761,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.866711273148148,
+        "timeliness": 17.795764953703703,
         "focus": 0,
         "sourceReliability": null
       },
@@ -717,7 +802,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.85421127314815,
+        "timeliness": 17.783264953703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -815,7 +900,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.036641828703704,
+        "timeliness": 12.965695509259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -858,7 +943,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.805345532407408,
+        "timeliness": 12.734399212962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -866,98 +951,6 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "dbc9ae778c08db3facb0ca3e",
-      "title": "Tanker attacked at Iraqi port after strikes in Strait of Hormuz - TradeWinds News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM0VKOGNDVGdSVDl4N1J4X2Faby1IcFMyVEFibGN4LV8tRVdSN1k5Ykh1c2RwR0dBU1lwMUJXR0dIUmttOFBCQnRlZkJhTGhHcVgyX3RtT0ppbVVqUVIzcUZ0QzNwSW9MdWpjZkFBVU1QSnV5UmEwM0Q3YmxzTk1LZnJ6SWRmS2szU1pON25VTlRxTmREYWVuckJyRkJEem1pcVctMFNLYkYySmpNY1NOMjJsN0R4SUc3?oc=5",
-      "source": "TradeWinds News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM0VKOGNDVGdSVDl4N1J4X2Faby1IcFMyVEFibGN4LV8tRVdSN1k5Ykh1c2RwR0dBU1lwMUJXR0dIUmttOFBCQnRlZkJhTGhHcVgyX3RtT0ppbVVqUVIzcUZ0QzNwSW9MdWpjZkFBVU1QSnV5UmEwM0Q3YmxzTk1LZnJ6SWRmS2szU1pON25VTlRxTmREYWVuckJyRkJEem1pcVctMFNLYkYySmpNY1NOMjJsN0R4SUc3?oc=5"
-      },
-      "published": "2026-12-15T19:51:46.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 12.584442754629631,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "b9df0cec0f563dc5a0913516",
-      "title": "Russian forces launched missile strikes on Dnipro in evening and attack railroad with drone - Regional Military Administration - ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWTVzc2U5M3VkUDJBUGJEV1RLQ1AyZEE5Y2JCb0Z3SHBqSEJCZVRaTFNrV0NpWFd4N29jc3NmS004ZkMzNWZTZXp3MWtPTWZ4SUczZk9nVjF0dk4tTTR6dEZxVFZBQ05mVVlCU18tWFBXTmRyTjZHV1JMVkI1aTczb2xLczFGQk94bnd5UTBpdGhTb0dEUnI3VzB0bDBSR1QxVW12UmROSDlOQzRHZFJmZXIwTHc0aTl2LXZib1U3WTU2R3VJbzV2R1QyVTdjY0HSAdQBQVVfeXFMTVdwSDJzNmFaOU5KcFhLaDh1aHZGT09lMF9LM1FUVk1UMU1hQ2JHVnptNnlBQWVKa3ZodWhEd0h5QTdhdjVTaGxFb0lTYTJFQ1lVM1ZQN0JTdGZ1bHVmVklPTkpLM0JCeGc5anpBOGlmQjJSOXBrRlNsSWdHaDVaemtCZ0JwbVk0ZGVobm9xQzlNeHZ4YTdOeWV2d1FjZzVSV1FTZ2VUbFJERzdBdjY3Vkk1Z2NTZV95WmtYNWJTZm5FbzhWV2dVWFVCRmtLcHZCM1haV20?oc=5",
-      "source": "ukranews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWTVzc2U5M3VkUDJBUGJEV1RLQ1AyZEE5Y2JCb0Z3SHBqSEJCZVRaTFNrV0NpWFd4N29jc3NmS004ZkMzNWZTZXp3MWtPTWZ4SUczZk9nVjF0dk4tTTR6dEZxVFZBQ05mVVlCU18tWFBXTmRyTjZHV1JMVkI1aTczb2xLczFGQk94bnd5UTBpdGhTb0dEUnI3VzB0bDBSR1QxVW12UmROSDlOQzRHZFJmZXIwTHc0aTl2LXZib1U3WTU2R3VJbzV2R1QyVTdjY0HSAdQBQVVfeXFMTVdwSDJzNmFaOU5KcFhLaDh1aHZGT09lMF9LM1FUVk1UMU1hQ2JHVnptNnlBQWVKa3ZodWhEd0h5QTdhdjVTaGxFb0lTYTJFQ1lVM1ZQN0JTdGZ1bHVmVklPTkpLM0JCeGc5anpBOGlmQjJSOXBrRlNsSWdHaDVaemtCZ0JwbVk0ZGVobm9xQzlNeHZ4YTdOeWV2d1FjZzVSV1FTZ2VUbFJERzdBdjY3Vkk1Z2NTZV95WmtYNWJTZm5FbzhWV2dVWFVCRmtLcHZCM1haV20?oc=5"
-      },
-      "published": "2026-12-15T19:42:59.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 12.572243680555555,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "14380121ec5d3ef8d04d2ed0"
-      ],
-      "similarHeadlineIds": [
-        "14380121ec5d3ef8d04d2ed0"
       ]
     }
   ]
