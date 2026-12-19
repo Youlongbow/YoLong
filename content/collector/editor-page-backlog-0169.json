@@ -1,13 +1,547 @@
 {
-  "collectionRunId": "50536094205",
+  "collectionRunId": "50555759477",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T20:32:48.267773+00:00",
+  "collectionObservedAt": "2026-12-19T23:51:31.847430+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T22:05:18.329Z",
+  "generated": "2026-12-19T23:56:49.038Z",
   "cohort": "backlog",
   "page": 169,
-  "pages": 1653,
+  "pages": 1658,
   "queue": [
+    {
+      "id": "3280f865c54d81f706ebdef0",
+      "title": "Colombia president says his helicopter targeted in drone attack - The Guardian",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5",
+      "source": "The Guardian",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5"
+      },
+      "published": "2026-12-10T05:57:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0.5012832870370367,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "6ee53eb06a16cedcdddbc9bc",
+      "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+      "discoveryUrl": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049440/israeli-military-kills-chief-of-hamass-armed-wing-in-gaza-strike",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-06T17:59:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "673507b4077fdf35854e2199",
+      "title": "Karachi commuters face traffic diversions, road closures for Sindh Culture Day rallies",
+      "discoveryUrl": "https://www.dawn.com/news/2049412/karachi-commuters-face-traffic-diversions-road-closures-for-sindh-culture-day-rallies",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049412/karachi-commuters-face-traffic-diversions-road-closures-for-sindh-culture-day-rallies",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-06T09:11:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "8a75f8f317dfed6dc6f59b68",
+      "title": "JUI-F protests across Sindh, threatens nationwide blockades from Dec 7",
+      "discoveryUrl": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048606/jui-f-protests-across-sindh-threatens-nationwide-blockades-from-dec-7",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T05:45:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "5c59c499ba8d13bb049385e2",
+      "title": "At least 13 killed, 7 injured in armed attack in Colombia - Pajhwok Afghan News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkdyWkJWU0ZDU3E1V0NscWt3VlNMLWRUbl9JWi1Fd2RTNWM1M0hmQ215SmJnejhsT3lvUFpSVlB0YWhQcFFpUld3dFRkNENwNDE4VEhLUDVGQ1UxTVNEbS15b1BfQ0pOclp0bHdvVWNkZHN4cEtKUnRMTmNONlJuSkNzT1drSmJKWlZVMGw1dWktQQ?oc=5",
+      "source": "Pajhwok Afghan News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkdyWkJWU0ZDU3E1V0NscWt3VlNMLWRUbl9JWi1Fd2RTNWM1M0hmQ215SmJnejhsT3lvUFpSVlB0YWhQcFFpUld3dFRkNENwNDE4VEhLUDVGQ1UxTVNEbS15b1BfQ0pOclp0bHdvVWNkZHN4cEtKUnRMTmNONlJuSkNzT1drSmJKWlZVMGw1dWktQQ?oc=5"
+      },
+      "published": "2026-12-15T05:18:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.447463842592592,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "9a257bb3b32916679280c591",
+      "title": "Yemen says Saudi Arabia carried out 174 attacks in 24 hours - ABNA English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSFpfZDhrajhSRDlsYjExNTJEVVpXSlJ4VmU2ejVZaDdhR2FfWGlUbEx2dHNoMzJUZUNPY0EtV216VzVVRk9aWG01aVpnTmxMOURmSllhd0ltWUd1Q1ZWU0R2U0tnMWU2YUdHUTZjWG5KcllwNy1rVHpzSThOWWx4bjFSRVlkbXNMZ051bTc3QzJwMnIzcFNLbDVB?oc=5",
+      "source": "ABNA English",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSFpfZDhrajhSRDlsYjExNTJEVVpXSlJ4VmU2ejVZaDdhR2FfWGlUbEx2dHNoMzJUZUNPY0EtV216VzVVRk9aWG01aVpnTmxMOURmSllhd0ltWUd1Q1ZWU0R2U0tnMWU2YUdHUTZjWG5KcllwNy1rVHpzSThOWWx4bjFSRVlkbXNMZ051bTc3QzJwMnIzcFNLbDVB?oc=5"
+      },
+      "published": "2026-12-15T05:17:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.445727731481481,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "be1fd5c012e75b83a8198c02",
+      "title": "Australian supermarket giant says supplies disrupted after cyberattack - Free Malaysia Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHloUTQ3ZThsWjR5Nno0Zl9ZWFhoejNENnZfd3JncHRnVDF2VHljdHhEdXBNNS1lWUU0cEJsUzdleHpTQ3QzR05IcWZidmhKR19EYXowdXo2My11eXVLS2JXbW9uWmlfSTlXMVFCV0JJdmFuTjVpMzF4S05VemVqbVFMZUdKRFhOcFpXZ1E3dG5hWjFqWWpFOHpOWGtBcmJBNWdpWjUxLTJwMmtEYjNSNWltUDdrdUpqdmJyWElMSHBHTW9NQnpIYVJSekwwQQ?oc=5",
+      "source": "Free Malaysia Today",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHloUTQ3ZThsWjR5Nno0Zl9ZWFhoejNENnZfd3JncHRnVDF2VHljdHhEdXBNNS1lWUU0cEJsUzdleHpTQ3QzR05IcWZidmhKR19EYXowdXo2My11eXVLS2JXbW9uWmlfSTlXMVFCV0JJdmFuTjVpMzF4S05VemVqbVFMZUdKRFhOcFpXZ1E3dG5hWjFqWWpFOHpOWGtBcmJBNWdpWjUxLTJwMmtEYjNSNWltUDdrdUpqdmJyWElMSHBHTW9NQnpIYVJSekwwQQ?oc=5"
+      },
+      "published": "2026-12-15T05:11:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.438204583333333,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "2a2948ba8f6111b23cb14abc",
+      "title": "Should Australians stock up on food and water because of cyber attacks? What officials advise - Nacionale",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTY2SUlscHFEU2QtZHFISndiYnExWjI1R1J3b0pTT2tCT05zMEpJeEt2czZwS0xwT3pNQWlQSjhyVk5TV0JVN3o1cXAxZ0hGTVZkLThCYnZCZ0swVDd1d1FtT2tEUTB4YVRpblM3WEJVMzRvVnJ0UWlfbVRuOExfMzdfUk1SUlFwWUpPMnR6ZTJIWDAtV2Z1SXdySU9WcE1TMzFmSE1heDVQWUxnLUdqNU1Ec0lNWG52c0xpNTVLWDFlejg2OUE?oc=5",
+      "source": "Nacionale",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTY2SUlscHFEU2QtZHFISndiYnExWjI1R1J3b0pTT2tCT05zMEpJeEt2czZwS0xwT3pNQWlQSjhyVk5TV0JVN3o1cXAxZ0hGTVZkLThCYnZCZ0swVDd1d1FtT2tEUTB4YVRpblM3WEJVMzRvVnJ0UWlfbVRuOExfMzdfUk1SUlFwWUpPMnR6ZTJIWDAtV2Z1SXdySU9WcE1TMzFmSE1heDVQWUxnLUdqNU1Ec0lNWG52c0xpNTVLWDFlejg2OUE?oc=5"
+      },
+      "published": "2026-12-15T05:03:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.426931435185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "similarHeadlineIds": [
+        "3db8f344589672d40fba6d73"
+      ]
+    },
+    {
+      "id": "ce9654ed59658cd927fe097f",
+      "title": "Canberra’s political football: Hanson’s attack on PNG chiefs tax deal tests strategic trust - Islands Business",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYXNUMnowckJLaEg2WnlidVVxaWphLXUtZ0RRMmJYV1V2T3BDZlIyVk10eUNJUEp3VGI3cWJsNHFFV1ExelFzb01Sek1BNEZJUFhjQTRxNHk3TUU0VmNXaE95RXhwdWVITlFnQ1BFVkRveDE4bEg0X0RtaEhmNG9HMlQtdWhFYU9yN0txT1BLSTFia0x5WUFrZXBzY2dOdjBzTzBnaTFMaVU3dWxkRUF0QkVJc3lnM3RjTzI5elJoMjVUd0J5OHow?oc=5",
+      "source": "Islands Business",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYXNUMnowckJLaEg2WnlidVVxaWphLXUtZ0RRMmJYV1V2T3BDZlIyVk10eUNJUEp3VGI3cWJsNHFFV1ExelFzb01Sek1BNEZJUFhjQTRxNHk3TUU0VmNXaE95RXhwdWVITlFnQ1BFVkRveDE4bEg0X0RtaEhmNG9HMlQtdWhFYU9yN0txT1BLSTFia0x5WUFrZXBzY2dOdjBzTzBnaTFMaVU3dWxkRUF0QkVJc3lnM3RjTzI5elJoMjVUd0J5OHow?oc=5"
+      },
+      "published": "2026-12-15T04:19:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.36586662037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "33221bc5400872dfd11ed180",
+      "title": "前线共记录到152起交火事件，其中波克罗夫斯克方向的袭击最多—— 总参谋部 - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0JJUHpQNVlwUXBybFRkRkF2V3FaODRPN3ZSYWd6eHU3bE0yamFMZ2x4UDZaV0JuNTZxQUFIallKMU5HRHJPZXBjblpWUkdGYU0tV2x5d0RfZkZzaXlTU0IzQngwOVZfV2dlcjcxQVRGZGRCOHp3N19YWW9pQnlyT3VkVVdXYUlHWGJST2I2dzhiRGZwV202bV9DNDNpalJjLS1MclQ4SEJ1WW9fbkd2dGR5M0p1SUkycVE?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0JJUHpQNVlwUXBybFRkRkF2V3FaODRPN3ZSYWd6eHU3bE0yamFMZ2x4UDZaV0JuNTZxQUFIallKMU5HRHJPZXBjblpWUkdGYU0tV2x5d0RfZkZzaXlTU0IzQngwOVZfV2dlcjcxQVRGZGRCOHp3N19YWW9pQnlyT3VkVVdXYUlHWGJST2I2dzhiRGZwV202bV9DNDNpalJjLS1MclQ4SEJ1WW9fbkd2dGR5M0p1SUkycVE?oc=5"
+      },
+      "published": "2026-12-15T03:31:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.29850550925926,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "480c12cc222d0049e271c549",
+      "title": "沙特主导联军称挫败胡塞武装针对利雅得的袭击企图 - 凤凰网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aMG5fQzh2dXgxeTV5elkzc2U5eTV4Rk9idkMtc3BzejJ6Y0ZIRHNUd0RWOUxNb19vc3hUbWdheUxOZzBZM0doQjgwNA?oc=5",
+      "source": "凤凰网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aMG5fQzh2dXgxeTV5elkzc2U5eTV4Rk9idkMtc3BzejJ6Y0ZIRHNUd0RWOUxNb19vc3hUbWdheUxOZzBZM0doQjgwNA?oc=5"
+      },
+      "published": "2026-12-15T03:28:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.295542546296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "59df797da0dd4d457db37130",
+      "title": "Is It Time For A Royal Commission Into Cyber Attacks And Australia’s Dependence On Microsoft - ChannelNews.com.au",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWZyYjFMcjFhNVhaUHZxZUVYUnYtenZGSDZOS0VDaDVSd0t1N0tUdEtFMHdLcnNiLVd2NFk1M0ZHZnBBSEl6N3pMcUctOE4wRVNLM2hTRE91ZEpia284SUlmd3FDLTM3dVpPSkNrV2dEbno0RHR5NndwMzFlUEkxWTZQbzgyZjZrSk1VXy1tc01OTkpLMUN6TUxmdjVBUVlBSmw5aHZDMmNzYzJtc2RINGFyMHZxVUFOaE9JZzhwTWs?oc=5",
+      "source": "ChannelNews.com.au",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWZyYjFMcjFhNVhaUHZxZUVYUnYtenZGSDZOS0VDaDVSd0t1N0tUdEtFMHdLcnNiLVd2NFk1M0ZHZnBBSEl6N3pMcUctOE4wRVNLM2hTRE91ZEpia284SUlmd3FDLTM3dVpPSkNrV2dEbno0RHR5NndwMzFlUEkxWTZQbzgyZjZrSk1VXy1tc01OTkpLMUN6TUxmdjVBUVlBSmw5aHZDMmNzYzJtc2RINGFyMHZxVUFOaE9JZzhwTWs?oc=5"
+      },
+      "published": "2026-12-15T03:22:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.28649162037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "35862bd49666c0b0328d4e1e",
+      "title": "Mohammed, be safe: Trump backs Saudi prince amid Houthi attacks - The Siasat Daily",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM01iTnRzZEZ0aDNZWkw3TlJFczRBTnFSLWh6NDlWdnd4R0ZPRXp4YU81amdDajJteVBYSTExU01zX2NsYUlick5BYk16ak43M1R1aUJzVFBoalc4Xzc2emhkUklqUVhheXRPeHdzUlJ4c3J5Q3lzX2JYUnRDSnpmX29KeGFUSEdhNTBZR3UtYXpkNXZzMmR2ONIBngFBVV95cUxQSDZzdm81RkdqS29OWUNmVmtnQ2F3eVUyV24yNVFwbXY2cU84UkYxWG1RTU1LbExWR01hY0N6b1F0X05BcGZXaVFJTnBUVFRMOW1WbHZTUmtrYnYtZ0w2NFJvVUhROUZoSjU2elZoal9RZGxyTms0N1BtUktac0dHcmdIc0o5NV9QS2loU3FLemJEaXNNd0x6YXFndkJpUQ?oc=5",
+      "source": "The Siasat Daily",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM01iTnRzZEZ0aDNZWkw3TlJFczRBTnFSLWh6NDlWdnd4R0ZPRXp4YU81amdDajJteVBYSTExU01zX2NsYUlick5BYk16ak43M1R1aUJzVFBoalc4Xzc2emhkUklqUVhheXRPeHdzUlJ4c3J5Q3lzX2JYUnRDSnpmX29KeGFUSEdhNTBZR3UtYXpkNXZzMmR2ONIBngFBVV95cUxQSDZzdm81RkdqS29OWUNmVmtnQ2F3eVUyV24yNVFwbXY2cU84UkYxWG1RTU1LbExWR01hY0N6b1F0X05BcGZXaVFJTnBUVFRMOW1WbHZTUmtrYnYtZ0w2NFJvVUhROUZoSjU2elZoal9RZGxyTms0N1BtUktac0dHcmdIc0o5NV9QS2loU3FLemJEaXNNd0x6YXFndkJpUQ?oc=5"
+      },
+      "published": "2026-12-15T02:55:49.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.249639768518518,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
     {
       "id": "5bce5cca39ca7e487cc47478",
       "title": "在苏姆州，一名男子因俄罗斯联邦的袭击丧生，一名13 岁女孩遭受严重烧伤 - UA.NEWS",
@@ -41,7 +575,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.39509150462963,
+        "timeliness": 10.240172175925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -81,7 +615,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.391827615740741,
+        "timeliness": 10.236908287037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -122,7 +656,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.365924837962963,
+        "timeliness": 10.211005509259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -163,7 +697,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.365924837962963,
+        "timeliness": 10.211005509259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -204,7 +738,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.327035949074075,
+        "timeliness": 10.17211662037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -245,7 +779,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.32009150462963,
+        "timeliness": 10.165172175925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -286,537 +820,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.297869282407406,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "d024b439b882c14d3e5553db",
-      "title": "沙特联军称挫败胡塞武装对利雅得袭击企图 费萨利亚塔附近冒浓烟_天维新闻频道 - Skykiwi.com - SKYKIWI",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aMnkxVFpOVkFTX3oyRWdiWlAwWlRKSXowbmVQQ29SSWJRN0tMM2JnR3B1YUpSMF9vd01WT0JLZ2Y0djV4S2U5YUZhZUFLemRvWnVHNGFZNjlhR3pGNnNZaWtEQWFnTWFIWHJTMw?oc=5",
-      "source": "SKYKIWI",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aMnkxVFpOVkFTX3oyRWdiWlAwWlRKSXowbmVQQ29SSWJRN0tMM2JnR3B1YUpSMF9vd01WT0JLZ2Y0djV4S2U5YUZhZUFLemRvWnVHNGFZNjlhR3pGNnNZaWtEQWFnTWFIWHJTMw?oc=5"
-      },
-      "published": "2026-12-15T00:04:21.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.166410949074073,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "efeecd066870ba7b159801a7",
-      "title": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
-      "discoveryUrl": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-15T00:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.160369282407407,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "853161a6dff4da40ade82436",
-      "title": "俄罗斯昨晚多次袭击了敖德萨的基础设施 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPanBtU3I4eE9oSlNSdWFQVm82V2RDZXNEZHFMZHFqbWFacFp1ZkxzTW9HUUQ2Ylg0LXRBVHRVVFpHTFlYeHp2eEp0cmwxaElZT0FKa2YzYVZfNE10LXRLbUY3TC16Y3VPV2U4eFVNT2pKSnBjWW9TLXZfTjZfZjdXS2tWUnRMcXFJVFkzeFp3?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPanBtU3I4eE9oSlNSdWFQVm82V2RDZXNEZHFMZHFqbWFacFp1ZkxzTW9HUUQ2Ylg0LXRBVHRVVFpHTFlYeHp2eEp0cmwxaElZT0FKa2YzYVZfNE10LXRLbUY3TC16Y3VPV2U4eFVNT2pKSnBjWW9TLXZfTjZfZjdXS2tWUnRMcXFJVFkzeFp3?oc=5"
-      },
-      "published": "2026-12-14T23:39:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.13120261574074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "bdc1d33e703ee6a2117b2a39",
-      "title": "以色列新政府上台谋求改观国际形象 持续袭击加沙引多方谴责 - 四川在线",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zNmotQllRdjJTSzEtTmpXWGxKM2Y4bm1STkhMbV9EaHRDa1A4MUFkeWs2dHJteGtUdjc4OFpqSExYXzk4YmpwMjM5eWNXVWtSTEZUa2FlY1VRcHh0NGIyWQ?oc=5",
-      "source": "四川在线",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zNmotQllRdjJTSzEtTmpXWGxKM2Y4bm1STkhMbV9EaHRDa1A4MUFkeWs2dHJteGtUdjc4OFpqSExYXzk4YmpwMjM5eWNXVWtSTEZUa2FlY1VRcHh0NGIyWQ?oc=5"
-      },
-      "published": "2026-12-14T22:48:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.060485023148148,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "65911f0e3025eec1343a969d",
-      "title": "以色列新政府上台谋求改观国际形象 持续袭击加沙引多方谴责 - 新蓝网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FejBldjVhaV85ZXJvSG1QbzZxME5UTUJtdjNJbTRfTHhQNDhjelBZdEtjQjk4dXZqUEdyWW0tdEJPV3o3elJCRVRDMXJYdVk?oc=5",
-      "source": "新蓝网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FejBldjVhaV85ZXJvSG1QbzZxME5UTUJtdjNJbTRfTHhQNDhjelBZdEtjQjk4dXZqUEdyWW0tdEJPV3o3elJCRVRDMXJYdVk?oc=5"
-      },
-      "published": "2026-12-14T22:31:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.036758171296297,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "2607cbec6912b0a0fe3d18cd",
-      "title": "Colombia pipelines attacked near Venezuela border - IntelliNews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRlJ2UmYtTzN5MkpFRzlhbXIwQjVJVmlaaUZ0bURUSHEzUXRmRmpra0N5TVF0aERIdllOOFBoMHdXMlB4dmkyaFN2bmdubmY1ZnN1NldtQmJLSXRDajlCSmVlb19OLWxQNEtmM2ptd1l4VmQ3eWpQaUR6Sk56ZjNRc04tN2I?oc=5",
-      "source": "IntelliNews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRlJ2UmYtTzN5MkpFRzlhbXIwQjVJVmlaaUZ0bURUSHEzUXRmRmpra0N5TVF0aERIdllOOFBoMHdXMlB4dmkyaFN2bmdubmY1ZnN1NldtQmJLSXRDajlCSmVlb19OLWxQNEtmM2ptd1l4VmQ3eWpQaUR6Sk56ZjNRc04tN2I?oc=5"
-      },
-      "published": "2026-12-14T22:06:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 10.003054467592593,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "ff4ea5719d78eccc5850fd06",
-      "title": "Al-Koni, Al-Mukhtar and Al-Zadma Discuss Developments in Libya’s Political Scene and Implications of Benghazi Attack with Russian Ambassador - وكالة الأنباء الليبية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sc2IzbGp2X1ptODRUU3pLbmtFQ2RMekYzOTBic0lRZ2xjY0U3amxvTWtEYklyWnpuT01faXZLQW93OHVFM055ZEdTeHdFWUs5dzBONE5IUEtGQQ?oc=5",
-      "source": "وكالة الأنباء الليبية",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sc2IzbGp2X1ptODRUU3pLbmtFQ2RMekYzOTBic0lRZ2xjY0U3amxvTWtEYklyWnpuT01faXZLQW93OHVFM055ZEdTeHdFWUs5dzBONE5IUEtGQQ?oc=5"
-      },
-      "published": "2026-12-14T21:55:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.987660949074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "9593e26d7f460251f5d12524",
-      "title": "How do the Houthis keep attacking Saudi Arabia?",
-      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-14T21:26:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.946480393518518,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "51e1d885ba4864684652c6b8",
-      "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy - NBC News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw?oc=5",
-      "source": "NBC News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw?oc=5"
-      },
-      "published": "2026-12-14T21:15:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.931364652777779,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "ab3f153dafab0efa8471567e",
-      "title": "沙特利雅市传出爆炸声 费萨利亚塔附近冒烟 联军称挫败胡塞袭击 - 香港電台",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk5Sd3ZRcFhraWhuOWNUWm9ESVZmNW5ORXFvZmkyNklJaXhrZVBOcUVIS28yVmVFaDc5SGVaYVdKSi1VSFpKV084Qll5eXBtTHM4NTM2R3JLQ2tsRGZQRGFfZEZ3bXRNcjNrWXZFbi16YllKOTFBSTZVb05UdF9GRURpRFNCb1RVeDdnWGRUaHF4bGhqX0ZnRmRDWXdWWlhPSUFB?oc=5",
-      "source": "香港電台",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk5Sd3ZRcFhraWhuOWNUWm9ESVZmNW5ORXFvZmkyNklJaXhrZVBOcUVIS28yVmVFaDc5SGVaYVdKSi1VSFpKV084Qll5eXBtTHM4NTM2R3JLQ2tsRGZQRGFfZEZ3bXRNcjNrWXZFbi16YllKOTFBSTZVb05UdF9GRURpRFNCb1RVeDdnWGRUaHF4bGhqX0ZnRmRDWXdWWlhPSUFB?oc=5"
-      },
-      "published": "2026-12-14T21:08:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.921480393518518,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "48dcdc3e1a3270d716e3d770",
-      "title": "Cyber-attacks are disrupting Australian businesses. Should you be stockpiling food and withdrawing cash? - The Guardian",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWw1WFc0dDl4VzFvRkR5Rk5sUVJVX2d2MXRDZWFEM0YxRVZkNWppYlFZN3kxblFFZUluX09NVGxyLTF2RC1KTjRqdFdmaXBPbHBDamVEbjhrT3ZLamNKZXVqQTdJRVV6ckw0OEdCN3cwR2RVb0VDa0t5RUlTeGFuX21jaERNa1lhY2FiSkN1MkFZSkxSM28xOWpVT3FrSVRGMVQzSHV0d1NzT1g5SDRfSUtHcHQxS1RldVBEdXo2ZXZYdw?oc=5",
-      "source": "The Guardian",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWw1WFc0dDl4VzFvRkR5Rk5sUVJVX2d2MXRDZWFEM0YxRVZkNWppYlFZN3kxblFFZUluX09NVGxyLTF2RC1KTjRqdFdmaXBPbHBDamVEbjhrT3ZLamNKZXVqQTdJRVV6ckw0OEdCN3cwR2RVb0VDa0t5RUlTeGFuX21jaERNa1lhY2FiSkN1MkFZSkxSM28xOWpVT3FrSVRGMVQzSHV0d1NzT1g5SDRfSUtHcHQxS1RldVBEdXo2ZXZYdw?oc=5"
-      },
-      "published": "2026-12-14T21:03:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.914535949074073,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "2ba3666abfbb912d5418f846",
-      "title": "Iran’s attack in Kuwait heightens tensions in the Gulf - Inspenet",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lOEZXNnVRaFQxdmVTRDhCQmpEaVNGNU81Y2tBTnl1RldaUU42TWlMQlpZUnpfcUh1SFFlNjFtWmlqSFByODJ5a0x0UF95ZkR2b2ZWZmY0VE1RWVZ6aUxlUkpEcFNjSF9wV0w5WUpCT3EybmFWR2VJ?oc=5",
-      "source": "Inspenet",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lOEZXNnVRaFQxdmVTRDhCQmpEaVNGNU81Y2tBTnl1RldaUU42TWlMQlpZUnpfcUh1SFFlNjFtWmlqSFByODJ5a0x0UF95ZkR2b2ZWZmY0VE1RWVZ6aUxlUkpEcFNjSF9wV0w5WUpCT3EybmFWR2VJ?oc=5"
-      },
-      "published": "2026-12-14T20:50:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.896989652777778,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "27eef5a0240089f34b1ce4f0",
-      "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-14T20:17:31.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.851364652777777,
+        "timeliness": 10.142949953703704,
         "focus": 0,
         "sourceReliability": null
       },

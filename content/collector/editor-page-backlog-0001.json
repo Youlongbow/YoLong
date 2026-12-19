@@ -1,13 +1,60 @@
 {
-  "collectionRunId": "50536094205",
+  "collectionRunId": "50555759477",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T20:32:48.267773+00:00",
+  "collectionObservedAt": "2026-12-19T23:51:31.847430+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T22:05:18.329Z",
+  "generated": "2026-12-19T23:56:49.038Z",
   "cohort": "backlog",
   "page": 1,
-  "pages": 1653,
+  "pages": 1658,
   "queue": [
+    {
+      "id": "4e7e31801d6507500079600c",
+      "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-16T23:52:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 79,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 13.995357361111111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "a406c79edb1b0df564b163fa",
+        "6611d64bb7555ede58313b0d",
+        "974a7b5546272ce32593c1ef"
+      ]
+    },
     {
       "id": "33fa8987b603a5a247ad7668",
       "title": "Pakistan under attack again! 10 civilians killed days after Reko Diq mining project strike - Indiablooms",
@@ -22,7 +69,7 @@
       "published": "2026-12-16T04:35:26.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 78,
+      "score": 77,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -41,7 +88,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 12.542915578703703,
+        "timeliness": 12.38799625,
         "focus": 15,
         "sourceReliability": null
       },
@@ -65,9 +112,9 @@
         "fce4bbfe0edbaf1c1406b87e",
         "bc0a8317d53a943206edcc34",
         "787a5c8a61dd578d5f3be97a",
-        "c0a802adb4ba62f2b6fcebb7",
         "5a304a20197fd874e3219fc5",
         "b8c1fc3f3d8ceb5a0456654c",
+        "c0a802adb4ba62f2b6fcebb7",
         "aedc9c8a758cc04a394a3931",
         "c11348ca50b11a6fd74c8457",
         "f24e1b601d9657f8e2258ef9",
@@ -95,8 +142,6 @@
         "bd24eda6c3672644ae3d54d6",
         "e2133485579fa84c1611086d",
         "8a4137b83c0e8afa943ff641",
-        "2e41fcde3333074ea74a6572",
-        "ec6fd6ae307ac71dde78df6c",
         "3b532511c2c076078447b92f",
         "b167627c721bfc3f2a6b65b7",
         "8ccbbba9ff12da21220d7962",
@@ -116,6 +161,8 @@
         "fe35c66719ed8f863177b45f",
         "4b91ca456e66cf7238fa7ad5",
         "9a27494869f57412f13df33e",
+        "2e41fcde3333074ea74a6572",
+        "ec6fd6ae307ac71dde78df6c",
         "a3405e702c1ed08b592263fb",
         "393acc4f4863bac7d9644867",
         "e83c7c0e008086d0e3a7b438",
@@ -165,7 +212,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.439003541666667,
+        "timeliness": 11.284084212962963,
         "focus": 15,
         "sourceReliability": 5
       },
@@ -1805,53 +1852,6 @@
         "personnel-security",
         "violent-incident",
         "industry"
-      ]
-    },
-    {
-      "id": "9c6bbccd38e559345ba33923",
-      "title": "Separatist Militants Storm Pakistan’s Reko Diq Mine, Abduct Foreign Nationals In Balochistan - ABP Live English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMGw5RG91OVJDTkI5S1kxOHVPWFd2LWNMWFl4dTZ5ZnROcXVKT0tFV1hCOVNfd0hiXy00ZkVJRkZxdUd0SmRvUUpSM2VzRWcxTDVIYzV0X24tTzF3cFpVM29vVVNBdHpJOFF1d0xkVVBiUGpDeTRBRWhNQnhZY3dBUEZ0MGRYUHFQcUJEYm43QVBPRjBBQWxrbWhtTUhrVVRYNUw4Q3BJQmtKQ3l3WWREOHFOY2R3cXY3VWdJWUdlMGdGVjB2Qmo5azRn0gHPAUFVX3lxTE9TM052dU1ab1licERPX2trb1RRbXEyMUN1UldxR015el9Telh3U1pPclE3NkdNSEJ5dDdrdmp2ZEdId3A3eW5LQW9NVmZVNmZBOXFyM1JfZ1V5V1ZHRlBVVEdwRGpMVlQwanV2WlJ1eU1qNzF3VjRKZE9JNnBybC1OaGdmLTNGMFFjU1dxYUNWY1ozU2pfbmpHSUM3cmNWSjJsbzdRTktUbDFqLTJPVWpNZXp4anlUWW42ckNUWDl1dFZMRlUyTVJPSkFUOGx6aw?oc=5",
-      "source": "ABP Live English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMGw5RG91OVJDTkI5S1kxOHVPWFd2LWNMWFl4dTZ5ZnROcXVKT0tFV1hCOVNfd0hiXy00ZkVJRkZxdUd0SmRvUUpSM2VzRWcxTDVIYzV0X24tTzF3cFpVM29vVVNBdHpJOFF1d0xkVVBiUGpDeTRBRWhNQnhZY3dBUEZ0MGRYUHFQcUJEYm43QVBPRjBBQWxrbWhtTUhrVVRYNUw4Q3BJQmtKQ3l3WWREOHFOY2R3cXY3VWdJWUdlMGdGVjB2Qmo5azRn0gHPAUFVX3lxTE9TM052dU1ab1licERPX2trb1RRbXEyMUN1UldxR015el9Telh3U1pPclE3NkdNSEJ5dDdrdmp2ZEdId3A3eW5LQW9NVmZVNmZBOXFyM1JfZ1V5V1ZHRlBVVEdwRGpMVlQwanV2WlJ1eU1qNzF3VjRKZE9JNnBybC1OaGdmLTNGMFFjU1dxYUNWY1ozU2pfbmpHSUM3cmNWSjJsbzdRTktUbDFqLTJPVWpNZXp4anlUWW42ckNUWDl1dFZMRlUyTVJPSkFUOGx6aw?oc=5"
-      },
-      "published": "2026-12-05T07:08:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "personnel-security",
-        "industry"
-      ],
-      "crossLanguageReviewIds": [
-        "220c11bf92184f3cbb4212d1",
-        "fa5f7ad51b163cde9e41456e"
       ]
     }
   ]
