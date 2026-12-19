@@ -3,50 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T01:53:15.735412+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T01:57:35.342Z",
+  "generated": "2026-12-19T02:03:29.869Z",
   "page": 202,
   "pages": 1849,
   "queue": [
-    {
-      "id": "5d05fe6443f953e345fb8c79",
-      "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
-      "discoveryUrl": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-15T09:19:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 38,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 12.614777754629628,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
     {
       "id": "afcababf60fdfd051a2fbd28",
       "title": "Suspect in ManageMyHealth cyberattack arrested in Morocco - Healthcare IT News",
@@ -80,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.567624976851853,
+        "timeliness": 12.559037546296295,
         "focus": 0,
         "sourceReliability": null
       },
@@ -121,7 +81,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.55588886574074,
+        "timeliness": 12.547301435185187,
         "focus": 0,
         "sourceReliability": null
       },
@@ -162,7 +122,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.553111087962964,
+        "timeliness": 12.544523657407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -203,7 +163,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.51838886574074,
+        "timeliness": 12.509801435185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -244,7 +204,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.514083310185185,
+        "timeliness": 12.505495879629631,
         "focus": 0,
         "sourceReliability": null
       },
@@ -347,12 +307,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 12.509337939814817,
+        "timeliness": 12.500750509259259,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident"
+      ]
+    },
+    {
+      "id": "3dbff0315ad584333ef616e0",
+      "title": "Timeline of Boat Strikes and Related Actions - Just Security",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREpKRDVrOTVlWlUwbEpEcG5IYy13MnNiMlVyYjFodFppQ182QUpqSEF2Z3ZZbFBzTVJRTzhlUEZGZXZjSzlFUzZtTTMyM3pmNDY4MkR5WllfT0JVc2t1RDh1TFNGanR1c25nNFQzYU1QeTFmWDJxUWphblo0djFnX0tn?oc=5",
+      "source": "Just Security",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREpKRDVrOTVlWlUwbEpEcG5IYy13MnNiMlVyYjFodFppQ182QUpqSEF2Z3ZZbFBzTVJRTzhlUEZGZXZjSzlFUzZtTTMyM3pmNDY4MkR5WllfT0JVc2t1RDh1TFNGanR1c25nNFQzYU1QeTFmWDJxUWphblo0djFnX0tn?oc=5"
+      },
+      "published": "2026-12-13T08:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 38,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 8.495912546296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -388,7 +389,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 8.36940738425926,
+        "timeliness": 8.360819953703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -429,7 +430,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 8.071953680555554,
+        "timeliness": 8.06336625,
         "focus": 0,
         "sourceReliability": null
       },
@@ -470,7 +471,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.9015833101851864,
+        "timeliness": 7.8929958796296305,
         "focus": 0,
         "sourceReliability": null
       },
@@ -511,7 +512,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.740726828703705,
+        "timeliness": 7.732139398148149,
         "focus": 0,
         "sourceReliability": null
       },
@@ -552,7 +553,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 7.590310162037037,
+        "timeliness": 7.581722731481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -592,7 +593,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.707972199074073,
+        "timeliness": 6.699384768518518,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -635,7 +636,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.513620347222222,
+        "timeliness": 6.505032916666666,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -679,7 +680,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.496930532407408,
+        "timeliness": 3.48834310185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -721,7 +722,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.462833310185186,
+        "timeliness": 3.454245879629628,
         "focus": 10,
         "sourceReliability": null
       },
@@ -763,7 +764,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.3376249768518527,
+        "timeliness": 3.329037546296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -805,7 +806,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.305888865740741,
+        "timeliness": 3.2973014351851866,
         "focus": 0,
         "sourceReliability": null
       },
@@ -847,7 +848,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.2933888657407415,
+        "timeliness": 3.2848014351851837,
         "focus": 0,
         "sourceReliability": null
       },
@@ -889,7 +890,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 3.2724397916666668,
+        "timeliness": 3.263852361111109,
         "focus": 0,
         "sourceReliability": null
       },
