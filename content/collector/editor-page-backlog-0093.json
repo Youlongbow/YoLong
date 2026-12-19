@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T20:32:48.267773+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T20:38:50.216Z",
+  "generated": "2026-12-19T20:44:11.472Z",
   "cohort": "backlog",
   "page": 93,
   "pages": 1647,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.596907754629628,
+        "timeliness": 7.589159745370372,
         "focus": 10,
         "sourceReliability": null
       },
@@ -89,7 +89,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.546583680555555,
+        "timeliness": 7.538835671296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -131,7 +131,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.528366087962963,
+        "timeliness": 7.520618078703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -173,7 +173,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.517185532407408,
+        "timeliness": 7.509437523148149,
         "focus": 10,
         "sourceReliability": null
       },
@@ -214,7 +214,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 6.517417013888888,
+        "timeliness": 6.509669004629629,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -223,16 +223,17 @@
       ]
     },
     {
-      "id": "0fdc696b36e52e72d0ab5271",
-      "title": "US Congress passes funding bill to avert Christmas shutdown",
-      "discoveryUrl": "https://www.dawn.com/news/2050883/us-congress-passes-funding-bill-to-avert-christmas-shutdown",
-      "source": "DAWN",
+      "id": "c1c6c795a1f9984eeb04f392",
+      "title": "Apartment building after alleged Ukrainian drone strike in Bryansk - The Lufkin Daily News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWN3d1ptUXlueWZVdThOenN2SV9MdUJVUXZzNkttN2NHYUhvQ1JfRFpxaUMzWVUzQms2Szlva09tSF9sdzV4RlBDakEyOGV6ZlQyc2JqYUJrZWVMQXFoYVlnNlNGOHNKTWIzS0RTVjZ4NmYtUTI2LWdpVG9LcnN4REFNby1WM0hDSGtIWDNMbHlvRWl6cDFWcjVpc1g4MUxlbzRSNjVvOElHaUpNdEJ5ak1NWFl6NDlRNDlHcVd5NENSMHdXV0lBU0h0ZDRvS2VOU0pNZnNsQi1VcnhLQ2pkbkRfSV9jc2NJVW9GZENseTdRSU9lWElB?oc=5",
+      "source": "The Lufkin Daily News",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050883/us-congress-passes-funding-bill-to-avert-christmas-shutdown",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWN3d1ptUXlueWZVdThOenN2SV9MdUJVUXZzNkttN2NHYUhvQ1JfRFpxaUMzWVUzQms2Szlva09tSF9sdzV4RlBDakEyOGV6ZlQyc2JqYUJrZWVMQXFoYVlnNlNGOHNKTWIzS0RTVjZ4NmYtUTI2LWdpVG9LcnN4REFNby1WM0hDSGtIWDNMbHlvRWl6cDFWcjVpc1g4MUxlbzRSNjVvOElHaUpNdEJ5ak1NWFl6NDlRNDlHcVd5NENSMHdXV0lBU0h0ZDRvS2VOU0pNZnNsQi1VcnhLQ2pkbkRfSV9jc2NJVW9GZENseTdRSU9lWElB?oc=5"
       },
-      "published": "2026-12-13T02:39:52.000Z",
+      "published": "2026-12-11T14:41:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 43,
@@ -241,24 +242,67 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 6.5025327546296285,
-        "focus": 0,
-        "sourceReliability": 6
+        "timeliness": 3.4963588194444455,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "e021531f5eeeda2c2d9ef127",
+      "title": "Tanker hit in Gulf of Aden, Houthis say strikes killed 8 in Sanaa - The Siasat Daily",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmZRbnFfZkpiNnBGcU9DMG1HZDdZbUltT21sVGFrTnNHcG9tQVdqZ1ltN0dUemVHNnNxU3NKcklSNHphQXlHR013amcyYWxyT0ozYjBIVUd3QlY5bWpIeTBycW9aVnBoNUdLc1BleS0tOTM0NVlaa05PY01yUmp5eHQ2X0Y0NE1Sb3M4LWdyLUt4X3hjTDVJdmc0UnJvNnPSAaQBQVVfeXFMUER4R0hvY1d6VFNJWTA3ODVrbU12enhFRUVBMXVnSnNpMXE1Q3J5Z0NMX2pjRTFVeE1EZXY4UmhpOFN4dHhobk9BbmpRWWdtNEFwU0pJSnVtZ2xjSEtWLXlSaWRVVVlGRWpVY3BWRHc4cXJDdUlhazd3MENROVZLTmN4M1pzbWJRWHlacld4V1Z0XzZUSm9kV29qaGl1UFpudUlITzc?oc=5",
+      "source": "The Siasat Daily",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmZRbnFfZkpiNnBGcU9DMG1HZDdZbUltT21sVGFrTnNHcG9tQVdqZ1ltN0dUemVHNnNxU3NKcklSNHphQXlHR013amcyYWxyT0ozYjBIVUd3QlY5bWpIeTBycW9aVnBoNUdLc1BleS0tOTM0NVlaa05PY01yUmp5eHQ2X0Y0NE1Sb3M4LWdyLUt4X3hjTDVJdmc0UnJvNnPSAaQBQVVfeXFMUER4R0hvY1d6VFNJWTA3ODVrbU12enhFRUVBMXVnSnNpMXE1Q3J5Z0NMX2pjRTFVeE1EZXY4UmhpOFN4dHhobk9BbmpRWWdtNEFwU0pJSnVtZ2xjSEtWLXlSaWRVVVlGRWpVY3BWRHc4cXJDdUlhazd3MENROVZLTmN4M1pzbWJRWHlacld4V1Z0XzZUSm9kV29qaGl1UFpudUlITzc?oc=5"
+      },
+      "published": "2026-12-11T14:39:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 3.4941134490740744,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "operational-disruption"
       ]
     },
@@ -295,7 +339,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.498366087962964,
+        "timeliness": 3.4906180787037044,
         "focus": 0,
         "sourceReliability": null
       },
@@ -340,7 +384,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.48403738425926,
+        "timeliness": 3.4762893750000003,
         "focus": 0,
         "sourceReliability": null
       },
@@ -426,7 +470,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.4710049768518516,
+        "timeliness": 3.463256967592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -468,7 +512,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.4629031250000004,
+        "timeliness": 3.455155115740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -510,7 +554,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.434199421296295,
+        "timeliness": 3.4264514120370357,
         "focus": 0,
         "sourceReliability": null
       },
@@ -552,7 +596,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.4332734953703685,
+        "timeliness": 3.425525486111109,
         "focus": 0,
         "sourceReliability": null
       },
@@ -641,7 +685,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.4332734953703685,
+        "timeliness": 3.425525486111109,
         "focus": 0,
         "sourceReliability": null
       },
@@ -730,7 +774,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.4017457175925934,
+        "timeliness": 3.393997708333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -772,7 +816,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.3999633101851856,
+        "timeliness": 3.392215300925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -820,7 +864,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.3999633101851856,
+        "timeliness": 3.392215300925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -868,7 +912,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.3551484953703685,
+        "timeliness": 3.347400486111109,
         "focus": 10,
         "sourceReliability": null
       },
@@ -910,7 +954,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.346259606481482,
+        "timeliness": 3.3385115972222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -952,79 +996,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.330032754629631,
+        "timeliness": 3.3222847453703714,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "8097542939c83a0d41aac042",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Commercial Dispatch",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTNpYkQ3aUZGZkdvY2dwUDRob0pTeDc3bDU1Y3lFZ0tLR3ZHeGpXTW1BbXlKR1Y4UUR3LS1qUjI2YVd4R0pqSmh5bDJQSTEtcVZtejk4WjhVY2l6MW43QlRCeHV4NEZKYVJnczlrY09pRy1DdWNfNGlqdU5hYjlkXzlXbmVTMG83VFlZdlBKU3VGbkdJV2owVlJGbmYzZUlHV0hNaGpVTGF0Qm5DbzNDRQ?oc=5",
-      "source": "Commercial Dispatch",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTNpYkQ3aUZGZkdvY2dwUDRob0pTeDc3bDU1Y3lFZ0tLR3ZHeGpXTW1BbXlKR1Y4UUR3LS1qUjI2YVd4R0pqSmh5bDJQSTEtcVZtejk4WjhVY2l6MW43QlRCeHV4NEZKYVJnczlrY09pRy1DdWNfNGlqdU5hYjlkXzlXbmVTMG83VFlZdlBKU3VGbkdJV2owVlJGbmYzZUlHV0hNaGpVTGF0Qm5DbzNDRQ?oc=5"
-      },
-      "published": "2026-12-11T12:20:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 3.309199421296295,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "ed86e8d5ec7c15a831d8f936",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "f7e169325fc6f12d2bafadca",
-        "cbcf74cf49970c7e9cc7eac0",
-        "a4403926e081eaffb05f709c",
-        "e6c330ecd7ba41be252de8df",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277",
-        "f8365be0e33de054e7b0d0f6",
-        "617ceda47f7d6fc347ac7e86",
-        "7da35a6a416444fe18e68170",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "140ee2dc77eea20ef9d2b806",
-        "3c859bb98516d0a63d6e3801",
-        "1100efdc3913d86c4f1faaba",
-        "1f522d5acaddb6c5d3f7a99e",
-        "21df109bdabe1f4adcf28911",
-        "2880905e8f89a452867cffcc",
-        "63ef43f5fc9608de920e4248"
       ]
     }
   ]

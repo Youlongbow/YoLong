@@ -3,52 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T20:32:48.267773+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T20:38:50.216Z",
+  "generated": "2026-12-19T20:44:11.472Z",
   "cohort": "backlog",
   "page": 759,
   "pages": 1647,
   "queue": [
-    {
-      "id": "6a1be121428b5d9ac00491a4",
-      "title": "Johannesburg - Urbanization, Mining, Culture - Britannica",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEbTA1RmF5SG13MWtjMWU2RU11VjlpZVlRY2UwMTFpaEJvMmhvc0RyUTA5OXdmcGxrSEdCYjI5cnF1a2QyUDU1YloxUVBlVFJoYUp3Y010elIwdEh5dmRhaVRmTU9GNlptekZrTVpiVjMzYzZsWkNmekxlWi1yQjA?oc=5",
-      "source": "Britannica",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEbTA1RmF5SG13MWtjMWU2RU11VjlpZVlRY2UwMTFpaEJvMmhvc0RyUTA5OXdmcGxrSEdCYjI5cnF1a2QyUDU1YloxUVBlVFJoYUp3Y010elIwdEh5dmRhaVRmTU9GNlptekZrTVpiVjMzYzZsWkNmekxlWi1yQjA?oc=5"
-      },
-      "published": "2026-12-03T08:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 10,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
     {
       "id": "7ffcccc9a6f2c885b8e515b6",
       "title": "Johannesburg - Apartheid, Mining, History - Britannica",
@@ -836,6 +795,47 @@
       },
       "signals": [
         "industry"
+      ]
+    },
+    {
+      "id": "9c2b1e425793da6a9ca66b63",
+      "title": "Ukraine hits Russia with hundreds of drones - Free Malaysia Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaDdiSGR4MWpLVDVLSmNGUmptNTlPV3dhVm50MUI0NWVGV3l3ZHk5Xy1xRFVEYktfcGg3WUpBUVdXWjlRWnRfcHJRcWZucmFNN1dHbjBoWmdQZkRYWXhseUJPZDNxRElJNmxsaWZ5aDFOR2ROaDVvZHVlZnFTODhxcnJRaFliN0JGVmE3b0x2NWNLRTBPUVdpY0NTZzF5WHBOUmhkRGx3?oc=5",
+      "source": "Free Malaysia Today",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaDdiSGR4MWpLVDVLSmNGUmptNTlPV3dhVm50MUI0NWVGV3l3ZHk5Xy1xRFVEYktfcGg3WUpBUVdXWjlRWnRfcHJRcWZucmFNN1dHbjBoWmdQZkRYWXhseUJPZDNxRElJNmxsaWZ5aDFOR2ROaDVvZHVlZnFTODhxcnJRaFliN0JGVmE3b0x2NWNLRTBPUVdpY0NTZzF5WHBOUmhkRGx3?oc=5"
+      },
+      "published": "2026-12-03T07:23:26.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 10,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "drone-attack-lead"
       ]
     }
   ]
