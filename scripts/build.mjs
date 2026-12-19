@@ -42,6 +42,18 @@ for(const lang of ['zh','en']){
  revisions[lang]=revision;
  writeFileSync(join('dist','content','pages-'+lang+'.'+revision+'.json'),bytes);
 }
+// HEAT data and renderer travel together as content-addressed assets.
+const trainingRevisions={};
+for(const lang of ['zh','en']){
+ const bytes=readFileSync('content/training-'+lang+'.json');
+ const revision=createHash('sha256').update(bytes).digest('hex').slice(0,12);
+ trainingRevisions[lang]=revision;
+ writeFileSync(join('dist','content','training-'+lang+'.'+revision+'.json'),bytes);
+}
+const heatSource=readFileSync('assets/heat-course.mjs');
+const heatFile='heat-course.'+createHash('sha256').update(heatSource).digest('hex').slice(0,12)+'.mjs';
+writeFileSync(join('dist','assets',heatFile),heatSource);
+execFileSync(process.execPath,['scripts/test-heat-course.mjs'],{stdio:'inherit'});
 const appSource=readFileSync('assets/app.js','utf8');
 const marker="const CONTENT_DATA_REVISIONS={zh:'',en:''};";
 if(!appSource.includes(marker))throw Error('Missing versioned page data marker');
@@ -76,7 +88,7 @@ const mapRevision=createHash('sha256').update(mapSource).digest('hex').slice(0,1
 const mapFile='event-map.'+mapRevision+'.js';
 writeFileSync(join('dist','assets',mapFile),mapSource);
 execFileSync(process.execPath,['--input-type=module','--check'],{input:mapSource,stdio:['pipe','inherit','inherit']});
-const appContent=appSource.replace('./security-topics.mjs','./'+topicFile).replace(marker,'const CONTENT_DATA_REVISIONS='+JSON.stringify(revisions)+';').replace('./security-lab.js','./'+labFile).replace('./event-map.js','./'+mapFile);
+const appContent=appSource.replace("const TRAINING_DATA_REVISIONS={zh:'',en:''};",'const TRAINING_DATA_REVISIONS='+JSON.stringify(trainingRevisions)+';').replace('./heat-course.mjs','./'+heatFile).replace('./security-topics.mjs','./'+topicFile).replace(marker,'const CONTENT_DATA_REVISIONS='+JSON.stringify(revisions)+';').replace('./security-lab.js','./'+labFile).replace('./event-map.js','./'+mapFile);
 const appRevision=createHash('sha256').update(appContent)
  .update(readFileSync('content/site.json'))
  .update(readFileSync('content/research-zh.json'))
@@ -122,6 +134,8 @@ writeFileSync('dist/_headers',[
   '  Cache-Control: no-store, max-age=0, must-revalidate',
   '/lab',
   '  Cache-Control: no-store, max-age=0, must-revalidate',
+  '/training/*',
+  '  Cache-Control: no-cache, must-revalidate',
   '/about/*',
   '  Cache-Control: no-cache, must-revalidate',
   '/experience/*',

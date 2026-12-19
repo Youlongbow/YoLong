@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/heat-tables.yml'
       - 'assets/course-tables.js'
+      - 'assets/heat-course.mjs'
+      - 'scripts/test-heat-course.mjs'
+      - 'scripts/test-heat-dom.mjs'
       - 'assets/app.js'
       - 'assets/editorial.css'
       - 'content/training-zh.json'
@@ -18,15 +21,19 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - name: Verify all bilingual source tables and safe renderer
-        run: node scripts/test-heat-tables.mjs
+        run: |
+          node scripts/test-heat-course.mjs
+          node scripts/test-heat-tables.mjs
       - name: Install browser for actual HEAT table layout checks
         run: |
-          npm install --no-save playwright@1.56.1
+          npm install --no-save playwright@1.56.1 jsdom@26.1.0
           npx playwright install --with-deps chromium
+      - name: Exercise course interactions without a browser or network
+        run: node scripts/test-heat-dom.mjs
       - name: Verify real desktop/mobile table grids after deployment
         run: node scripts/test-heat-tables-browser.mjs

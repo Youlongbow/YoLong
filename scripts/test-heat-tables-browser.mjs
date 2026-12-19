@@ -2,19 +2,18 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 
 const base=process.env.HEAT_URL||'https://www.ravenlong.com';
-const expected={
- zh:{'01':[4],'02':[4,15,5],'05':[5,4,4],'06':[4],'10':[6]},
- en:{'01':[4],'02':[4,15,5],'05':[5],'06':[4],'10':[6]}
-};
+const expected={zh:{'01':[4],'02':[4],'05':[4],'06':[4],'10':[4],'11':[3]},en:{'01':[4],'02':[4],'05':[4],'06':[4],'10':[4],'11':[3]}};
 let ready=false;
-for(let i=1;i<=16;i++){
+for(let i=1;i<=48;i++){
  try{
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
-  ready=res.ok&&(await res.text()).includes("renderCourseTable(chunk,richInline,lang)");
+  const source=await res.text();
+  const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-19.1';
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
- await new Promise(resolve=>setTimeout(resolve,2500));
+ await new Promise(resolve=>setTimeout(resolve,5000));
 }
 assert.ok(ready,'HEAT course table renderer is not yet deployed');
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
@@ -74,7 +73,7 @@ try{
   }
  }
  await desktop.goto(base+'/training/zh/02/',{waitUntil:'domcontentloaded',timeout:60000});
- await desktop.waitForFunction(()=>document.querySelectorAll('.course-data-table').length===3);
+ await desktop.waitForFunction(()=>document.querySelectorAll('.course-data-table').length===1);
  await desktop.locator('#site-transition.is-hidden').waitFor({state:'attached',timeout:12000});
  await desktop.locator('.course-table').first().scrollIntoViewIfNeeded();
  console.log('HEAT_DESKTOP_TABLE_PREVIEW_JPEG_BASE64:'+

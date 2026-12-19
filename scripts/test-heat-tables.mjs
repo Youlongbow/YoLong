@@ -2,11 +2,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {parseCourseTable,renderCourseTable} from '../assets/course-tables.js';
 
-const expectations={
-  zh:{'01':[4],'02':[4,15,5],'05':[5,4,4],'06':[4],'10':[6]},
-  en:{'01':[4],'02':[4,15,5],'05':[5],'06':[4],'10':[6]}
-};
-const expectedTotals={zh:9,en:7};
+const expectations=Object.fromEntries(['zh','en'].map(lang=>[lang,Object.fromEntries(Array.from({length:11},(_,i)=>[String(i+1).padStart(2,'0'),[i===10?3:4]]))]));
+const expectedTotals={zh:11,en:11};
 let total=0;
 const inline=text=>text
   .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')

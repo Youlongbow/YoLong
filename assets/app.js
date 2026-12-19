@@ -4,10 +4,12 @@ import { initSharing } from './share.js';
 import { initJournalEditor } from './journal-editor.js';
 import { initGoogleAnalytics } from './analytics.js';
 import { renderCourseTable } from './course-tables.js';
+import { renderHeat, initHeat } from './heat-course.mjs';
 const $ = selector => document.querySelector(selector);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 // Replaced with content fingerprints during the Cloudflare build.
 const CONTENT_DATA_REVISIONS={zh:'',en:''};
+const TRAINING_DATA_REVISIONS={zh:'',en:''};
 const pathParts = location.pathname.split('/').filter(Boolean);
 const section = ['security','journal','about','experience','contact','training','capabilities','lab'].includes(pathParts[0]) ? pathParts[0] : 'home';
 const lang = section==='home' ? (pathParts[0]==='en'?'en':'zh') : (pathParts[1]==='en'?'en':'zh');
@@ -51,7 +53,7 @@ function activeUrl(target){
  if(section==='lab')return '/lab/'+target+'/'+location.search;
  if(!slug) return '/'+section+'/'+target+'/';
  if(section==='security') return '/security/'+target+'/'+slug+'/';
- if(section==='training') return '/training/'+target+'/'+slug+'/';
+ if(section==='training') return '/training/'+target+'/'+slug+'/'+location.search+location.hash;
  if(section==='capabilities') return '/capabilities/'+target+'/'+slug+'/';
  if(section==='journal') return '/journal/'+target+'/'+slug+'/';
  return '/'+section+'/'+target+'/';
@@ -488,37 +490,13 @@ function staticContentPage(){
  '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / '+section.toUpperCase()+'</p><div>'+txt.full+'</div></div><div class="article-content">'+richBody(record.body,record.sourceUrl)+'</div></article>';
 }
 function trainingList(){
- const record=pagesData?.pages.find(x=>x.slug==='training');
- const introduction=(record?.body||'').replace(/<page url="[^"]+"[^>]*>[\s\S]*?<\/page>/g,'').replace(/^# [^\n]+\n\s*\n/,'');
- const modules=trainingData?.modules||[];
- document.title=(lang==='zh'?'HEAT 敌对环境安全意识培训':'HEAT Hostile Environment Awareness Training')+' · RAVEN';
- const imageFor=module=>{
-  const m=String(module.body||'').match(/<image\b[^>]*source="([^"]+)"[^>]*>/i);
-  return m?mediaMap.images?.[m[1]]||'':'';
- };
- return articleHero('RAVEN / HEAT',lang==='zh'?'HEAT｜敌对环境安全意识培训':'HEAT | Hostile Environment Awareness Training','/'+lang+'/','RAVEN')+
- '<section class="sec shell course-overview"><div class="course-intro">'+richBody(introduction,record?.sourceUrl)+'</div>'+
- '<div class="course-section-heading"><div class="over">COURSE / '+modules.length+' MODULES</div><h2>'+(lang==='zh'?'课程模块':'Course modules')+'</h2><p>'+(lang==='zh'?'每个单元包含现场场景、判断方法和可执行的应对措施。':'Each module combines practical scenarios, decisions and operational responses.')+'</p></div>'+
- '<div class="course-grid">'+modules.map((m,i)=>{
-  const src=imageFor(m);
-  return '<a class="course-card" href="/training/'+lang+'/'+m.slug+'/">'+
-    (src?'<div class="course-card-media"><img src="'+esc(src)+'" alt="'+esc(lang==='zh'?'课程情境示意':'Training scenario illustration')+'" loading="lazy" decoding="async"></div>':'<div class="course-card-media course-card-plain" aria-hidden="true">HEAT / RAVEN</div>')+
-    '<div class="course-card-body"><span>'+m.slug+' / HEAT</span><h3>'+esc(m.title.replace(/^\d{2}\s*[|｜]\s*/,''))+'</h3><div class="course-card-action">'+(lang==='zh'?'进入单元':'Open module')+' <em aria-hidden="true">↗</em></div></div></a>';
- }).join('')+'</div></section>';
+ document.title=(lang==='zh'?'HEAT｜意识、经验与技能':'HEAT | Awareness, experience and skills')+' · RAVEN';
+ return renderHeat({data:trainingData,lang,richBody});
 }
 function trainingDetail(){
- const modules=trainingData?.modules||[];
- const idx=modules.findIndex(m=>m.slug===slug);
- if(idx<0)return '<section class="sec shell"><h2>404</h2><a href="/training/'+lang+'/">HEAT</a></section>';
- const m=modules[idx];
- document.title=m.title+' · RAVEN HEAT';
- const previous=idx?'/training/'+lang+'/'+modules[idx-1].slug+'/':'/training/'+lang+'/';
- const following=idx<modules.length-1?'/training/'+lang+'/'+modules[idx+1].slug+'/':'/training/'+lang+'/';
- const backLabel=lang==='zh'?'课程目录':'Course directory';
- return articleHero('HEAT / MODULE '+m.slug,m.title,'/training/'+lang+'/',backLabel)+
- '<article class="article-layout shell"><div class="article-sidebar"><p>RAVEN / HEAT</p><div>MODULE '+m.slug+' / '+String(modules.length).padStart(2,'0')+'</div><div><a href="/training/'+lang+'/">'+backLabel+' ↗</a></div></div>'+
- '<div class="article-content">'+richBody(m.body,m.sourceUrl)+
- '<nav class="course-next"><a href="'+previous+'">← '+(lang==='zh'?'上一单元':'Previous')+'</a><a href="'+following+'">'+(lang==='zh'?'下一单元':'Next')+' →</a></nav></div></article>';
+ const module=trainingData.modules.find(m=>m.slug===slug);
+ document.title=(module?.title||'HEAT')+' · RAVEN';
+ return renderHeat({data:trainingData,lang,slug,view:new URLSearchParams(location.search).get('view')||'',richBody});
 }
 
 function footer(s){
@@ -588,7 +566,7 @@ try{
  if(section==='journal'||section==='home')needed.push('/content/research-'+lang+'.json');
  if(section==='journal')needed.push('/content/journal-attachments.json');
  if(['about','experience','contact','training'].includes(section))needed.push('/content/pages-'+lang+(CONTENT_DATA_REVISIONS[lang]?'.'+CONTENT_DATA_REVISIONS[lang]:'')+'.json');
- if(section==='training')needed.push('/content/training-'+lang+'.json');
+ if(section==='training')needed.push('/content/training-'+lang+(TRAINING_DATA_REVISIONS[lang]?'.'+TRAINING_DATA_REVISIONS[lang]:'')+'.json');
  if(section==='home'||section==='capabilities')needed.push('/content/capabilities-'+lang+'.json');
  const values=await Promise.all(needed.map(async(url)=>{const res=await fetch(url,url.startsWith('/content/security-')?{cache:'no-store'}:undefined);if(!res.ok)throw Error(url+' HTTP '+res.status);return res.json()}));
  site=values[0]; let cursor=1;
@@ -616,6 +594,7 @@ try{
  if(section==='security'&&!slug)import('./event-map.js').then(m=>m.initEventMap({lang,events:securityData.events.filter(e=>!isUneditedLead(e)),categories:txt.category,onFilter:ids=>document.dispatchEvent(new CustomEvent('raven-map-filter',{detail:ids}))})).catch(console.error);
  if(section==='journal'&&slug){const record=researchData?.articles.find(a=>a.slug===slug);initJournalEditor({lang,slug,record,richBody,onSaved:updated=>{Object.assign(record,updated);document.title=updated.title+' · RAVEN';}})}
  if(section==='lab')initLab(lang);
+ if(section==='training')initHeat({data:trainingData,lang,slug,view:new URLSearchParams(location.search).get('view')||''});
  initSharing({lang,events:securityData?.events||[]});
  initGoogleAnalytics(site.analytics, {lang, section});
  window.requestAnimationFrame(finishBrandTransition);
