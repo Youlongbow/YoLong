@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T15:32:23.910285+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T15:43:05.045Z",
+  "generated": "2026-12-19T16:06:58.291Z",
   "page": 4,
   "pages": 1902,
   "queue": [
@@ -24,7 +24,7 @@
       "score": 69,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.011857708333334,
+        "timeliness": 13.978604444444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -81,7 +81,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.432806782407408,
+        "timeliness": 12.39955351851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 1.8787790046296315,
+        "timeliness": 1.8455257407407402,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1473,7 +1473,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.059681782407406,
+        "timeliness": 14.026428518518518,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1602,7 +1602,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.894056782407407,
+        "timeliness": 13.86080351851852,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1730,7 +1730,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.88840863425926,
+        "timeliness": 13.855155370370369,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1855,7 +1855,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.535098449074074,
+        "timeliness": 13.501845185185186,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1866,52 +1866,6 @@
       ],
       "similarHeadlineIds": [
         "f7d2460522e45545d80d9701"
-      ]
-    },
-    {
-      "id": "f7d2460522e45545d80d9701",
-      "title": "Barrick evacuates all remaining people from Reko Diq mine after militant attack, memo says - Internazionale",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMU5OcnQ4Rmx5OUdyam5vaGhjdzZPZGV4RTlNdEpMT3gxTmNhbktDZFFCTmtMSl9IMXhvcnBPMmhRQ3IxcEdGcVZHTnF4TmJGWXM1anV1czFHLUVldnYxZVVMYjFROEpIelVMbTlwUXlpQUdSVjVMVkpmSDJlWnRBYUNCU3hqOWt2WFN2Y1JWby0xR0ZHVnIwZi02UWY2NTh2OHRaSEdmZFNaVXV6cTAzZXZsQUFDTDZSWUN6V3RJZzhYc3lCRHBnbmNtTjlvbW9nQ3Q0YXBBTklaOFhTOVByUDZqUmhVZnhY?oc=5",
-      "source": "Internazionale",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMU5OcnQ4Rmx5OUdyam5vaGhjdzZPZGV4RTlNdEpMT3gxTmNhbktDZFFCTmtMSl9IMXhvcnBPMmhRQ3IxcEdGcVZHTnF4TmJGWXM1anV1czFHLUVldnYxZVVMYjFROEpIelVMbTlwUXlpQUdSVjVMVkpmSDJlWnRBYUNCU3hqOWt2WFN2Y1JWby0xR0ZHVnIwZi02UWY2NTh2OHRaSEdmZFNaVXV6cTAzZXZsQUFDTDZSWUN6V3RJZzhYc3lCRHBnbmNtTjlvbW9nQ3Q0YXBBTklaOFhTOVByUDZqUmhVZnhY?oc=5"
-      },
-      "published": "2026-12-16T10:05:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 13.532459560185185,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "b511525bce183025c558a69e"
       ]
     },
     {
@@ -1946,13 +1900,59 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.66880215277778,
+        "timeliness": 17.635548888888888,
         "focus": 15,
         "sourceReliability": 5
       },
       "signals": [
         "priority-project",
         "violent-incident"
+      ]
+    },
+    {
+      "id": "f7d2460522e45545d80d9701",
+      "title": "Barrick evacuates all remaining people from Reko Diq mine after militant attack, memo says - Internazionale",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMU5OcnQ4Rmx5OUdyam5vaGhjdzZPZGV4RTlNdEpMT3gxTmNhbktDZFFCTmtMSl9IMXhvcnBPMmhRQ3IxcEdGcVZHTnF4TmJGWXM1anV1czFHLUVldnYxZVVMYjFROEpIelVMbTlwUXlpQUdSVjVMVkpmSDJlWnRBYUNCU3hqOWt2WFN2Y1JWby0xR0ZHVnIwZi02UWY2NTh2OHRaSEdmZFNaVXV6cTAzZXZsQUFDTDZSWUN6V3RJZzhYc3lCRHBnbmNtTjlvbW9nQ3Q0YXBBTklaOFhTOVByUDZqUmhVZnhY?oc=5",
+      "source": "Internazionale",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMU5OcnQ4Rmx5OUdyam5vaGhjdzZPZGV4RTlNdEpMT3gxTmNhbktDZFFCTmtMSl9IMXhvcnBPMmhRQ3IxcEdGcVZHTnF4TmJGWXM1anV1czFHLUVldnYxZVVMYjFROEpIelVMbTlwUXlpQUdSVjVMVkpmSDJlWnRBYUNCU3hqOWt2WFN2Y1JWby0xR0ZHVnIwZi02UWY2NTh2OHRaSEdmZFNaVXV6cTAzZXZsQUFDTDZSWUN6V3RJZzhYc3lCRHBnbmNtTjlvbW9nQ3Q0YXBBTklaOFhTOVByUDZqUmhVZnhY?oc=5"
+      },
+      "published": "2026-12-16T10:05:39.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 63,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.499206296296297,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "b511525bce183025c558a69e"
       ]
     },
     {
@@ -1988,7 +1988,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.360723449074076,
+        "timeliness": 13.327470185185184,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2071,7 +2071,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 8.491186412037038,
+        "timeliness": 8.457933148148149,
         "focus": 10,
         "sourceReliability": null
       },
