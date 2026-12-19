@@ -3,51 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T18:37:31.644522+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T18:42:06.160Z",
+  "generated": "2026-12-19T18:48:16.075Z",
   "cohort": "backlog",
   "page": 93,
   "pages": 1639,
   "queue": [
-    {
-      "id": "9892bfb7d54cb67e3d5c7ecb",
-      "title": "Dozens die as ‘Saudi-led air strikes’ escalate across Yemen",
-      "discoveryUrl": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-13T02:50:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 6.679219884259259,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
     {
       "id": "0fdc696b36e52e72d0ab5271",
       "title": "US Congress passes funding bill to avert Christmas shutdown",
@@ -80,11 +40,53 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 6.664335625,
+        "timeliness": 6.656113611111111,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "4e1a9e1dab1d4fd0ac80996d",
+      "title": "Colombia says airstrike killed 20 FARC dissidents allied with country’s largest drug cartel - The Insight International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGE5ZFdxVzFKbC1WZ20wVHlEUS1JbzBJeW1SS191N2hMUEtLMGN1eHYyNmhmRHp5M0xwdUFwNUtCOFoxbEVBRHVQY1d5UEhaaVZjZVZxMmhpZDBvZURkejBRLXFWRHRIemlqR1lCR1FibFNsQjd0bFdnSFNxWXZNbnhPcHV1Ti1neFdFYkJvQW9hYm94em5vd2JXODVHQ1F2ZFpoaUhYMlJGam9pVnNwZ3ZkQU1pU3MyRTFUUjVxSFRNR3VRQTh5ZS0wekhqdlQ3?oc=5",
+      "source": "The Insight International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGE5ZFdxVzFKbC1WZ20wVHlEUS1JbzBJeW1SS191N2hMUEtLMGN1eHYyNmhmRHp5M0xwdUFwNUtCOFoxbEVBRHVQY1d5UEhaaVZjZVZxMmhpZDBvZURkejBRLXFWRHRIemlqR1lCR1FibFNsQjd0bFdnSFNxWXZNbnhPcHV1Ti1neFdFYkJvQW9hYm94em5vd2JXODVHQ1F2ZFpoaUhYMlJGam9pVnNwZ3ZkQU1pU3MyRTFUUjVxSFRNR3VRQTh5ZS0wekhqdlQ3?oc=5"
+      },
+      "published": "2026-12-11T12:47:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 3.499840462962961,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
         "operational-disruption"
       ]
     },
@@ -121,7 +123,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.491835625,
+        "timeliness": 3.4836136111111102,
         "focus": 0,
         "sourceReliability": null
       },
@@ -163,7 +165,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.471002291666668,
+        "timeliness": 3.462780277777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -229,7 +231,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.3966041435185197,
+        "timeliness": 3.3883821296296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -271,7 +273,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.3632708101851847,
+        "timeliness": 3.3550487962962983,
         "focus": 0,
         "sourceReliability": null
       },
@@ -313,7 +315,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.335284699074073,
+        "timeliness": 3.3270626851851866,
         "focus": 0,
         "sourceReliability": null
       },
@@ -355,7 +357,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.3195671064814825,
+        "timeliness": 3.3113450925925925,
         "focus": 10,
         "sourceReliability": null
       },
@@ -397,7 +399,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.283085625000002,
+        "timeliness": 3.274863611111112,
         "focus": 0,
         "sourceReliability": null
       },
@@ -439,7 +441,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.2656087731481485,
+        "timeliness": 3.2573867592592585,
         "focus": 0,
         "sourceReliability": null
       },
@@ -481,7 +483,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.2458402546296306,
+        "timeliness": 3.2376182407407406,
         "focus": 0,
         "sourceReliability": null
       },
@@ -526,7 +528,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.224243032407408,
+        "timeliness": 3.216021018518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -571,7 +573,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.224243032407408,
+        "timeliness": 3.216021018518518,
         "focus": 0,
         "sourceReliability": null
       },
@@ -616,7 +618,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.1381319212962957,
+        "timeliness": 3.1299099074074057,
         "focus": 10,
         "sourceReliability": null
       },
@@ -658,7 +660,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.0976689583333332,
+        "timeliness": 3.0894469444444432,
         "focus": 10,
         "sourceReliability": null
       },
@@ -745,7 +747,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.0881319212962985,
+        "timeliness": 3.0799099074074086,
         "focus": 10,
         "sourceReliability": null
       },
@@ -832,7 +834,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.0676921064814806,
+        "timeliness": 3.059470092592594,
         "focus": 0,
         "sourceReliability": null
       },
@@ -877,7 +879,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.050631921296297,
+        "timeliness": 3.042409907407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -919,7 +921,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.987437476851852,
+        "timeliness": 2.979215462962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -967,7 +969,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 2.987437476851852,
+        "timeliness": 2.979215462962962,
         "focus": 0,
         "sourceReliability": null
       },
