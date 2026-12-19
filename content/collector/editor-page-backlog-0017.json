@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50427864454",
+  "collectionRunId": "50433168465",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T01:53:15.735412+00:00",
+  "collectionObservedAt": "2026-12-19T02:44:14.669791+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T02:03:29.869Z",
+  "generated": "2026-12-19T02:48:40.371Z",
   "cohort": "backlog",
   "page": 17,
-  "pages": 1546,
+  "pages": 1549,
   "queue": [
     {
       "id": "a9fa572c8bfec86bc1329b07",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.450542175925927,
+        "timeliness": 10.388094537037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -90,7 +90,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.450542175925927,
+        "timeliness": 10.388094537037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -139,7 +139,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 10.444523657407407,
+        "timeliness": 10.38207601851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -182,7 +182,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.378597731481483,
+        "timeliness": 10.316150092592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -225,7 +225,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 10.257926435185185,
+        "timeliness": 10.195478796296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -268,7 +268,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.620912546296296,
+        "timeliness": 9.558464907407407,
         "focus": 10,
         "sourceReliability": null
       },
@@ -276,6 +276,52 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "26bf3d153e77357b97a069dd",
+      "title": "Yemen's Houthis claim attacks on Riyadh landmark, Jeddah port, other Saudi facilities - China Daily",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tS3YyOVdSdmpsOU40bVItcHhRZnV2S096ejF2Q3BEekFWeUl6WS03NXFzTGJKajg1cFM5WUdrVm03NUlhTm0xbXVVY3U2aWoxTEJwTzlEZ1dRNmNVcTVubk9lSTFvdXhVa2RHd3RPcE0wTE5Sakt2ZEhxSm1idw?oc=5",
+      "source": "China Daily",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tS3YyOVdSdmpsOU40bVItcHhRZnV2S096ejF2Q3BEekFWeUl6WS03NXFzTGJKajg1cFM5WUdrVm03NUlhTm0xbXVVY3U2aWoxTEJwTzlEZ1dRNmNVcTVubk9lSTFvdXhVa2RHd3RPcE0wTE5Sakt2ZEhxSm1idw?oc=5"
+      },
+      "published": "2026-12-16T02:05:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.940964907407409,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "d6806705ba67dfa4368bd090"
       ]
     },
     {
@@ -311,7 +357,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.732023657407407,
+        "timeliness": 13.66957601851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -354,110 +400,12 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 13.642093101851852,
+        "timeliness": 13.579645462962961,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
-      ]
-    },
-    {
-      "id": "58e1379d94c1dc7e6d9e5746",
-      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5",
-      "source": "Rudaw",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5"
-      },
-      "published": "2026-12-15T20:09:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 13.508528287037038,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "22ad5d642cb672c58688dc32"
-      ],
-      "similarHeadlineIds": [
-        "22ad5d642cb672c58688dc32"
-      ]
-    },
-    {
-      "id": "22ad5d642cb672c58688dc32",
-      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5",
-      "source": "Rudaw",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5"
-      },
-      "published": "2026-12-15T20:08:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 13.507139398148148,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "58e1379d94c1dc7e6d9e5746"
-      ],
-      "similarHeadlineIds": [
-        "58e1379d94c1dc7e6d9e5746"
       ]
     },
     {
@@ -493,7 +441,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 9.221213472222223,
+        "timeliness": 9.158765833333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -536,7 +484,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.137532916666666,
+        "timeliness": 9.075085277777779,
         "focus": 10,
         "sourceReliability": null
       },
@@ -579,7 +527,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.855403287037037,
+        "timeliness": 8.79295564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -622,7 +570,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.71237087962963,
+        "timeliness": 8.64992324074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -670,7 +618,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.711190324074074,
+        "timeliness": 8.648742685185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -718,7 +666,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.711190324074074,
+        "timeliness": 8.648742685185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -766,7 +714,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.711190324074074,
+        "timeliness": 8.648742685185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -779,49 +727,6 @@
         "6f2abb61f89b180baf9d5dcb",
         "0249b9b228543efd5094ad1c",
         "b8f2367fe7efdc8383441e22"
-      ]
-    },
-    {
-      "id": "557fbe51eb56a87bc686958d",
-      "title": "US Blockade of Iran’s Oil Exports Puts China’s Energy Trade Under Pressure as Middle East Shipping Crisis Deepens - Business Upturn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUHh4cjU0aDdwUE1qUlBqWEQ4UmFMSENBb0MtZFdyMXVPQ05kMUlaczFwMER4UERrekhoTmhJT01WbVkzUjhQU282TFZmX0QwYVpOcTVrenRqWWhnOHh5R1J5LWVHTUxqVWY3bzFrdkM4VWJoTUZxZmhiWk1uc3pJNmpFeDhKa3dSamhDOGcwQkpQZkRfTF93SnlCNnNNSE80V0xsSnhxUkdpUU5KT0pTWmZGOG51dGNBUTN0OWRMS1otem0yV1BqZUloS3VsMm5TZ0lCU0J3LVVLb0FFVEdVU29zNmtvTUl5UlZ3Z184dWJhRmxHV2VF?oc=5",
-      "source": "Business Upturn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUHh4cjU0aDdwUE1qUlBqWEQ4UmFMSENBb0MtZFdyMXVPQ05kMUlaczFwMER4UERrekhoTmhJT01WbVkzUjhQU282TFZmX0QwYVpOcTVrenRqWWhnOHh5R1J5LWVHTUxqVWY3bzFrdkM4VWJoTUZxZmhiWk1uc3pJNmpFeDhKa3dSamhDOGcwQkpQZkRfTF93SnlCNnNNSE80V0xsSnhxUkdpUU5KT0pTWmZGOG51dGNBUTN0OWRMS1otem0yV1BqZUloS3VsMm5TZ0lCU0J3LVVLb0FFVEdVU29zNmtvTUl5UlZ3Z184dWJhRmxHV2VF?oc=5"
-      },
-      "published": "2026-12-13T08:05:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 8.503435694444443,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "chinese-interest"
       ]
     },
     {
@@ -857,7 +762,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 3.937301435185187,
+        "timeliness": 3.8748537962962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -867,6 +772,104 @@
       ],
       "similarHeadlineIds": [
         "9c2236c29b839b6af9b3eebc"
+      ]
+    },
+    {
+      "id": "58e1379d94c1dc7e6d9e5746",
+      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVnOFloUWNNLXdBM1RzdFFWcHg2MXYwazN2c0JualVHZzhqc3ZuRXM0TzFLUGYxQUREZE11MklhTWR6QWw3b1FONVlDaURXc3hQeVJUcUVUa09KNU8wREF6eTkwMXFuOGo3MXJvelpjMkNFUGNWMkotYzYxRkFqOG0yTV9qSU9tS1psT1RUcFpmdUttOFE0NWdtMHFTSWxINGlmYTFaM29ySHhaVFZ1R1MydXVYOGxqS3I1Rg?oc=5"
+      },
+      "published": "2026-12-15T20:09:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.446080648148147,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "22ad5d642cb672c58688dc32"
+      ],
+      "similarHeadlineIds": [
+        "22ad5d642cb672c58688dc32"
+      ]
+    },
+    {
+      "id": "22ad5d642cb672c58688dc32",
+      "title": "Drone attack hits foreign oil tanker at Iraq’s southern Basra port - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZ0FuaHloT3ptVHlYV1hlbDl5aVh3YXgzcWhBNERuT005UWRwTjRLUml2MHhSeGZRdVdXSWc4c0FTQm9iZm11LXJZbVlOWUk1ZE9jZ2pGZnpTM1Y1bDgxZDE4TQ?oc=5"
+      },
+      "published": "2026-12-15T20:08:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 13.44469175925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "58e1379d94c1dc7e6d9e5746"
+      ],
+      "similarHeadlineIds": [
+        "58e1379d94c1dc7e6d9e5746"
       ]
     },
     {
@@ -902,7 +905,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.452810694444445,
+        "timeliness": 13.390363055555557,
         "focus": 10,
         "sourceReliability": null
       },
