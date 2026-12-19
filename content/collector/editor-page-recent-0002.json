@@ -1,13 +1,56 @@
 {
-  "collectionRunId": "50481911915",
+  "collectionRunId": "50488584930",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T11:32:20.749199+00:00",
+  "collectionObservedAt": "2026-12-19T12:43:18.153230+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T12:06:16.716Z",
+  "generated": "2026-12-19T12:51:35.823Z",
   "cohort": "recent",
   "page": 2,
   "pages": 64,
   "queue": [
+    {
+      "id": "dd7cdef4a07c16dccb65a790",
+      "title": "Drones attacked the Ilsky Oil Refinery in the Krasnodar Krai of the Russian Federation - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFdIa1hmb3o5cGloSlNZZnRvTFN4elB1aTUtLUlDT2c2dndSVmZJcHc1V2FSWld6eFB2WDNsNjB5TENUUkx3ZUExVW9sSmRiLU5ORzAxdVRlM1IwdnczdmhxX1B6RTlzdkVicDVfcUZzdHY1cTFaM19ub1FfNmZkTVM5SnVPUHp2aS1SV2NleVhrTTNZcEF6THlUY0ZzelhXYmc?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFdIa1hmb3o5cGloSlNZZnRvTFN4elB1aTUtLUlDT2c2dndSVmZJcHc1V2FSWld6eFB2WDNsNjB5TENUUkx3ZUExVW9sSmRiLU5ORzAxdVRlM1IwdnczdmhxX1B6RTlzdkVicDVfcUZzdHY1cTFaM19ub1FfNmZkTVM5SnVPUHp2aS1SV2NleVhrTTNZcEF6THlUY0ZzelhXYmc?oc=5"
+      },
+      "published": "2026-12-18T20:23:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 18.628609421296296,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "9cbefcb3a43a4fc9b1229099",
       "title": "俄指乌军无人机袭击连接克里米亚大桥 铁路交通一度中断 - 8world",
@@ -41,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.24589662037037,
+        "timeliness": 18.182868680555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,12 +127,137 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 18.064716064814814,
+        "timeliness": 18.001688125,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security"
+      ]
+    },
+    {
+      "id": "43f472abf278f9209f48326e",
+      "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-19T12:27:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.96740571759259,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "aabf015292aa24f282ab69c3",
+      "title": "Both Indian Seafarers Confirmed Safe After Drone Strike Hits Tanker in Black Sea - Gujarat Samachar",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVRDZWdmazdPRzNqbzBDVE41UEZDSDVtNmFtSnZhbW5WQ0RCQkVOUTVydk5Jb190X3VXYmtOR2JmT0FSUVFaNHNZR1hLb0JEbm5KOWhXcnczWGFFY0ZvNlU1aUVnci1HS3d2RU15UG1UdE5fVjVzVU55MmtyR0w5cVZRMXdPYVBHNVNfeDhpMFBtZ1pHb0hoMkJtNW5UOHAwWUJpOWE2VVpsZURBOVFCOXNrMWNtdkI3enA1cFUwWXJYWm1CZFdUczg1Nk5La1V2c1hMcjVqMDJ0dw?oc=5",
+      "source": "Gujarat Samachar",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVRDZWdmazdPRzNqbzBDVE41UEZDSDVtNmFtSnZhbW5WQ0RCQkVOUTVydk5Jb190X3VXYmtOR2JmT0FSUVFaNHNZR1hLb0JEbm5KOWhXcnczWGFFY0ZvNlU1aUVnci1HS3d2RU15UG1UdE5fVjVzVU55MmtyR0w5cVZRMXdPYVBHNVNfeDhpMFBtZ1pHb0hoMkJtNW5UOHAwWUJpOWE2VVpsZURBOVFCOXNrMWNtdkI3enA1cFUwWXJYWm1CZFdUczg1Nk5La1V2c1hMcjVqMDJ0dw?oc=5"
+      },
+      "published": "2026-12-19T12:16:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.951850162037037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "6bec3942f38b97d55109a345",
+      "title": "Russian Artillery Kills Woman in Kherson, Drone Strike Injures Girl in Kharkiv - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVNnZ4X19ZamZrcTZmQ09GcEFqblZYeWszX1hJT2tZcTlVc1lJb05JVFRoVDB0ZHMwRjNUcjhDRmRGd0RJUEhNRWhudw?oc=5",
+      "source": "Kyiv Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVNnZ4X19ZamZrcTZmQ09GcEFqblZYeWszX1hJT2tZcTlVc1lJb05JVFRoVDB0ZHMwRjNUcjhDRmRGd0RJUEhNRWhudw?oc=5"
+      },
+      "published": "2026-12-19T11:55:02.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.922313125,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -125,7 +293,49 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.849947546296296,
+        "timeliness": 19.786919606481483,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "6e240cbb829d359f4027d33e",
+      "title": "Ships in Hormuz hit by strikes, not mines - Oman Observer",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNThUVFYyM0FMQUt6Q2JINDAzWGVDMEVxUEJzVElQYkRQS1lITnJjZjFibllOemZuVjNZNmpDd1hkV0dFT0M1UnVwN0NzeWZUX0kzT3JhenFaUGdGRHJZU2ZfaGVXc3ROWFp4c0tNUFFGV1hJRW5zMk9MNS1DcEtVUHVVQ0oyRHJtTVEtNjhRVFk4aW_SAVpBVV95cUxONE15WXVfX0FDVElVRFU1NktXMWtRdVFjb2JPY3VLWDJDRmtVTGFqc1FQZWVKd0lyZXpTcFVGLU5jVE15UW5LN0pVMjFWNGJfcGlEdkc4Xy13c0E?oc=5",
+      "source": "Oman Observer",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNThUVFYyM0FMQUt6Q2JINDAzWGVDMEVxUEJzVElQYkRQS1lITnJjZjFibllOemZuVjNZNmpDd1hkV0dFT0M1UnVwN0NzeWZUX0kzT3JhenFaUGdGRHJZU2ZfaGVXc3ROWFp4c0tNUFFGV1hJRW5zMk9MNS1DcEtVUHVVQ0oyRHJtTVEtNjhRVFk4aW_SAVpBVV95cUxONE15WXVfX0FDVElVRFU1NktXMWtRdVFjb2JPY3VLWDJDRmtVTGFqc1FQZWVKd0lyZXpTcFVGLU5jVE15UW5LN0pVMjFWNGJfcGlEdkc4Xy13c0E?oc=5"
+      },
+      "published": "2026-12-19T09:42:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.738331643518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +377,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.79138273148148,
+        "timeliness": 19.728354791666668,
         "focus": 0,
         "sourceReliability": null
       },
@@ -209,7 +419,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.777007731481483,
+        "timeliness": 19.713979791666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -265,7 +475,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.768327175925926,
+        "timeliness": 19.70529923611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -307,7 +517,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.74666050925926,
+        "timeliness": 19.683632569444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -349,7 +559,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.72978550925926,
+        "timeliness": 19.666757569444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -394,7 +604,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.72978550925926,
+        "timeliness": 19.666757569444446,
         "focus": 10,
         "sourceReliability": null
       },
@@ -440,7 +650,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.70362810185185,
+        "timeliness": 19.640600162037035,
         "focus": 0,
         "sourceReliability": null
       },
@@ -482,7 +692,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.66138273148148,
+        "timeliness": 19.598354791666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -505,8 +715,8 @@
       "published": "2026-12-19T06:47:53.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -524,7 +734,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.55874384259259,
+        "timeliness": 19.49571590277778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -569,7 +779,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.46890587962963,
+        "timeliness": 19.405877939814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -611,7 +821,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.45112810185185,
+        "timeliness": 19.388100162037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -653,223 +863,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.36316513888889,
+        "timeliness": 19.300137199074076,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "1944162c17f34ce0bb241dbb",
-      "title": "Iran Says It Is Breaking US Naval Blockade as Ship Attacks Hit Monthly High: who 5 outlets blamed - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3Mzd1ozOVFfckhfd3JZaUhrZVQtQS1IQUVHZklRc042VXJlWS1veUo1TzJXOGgxbmVmYkZRX1QzZ3FtVG13ZmN1ZG8yT3N4X3lweGdnTGRrS0RjYVBRQU9nMlNvUElhN1dxWnJ2d215SG1wYkRjTGlpUUstbW1kWmxqR2FSa1lfdUgwX2tVNWxqdW5ZSjJ3LWk0bTM2TlM3RXJmZkFtanVaZzB2OUlBa0NMN0tFR05OSi1FYngzQ21vVHluNWpaNA?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3Mzd1ozOVFfckhfd3JZaUhrZVQtQS1IQUVHZklRc042VXJlWS1veUo1TzJXOGgxbmVmYkZRX1QzZ3FtVG13ZmN1ZG8yT3N4X3lweGdnTGRrS0RjYVBRQU9nMlNvUElhN1dxWnJ2d215SG1wYkRjTGlpUUstbW1kWmxqR2FSa1lfdUgwX2tVNWxqdW5ZSjJ3LWk0bTM2TlM3RXJmZkFtanVaZzB2OUlBa0NMN0tFR05OSi1FYngzQ21vVHluNWpaNA?oc=5"
-      },
-      "published": "2026-12-19T04:24:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 19.35990125,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "6f2c23d110080a22a0172ff6",
-      "title": "Four Palestinians reportedly killed in IDF strike near Gaza's Yellow Line - The Jerusalem Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IS2pxUUY1TUg1SlhtdFpybGItWGZyODVyMHpTMWtVTldIZ091dlR2TFVySU9GSE5uLTV6QjNPQlBrcTMybzJ4YlVRRExkUWpkOEs0UlA3TS1iZnpyTW9hZTJqNHBtZWRVT0xTSTB3?oc=5",
-      "source": "The Jerusalem Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IS2pxUUY1TUg1SlhtdFpybGItWGZyODVyMHpTMWtVTldIZ091dlR2TFVySU9GSE5uLTV6QjNPQlBrcTMybzJ4YlVRRExkUWpkOEs0UlA3TS1iZnpyTW9hZTJqNHBtZWRVT0xTSTB3?oc=5"
-      },
-      "published": "2026-12-19T01:13:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 19.09464662037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "080489a0f7463fbe51923e60",
-      "title": "Hormuz Disruption Spurs Oil and Gas Infrastructure Investment - News and Statistics - IndexBox",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUUJNbWhvMzBFWWNxdkVDc3E5MHV2eUNNUnVPSzU2U2xDVXZvQUFQbkdxY1k5MnVRQWNiUEV0TXpXeF80RjFqcm1qRjY5dUNHY0J0VXpWeDd3YkdiZ0V5RVNnalREV3ZxRDBIeWZsTjRpdzl3NmZiZnNEUlctbEtNb2thYl9SM2lDRFVmTXRYTjVkUQ?oc=5",
-      "source": "IndexBox",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUUJNbWhvMzBFWWNxdkVDc3E5MHV2eUNNUnVPSzU2U2xDVXZvQUFQbkdxY1k5MnVRQWNiUEV0TXpXeF80RjFqcm1qRjY5dUNHY0J0VXpWeDd3YkdiZ0V5RVNnalREV3ZxRDBIeWZsTjRpdzl3NmZiZnNEUlctbEtNb2thYl9SM2lDRFVmTXRYTjVkUQ?oc=5"
-      },
-      "published": "2026-12-19T00:32:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.036961435185184,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "3c52d2319a39e300fa02ff85",
-      "title": "Drones strike 3 ships off Romania's Black Sea coast - The Kyiv Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbERPRlJiaV83dHA5ZW9XZTNYY1NRVlE2ZWRUSWJKdTFsUWtUZ0d6MzZkblo5S1MzSS1jQTJtU01HOGtRbTE4aTJBak5FN0ZRaDZCRGlaSlRqV3c1Z096WmJ0czVwMko3YkdwQXNBb0FCOWR4M3dKMHRicldfdkpqNV9IeS1LZw?oc=5",
-      "source": "The Kyiv Independent",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbERPRlJiaV83dHA5ZW9XZTNYY1NRVlE2ZWRUSWJKdTFsUWtUZ0d6MzZkblo5S1MzSS1jQTJtU01HOGtRbTE4aTJBak5FN0ZRaDZCRGlaSlRqV3c1Z096WmJ0czVwMko3YkdwQXNBb0FCOWR4M3dKMHRicldfdkpqNV9IeS1LZw?oc=5"
-      },
-      "published": "2026-12-19T00:18:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.01740125,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a5b9cf7bf044a61c4b16e3e1",
-      "title": "Yemen Strikes Saudi Oil Refineries, Power Plants after Raids Kill 35 Children - Palestine Chronicle",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVpxZDM5ZW5VNEw5QlZWT3VKampvZ1EyU09ueGJfRTRmd1RrTEFJRDZEalNLQkY1WUhHT3JYdGdURm5WSGpCbW8xam5hQzBydzRKTkZQbXQ4ZlM2QkVpQXVBY1BVWklhVXFJSXdqdVlneFpGekExU1A1SUNUblNQMVZxcmRnaUUwNmhwWFFWZUJwekVjckQxYmZyWEdIWElrS2FYN3JvZlBXb2NmMzJfRmFn?oc=5",
-      "source": "Palestine Chronicle",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVpxZDM5ZW5VNEw5QlZWT3VKampvZ1EyU09ueGJfRTRmd1RrTEFJRDZEalNLQkY1WUhHT3JYdGdURm5WSGpCbW8xam5hQzBydzRKTkZQbXQ4ZlM2QkVpQXVBY1BVWklhVXFJSXdqdVlneFpGekExU1A1SUNUblNQMVZxcmRnaUUwNmhwWFFWZUJwekVjckQxYmZyWEdIWElrS2FYN3JvZlBXb2NmMzJfRmFn?oc=5"
-      },
-      "published": "2026-12-18T23:51:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 18.98087347222222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
