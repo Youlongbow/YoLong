@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T10:32:24.922888+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T10:39:02.583Z",
+  "generated": "2026-12-19T10:44:39.829Z",
   "cohort": "backlog",
   "page": 279,
   "pages": 1589,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.8505687268518507,
+        "timeliness": 0.8427838657407385,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.7048511342592612,
+        "timeliness": 0.697066273148149,
         "focus": 0,
         "sourceReliability": null
       },
@@ -123,7 +123,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.6412631712962984,
+        "timeliness": 0.6334783101851862,
         "focus": 0,
         "sourceReliability": null
       },
@@ -164,7 +164,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.5558465046296313,
+        "timeliness": 0.548061643518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -205,7 +205,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.444689097222222,
+        "timeliness": 10.436904236111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -247,7 +247,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 10.431263171296296,
+        "timeliness": 10.423478310185185,
         "focus": 15,
         "sourceReliability": null
       },
@@ -289,7 +289,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.180615023148148,
+        "timeliness": 10.172830162037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -331,7 +331,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 10.128554837962962,
+        "timeliness": 10.120769976851852,
         "focus": 15,
         "sourceReliability": null
       },
@@ -372,7 +372,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 9.96596224537037,
+        "timeliness": 9.95817738425926,
         "focus": 15,
         "sourceReliability": null
       },
@@ -413,7 +413,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 9.697050208333334,
+        "timeliness": 9.689265347222223,
         "focus": 15,
         "sourceReliability": null
       },
@@ -454,13 +454,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.673971504629629,
+        "timeliness": 9.666186643518518,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "commentary"
+      ]
+    },
+    {
+      "id": "482e5a814005f1053517c944",
+      "title": "Earthquake in northwestern China kills 39, injures 90",
+      "discoveryUrl": "https://www.dawn.com/news/2051146/earthquake-in-northwestern-china-kills-39-injures-90",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051146/earthquake-in-northwestern-china-kills-39-injures-90",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T04:39:59.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 25,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 9.494265347222223,
+        "focus": 10,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "chinese-interest"
       ]
     },
     {
@@ -495,7 +535,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.421008541666668,
+        "timeliness": 9.413223680555555,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -536,7 +576,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 5.327790949074073,
+        "timeliness": 5.320006087962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -578,151 +618,13 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 5.108392800925927,
+        "timeliness": 5.1006079398148145,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "b7f1adbef6a6ea07a36fc9e3",
-      "title": "Russian ships U-turned in Mediterranean after Ukraine strikes: AFP analysis - RFI",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcnZyMmZEYWJSMUNKSjlnb0U4TUIxTWNlNGtJMjhLNU9kRGlxNmVwRHAyY2Q2SFBxWjhiY2FlaG55NU5zT3ZyN0xqYXlJUDBib3otTDRhWTBYLTNZSW1FaDc3bnVJOU5nX25yVzBDSUp0VVRiQzBxWlB5aW9HNTFxdlM2bnZlZFBDWnhCc3lFaUlkNE9pRV9obkZ3M2RMN09UYnk5S2syN19nTGVIUnVSM0tPeHF1ZjVv?oc=5",
-      "source": "RFI",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcnZyMmZEYWJSMUNKSjlnb0U4TUIxTWNlNGtJMjhLNU9kRGlxNmVwRHAyY2Q2SFBxWjhiY2FlaG55NU5zT3ZyN0xqYXlJUDBib3otTDRhWTBYLTNZSW1FaDc3bnVJOU5nX25yVzBDSUp0VVRiQzBxWlB5aW9HNTFxdlM2bnZlZFBDWnhCc3lFaUlkNE9pRV9obkZ3M2RMN09UYnk5S2syN19nTGVIUnVSM0tPeHF1ZjVv?oc=5"
-      },
-      "published": "2026-12-11T16:41:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 25,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 4.504480763888887,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "commentary"
-      ],
-      "similarHeadlineIds": [
-        "ad4c7c4b97116f00e7e44d71",
-        "4e7e447f57dcd0dd4c845a4d"
-      ]
-    },
-    {
-      "id": "ad4c7c4b97116f00e7e44d71",
-      "title": "Russian ships U-turned in Mediterranean after Ukraine strikes: AFP analysis - France 24",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWRPQkZob2gtRkJySlpzWmNsTGZFWjdQUHhMS3BrdFhrbVpOTF9tN2NwQ2ZCOUVpRGdCUlBOTzF4R1FmR1REeGFvdEd0T3AzbmlQTk9WNzg0TklrVE1uRmdEb19POGlKazJSbmpiU0I0YnNqMU9OZS1PdmVIek1tZUpiY0ZVRmY0cmMzRlhISXl0YVdEVGx2OWU3Y3J5ZHpnSUh4dWtRWGVJMWhJcmxpeERLYU1oQ1hIQWYxcldB?oc=5",
-      "source": "France 24",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWRPQkZob2gtRkJySlpzWmNsTGZFWjdQUHhMS3BrdFhrbVpOTF9tN2NwQ2ZCOUVpRGdCUlBOTzF4R1FmR1REeGFvdEd0T3AzbmlQTk9WNzg0TklrVE1uRmdEb19POGlKazJSbmpiU0I0YnNqMU9OZS1PdmVIek1tZUpiY0ZVRmY0cmMzRlhISXl0YVdEVGx2OWU3Y3J5ZHpnSUh4dWtRWGVJMWhJcmxpeERLYU1oQ1hIQWYxcldB?oc=5"
-      },
-      "published": "2026-12-11T16:41:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 25,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 4.504040949074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "commentary"
-      ],
-      "similarHeadlineIds": [
-        "b7f1adbef6a6ea07a36fc9e3",
-        "4e7e447f57dcd0dd4c845a4d"
-      ]
-    },
-    {
-      "id": "4e7e447f57dcd0dd4c845a4d",
-      "title": "Russian ships U-turned in Mediterranean after Ukraine strikes: AFP analysis - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFUyWVhLU0Q4T1hpSVh4cHR1bWtVdHNnS1dzQXdkVndoNVJmX0NhUTBsZFJRWV9STjdzNmhuLVd0OW5jMHMzQjFTby1NekZvNGg3b1pVeVlHN2JLZnZkdlAzdnBrN2o3Ukc5NW9ld3ZwR3gwMFozLUhMWGJmdUYtVnphVTFxU09tS2MySWZmOUZxZmFYYUJ2TQ?oc=5",
-      "source": "Yahoo",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFUyWVhLU0Q4T1hpSVh4cHR1bWtVdHNnS1dzQXdkVndoNVJmX0NhUTBsZFJRWV9STjdzNmhuLVd0OW5jMHMzQjFTby1NekZvNGg3b1pVeVlHN2JLZnZkdlAzdnBrN2o3Ukc5NW9ld3ZwR3gwMFozLUhMWGJmdUYtVnphVTFxU09tS2MySWZmOUZxZmFYYUJ2TQ?oc=5"
-      },
-      "published": "2026-12-11T16:39:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 25,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 4.501240023148149,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "commentary"
-      ],
-      "similarHeadlineIds": [
-        "b7f1adbef6a6ea07a36fc9e3",
-        "ad4c7c4b97116f00e7e44d71"
       ]
     },
     {
@@ -758,7 +660,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.451865023148148,
+        "timeliness": 0.4440801620370358,
         "focus": 0,
         "sourceReliability": null
       },
@@ -799,7 +701,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.4090178009259269,
+        "timeliness": 0.40123293981481467,
         "focus": 0,
         "sourceReliability": null
       },
@@ -840,7 +742,89 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.40570761574074155,
+        "timeliness": 0.39792275462962934,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "fe4ee91cd5868f4a4cfe9b41",
+      "title": "沙特一天然气站，遭胡塞武装袭击 - 新浪网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDJ0QllESWVVRzBSN1JERTZJR2FxOElScDZqX3R2LTVrWHBDb3BISTVoZXB0N1FPRW1td2N5TW10TUx0dlN0TnVCVnpUQVlLUHhHaGpfWkZRZHRNN2JsbzFHbnB5QXBPZVN6bWpKak52Y1NsaGdqaU5pek84VGNUN2pR?oc=5",
+      "source": "新浪网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDJ0QllESWVVRzBSN1JERTZJR2FxOElScDZqX3R2LTVrWHBDb3BISTVoZXB0N1FPRW1td2N5TW10TUx0dlN0TnVCVnpUQVlLUHhHaGpfWkZRZHRNN2JsbzFHbnB5QXBPZVN6bWpKak52Y1NsaGdqaU5pek84VGNUN2pR?oc=5"
+      },
+      "published": "2026-12-09T15:09:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 25,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0.36838571759259153,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "8dea24db403520fd40a79d32",
+      "title": "UK Says Iran ‘Highly Likely’ Behind July Cyberattack on Industrial Devices - The Defense Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HcEpNV3JzVktnMEtvVzBUaUtPZURXdll5LXRCSlR4S1pCcW9Hczl2ZTJCb0N5bjdtYTY1cTV6bDRjV3phVHN6eWw4N1FZUDV2LUUzUnQzUklDVjl4bUF5emxwXzluMjY3SUE?oc=5",
+      "source": "The Defense Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HcEpNV3JzVktnMEtvVzBUaUtPZURXdll5LXRCSlR4S1pCcW9Hczl2ZTJCb0N5bjdtYTY1cTV6bDRjV3phVHN6eWw4N1FZUDV2LUUzUnQzUklDVjl4bUF5emxwXzluMjY3SUE?oc=5"
+      },
+      "published": "2026-12-09T14:52:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 25,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0.3450523842592581,
         "focus": 0,
         "sourceReliability": null
       },
