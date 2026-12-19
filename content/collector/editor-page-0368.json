@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50433168465",
+  "collectionRunId": "50438720349",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T02:44:14.669791+00:00",
+  "collectionObservedAt": "2026-12-19T03:40:24.233137+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T02:54:16.869Z",
+  "generated": "2026-12-19T03:43:38.200Z",
   "page": 368,
-  "pages": 1852,
+  "pages": 1856,
   "queue": [
     {
       "id": "7c6d9da7e02a4c511a3fd420",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.2329454166666665,
+        "timeliness": 2.164180138888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -81,7 +81,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.214334305555557,
+        "timeliness": 2.1455690277777784,
         "focus": 0,
         "sourceReliability": null
       },
@@ -122,7 +122,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.072204675925928,
+        "timeliness": 2.0034393981481493,
         "focus": 0,
         "sourceReliability": null
       },
@@ -163,7 +163,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.0644963425925944,
+        "timeliness": 1.9957310648148159,
         "focus": 0,
         "sourceReliability": null
       },
@@ -252,7 +252,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.034727824074075,
+        "timeliness": 1.9659625462962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -293,7 +293,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.025329675925928,
+        "timeliness": 1.9565643981481493,
         "focus": 0,
         "sourceReliability": null
       },
@@ -334,7 +334,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.020607453703704,
+        "timeliness": 1.9518421759259255,
         "focus": 0,
         "sourceReliability": null
       },
@@ -375,7 +375,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.015862083333335,
+        "timeliness": 1.9470968055555566,
         "focus": 0,
         "sourceReliability": null
       },
@@ -416,7 +416,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.967250972222221,
+        "timeliness": 1.8984856944444424,
         "focus": 0,
         "sourceReliability": null
       },
@@ -457,7 +457,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.84792226851852,
+        "timeliness": 1.7791569907407414,
         "focus": 0,
         "sourceReliability": null
       },
@@ -498,7 +498,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.8433157870370387,
+        "timeliness": 1.7745505092592602,
         "focus": 0,
         "sourceReliability": null
       },
@@ -585,7 +585,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.8084778240740746,
+        "timeliness": 1.7397125462962961,
         "focus": 0,
         "sourceReliability": null
       },
@@ -626,13 +626,89 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.709450046296297,
+        "timeliness": 1.6406847685185184,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident"
       ]
+    },
+    {
+      "id": "c87ca5ff6f3a6180f539624a",
+      "title": "Delayed LG polls",
+      "discoveryUrl": "https://www.dawn.com/news/2052247/delayed-lg-polls",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2052247/delayed-lg-polls",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-19T03:30:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 26,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 19.982883842592592,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "b91d25f489c04eaf1a8671be",
+      "title": "UK PM details plan to reduce House of Lords by ‘at least half’",
+      "discoveryUrl": "https://www.dawn.com/news/2052275/uk-pm-details-plan-to-reduce-house-of-lords-by-at-least-half",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2052275/uk-pm-details-plan-to-reduce-house-of-lords-by-at-least-half",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-19T02:49:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 26,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 19.925985694444446,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
     },
     {
       "id": "c9f9ecea9e14f0df9aa5b425",
@@ -666,7 +742,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.97273708333333,
+        "timeliness": 19.903971805555557,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -704,7 +780,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.96866300925926,
+        "timeliness": 19.89989773148148,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -742,7 +818,45 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.951602824074072,
+        "timeliness": 19.882837546296297,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": []
+    },
+    {
+      "id": "bb86b4f74620b825d0360438",
+      "title": "Two escape using bed sheets in Belgian jailbreak",
+      "discoveryUrl": "https://www.dawn.com/news/2052276/two-escape-using-bed-sheets-in-belgian-jailbreak",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2052276/two-escape-using-bed-sheets-in-belgian-jailbreak",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-19T01:52:25.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 26,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 19.84628662037037,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -780,131 +894,11 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 19.914380601851853,
+        "timeliness": 19.845615324074075,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": []
-    },
-    {
-      "id": "582bf857919ee7cf0fc2a04b",
-      "title": "Balochistan tightens rules on public spending",
-      "discoveryUrl": "https://www.dawn.com/news/2052263/balochistan-tightens-rules-on-public-spending",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2052263/balochistan-tightens-rules-on-public-spending",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-19T01:51:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 26,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 19.913084305555557,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": []
-    },
-    {
-      "id": "0926b62d5018ba1e96e73393",
-      "title": "Yemen: Stability Key to Securing Red Sea and Bab al-Mandab Shipping - Jordan News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0hHNGF1M2oySXdNbjJyYm04M0oyZnl1LUtyUi0xMzNfUVRoQ2lXXzltSHd2SmhLTFRxamhTU1lFR3NGV0F6ZDFpdzFtWUlwQmpzSlE3OURGNDdzeFBkclpNd2U4YjlWNkJ5OGFxMWpyNW5PN0FRYVlOYnZtNDI4RGVCaVhVOE83MWxrMFYxQmFXUHlYbkR6OGFjX3FYMGJXTkFxa3hQTWRreUcyTE1hQ0l3TUdwN3NWUjhUeWpR?oc=5",
-      "source": "Jordan News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0hHNGF1M2oySXdNbjJyYm04M0oyZnl1LUtyUi0xMzNfUVRoQ2lXXzltSHd2SmhLTFRxamhTU1lFR3NGV0F6ZDFpdzFtWUlwQmpzSlE3OURGNDdzeFBkclpNd2U4YjlWNkJ5OGFxMWpyNW5PN0FRYVlOYnZtNDI4RGVCaVhVOE83MWxrMFYxQmFXUHlYbkR6OGFjX3FYMGJXTkFxa3hQTWRreUcyTE1hQ0l3TUdwN3NWUjhUeWpR?oc=5"
-      },
-      "published": "2026-12-17T08:51:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 26,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 16.497366712962965,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "59e66572e465434c05d33862",
-      "title": "US Senate Passes Bill to Shut Chinese Automakers Out Of American Market Until 2042 - Times Now",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzU0dm82RmlnTS1sYWVuRmxBRzNCczQzUVU0Wm9CcjRvZmRRdVVYVjhuaVFRTFhDUTFPWk55Tk9uOFdMeXZfUW9LdDd5d0pYZjlxN0NieTRveE9pUC1yaDIxOWxfVjljOEFwYWVSem01NlJEbXhRRHJtaE56Z3hxVlFERWVqUEhsRVpDQy1XcnFTa3V5S1lQNl96UkltSGkycF9vZnFIRlQ4SE41LU9vWFlpaHRlbkNQQlhJVUpPU1pMOWl2aWVjb3ZJT3NEMzhIWVRkdkpla19JTVnSAeABQVVfeXFMTmdpdHZDY180VlRleVFuXzA1bTdwUHF4bFY5TDkwYmtCT0k3WUVBallWb1NVRzJqZVlPRDVoRE5aOG55UG80a2JoZmlXMG9pRWZDNk1CNlM3OTZEU3VSRGtaNngwemtHY3ZhejBCQUNTbnR6c1ZjX2pXVElOWHRXSlNZdEtybWhwZXhhMUZKbTFsank0X0RoeElrZnlSR1dhZXFwR016VWhaYnI3N3lSNXAwRU5nR3BuWFdRYmQ1VXQ5UXNLTVhGMXI3Tkd1REdBenZmT2VnSUVMamxzdHpTenc?oc=5",
-      "source": "Times Now",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzU0dm82RmlnTS1sYWVuRmxBRzNCczQzUVU0Wm9CcjRvZmRRdVVYVjhuaVFRTFhDUTFPWk55Tk9uOFdMeXZfUW9LdDd5d0pYZjlxN0NieTRveE9pUC1yaDIxOWxfVjljOEFwYWVSem01NlJEbXhRRHJtaE56Z3hxVlFERWVqUEhsRVpDQy1XcnFTa3V5S1lQNl96UkltSGkycF9vZnFIRlQ4SE41LU9vWFlpaHRlbkNQQlhJVUpPU1pMOWl2aWVjb3ZJT3NEMzhIWVRkdkpla19JTVnSAeABQVVfeXFMTmdpdHZDY180VlRleVFuXzA1bTdwUHF4bFY5TDkwYmtCT0k3WUVBallWb1NVRzJqZVlPRDVoRE5aOG55UG80a2JoZmlXMG9pRWZDNk1CNlM3OTZEU3VSRGtaNngwemtHY3ZhejBCQUNTbnR6c1ZjX2pXVElOWHRXSlNZdEtybWhwZXhhMUZKbTFsank0X0RoeElrZnlSR1dhZXFwR016VWhaYnI3N3lSNXAwRU5nR3BuWFdRYmQ1VXQ5UXNLTVhGMXI3Tkd1REdBenZmT2VnSUVMamxzdHpTenc?oc=5"
-      },
-      "published": "2026-12-17T08:48:36.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 26,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 16.493084305555556,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
     }
   ]
 }
