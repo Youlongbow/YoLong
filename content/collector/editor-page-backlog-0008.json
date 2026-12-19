@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T08:40:03.541328+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T08:49:10.987Z",
+  "generated": "2026-12-19T09:16:33.298Z",
   "cohort": "backlog",
   "page": 8,
-  "pages": 1578,
+  "pages": 1581,
   "queue": [
     {
       "id": "e816d18742b30e8300526562",
@@ -4441,7 +4441,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.20812351851852,
+        "timeliness": 8.170186504629628,
         "focus": 15,
         "sourceReliability": null
       },
@@ -4497,7 +4497,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.122660555555555,
+        "timeliness": 8.084723541666667,
         "focus": 15,
         "sourceReliability": null
       },
@@ -4540,47 +4540,6 @@
       ]
     },
     {
-      "id": "69b0744a61367b08a1793283",
-      "title": "Case Filed Against Unidentified Gunmen Over Reko Diq Attack",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
-      "source": "TBP",
-      "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-10T14:49:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 48,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 2.501294814814816,
-        "focus": 15,
-        "sourceReliability": 5
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ]
-    },
-    {
       "id": "d4c210c20a49950ca1d9f53d",
       "title": "Turbat residents pay tribute to Reko Diq attack victims - Dawn",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5",
@@ -4613,9 +4572,50 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.238077222222223,
+        "timeliness": 7.200140208333332,
         "focus": 15,
         "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "69b0744a61367b08a1793283",
+      "title": "Case Filed Against Unidentified Gunmen Over Reko Diq Attack",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-10T14:49:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 2.4633578009259267,
+        "focus": 15,
+        "sourceReliability": 5
       },
       "signals": [
         "priority-project",
