@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T20:32:48.267773+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T21:35:05.433Z",
+  "generated": "2026-12-19T22:05:18.329Z",
   "cohort": "backlog",
   "page": 9,
-  "pages": 1650,
+  "pages": 1653,
   "queue": [
     {
       "id": "e6d071c5f552bbb7c00e5049",
@@ -973,7 +973,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.144403564814816,
+        "timeliness": 7.102730393518518,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1029,7 +1029,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 7.058940601851852,
+        "timeliness": 7.017267430555556,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1104,7 +1104,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 6.174357268518518,
+        "timeliness": 6.1326840972222225,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1145,7 +1145,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.4375748611111128,
+        "timeliness": 1.395901689814817,
         "focus": 15,
         "sourceReliability": 5
       },
@@ -2076,48 +2076,6 @@
       ]
     },
     {
-      "id": "63d7925b5a0915c29f9bc3d2",
-      "title": "The Reko Diq Attack – TBP Editorial",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
-      "source": "TBP",
-      "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-14T15:34:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 45,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 9.500121157407408,
-        "focus": 15,
-        "sourceReliability": 5
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident",
-        "commentary"
-      ]
-    },
-    {
       "id": "f0a810b5c61df76f79171f95",
       "title": "Pakistan Blames India for Reko Diq Attack; Delhi Denies",
       "discoveryUrl": "https://thebalochistanpost.net/2026/12/pakistan-blames-india-for-reko-diq-attack-delhi-denies/",
@@ -2527,6 +2485,48 @@
       "signals": [
         "priority-project",
         "violent-incident"
+      ]
+    },
+    {
+      "id": "63d7925b5a0915c29f9bc3d2",
+      "title": "The Reko Diq Attack – TBP Editorial",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T15:34:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 44,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 9.45844798611111,
+        "focus": 15,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident",
+        "commentary"
       ]
     }
   ]
