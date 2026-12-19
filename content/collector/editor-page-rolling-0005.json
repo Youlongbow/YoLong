@@ -1,9 +1,9 @@
 {
-  "collectionRunId": "50449485953",
+  "collectionRunId": "50456109464",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T05:35:54.927796+00:00",
+  "collectionObservedAt": "2026-12-19T06:48:18.217751+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T06:14:16.511Z",
+  "generated": "2026-12-19T06:53:58.781Z",
   "cohort": "rolling",
   "page": 5,
   "pages": 221,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.573544120370372,
+        "timeliness": 15.518617615740741,
         "focus": 0,
         "sourceReliability": null
       },
@@ -82,7 +82,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.27317375,
+        "timeliness": 15.218247245370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +124,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.906113564814815,
+        "timeliness": 14.851187060185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.90153023148148,
+        "timeliness": 14.846603726851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -210,7 +210,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.836368194444443,
+        "timeliness": 14.781441689814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -253,7 +253,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.822687638888889,
+        "timeliness": 14.76776113425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -296,7 +296,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.71081263888889,
+        "timeliness": 14.655886134259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -345,7 +345,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.71081263888889,
+        "timeliness": 14.655886134259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -394,7 +394,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.70703949074074,
+        "timeliness": 14.65211298611111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -437,7 +437,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.68967837962963,
+        "timeliness": 14.634751875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -480,13 +480,97 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.65416912037037,
+        "timeliness": 14.599242615740742,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "f62493acf711836c2ff55d9a",
+      "title": "Russian drone strikes civilian infrastructure in Sumy with no casualties reported - UkrMedia News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkMWN3Zk1JTVVHODVnb180dnd5azN5WWZGLUIwdEZFZjJ6ZHVyZm0wLWJEMnFHa2RweVVYanQ0OW9oT2hyMDV3bU1xWncwTHNTVGhBdmg4bWJHeTJIRXFIYkM0NnFNX29pMmttRGF2YXVsU1lSNVJz?oc=5",
+      "source": "UkrMedia News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkMWN3Zk1JTVVHODVnb180dnd5azN5WWZGLUIwdEZFZjJ6ZHVyZm0wLWJEMnFHa2RweVVYanQ0OW9oT2hyMDV3bU1xWncwTHNTVGhBdmg4bWJHeTJIRXFIYkM0NnFNX29pMmttRGF2YXVsU1lSNVJz?oc=5"
+      },
+      "published": "2026-12-18T06:45:13.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.98889539351852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "3c86f144305053cfbe1785b1",
+      "title": "Drones strike Lypetsk-2 air base housing Su-34, Su-35 and MiG-31 jets - UkrMedia News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWnJpcVRDMWN3UnJwbWQ5S2FvMzA4N2c1bGRVdVNYZW9rQmw1MEQ5N0pNR1ViVGR6ekhqdTZSaWxQQlVtaXZPWHlTMDVyby10V2RuUUF0V0Q0aDNiWlpqU0RRNHBPTW9zTHJocmhoSQ?oc=5",
+      "source": "UkrMedia News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWnJpcVRDMWN3UnJwbWQ5S2FvMzA4N2c1bGRVdVNYZW9rQmw1MEQ5N0pNR1ViVGR6ekhqdTZSaWxQQlVtaXZPWHlTMDVyby10V2RuUUF0V0Q0aDNiWlpqU0RRNHBPTW9zTHJocmhoSQ?oc=5"
+      },
+      "published": "2026-12-18T06:22:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.957066689814816,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -523,7 +607,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.97067375,
+        "timeliness": 17.91574724537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -565,7 +649,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.962965416666666,
+        "timeliness": 17.908038912037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -607,7 +691,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.94453949074074,
+        "timeliness": 17.88961298611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -649,7 +733,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.927618194444445,
+        "timeliness": 17.872691689814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -691,7 +775,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.918729305555555,
+        "timeliness": 17.863802800925924,
         "focus": 0,
         "sourceReliability": null
       },
@@ -733,7 +817,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.914030231481483,
+        "timeliness": 17.859103726851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -775,7 +859,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.890743194444443,
+        "timeliness": 17.835816689814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -786,90 +870,6 @@
       "crossLanguageReviewIds": [
         "9f8bdd348557dd8f7765d497",
         "12de7718fd05b83c921d14c9"
-      ]
-    },
-    {
-      "id": "558327b7358b950ee04e9371",
-      "title": "Iran Strikes Eight Tankers in One Day, Hitting Iraq and UAE Oil Transfer Hubs - The SOFX Report",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM21TWDhYWE8ycUFrWHZETGlZU2lNQ1pvX3YxbF9ZdUJvb09GbFQ1WE5EOFA1NTR0ZW55aFFkS040STVlaTRVS2JqUTdaelBwVTN6OGE1ajI0cnhCNzJNU1FXZ3RfLVZNeWtVR090R05CU1F0LWR5QzVObmkwRUlyRnhDZ1NSSHlkcWdTcUZvMzZHRFdta0U5aFU3cEFHbXM?oc=5",
-      "source": "The SOFX Report",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM21TWDhYWE8ycUFrWHZETGlZU2lNQ1pvX3YxbF9ZdUJvb09GbFQ1WE5EOFA1NTR0ZW55aFFkS040STVlaTRVS2JqUTdaelBwVTN6OGE1ajI0cnhCNzJNU1FXZ3RfLVZNeWtVR090R05CU1F0LWR5QzVObmkwRUlyRnhDZ1NSSHlkcWdTcUZvMzZHRFdta0U5aFU3cEFHbXM?oc=5"
-      },
-      "published": "2026-12-18T04:27:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.85203949074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "48c11822680ed396f2f85ca4",
-      "title": "US military strike against alleged drug vessel in Caribbean leaves 3 killed - TRT World",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ybHUtVkZKNDVJWWk4NVc1eGUtUnhfRTlLNU9meU13UkJDT2t0dDdYbWNLemY1U1hQZHdzVm1LbDhkSEpGVzBIZGhJMVhzSmJqU19IS3M5SEQ?oc=5",
-      "source": "TRT World",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ybHUtVkZKNDVJWWk4NVc1eGUtUnhfRTlLNU9meU13UkJDT2t0dDdYbWNLemY1U1hQZHdzVm1LbDhkSEpGVzBIZGhJMVhzSmJqU19IS3M5SEQ?oc=5"
-      },
-      "published": "2026-12-18T03:51:13.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.802155231481482,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
       ]
     }
   ]
