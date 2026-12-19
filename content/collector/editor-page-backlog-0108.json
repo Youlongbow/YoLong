@@ -1,13 +1,55 @@
 {
-  "collectionRunId": "50410434739",
+  "collectionRunId": "50421151852",
   "trialId": null,
-  "collectionObservedAt": "2026-12-18T23:30:10.881442+00:00",
+  "collectionObservedAt": "2026-12-19T00:54:41.667429+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T00:05:00.650Z",
+  "generated": "2026-12-19T01:01:35.321Z",
   "cohort": "backlog",
   "page": 108,
-  "pages": 1540,
+  "pages": 1543,
   "queue": [
+    {
+      "id": "e9cae6bec1aab1cf81550669",
+      "title": "Nine people injured in Russian drone strike on office building in Kharkiv - Yahoo",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmN5MjZzeF9kaE1VOUVpMXl5b1RGLU9jRWRWTTJDRmFzeDJsWWE3TUVPMzdmVlY1dWVfeTR4RnBUempaUnZ1d3Zia19fUlJ2ZERpQkEtT1ZvbXU0ek91MElLUkpTWDdxYmtycHJlajFJTF83QXhTd3J2c0NqZ2FDOFpMbGlyVFZOSWowXzA0NTRnNGlN?oc=5",
+      "source": "Yahoo",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmN5MjZzeF9kaE1VOUVpMXl5b1RGLU9jRWRWTTJDRmFzeDJsWWE3TUVPMzdmVlY1dWVfeTR4RnBUempaUnZ1d3Zia19fUlJ2ZERpQkEtT1ZvbXU0ek91MElLUkpTWDdxYmtycHJlajFJTF83QXhTd3J2c0NqZ2FDOFpMbGlyVFZOSWowXzA0NTRnNGlN?oc=5"
+      },
+      "published": "2026-12-07T07:39:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "f8bdacd7419d1acc18549562",
       "title": "Drone Strike in Sudan Kills 23, Including Five Children - POLITIS - To the point",
@@ -894,48 +936,6 @@
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "f1dbde2c3fdccd2aac1da900",
-      "title": "Attacks Strike Commercial Ships Near UAE and Strait of Hormuz - bsinews.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wazRMdmVlRkxEWW4yOUh5RE12TllXWk1VdG1UalBEVmFzZ3BaemdPSkhaS2ZYLXNkZzV6UWFuWkc1MXBDSzdVdi13WnNGNUJvbG9IOUtiYlVvaHFROXc?oc=5",
-      "source": "bsinews.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wazRMdmVlRkxEWW4yOUh5RE12TllXWk1VdG1UalBEVmFzZ3BaemdPSkhaS2ZYLXNkZzV6UWFuWkc1MXBDSzdVdi13WnNGNUJvbG9IOUtiYlVvaHFROXc?oc=5"
-      },
-      "published": "2026-12-07T00:36:36.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
       ]
     }
   ]
