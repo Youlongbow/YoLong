@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T17:30:06.455671+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T17:33:48.104Z",
+  "generated": "2026-12-19T17:39:10.649Z",
   "cohort": "backlog",
   "page": 207,
-  "pages": 1632,
+  "pages": 1633,
   "queue": [
-    {
-      "id": "e0efd932e9409c1e1b5f4293",
-      "title": "Gulf oil exports edge down in November as ship attacks stay near record high - Bradenton Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtZ29XMWs4WXM1TVA4V2ZUTjFyWl9pNGpQMHo5MFVmR05GZ0N6cnhZMVc5NXgyWEptN2sxaTdsb3hCOEJxT0h4Ul9hQldsNHhDb1gtbG5ydC1GV09QRW5JdDhrakdaR2Y4djZBdXV3?oc=5",
-      "source": "Bradenton Herald",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtZ29XMWs4WXM1TVA4V2ZUTjFyWl9pNGpQMHo5MFVmR05GZ0N6cnhZMVc5NXgyWEptN2sxaTdsb3hCOEJxT0h4Ul9hQldsNHhDb1gtbG5ydC1GV09QRW5JdDhrakdaR2Y4djZBdXV3?oc=5"
-      },
-      "published": "2026-12-02T13:18:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
     {
       "id": "fb6ec2e93708e33e64e10da3",
       "title": "Aftermath of a Russian drone attack in Kharkiv - The Lufkin Daily News",
@@ -901,6 +859,47 @@
       ],
       "similarHeadlineIds": [
         "845774446edef972a8720faa"
+      ]
+    },
+    {
+      "id": "b7df1b61a1b9e13896c69679",
+      "title": "The Commodities Feed: Oil market rallies amid Persian Gulf attacks",
+      "discoveryUrl": "https://www.hellenicshippingnews.com/the-commodities-feed-oil-market-rallies-amid-persian-gulf-attacks/",
+      "source": "HELLENIC",
+      "sourceResolution": {
+        "url": "https://www.hellenicshippingnews.com/the-commodities-feed-oil-market-rallies-amid-persian-gulf-attacks/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T11:00:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.hellenicshippingnews.com",
+        "discoveryDomain": "www.hellenicshippingnews.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     }
   ]
