@@ -1,13 +1,95 @@
 {
-  "collectionRunId": "50499069608",
+  "collectionRunId": "50505120147",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T14:32:21.394663+00:00",
+  "collectionObservedAt": "2026-12-19T15:32:23.910285+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T15:09:11.935Z",
+  "generated": "2026-12-19T15:37:00.218Z",
   "cohort": "backlog",
   "page": 161,
-  "pages": 1620,
+  "pages": 1622,
   "queue": [
+    {
+      "id": "7c98f122e317896139afcaf4",
+      "title": "Two killed in shooting at Islamic centre in US",
+      "discoveryUrl": "https://www.dawn.com/news/2050686/two-killed-in-shooting-at-islamic-centre-in-us",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050686/two-killed-in-shooting-at-islamic-centre-in-us",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T03:12:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 4.9663237268518525,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "2ff199ae8808b6bf150c0aa6",
+      "title": "俄军无人机袭击切尔尼戈夫 1死37伤 - 澳洲",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY3h1RjMyUFBmZ0Z4SW0xM3hmbXpyXzFhRndoenJZdFo2NWpBTGFJR0J0TlpaLTdWTm5WQzZsY19YUnZaVHFuVWl3dEVMQzdkWFpZVlc1ekVXNzR2U0NjZkdjang1NmxwX2J5M1JRLVlheEV2akZBVXFHX2tZc2VMb2hPbWN5REQ5cVZTM2NIQ3VaUHpYQzlSa3h1LTkxWllfbFQ0YUxUODRSdFFzSC1EQlEzczZNWHpWNzZaSnhGRkNpYmRQQmU4SDZ4ZkpZOHFBdXlVa3lmbWpieDZyMW83aDgya0dNVnVa?oc=5",
+      "source": "澳洲",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY3h1RjMyUFBmZ0Z4SW0xM3hmbXpyXzFhRndoenJZdFo2NWpBTGFJR0J0TlpaLTdWTm5WQzZsY19YUnZaVHFuVWl3dEVMQzdkWFpZVlc1ekVXNzR2U0NjZkdjang1NmxwX2J5M1JRLVlheEV2akZBVXFHX2tZc2VMb2hPbWN5REQ5cVZTM2NIQ3VaUHpYQzlSa3h1LTkxWllfbFQ0YUxUODRSdFFzSC1EQlEzczZNWHpWNzZaSnhGRkNpYmRQQmU4SDZ4ZkpZOHFBdXlVa3lmbWpieDZyMW83aDgya0dNVnVa?oc=5"
+      },
+      "published": "2026-12-10T08:59:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 36,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 1.4480135416666648,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "bbddab694b82ae851b0b1ab1",
       "title": "Four homes damaged in overnight Russian drone attack on Kyiv - The New Voice of Ukraine",
@@ -41,7 +123,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.4560768055555577,
+        "timeliness": 1.4174579861111134,
         "focus": 10,
         "sourceReliability": null
       },
@@ -132,7 +214,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.4462388425925923,
+        "timeliness": 1.407620023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -174,7 +256,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.438021250000002,
+        "timeliness": 1.3994024305555577,
         "focus": 10,
         "sourceReliability": null
       },
@@ -216,7 +298,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.4293638425925934,
+        "timeliness": 1.390745023148149,
         "focus": 10,
         "sourceReliability": null
       },
@@ -258,7 +340,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.42890087962963,
+        "timeliness": 1.3902820601851857,
         "focus": 10,
         "sourceReliability": null
       },
@@ -300,7 +382,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.4177666203703687,
+        "timeliness": 1.3791478009259244,
         "focus": 10,
         "sourceReliability": null
       },
@@ -342,7 +424,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 1.389595324074076,
+        "timeliness": 1.3509765046296316,
         "focus": 0,
         "sourceReliability": null
       },
@@ -384,7 +466,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.3463545833333335,
+        "timeliness": 1.3077357638888891,
         "focus": 10,
         "sourceReliability": null
       },
@@ -426,7 +508,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.3451971759259251,
+        "timeliness": 1.3065783564814808,
         "focus": 10,
         "sourceReliability": null
       },
@@ -468,7 +550,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.325822175925925,
+        "timeliness": 1.2872033564814807,
         "focus": 10,
         "sourceReliability": null
       },
@@ -510,7 +592,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.3227434722222213,
+        "timeliness": 1.284124652777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -555,7 +637,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.3227434722222213,
+        "timeliness": 1.284124652777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -600,7 +682,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 1.3220258796296314,
+        "timeliness": 1.283407060185187,
         "focus": 0,
         "sourceReliability": null
       },
@@ -704,7 +786,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 1.2839703240740725,
+        "timeliness": 1.2453515046296282,
         "focus": 0,
         "sourceReliability": null
       },
@@ -746,7 +828,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.271053657407407,
+        "timeliness": 1.2324348379629626,
         "focus": 10,
         "sourceReliability": null
       },
@@ -788,7 +870,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.2486462500000002,
+        "timeliness": 1.2100274305555558,
         "focus": 10,
         "sourceReliability": null
       },
@@ -830,7 +912,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.2415166203703727,
+        "timeliness": 1.2028978009259248,
         "focus": 10,
         "sourceReliability": null
       },
@@ -872,91 +954,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.2383916203703684,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "bf2c46d6c1bfed68e98e620c",
-      "title": "一架俄罗斯无人机袭击了克里沃罗格的一处基础设施 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDVzQ0dIenZvT2NfZWhEeGlqUDgtcEllM3N5dGhuOHdjR0laem5fTEtFNDBBR2R4b2g1R1NlSlJxWV9uLUdHZHBwOHBJNVBnLWJJRFkwMEkzd1ZHSHlTNzlZYm5YMjZkSGtsVjJjdWtvQ3FFb2lPcGpydlhaXzdIZjYzc0lzTVVxZmNyZXBtTGpwSUF6alE?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDVzQ0dIenZvT2NfZWhEeGlqUDgtcEllM3N5dGhuOHdjR0laem5fTEtFNDBBR2R4b2g1R1NlSlJxWV9uLUdHZHBwOHBJNVBnLWJJRFkwMEkzd1ZHSHlTNzlZYm5YMjZkSGtsVjJjdWtvQ3FFb2lPcGpydlhaXzdIZjYzc0lzTVVxZmNyZXBtTGpwSUF6alE?oc=5"
-      },
-      "published": "2026-12-10T05:59:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 36,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 1.2366323611111092,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3280f865c54d81f706ebdef0",
-      "title": "Colombia president says his helicopter targeted in drone attack - The Guardian",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5",
-      "source": "The Guardian",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0wzMkdJVk5tcExxRVBiWEFzS1BDcUlBdW5scDg0WFdxUUVrNW9YOFdIb2dTVjRqaWV1dmNlSEIxbHUwUktGS05pMWtsUnlYYTA2WUtDM2xSMzJZamRxMXNONC1vY3pYQUhlamR1d0JyV0x5a2c1MFVtVGVBUlIxRnE4TnE1b3ZqQ3Rpc05rdHRPV3UySTAwOWw0c2JvU1pJQ2lpTm42ckFOQmRieEE?oc=5"
-      },
-      "published": "2026-12-10T05:57:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 36,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 1.2338545833333328,
+        "timeliness": 1.199772800925924,
         "focus": 10,
         "sourceReliability": null
       },
