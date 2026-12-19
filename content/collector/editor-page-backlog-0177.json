@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T07:47:27.048578+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T07:51:58.263Z",
+  "generated": "2026-12-19T07:57:48.184Z",
   "cohort": "backlog",
   "page": 177,
   "pages": 1572,
   "queue": [
+    {
+      "id": "d25faa8ea5c68badded85d82",
+      "title": "Russian Drone Attack on Merefa in Kharkiv Region Injures 3, Sparking Fires - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16c0JJTmx5VU5sTmFBWVh0c2NJRlR5T1l4MHQ5RGc3dldoQ180VXVZOVVLNE1xaGFwMlNvb3VBRFlhSnhWeDV3R3RpUQ?oc=5",
+      "source": "Kyiv Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16c0JJTmx5VU5sTmFBWVh0c2NJRlR5T1l4MHQ5RGc3dldoQ180VXVZOVVLNE1xaGFwMlNvb3VBRFlhSnhWeDV3R3RpUQ?oc=5"
+      },
+      "published": "2026-12-06T11:45:41.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "6e8bd7dac94e9be755644633",
       "title": "俄首都再遭大规模无人机袭击 - 网易新闻客户端",
@@ -2279,54 +2321,6 @@
       ],
       "similarHeadlineIds": [
         "9576dc1c3264304a1afb5351"
-      ]
-    },
-    {
-      "id": "9576dc1c3264304a1afb5351",
-      "title": "5 oil tankers catch fire in the Strait of Hormuz following mysterious explosions - جريدة القدس",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mOGdHZ2ltSDJzSlhETDcwUWxIcEVodmVUX0RVT2ZwVEdFbWk1UDdCaEQ0UnIwQXVvT3lib1BXMk1TMjAzb3hKRGp3?oc=5",
-      "source": "جريدة القدس",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mOGdHZ2ltSDJzSlhETDcwUWxIcEVodmVUX0RVT2ZwVEdFbWk1UDdCaEQ0UnIwQXVvT3lib1BXMk1TMjAzb3hKRGp3?oc=5"
-      },
-      "published": "2026-12-06T06:04:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "8e3b4631a5c363502fe0158e"
-      ],
-      "similarHeadlineIds": [
-        "8e3b4631a5c363502fe0158e"
       ]
     }
   ]

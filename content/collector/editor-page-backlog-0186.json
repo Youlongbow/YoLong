@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T07:47:27.048578+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T07:51:58.263Z",
+  "generated": "2026-12-19T07:57:48.184Z",
   "cohort": "backlog",
   "page": 186,
   "pages": 1572,
   "queue": [
+    {
+      "id": "fe5aa188ca4bc62b5adb87de",
+      "title": "俄士兵躲过无人机袭击后将其反杀 - 网易新闻客户端",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yR004Y1Bxak9xcW9JWG41c3dyVnlvMkdKZmUydkxIMEczZG4ya3NqVWRJY2hsM0FxQUhPR1h2YTVqUEE3bUEtZ1pzWXAxTXdvclp3?oc=5",
+      "source": "网易新闻客户端",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yR004Y1Bxak9xcW9JWG41c3dyVnlvMkdKZmUydkxIMEczZG4ya3NqVWRJY2hsM0FxQUhPR1h2YTVqUEE3bUEtZ1pzWXAxTXdvclp3?oc=5"
+      },
+      "published": "2026-12-04T16:01:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "6718cfac4a1194d9cb46a923",
       "title": "12月4日，乌克兰无人机袭击俄罗斯补给卡车 - 网易新闻客户端",
@@ -1256,48 +1298,6 @@
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "aeb7e4a0a9d8b5621b45c569",
-      "title": "Concerned India condemns attacks on commercial shipping, guarantees safety to its seafaring community - IANS LIVE",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcVFxdHkwbnRKYXJCT2lOTDFsbWlJTXZWeHRTa052c0tFUFpoN01oZF9RUmE4ZmtMamlmWkhIblk1T1ltdnJ0MmRha1k0WVNKa3U3WjRsRzZsWG1zWGZjMVhCbUFFRWhERnV6ZFUwQ3Q5SmRWVGZxQUY4bUhwSmR4TnpxMmtNb2J1QWVzUHdNV2d3aVZJSlhId1FfR0hrTHZmTlY1UktFUTgtMjN5WGNhNDNKNjU3UkNsOVhQaGVldW5jbnlFNDlEZDB5RU85dlowRWc?oc=5",
-      "source": "IANS LIVE",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcVFxdHkwbnRKYXJCT2lOTDFsbWlJTXZWeHRTa052c0tFUFpoN01oZF9RUmE4ZmtMamlmWkhIblk1T1ltdnJ0MmRha1k0WVNKa3U3WjRsRzZsWG1zWGZjMVhCbUFFRWhERnV6ZFUwQ3Q5SmRWVGZxQUY4bUhwSmR4TnpxMmtNb2J1QWVzUHdNV2d3aVZJSlhId1FfR0hrTHZmTlY1UktFUTgtMjN5WGNhNDNKNjU3UkNsOVhQaGVldW5jbnlFNDlEZDB5RU85dlowRWc?oc=5"
-      },
-      "published": "2026-12-04T10:25:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]
