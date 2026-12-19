@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50444302251",
+  "collectionRunId": "50449485953",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T04:40:14.156696+00:00",
+  "collectionObservedAt": "2026-12-19T05:35:54.927796+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T04:49:10.038Z",
+  "generated": "2026-12-19T05:41:20.054Z",
   "cohort": "backlog",
   "page": 8,
-  "pages": 1556,
+  "pages": 1561,
   "queue": [
     {
       "id": "c96e044ed08dcd741d73988d",
@@ -3272,7 +3272,7 @@
       "published": "2026-12-13T11:18:30.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 48,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -3291,7 +3291,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.541357407407409,
+        "timeliness": 8.469292986111112,
         "focus": 15,
         "sourceReliability": null
       },
@@ -3347,7 +3347,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.455894444444445,
+        "timeliness": 8.383830023148148,
         "focus": 15,
         "sourceReliability": null
       },
@@ -3390,48 +3390,6 @@
       ]
     },
     {
-      "id": "d4c210c20a49950ca1d9f53d",
-      "title": "Turbat residents pay tribute to Reko Diq attack victims - Dawn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5",
-      "source": "Dawn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5"
-      },
-      "published": "2026-12-12T23:40:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 48,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 7.571311111111113,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ]
-    },
-    {
       "id": "69b0744a61367b08a1793283",
       "title": "Case Filed Against Unidentified Gunmen Over Reko Diq Attack",
       "discoveryUrl": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
@@ -3463,9 +3421,51 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.834528703703704,
+        "timeliness": 2.7624642824074073,
         "focus": 15,
         "sourceReliability": 5
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "d4c210c20a49950ca1d9f53d",
+      "title": "Turbat residents pay tribute to Reko Diq attack victims - Dawn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5",
+      "source": "Dawn",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5"
+      },
+      "published": "2026-12-12T23:40:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 7.499246689814816,
+        "focus": 15,
+        "sourceReliability": null
       },
       "signals": [
         "priority-project",
@@ -3504,7 +3504,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.897075,
+        "timeliness": 10.825010578703703,
         "focus": 15,
         "sourceReliability": 5
       },
@@ -3547,7 +3547,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.672121296296297,
+        "timeliness": 5.600056875,
         "focus": 15,
         "sourceReliability": null
       },

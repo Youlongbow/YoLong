@@ -1,13 +1,54 @@
 {
-  "collectionRunId": "50444302251",
+  "collectionRunId": "50449485953",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T04:40:14.156696+00:00",
+  "collectionObservedAt": "2026-12-19T05:35:54.927796+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T04:49:10.038Z",
+  "generated": "2026-12-19T05:41:20.054Z",
   "cohort": "backlog",
   "page": 33,
-  "pages": 1556,
+  "pages": 1561,
   "queue": [
+    {
+      "id": "262b8360bf4e63d84e29443a",
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-15T02:22:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 11.724501319444444,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
     {
       "id": "65536e537ad4c86bd0c7b35d",
       "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - WFIW",
@@ -41,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.656010185185185,
+        "timeliness": 11.58394576388889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -86,7 +127,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.645940740740741,
+        "timeliness": 11.573876319444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -128,55 +169,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.640662962962963,
+        "timeliness": 11.568598541666667,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "393b34e1e450639faf67b18f",
-      "title": "ASX Preview: Australian Shares to Fall on Oil Surplus Fears; Inghams Group Withdraws Fiscal 2027 Earnings Guidance on Woolworths Disruption - Yahoo Finance Australia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5",
-      "source": "Yahoo Finance Australia",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5"
-      },
-      "published": "2026-12-14T22:59:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 11.51508425925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     },
     {
@@ -212,7 +211,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 7.315037962962963,
+        "timeliness": 7.242973541666666,
         "focus": 0,
         "sourceReliability": null
       },
@@ -253,7 +252,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 1.9778388888888898,
+        "timeliness": 1.9057744675925932,
         "focus": 10,
         "sourceReliability": null
       },
@@ -261,6 +260,48 @@
         "operational-disruption",
         "industry",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "393b34e1e450639faf67b18f",
+      "title": "ASX Preview: Australian Shares to Fall on Oil Surplus Fears; Inghams Group Withdraws Fiscal 2027 Earnings Guidance on Woolworths Disruption - Yahoo Finance Australia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5",
+      "source": "Yahoo Finance Australia",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5"
+      },
+      "published": "2026-12-14T22:59:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 51,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 11.443019837962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -296,7 +337,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.483787962962962,
+        "timeliness": 11.411723541666666,
         "focus": 10,
         "sourceReliability": null
       },
@@ -338,7 +379,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.46969074074074,
+        "timeliness": 11.397626319444445,
         "focus": 0,
         "sourceReliability": null
       },
@@ -384,7 +425,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.351010185185185,
+        "timeliness": 11.278945763888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -426,7 +467,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.265662962962963,
+        "timeliness": 11.193598541666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -468,7 +509,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.262885185185185,
+        "timeliness": 11.190820763888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -517,7 +558,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.223602777777778,
+        "timeliness": 11.151538356481481,
         "focus": 0,
         "sourceReliability": null
       },
@@ -559,7 +600,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.222607407407407,
+        "timeliness": 11.15054298611111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -601,7 +642,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 11.199806481481481,
+        "timeliness": 11.127742060185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -643,7 +684,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.111496296296297,
+        "timeliness": 11.039431875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -705,7 +746,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 11.078162962962963,
+        "timeliness": 11.006098541666667,
         "focus": 0,
         "sourceReliability": null
       },
@@ -747,7 +788,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.020593518518519,
+        "timeliness": 10.948529097222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -789,7 +830,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 11.006473148148148,
+        "timeliness": 10.934408726851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -839,55 +880,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 10.999667592592592,
+        "timeliness": 10.927603171296296,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c46eecb7e40cc206cf226328",
-      "title": "Metair cuts jobs as Durban port disruption hits profit - thenational.co.za",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0pmQnZVeTU2TExsRlJkVmgzbzY4aFFDUk4wcF9LVEdBM29KVzhlbFJaY2FqRU5KcGo5X0FBQld4NGV3emVKRHlYU081VEFBeFFzc1V1LVN0UXo1Z29XbXoteEk3YTRpR1dfcDlZeFI0ZWI0SnNyWmlQWUxRREVlY255UEN4bnptR1ppajEtSUtDVEJBMGdla1ppUWhfZw?oc=5",
-      "source": "thenational.co.za",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0pmQnZVeTU2TExsRlJkVmgzbzY4aFFDUk4wcF9LVEdBM29KVzhlbFJaY2FqRU5KcGo5X0FBQld4NGV3emVKRHlYU081VEFBeFFzc1V1LVN0UXo1Z29XbXoteEk3YTRpR1dfcDlZeFI0ZWI0SnNyWmlQWUxRREVlY255UEN4bnptR1ppajEtSUtDVEJBMGdla1ppUWhfZw?oc=5"
-      },
-      "published": "2026-12-14T15:59:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 51,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 10.931125925925926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
