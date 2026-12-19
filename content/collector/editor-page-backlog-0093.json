@@ -1,13 +1,53 @@
 {
-  "collectionRunId": "50511678117",
+  "collectionRunId": "50517338934",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T16:35:49.156380+00:00",
+  "collectionObservedAt": "2026-12-19T17:30:06.455671+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T17:14:06.837Z",
+  "generated": "2026-12-19T17:33:48.104Z",
   "cohort": "backlog",
   "page": 93,
-  "pages": 1631,
+  "pages": 1632,
   "queue": [
+    {
+      "id": "9892bfb7d54cb67e3d5c7ecb",
+      "title": "Dozens die as ‘Saudi-led air strikes’ escalate across Yemen",
+      "discoveryUrl": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-13T02:50:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 6.774049050925926,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
     {
       "id": "0fdc696b36e52e72d0ab5271",
       "title": "US Congress passes funding bill to avert Christmas shutdown",
@@ -40,12 +80,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 6.787015092592592,
+        "timeliness": 6.759164791666668,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "d4ea8eeb42aa9e2b99833da6",
+      "title": "Russian glide bomb strikes leave Kherson power plant out of service at least until end of winter - The Kyiv Independent",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekhfTURHWFFoMkdITDVBVk90RlRpdzRQbDJ6N0h2VjNPOHdTeE8yallEc3BuTUdUcW1namM2NGNSS1dVc2dNZnZfcmVwb1A3TFlSRlFyYXNTcW91TVh1alNCdWRXaUZNYjVqTkpZLWM4aEJnTFBsUjJQdUZSanVwel9Ub0k2aUVGcWJIWFkyVFRCeFNWZGlFRDY0QzRVdG9YY2FIcEFhRzZJRHBmNUxsX19sWVVxb050VERPcmpaUzJqU0k?oc=5",
+      "source": "The Kyiv Independent",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekhfTURHWFFoMkdITDVBVk90RlRpdzRQbDJ6N0h2VjNPOHdTeE8yallEc3BuTUdUcW1namM2NGNSS1dVc2dNZnZfcmVwb1A3TFlSRlFyYXNTcW91TVh1alNCdWRXaUZNYjVqTkpZLWM4aEJnTFBsUjJQdUZSanVwel9Ub0k2aUVGcWJIWFkyVFRCeFNWZGlFRDY0QzRVdG9YY2FIcEFhRzZJRHBmNUxsX19sWVVxb050VERPcmpaUzJqU0k?oc=5"
+      },
+      "published": "2026-12-11T11:27:06.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 43,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 3.491433310185183,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -81,7 +163,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.4859502777777784,
+        "timeliness": 3.4580999768518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -123,7 +205,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.4579641666666667,
+        "timeliness": 3.43011386574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -165,7 +247,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.4422465740740726,
+        "timeliness": 3.414396273148146,
         "focus": 10,
         "sourceReliability": null
       },
@@ -207,7 +289,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.405765092592592,
+        "timeliness": 3.377914791666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -249,7 +331,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.3882882407407386,
+        "timeliness": 3.3604379398148154,
         "focus": 0,
         "sourceReliability": null
       },
@@ -291,7 +373,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.3685197222222207,
+        "timeliness": 3.340669421296294,
         "focus": 0,
         "sourceReliability": null
       },
@@ -336,7 +418,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.3469225000000016,
+        "timeliness": 3.319072199074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -381,7 +463,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.3469225000000016,
+        "timeliness": 3.319072199074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -426,7 +508,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.2608113888888894,
+        "timeliness": 3.2329610879629627,
         "focus": 10,
         "sourceReliability": null
       },
@@ -468,7 +550,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.220348425925927,
+        "timeliness": 3.192498125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -555,7 +637,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.2108113888888887,
+        "timeliness": 3.182961087962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -642,7 +724,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.1903715740740743,
+        "timeliness": 3.1625212731481476,
         "focus": 0,
         "sourceReliability": null
       },
@@ -687,7 +769,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.1733113888888873,
+        "timeliness": 3.145461087962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -729,7 +811,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.110116944444446,
+        "timeliness": 3.082266643518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -777,7 +859,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 3.110116944444446,
+        "timeliness": 3.082266643518519,
         "focus": 0,
         "sourceReliability": null
       },
@@ -825,7 +907,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 3.1052558333333344,
+        "timeliness": 3.0774055324074077,
         "focus": 10,
         "sourceReliability": null
       },
@@ -913,170 +995,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 3.0969225000000016,
+        "timeliness": 3.069072199074075,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "b664aedfe7ae0e18d5859f0c",
-      "title": "Russian Drone Strike on Ukraine's Dnipro Kills Two, Injures Four - Caspian Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ05QU2R1LWRiMVZUazhMUEZaYkh3eVpJbHBiN1laaXNUS3VQcHNGeHhKb29xX2lQM2x4VTNlbDlsaUNodTRBbDZjUThwUEZvRU1uOWNXbEZfckdELWNteWNxZkQwdElqOS1QV2E0RVZGWHhHbGZhMkZYRk9TbS1HV1ZibUpNSFJGTGpYbW8zZXVQdEFqNkpuNUdSMA?oc=5",
-      "source": "Caspian Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ05QU2R1LWRiMVZUazhMUEZaYkh3eVpJbHBiN1laaXNUS3VQcHNGeHhKb29xX2lQM2x4VTNlbDlsaUNodTRBbDZjUThwUEZvRU1uOWNXbEZfckdELWNteWNxZkQwdElqOS1QV2E0RVZGWHhHbGZhMkZYRk9TbS1HV1ZibUpNSFJGTGpYbW8zZXVQdEFqNkpuNUdSMA?oc=5"
-      },
-      "published": "2026-12-11T05:50:36.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 3.0519225,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "5204d9a4b454fd831b18b450",
-        "7734c9bba1a7c0bd064288eb",
-        "00f8196e6db72f4524556834",
-        "a06308e9ff6de8959f53ae03",
-        "bdbaa56a557fb759d3f7878f",
-        "6467b449c57ea99bed9fe45c",
-        "3c622e3635538df31a530a2f",
-        "51c069d38a3ae0ffd8c5ddae",
-        "cc9f88c5faab591c0bfea85e",
-        "ee389c843271436980a9feaf",
-        "2742f2cb8d1966bc5ba66c2a",
-        "d449af7fb388789a1c91b188",
-        "81c7068e67e05cf9d8379712",
-        "01343fe47192d0c13304bc89",
-        "0dc36cb7bc14db97d062be2a",
-        "3a1fe6191fc53657b7fbdca7",
-        "89f0d2d9bbbfc4c0c36215cd",
-        "c10cd21a05e38193f53254c1",
-        "aba073b5d11a117de31cea68",
-        "b6168e47a6c090016d1b5ebd",
-        "935b67538da94222d460ba64",
-        "0c9e85ded5e6798bde80e53c",
-        "72452f6041b3c41474a66862",
-        "fb2bf840e80bdfc05b2f7b48",
-        "c9001d0117439437e1d056f7",
-        "13eb59f71c19ffe67f6d349b",
-        "226c9e2ea811250d88dbf51f",
-        "1c12f2a1669d77f4f1592ccc",
-        "c03a93022a6a06ab46d96628",
-        "245f520148c48b94eed25ce0",
-        "4e3df0f0dd5ff69a79f16b9e",
-        "9fee08d6ae94b95a307ebca0",
-        "9d197e2ea7ce07c6e3d340cd",
-        "5599c9902719782f19b46763",
-        "e9bd311ca3ba71e8e9733e52",
-        "7d52c9709545544e8252811d",
-        "089a293398a6d2dd94cbe982",
-        "17b69cd432738ba1fe6512ed",
-        "3ccc70a348c3320775d81324",
-        "ffbe1faee0ea5bf2128d99c2",
-        "0bf3565dfd8d8cf53d1d62ab",
-        "7110a04a03c91d1bafb113ef",
-        "13f36a75fe371f02175b398c",
-        "fcd3ec2cd8384816e25de778"
-      ]
-    },
-    {
-      "id": "ed86e8d5ec7c15a831d8f936",
-      "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Macomb Daily",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVc2NVZzU3FPTC1qUDA4Q2I5dFpqRl80c0hFSFdfWWx2ZlZlaEpEbDJkU09aQkNKQUtjMjExbklta1RBMEI1WG8tM2NfWk9qQnFkQ09WMHpGLW9VVkxHaHJhVTEwLXdma1h0V1VvWG5VdEJ1bHRIUkwtUXVsc1FBWQ?oc=5",
-      "source": "Macomb Daily",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVc2NVZzU3FPTC1qUDA4Q2I5dFpqRl80c0hFSFdfWWx2ZlZlaEpEbDJkU09aQkNKQUtjMjExbklta1RBMEI1WG8tM2NfWk9qQnFkQ09WMHpGLW9VVkxHaHJhVTEwLXdma1h0V1VvWG5VdEJ1bHRIUkwtUXVsc1FBWQ?oc=5"
-      },
-      "published": "2026-12-11T05:50:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 3.051876203703703,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "8097542939c83a0d41aac042",
-        "f7e169325fc6f12d2bafadca",
-        "f8365be0e33de054e7b0d0f6",
-        "617ceda47f7d6fc347ac7e86",
-        "ea5ca90ba16e6b3f8b25fb45",
-        "b996750a6a932f5e6f07d347",
-        "7da35a6a416444fe18e68170",
-        "662935dc84bc04d03ded1559",
-        "6b81134d75c82bf76ee03567",
-        "6cba9545397606a84e9e346c",
-        "cbcf74cf49970c7e9cc7eac0",
-        "140ee2dc77eea20ef9d2b806",
-        "3c859bb98516d0a63d6e3801",
-        "7d2214908d08bda98f4bb5b4",
-        "9d0ac57461e02332672fb14f",
-        "a4403926e081eaffb05f709c",
-        "e6c330ecd7ba41be252de8df",
-        "1100efdc3913d86c4f1faaba",
-        "1f522d5acaddb6c5d3f7a99e",
-        "21df109bdabe1f4adcf28911",
-        "2880905e8f89a452867cffcc",
-        "63ef43f5fc9608de920e4248",
-        "a4b70e9a753ee652ed8e3a52",
-        "ac807a5d9ed2bb0472da8bb0",
-        "b1f25bea8d667d2808f6a277"
       ]
     }
   ]
