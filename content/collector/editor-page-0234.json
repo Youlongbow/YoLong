@@ -3,52 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T02:44:14.669791+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T02:48:40.371Z",
+  "generated": "2026-12-19T02:54:16.869Z",
   "page": 234,
   "pages": 1852,
   "queue": [
-    {
-      "id": "5a55231730357fc427c6b493",
-      "title": "Riyadh's landmark Faisaliah tower targeted in a drone attack amid Houthi threat - Deccan Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc29QSGtXdkxveVJHRFNIYklBNHZoOG40MzcxaDZfS2VvRWhRb2FTb3JuUUxhYmlUbnJvc0I5Z2FfeC01U01tVjJqRUQwd1BMdmxkTHQtemlKVlZHaFNFY0xVNXV0SXFDSVczQ2JucjNBZS1faDRmLUw1VVlYTGxXc29yQ0QxRThXZUFGLXZWTFNmemJYUDBxYXRjcE1PbnV4dTltV0JmbDVFQ1c4RDZJSnVfWGhpNkFjVWc2LXB6TjY0SnM?oc=5",
-      "source": "Deccan Herald",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc29QSGtXdkxveVJHRFNIYklBNHZoOG40MzcxaDZfS2VvRWhRb2FTb3JuUUxhYmlUbnJvc0I5Z2FfeC01U01tVjJqRUQwd1BMdmxkTHQtemlKVlZHaFNFY0xVNXV0SXFDSVczQ2JucjNBZS1faDRmLUw1VVlYTGxXc29yQ0QxRThXZUFGLXZWTFNmemJYUDBxYXRjcE1PbnV4dTltV0JmbDVFQ1c4RDZJSnVfWGhpNkFjVWc2LXB6TjY0SnM?oc=5"
-      },
-      "published": "2026-12-06T16:20:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "01de17eab77efa2bb19dcbcf",
       "title": "Two South Africans killed as Pakistan mine siege takes eight lives - Townpress Newspaper",
@@ -1433,6 +1391,46 @@
       "signals": [
         "violent-incident",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "6b6f22058c180acd17810d58",
+      "title": "Trenches and Road Closures Restrict Travel Around Nushki",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/trenches-and-road-closures-restrict-travel-around-nushki/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/trenches-and-road-closures-restrict-travel-around-nushki/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-06T14:25:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "operational-disruption"
       ]
     }
   ]
