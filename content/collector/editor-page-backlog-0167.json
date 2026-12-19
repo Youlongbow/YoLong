@@ -3,11 +3,55 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T04:40:14.156696+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T04:45:14.938Z",
+  "generated": "2026-12-19T04:49:10.038Z",
   "cohort": "backlog",
   "page": 167,
   "pages": 1556,
   "queue": [
+    {
+      "id": "2552c7b8db7c98b4bbd231fe",
+      "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
+      "discoveryUrl": "https://www.courthousenews.com/colombia-races-to-counter-a-surge-in-drone-bomb-attacks-by-armed-groups/",
+      "source": "COURTHOUSE",
+      "sourceResolution": {
+        "url": "https://www.courthousenews.com/colombia-races-to-counter-a-surge-in-drone-bomb-attacks-by-armed-groups/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-07T18:52:10.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.courthousenews.com",
+        "discoveryDomain": "www.courthousenews.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "d8b8f95c00e9e4fb5c59a8f4"
+      ]
+    },
     {
       "id": "3b5fb84752a360fcac79d546",
       "title": "Hong Kong-flagged vessel carrying 23 Indian seafarers attacked in UAE port, all crew safe: Shipping Minister - India's News.Net",
@@ -1348,48 +1392,6 @@
       "signals": [
         "violent-incident",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "a950ef935a014267b942bbd6",
-      "title": "Five years after a major cyberattack disrupted South Africa’s ports, another attack hits five container terminals as shipping delays mount - Business Insider Africa",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWEtSYTVYOV9ZMUcwVWJQRUhyVERLNGNfVktyaHZxVk00SU5SM2owaDZVLUFYd2U1N0IwSnpIQ3hjVGZLWnlPNzRyclMwSFh2bm8tSzhiWlRmWUZ5MzFVcENkc21WdTBSd2JpLWVIUWdVWVl3SUs1RlN5Ny1hbjN0cW1lZnVmUHFDcnpLa3Y5VWxBTXBGZ1ZXcWh6em5KRHMwTElxb0hZWk5uZFpBdXRoZWFZRWFjd1FaS2s4QnMzQ2k1S3EzTjhFT1hab1RldUtzbzZ2Rg?oc=5",
-      "source": "Business Insider Africa",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWEtSYTVYOV9ZMUcwVWJQRUhyVERLNGNfVktyaHZxVk00SU5SM2owaDZVLUFYd2U1N0IwSnpIQ3hjVGZLWnlPNzRyclMwSFh2bm8tSzhiWlRmWUZ5MzFVcENkc21WdTBSd2JpLWVIUWdVWVl3SUs1RlN5Ny1hbjN0cW1lZnVmUHFDcnpLa3Y5VWxBTXBGZ1ZXcWh6em5KRHMwTElxb0hZWk5uZFpBdXRoZWFZRWFjd1FaS2s4QnMzQ2k1S3EzTjhFT1hab1RldUtzbzZ2Rg?oc=5"
-      },
-      "published": "2026-12-07T12:13:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]

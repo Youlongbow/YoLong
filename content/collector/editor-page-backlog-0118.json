@@ -3,11 +3,53 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-19T04:40:14.156696+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T04:45:14.938Z",
+  "generated": "2026-12-19T04:49:10.038Z",
   "cohort": "backlog",
   "page": 118,
   "pages": 1556,
   "queue": [
+    {
+      "id": "53aedb25dc208bb588335b8b",
+      "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move - The New York Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
+      "source": "The New York Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5"
+      },
+      "published": "2026-12-03T17:19:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "0fd82566074a6b445d3e928a",
       "title": "General Staff confirms that oil refinery in Tatarstan was hit; strike targeted primary processing unit - ukranews",
@@ -1088,48 +1130,6 @@
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "a100742b36fa6f7f3bd33186",
-      "title": "Russian strike on Kyiv shopping centre kills four, after days of deadly attacks - ABC News & Headlines – Australian Broadcasting Corporation",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlN6bUVJVmJLV2J5WkxRc1FDYTduemRTWDNYM2VjN0hRU3NraDR1Y0g0VmttWmpYZUxDanU1aEcyNGtFRGxYNUx1SVZrVThOMDhBUWVIWktYUlhDd1R2ZDZhTUEzbnRzSlk5Tnl1aFBXTTZadFladmFrWmNLWVdrU1E2QkhkeFFvc1ZJbzM2RTNsNW04cFZBcC00SkM?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlN6bUVJVmJLV2J5WkxRc1FDYTduemRTWDNYM2VjN0hRU3NraDR1Y0g0VmttWmpYZUxDanU1aEcyNGtFRGxYNUx1SVZrVThOMDhBUWVIWktYUlhDd1R2ZDZhTUEzbnRzSlk5Tnl1aFBXTTZadFladmFrWmNLWVdrU1E2QkhkeFFvc1ZJbzM2RTNsNW04cFZBcC00SkM?oc=5"
-      },
-      "published": "2026-12-03T13:30:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
       ]
     }
   ]
