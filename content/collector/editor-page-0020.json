@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50466202253",
+  "collectionRunId": "50476459825",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T08:40:03.541328+00:00",
+  "collectionObservedAt": "2026-12-19T10:32:24.922888+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T09:16:33.298Z",
+  "generated": "2026-12-19T10:39:02.583Z",
   "page": 20,
-  "pages": 1873,
+  "pages": 1879,
   "queue": [
     {
       "id": "80996703ddc916f271fd8fb2",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.016714282407406,
+        "timeliness": 18.90207335648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,12 +83,200 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.927223541666667,
+        "timeliness": 18.81258261574074,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "e49e86363e9cf1efb1e5ca7e",
+      "title": "Drones strike two oil tankers off southern Basra port; armed factions suspected - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalNGdURzT1VqRWJTU3ZpZ0ZMdXNtc0I4YzJGRE9ZbE4xaF8yQk1oVlA5WjNYcURJS2p4MDZIdVZ1T1U5R2d1b1NES0tsbFNlZzA2dHIxZk5tRm16TjdycTVsRXJrSnZMRG9mRFpPV1FJekpVRS1OVDFuZ2FRb1J0R2VSeVloN3d5Tk1OU2FkYkVNMkV0VUg4S1FUV1BsR0ZVTWt0SWdXeXZsLVVSZ21PNHNfT2w2amZFWUdBM1lpSlFHcVpmdVFB?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalNGdURzT1VqRWJTU3ZpZ0ZMdXNtc0I4YzJGRE9ZbE4xaF8yQk1oVlA5WjNYcURJS2p4MDZIdVZ1T1U5R2d1b1NES0tsbFNlZzA2dHIxZk5tRm16TjdycTVsRXJrSnZMRG9mRFpPV1FJekpVRS1OVDFuZ2FRb1J0R2VSeVloN3d5Tk1OU2FkYkVNMkV0VUg4S1FUV1BsR0ZVTWt0SWdXeXZsLVVSZ21PNHNfT2w2amZFWUdBM1lpSlFHcVpmdVFB?oc=5"
+      },
+      "published": "2026-12-16T16:24:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 14.480591874999998,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "2e15337f7793c90284e23cb0",
+        "52742a34e73d65ba14b5e905"
+      ],
+      "similarHeadlineIds": [
+        "2e15337f7793c90284e23cb0",
+        "52742a34e73d65ba14b5e905"
+      ]
+    },
+    {
+      "id": "52742a34e73d65ba14b5e905",
+      "title": "Drones strike two oil tankers off southern Basra port; armed factions suspected - Rudaw",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05MVNncm9DUmU4WnF0emhEUzRsZU9Bb0JnWmVCQ0JKV1JRa0RWUjIzbVJBUU5PR0QyUm1lZFFMRTZxaG9RQ1NXSmt0STFGT3pxR1VPU1RUbUpMdUhtT05WalhiVQ?oc=5",
+      "source": "Rudaw",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05MVNncm9DUmU4WnF0emhEUzRsZU9Bb0JnWmVCQ0JKV1JRa0RWUjIzbVJBUU5PR0QyUm1lZFFMRTZxaG9RQ1NXSmt0STFGT3pxR1VPU1RUbUpMdUhtT05WalhiVQ?oc=5"
+      },
+      "published": "2026-12-16T16:24:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 14.480499282407408,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "2e15337f7793c90284e23cb0",
+        "e49e86363e9cf1efb1e5ca7e"
+      ],
+      "similarHeadlineIds": [
+        "2e15337f7793c90284e23cb0",
+        "e49e86363e9cf1efb1e5ca7e"
+      ]
+    },
+    {
+      "id": "566bd0be7a2879415189408d",
+      "title": "Oil rises on Iran blockade challenge, tanker attacks off Iraq and Saudi Arabia - Al-Monitor",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTBReTBTWVBYcGRlUnBVMTlMRjUtRTEtMVB3M3NuMWFxakZJZkgtZVd2M0g1emNoZHdHQThLSTRfZ2dXcGswMU1hUFQ1VVJYQU11MkZkYkpac1pEVXVKeGJ1N2RZVDBEN1VLaV9XUFY5OFNXczBJdFdaSHZHdlQ3OTE0bU94SzlJbFYyM19OLVB5QXN4TDBWTnVkZ2VUeUdEd2N2TnRmeTFkWEpGM1E4SmdpNmdwdw?oc=5",
+      "source": "Al-Monitor",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTBReTBTWVBYcGRlUnBVMTlMRjUtRTEtMVB3M3NuMWFxakZJZkgtZVd2M0g1emNoZHdHQThLSTRfZ2dXcGswMU1hUFQ1VVJYQU11MkZkYkpac1pEVXVKeGJ1N2RZVDBEN1VLaV9XUFY5OFNXczBJdFdaSHZHdlQ3OTE0bU94SzlJbFYyM19OLVB5QXN4TDBWTnVkZ2VUeUdEd2N2TnRmeTFkWEpGM1E4SmdpNmdwdw?oc=5"
+      },
+      "published": "2026-12-16T15:54:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 14.438300208333334,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "72949dc5a8d494296c906f0c",
+      "title": "Iraq calls drone strikes on Basra tankers an attempt to disrupt oil exports - The Jerusalem Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GMFh0SDdueloxYXRFMHd1cHQybmxYWXhLRG1ETF9VWDFlZ1B1dGpNMllaVFgwSFF0YmI5SnB6YXF4cGRVNElDakRacVZTQm1EdXZ2ZGNXcGVXbldp?oc=5",
+      "source": "The Jerusalem Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GMFh0SDdueloxYXRFMHd1cHQybmxYWXhLRG1ETF9VWDFlZ1B1dGpNMllaVFgwSFF0YmI5SnB6YXF4cGRVNElDakRacVZTQm1EdXZ2ZGNXcGVXbldp?oc=5"
+      },
+      "published": "2026-12-16T15:23:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 14.395314097222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "industry",
         "drone-attack-lead"
       ]
@@ -126,7 +314,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.461575393518519,
+        "timeliness": 14.346934467592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -169,7 +357,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.416806874999999,
+        "timeliness": 14.302165949074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -218,7 +406,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.165348541666667,
+        "timeliness": 14.050707615740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -267,7 +455,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.894492060185186,
+        "timeliness": 13.77985113425926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -310,7 +498,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 8.676853171296296,
+        "timeliness": 8.56221224537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -359,7 +547,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.481482800925924,
+        "timeliness": 18.366841875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -402,7 +590,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 18.30030224537037,
+        "timeliness": 18.185661319444446,
         "focus": 0,
         "sourceReliability": null
       },
@@ -443,7 +631,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 18.16532539351852,
+        "timeliness": 18.050684467592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -484,7 +672,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.15282539351852,
+        "timeliness": 18.038184467592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -580,7 +768,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 13.335255949074075,
+        "timeliness": 13.220615023148149,
         "focus": 10,
         "sourceReliability": null
       },
@@ -623,7 +811,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 13.103959652777778,
+        "timeliness": 12.989318726851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -666,7 +854,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 12.883056875000001,
+        "timeliness": 12.768415949074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -709,7 +897,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 12.870857800925926,
+        "timeliness": 12.756216875,
         "focus": 10,
         "sourceReliability": null
       },
@@ -758,7 +946,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 12.85828835648148,
+        "timeliness": 12.743647430555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -774,198 +962,6 @@
       "similarHeadlineIds": [
         "df673e0b94c870328c3fdddc",
         "6542effae9489eca73b3cea2"
-      ]
-    },
-    {
-      "id": "bbb7158e4750839df5f69493",
-      "title": "Drones Strike Oil Tanker off Iraq's Southern Coast, Causing Minor Damage - Kurdistan24",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DYWI0UWYwV0RuOU5RblJNWmZfVDJBY2JPQVBvQW5UUk4wcUZ1SndQZ3lwbktuU25ibzFOMktRZlVwbHdTUndwTVdydmRkMG5JU2FkQWVR?oc=5",
-      "source": "Kurdistan24",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DYWI0UWYwV0RuOU5RblJNWmZfVDJBY2JPQVBvQW5UUk4wcUZ1SndQZ3lwbktuU25ibzFOMktRZlVwbHdTUndwTVdydmRkMG5JU2FkQWVR?oc=5"
-      },
-      "published": "2026-12-15T19:33:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.856992060185185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "ff496c5ddc13788bec8245a1"
-      ],
-      "similarHeadlineIds": [
-        "ff496c5ddc13788bec8245a1"
-      ]
-    },
-    {
-      "id": "ff496c5ddc13788bec8245a1",
-      "title": "Drones Strike Oil Tanker off Iraq's Southern Coast, Causing Minor Damage - Kurdistan24",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlY1OFNxVTI0eEU4bmx3YTQ2RWc5eUlJQ0g4RmV5eVh3Ukh4ODJ1aTdaWjBsRTBqSjRGOGd4MFFEQm9HYk1IT0E4bThrM0poTVFNUXo3TGI2WllLNU9PamY3MUk1NnFCRFVocTVTZDhIWGtacnZBZkpNR3JqelZyT2xFTVBYVTlndWJoZXVZLUpyNUd6SldwQnZzWGt5a3QzNEgxRHp4ay1SNnhnLUlMUUpyM1U?oc=5",
-      "source": "Kurdistan24",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlY1OFNxVTI0eEU4bmx3YTQ2RWc5eUlJQ0g4RmV5eVh3Ukh4ODJ1aTdaWjBsRTBqSjRGOGd4MFFEQm9HYk1IT0E4bThrM0poTVFNUXo3TGI2WllLNU9PamY3MUk1NnFCRFVocTVTZDhIWGtacnZBZkpNR3JqelZyT2xFTVBYVTlndWJoZXVZLUpyNUd6SldwQnZzWGt5a3QzNEgxRHp4ay1SNnhnLUlMUUpyM1U?oc=5"
-      },
-      "published": "2026-12-15T19:33:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.856992060185185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "bbb7158e4750839df5f69493"
-      ],
-      "similarHeadlineIds": [
-        "bbb7158e4750839df5f69493"
-      ]
-    },
-    {
-      "id": "f581795c2519e462af2c82c9",
-      "title": "Drones strike oil tanker off Iraq, no casualties reported - Roya News English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSTGJ2YUd0Q19QU25mUVB5WVhZUXg3RGpYdEY4X3dMU3RRd3ZXQnl6NkYzWjN1VDdtMC1QdEpLWFhXcmw3YlVTZQ?oc=5",
-      "source": "Roya News English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSTGJ2YUd0Q19QU25mUVB5WVhZUXg3RGpYdEY4X3dMU3RRd3ZXQnl6NkYzWjN1VDdtMC1QdEpLWFhXcmw3YlVTZQ?oc=5"
-      },
-      "published": "2026-12-15T19:02:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.814144837962964,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "6542effae9489eca73b3cea2",
-      "title": "Drones strike oil tanker off Iraq coast, no casualties - Region - World - Ahram Online",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGZ4ZHJ5STRfX1I4TlJhMGdsS0JEaVhOSkJnS0x1M0x6RUltYll0eDQ4Y1Vqdk8zaFFsWFFVSzZOVXBoSE0tekthM0NPRk1ESVl6R0dKTnA1RTdaaDY0SHhXUHB4Q2VvSy1aWEEzSU54bDVXSHpjSWtLUkstVl9fekZvT2JBYWVsdDdKYmlMd2hCWnFCNkJUOFJSZ3dnckdMT2RQQV9ZUjIwU1BjR21meHBR?oc=5",
-      "source": "Ahram Online",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGZ4ZHJ5STRfX1I4TlJhMGdsS0JEaVhOSkJnS0x1M0x6RUltYll0eDQ4Y1Vqdk8zaFFsWFFVSzZOVXBoSE0tekthM0NPRk1ESVl6R0dKTnA1RTdaaDY0SHhXUHB4Q2VvSy1aWEEzSU54bDVXSHpjSWtLUkstVl9fekZvT2JBYWVsdDdKYmlMd2hCWnFCNkJUOFJSZ3dnckdMT2RQQV9ZUjIwU1BjR21meHBR?oc=5"
-      },
-      "published": "2026-12-15T18:46:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 12.792755949074074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "a5c9075e051025a7ac1a702f",
-        "df673e0b94c870328c3fdddc"
-      ],
-      "similarHeadlineIds": [
-        "a5c9075e051025a7ac1a702f",
-        "df673e0b94c870328c3fdddc"
       ]
     }
   ]

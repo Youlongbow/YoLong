@@ -1,27 +1,69 @@
 {
-  "collectionRunId": "50466202253",
+  "collectionRunId": "50476459825",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T08:40:03.541328+00:00",
+  "collectionObservedAt": "2026-12-19T10:32:24.922888+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T09:16:33.298Z",
+  "generated": "2026-12-19T10:39:02.583Z",
   "cohort": "backlog",
   "page": 9,
-  "pages": 1581,
+  "pages": 1589,
   "queue": [
     {
-      "id": "63d7925b5a0915c29f9bc3d2",
-      "title": "The Reko Diq Attack – TBP Editorial",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
+      "id": "d4c210c20a49950ca1d9f53d",
+      "title": "Turbat residents pay tribute to Reko Diq attack victims - Dawn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5",
+      "source": "Dawn",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5"
+      },
+      "published": "2026-12-12T23:40:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 47,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 7.085499282407406,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "69b0744a61367b08a1793283",
+      "title": "Case Filed Against Unidentified Gunmen Over Reko Diq Attack",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
       "source": "TBP",
       "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
+        "url": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
         "method": "direct",
         "verified": false
       },
-      "published": "2026-12-14T15:34:37.000Z",
+      "published": "2026-12-10T14:49:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 46,
+      "score": 47,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -40,14 +82,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 10.525904097222222,
+        "timeliness": 2.348716875000001,
         "focus": 15,
         "sourceReliability": 5
       },
       "signals": [
         "priority-project",
-        "violent-incident",
-        "commentary"
+        "violent-incident"
       ]
     },
     {
@@ -972,6 +1013,48 @@
       ]
     },
     {
+      "id": "63d7925b5a0915c29f9bc3d2",
+      "title": "The Reko Diq Attack – TBP Editorial",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/the-reko-diq-attack-tbp-editorial/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-14T15:34:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 10.411263171296296,
+        "focus": 15,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident",
+        "commentary"
+      ]
+    },
+    {
       "id": "9f048b987a8b167b0e2bb6ee",
       "title": "Reko Diq Attack Exposes Pakistan’s Security Failure - Khaama Press",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40c09aelRBLXJvRkI3d294WmFsLXVmUmF5THFEZ1M1TzRUZWhFWWlheUhKSHhGOE5vNnNFSjNZR1VaeHA0emZQaFpYRTdTYXZvLU9icTV1NjNESzlCLU1OUUVDQTJUUzdsdERCSzlwVE1SWUZndkF6bDJtMmt2a00?oc=5",
@@ -1004,7 +1087,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.300950393518519,
+        "timeliness": 5.186309467592594,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1084,7 +1167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.920487430555555,
+        "timeliness": 4.8058465046296295,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1576,7 +1659,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.8972698379629627,
+        "timeliness": 3.782628912037037,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1662,7 +1745,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.8116911342592594,
+        "timeliness": 2.6970502083333336,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1707,9 +1790,9 @@
         "711cf28df2d8414677ef6789",
         "75a52ec84bfea5fe595abe50",
         "0e372e1b80bc6e0fb5aba7ba",
-        "2bf90f363b440e23f07d280d",
         "70c49696d388ce810107a107",
         "c52132aa78972fd134189f6c",
+        "2bf90f363b440e23f07d280d",
         "f9a4665a3b236080ddd36502",
         "f9c9a8d101c4f5b818c1f2fa",
         "3a1b1e2c3dfccd93694298bf",
@@ -1767,109 +1850,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.242941134259258,
+        "timeliness": 2.128300208333332,
         "focus": 15,
         "sourceReliability": null
       },
       "signals": [
         "priority-project",
         "violent-incident"
-      ]
-    },
-    {
-      "id": "0cf34e40e72f2f04e513ce9f",
-      "title": "Naqvi, Bugti visit Reko Diq attack victims in Quetta - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjF0UVZPTUdOSFF6YkIxdnkwdFYtS0RYQWJDaEJsSUVaSzVvX21QakoycHR2QmNrVjFWdjhUWFM4UkNsMVM3VXV1QUFHWGcydHV3aUxRZXBiTXNRVHBPN3Y5MjVJTUg5RVdwdndvd1JreV80SnRkLVpRZ3lFeTVlNEJVNGltcTY4ck9nY1V4eXI0bmtPeFlOLThn0gGaAUFVX3lxTE5SMXRRVk9NR05IUXpiQjF2eTB0Vi1LRFhBYkNoQmxJRVpLNW9fbVBqSjJwdHZCY2tWMVZ2OFRYUzhSQ2wxUzdVdXVBQUdYZzJ0dXdpTFFlcGJNc1FUcE83djkyNUlNSDlFV3B2d293Umt5XzRKdGQtWlFneUV5NWU0QlU0aW1xNjhyT2djVXh5cjRua094WU4tOGc?oc=5",
-      "source": "The Express Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjF0UVZPTUdOSFF6YkIxdnkwdFYtS0RYQWJDaEJsSUVaSzVvX21QakoycHR2QmNrVjFWdjhUWFM4UkNsMVM3VXV1QUFHWGcydHV3aUxRZXBiTXNRVHBPN3Y5MjVJTUg5RVdwdndvd1JreV80SnRkLVpRZ3lFeTVlNEJVNGltcTY4ck9nY1V4eXI0bmtPeFlOLThn0gGaAUFVX3lxTE5SMXRRVk9NR05IUXpiQjF2eTB0Vi1LRFhBYkNoQmxJRVpLNW9fbVBqSjJwdHZCY2tWMVZ2OFRYUzhSQ2wxUzdVdXVBQUdYZzJ0dXdpTFFlcGJNc1FUcE83djkyNUlNSDlFV3B2d293Umt5XzRKdGQtWlFneUV5NWU0QlU0aW1xNjhyT2djVXh5cjRua094WU4tOGc?oc=5"
-      },
-      "published": "2026-12-10T04:00:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 42,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 1.5614133564814807,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ],
-      "possibleDuplicateIds": [
-        "6c6f30947ece576a71d32721"
-      ],
-      "similarHeadlineIds": [
-        "6c6f30947ece576a71d32721"
-      ]
-    },
-    {
-      "id": "6c6f30947ece576a71d32721",
-      "title": "Naqvi, Bugti visit Reko Diq attack victims in Quetta - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGhCVUJJRXM3bWRUYTlRUG96RnhWQmczNGNtX0pOaUhoT29UOXFRWnpnVmlkWWpRVnhYSHBVS1VuQmRBWEY2eEF4VGRBcmh5ZTRMbTZMeHE2MnVBVlJuM1FNZjY0NnFuMW90U19LSmlmcTllbFZ3UHo1QWtlMm9VbTNOUjlZUXpfZHRwMURDc05UQdIBmgFBVV95cUxOUjF0UVZPTUdOSFF6YkIxdnkwdFYtS0RYQWJDaEJsSUVaSzVvX21QakoycHR2QmNrVjFWdjhUWFM4UkNsMVM3VXV1QUFHWGcydHV3aUxRZXBiTXNRVHBPN3Y5MjVJTUg5RVdwdndvd1JreV80SnRkLVpRZ3lFeTVlNEJVNGltcTY4ck9nY1V4eXI0bmtPeFlOLThn?oc=5",
-      "source": "The Express Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGhCVUJJRXM3bWRUYTlRUG96RnhWQmczNGNtX0pOaUhoT29UOXFRWnpnVmlkWWpRVnhYSHBVS1VuQmRBWEY2eEF4VGRBcmh5ZTRMbTZMeHE2MnVBVlJuM1FNZjY0NnFuMW90U19LSmlmcTllbFZ3UHo1QWtlMm9VbTNOUjlZUXpfZHRwMURDc05UQdIBmgFBVV95cUxOUjF0UVZPTUdOSFF6YkIxdnkwdFYtS0RYQWJDaEJsSUVaSzVvX21QakoycHR2QmNrVjFWdjhUWFM4UkNsMVM3VXV1QUFHWGcydHV3aUxRZXBiTXNRVHBPN3Y5MjVJTUg5RVdwdndvd1JreV80SnRkLVpRZ3lFeTVlNEJVNGltcTY4ck9nY1V4eXI0bmtPeFlOLThn?oc=5"
-      },
-      "published": "2026-12-10T03:56:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 42,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 1.5557652083333338,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ],
-      "possibleDuplicateIds": [
-        "0cf34e40e72f2f04e513ce9f"
-      ],
-      "similarHeadlineIds": [
-        "0cf34e40e72f2f04e513ce9f"
       ]
     }
   ]
