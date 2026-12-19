@@ -1,13 +1,629 @@
 {
-  "collectionRunId": "50456109464",
+  "collectionRunId": "50461416461",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T06:48:18.217751+00:00",
+  "collectionObservedAt": "2026-12-19T07:47:27.048578+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T07:00:13.959Z",
+  "generated": "2026-12-19T07:51:58.263Z",
   "cohort": "backlog",
   "page": 229,
-  "pages": 1567,
+  "pages": 1572,
   "queue": [
+    {
+      "id": "27db213f2470fc1c1ca21a6d",
+      "title": "Israeli settler attacks on West Bank churches spark outcry",
+      "discoveryUrl": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-02T01:44:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "possibleDuplicateIds": [
+        "275d4c68a507ffb6ca9457d8"
+      ],
+      "similarHeadlineIds": [
+        "275d4c68a507ffb6ca9457d8"
+      ]
+    },
+    {
+      "id": "150022a7141ed895152453fa",
+      "title": "Pakistan sees 12pc decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
+      "discoveryUrl": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+      "source": "DAWN",
+      "published": "2026-12-01T12:50:48.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "3ae60a5be4f70ca46d6cfbef",
+        "038f7eba3c42f137ec3c02e5",
+        "4b33adb4e10c0ef8dde4ac47",
+        "a58278f1f5076252847b49f1",
+        "0452b8fb1a6cadd6bc18ab9d",
+        "f4eb8a2cd7186b308b9881a5",
+        "cb8933291fda0450ef29ec9c",
+        "40bb7e4e0acc8a4b8453cabb",
+        "b08271ed3d71d0a4280f74e1",
+        "0a29eff3cf836cb4d63da4ed",
+        "75fe774f8457b66d72af2129",
+        "6bf0cce7fbfb678fee3112a0",
+        "5236f3f04b6ab71d09e2327f",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "b81110acd079da80e251b5cc",
+        "eac76b505887b742c479520c",
+        "8f0c5de4fd2a7125c3b17c6c",
+        "ec506f90f26e1d8feb951f33"
+      ]
+    },
+    {
+      "id": "55c435ed4760f5e84bc5096a",
+      "title": "Pakistan offers condolences after Afghan school explosion, says terrorism remains 'common threat'",
+      "discoveryUrl": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
+      "source": "DAWN",
+      "published": "2026-11-30T15:32:06.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "0eeae6798984e17c3507bbee",
+      "title": "26 killed, 12 injured as truck overturns onto bus in India",
+      "discoveryUrl": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
+      "source": "DAWN",
+      "published": "2026-11-30T10:29:06.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "5a8fd819cb41ba5f58de652a",
+      "title": "2 cops martyred as armed men attack police station in Balochistan's Musakhel: official",
+      "discoveryUrl": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
+      "source": "DAWN",
+      "published": "2026-11-30T09:38:47.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "afc6be61fd2efdcf623d6df9",
+        "03ff2696a8451f1b1d1179e6",
+        "34287a73fd432367207375c7",
+        "bc67cdcb47ad58d4646bb2b7",
+        "40bb7e4e0acc8a4b8453cabb",
+        "0a29eff3cf836cb4d63da4ed",
+        "8874d2b69faa0bb5d66b68d4",
+        "75fe774f8457b66d72af2129",
+        "9a12354eb6d3934d9e38b103",
+        "8ae5ac6ee9a01ea5056b7a2b",
+        "eac76b505887b742c479520c"
+      ]
+    },
+    {
+      "id": "aa5220277d7d72c204e13ac9",
+      "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
+      "discoveryUrl": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
+      "source": "DAWN",
+      "published": "2026-11-30T08:48:55.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
+        "method": "direct",
+        "verified": false
+      },
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "b54edc810e3a43ca575dd244",
+      "title": "AI developers plan 130 new US gas plants that could outpollute Germany",
+      "discoveryUrl": "https://www.dawn.com/news/2051621/ai-developers-plan-130-new-us-gas-plants-that-could-outpollute-germany",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051621/ai-developers-plan-130-new-us-gas-plants-that-could-outpollute-germany",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-16T06:07:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 13.85639349537037,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "8cc876dd74278d2e98307fb3",
+      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+      "discoveryUrl": "https://www.dawn.com/news/2051617/india-coal-mine-blast-death-toll-rises-to-18-worst-possible-in-two-decades",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2051617/india-coal-mine-blast-death-toll-rises-to-18-worst-possible-in-two-decades",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-16T05:38:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 13.815444421296295,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "a34b5264fb483c789d549693"
+      ]
+    },
+    {
+      "id": "de612ecfe9cdafc34239e055",
+      "title": "China's CNPC delivers over 180 bcm of gas from Turkmenistan's Bagtyyarlyk since 2007 - Trend News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TTkRKSU1QZDNqbWIzTVhxTlZFUldsVUNBcVZXSGdwdFhvNmowX1dhbGNLRklaYWd6aXBzSDNkYlluOUdrTHVXdFRzcGV5RDJkcmdhLVB4akNFNHJfRWdZOWlR?oc=5",
+      "source": "Trend News Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TTkRKSU1QZDNqbWIzTVhxTlZFUldsVUNBcVZXSGdwdFhvNmowX1dhbGNLRklaYWd6aXBzSDNkYlluOUdrTHVXdFRzcGV5RDJkcmdhLVB4akNFNHJfRWdZOWlR?oc=5"
+      },
+      "published": "2026-12-14T13:39:13.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.483384236111112,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "ba19ab3c250ccade2f3d5cce",
+      "title": "China Moves Gwadar Port Operations To Karachi, Dealing Fresh Blow To Pakistan - NDTV Profit",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTZ6cXdtQkF3d0xfOUFIVkROc203RjBydkRlMTFkQi1hQTNwamZ3a1NoalBZX2IzcVIxVk1mdlluOEhQOXhLTkg2eW13Qml6WEQ3Z2JBeFZWVGJuNmU1U0JxVUlXV2lfel9vUGlNb2dnZS1NY0xhdXVHMUFZaTlaaHQ5cDJHVW51bHdDQTgzQmdXSEFoTS1tUmFUNjE1dHlFTlZwOHk1ZUtkbGFpTkl2RFROeFBES0JvZ0E?oc=5",
+      "source": "NDTV Profit",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTZ6cXdtQkF3d0xfOUFIVkROc203RjBydkRlMTFkQi1hQTNwamZ3a1NoalBZX2IzcVIxVk1mdlluOEhQOXhLTkg2eW13Qml6WEQ3Z2JBeFZWVGJuNmU1U0JxVUlXV2lfel9vUGlNb2dnZS1NY0xhdXVHMUFZaTlaaHQ5cDJHVW51bHdDQTgzQmdXSEFoTS1tUmFUNjE1dHlFTlZwOHk1ZUtkbGFpTkl2RFROeFBES0JvZ0E?oc=5"
+      },
+      "published": "2026-12-14T12:23:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.378824050925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "af8ca58e716c5e4d509cf46b",
+      "title": "IndiGo Disruptions Push Airfares Higher, Delhi–Bengaluru Tickets Cross ₹60,000 - Outlook India",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1hPdWt0NTk0X1RBNkhJcmltYXBSRWhRUlozZFJNQXFPNUotRWVZakpfLUl6bkg4Mng4U055ckZXSTZrN2ZVVzlMT0NwMjBzZUZ3RFBKdk5DUWVsd3FNZC1jUDdLWnF4Zmx4cF9nd3NFSkpxQjJmbGpMaUdPTDBKU3hKQnc2VlA2NENKNlZtenBrc21qdVRibUxFWkLSAaoBQVVfeXFMTkJDMEt0aEpfMjVzcVhCS2xDWkI2OXlNaldEZFhDaVZtZU9PRlNTYmp0VV9jVnpBMzJRNHpvNlZOeDZtejZ4N2R0aWhfdVlRMEdnSDFDY3Y3UXJkWThQeTlEUFZaTjZqU2dYVGhVX3hWZzNkcUNDczUzTUF5am9SUnZNSUdYVThqTVRtb3hvMmdoekV3TzFNX0hkc3dXOWozbzA2eE5XNmN3Q0E?oc=5",
+      "source": "Outlook India",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1hPdWt0NTk0X1RBNkhJcmltYXBSRWhRUlozZFJNQXFPNUotRWVZakpfLUl6bkg4Mng4U055ckZXSTZrN2ZVVzlMT0NwMjBzZUZ3RFBKdk5DUWVsd3FNZC1jUDdLWnF4Zmx4cF9nd3NFSkpxQjJmbGpMaUdPTDBKU3hKQnc2VlA2NENKNlZtenBrc21qdVRibUxFWkLSAaoBQVVfeXFMTkJDMEt0aEpfMjVzcVhCS2xDWkI2OXlNaldEZFhDaVZtZU9PRlNTYmp0VV9jVnpBMzJRNHpvNlZOeDZtejZ4N2R0aWhfdVlRMEdnSDFDY3Y3UXJkWThQeTlEUFZaTjZqU2dYVGhVX3hWZzNkcUNDczUzTUF5am9SUnZNSUdYVThqTVRtb3hvMmdoekV3TzFNX0hkc3dXOWozbzA2eE5XNmN3Q0E?oc=5"
+      },
+      "published": "2026-12-14T12:23:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 10.378337939814815,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "commentary"
+      ]
+    },
+    {
+      "id": "c7bfc92ed3be19e9ca916145",
+      "title": "Why Gwadar Port Is Losing Its Chinese Operators To Karachi - ИФЗ РАН",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQZ0FfUkZCVEJFTEM3cC04SkN2dTE2V0R0VWN3TXVYb01wTGNiUERwUzZVdXdidmRNT3Y1bmRoeWJsdWZvRHlhbmVQaWpiZjRuSTNRWGszcUFHQmcwWkZITXRmSXozb09jNlZjRzZ0MXVxWFBIQVBXcQ?oc=5",
+      "source": "ИФЗ РАН",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQZ0FfUkZCVEJFTEM3cC04SkN2dTE2V0R0VWN3TXVYb01wTGNiUERwUzZVdXdidmRNT3Y1bmRoeWJsdWZvRHlhbmVQaWpiZjRuSTNRWGszcUFHQmcwWkZITXRmSXozb09jNlZjRzZ0MXVxWFBIQVBXcQ?oc=5"
+      },
+      "published": "2026-12-14T12:22:46.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.377203680555555,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "cab51b46d52542f984cee9ce",
+      "title": "China completes construction of an underwater pipeline to facilitate oil production for Africa's newest oil producer - Business Insider Africa",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGd0VE9IXzRrODh6NmVWUk1ST2dTMHdRQ2FXN1FkTWVIVkpNLXhjMUlGOGZncDhjSkVIbi1FRnJkNXNzczVlVVpmVDluUjQtYkdJUW8zTHN1ekhPMHZ3NnV4MzhrQldPQnZ3RWd2UEhkNm9lUmV4TDFhOUI0NnpFZ1ZDaUdLVk83RHBtVG5ZZE16YUR5bE9xejF2cmllQXVNRzlUTmdZQm03NW5McEpfOV83di1Rb3ZOQVRQd1o0azROaC1lb3BmeGdLSWxTTzNuSjlmWHNLTQ?oc=5",
+      "source": "Business Insider Africa",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGd0VE9IXzRrODh6NmVWUk1ST2dTMHdRQ2FXN1FkTWVIVkpNLXhjMUlGOGZncDhjSkVIbi1FRnJkNXNzczVlVVpmVDluUjQtYkdJUW8zTHN1ekhPMHZ3NnV4MzhrQldPQnZ3RWd2UEhkNm9lUmV4TDFhOUI0NnpFZ1ZDaUdLVk83RHBtVG5ZZE16YUR5bE9xejF2cmllQXVNRzlUTmdZQm03NW5McEpfOV83di1Rb3ZOQVRQd1o0azROaC1lb3BmeGdLSWxTTzNuSjlmWHNLTQ?oc=5"
+      },
+      "published": "2026-12-14T11:30:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.305143495370372,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "38a4eac51781559cc248c120",
+      "title": "Laos, China and Thailand Target Completion of New Railway Bridge by 2030 - The Diplomatic Insight",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTJHbHczTThvWGZCbGVTYmxJOS1aalh4WVhqbzFtZTJkZDFoM0htUnFZeENfS2pmWG91VFM4OU42S3hrc0tRd0JWQmFuaDU4Mmx5V2ZZNEdzSTZ4eV9GaU91c052UXpEdWk2ckN6a2xPbXVTblVsYzhKa2Rpam1yaVNSWWE0R3BnQWlxYQ?oc=5",
+      "source": "The Diplomatic Insight",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTJHbHczTThvWGZCbGVTYmxJOS1aalh4WVhqbzFtZTJkZDFoM0htUnFZeENfS2pmWG91VFM4OU42S3hrc0tRd0JWQmFuaDU4Mmx5V2ZZNEdzSTZ4eV9GaU91c052UXpEdWk2ckN6a2xPbXVTblVsYzhKa2Rpam1yaVNSWWE0R3BnQWlxYQ?oc=5"
+      },
+      "published": "2026-12-14T11:17:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.286833310185186,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
     {
       "id": "6ed4f756cb389233bef23952",
       "title": "China: Energy shift to drive sharp drop in oil use",
@@ -40,7 +656,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.334350671296297,
+        "timeliness": 10.262782384259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -82,7 +698,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.297336782407408,
+        "timeliness": 10.225768495370371,
         "focus": 10,
         "sourceReliability": null
       },
@@ -124,7 +740,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.154975671296297,
+        "timeliness": 10.083407384259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -166,7 +782,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.131804375,
+        "timeliness": 10.060236087962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -208,7 +824,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.072846041666667,
+        "timeliness": 10.00127775462963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -250,616 +866,13 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.881040486111111,
+        "timeliness": 9.809472199074074,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "0927360b7b09775bf554e443",
-      "title": "Microsoft Azure Global Outage: What Caused The Disruption And Who Is Impacted? - Outlook India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbi15M0k2Q2RMdU54T3A3a0xOZ2x1WkFrMnhWd3pqSmNOVUdxTVgyOG1peEpEd0MxTUxGYTUzQzhMZE94dV9MZUdPNkhxNVlFQzZSbk1MUDIwMU9PTlk5c1pOaXF4STZGRjRrWnoxTnpQMUhMNW8yZ0toZ0ZKcklySHpKdU9qVzFlTXdud3JibkFWR1lKbl9TekxSWXVnYy1DSVY4R3VqNVlqOVhkbHZzUXpaZVVfc0dRUmRNdDJVWdIBzAFBVV95cUxOQWVnT1JUOWZkZ1dWOV9EVkFPbTdfQVYwRHRWUU1XYk1MQmZBUWN5UFMzRXdmX09KbEt6VC1FU3NMY0hTOGNDby1DblQ0TmRQR0lpUDY5UEhtUEo4UElTdE9sZmJnWW93UnlFMENsZXZrUm5Wd0ttRVBkVUpFaUdqTVc2SkN1ZlZkY0M3bm02YU0wamxZTnQweUlUbkwtT1VSNmtBa3Mtekw3dUdPUUIwZzc0YmpzRjVhYTJTVlBKdkFubTNLRW1oZzdOOEM?oc=5",
-      "source": "Outlook India",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbi15M0k2Q2RMdU54T3A3a0xOZ2x1WkFrMnhWd3pqSmNOVUdxTVgyOG1peEpEd0MxTUxGYTUzQzhMZE94dV9MZUdPNkhxNVlFQzZSbk1MUDIwMU9PTlk5c1pOaXF4STZGRjRrWnoxTnpQMUhMNW8yZ0toZ0ZKcklySHpKdU9qVzFlTXdud3JibkFWR1lKbl9TekxSWXVnYy1DSVY4R3VqNVlqOVhkbHZzUXpaZVVfc0dRUmRNdDJVWdIBzAFBVV95cUxOQWVnT1JUOWZkZ1dWOV9EVkFPbTdfQVYwRHRWUU1XYk1MQmZBUWN5UFMzRXdmX09KbEt6VC1FU3NMY0hTOGNDby1DblQ0TmRQR0lpUDY5UEhtUEo4UElTdE9sZmJnWW93UnlFMENsZXZrUm5Wd0ttRVBkVUpFaUdqTVc2SkN1ZlZkY0M3bm02YU0wamxZTnQweUlUbkwtT1VSNmtBa3Mtekw3dUdPUUIwZzc0YmpzRjVhYTJTVlBKdkFubTNLRW1oZzdOOEM?oc=5"
-      },
-      "published": "2026-12-14T04:34:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 9.798656226851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "commentary"
-      ],
-      "possibleDuplicateIds": [
-        "6f45ae3bd086549110a72239"
-      ],
-      "similarHeadlineIds": [
-        "6f45ae3bd086549110a72239"
-      ]
-    },
-    {
-      "id": "6f45ae3bd086549110a72239",
-      "title": "Microsoft Azure Global Outage: What Caused The Disruption And Who Is Impacted? - Outlook India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQWVnT1JUOWZkZ1dWOV9EVkFPbTdfQVYwRHRWUU1XYk1MQmZBUWN5UFMzRXdmX09KbEt6VC1FU3NMY0hTOGNDby1DblQ0TmRQR0lpUDY5UEhtUEo4UElTdE9sZmJnWW93UnlFMENsZXZrUm5Wd0ttRVBkVUpFaUdqTVc2SkN1ZlZkY0M3bm02YU0wamxZTnQweUlUbkwtT1VSNmtBa3Mtekw3dUdPUUIwZzc0YmpzRjVhYTJTVlBKdkFubTNLRW1oZzdOOEPSAcwBQVVfeXFMTkFlZ09SVDlmZGdXVjlfRFZBT203X0FWMER0VlFNV2JNTEJmQVFjeVBTM0V3Zl9PSmxLelQtRVNzTGNIUzhjQ28tQ25UNE5kUEdJaVA2OVBIbVBKOFBJU3RPbGZiZ1lvd1J5RTBDbGV2a1JuVndLbUVQZFVKRWlHak1XNkpDdWZWZGNDN25tNmFNMGpsWU50MHlJVG5MLU9VUjZrQWtzLXpMN3VHT1FCMGc3NGJqc0Y1YWEyU1ZQSnZBbm0zS0VtaGc3TjhD?oc=5",
-      "source": "Outlook India",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQWVnT1JUOWZkZ1dWOV9EVkFPbTdfQVYwRHRWUU1XYk1MQmZBUWN5UFMzRXdmX09KbEt6VC1FU3NMY0hTOGNDby1DblQ0TmRQR0lpUDY5UEhtUEo4UElTdE9sZmJnWW93UnlFMENsZXZrUm5Wd0ttRVBkVUpFaUdqTVc2SkN1ZlZkY0M3bm02YU0wamxZTnQweUlUbkwtT1VSNmtBa3Mtekw3dUdPUUIwZzc0YmpzRjVhYTJTVlBKdkFubTNLRW1oZzdOOEPSAcwBQVVfeXFMTkFlZ09SVDlmZGdXVjlfRFZBT203X0FWMER0VlFNV2JNTEJmQVFjeVBTM0V3Zl9PSmxLelQtRVNzTGNIUzhjQ28tQ25UNE5kUEdJaVA2OVBIbVBKOFBJU3RPbGZiZ1lvd1J5RTBDbGV2a1JuVndLbUVQZFVKRWlHak1XNkpDdWZWZGNDN25tNmFNMGpsWU50MHlJVG5MLU9VUjZrQWtzLXpMN3VHT1FCMGc3NGJqc0Y1YWEyU1ZQSnZBbm0zS0VtaGc3TjhD?oc=5"
-      },
-      "published": "2026-12-14T04:34:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 9.798656226851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "commentary"
-      ],
-      "possibleDuplicateIds": [
-        "0927360b7b09775bf554e443"
-      ],
-      "similarHeadlineIds": [
-        "0927360b7b09775bf554e443"
-      ]
-    },
-    {
-      "id": "9ee0d81ba558911596fac604",
-      "title": "Sudan War Strains Chad as Armed Groups Step Up Attacks - Mirage News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVZOZU1LWk5pNDZzUWRFU2ZBRDR0bG5VWGVJZnU1VnFWdjhtUUo5MUFrSGE3aC05X0tVd0pvSmRvcUhkQzM4UXBaQ2pKcUpabnpRV0VxcnlNanl4Q3EtWEpjeUlib185dWM2eGdqOS1xUlBXdE8tYWdXSXRqVTBCdVA2ZU4yOWRiSGc?oc=5",
-      "source": "Mirage News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVZOZU1LWk5pNDZzUWRFU2ZBRDR0bG5VWGVJZnU1VnFWdjhtUUo5MUFrSGE3aC05X0tVd0pvSmRvcUhkQzM4UXBaQ2pKcUpabnpRV0VxcnlNanl4Q3EtWEpjeUlib185dWM2eGdqOS1xUlBXdE8tYWdXSXRqVTBCdVA2ZU4yOWRiSGc?oc=5"
-      },
-      "published": "2026-12-12T00:14:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.436596041666666,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "fc709a584132300454095b3c"
-      ]
-    },
-    {
-      "id": "b6262b59cfef217f255ed1f5",
-      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-12T00:12:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.4340034490740745,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "91d375498fe56ce3ac8a3cd3",
-      "title": "Morocco Helps U.S. Seize Internet Domain and Servers Used for Cyberattacks on Critical Infrastructure - Wisevoter",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORm5mQURJQnJDQXNVNWo2eThPZ2t0bm5kOVdicmhVQ2E0Rk9xODE5d2lPU3Mwb2g1ZEFyNGFSZFFqZmNpalIxaGlCSS1PbFBnQ3RnUUlQTXY2X2NtQnFrWUZvUHhoQzFTZ0tWb2xrWHNMRlczOWY5dFRrekYxbDlvbjcwdmVnQVBXZkt5X1BR?oc=5",
-      "source": "Wisevoter",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORm5mQURJQnJDQXNVNWo2eThPZ2t0bm5kOVdicmhVQ2E0Rk9xODE5d2lPU3Mwb2g1ZEFyNGFSZFFqZmNpalIxaGlCSS1PbFBnQ3RnUUlQTXY2X2NtQnFrWUZvUHhoQzFTZ0tWb2xrWHNMRlczOWY5dFRrekYxbDlvbjcwdmVnQVBXZkt5X1BR?oc=5"
-      },
-      "published": "2026-12-11T23:08:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.3449293749999995,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "6def16f72b3c81203200efee",
-      "title": "以军袭击加沙地带多地，致8死多伤 - Sohu",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEh3ckUydzI0c3NEbXpIYkZZNVlkbmFzSmd0dDlVb05qX3dpMGEwb3I2RjllcXJYeWRKYS14Umc4Skd2M2tyNHVQZnM1WkIyVnh2RmhpajdZODlFZmtjNXI1N2R0RnVjMDUzblVQS2MySlNQcWx3dXhCWDJ6ODdSMDU1NlE0alhOQ3kyZw?oc=5",
-      "source": "Sohu",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEh3ckUydzI0c3NEbXpIYkZZNVlkbmFzSmd0dDlVb05qX3dpMGEwb3I2RjllcXJYeWRKYS14Umc4Skd2M2tyNHVQZnM1WkIyVnh2RmhpajdZODlFZmtjNXI1N2R0RnVjMDUzblVQS2MySlNQcWx3dXhCWDJ6ODdSMDU1NlE0alhOQ3kyZw?oc=5"
-      },
-      "published": "2026-12-11T23:06:57.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.3434710416666675,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "831f9e5793fae209c878b50c",
-      "title": "At least one killed in shooting at Milwaukee Islamic centre",
-      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-11T23:04:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.339420115740742,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "329bd7335a72f33278f62fc9",
-      "title": "Dead and wounded in an armed attack targeting an Islamic center in the US state of Wisconsin - جريدة القدس",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkY0SUtjdGdjcW94cHA4RnFhWTh2S1c3VzhNTjdJWnBvbWdxT1BjNEc4bmtWaXpPeFN4VFpvMktSam12a2RhYkQyLWNZNk80QlFTRTJfNFFRRm51TTRMeDNkWHZqNjY3TmRBZEVCYnk5aHctRHc4UDF5TzFWVld5a3oxcXVvQVBOc3Zta0F3U1EwTi0tc1Z1NjVJRTFDbmFBNjNnTVRfUFY4ekc1UVFGa0tHQmo?oc=5",
-      "source": "جريدة القدس",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkY0SUtjdGdjcW94cHA4RnFhWTh2S1c3VzhNTjdJWnBvbWdxT1BjNEc4bmtWaXpPeFN4VFpvMktSam12a2RhYkQyLWNZNk80QlFTRTJfNFFRRm51TTRMeDNkWHZqNjY3TmRBZEVCYnk5aHctRHc4UDF5TzFWVld5a3oxcXVvQVBOc3Zta0F3U1EwTi0tc1Z1NjVJRTFDbmFBNjNnTVRfUFY4ekc1UVFGa0tHQmo?oc=5"
-      },
-      "published": "2026-12-11T22:45:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.313054375,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "aad1d225d3f6e376be57c4f0",
-      "title": "Morocco helps seize cyberattack infrastructure targeting US critical infrastructure - Yabiladi.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUlyNXA3Rk9zaWhPTVJkTGFuRTBxUC1CUDAyVmZ4M2ZkM294MXpCY0ZNWk1LX1VYOWtVdms2UzZIcHl0LWlLV3JPWnRjbHd5RnotOVhKNXNJRURPR0p6YjdhSmJrYjRiVVBobV94NVA2YzdRX083bGhYZGJ4M2FJQ2Z3T0d3N21VSWRKZlNxbngxWmN4M09UU1ZYemkyb3J0?oc=5",
-      "source": "Yabiladi.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUlyNXA3Rk9zaWhPTVJkTGFuRTBxUC1CUDAyVmZ4M2ZkM294MXpCY0ZNWk1LX1VYOWtVdms2UzZIcHl0LWlLV3JPWnRjbHd5RnotOVhKNXNJRURPR0p6YjdhSmJrYjRiVVBobV94NVA2YzdRX083bGhYZGJ4M2FJQ2Z3T0d3N21VSWRKZlNxbngxWmN4M09UU1ZYemkyb3J0?oc=5"
-      },
-      "published": "2026-12-11T22:35:16.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.299466412037036,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "eeac3cd39471bffddabb2cf9",
-      "title": "Tanker attacked in Gulf of Aden, Trump invites Eisenkot to the White House, and more Mideast news - WHEC.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWXZLU21PVVhNdHFFR0w0SUV1Mm1scHc4V0NJZGVEakR3OWozaVF4YVo0YXg3YUp3aU1TWm90UmJiMUxEdXhmNEpzemFyaG5Ec1RwNzhURFFFVWlPa0FvaVJCeWhYeXdJVmVKdGNiNkJPaGVROEtmTGVleHZ6MkdvTGJRbklHb0dNbHYtQkZzYUtWRThwZnBiLS1BeXBjOWJlaFJPTmdtWUpiTFVXcmtMcjhiY29heXhYRTVHY0s1c1M0SUtzWDVPag?oc=5",
-      "source": "WHEC.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWXZLU21PVVhNdHFFR0w0SUV1Mm1scHc4V0NJZGVEakR3OWozaVF4YVo0YXg3YUp3aU1TWm90UmJiMUxEdXhmNEpzemFyaG5Ec1RwNzhURFFFVWlPa0FvaVJCeWhYeXdJVmVKdGNiNkJPaGVROEtmTGVleHZ6MkdvTGJRbklHb0dNbHYtQkZzYUtWRThwZnBiLS1BeXBjOWJlaFJPTmdtWUpiTFVXcmtMcjhiY29heXhYRTVHY0s1c1M0SUtzWDVPag?oc=5"
-      },
-      "published": "2026-12-11T22:18:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.276526597222222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "98a2953fed648e0f74bebbcc",
-        "c4584ee4b6e47b041f6d8069",
-        "af7d096d024c1ea06a998189",
-        "4fb9c4c5e85a75935d0f50f0",
-        "2ce11ca78f3698ddfa346e10",
-        "89cdbbce2842d93957d795c7"
-      ]
-    },
-    {
-      "id": "dceb277e4dc8ef573fb3c179",
-      "title": "The New York Times. . A wave of recent cyberattacks in Australia targeted everything from banks and hardware stores to government departments. Officials said the attacks were occurring every six minutes. https://nytimes.visitlink.me/_Hk7vQ - Facebook",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXFfb2E2T3V3TU1oUWxLbWdqWUhCVld4ODlvZU9TMTNRNWs2d2dtNGs0QjNzQ1J5bEgyb2JaVGYxZXFvLVozdi1lS20yYnM0S05HV2dXa19qakRhR3VMZWlJZWlhM3JwNzRRVFF0VXdEVlZEUXJaMlNzblhKTnM0a2VBNkhGbmtXcGRodnBadWNxTU53aTdaNGxJQUpVMkNjUWF3WFVLbXVxZjdjdWNUU2wzZkdwOG8?oc=5",
-      "source": "Facebook",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXFfb2E2T3V3TU1oUWxLbWdqWUhCVld4ODlvZU9TMTNRNWs2d2dtNGs0QjNzQ1J5bEgyb2JaVGYxZXFvLVozdi1lS20yYnM0S05HV2dXa19qakRhR3VMZWlJZWlhM3JwNzRRVFF0VXdEVlZEUXJaMlNzblhKTnM0a2VBNkhGbmtXcGRodnBadWNxTU53aTdaNGxJQUpVMkNjUWF3WFVLbXVxZjdjdWNUU2wzZkdwOG8?oc=5"
-      },
-      "published": "2026-12-11T22:10:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.264420115740741,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "12e540e82f87733515224a0c",
-      "title": "Tanker attacked in Gulf of Aden, leaders congratulate Israel’s new PM, and more Mideast news - WHEC.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUVRZTRkelJhNWVpaXJZOTVMd2k5QXBNWGtSbEc1ZkpiZ2JkNmt1YWQxY2I3d1R5ZWYyTXI5bWVwSEtwUTVUTUtuVjdWeVI4NTdPUXFwbTA2V2JTSE5xNFUxZ2Q0NXVnS2oyQ0J5enVhcGh5ZkhQREhnWlBoZnFIUGNwZjVxZkx5ZW1PME83aTNfTzFiRzVaYVNWYjhIWmMtSDIyaW8teG5ucGMySVpUWUlMVGFCSGltSE9TZ0lRNVE?oc=5",
-      "source": "WHEC.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUVRZTRkelJhNWVpaXJZOTVMd2k5QXBNWGtSbEc1ZkpiZ2JkNmt1YWQxY2I3d1R5ZWYyTXI5bWVwSEtwUTVUTUtuVjdWeVI4NTdPUXFwbTA2V2JTSE5xNFUxZ2Q0NXVnS2oyQ0J5enVhcGh5ZkhQREhnWlBoZnFIUGNwZjVxZkx5ZW1PME83aTNfTzFiRzVaYVNWYjhIWmMtSDIyaW8teG5ucGMySVpUWUlMVGFCSGltSE9TZ0lRNVE?oc=5"
-      },
-      "published": "2026-12-11T22:09:06.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.263123819444445,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "eb7ad5e6b05eae5430682a2f",
-        "77742dc45a47e55a5e6769ed",
-        "1a241ffdaac4f42df792044f",
-        "071ca71e7f666ab8a4056cac"
-      ]
-    },
-    {
-      "id": "b74effb30a3055d7a035aa9a",
-      "title": "Over 100 killed as Yemen fighting intensifies - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUjdzNVU5NmdzSWFldUJTUDJOVmxsT1YzdzlobXR0VkpBT3ZFT2tLakxZcmpYTGZIekUxMDQ4YmpjZXpCMk40VFYwTDZ2ZVVIQi1JOXlPTXo0Y284OHFNaElhRFE2LTJIUEc2NFdwQ0lZMm1SUUhnOTE1aWxpQ3VJTkZEMGRLV0UwdXfSAZIBQVVfeXFMT2FYaFNRT2VtWmlnb01SdlUyQWhOazg1ZF9xTVIxNHpza2xEdVJDYjAzRURHZGJYUUhfY1NoNndad3d0YWxYTXZDUkpqV2E0MFlnVnJSblBXTmFrbk5GaHBtdnlEWkxYYWNCalhVZ0JuZnBHR0JwTENRZjZvN21PdG9kOHBkSjhIV1lIUzF0bUN1cWc?oc=5",
-      "source": "The Express Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUjdzNVU5NmdzSWFldUJTUDJOVmxsT1YzdzlobXR0VkpBT3ZFT2tLakxZcmpYTGZIekUxMDQ4YmpjZXpCMk40VFYwTDZ2ZVVIQi1JOXlPTXo0Y284OHFNaElhRFE2LTJIUEc2NFdwQ0lZMm1SUUhnOTE1aWxpQ3VJTkZEMGRLV0UwdXfSAZIBQVVfeXFMT2FYaFNRT2VtWmlnb01SdlUyQWhOazg1ZF9xTVIxNHpza2xEdVJDYjAzRURHZGJYUUhfY1NoNndad3d0YWxYTXZDUkpqV2E0MFlnVnJSblBXTmFrbk5GaHBtdnlEWkxYYWNCalhVZ0JuZnBHR0JwTENRZjZvN21PdG9kOHBkSjhIV1lIUzF0bUN1cWc?oc=5"
-      },
-      "published": "2026-12-11T21:58:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.247869189814814,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "6ead4e6fb4146367d5ae759e",
-      "title": "Armed attack targets Islamic center in Milwaukee in United States - Nessma TV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamtFLWhvZVVUVFFlV0kxcHV4eXVEUjZucXhVMjR6WGFzLXhqYW1wM0EyTzFiY0NRQ1JvN1ZWWldTdzhueVByUmpxQWJzUUVyN0NRdXdBcnYySzBLUkZhVlFyUjdnMFYzNFcwVkw4WEdMdnJqVDhDVDh6bzkyVW9tZkZGQzFtQWxoaFUyZ0FqTk9Ca25uRy1FbVZiR0RTVUIxOXNjTlU1YTRCYmN60gGyAUFVX3lxTFBWRjNyWXpYU2lBZjMyUFUzTG85am1sSnhGY05CM2s2WUJVNVNuYnVIalJlOEpMMU9mR05LZ1FWWnRSSVF3VEFDYlRrN3BOZTFmcDdnbkpOVXV4aUxXYVBZN3pJQzVieVNNUGs2c2kwLWZIdHlSRDZoWXg1NUlHX0d4WHlZaFZTY2dLZ1IzRE1KaUpUX1RGNkNJT2VTZE5GSzBSVng5M1BfMkRRY1dNR3I2amc?oc=5",
-      "source": "Nessma TV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamtFLWhvZVVUVFFlV0kxcHV4eXVEUjZucXhVMjR6WGFzLXhqYW1wM0EyTzFiY0NRQ1JvN1ZWWldTdzhueVByUmpxQWJzUUVyN0NRdXdBcnYySzBLUkZhVlFyUjdnMFYzNFcwVkw4WEdMdnJqVDhDVDh6bzkyVW9tZkZGQzFtQWxoaFUyZ0FqTk9Ca25uRy1FbVZiR0RTVUIxOXNjTlU1YTRCYmN60gGyAUFVX3lxTFBWRjNyWXpYU2lBZjMyUFUzTG85am1sSnhGY05CM2s2WUJVNVNuYnVIalJlOEpMMU9mR05LZ1FWWnRSSVF3VEFDYlRrN3BOZTFmcDdnbkpOVXV4aUxXYVBZN3pJQzVieVNNUGs2c2kwLWZIdHlSRDZoWXg1NUlHX0d4WHlZaFZTY2dLZ1IzRE1KaUpUX1RGNkNJT2VTZE5GSzBSVng5M1BfMkRRY1dNR3I2amc?oc=5"
-      },
-      "published": "2026-12-11T21:38:14.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.2202534490740735,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
       ]
     }
   ]
