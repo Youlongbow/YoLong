@@ -18,8 +18,14 @@ const logo=map.branding?.logo;
 if(!logo||!logo.startsWith('/assets/media/')||!existsSync(logo.slice(1)))throw Error('Permanent local brand logo missing');
 const summary={totalReferences:entries.length,localReferences:entries.length-missing.length,missingCount:missing.length,uniqueMediaFiles:files.size,bytes:[...files.values()].reduce((a,b)=>a+b,0),logo,unmigrated:missing.map(x=>({section:x.section,locale:x.locale,slug:x.slug,name:x.name}))};
 console.log('MEDIA_AUDIT '+JSON.stringify(summary));
-// New reports may legitimately introduce additional figures before import. Preserve existing coverage.
+// Revised lessons can retire image references while the permanent archive stays intact.
+// Verify every archived mapping, including assets no longer referenced by the current course.
+for(const [source,path] of Object.entries(map.images)){
+ if(!path.startsWith('/assets/media/')||!existsSync(path.slice(1))||statSync(path.slice(1)).size<150)
+  throw Error('Archived media missing or invalid: '+source+' -> '+path);
+}
+
 const baseline=Number(process.env.MIN_PRESERVED_MEDIA||194);
-const preserved=entries.length-missing.length;
-if(preserved<baseline)throw Error('Previously archived media references regressed ('+preserved+' < '+baseline+')');
+const preserved=Object.keys(map.images).length;
+if(preserved<baseline)throw Error('Permanent archived media mappings regressed ('+preserved+' < '+baseline+')');
 if(process.env.REQUIRE_ALL_MEDIA==='1' && missing.length)throw Error('Strict media audit failed: '+missing.length+' unarchived references');

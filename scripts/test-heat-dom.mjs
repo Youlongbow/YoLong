@@ -40,5 +40,11 @@ w=mount(zh);globalThis.fetch=async input=>{const path=new URL(input,'https://exa
 Object.defineProperty(globalThis,'navigator',{value:w.navigator,configurable:true});
 await import('../assets/app.js?heat-dom-check');
 assert.equal(document.querySelectorAll('.heat-module').length,11);assert.ok(!document.body.textContent.includes('Content unavailable'));
+for(const data of [zh,en])for(const slug of ['01','10','11']){
+ w=mount(data,slug);Object.defineProperty(globalThis,'navigator',{value:w.navigator,configurable:true});
+ await import('../assets/app.js?heat-dom-check-'+data.lang+'-'+slug);
+ assert.ok(!document.body.textContent.includes('Content unavailable'),data.lang+'/'+slug+' full application boot');
+ assert.equal(document.querySelectorAll('.article-content .course-data-table').length,1,data.lang+'/'+slug+' observable criteria table');
+}
 current.window.close();
 console.log('HEAT_DOM_PASS: search, learning/notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');

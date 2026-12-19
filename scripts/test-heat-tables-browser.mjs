@@ -19,11 +19,19 @@ assert.ok(ready,'HEAT course table renderer is not yet deployed');
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 try{
  const desktop=await browser.newPage({viewport:{width:1440,height:900},deviceScaleFactor:1});
+ desktop.on('pageerror',error=>console.log('HEAT_PAGE_ERROR',String(error)));
+ desktop.on('console',message=>{if(message.type()==='error')console.log('HEAT_CONSOLE_ERROR',message.text())});
+ desktop.on('response',response=>{if(response.status()>=400)console.log('HEAT_HTTP_ERROR',response.status(),response.url())});
  for(const lang of ['zh','en']){
   for(const [slug,expectedRows] of Object.entries(expected[lang])){
    await desktop.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
-   await desktop.waitForFunction(n=>document.querySelectorAll('.article-content .course-data-table').length===n,
-    expectedRows.length,{timeout:25000});
+   try{
+    await desktop.waitForFunction(n=>document.querySelectorAll('.article-content .course-data-table').length===n,
+     expectedRows.length,{timeout:25000});
+   }catch(error){
+    console.log('HEAT_ROUTE_DIAGNOSTIC',lang,slug,await desktop.locator('body').innerText());
+    throw error;
+   }
    const grids=await desktop.locator('.article-content .course-data-table').evaluateAll(tables=>tables.map(table=>({
     headers:table.querySelectorAll('thead tr th').length,
     rows:[...table.querySelectorAll('tbody tr')].map(tr=>tr.children.length),

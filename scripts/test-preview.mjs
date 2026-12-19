@@ -306,24 +306,29 @@ try{
  await desktop.goto(base+'/contact/zh/',{waitUntil:'networkidle',timeout:60000});
  assert((await desktop.locator('.article-content').innerText()).length>200,'Contact page migrated');
  await desktop.goto(base+'/training/zh/',{waitUntil:'networkidle',timeout:60000});
- assert(await desktop.locator('.course-card').count()===11,'Full HEAT curriculum displays ten modules plus review');
- assert(await desktop.locator('.course-card-media img').count()>=10,'HEAT course cards use module-specific scenario images');
- const courseRatios=await desktop.locator('.course-card-media').evaluateAll(cards=>cards.map(el=>{
-  const r=el.getBoundingClientRect();return r.width/r.height;
- }));
- assert(courseRatios.every(r=>Math.abs(r-1.6)<.07),'HEAT card image proportions remain 16:10');
+ assert(await desktop.locator('.heat-module').count()===11,'HEAT displays ten skill modules and integrated exercises');
+ assert(await desktop.locator('.heat-paths article').count()===3,'Independent, group and instructor practice paths are available');
+ await desktop.locator('#heat-search').fill('失联');
+ const matches=await desktop.locator('.heat-module:visible').count();
+ assert(matches>0&&matches<11,'Skill search narrows the curriculum');
+ await desktop.locator('#heat-search').fill('');
+ assert(await desktop.locator('.heat-module:visible').count()===11,'Clearing search restores the curriculum');
  console.log('RAVEN_TRAINING_JPEG_BASE64:'+(await desktop.screenshot({type:'jpeg',quality:48})).toString('base64'));
-
- assert(await desktop.locator('.course-intro img').count()>=1,'HEAT introduction displays locally preserved certificate or illustration');
- assert(await desktop.locator('.course-intro .article-details summary').count()>=1,'HEAT introduction renders author note as an accessible disclosure');
- await desktop.locator('.course-intro .article-details summary').first().click();
- assert(await desktop.locator('.course-intro .article-details[open]').count()>=1,'HEAT author note can be expanded without losing source text');
-
-
- await desktop.goto(base+'/training/en/01/',{waitUntil:'networkidle',timeout:60000});
- assert((await desktop.locator('.article-content').innerText()).length>4500,'English HEAT module retains full text');
- await desktop.goto(base+'/training/zh/11/',{waitUntil:'networkidle',timeout:60000});
- assert((await desktop.locator('.article-content').innerText()).length>1400,'Chinese comprehensive review retains full text');
+ await desktop.goto(base+'/training/en/01/',{waitUntil:'domcontentloaded',timeout:60000});
+ await desktop.locator('.heat-lesson').first().waitFor();
+ assert(await desktop.locator('.heat-lesson').count()===8,'English module offers eight taught skills');
+ assert((await desktop.locator('.heat-lesson-body').allTextContents()).join('').length>4500,'English HEAT skills retain complete teaching text');
+ await desktop.locator('.heat-lesson summary').nth(1).click();
+ assert(await desktop.locator('.heat-lesson[open]').count()===2,'Learners can expand a skill independently');
+ assert(await desktop.locator('.heat-action-card textarea').count()>0,'Learners can complete an action card');
+ await desktop.goto(base+'/training/zh/11/',{waitUntil:'domcontentloaded',timeout:60000});
+ await desktop.locator('.heat-learning').waitFor();
+ assert(await desktop.locator('.course-data-table tbody tr').count()===3,'Integrated exercises include the three-level practical observation scale');
+ await desktop.goto(base+'/training/zh/01/?view=practice',{waitUntil:'domcontentloaded',timeout:60000});
+ await desktop.locator('.heat-question').first().waitFor();
+ assert(await desktop.locator('.heat-question').count()===15,'Module practice is integrated into the site');
+ await desktop.locator('#heat-submit').click();
+ assert((await desktop.locator('#heat-quiz-error').innerText()).length>0,'Incomplete attempts request the remaining answers');
  const mobile=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
  mobile.on('pageerror',error=>errors.push('mobile: '+error.message));
  await mobile.goto(base+'/zh/',{waitUntil:'networkidle',timeout:60000});
