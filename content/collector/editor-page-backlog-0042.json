@@ -1,13 +1,56 @@
 {
-  "collectionRunId": "50524402721",
+  "collectionRunId": "50530301438",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T18:37:31.644522+00:00",
+  "collectionObservedAt": "2026-12-19T19:35:00.879098+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T19:21:02.416Z",
+  "generated": "2026-12-19T19:39:46.122Z",
   "cohort": "backlog",
   "page": 42,
-  "pages": 1642,
+  "pages": 1643,
   "queue": [
+    {
+      "id": "5fb8a8490815a99f43a2d10f",
+      "title": "Berlin Philharmonic attacks Russia’s drone strike on Kyiv Opera - Slipped Disc",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ZyRzNvRXozRHh6aG1lYzNvTG9BMzBkLWRIUFFOU3dkZGZfUzJfQmF1dFJta2psMFpyMUJxZnAzdjc0WUd6a3hES19Yb3V0MDZHdEJRVmM2NTVkck9OdjNpTko1V2tubzhFQXgzeFM3VU92WmItVGdpR2JMcVRBLTJzYkJWd2lCclZfUjgzcnpVaXcyaWJINE1B?oc=5",
+      "source": "Slipped Disc",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ZyRzNvRXozRHh6aG1lYzNvTG9BMzBkLWRIUFFOU3dkZGZfUzJfQmF1dFJta2psMFpyMUJxZnAzdjc0WUd6a3hES19Yb3V0MDZHdEJRVmM2NTVkck9OdjNpTko1V2tubzhFQXgzeFM3VU92WmItVGdpR2JMcVRBLTJzYkJWd2lCclZfUjgzcnpVaXcyaWJINE1B?oc=5"
+      },
+      "published": "2026-12-03T17:39:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "ea811fec3b814b249311e253",
       "title": "BLA Releases Thermal Footage of Kech Convoy Ambush",
@@ -1974,49 +2017,6 @@
         "5798ae8d70b12910549ffcf1",
         "ba02ebad31f872728ed028b9",
         "cecda02e03768427f2825ff0"
-      ]
-    },
-    {
-      "id": "cb945f495c649433566a0a58",
-      "title": "Houthis strike Saudi Red Sea ports and target Ras Tanura oil refinery in escalating attacks on kingdom's energy infrastructure - Energies Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xM2pEczVUdmIwdXhaY3VHc05nSWk4QmYtOGljaDlfbFR2SU5nWUFGNzZ3NzRYRzlkY0Y0ZVlhRTlHMGNuRWR2MkFqMTRib241dTRNOU8wV1M3bVlPcXdLc1lvYnltV09aZ3BiUVpfT0FoSUZuX0VLdA?oc=5",
-      "source": "Energies Media",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xM2pEczVUdmIwdXhaY3VHc05nSWk4QmYtOGljaDlfbFR2SU5nWUFGNzZ3NzRYRzlkY0Y0ZVlhRTlHMGNuRWR2MkFqMTRib241dTRNOU8wV1M3bVlPcXdLc1lvYnltV09aZ3BiUVpfT0FoSUZuX0VLdA?oc=5"
-      },
-      "published": "2026-12-02T02:20:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
       ]
     }
   ]

@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50524402721",
+  "collectionRunId": "50530301438",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T18:37:31.644522+00:00",
+  "collectionObservedAt": "2026-12-19T19:35:00.879098+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T19:21:02.416Z",
+  "generated": "2026-12-19T19:39:46.122Z",
   "cohort": "recent",
   "page": 2,
-  "pages": 53,
+  "pages": 54,
   "queue": [
     {
       "id": "dda0daf0de11ab3ae8e434ed",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.220178819444445,
+        "timeliness": 18.19416175925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -139,7 +139,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.177123263888888,
+        "timeliness": 18.151106203703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -182,13 +182,154 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.087632523148148,
+        "timeliness": 18.061615462962962,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8dc4448df6f57509b5704d9d",
+      "title": "Saudi coalition reports strike at Ras Isa port and action against three ships — Anadolu - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1lxTnloeDBfUWxlRXJvbjdUZDBfMTV6RVJVSFhCcjk0eFdQRTBGNHZ0UUMzYUhsZGFfOV9sSHN1OTFTS01GOHNPdE9rWjRXa0J3bWktZWNHSnYyNXBSeVlsSVMxYU04bEY4QnNBOFcwNlU3UHF1NlNfb1lYXzFYbXVmRHNTY3ljSzBhaXBMenJYQ1pwamprRTBIdy1DWGdzdFB6UHpfQmJ1VDN6Ykk3dGFTZ3g0RGliTXRjSw?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1lxTnloeDBfUWxlRXJvbjdUZDBfMTV6RVJVSFhCcjk0eFdQRTBGNHZ0UUMzYUhsZGFfOV9sSHN1OTFTS01GOHNPdE9rWjRXa0J3bWktZWNHSnYyNXBSeVlsSVMxYU04bEY4QnNBOFcwNlU3UHF1NlNfb1lYXzFYbXVmRHNTY3ljSzBhaXBMenJYQ1pwamprRTBIdy1DWGdzdFB6UHpfQmJ1VDN6Ykk3dGFTZ3g0RGliTXRjSw?oc=5"
+      },
+      "published": "2026-12-19T19:24:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.979370092592593,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "2ff24043bf748e3e393ec5ee",
+      "title": "Defense Forces soldiers once again strike Ilsky Oil Refinery—one of largest in southern russia—General Staff of Armed Forces of Ukraine - Ukranews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU56X1pqWnlNQnlLTEROdVhCNlFGRElKcFlSc00waVdVNWYyMkJPcm1meWp3T3A4TkpzbmwxT0xpT2hSYlVEUTRLdFFaQjk5dTZVR3AwTE96TGhkZkhXTXg0ellyZXBhUnFjelEyYWVyelZVZ29QVXRvVnBqdVN3TS0xT2t5a0hFM2txSl9TZGVVTV8yR0E4NzRER2ptOEhnRDQyVHBfZkJkcDhseVZGZm1BTUVfdHg5VTI5QTBzTXI0MXZQUjhj0gHMAUFVX3lxTE5ZamVXdUdMb2VadlhKZHMtNk5vTFpDUllta1kzVE12WHgyMmhTLVM4TG5tT0ozTEpzU1dkR1pNSFlqaXZXWkJFTWxrMUNySHVobnFOY1pRNm9aZzJ3UE1YdEIxbWE0bzVET0lHN3ZLOWlsNFZ2MUNMNjJsQTNiVWdRaHBwVVNKbEs1TTd6TkVwVE9OYU0wSzY2bGpwR3NwcEhxSmpvMjJFTDk2a19neGFSZHh6eVd3RUNsaTRJSWhGZnc2YjQ3MGxpNFpPRQ?oc=5",
+      "source": "Ukranews",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU56X1pqWnlNQnlLTEROdVhCNlFGRElKcFlSc00waVdVNWYyMkJPcm1meWp3T3A4TkpzbmwxT0xpT2hSYlVEUTRLdFFaQjk5dTZVR3AwTE96TGhkZkhXTXg0ellyZXBhUnFjelEyYWVyelZVZ29QVXRvVnBqdVN3TS0xT2t5a0hFM2txSl9TZGVVTV8yR0E4NzRER2ptOEhnRDQyVHBfZkJkcDhseVZGZm1BTUVfdHg5VTI5QTBzTXI0MXZQUjhj0gHMAUFVX3lxTE5ZamVXdUdMb2VadlhKZHMtNk5vTFpDUllta1kzVE12WHgyMmhTLVM4TG5tT0ozTEpzU1dkR1pNSFlqaXZXWkJFTWxrMUNySHVobnFOY1pRNm9aZzJ3UE1YdEIxbWE0bzVET0lHN3ZLOWlsNFZ2MUNMNjJsQTNiVWdRaHBwVVNKbEs1TTd6TkVwVE9OYU0wSzY2bGpwR3NwcEhxSmpvMjJFTDk2a19neGFSZHh6eVd3RUNsaTRJSWhGZnc2YjQ3MGxpNFpPRQ?oc=5"
+      },
+      "published": "2026-12-19T18:30:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.904069166666666,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "1f7a477eb93fbb7a106121ac",
+        "85cb16db53c5d07a1a9de025",
+        "04fbf1ed43fb70c8d4945e96",
+        "a154a9bb72849ff40738f7dc",
+        "2eee416693d8850fc04e31a3",
+        "b640bb95521acd417c4c0255",
+        "cae76a67ddc9954187a04f56",
+        "9cf7920dc641a8201ef8b7a7",
+        "2cde5ccfe5f4c5e7ad454633",
+        "4f3c9a3f43e1bd7bb589a579",
+        "735063c757a0c57cbf105b87",
+        "1339e589a476ea574716f073",
+        "4fd34a89d2c85c1525c54984"
+      ]
+    },
+    {
+      "id": "742b7ec4eaf49e2e72bb3341",
+      "title": "Romania has accused Russia of launching drone strikes from Crimea against civilian vessels - Інтент",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem9wVnVMa3FRQ01wODFld2ZCWHBUeVh3czJLbTAyc0tlNVEycUo2aERGeURDLUdCYk9fYkpTWXlFc0hZT0Y4dUFYUy1tNzlLRW5oWTdaenJVSkxUSjRzbGZTeFlNVkJkNFZOSU04cnZINnBEMVhoczN0U2wybFlRUDlUWHUteEczSDhCN3pWX0wyczlaelVIQk82WE5BemFvZHpfSllxRnJybEp2M1VtMEU4Yk5VV3ZUbzY2eE1KYVV2QnFwbWk0Yw?oc=5",
+      "source": "Інтент",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem9wVnVMa3FRQ01wODFld2ZCWHBUeVh3czJLbTAyc0tlNVEycUo2aERGeURDLUdCYk9fYkpTWXlFc0hZT0Y4dUFYUy1tNzlLRW5oWTdaenJVSkxUSjRzbGZTeFlNVkJkNFZOSU04cnZINnBEMVhoczN0U2wybFlRUDlUWHUteEczSDhCN3pWX0wyczlaelVIQk82WE5BemFvZHpfSllxRnJybEp2M1VtMEU4Yk5VV3ZUbzY2eE1KYVV2QnFwbWk0Yw?oc=5"
+      },
+      "published": "2026-12-19T17:58:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.859555277777776,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -225,7 +366,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.878512152777777,
+        "timeliness": 19.852495092592594,
         "focus": 10,
         "sourceReliability": null
       },
@@ -267,7 +408,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.878419560185186,
+        "timeliness": 19.8524025,
         "focus": 10,
         "sourceReliability": null
       },
@@ -308,7 +449,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.833141782407406,
+        "timeliness": 19.807124722222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -350,7 +491,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.750526041666667,
+        "timeliness": 19.72450898148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -392,7 +533,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.73946122685185,
+        "timeliness": 19.713444166666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -437,7 +578,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.72619733796296,
+        "timeliness": 19.70018027777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -478,7 +619,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.700850115740742,
+        "timeliness": 19.674833055555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -523,7 +664,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.675664930555556,
+        "timeliness": 19.64964787037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -565,7 +706,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.648581597222222,
+        "timeliness": 19.622564537037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -614,7 +755,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.62513252314815,
+        "timeliness": 19.599115462962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -656,7 +797,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.604206597222223,
+        "timeliness": 19.578189537037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -698,7 +839,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.599021412037036,
+        "timeliness": 19.573004351851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -747,7 +888,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.595178819444445,
+        "timeliness": 19.56916175925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -789,175 +930,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.595178819444445,
+        "timeliness": 19.56916175925926,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c26b47ac11b73fc3b2743347",
-      "title": "​Ukraine Strikes russia's Ilsky Oil Refinery With Annual Capacity of 6.6 Million Tons - Defense Express",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlk3NTNXZm0yYy1pVzlUM0Y5NnlSVDZ4d3pQcV9qNkxLeVJDN3FVcG8tT3c4WE5nOHA3eXR3dlV3YVgxQXAtRGxnanh2WkRmNzJvYVh0a18wdm5MZVV0a2Z4OGhZU3FpSktEel9VNXRmYlRHcmxSaGNGdEhZOVM4bG9GOTlPd2F3MFFWZ0FRR0VhRlZ5MEk0ZkhvMjMwRGloM2JKbEZEbWExc0hpWEppQV8yTXpNMG8xWGNpRExKTmVjUQ?oc=5",
-      "source": "Defense Express",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlk3NTNXZm0yYy1pVzlUM0Y5NnlSVDZ4d3pQcV9qNkxLeVJDN3FVcG8tT3c4WE5nOHA3eXR3dlV3YVgxQXAtRGxnanh2WkRmNzJvYVh0a18wdm5MZVV0a2Z4OGhZU3FpSktEel9VNXRmYlRHcmxSaGNGdEhZOVM4bG9GOTlPd2F3MFFWZ0FRR0VhRlZ5MEk0ZkhvMjMwRGloM2JKbEZEbWExc0hpWEppQV8yTXpNMG8xWGNpRExKTmVjUQ?oc=5"
-      },
-      "published": "2026-12-19T14:25:55.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.590896412037036,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "04fbf1ed43fb70c8d4945e96",
-      "title": "Ukraine's General Staff confirms strike on one of southern Russia's largest oil refineries - Українська правда",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSXZVNExsbEl2ZG9GOGRuS1dXSXhfQ3pjQTRIX2NfbE5WeUMwMkk3b1M0bi1aVU4yLWdhZDdPZmZGdFNoQkI4MWRnM2NOajZYQllZYlZWcW9TY0p6WU42Tk5LLUrSAXBBVV95cUxNQjdPYWFMTEpsMW9UZ19jUW1BVkpHMmxDN3owNDJLVGN2dWMyUy1Fb1ZRaXJjclNkRjdfVU9uU3hRRDY1WmVlcnBNVDdJZkVPVHhIcVJ2QnBvd0RBQjhpR1FMSmRiVkdWNnluZXY4QTVK?oc=5",
-      "source": "Українська правда",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSXZVNExsbEl2ZG9GOGRuS1dXSXhfQ3pjQTRIX2NfbE5WeUMwMkk3b1M0bi1aVU4yLWdhZDdPZmZGdFNoQkI4MWRnM2NOajZYQllZYlZWcW9TY0p6WU42Tk5LLUrSAXBBVV95cUxNQjdPYWFMTEpsMW9UZ19jUW1BVkpHMmxDN3owNDJLVGN2dWMyUy1Fb1ZRaXJjclNkRjdfVU9uU3hRRDY1WmVlcnBNVDdJZkVPVHhIcVJ2QnBvd0RBQjhpR1FMSmRiVkdWNnluZXY4QTVK?oc=5"
-      },
-      "published": "2026-12-19T13:53:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.545178819444445,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "a154a9bb72849ff40738f7dc"
-      ],
-      "crossLanguageReviewIds": [
-        "1f7a477eb93fbb7a106121ac",
-        "85cb16db53c5d07a1a9de025",
-        "b33f797b15c41fa15864d9d3",
-        "a154a9bb72849ff40738f7dc",
-        "2eee416693d8850fc04e31a3",
-        "b640bb95521acd417c4c0255",
-        "cae76a67ddc9954187a04f56",
-        "9cf7920dc641a8201ef8b7a7",
-        "2cde5ccfe5f4c5e7ad454633",
-        "4f3c9a3f43e1bd7bb589a579",
-        "735063c757a0c57cbf105b87",
-        "1339e589a476ea574716f073",
-        "4fd34a89d2c85c1525c54984"
-      ]
-    },
-    {
-      "id": "a154a9bb72849ff40738f7dc",
-      "title": "Ukraine's General Staff confirms strike on one of southern Russia's largest oil refineries - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmpGZW0tSy1aTlMwTWZsWlJBT0NEUjY0YnRlaE42NHJxMjFNU3dzRVlsb3NNZW1JckRJZDloRTdyVVFvbUFvUTZlRFVsYmd5V0pZUEphZ0ZiNnlOZERqSUxSVmF1UEE0VWxlVVZIRjhvRHBwci1FNU16azhiM3ZxcVhBcFo2YXZZME8zXzdXbFFxejBQRkJFeGQyYw?oc=5",
-      "source": "Yahoo",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmpGZW0tSy1aTlMwTWZsWlJBT0NEUjY0YnRlaE42NHJxMjFNU3dzRVlsb3NNZW1JckRJZDloRTdyVVFvbUFvUTZlRFVsYmd5V0pZUEphZ0ZiNnlOZERqSUxSVmF1UEE0VWxlVVZIRjhvRHBwci1FNU16azhiM3ZxcVhBcFo2YXZZME8zXzdXbFFxejBQRkJFeGQyYw?oc=5"
-      },
-      "published": "2026-12-19T13:53:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.545178819444445,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "04fbf1ed43fb70c8d4945e96"
-      ],
-      "crossLanguageReviewIds": [
-        "1f7a477eb93fbb7a106121ac",
-        "85cb16db53c5d07a1a9de025",
-        "b33f797b15c41fa15864d9d3",
-        "04fbf1ed43fb70c8d4945e96",
-        "2eee416693d8850fc04e31a3",
-        "b640bb95521acd417c4c0255",
-        "cae76a67ddc9954187a04f56",
-        "9cf7920dc641a8201ef8b7a7",
-        "2cde5ccfe5f4c5e7ad454633",
-        "4f3c9a3f43e1bd7bb589a579",
-        "735063c757a0c57cbf105b87",
-        "1339e589a476ea574716f073",
-        "4fd34a89d2c85c1525c54984"
       ]
     }
   ]

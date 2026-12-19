@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50524402721",
+  "collectionRunId": "50530301438",
   "trialId": null,
-  "collectionObservedAt": "2026-12-19T18:37:31.644522+00:00",
+  "collectionObservedAt": "2026-12-19T19:35:00.879098+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-19T19:21:02.416Z",
+  "generated": "2026-12-19T19:39:46.122Z",
   "cohort": "rolling",
   "page": 12,
-  "pages": 222,
+  "pages": 223,
   "queue": [
     {
       "id": "4b31b9e272991b9f0c85cf8d",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.174345486111111,
+        "timeliness": 14.148328425925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.10411400462963,
+        "timeliness": 14.078096944444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 14.080039930555557,
+        "timeliness": 14.054022870370371,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,109 +167,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.073141782407408,
+        "timeliness": 14.047124722222222,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "21d964a1106e89cfc4258c5e",
-      "title": "Russian drone strike on car in Poltava region kills two people - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUhmSnpCcFVqOGV3eElOcG5DOFVPTTFmV0M1dXpaM2F1ZVh3WWYtcHQzNnVIZWpHb1RHNG1zUlFJSlg2T0tEaUc2ZFFGSTVIRnZ4N3FLWU5PZGJDanB4NTRjSUpXb0xBeXVWX2NaYzFWZzQ1ZGNvMTJyNEFuZlhiTE5mNWVjalNfQTgtZjloTVdKQnlzTEhLSWIzUUpUOFZXdzJUV29iZDFEbGVJcmVFUEtn?oc=5",
-      "source": "Ukrinform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUhmSnpCcFVqOGV3eElOcG5DOFVPTTFmV0M1dXpaM2F1ZVh3WWYtcHQzNnVIZWpHb1RHNG1zUlFJSlg2T0tEaUc2ZFFGSTVIRnZ4N3FLWU5PZGJDanB4NTRjSUpXb0xBeXVWX2NaYzFWZzQ1ZGNvMTJyNEFuZlhiTE5mNWVjalNfQTgtZjloTVdKQnlzTEhLSWIzUUpUOFZXdzJUV29iZDFEbGVJcmVFUEtn?oc=5"
-      },
-      "published": "2026-12-16T19:30:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.013234375,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "49a608d07d63a9bddf0c39f3"
-      ],
-      "similarHeadlineIds": [
-        "49a608d07d63a9bddf0c39f3"
-      ]
-    },
-    {
-      "id": "49a608d07d63a9bddf0c39f3",
-      "title": "Russian drone strike on car in Poltava region kills two people - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUhmSnpCcFVqOGV3eElOcG5DOFVPTTFmV0M1dXpaM2F1ZVh3WWYtcHQzNnVIZWpHb1RHNG1zUlFJSlg2T0tEaUc2ZFFGSTVIRnZ4N3FLWU5PZGJDanB4NTRjSUpXb0xBeXVWX2NaYzFWZzQ1ZGNvMTJyNEFuZlhiTE5mNWVjalNfQTgtZjloTVdKQnlzTEhLSWIzUUpUOFZXdzJUV29iZDFEbGVJcmVFUEtn0gG3AUFVX3lxTE1CTVd0Mm5UYkhIR3czM2U0bF9qR0lqVG9uVEdPTVB5LVViY1ppbjI2dUx5azlQbHhCYVpWaGlfZW5fLUlXWmgzc2NicHFPeEhJcVdYTlhJY1Izak1McDRDR1RhXzBaSG9pNndZdVhmdE5SbFJPYmg1NVVRaWpoR0lLaWdnZEhIZFJDemlwbW1MUklwN2d1Z1hxdU5Tb0kyXy14VmtvTWZCZk5qdnozQWhhN3ZOV09uZw?oc=5",
-      "source": "Ukrinform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUhmSnpCcFVqOGV3eElOcG5DOFVPTTFmV0M1dXpaM2F1ZVh3WWYtcHQzNnVIZWpHb1RHNG1zUlFJSlg2T0tEaUc2ZFFGSTVIRnZ4N3FLWU5PZGJDanB4NTRjSUpXb0xBeXVWX2NaYzFWZzQ1ZGNvMTJyNEFuZlhiTE5mNWVjalNfQTgtZjloTVdKQnlzTEhLSWIzUUpUOFZXdzJUV29iZDFEbGVJcmVFUEtn0gG3AUFVX3lxTE1CTVd0Mm5UYkhIR3czM2U0bF9qR0lqVG9uVEdPTVB5LVViY1ppbjI2dUx5azlQbHhCYVpWaGlfZW5fLUlXWmgzc2NicHFPeEhJcVdYTlhJY1Izak1McDRDR1RhXzBaSG9pNndZdVhmdE5SbFJPYmg1NVVRaWpoR0lLaWdnZEhIZFJDemlwbW1MUklwN2d1Z1hxdU5Tb0kyXy14VmtvTWZCZk5qdnozQWhhN3ZOV09uZw?oc=5"
-      },
-      "published": "2026-12-16T19:30:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 54,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 14.013234375,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "21d964a1106e89cfc4258c5e"
-      ],
-      "similarHeadlineIds": [
-        "21d964a1106e89cfc4258c5e"
       ]
     },
     {
@@ -305,7 +209,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.98284085648148,
+        "timeliness": 17.956823796296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -347,7 +251,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.972956597222222,
+        "timeliness": 17.946939537037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -389,7 +293,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.972956597222222,
+        "timeliness": 17.946939537037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -437,7 +341,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.972956597222222,
+        "timeliness": 17.946939537037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -485,7 +389,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.889762152777777,
+        "timeliness": 17.86374509259259,
         "focus": 0,
         "sourceReliability": null
       },
@@ -550,7 +454,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.888234375,
+        "timeliness": 17.862217314814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -592,7 +496,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.867794560185185,
+        "timeliness": 17.8417775,
         "focus": 10,
         "sourceReliability": null
       },
@@ -637,7 +541,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.864623263888888,
+        "timeliness": 17.838606203703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -679,7 +583,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.858558449074074,
+        "timeliness": 17.832541388888888,
         "focus": 10,
         "sourceReliability": null
       },
@@ -724,7 +628,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.85172974537037,
+        "timeliness": 17.825712685185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -771,7 +675,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.84911400462963,
+        "timeliness": 17.823096944444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -816,7 +720,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.804901041666668,
+        "timeliness": 17.77888398148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -915,7 +819,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.80233159722222,
+        "timeliness": 17.776314537037038,
         "focus": 0,
         "sourceReliability": null
       },
@@ -957,7 +861,91 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.78348900462963,
+        "timeliness": 17.757471944444443,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "4ed1b3109889bfd354729e74",
+      "title": "Colombia president says he escaped attempted drone attack - TRT World",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUa19rTEZja283VFpKSWtCSWJPcnlGWUMwWGZ5dWhENmRGc085b0NVMXhYUzdBZjVLSjRianRPY25ia0I1a0xXUW9UMGxLV21GemZ0eDBZR0Y?oc=5",
+      "source": "TRT World",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUa19rTEZja283VFpKSWtCSWJPcnlGWUMwWGZ5dWhENmRGc085b0NVMXhYUzdBZjVLSjRianRPY25ia0I1a0xXUW9UMGxLV21GemZ0eDBZR0Y?oc=5"
+      },
+      "published": "2026-12-18T16:24:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.72913861111111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "337fe9bd8875651442f206b8",
+      "title": "U.S. court hands Russian hacker more than 8 years in prison over cyberattacks on oil and gas facilities - theins.press",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HTFd3RjUtSFBPc0pLYlE0SEhIcVVuQ3RWTVJEM1g0ZXVHNkp4OWNKNkVMUGExYktWMDVmX09pQk1KbVg4S29PaTV2RQ?oc=5",
+      "source": "theins.press",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HTFd3RjUtSFBPc0pLYlE0SEhIcVVuQ3RWTVJEM1g0ZXVHNkp4OWNKNkVMUGExYktWMDVmX09pQk1KbVg4S29PaTV2RQ?oc=5"
+      },
+      "published": "2026-12-18T16:08:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.707865462962964,
         "focus": 0,
         "sourceReliability": null
       },
