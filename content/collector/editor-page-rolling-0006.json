@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-20T10:44:55.825356+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-20T10:50:47.856Z",
+  "generated": "2026-12-20T12:04:17.886Z",
   "cohort": "rolling",
   "page": 6,
-  "pages": 201,
+  "pages": 196,
   "queue": [
     {
       "id": "3c52d2319a39e300fa02ff85",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.122086875,
+        "timeliness": 17.020360810185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.085559097222223,
+        "timeliness": 16.983833032407407,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.038336875,
+        "timeliness": 16.936610810185186,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.010258171296297,
+        "timeliness": 16.90853210648148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -209,7 +209,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.007619282407408,
+        "timeliness": 16.905893217592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -251,7 +251,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.932503541666666,
+        "timeliness": 16.83077747685185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -293,7 +293,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.890929467592592,
+        "timeliness": 16.78920340277778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -335,7 +335,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.89009613425926,
+        "timeliness": 16.788370069444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -377,7 +377,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.862086875,
+        "timeliness": 16.760360810185183,
         "focus": 0,
         "sourceReliability": null
       },
@@ -419,7 +419,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.85419335648148,
+        "timeliness": 16.752467291666665,
         "focus": 0,
         "sourceReliability": null
       },
@@ -461,7 +461,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.777364652777777,
+        "timeliness": 16.675638587962965,
         "focus": 0,
         "sourceReliability": null
       },
@@ -503,7 +503,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.699517430555556,
+        "timeliness": 16.59779136574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -545,7 +545,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 16.660674837962965,
+        "timeliness": 16.55894877314815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -587,7 +587,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.642711875,
+        "timeliness": 16.540985810185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -629,7 +629,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.61933224537037,
+        "timeliness": 16.517606180555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -671,13 +671,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.61836002314815,
+        "timeliness": 16.516633958333333,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "2fce0c126d1e09e1c4907f83",
+      "title": "R4 bloc, European powers call for end to attacks on commercial shipping in Berlin talks",
+      "discoveryUrl": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-18T17:54:39.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 16.487768217592592,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -694,7 +735,7 @@
       "published": "2026-12-18T17:54:39.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 57,
+      "score": 56,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -713,7 +754,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.589494282407408,
+        "timeliness": 16.487768217592592,
         "focus": 0,
         "sourceReliability": null
       },
@@ -736,7 +777,7 @@
       "published": "2026-12-18T17:00:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 57,
+      "score": 56,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -755,7 +796,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.51359150462963,
+        "timeliness": 16.411865439814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -797,55 +838,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.494147060185185,
+        "timeliness": 16.392420995370372,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "d56580bb7bb63d46c23df440",
-      "title": "Israeli drone strike kills two children in Gaza as infant dies from cold - Middle East Eye",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTVpcS1FSVExalhSNC1hZDhUOHpOR2dzTHJIVGhRSnRjcVJsZmxRWHZfZUp4OEZ3NEZkTHZDU0k1eUtjQm56QjYtWE9HS0s4S0dWdzhDNDExQ2oxYTN3SF90TmthZ0tEVTNfeWdYLWhNY2FON09rVkZfbHdRQkZaUWdWQXZxbW0zV05WNUpwSDRQVXE2R3NBeWtEcjFnT0JnVndXR3hWc0VzVjNJWHZiY3F3TFVMakZWb0E?oc=5",
-      "source": "Middle East Eye",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTVpcS1FSVExalhSNC1hZDhUOHpOR2dzTHJIVGhRSnRjcVJsZmxRWHZfZUp4OEZ3NEZkTHZDU0k1eUtjQm56QjYtWE9HS0s4S0dWdzhDNDExQ2oxYTN3SF90TmthZ0tEVTNfeWdYLWhNY2FON09rVkZfbHdRQkZaUWdWQXZxbW0zV05WNUpwSDRQVXE2R3NBeWtEcjFnT0JnVndXR3hWc0VzVjNJWHZiY3F3TFVMakZWb0E?oc=5"
-      },
-      "published": "2026-12-18T16:40:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 56,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 16.485813726851852,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
