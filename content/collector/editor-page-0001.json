@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50614779220",
+  "collectionRunId": "50647527754",
   "trialId": null,
-  "collectionObservedAt": "2026-12-20T10:44:55.825356+00:00",
+  "collectionObservedAt": "2026-12-20T16:04:36.717445+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-20T12:04:17.886Z",
+  "generated": "2026-12-20T16:10:27.652Z",
   "page": 1,
-  "pages": 1961,
+  "pages": 1983,
   "queue": [
     {
       "id": "b7b0fb0fe1228379a0226584",
@@ -21,7 +21,7 @@
       "published": "2026-12-18T07:53:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 81,
+      "score": 80,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.652883958333334,
+        "timeliness": 15.310951712962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -64,7 +64,7 @@
       "published": "2026-12-17T20:15:08.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 80,
+      "score": 79,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.682883958333333,
+        "timeliness": 14.340951712962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -112,7 +112,7 @@
       "published": "2026-12-17T19:53:22.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 80,
+      "score": 79,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -131,7 +131,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.652652476851852,
+        "timeliness": 14.310720231481483,
         "focus": 10,
         "sourceReliability": null
       },
@@ -159,7 +159,7 @@
       "published": "2026-12-17T19:52:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 80,
+      "score": 79,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -178,7 +178,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.651495069444444,
+        "timeliness": 14.309562824074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -206,7 +206,7 @@
       "published": "2026-12-17T19:52:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 80,
+      "score": 79,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -225,7 +225,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.650754328703705,
+        "timeliness": 14.308822083333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -273,7 +273,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.374689513888889,
+        "timeliness": 14.03275726851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -308,7 +308,7 @@
       "score": 79,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -324,7 +324,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.099295995370369,
+        "timeliness": 13.75736375,
         "focus": 10,
         "sourceReliability": null
       },
@@ -351,7 +351,7 @@
       "score": 79,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -367,7 +367,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.035638587962964,
+        "timeliness": 13.693706342592591,
         "focus": 10,
         "sourceReliability": null
       },
@@ -402,49 +402,6 @@
       "score": 79,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 14.00429599537037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "1a046fefe918b8c00818acb9",
-      "title": "Mali frees 18 Chinese nationals two days after mine abductions - Townpress Newspaper",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnQxSUhhNEZQSFlSYm51X2JZLVcwYlJwVkNtZnhyTTVMSmN3SVdBaDgtUEFOdWVIbl9TUGlqenJIekp2TWpwM01wMXdvbVh2eWFNdGVyWFNfS2tCMTA3Q1plQWVzeE9lcU1vaHJSaWJ4YVoyMnhEeEtMNWxoMHRQeVJJeXZmeUFVdGxQcnd5UlY?oc=5",
-      "source": "Townpress Newspaper",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnQxSUhhNEZQSFlSYm51X2JZLVcwYlJwVkNtZnhyTTVMSmN3SVdBaDgtUEFOdWVIbl9TUGlqenJIekp2TWpwM01wMXdvbVh2eWFNdGVyWFNfS2tCMTA3Q1plQWVzeE9lcU1vaHJSaWJ4YVoyMnhEeEtMNWxoMHRQeVJJeXZmeUFVdGxQcnd5UlY?oc=5"
-      },
-      "published": "2026-12-17T09:59:38.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 79,
-      "priority": "P0",
-      "priorityOverride": true,
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
@@ -461,50 +418,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.828022847222222,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "bcdf87f51e90826909f14283",
-      "title": "Mali releases 18 Chinese citizens abducted from mining sites - UkrMedia News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VLXRRMWVuTzB2OGdUOTFad1BFQ1oteGdMaENJZEc1UkNncFFoRkZaeW51QkJyMjlrZ1h1ajFITVV4XzRNX2Q5MGJHb21TMGlKaG9SWGhOc3ZJQWhlZjQ5M2FidlRHcGN2SDZaZUQtV1JvLXoteEtCaDVodVU4Zw?oc=5",
-      "source": "UkrMedia News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VLXRRMWVuTzB2OGdUOTFad1BFQ1oteGdMaENJZEc1UkNncFFoRkZaeW51QkJyMjlrZ1h1ajFITVV4XzRNX2Q5MGJHb21TMGlKaG9SWGhOc3ZJQWhlZjQ5M2FidlRHcGN2SDZaZUQtV1JvLXoteEtCaDVodVU4Zw?oc=5"
-      },
-      "published": "2026-12-17T08:29:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 79,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 13.703485810185185,
+        "timeliness": 13.66236375,
         "focus": 10,
         "sourceReliability": null
       },
@@ -547,13 +461,99 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 17.92390247685185,
+        "timeliness": 17.58197023148148,
         "focus": 15,
         "sourceReliability": null
       },
       "signals": [
         "priority-project",
         "personnel-security"
+      ]
+    },
+    {
+      "id": "1a046fefe918b8c00818acb9",
+      "title": "Mali frees 18 Chinese nationals two days after mine abductions - Townpress Newspaper",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnQxSUhhNEZQSFlSYm51X2JZLVcwYlJwVkNtZnhyTTVMSmN3SVdBaDgtUEFOdWVIbl9TUGlqenJIekp2TWpwM01wMXdvbVh2eWFNdGVyWFNfS2tCMTA3Q1plQWVzeE9lcU1vaHJSaWJ4YVoyMnhEeEtMNWxoMHRQeVJJeXZmeUFVdGxQcnd5UlY?oc=5",
+      "source": "Townpress Newspaper",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnQxSUhhNEZQSFlSYm51X2JZLVcwYlJwVkNtZnhyTTVMSmN3SVdBaDgtUEFOdWVIbl9TUGlqenJIekp2TWpwM01wMXdvbVh2eWFNdGVyWFNfS2tCMTA3Q1plQWVzeE9lcU1vaHJSaWJ4YVoyMnhEeEtMNWxoMHRQeVJJeXZmeUFVdGxQcnd5UlY?oc=5"
+      },
+      "published": "2026-12-17T09:59:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 78,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 13.486090601851853,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "bcdf87f51e90826909f14283",
+      "title": "Mali releases 18 Chinese citizens abducted from mining sites - UkrMedia News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VLXRRMWVuTzB2OGdUOTFad1BFQ1oteGdMaENJZEc1UkNncFFoRkZaeW51QkJyMjlrZ1h1ajFITVV4XzRNX2Q5MGJHb21TMGlKaG9SWGhOc3ZJQWhlZjQ5M2FidlRHcGN2SDZaZUQtV1JvLXoteEtCaDVodVU4Zw?oc=5",
+      "source": "UkrMedia News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VLXRRMWVuTzB2OGdUOTFad1BFQ1oteGdMaENJZEc1UkNncFFoRkZaeW51QkJyMjlrZ1h1ajFITVV4XzRNX2Q5MGJHb21TMGlKaG9SWGhOc3ZJQWhlZjQ5M2FidlRHcGN2SDZaZUQtV1JvLXoteEtCaDVodVU4Zw?oc=5"
+      },
+      "published": "2026-12-17T08:29:58.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 78,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 13.361553564814816,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
       ]
     },
     {
@@ -589,7 +589,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.498161736111111,
+        "timeliness": 13.156229490740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -632,7 +632,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.224110810185184,
+        "timeliness": 12.882178564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -675,7 +675,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.221958032407407,
+        "timeliness": 12.880025787037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -718,7 +718,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 12.991124699074074,
+        "timeliness": 12.649192453703705,
         "focus": 10,
         "sourceReliability": null
       },
@@ -765,7 +765,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 12.985106180555555,
+        "timeliness": 12.643173935185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -813,7 +813,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 11.377745069444444,
+        "timeliness": 11.035812824074073,
         "focus": 15,
         "sourceReliability": null
       },
@@ -837,9 +837,9 @@
         "fce4bbfe0edbaf1c1406b87e",
         "bc0a8317d53a943206edcc34",
         "787a5c8a61dd578d5f3be97a",
+        "c0a802adb4ba62f2b6fcebb7",
         "5a304a20197fd874e3219fc5",
         "b8c1fc3f3d8ceb5a0456654c",
-        "c0a802adb4ba62f2b6fcebb7",
         "aedc9c8a758cc04a394a3931",
         "c11348ca50b11a6fd74c8457",
         "f24e1b601d9657f8e2258ef9",
@@ -853,8 +853,8 @@
         "2b396021841184ed703c510c",
         "4d6602c85a0953adf88da860",
         "37bf98d02192172f77d0688c",
-        "6a048d2debf268c1afa896ee",
         "9334cf01f35cc3f080f74898",
+        "6a048d2debf268c1afa896ee",
         "d7400ead9e165ea078e08eac",
         "871de9a5079ad6aabbe7b159",
         "bfe17ddf3c950dd2f5bd40f1",
@@ -877,6 +877,8 @@
         "7c45de03c5927eebf1997ea9",
         "4987288e42a8cac2c512f833",
         "d28a6ceee60d97063acc7fc1",
+        "2e41fcde3333074ea74a6572",
+        "ec6fd6ae307ac71dde78df6c",
         "1dc1786f84746a08481e0647",
         "fdaa5474e9f07f877a439a2c",
         "16c9eb0d595d7d27bad71422",
@@ -885,8 +887,6 @@
         "7e96987aa9c5695709faa2e8",
         "e36042dd2b007fa0a8e087e4",
         "fe35c66719ed8f863177b45f",
-        "2e41fcde3333074ea74a6572",
-        "ec6fd6ae307ac71dde78df6c",
         "4b91ca456e66cf7238fa7ad5",
         "9a27494869f57412f13df33e",
         "a3405e702c1ed08b592263fb",
@@ -953,45 +953,44 @@
       ]
     },
     {
-      "id": "669a1b0f686219e42cdb0884",
-      "title": "Footage Provides First Look at China’s New Single Engine Fighter: Layout Indicates Vertical Landing ‘Jump Jet’ Capability to Rival F-35B - Military Watch Magazine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVB2VEpLQnlSd25lbWZmWmxQUDB2MFhyZXBubGlKWE1Gd2tzYlF6N3pUSmpwTFUtQ2lzaER5al9ra2pIWGMwMGJBOFZSWmN4eEpnQ1UyZ1JmMDVrVDdWYjVSaDRxS3ZNZnF6eVBvekpGYzV1ZUVMcGloazlmUnpWVVJYejVoRlF5TUtXOVpOS21PQ202MTRBWks1cw?oc=5",
-      "source": "Military Watch Magazine",
+      "id": "496e23b182c0756ecca43923",
+      "title": "What Happened to the Foreign Hostages at Reko Diq? — TBP Report",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/what-happened-to-the-foreign-hostages-at-reko-diq/",
+      "source": "TBP",
       "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVB2VEpLQnlSd25lbWZmWmxQUDB2MFhyZXBubGlKWE1Gd2tzYlF6N3pUSmpwTFUtQ2lzaER5al9ra2pIWGMwMGJBOFZSWmN4eEpnQ1UyZ1JmMDVrVDdWYjVSaDRxS3ZNZnF6eVBvekpGYzV1ZUVMcGloazlmUnpWVVJYejVoRlF5TUtXOVpOS21PQ202MTRBWks1cw?oc=5"
+        "url": "https://thebalochistanpost.net/2026/12/what-happened-to-the-foreign-hostages-at-reko-diq/",
+        "method": "direct",
+        "verified": false
       },
-      "published": "2026-12-20T07:23:37.000Z",
+      "published": "2026-12-15T15:20:37.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 75,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "recent",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.61133303240741,
-        "focus": 10,
-        "sourceReliability": null
+        "timeliness": 9.931900787037037,
+        "focus": 15,
+        "sourceReliability": 5
       },
       "signals": [
-        "personnel-security",
-        "chinese-interest"
+        "priority-project",
+        "personnel-security"
       ]
     }
   ]
