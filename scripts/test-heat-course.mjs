@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,renderHeat} from '../assets/heat-course.mjs';
+import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,restoreGuided,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-19.2');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-21.1');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));
@@ -11,7 +11,7 @@ for(const c of courses){
   assert.equal(m.lessons.length,8);assert.equal(m.criteria.length,4);assert.ok(m.practical.length>40);assert.ok(m.fieldCard.length>=6);
   assert.equal(c.questions.filter(q=>q.module===m.slug&&q.mode==='practice').length,15);
   assert.equal(c.questions.filter(q=>q.module===m.slug&&q.mode==='exam').length,5);
-  for(const l of m.lessons){assert.ok(l.text.length>70&&l.task.length>12&&l.workedExample?.action);assert.ok(c.questions.some(q=>q.lessonId===l.id))}
+  for(const l of m.lessons){assert.ok(l.text.length>70&&!Object.hasOwn(l,'task')&&l.workedExample?.action);assert.ok(c.questions.some(q=>q.lessonId===l.id))}
  }
  for(const q of c.questions){assert.ok(lessons.has(q.lessonId));assert.ok(q.prompt&&q.explanation);assert.ok(q.options.length>=3);assert.equal(new Set(q.options).size,q.options.length);assert.ok(q.answer>=0&&q.answer<q.options.length)}
  assert.ok(!JSON.stringify(c.modules).includes('quiz.ravenlong.com'),'All course assessment links are integrated');
@@ -29,10 +29,18 @@ for(const c of courses){
  const corrupt=structuredClone(attempt);corrupt.options[exam[0].id]=[0,0,0];assert.equal(restoreAttempt(corrupt,exam),null);
  const partial=structuredClone(attempt);partial.answers[exam[0].id]=999;assert.equal(restoreAttempt(partial,exam).submitted,false);
  const html=renderHeat({data:c,lang:c.lang,slug:'01',richBody:s=>s});assert.ok(html.includes('skill-01-1')&&html.includes('data-heat-note'));
- assert.equal((html.match(/data-heat-studied=/g)||[]).length,8);
+ assert.ok(!html.includes('data-heat-studied')&&!html.includes('heat-task'));
+ const guided=c.modules[0].guided;assert.equal(guided.stages.length,3);assert.equal(guided.stages.flatMap(s=>s.decisions).length,6);
+ for(const stage of guided.stages){assert.ok(stage.documents.length>=3&&stage.dialogue.length>=2&&stage.teaching.length>=2);for(const d of stage.decisions){assert.ok(lessons.has(d.lessonId));assert.ok(d.options.every(o=>o.feedback.length>30));assert.ok(d.options.some(o=>o.supported))}}
+ assert.ok(guided.stages.flatMap(s=>s.decisions).some(d=>d.options.filter(o=>o.supported).length===2),'Some decisions accept different supported actions');
+ assert.deepEqual(restoreGuided({stage:999,answers:{verify:99,unknown:0}},guided),{stage:0,answers:{}});
+ assert.ok(html.includes('heat-guided')&&html.includes('heat-map-desc'));
+ for(const module of c.modules){const page=renderHeat({data:c,lang:c.lang,slug:module.slug,richBody:s=>s});assert.ok(!/data-heat-studied|heat-task/.test(page))}
+
  const quiz=renderHeat({data:c,lang:c.lang,slug:'11',view:'exam',richBody:s=>s});assert.ok(quiz.includes('data-mode="exam"'));
  const xss=structuredClone(c);xss.modules[0].lessons[0].text='<img src=x onerror=alert(1)>';assert.ok(!renderHeat({data:xss,lang:c.lang,slug:'01',richBody:s=>s}).includes('<img src=x'));
 }
+assert.deepEqual(courses[0].modules[0].guided.stages.map(s=>[s.id,s.decisions.map(d=>[d.id,d.lessonId,d.options.map(o=>o.supported)])]),courses[1].modules[0].guided.stages.map(s=>[s.id,s.decisions.map(d=>[d.id,d.lessonId,d.options.map(o=>o.supported)])]));
 assert.deepEqual(courses[0].questions.map(q=>[q.id,q.lessonId,q.module,q.mode,q.type,q.answer,q.options.length]),courses[1].questions.map(q=>[q.id,q.lessonId,q.module,q.mode,q.type,q.answer,q.options.length]));
 const src=readFileSync('assets/app.js','utf8');assert.ok(src.includes('initHeat({data:trainingData'));assert.ok(src.includes("const TRAINING_DATA_REVISIONS={zh:'',en:''};"));
 console.log('HEAT_COURSE_PASS: bilingual 80 skills, 150 practice, 50 exam; grading thresholds, module minimums, incomplete attempts, shuffling, restoration, escaping and skill links verified.');

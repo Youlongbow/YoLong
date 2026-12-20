@@ -9,7 +9,7 @@ for(let i=1;i<=48;i++){
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-19.2';
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-21.1';
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -32,6 +32,7 @@ try{
     console.log('HEAT_ROUTE_DIAGNOSTIC',lang,slug,await desktop.locator('body').innerText());
     throw error;
    }
+   if(await desktop.locator('.heat-facilitator').count())await desktop.locator('.heat-facilitator > summary').click();
    const grids=await desktop.locator('.article-content .course-data-table').evaluateAll(tables=>tables.map(table=>({
     headers:table.querySelectorAll('thead tr th').length,
     rows:[...table.querySelectorAll('tbody tr')].map(tr=>tr.children.length),
@@ -54,6 +55,22 @@ try{
    console.log('HEAT_RENDERED_TABLES_OK',lang,slug,grids.map(t=>t.headers+'c/'+t.meaningfulRows+'r').join(','));
   }
  }
+ // Follow the new lesson on the published site, including alternative choices and state restoration.
+ await desktop.goto(base+'/training/zh/01/',{waitUntil:'domcontentloaded',timeout:60000});
+ await desktop.locator('#heat-guided').waitFor();
+ assert.equal(await desktop.locator('[data-heat-studied]').count(),0);
+ await desktop.locator('[data-heat-decision="verify"][data-choice="1"]').click();
+ assert.ok((await desktop.locator('#decision-feedback-verify').innerText()).includes('还需要'));
+ await desktop.locator('[data-heat-decision="verify"][data-choice="0"]').click();
+ assert.ok((await desktop.locator('#decision-feedback-verify').innerText()).includes('可行'));
+ await desktop.locator('.heat-scene-nav [data-heat-stage="1"]').click();
+ await desktop.locator('[data-heat-decision="alternative"][data-choice="1"]').click();
+ await desktop.goto(base+'/training/en/01/',{waitUntil:'domcontentloaded',timeout:60000});
+ await desktop.locator('#scene-route').waitFor();
+ assert.ok((await desktop.locator('#decision-feedback-alternative').innerText()).includes('also workable'));
+ await desktop.locator('#heat-guided-reset').click();
+ assert.ok(await desktop.locator('#scene-arrival').isVisible());
+ console.log('HEAT_GUIDED_LESSON_PASS');
  // Exercise the published assessment and search, independently of unrelated site pages.
  await desktop.goto(base+'/training/zh/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('#heat-search').waitFor();
@@ -65,6 +82,9 @@ try{
  assert.equal(await desktop.locator('.heat-question').count(),15);
  await desktop.locator('#heat-submit').click();
  assert.ok((await desktop.locator('#heat-quiz-error').innerText()).length>0);
+ await desktop.locator('.heat-question').first().locator('input').first().check();
+ await desktop.locator('[data-heat-explain]').first().click();
+ assert.equal(await desktop.locator('.heat-feedback').count(),1);
  for(const field of await desktop.locator('.heat-question').all())await field.locator('input').first().check();
  await desktop.locator('#heat-submit').click();
  await desktop.locator('#heat-result').waitFor();assert.equal(await desktop.locator('.heat-feedback').count(),15);
@@ -76,10 +96,19 @@ try{
  console.log('HEAT_LIVE_ASSESSMENT_PASS');
  const phone=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
  for(const lang of ['zh','en']){
+  await phone.goto(base+'/training/'+lang+'/01/',{waitUntil:'domcontentloaded',timeout:60000});
+  await phone.locator('#heat-guided').waitFor();
+  assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Guided lesson fits mobile '+lang);
+  await phone.locator('[data-heat-decision="verify"][data-choice="0"]').click();
+  assert.ok(await phone.locator('#decision-feedback-verify').isVisible());
+ }
+
+ for(const lang of ['zh','en']){
   for(const slug of ['02','05']){
    await phone.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
    await phone.waitForFunction(n=>document.querySelectorAll('.course-data-table').length===n,
     expected[lang][slug].length,{timeout:25000});
+   if(await phone.locator('.heat-facilitator').count())await phone.locator('.heat-facilitator > summary').click();
    const measures=await phone.locator('.course-table').evaluateAll(containers=>containers.map(el=>({
     width:el.clientWidth,scrollWidth:el.scrollWidth,overflow:getComputedStyle(el).overflowX,
     tableWidth:el.querySelector('table').getBoundingClientRect().width
@@ -107,6 +136,7 @@ try{
  await desktop.goto(base+'/training/zh/02/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.waitForFunction(()=>document.querySelectorAll('.course-data-table').length===1);
  await desktop.locator('#site-transition.is-hidden').waitFor({state:'attached',timeout:12000});
+ await desktop.locator('.heat-facilitator > summary').click();
  await desktop.locator('.course-table').first().scrollIntoViewIfNeeded();
  console.log('HEAT_DESKTOP_TABLE_PREVIEW_JPEG_BASE64:'+
    (await desktop.screenshot({type:'jpeg',quality:43})).toString('base64'));
