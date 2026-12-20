@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "50582173502",
+  "collectionRunId": "50614779220",
   "trialId": null,
-  "collectionObservedAt": "2026-12-20T04:45:41.588603+00:00",
+  "collectionObservedAt": "2026-12-20T10:44:55.825356+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-20T06:10:39.916Z",
+  "generated": "2026-12-20T10:50:47.856Z",
   "page": 11,
-  "pages": 1941,
+  "pages": 1961,
   "queue": [
     {
       "id": "1628db8bdeebf5b788da1003",
@@ -514,9 +514,50 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.458644837962963,
+        "timeliness": 5.069239652777776,
         "focus": 15,
         "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "69b0744a61367b08a1793283",
+      "title": "Case Filed Against Unidentified Gunmen Over Reko Diq Attack",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/case-filed-against-unidentified-gunmen-over-reko-diq-attack/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-10T14:49:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0.3324572453703709,
+        "focus": 15,
+        "sourceReliability": 5
       },
       "signals": [
         "priority-project",
@@ -948,7 +989,7 @@
       "published": "2026-12-14T15:34:37.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 44,
+      "score": 43,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -967,7 +1008,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 8.78440872685185,
+        "timeliness": 8.395003541666666,
         "focus": 15,
         "sourceReliability": 5
       },
@@ -991,7 +1032,7 @@
       "published": "2026-12-12T00:52:39.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 44,
+      "score": 43,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -1010,7 +1051,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.55945502314815,
+        "timeliness": 3.1700498379629636,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1058,49 +1099,6 @@
       ]
     },
     {
-      "id": "8fd1408259b57900bf485825",
-      "title": "Reko Diq Attack: Barrick Evacuates All Remaining Employees And Contractors - Outlook India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemJHWkxGeWtLTV9QQUducFNOUTRFT3k5Tm11SnBrRFB0YS1KMFlUSEJVbGNGTjdpMmk0UzlteGVRWlNYeG9EUzdnYTlnQWh5RTI2cU9VOElaM1NLTTk3MDQ2em40dXZwT0NPZ0hCNGNvazZmUzM2MWZLdmtLQnZ3dFprYUU2VE5zRHA3YmFWTzB5c05aakF4LUdZZ1rSAaoBQVVfeXFMTTdORUtfcWRHTkQzYTltalN4aElqeDVBSERLSjYzQWVKZHllZFFBSlZHMjlTMnFfM1BjOG4zd21TOWRscjFqcDBrQ2IxdnNLNTVLVzI0cEJyOHRmaUx3NG11a3JCcGNaNEhBeVc5bDZHb0poR2JIOHU5djNfV0NLRFZwck9XTGdweGwyaUlyNk5uTEZ0SjVidWJxTzM4ZTNkQ2FYbGFHaVZrT1E?oc=5",
-      "source": "Outlook India",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemJHWkxGeWtLTV9QQUducFNOUTRFT3k5Tm11SnBrRFB0YS1KMFlUSEJVbGNGTjdpMmk0UzlteGVRWlNYeG9EUzdnYTlnQWh5RTI2cU9VOElaM1NLTTk3MDQ2em40dXZwT0NPZ0hCNGNvazZmUzM2MWZLdmtLQnZ3dFprYUU2VE5zRHA3YmFWTzB5c05aakF4LUdZZ1rSAaoBQVVfeXFMTTdORUtfcWRHTkQzYTltalN4aElqeDVBSERLSjYzQWVKZHllZFFBSlZHMjlTMnFfM1BjOG4zd21TOWRscjFqcDBrQ2IxdnNLNTVLVzI0cEJyOHRmaUx3NG11a3JCcGNaNEhBeVc5bDZHb0poR2JIOHU5djNfV0NLRFZwck9XTGdweGwyaUlyNk5uTEZ0SjVidWJxTzM4ZTNkQ2FYbGFHaVZrT1E?oc=5"
-      },
-      "published": "2026-12-16T13:15:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 43,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 12.590751319444443,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident",
-        "commentary"
-      ]
-    },
-    {
       "id": "ddc6017b0c00a404196c94b8",
       "title": "Reko Diq Attack: Pakistan Mourns Loss of Lives - Pakistan Today",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmd3YVpZQkhabU92THUzcHNCS2ZyQUw3SXdNZGN6UERwVklJbnkwbnNld19Jc2g2MGJYaXFTZlp6UkdhTWxEVjFpbk00dXFUUnFmNnpzNXhlTU1KUjM5QXZvcjZUR0NoNnUxdzBINE1OZkhoeHVkUlg2a0c1S3hOTUZ6SjMzUFZzblU4V3dOYw?oc=5",
@@ -1133,7 +1131,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 3.178992060185184,
+        "timeliness": 2.7895868750000012,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1181,6 +1179,49 @@
       ]
     },
     {
+      "id": "8fd1408259b57900bf485825",
+      "title": "Reko Diq Attack: Barrick Evacuates All Remaining Employees And Contractors - Outlook India",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemJHWkxGeWtLTV9QQUducFNOUTRFT3k5Tm11SnBrRFB0YS1KMFlUSEJVbGNGTjdpMmk0UzlteGVRWlNYeG9EUzdnYTlnQWh5RTI2cU9VOElaM1NLTTk3MDQ2em40dXZwT0NPZ0hCNGNvazZmUzM2MWZLdmtLQnZ3dFprYUU2VE5zRHA3YmFWTzB5c05aakF4LUdZZ1rSAaoBQVVfeXFMTTdORUtfcWRHTkQzYTltalN4aElqeDVBSERLSjYzQWVKZHllZFFBSlZHMjlTMnFfM1BjOG4zd21TOWRscjFqcDBrQ2IxdnNLNTVLVzI0cEJyOHRmaUx3NG11a3JCcGNaNEhBeVc5bDZHb0poR2JIOHU5djNfV0NLRFZwck9XTGdweGwyaUlyNk5uTEZ0SjVidWJxTzM4ZTNkQ2FYbGFHaVZrT1E?oc=5",
+      "source": "Outlook India",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemJHWkxGeWtLTV9QQUducFNOUTRFT3k5Tm11SnBrRFB0YS1KMFlUSEJVbGNGTjdpMmk0UzlteGVRWlNYeG9EUzdnYTlnQWh5RTI2cU9VOElaM1NLTTk3MDQ2em40dXZwT0NPZ0hCNGNvazZmUzM2MWZLdmtLQnZ3dFprYUU2VE5zRHA3YmFWTzB5c05aakF4LUdZZ1rSAaoBQVVfeXFMTTdORUtfcWRHTkQzYTltalN4aElqeDVBSERLSjYzQWVKZHllZFFBSlZHMjlTMnFfM1BjOG4zd21TOWRscjFqcDBrQ2IxdnNLNTVLVzI0cEJyOHRmaUx3NG11a3JCcGNaNEhBeVc5bDZHb0poR2JIOHU5djNfV0NLRFZwck9XTGdweGwyaUlyNk5uTEZ0SjVidWJxTzM4ZTNkQ2FYbGFHaVZrT1E?oc=5"
+      },
+      "published": "2026-12-16T13:15:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 42,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 12.20134613425926,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident",
+        "commentary"
+      ]
+    },
+    {
       "id": "80fbcc2d74c4405fbb3e5d94",
       "title": "\"High degree of caution\": Canada urges citizens to \"avoid all travel\" to Pakistan after Reko Diq attack - ANI News",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMGFZVTdUbVRtUmFCSXpYSGN0WF9UcDFIWUV1MUVNZVdDdDR1YWQzNXVKMU9MVlVSRlVOMlZlZE5NNWR5N0JWdmtCb1plWjVnYWVpb1p0OHNscnZVOUJ0TjNRWENMTDU2RjM1N0pEWW52azR6a1YyQnVCTFRjVkdTUmlEeUpHSWVISkZ3cjJOaVgtN0V6Vk1sWEViNkcxQXBlUTBTQjZFbUdWMFhDODBULWFQekxaM0RlLUJTaFhsb2twNWZ3dlJIWEFKNDZldGxrWGhYTk96SjA1a3Q3dWNCUmZkLUgxYWxQcUE?oc=5",
@@ -1213,7 +1254,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.155774467592593,
+        "timeliness": 1.7663692824074069,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1299,7 +1340,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 1.07019576388889,
+        "timeliness": 0.6807905787037036,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1385,7 +1426,7 @@
       "published": "2026-12-10T12:10:53.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 41,
+      "score": 40,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -1404,7 +1445,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.5014457638888885,
+        "timeliness": 0.11204057870370221,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1639,54 +1680,6 @@
       ],
       "similarHeadlineIds": [
         "9317992efcea65f5b493062a"
-      ]
-    },
-    {
-      "id": "9317992efcea65f5b493062a",
-      "title": "Reko Diq attack and RAW’s involvement against Sikhs in UK, Canada and United Kingdom put India’s covert operations under scrutiny - Dispatch News Desk - DND",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVJBR1JLVmx4MHllRkJ3RGJVLXkxb3VSVUxPVi1JSHVwVGc2WXVNcjdXRE5Fd2c3MzdJZTJMcU1Va2xKRTE1bUJkdVVwOWZ1NU42ci16RmVSdktiU1p2UnotdlNNTmxmTUtVaWRFandJNG9TQjNBUGV4NUVlaGhKaF9wSE12N3NjOFd0VzV2UWlwczRFNF9lZGd0UUg0YU91Q3NqNTQtRXRubnpWdkE?oc=5",
-      "source": "Dispatch News Desk - DND",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVJBR1JLVmx4MHllRkJ3RGJVLXkxb3VSVUxPVi1JSHVwVGc2WXVNcjdXRE5Fd2c3MzdJZTJMcU1Va2xKRTE1bUJkdVVwOWZ1NU42ci16RmVSdktiU1p2UnotdlNNTmxmTUtVaWRFandJNG9TQjNBUGV4NUVlaGhKaF9wSE12N3NjOFd0VzV2UWlwczRFNF9lZGd0UUg0YU91Q3NqNTQtRXRubnpWdkE?oc=5"
-      },
-      "published": "2026-12-09T17:42:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ],
-      "possibleDuplicateIds": [
-        "0d3cdc6308b73146a4648fff"
-      ],
-      "similarHeadlineIds": [
-        "0d3cdc6308b73146a4648fff"
       ]
     }
   ]

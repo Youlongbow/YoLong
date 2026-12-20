@@ -1,29 +1,29 @@
 {
-  "collectionRunId": "50582173502",
+  "collectionRunId": "50614779220",
   "trialId": null,
-  "collectionObservedAt": "2026-12-20T04:45:41.588603+00:00",
+  "collectionObservedAt": "2026-12-20T10:44:55.825356+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-20T06:10:39.916Z",
+  "generated": "2026-12-20T10:50:47.856Z",
   "page": 301,
-  "pages": 1941,
+  "pages": 1961,
   "queue": [
     {
-      "id": "3f12d4bc9021a2c782fb58e9",
-      "title": "Israel dismantles 6 West Bank settler outposts after wave of attacks on churches",
-      "discoveryUrl": "https://www.dawn.com/news/2048563/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks-on-churches",
+      "id": "7a128d76ffdb99a6f7b68afc",
+      "title": "Toll rises to 36 as 18 more bodies found after mine blast in India",
+      "discoveryUrl": "https://www.dawn.com/news/2052060/toll-rises-to-36-as-18-more-bodies-found-after-mine-blast-in-india",
       "source": "DAWN",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048563/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks-on-churches",
+        "url": "https://www.dawn.com/news/2052060/toll-rises-to-36-as-18-more-bodies-found-after-mine-blast-in-india",
         "method": "direct",
         "verified": false
       },
-      "published": "2026-12-02T15:34:03.000Z",
+      "published": "2026-12-18T02:43:52.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 31,
       "priority": "P3",
       "priorityOverride": false,
-      "cohort": "backlog",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "local-media",
@@ -37,30 +37,407 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 15.324517430555556,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
-        "violent-incident"
+        "industry"
+      ]
+    },
+    {
+      "id": "6d13dfb939d4a1bf794ce672",
+      "title": "Pakistan, China agree to deepen maritime cooperation",
+      "discoveryUrl": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-18T02:18:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 15.288660949074075,
+        "focus": 10,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "19d4d031b0ed7b239f164c41",
+      "title": "Chinese Operator Has Withdrawn From Gwadar Port Due to Insurgency - The Maritime Executive",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeW1yQU9GOHU3SGZzWnY5dFQzeDFDbGRGb05sakhrYkp4Z29mYUlUejR2V0xhUXVEUHFRZEJDaDliMWE1SkU1dEx1bXNRX3FPdlJJSjVZMGQ0aWo4RUJHdGhPTUcwd2ctSlcyX2w1cUpaTDZmTUE5TzYzX3Z1YUFmWkhXdmJaZXpvQUUzQjN1TDlvT0N2ZmNnM1ktQUNwRldfMVRsWlFBaw?oc=5",
+      "source": "The Maritime Executive",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeW1yQU9GOHU3SGZzWnY5dFQzeDFDbGRGb05sakhrYkp4Z29mYUlUejR2V0xhUXVEUHFRZEJDaDliMWE1SkU1dEx1bXNRX3FPdlJJSjVZMGQ0aWo4RUJHdGhPTUcwd2ctSlcyX2w1cUpaTDZmTUE5TzYzX3Z1YUFmWkhXdmJaZXpvQUUzQjN1TDlvT0N2ZmNnM1ktQUNwRldfMVRsWlFBaw?oc=5"
+      },
+      "published": "2026-12-16T03:33:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 11.393753541666667,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "4bde15c4f5bc6eb3776bb154",
+      "title": "Canada blocks Chinese deal for Argentina lithium mine after review - Nikkei Asia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0VHRzlhQW1veFlqTW00enFzUEZWcUZqQzFTRy05cG9DTHNzaXJITWY3LXN3b0RaT2g3OXlrSENWcWVVVWJrbWlJNG1jVlVJVFdkU2RpWHVJNEhWcHpmcmRnNEE5bUpjUkxCSS11cldXTlFtb0RLaXVJUWJxT2FtMEhUZmJ6Skw3Um1KeTVfdldSRWd4aG9HVjVMRHVwRnlVYjRqcEpYRWpobmNucGc?oc=5",
+      "source": "Nikkei Asia",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0VHRzlhQW1veFlqTW00enFzUEZWcUZqQzFTRy05cG9DTHNzaXJITWY3LXN3b0RaT2g3OXlrSENWcWVVVWJrbWlJNG1jVlVJVFdkU2RpWHVJNEhWcHpmcmRnNEE5bUpjUkxCSS11cldXTlFtb0RLaXVJUWJxT2FtMEhUZmJ6Skw3Um1KeTVfdldSRWd4aG9HVjVMRHVwRnlVYjRqcEpYRWpobmNucGc?oc=5"
+      },
+      "published": "2026-12-16T02:41:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 11.320535949074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "f7b483868c091b2bf6cdf1b8",
+      "title": "Trump says US seeking deal with China to refine American oil - Maliweb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2E3cW5LOXc0VUJ2ZmttUFFrX0pxZ1k2ak1BaFp1YWMwZFFXV1dzeE95U0ZFU3l1OXFuMlNNeUdhOHAzZmRTc3piRE5tclI4ekc1UGVPZFNHYjVSdEd5YXRORmlRSDhrQzhtWmtpcDVpTFhEc1RUclZtSjZpYWU5RUZJcTJleFBOcUZsT1MwUU01blI3?oc=5",
+      "source": "Maliweb",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2E3cW5LOXc0VUJ2ZmttUFFrX0pxZ1k2ak1BaFp1YWMwZFFXV1dzeE95U0ZFU3l1OXFuMlNNeUdhOHAzZmRTc3piRE5tclI4ekc1UGVPZFNHYjVSdEd5YXRORmlRSDhrQzhtWmtpcDVpTFhEc1RUclZtSjZpYWU5RUZJcTJleFBOcUZsT1MwUU01blI3?oc=5"
+      },
+      "published": "2026-12-15T22:02:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.93370724537037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "d6cdbc2cf34f5320022fb425",
+      "title": "Warri, Port Harcourt Refineries: Chinese firm gets 51% stake, NNPC retains 49% - PM News Nigeria",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFBibzBfX3hPTzNsNmpXdXNmQW5hd0xtTkNUbFJ6V3JfREpheXkyS2lmaUxMa3dVcTJKTURkWE54dkdULTlZTkJkTERwUko1aTR6TnV1VS1iTVZGTE1OQ2Z4OXQya2VLQXIxMy1PazFGakVyemRXNXExdFdKenl1SS1VbHRXZmYtYVhpQUl5LW1jb1d5aEVRalFmQmhfTmlPM0d2RlpycE9YVWZWXzNDVg?oc=5",
+      "source": "PM News Nigeria",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFBibzBfX3hPTzNsNmpXdXNmQW5hd0xtTkNUbFJ6V3JfREpheXkyS2lmaUxMa3dVcTJKTURkWE54dkdULTlZTkJkTERwUko1aTR6TnV1VS1iTVZGTE1OQ2Z4OXQya2VLQXIxMy1PazFGakVyemRXNXExdFdKenl1SS1VbHRXZmYtYVhpQUl5LW1jb1d5aEVRalFmQmhfTmlPM0d2RlpycE9YVWZWXzNDVg?oc=5"
+      },
+      "published": "2026-12-15T20:48:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.831369282407406,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "b194c98c0874bc6cdab5a232",
+      "title": "Drone hits Pure Point tanker near Iraq’s Basra oil terminal - Antigua News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXFHZWE0SzRzUEhpR1NMX1NIYTBZZGhzMVFCb2JLTnJ0M1NVQU5QdWo0a2JuM1ExR0xGUUVBWDJ4aWxJeXpsNDVUS1dXNmNTSXdndjFSY0Rvb2RuNlk4aVJvU0R6dGZHa1M0LU0xZEhBdE42eDlFdTFSeG5rMzBfQzlMMEFJX24z?oc=5",
+      "source": "Antigua News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXFHZWE0SzRzUEhpR1NMX1NIYTBZZGhzMVFCb2JLTnJ0M1NVQU5QdWo0a2JuM1ExR0xGUUVBWDJ4aWxJeXpsNDVUS1dXNmNTSXdndjFSY0Rvb2RuNlk4aVJvU0R6dGZHa1M0LU0xZEhBdE42eDlFdTFSeG5rMzBfQzlMMEFJX24z?oc=5"
+      },
+      "published": "2026-12-15T19:05:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.687202615740741,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "dcb1fa4473afee505f914a8a",
+      "title": "Tanker hit by drone while loading fuel near Iraqi port - Baird Maritime",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzNHZ3BQVm1Ta0UtOU1DUHVyQkJRVGs5SW5mT3F3TWswdjBCTEZaNkZ6bEZUeVNZTHJXYnVFZ3VTd3p4ZjZWcVd6QUZoa1FaQ2RtcU5HY0p3Ylo2a3dvR0pCSXM5SVp2R3VRbURRWXdWaE82eXRiNDRlTkNQR0tUbHJRZ2FUVHhFaHNBYVZrNzRHZVVxYjBCQmRqZGxaTEJsN3ZncmxERGlKZHZKa3VKaEZBcFpTQdIBwwFBVV95cUxOaUVLYWRJd0xxc1FYcEhTbkw1algzVnQzQ1RtdXhZemkzMllsRXRaVjFtYU5vYTRlLVlsVWNNZG5XejR2cVdtbW1BamI1M2l0MDJ6Yzc0anZXNXU4S2FCMnVpc19xZEhOanlVTkNmeWFlZUhaQWtaazdOeERwZE90bUhscnlyaURBZ012d0ZxUWZhaXB6djFpRnNISjlnVmNEWjRwSHcwX0xrOHhXM3gwMHIySVZoNkVUN1djRUNCOXRXekE?oc=5",
+      "source": "Baird Maritime",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzNHZ3BQVm1Ta0UtOU1DUHVyQkJRVGs5SW5mT3F3TWswdjBCTEZaNkZ6bEZUeVNZTHJXYnVFZ3VTd3p4ZjZWcVd6QUZoa1FaQ2RtcU5HY0p3Ylo2a3dvR0pCSXM5SVp2R3VRbURRWXdWaE82eXRiNDRlTkNQR0tUbHJRZ2FUVHhFaHNBYVZrNzRHZVVxYjBCQmRqZGxaTEJsN3ZncmxERGlKZHZKa3VKaEZBcFpTQdIBwwFBVV95cUxOaUVLYWRJd0xxc1FYcEhTbkw1algzVnQzQ1RtdXhZemkzMllsRXRaVjFtYU5vYTRlLVlsVWNNZG5XejR2cVdtbW1BamI1M2l0MDJ6Yzc0anZXNXU4S2FCMnVpc19xZEhOanlVTkNmeWFlZUhaQWtaazdOeERwZE90bUhscnlyaURBZ012d0ZxUWZhaXB6djFpRnNISjlnVmNEWjRwSHcwX0xrOHhXM3gwMHIySVZoNkVUN1djRUNCOXRXekE?oc=5"
+      },
+      "published": "2026-12-15T18:19:12.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.62359150462963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "48fe9e3e5f4fda63d55fc854",
+      "title": "China’s CNPC proposes underground gas storage study in Turkmenistan - IntelliNews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTV0RXpUUGxFT1NfZ0xvVHNmNGNTMnlwc1c5b3k4UzN1VTVOSEZDMGZDeWhVMWJmM3BDRmJCclFLR05ObTNydGtsaGN2NWFtOFloR2I2eFpXSDB4WEtJZUlHLTluVE5Ycko5MmFyY2oxbHBYcllaTVN6QUU1UHJPVFNjbGNsSFdFVVV1WU1lVk1UTXpJQUtmXzBVRQ?oc=5",
+      "source": "IntelliNews",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTV0RXpUUGxFT1NfZ0xvVHNmNGNTMnlwc1c5b3k4UzN1VTVOSEZDMGZDeWhVMWJmM3BDRmJCclFLR05ObTNydGtsaGN2NWFtOFloR2I2eFpXSDB4WEtJZUlHLTluVE5Ycko5MmFyY2oxbHBYcllaTVN6QUU1UHJPVFNjbGNsSFdFVVV1WU1lVk1UTXpJQUtmXzBVRQ?oc=5"
+      },
+      "published": "2026-12-15T17:51:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.58484150462963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "19da3ae786e46a3fa1238c2d",
+      "title": "Drone hits tanker near Iraq’s Basra oil port, officials say - Arab News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjM5MTR0c1NVeUVicW9OSmE0QlU3VmRxSnhERV80YVEwR2V5RHFodUxFNVFkRlNUaFF4T1pWc3RNR2hsVi15bmVmUlFMd2pMUERiTTQ1VmJQZ05tZWRSOUJ0aWV1Vy1HWjhsWWpzUGdPc05tSHV3Tnhob1phaVhvRlNfc0NMcmdUQk1DQTAtY2hQWGxKNG41UGlyVGsyeE8xbkJWSw?oc=5",
+      "source": "Arab News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjM5MTR0c1NVeUVicW9OSmE0QlU3VmRxSnhERV80YVEwR2V5RHFodUxFNVFkRlNUaFF4T1pWc3RNR2hsVi15bmVmUlFMd2pMUERiTTQ1VmJQZ05tZWRSOUJ0aWV1Vy1HWjhsWWpzUGdPc05tSHV3Tnhob1phaVhvRlNfc0NMcmdUQk1DQTAtY2hQWGxKNG41UGlyVGsyeE8xbkJWSw?oc=5"
+      },
+      "published": "2026-12-15T17:23:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.546739652777777,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "drone-attack-lead"
       ],
       "similarHeadlineIds": [
-        "ce74497bfd90463c361fd3fa"
+        "2eeb9a2608be3e2e5527b0c4"
       ]
     },
     {
-      "id": "9fabbd8914815456bb63c859",
-      "title": "3 killed, several injured in blast on KP's Bannu-Miranshah Road",
-      "discoveryUrl": "https://www.dawn.com/news/2048545/3-killed-several-injured-in-blast-on-kps-bannu-miranshah-road",
-      "source": "DAWN",
+      "id": "34f64263fda0bf0238b7ec65",
+      "title": "Drone hits tanker near Iraq's Basra oil port, officials say - Fresno Bee",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qMzNFRmtWeEJpNUdlTlZQa0pQeEVSZWpyc2ZrblVfaGVkalpUbThsc1VKNDJaVjJlYS1OMHMtRDNmczNmOUx1N3FwOEwtcXZQd3pOMmpheHhXOG9lV3lFc0lEa1BJTUxyLXppOXN3OEp6T0J4VGd1ZVBTOA?oc=5",
+      "source": "Fresno Bee",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048545/3-killed-several-injured-in-blast-on-kps-bannu-miranshah-road",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qMzNFRmtWeEJpNUdlTlZQa0pQeEVSZWpyc2ZrblVfaGVkalpUbThsc1VKNDJaVjJlYS1OMHMtRDNmczNmOUx1N3FwOEwtcXZQd3pOMmpheHhXOG9lV3lFc0lEa1BJTUxyLXppOXN3OEp6T0J4VGd1ZVBTOA?oc=5"
       },
-      "published": "2026-12-02T14:19:20.000Z",
+      "published": "2026-12-15T17:14:07.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 31,
@@ -69,245 +446,44 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.53319798611111,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "0cd5245904f02a456af16752",
-      "title": "Two children among 3 killed in IED blast on KP's Bannu-Miranshah Road",
-      "discoveryUrl": "https://www.dawn.com/news/2048545/two-children-among-3-killed-in-ied-blast-on-kps-bannu-miranshah-road",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048545/two-children-among-3-killed-in-ied-blast-on-kps-bannu-miranshah-road",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T12:08:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "3749efe2f400fd2b3995327b",
-      "title": "16 terrorists killed in multiple Balochistan IBOs over past 3 days: ISPR",
-      "discoveryUrl": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T07:30:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "bb468fbf8015f65f442c639e",
-      "title": "UN chief calls attack on Iran ‘miscalculation’",
-      "discoveryUrl": "https://www.dawn.com/news/2048460/un-chief-calls-attack-on-iran-miscalculation",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048460/un-chief-calls-attack-on-iran-miscalculation",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T02:50:14.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "e1982cb6c019e7ee386f1c68",
-      "title": "Six officials martyred in Washuk attack",
-      "discoveryUrl": "https://www.dawn.com/news/2048493/six-officials-martyred-in-washuk-attack",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048493/six-officials-martyred-in-washuk-attack",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T02:43:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "27db213f2470fc1c1ca21a6d",
-      "title": "Israeli settler attacks on West Bank churches spark outcry",
-      "discoveryUrl": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T01:44:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "possibleDuplicateIds": [
-        "275d4c68a507ffb6ca9457d8"
+        "industry",
+        "drone-attack-lead"
       ],
       "similarHeadlineIds": [
-        "275d4c68a507ffb6ca9457d8"
+        "2eeb9a2608be3e2e5527b0c4"
       ]
     },
     {
-      "id": "150022a7141ed895152453fa",
-      "title": "Pakistan sees 12pc decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
-      "discoveryUrl": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
-      "source": "DAWN",
-      "published": "2026-12-01T12:50:48.000Z",
-      "query": "global-127",
+      "id": "bd7ddb790bca2718cd270fea",
+      "title": "Drone Hits Tanker Near Iraq’s Basra Oil Port, Officials Say - ASHARQ AL-AWSAT English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTENLenVZdjBCNTRpRF9obWU3Y01lS3Fhek9oaF9uRklLSEFvRDNuVEoxdzdZSXZMZktZOC1VUmJpQ1VkcnlpcWFrM0g1UWJVazU1NHVYMmxfNzNwTWdjX0NuOUpfSXh5aHdXZ3JFWHJrSmVMdW1TNUl6LVRTTVlpNlpCVmYtQm1yeWZ0dHM0Q3RBYW1wLXprd1pXYkFfUV9QRm9mMHZQOEhfU0Z0U3JhTFpn?oc=5",
+      "source": "ASHARQ AL-AWSAT English",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTENLenVZdjBCNTRpRF9obWU3Y01lS3Fhek9oaF9uRklLSEFvRDNuVEoxdzdZSXZMZktZOC1VUmJpQ1VkcnlpcWFrM0g1UWJVazU1NHVYMmxfNzNwTWdjX0NuOUpfSXh5aHdXZ3JFWHJrSmVMdW1TNUl6LVRTTVlpNlpCVmYtQm1yeWZ0dHM0Q3RBYW1wLXprd1pXYkFfUV9QRm9mMHZQOEhfU0Z0U3JhTFpn?oc=5"
       },
+      "published": "2026-12-15T17:13:46.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 31,
       "priority": "P3",
@@ -315,61 +491,128 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.532711875,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "b0cc0d3ba83dd64826a3a069",
+      "title": "Drone Hits Tanker Near Iraq’s Basra Oil Port, Officials Say - شبكة تواصل الإخبارية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PdGwyZVVHM2dOZ29vcmcxRUpvYy1MN1RmbThjaHhkaGNNdjl0aGc4SGVtSHA2U01uc3I2TVRNSVpxWTRVZUdBVTBCQjJVQU43bEcw?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PdGwyZVVHM2dOZ29vcmcxRUpvYy1MN1RmbThjaHhkaGNNdjl0aGc4SGVtSHA2U01uc3I2TVRNSVpxWTRVZUdBVTBCQjJVQU43bEcw?oc=5"
+      },
+      "published": "2026-12-15T17:13:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.53231835648148,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ddd19606d470e4e65a2bbce5",
+      "title": "Drone hits tanker near Iraq’s Basra oil port - Cyprus Mail",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3hjV3ZhbDNqX3ZUV0ZCQTFRZVFYeXBnR2lCdU9xMW1sVWs4OHo0czVzZzlZNUdOenBTbF93QVg0aXM0SE5KenJWNVNkaGpjemo4RG9VMDRXNVJTRHluZk1VU1BXcGtUbkxxbWlKYXhseEFQUUJzaEVOY0h3bVRFSTZ4akY?oc=5",
+      "source": "Cyprus Mail",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3hjV3ZhbDNqX3ZUV0ZCQTFRZVFYeXBnR2lCdU9xMW1sVWs4OHo0czVzZzlZNUdOenBTbF93QVg0aXM0SE5KenJWNVNkaGpjemo4RG9VMDRXNVJTRHluZk1VU1BXcGtUbkxxbWlKYXhseEFQUUJzaEVOY0h3bVRFSTZ4akY?oc=5"
+      },
+      "published": "2026-12-15T16:54:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.505281319444444,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "drone-attack-lead"
       ],
-      "crossLanguageReviewIds": [
-        "03ff2696a8451f1b1d1179e6",
-        "34287a73fd432367207375c7",
-        "3ae60a5be4f70ca46d6cfbef",
-        "038f7eba3c42f137ec3c02e5",
-        "4b33adb4e10c0ef8dde4ac47",
-        "a58278f1f5076252847b49f1",
-        "0452b8fb1a6cadd6bc18ab9d",
-        "f4eb8a2cd7186b308b9881a5",
-        "cb8933291fda0450ef29ec9c",
-        "40bb7e4e0acc8a4b8453cabb",
-        "b08271ed3d71d0a4280f74e1",
-        "0a29eff3cf836cb4d63da4ed",
-        "75fe774f8457b66d72af2129",
-        "6bf0cce7fbfb678fee3112a0",
-        "5236f3f04b6ab71d09e2327f",
-        "8ae5ac6ee9a01ea5056b7a2b",
-        "b81110acd079da80e251b5cc",
-        "eac76b505887b742c479520c",
-        "8f0c5de4fd2a7125c3b17c6c",
-        "ec506f90f26e1d8feb951f33"
+      "similarHeadlineIds": [
+        "fbdfffddf233719c67978260"
       ]
     },
     {
-      "id": "55c435ed4760f5e84bc5096a",
-      "title": "Pakistan offers condolences after Afghan school explosion, says terrorism remains 'common threat'",
-      "discoveryUrl": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
-      "source": "DAWN",
-      "published": "2026-11-30T15:32:06.000Z",
-      "query": "global-127",
+      "id": "db3fce6a19ab79be6f0981a5",
+      "title": "Drone hits tanker near Iraq's Basra oil port, officials say - Business Recorder",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qLXQwUFlEN3M3dkxvUWEtMFRqejlZdGdQRmZsNjM3THltcTZjZHhpWGhJTE1BT0l4NFVaUlphbkNPRlhNdC1SRFhyYXBheWt1STBxRDd30gFWQVVfeXFMTmotdDBQWUQ3czd2TG9RYS0wVGp6OVl0Z1BGZmw2MzdMeW1xNmNkeGlYaElMTUFPSXg0VVpSWmFuQ09GWE10LVJEWHJhcGF5a3VJMHFEN3c?oc=5",
+      "source": "Business Recorder",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qLXQwUFlEN3M3dkxvUWEtMFRqejlZdGdQRmZsNjM3THltcTZjZHhpWGhJTE1BT0l4NFVaUlphbkNPRlhNdC1SRFhyYXBheWt1STBxRDd30gFWQVVfeXFMTmotdDBQWUQ3czd2TG9RYS0wVGp6OVl0Z1BGZmw2MzdMeW1xNmNkeGlYaElMTUFPSXg0VVpSWmFuQ09GWE10LVJEWHJhcGF5a3VJMHFEN3c?oc=5"
       },
+      "published": "2026-12-15T16:53:08.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 31,
       "priority": "P3",
@@ -377,132 +620,44 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 10.504054467592592,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "0eeae6798984e17c3507bbee",
-      "title": "26 killed, 12 injured as truck overturns onto bus in India",
-      "discoveryUrl": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
-      "source": "DAWN",
-      "published": "2026-11-30T10:29:06.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "5a8fd819cb41ba5f58de652a",
-      "title": "2 cops martyred as armed men attack police station in Balochistan's Musakhel: official",
-      "discoveryUrl": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
-      "source": "DAWN",
-      "published": "2026-11-30T09:38:47.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
+        "industry",
+        "drone-attack-lead"
       ],
-      "crossLanguageReviewIds": [
-        "afc6be61fd2efdcf623d6df9",
-        "03ff2696a8451f1b1d1179e6",
-        "34287a73fd432367207375c7",
-        "bc67cdcb47ad58d4646bb2b7",
-        "40bb7e4e0acc8a4b8453cabb",
-        "0a29eff3cf836cb4d63da4ed",
-        "8874d2b69faa0bb5d66b68d4",
-        "75fe774f8457b66d72af2129",
-        "9a12354eb6d3934d9e38b103",
-        "8ae5ac6ee9a01ea5056b7a2b",
-        "eac76b505887b742c479520c"
+      "similarHeadlineIds": [
+        "2eeb9a2608be3e2e5527b0c4"
       ]
     },
     {
-      "id": "aa5220277d7d72c204e13ac9",
-      "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
-      "discoveryUrl": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
-      "source": "DAWN",
-      "published": "2026-11-30T08:48:55.000Z",
-      "query": "global-127",
+      "id": "bc2668e36521a6e5619f9f97",
+      "title": "Zelensky urges allies not to ignore intensifying Russian attacks - Oman Observer",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQk1uTjdhcGl0Yno0dHg0VWIzSW1ZZ0FBTHdTUU1QdDltU0NndXM4d3RsOXdXSlNzeHBjb3ViSlBhMVRrRVpiRzdpalNWMXdYODNpWEdFR0duYkFqdEY0aFRfQ0VWNGgyTG5nbzI1UFlyMkZ2NXEydnpYa2swblpGTDV3RjFSUldrOG5MNE1QaEdGemFwQ3RmNDRMMXYwdGF2cDdrTE5WQ3NULTVLWXo0T2M0eDYtS053RElhOWdn0gFaQVVfeXFMTUVhaDFyR2kyYl8ycFhPNEpVWmhOMlMxTkE5VTZLY1J4MDNLTHRyU0dpLVpsWEpRZ2FnYi1wUlRka0tzYktBMnZ4SklFNk1Ia0lkNjQ3WUMxWXlR?oc=5",
+      "source": "Oman Observer",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQk1uTjdhcGl0Yno0dHg0VWIzSW1ZZ0FBTHdTUU1QdDltU0NndXM4d3RsOXdXSlNzeHBjb3ViSlBhMVRrRVpiRzdpalNWMXdYODNpWEdFR0duYkFqdEY0aFRfQ0VWNGgyTG5nbzI1UFlyMkZ2NXEydnpYa2swblpGTDV3RjFSUldrOG5MNE1QaEdGemFwQ3RmNDRMMXYwdGF2cDdrTE5WQ3NULTVLWXo0T2M0eDYtS053RElhOWdn0gFaQVVfeXFMTUVhaDFyR2kyYl8ycFhPNEpVWmhOMlMxTkE5VTZLY1J4MDNLTHRyU0dpLVpsWEpRZ2FnYi1wUlRka0tzYktBMnZ4SklFNk1Ia0lkNjQ3WUMxWXlR?oc=5"
       },
+      "published": "2026-12-13T16:34:40.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 31,
       "priority": "P3",
@@ -510,10 +665,50 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.478406319444444,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "90ef3a65a48ea7d023f6c8fd",
+      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-13T16:07:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -523,73 +718,72 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 6.440952615740741,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
         "violent-incident"
       ]
     },
     {
-      "id": "14b8c3509de328257a8bfff1",
-      "title": "China’s Norinco takes control of Zimbabwe platinum project - The Zimbabwean",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFNVclIxU3lrWnZfQ0dQR2xTU2hiaDRPd2lscWNKVDBWM2ZpT0pOOEJnek83T2NISEl6ZDJzalE2ZUNmcG1jSXpMVTg0djI5VkU4dnNRY3JhRDVCd1pDaDFuRktPNFYyNkFqWGdIbld0eXl6R3dsandTU2NHRFcyeVI0akt1ejRiamloc1lMd19ERnhwSklnUVZKbw?oc=5",
-      "source": "The Zimbabwean",
+      "id": "a1e9e288623188f17bd01f6a",
+      "title": "Six Colombian soldiers killed in attack near Venezuelan border",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFNVclIxU3lrWnZfQ0dQR2xTU2hiaDRPd2lscWNKVDBWM2ZpT0pOOEJnek83T2NISEl6ZDJzalE2ZUNmcG1jSXpMVTg0djI5VkU4dnNRY3JhRDVCd1pDaDFuRktPNFYyNkFqWGdIbld0eXl6R3dsandTU2NHRFcyeVI0akt1ejRiamloc1lMd19ERnhwSklnUVZKbw?oc=5"
+        "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+        "method": "direct",
+        "verified": false
       },
-      "published": "2026-12-20T03:40:00.000Z",
+      "published": "2026-12-13T16:00:03.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 30,
+      "score": 31,
       "priority": "P3",
       "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
+      "cohort": "backlog",
+      "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
+        "type": "unrated",
         "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 0,
+        "severity": 25,
         "impact": 0,
-        "timeliness": 19.791885578703702,
-        "focus": 10,
+        "timeliness": 6.430327615740742,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "chinese-interest"
+        "violent-incident"
       ]
     },
     {
-      "id": "7319cebcca6d8a38922d80a5",
-      "title": "Chile orders suspension of Anglo American’s Los Bronces copper mine over environmental damage - Bilyonaryo Business",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmVmQWYtaW9qSW5PeGlPTTJJdXhEYUdPTWxUSVI4Z1p5N2cyb1lPd3IzandYMXZOMU00V1hORWwyU0lwVDY1dDZzNkxyQzZfMkZUX3BkWHBRcnQxZTJwVWhKaHpQTUFVMkRSQmFvZmR3dXU1em5wTl9jQU5YcWpCTFE4a2t0M2tpTUFzVi1sUjlXX2tJTFNoeHVDd2RaNkZXMllqX01WRjZQTFdraXhOWllidXFvYTQ?oc=5",
-      "source": "Bilyonaryo Business",
+      "id": "db75b42998f0b235f4cc912f",
+      "title": "AI Cyberattacks Surge in Singapore: 3x Incidents & Defense | AgentsPulse - GitHub",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1valBWN0lCRm1IM0JTT2N2MUtzSlNGd2VyWWhtOXZoWEVoWU9pNTJENTBIZXltcWZpZ2NSZmFVTEluNGxzQkU4YnUxTG93ejhEaFR0UkV5SEE1dVBzN0dYbzFpN3hJREU3ZU9HWmpEcEZYMTRKdVVRanNyUTc?oc=5",
+      "source": "GitHub",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmVmQWYtaW9qSW5PeGlPTTJJdXhEYUdPTWxUSVI4Z1p5N2cyb1lPd3IzandYMXZOMU00V1hORWwyU0lwVDY1dDZzNkxyQzZfMkZUX3BkWHBRcnQxZTJwVWhKaHpQTUFVMkRSQmFvZmR3dXU1em5wTl9jQU5YcWpCTFE4a2t0M2tpTUFzVi1sUjlXX2tJTFNoeHVDd2RaNkZXMllqX01WRjZQTFdraXhOWllidXFvYTQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1valBWN0lCRm1IM0JTT2N2MUtzSlNGd2VyWWhtOXZoWEVoWU9pNTJENTBIZXltcWZpZ2NSZmFVTEluNGxzQkU4YnUxTG93ejhEaFR0UkV5SEE1dVBzN0dYbzFpN3hJREU3ZU9HWmpEcEZYMTRKdVVRanNyUTc?oc=5"
       },
-      "published": "2026-12-20T03:38:20.000Z",
+      "published": "2026-12-13T16:00:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 30,
+      "score": 31,
       "priority": "P3",
       "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -603,75 +797,34 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.78957076388889,
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 6.4302581712962965,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "industry"
+        "violent-incident"
       ]
     },
     {
-      "id": "5ae6a81bc7017b40ac134591",
-      "title": "Thailand assesses MERS risk as China reports three cases and one death - Nation Thailand",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5",
-      "source": "Nation Thailand",
+      "id": "cb57bbbdb9030adbaa62ff1e",
+      "title": "Syrian security force member killed in operation against Daesh - Egyptian Gazette",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzlHUW42ZGZIQ0h0RXZqWWdNNzQzeGJobWtaaFlHNFZQWWtIWkhsM0pzcTNfbEljMTJHTDhibVBwSGx6ZUhaWlZyYUpuYXVvdWRObk1UWlJDbEdRbFB6eFFSSHE5TE9nZTJZQzl2a3JHVFR2YTZRLUYydGgxS0hrallHT0hoblRIM2FFNEtnZzRYNk9lZnpFV0c1UHlhYjA?oc=5",
+      "source": "Egyptian Gazette",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzlHUW42ZGZIQ0h0RXZqWWdNNzQzeGJobWtaaFlHNFZQWWtIWkhsM0pzcTNfbEljMTJHTDhibVBwSGx6ZUhaWlZyYUpuYXVvdWRObk1UWlJDbEdRbFB6eFFSSHE5TE9nZTJZQzl2a3JHVFR2YTZRLUYydGgxS0hrallHT0hoblRIM2FFNEtnZzRYNk9lZnpFV0c1UHlhYjA?oc=5"
       },
-      "published": "2026-12-20T03:32:00.000Z",
+      "published": "2026-12-13T15:48:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 30,
+      "score": 31,
       "priority": "P3",
       "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 19.780774467592593,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "a7c810051898e9a7199bb233",
-      "title": "Saudi Port Threat Puts Red Sea Shipping Costs in Focus - CEOWORLD magazine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0lBYXBocEFwYlhKZ05nVThraWZyTk53aF9WNVpkOEpickZ4dEN4YV9yQVRuUTFMLUNOdk01QXREZ1NpNXZBN3lKbTdiM0tNQ21NMkVhbzZQWXlBSFRvczRMaTBVelRzRVgtbzJVSW4zTEZianFOSDBnS0VrSUtDQnBzcXFKZnpnX09VMWZNRGo?oc=5",
-      "source": "CEOWORLD magazine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0lBYXBocEFwYlhKZ05nVThraWZyTk53aF9WNVpkOEpickZ4dEN4YV9yQVRuUTFMLUNOdk01QXREZ1NpNXZBN3lKbTdiM0tNQ21NMkVhbzZQWXlBSFRvczRMaTBVelRzRVgtbzJVSW4zTEZianFOSDBnS0VrSUtDQnBzcXFKZnpnX09VMWZNRGo?oc=5"
-      },
-      "published": "2026-12-20T03:10:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -685,178 +838,14 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.751005949074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "0cac1782160cc7e60326a4fb",
-      "title": "Laos bets on fertiliser, with China's help - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNlNMVm1kRUE3ZGEteXZCVGd2elJoZFN5SUZocHpoQlRxWXVwbFRsTnFnTHBTMnY4TWlsNFl5dGxoaDVfZEllcUVJUXVqMkkySnY5WU5jRHZSdXdaVHVqVURwWk5zRFdGVDlJUnFTY2VaLW9va28wd0RscWRLcThxQmpwYlVCUU5RQTVpX1kzUmVKZ1U?oc=5",
-      "source": "Yahoo",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNlNMVm1kRUE3ZGEteXZCVGd2elJoZFN5SUZocHpoQlRxWXVwbFRsTnFnTHBTMnY4TWlsNFl5dGxoaDVfZEllcUVJUXVqMkkySnY5WU5jRHZSdXdaVHVqVURwWk5zRFdGVDlJUnFTY2VaLW9va28wd0RscWRLcThxQmpwYlVCUU5RQTVpX1kzUmVKZ1U?oc=5"
-      },
-      "published": "2026-12-20T03:04:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
+        "severity": 25,
         "impact": 0,
-        "timeliness": 19.741885578703705,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "f1b92de1f9c332e248cd2a15",
-      "title": "US Panel Warns Chinese Dam on Brahmaputra Poses Threat to India's Water Security and Ecosystem - The Sentinel - of this Land, for its People",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMGhhbGMxenMxX2FrQ0RyNWc3QkpWLXp4LWdJOFE4bkJqSjdDVm1lQndQWmlWNG5ieG1DV2pYd1dzRFhlaTRUVFlqbGJXNkpzX0o3Z2lpbzNXNE9ha3g2UlZMMHpXeHgza0JHOEc0cTFEZ2h3ZklBNFZMSkFNMHZmRHBQd25rUjZsUUkyREc1THZrdktaSEdHMXNFdUpOZEdtS2FXTEpDempObG9QYm84aDUzbmNCRDdoTllxaUFfQnR5THhvLVNNZjc5XzhsNnhsVGfSAd8BQVVfeXFMTkFVakJtdk1sVHhHbk5YQURqYzJ1cnhQXzJ2dGJlZFlQa2ExbnlTN2hNNk9pU3VrN2xoc2RYVGRiMGJRZXU5Ym1pR3huMEE0NGxnZW0wYWthaVg3b0ItMUdnNk5pSzJrOTlfRlc4YWRscFljd2NxdGJvUk5lWmVtWGMtTTdNT29CbEVGbjNWVlBDbEJkTGxfLTZaNUVkcWl5Um1LTERKeDlFa3pBUlY1eHlBLVRETVp0cnhIVWpxNjJOUkZQaUVIeFJCX0NwMWpqZVlpVTJwRlBrYncwZm9lbw?oc=5",
-      "source": "The Sentinel - of this Land, for its People",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMGhhbGMxenMxX2FrQ0RyNWc3QkpWLXp4LWdJOFE4bkJqSjdDVm1lQndQWmlWNG5ieG1DV2pYd1dzRFhlaTRUVFlqbGJXNkpzX0o3Z2lpbzNXNE9ha3g2UlZMMHpXeHgza0JHOEc0cTFEZ2h3ZklBNFZMSkFNMHZmRHBQd25rUjZsUUkyREc1THZrdktaSEdHMXNFdUpOZEdtS2FXTEpDempObG9QYm84aDUzbmNCRDdoTllxaUFfQnR5THhvLVNNZjc5XzhsNnhsVGfSAd8BQVVfeXFMTkFVakJtdk1sVHhHbk5YQURqYzJ1cnhQXzJ2dGJlZFlQa2ExbnlTN2hNNk9pU3VrN2xoc2RYVGRiMGJRZXU5Ym1pR3huMEE0NGxnZW0wYWthaVg3b0ItMUdnNk5pSzJrOTlfRlc4YWRscFljd2NxdGJvUk5lWmVtWGMtTTdNT29CbEVGbjNWVlBDbEJkTGxfLTZaNUVkcWl5Um1LTERKeDlFa3pBUlY1eHlBLVRETVp0cnhIVWpxNjJOUkZQaUVIeFJCX0NwMWpqZVlpVTJwRlBrYncwZm9lbw?oc=5"
-      },
-      "published": "2026-12-20T02:49:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 19.72133002314815,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "5afb8b72a3cdc353bab3671c",
-      "title": "‘No Military Escort’: Iran Warns Shipping Companies as Four Tankers Burn - Palestine Chronicle",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3dhS0xwNmQ5RmpoSElUM0h2YXNxbVllZy1TUWp3djBtM1IxclJfWTVNY0ZrNWJNdnNUdXQwY0g1YWZjUTdzMG96WjNVTDRxWHhFdHJJVUx0aWxpd2Q4WlBaeDhGRS1kZl84U0FzdVNEY2FLSjJCWjNSTHdJV1hJOUllUVViM1lhTi1nWHVnWHpCN21lU202eTZvY0FrdXJqUWZkUjNRQXg?oc=5",
-      "source": "Palestine Chronicle",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3dhS0xwNmQ5RmpoSElUM0h2YXNxbVllZy1TUWp3djBtM1IxclJfWTVNY0ZrNWJNdnNUdXQwY0g1YWZjUTdzMG96WjNVTDRxWHhFdHJJVUx0aWxpd2Q4WlBaeDhGRS1kZl84U0FzdVNEY2FLSjJCWjNSTHdJV1hJOUllUVViM1lhTi1nWHVnWHpCN21lU202eTZvY0FrdXJqUWZkUjNRQXg?oc=5"
-      },
-      "published": "2026-12-20T02:08:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.664755949074074,
+        "timeliness": 6.414401689814815,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "8753e7ef4a756f9f1877ac1e",
-      "title": "Today's fuel prices (December 20): A volatile week for world oil prices. - Vietnam.vn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFgwWFE3RWtja05xc0d0WVRZb1pzYmlfbDd3amVYa3VWTF85eGFrVmhfdWNMdldGSkYtSm0xOTZQNF9HckVwU3B2VFZmVTY2QUhXdUYtUHNMMUJMblJyamQzc2FmaEVCV3Zkb3lObW1Zd0RadlBBS0tscjE2b2JLOXJxaXhRTldCd3ItUEZIc3ZRZw?oc=5",
-      "source": "Vietnam.vn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFgwWFE3RWtja05xc0d0WVRZb1pzYmlfbDd3amVYa3VWTF85eGFrVmhfdWNMdldGSkYtSm0xOTZQNF9HckVwU3B2VFZmVTY2QUhXdUYtUHNMMUJMblJyamQzc2FmaEVCV3Zkb3lObW1Zd0RadlBBS0tscjE2b2JLOXJxaXhRTldCd3ItUEZIc3ZRZw?oc=5"
-      },
-      "published": "2026-12-20T01:22:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.601515208333332,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
+        "violent-incident"
       ]
     }
   ]
