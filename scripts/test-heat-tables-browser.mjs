@@ -9,7 +9,7 @@ for(let i=1;i<=48;i++){
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-21.4';
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.5';
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -58,6 +58,21 @@ try{
   await desktop.locator('#heat-guided-reset').click();
  }
  console.log('HEAT_ALL_GUIDED_MODULES_PASS');
+ // Each activity type works on the deployed site and keeps its state across language changes.
+ await desktop.goto(base+'/training/zh/05/',{waitUntil:'domcontentloaded',timeout:60000});
+ await desktop.locator('#heat-activity-reset').waitFor();await desktop.locator('#heat-activity-reset').click();
+ await desktop.locator('[data-branch-choice="0"]').click();assert.equal(await desktop.locator('[data-node]').getAttribute('data-node'),'return');
+ await desktop.locator('#heat-activity-back').click();await desktop.locator('[data-branch-choice="1"]').click();assert.equal(await desktop.locator('[data-node]').getAttribute('data-node'),'stay');
+ await desktop.goto(base+'/training/en/05/',{waitUntil:'domcontentloaded',timeout:60000});await desktop.locator('[data-node="stay"]').waitFor();
+ await desktop.goto(base+'/training/zh/03/',{waitUntil:'domcontentloaded',timeout:60000});await desktop.locator('#heat-activity-form').waitFor();
+ await desktop.locator('#heat-activity-reset').click();await desktop.locator('#heat-activity-form button[type="submit"]').click();assert.ok((await desktop.locator('#heat-activity-error').innerText()).length>0);
+ for(const el of await desktop.locator('[data-activity-item]').all())await el.selectOption('0');
+ await desktop.locator('#heat-activity-form button[type="submit"]').click();assert.equal(await desktop.locator('.heat-activity-feedback').count(),4);
+ await desktop.goto(base+'/training/en/03/',{waitUntil:'domcontentloaded',timeout:60000});await desktop.locator('.heat-activity-feedback').first().waitFor();
+ await desktop.goto(base+'/training/zh/09/',{waitUntil:'domcontentloaded',timeout:60000});await desktop.locator('#heat-activity-form').waitFor();
+ await desktop.locator('#heat-activity-reset').click();await desktop.locator('[data-activity-item]').first().check();await desktop.locator('#heat-activity-form button[type="submit"]').click();assert.equal(await desktop.locator('.heat-activity-feedback').count(),4);
+ console.log('HEAT_INDEPENDENT_ACTIVITIES_LIVE_PASS');
+
  // Exercise the published assessment and search, independently of unrelated site pages.
  await desktop.goto(base+'/training/zh/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('#heat-search').waitFor();
@@ -88,6 +103,9 @@ try{
   assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Guided lesson fits mobile '+lang);
   await phone.locator('[data-heat-decision]:visible').first().click();
   assert.ok(await phone.locator('.heat-choice-feedback:visible').first().isVisible());
+  await phone.locator('#heat-activity').scrollIntoViewIfNeeded();
+  assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Independent activity fits mobile '+lang+'/'+slug);
+  if(await phone.locator('[data-branch-choice]').count())await phone.locator('[data-branch-choice]').first().click();
  }
 
  await phone.goto(base+'/training/zh/01/?view=practice',{waitUntil:'domcontentloaded',timeout:60000});

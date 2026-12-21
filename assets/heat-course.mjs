@@ -42,7 +42,7 @@ export function renderHeat({data,lang,slug='',view='',richBody}){
  if(quiz)return '<section class="heat-shell shell" data-heat-page="quiz">'+heading+'<p>'+t[view==='exam'?'examIntro':'questionsIntro']+'</p><div id="heat-quiz" data-mode="'+view+'"></div><p id="heat-storage" role="status"></p></section>';
  const lessons=(m.lessons||[]).map((l,i)=>'<details class="heat-lesson" id="'+anchor(l.id)+'"'+(i===0?' open':'')+'><summary><span>'+esc(l.id)+'</span><h2>'+esc(l.title)+'</h2></summary><div class="heat-lesson-body">'+paragraphs(l.text)+(l.workedExample?'<aside class="heat-example"><h3>'+t.example+'</h3><p>'+esc(l.workedExample.situation)+'</p><p><strong>'+esc(l.workedExample.action)+'</strong></p><p class="heat-reason">'+esc(l.workedExample.reason)+'</p></aside>':'')+'</div></details>').join('');
  const card=m.fieldCard?'<section class="heat-action-card"><h2>'+t.card+'</h2><p>'+t.cardHelp+'</p>'+m.fieldCard.map((f,i)=>'<label class="heat-label" for="heat-card-'+i+'">'+esc(f)+'</label><textarea id="heat-card-'+i+'" data-heat-note="card-'+slug+'-'+i+'" rows="2" maxlength="1500"></textarea>').join('')+'</section>':'';
- const content=renderFoundation(m.foundation,lang)+(m.lessons?(m.guided?renderGuided(m.guided,lang,slug):'')+(m.guided?'':'<section class="heat-scenario"><h2>'+t.scenario+'</h2><p>'+esc(m.scenario)+'</p></section>')+'<h2>'+t.outcomes+'</h2><ol class="heat-toc">'+m.lessons.map(l=>'<li>'+link('#'+anchor(l.id),l.title)+'</li>').join('')+'</ol>'+lessons+'<details class="heat-personal"><summary>'+(z?'个人参考记录（可选）':'Personal reference notes (optional)')+'</summary>'+card+'</details>':(m.guided?renderGuided(m.guided,lang,slug):'')+richBody(m.body));
+ const content=renderFoundation(m.foundation,lang)+(m.lessons?(m.guided?renderGuided(m.guided,lang,slug):'')+(m.guided?'':'<section class="heat-scenario"><h2>'+t.scenario+'</h2><p>'+esc(m.scenario)+'</p></section>')+'<h2>'+t.outcomes+'</h2><ol class="heat-toc">'+m.lessons.map(l=>'<li>'+link('#'+anchor(l.id),l.title)+'</li>').join('')+'</ol>'+lessons+renderActivity(m.activity,lang,slug)+'<details class="heat-personal"><summary>'+(z?'个人参考记录（可选）':'Personal reference notes (optional)')+'</summary>'+card+'</details>':(m.guided?renderGuided(m.guided,lang,slug):'')+renderActivity(m.activity,lang,slug)+richBody(m.body));
  return '<section class="heat-shell shell" data-heat-page="module">'+heading+'<div class="article-content heat-learning">'+content+'<p id="heat-storage" role="status"></p>'+nav(data,lang,slug,t)+'</div>'+sources(data,t)+'</section>';
 }
 export function initHeat({data,lang,slug='',view='',root=document}){
@@ -64,8 +64,10 @@ export function initHeat({data,lang,slug='',view='',root=document}){
  reveal(location.hash);status();
  const guided=data.modules.find(m=>m.slug===slug)?.guided;
  if(guided&&root.querySelector('#heat-guided'))initGuided({guided,lang,root,get,set,moduleId:slug});
+ const activity=data.modules.find(m=>m.slug===slug)?.activity;
+ if(activity&&root.querySelector('#heat-activity'))initActivity({activity,lang,root,get,set,moduleId:slug});
  const host=root.querySelector('#heat-quiz');if(!host)return;
- const mode=host.dataset.mode,key='attempt:'+mode+':'+(mode==='exam'?'all':slug);
+ const mode=host.dataset.mode,key='attempt:'+(data.questionBankVersion||data.version)+':'+mode+':'+(mode==='exam'?'all':slug);
  const pool=selectQuestions(data,mode,slug),byId=new Map(pool.map(q=>[q.id,q]));
  const fresh=()=>({order:shuffle(pool.map(q=>q.id)),options:Object.fromEntries(pool.map(q=>[q.id,shuffle(q.options.map((_,i)=>i))])),answers:{},submitted:false});
  let attempt=restoreAttempt(get(key),pool)||fresh(),onlyWrong=false;
@@ -133,4 +135,59 @@ function renderPresentation(p){
 function renderFoundation(f,lang){
  if(!f)return '';
  return '<section class="heat-foundation" aria-labelledby="heat-foundation-heading"><h2 id="heat-foundation-heading">'+esc(f.title)+'</h2><div class="heat-material-cards">'+f.items.map(i=>'<article><h3>'+esc(i.term)+'</h3>'+paragraphs(i.meaning)+'<p class="heat-foundation-example"><strong>'+(lang==='zh'?'例如：':'For example: ')+'</strong>'+esc(i.example)+'</p></article>').join('')+'</div></section>';
+}
+
+function renderActivity(a,lang,slug){
+ if(!a)return '';
+ const z=lang==='zh';
+ return '<section id="heat-activity" class="heat-activity"><header><p class="over">'+(z?'把方法用在新情境里':'APPLY THE METHOD')+'</p><h2>'+esc(a.title)+'</h2><p>'+esc(a.intro)+'</p></header><div id="heat-activity-work"></div><p>'+link(url(lang,a.lessonId.split('.')[0])+'#'+anchor(a.lessonId),(z?'返回相关方法 ':'Revisit the method ')+a.lessonId)+'</p></section>';
+}
+// Reconstruct paths from valid choices. Stored node IDs or feedback are never trusted.
+export function restoreActivity(raw,a){
+ if(a.type==='branch'){
+  const trail=[],seen=new Set();let id=a.start;
+  for(const choice of Array.isArray(raw?.trail)?raw.trail:[]){
+   const node=a.nodes.find(n=>n.id===id);
+   if(!node||seen.has(id)||!Number.isInteger(choice)||!node.options[choice])break;
+   const next=node.options[choice].next;
+   if(!a.nodes.some(n=>n.id===next)||seen.has(next)||next===id)break;
+   seen.add(id);trail.push(choice);id=next;
+   if(trail.length>=a.nodes.length)break;
+  }
+  return {trail};
+ }
+ const answers={};
+ for(const item of a.items){const v=raw?.answers?.[item.id];
+  if(a.type==='select'){if(typeof v==='boolean')answers[item.id]=v;}
+  else if(Number.isInteger(v)&&v>=0&&v<a.categories.length)answers[item.id]=v;
+ }
+ return {answers,checked:raw?.checked===true&&(a.type==='select'||a.items.every(i=>Number.isInteger(answers[i.id])))};
+}
+function initActivity({activity:a,lang,root,get,set,moduleId}){
+ const z=lang==='zh',host=root.querySelector('#heat-activity-work'),key='activity:'+a.version+':'+moduleId;
+ let state=restoreActivity(get(key),a);
+ const resetLabel=z?'重做本练习':'Restart this activity';
+ const save=()=>set(key,state);
+ const focus=selector=>{const el=host.querySelector(selector);el?.focus()};
+ function draw(){
+  if(a.type==='branch'){
+   let node=a.nodes.find(n=>n.id===a.start);const history=[];
+   for(const choice of state.trail){const o=node.options[choice];history.push({node,choice,o});node=a.nodes.find(n=>n.id===o.next);}
+   host.innerHTML=(history.length?'<details class="heat-path-history"><summary>'+(z?'查看走过的选择':'Review your path')+' ('+history.length+')</summary><ol>'+history.map(({node,o})=>'<li><strong>'+esc(node.title)+'</strong><p>'+esc(o.text)+'</p><p>'+esc(o.feedback)+'</p></li>').join('')+'</ol></details>':'')+
+    '<section class="heat-branch-node" data-node="'+esc(node.id)+'"><h3 id="heat-activity-focus" tabindex="-1">'+esc(node.title)+'</h3>'+(history.length?'<aside class="heat-branch-feedback"><strong>'+(z?'上一步的影响':'Effect of your last choice')+'</strong><p>'+esc(history.at(-1).o.feedback)+'</p></aside>':'')+paragraphs(node.body)+'<div class="heat-choice-list">'+node.options.map((o,i)=>'<button type="button" data-branch-choice="'+i+'">'+esc(o.text)+'</button>').join('')+'</div>'+(!node.options.length?'<p class="heat-activity-end">'+(z?'你已走完这一条路径。可返回比较其他选择。':'You have reached the end of this path. Go back to compare other choices.')+'</p>':'')+'</section><div class="heat-actions">'+(history.length?'<button type="button" id="heat-activity-back">'+(z?'返回上一步，重新选择':'Go back and reconsider')+'</button>':'')+'<button type="button" id="heat-activity-reset">'+resetLabel+'</button></div>';
+   host.querySelectorAll('[data-branch-choice]').forEach(b=>b.addEventListener('click',()=>{state=restoreActivity({trail:[...state.trail,Number(b.dataset.branchChoice)]},a);save();draw();focus('#heat-activity-focus')}));
+   host.querySelector('#heat-activity-back')?.addEventListener('click',()=>{state.trail.pop();save();draw();focus('#heat-activity-focus')});
+  }else{
+   const hit=i=>a.type==='select'?Boolean(state.answers[i.id])===i.required:state.answers[i.id]===i.answer;
+   host.innerHTML='<form id="heat-activity-form" novalidate><p>'+(a.type==='select'?(z?'选择所有符合题意的内容，再查看逐项反馈。':'Select all suitable items, then review each explanation.'):(z?'为每条材料选择一种分类，再查看讲解。':'Choose one category per item, then review the explanations.'))+'</p><div class="heat-activity-items">'+a.items.map(i=>'<div class="heat-activity-item"><label for="activity-'+esc(i.id)+'">'+(a.type==='select'?'<input type="checkbox" id="activity-'+esc(i.id)+'" data-activity-item="'+esc(i.id)+'"'+(state.answers[i.id]?' checked':'')+'> ':'')+esc(i.text)+'</label>'+(a.type==='classify'?'<select id="activity-'+esc(i.id)+'" data-activity-item="'+esc(i.id)+'"><option value="">'+(z?'请选择分类':'Choose a category')+'</option>'+a.categories.map((c,n)=>'<option value="'+n+'"'+(state.answers[i.id]===n?' selected':'')+'>'+esc(c)+'</option>').join('')+'</select>':'')+(state.checked?'<div class="heat-activity-feedback"><strong>'+esc(hit(i)?(z?'这一项判断合适':'This judgement fits'):(a.type==='select'?(i.required?(z?'这一项需要补上':'Include this item'):(z?'这一项应去掉':'Leave this item out')):(z?'重新比较这一项':'Reconsider this item')))+'</strong>'+(a.type==='classify'?'<p>'+(z?'参考分类：':'Reference category: ')+esc(a.categories[i.answer])+'</p>':'')+'<p>'+esc(i.feedback)+'</p></div>':'')+'</div>').join('')+'</div><p id="heat-activity-error" role="alert"></p><div class="heat-actions"><button type="submit">'+(z?'查看逐项反馈':'Review each item')+'</button><button type="button" id="heat-activity-reset">'+resetLabel+'</button></div>'+(state.checked?'<p id="heat-activity-focus" tabindex="-1" role="status">'+(z?'已显示逐项讲解。修改选择后可以再次检查。':'Explanations are shown for every item. Change your choices and check again.')+'</p>':'')+'</form>';
+   host.querySelectorAll('[data-activity-item]').forEach(el=>el.addEventListener('change',()=>{
+    const id=el.dataset.activityItem;
+    if(a.type==='select')state.answers[id]=el.checked;else if(el.value==='')delete state.answers[id];else state.answers[id]=Number(el.value);
+    const redraw=state.checked;state.checked=false;save();if(redraw){draw();focus('#activity-'+id)}else host.querySelector('#heat-activity-error').textContent='';
+   }));
+   host.querySelector('#heat-activity-form').addEventListener('submit',e=>{e.preventDefault();const missing=a.type==='classify'&&a.items.find(i=>!Number.isInteger(state.answers[i.id]));if(missing){host.querySelector('#heat-activity-error').textContent=z?'请先为每条材料选择分类。':'Choose a category for every item first.';focus('#activity-'+missing.id);return;}state.checked=true;save();draw();focus('#heat-activity-focus')});
+  }
+  host.querySelector('#heat-activity-reset').addEventListener('click',()=>{state=restoreActivity(null,a);save();draw();focus(a.type==='branch'?'#heat-activity-focus':'[data-activity-item]')});
+ }
+ draw();
 }

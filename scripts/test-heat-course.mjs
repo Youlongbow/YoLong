@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,restoreGuided,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-21.4');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-22.5');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));
@@ -61,3 +61,24 @@ for(const c of courses){
  }
  assert.ok(!/改变暴露位置|外部暴露|完整接收链路|整条链路|first change your exposure|complete receiving chain/.test(JSON.stringify(c)));
 }
+
+// Activity graphs are finite, complete and bilingual; decision paths cannot restore arbitrary node IDs.
+const {restoreActivity}=await import('../assets/heat-course.mjs');
+for(const c of courses){
+ assert.equal(c.questionBankVersion,c.version);
+ assert.deepEqual(c.modules.reduce((r,m)=>(r[m.activity.type]=(r[m.activity.type]||0)+1,r),{}),{branch:3,classify:6,select:2});
+ for(const m of c.modules){const a=m.activity;assert.ok(a.title&&a.intro&&a.lessonId);assert.ok(c.modules.flatMap(m=>m.lessons||[]).some(l=>l.id===a.lessonId));
+  if(a.type==='branch'){
+   const nodes=new Map(a.nodes.map(n=>[n.id,n]));assert.equal(nodes.size,a.nodes.length);const reached=new Set();
+   function walk(id,path=[]){assert.ok(nodes.has(id),'Branch targets exist');assert.ok(!path.includes(id),'No branch loops');reached.add(id);const n=nodes.get(id);assert.ok(n.title&&n.body);for(const o of n.options){assert.ok(o.text&&o.feedback);walk(o.next,[...path,id])}}
+   walk(a.start);assert.equal(reached.size,nodes.size,'All nodes reachable');
+   assert.deepEqual(restoreActivity({trail:[999],node:'done'},a),{trail:[]});
+   assert.deepEqual(restoreActivity({trail:[0,999]},a),{trail:[0]});
+  }else{assert.equal(a.items.length,4);assert.equal(new Set(a.items.map(i=>i.id)).size,4);for(const i of a.items){assert.ok(i.text&&i.feedback);if(a.type==='classify')assert.ok(Number.isInteger(i.answer)&&a.categories[i.answer]);else assert.equal(typeof i.required,'boolean')}assert.equal(restoreActivity({answers:{unknown:0},checked:true},a).checked,a.type==='select');}
+  const malicious=structuredClone(c);malicious.modules.find(x=>x.slug===m.slug).activity.title='<img src=x onerror=alert(1)>';
+  assert.ok(!renderHeat({data:malicious,lang:c.lang,slug:m.slug,richBody:s=>s}).includes('<img src=x'));
+ }
+}
+const activityShape=a=>a.type==='branch'?[a.type,a.start,a.nodes.map(n=>[n.id,n.options.map(o=>o.next)])]:[a.type,a.items.map(i=>[i.id,i.answer,i.required]),a.categories?.length];
+assert.deepEqual(courses[0].modules.map(m=>activityShape(m.activity)),courses[1].modules.map(m=>activityShape(m.activity)));
+console.log('HEAT_ACTIVITY_CONTENT_PASS: 3 finite branching cases, 6 classifications, 2 selections; bilingual graphs, valid references and stored state checked.');

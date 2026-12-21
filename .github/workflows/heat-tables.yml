@@ -1,4 +1,4 @@
-name: Validate HEAT course tables in browser
+name: Validate HEAT self-paced course
 on:
   push:
     branches: [main]
@@ -12,6 +12,7 @@ on:
       - 'scripts/test-heat-dom.mjs'
       - 'assets/app.js'
       - 'assets/editorial.css'
+      - 'assets/styles.css'
       - 'content/training-zh.json'
       - 'content/training-en.json'
       - 'scripts/test-heat-tables.mjs'
@@ -27,15 +28,15 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
-      - name: Verify all bilingual source tables and safe renderer
+      - name: Verify bilingual course content and safe rendering
         run: |
           node scripts/test-heat-course.mjs
           node scripts/test-heat-tables.mjs
-      - name: Install browser for actual HEAT table layout checks
+      - name: Install dependencies for course interaction checks
         run: |
           npm install --no-save playwright@1.56.1 jsdom@26.1.0
           npx playwright install --with-deps chromium
       - name: Exercise course interactions without a browser or network
         run: node scripts/test-heat-dom.mjs
-      - name: Verify real desktop/mobile table grids after deployment
+      - name: Verify live desktop and mobile course after deployment
         run: node scripts/test-heat-tables-browser.mjs

@@ -96,5 +96,47 @@ for(const data of [zh,en])for(const slug of ['01','10','11']){
  assert.ok(!document.body.textContent.includes('Content unavailable'),data.lang+'/'+slug+' full application boot');
  assert.equal(document.querySelectorAll('.article-content .course-data-table').length,0,data.lang+'/'+slug+' has no instructor observation table');
 }
+// Exercise every independent activity, including missing answers, corrections and cross-language restoration.
+let activitySaved={};
+for(const module of zh.modules){
+ const a=module.activity;w=mount(zh,module.slug,'',activitySaved);
+ assert.ok(document.querySelector('#heat-activity'));
+ if(a.type==='branch'){
+  const initial=a.nodes.find(n=>n.id===a.start);
+  document.querySelector('[data-branch-choice="0"]').click();
+  assert.equal(document.querySelector('[data-node]').dataset.node,initial.options[0].next);
+  document.querySelector('#heat-activity-back').click();
+  document.querySelector('[data-branch-choice="1"]').click();
+  assert.equal(document.querySelector('[data-node]').dataset.node,initial.options[1].next,'Different choices reveal different situations');
+  activitySaved=snapshot();w=mount(en,module.slug,'',activitySaved);
+  assert.equal(document.querySelector('[data-node]').dataset.node,initial.options[1].next);
+  assert.ok(document.querySelector('.heat-branch-feedback').textContent.includes(en.modules.find(m=>m.slug===module.slug).activity.nodes[0].options[1].feedback));
+  let steps=0;while(document.querySelector('[data-branch-choice]')){document.querySelector('[data-branch-choice]').click();assert.ok(++steps<a.nodes.length)}
+  assert.ok(document.querySelector('.heat-activity-end'));
+ }else{
+  const submit=()=>document.querySelector('#heat-activity-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
+  submit();
+  if(a.type==='classify'){assert.ok(document.querySelector('#heat-activity-error').textContent);assert.equal(document.querySelectorAll('.heat-activity-feedback').length,0);
+   for(const item of a.items){const el=document.querySelector('#activity-'+item.id);el.value=String((item.answer+1)%a.categories.length);el.dispatchEvent(new w.Event('change',{bubbles:true}));}
+  }else{assert.ok(document.querySelector('.heat-activity-feedback').textContent.includes('需要补上'));for(const item of a.items)if(!item.required)document.querySelector('#activity-'+item.id).click();}
+  submit();assert.equal(document.querySelectorAll('.heat-activity-feedback').length,4);
+  for(const item of a.items){const el=document.querySelector('#activity-'+item.id);if(a.type==='classify'){el.value=String(item.answer);el.dispatchEvent(new w.Event('change',{bubbles:true}));}else if(el.checked!==item.required)el.click();}
+  assert.equal(document.querySelectorAll('.heat-activity-feedback').length,0,'Changing choices removes obsolete feedback');
+  submit();assert.equal([...document.querySelectorAll('.heat-activity-feedback strong')].filter(e=>e.textContent==='这一项判断合适').length,4);
+  activitySaved=snapshot();w=mount(en,module.slug,'',activitySaved);assert.equal(document.querySelectorAll('.heat-activity-feedback').length,4);assert.ok(document.querySelector('.heat-activity-feedback').textContent.includes('This judgement fits'));
+ }
+ activitySaved=snapshot();
+}
+w=mount(zh,'02','',activitySaved);document.querySelector('#heat-activity-reset').click();activitySaved=snapshot();w=mount(zh,'03','',activitySaved);assert.equal(document.querySelectorAll('.heat-activity-feedback').length,4,'Activity reset is isolated to one module');
+w=mount(zh,'02','',activitySaved);assert.equal(document.querySelectorAll('.heat-activity-feedback').length,0);
+// Branch histories discard downstream choices after returning and changing the path.
+w=mount(zh,'05');document.querySelector('[data-branch-choice="0"]').click();document.querySelector('[data-branch-choice="0"]').click();assert.equal(document.querySelector('[data-node]').dataset.node,'home');document.querySelector('#heat-activity-back').click();document.querySelector('#heat-activity-back').click();document.querySelector('[data-branch-choice="1"]').click();assert.equal(document.querySelector('[data-node]').dataset.node,'stay');assert.equal(document.querySelectorAll('.heat-path-history li').length,1);
+// Old question versions do not silently award results against edited answers; notes survive.
+w=mount(zh,'01','practice');document.querySelector('.heat-question input').click();const quizSaved=snapshot();const newKey=Object.keys(quizSaved).find(k=>k.includes('attempt:'));const oldKey=newKey.replace(zh.questionBankVersion+':','');quizSaved[oldKey]=quizSaved[newKey];delete quizSaved[newKey];quizSaved['raven:heat:'+zh.storageVersion+':notes']=JSON.stringify({'card-01-0':'Keep this note'});
+w=mount(zh,'01','practice',quizSaved);assert.equal(document.querySelectorAll('input:checked').length,0);w=mount(zh,'01','',snapshot());assert.equal(document.querySelector('[data-heat-note]').value,'Keep this note');
+// Blocked storage leaves activities functional.
+w=mount(zh,'01');const ap=Object.getPrototypeOf(localStorage),saveItem=ap.setItem;ap.setItem=()=>{throw Error('blocked')};document.querySelector('[data-branch-choice="0"]').click();assert.equal(document.querySelector('[data-node]').dataset.node,'verified');assert.ok(document.querySelector('#heat-storage').textContent.includes('未允许保存'));ap.setItem=saveItem;
+console.log('HEAT_ACTIVITY_DOM_PASS: every bilingual activity; branching, backtracking, terminal paths, corrections, persistence, reset isolation and quiz version migration.');
+
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');
