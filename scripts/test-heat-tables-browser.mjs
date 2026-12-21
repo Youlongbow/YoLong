@@ -9,7 +9,7 @@ for(let i=1;i<=48;i++){
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-21.1';
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-21.2';
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -18,6 +18,14 @@ for(let i=1;i<=48;i++){
 assert.ok(ready,'HEAT course table renderer is not yet deployed');
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 try{
+ // Simulate the deployment race that previously left an old HTML entry script missing.
+ const recovery=await browser.newPage();let blocked=0,recovered=0;
+ await recovery.route(/\/assets\/app\.[a-f0-9]+\.js(?:\?|$)/,route=>{blocked++;return route.abort('failed')});
+ recovery.on('request',request=>{if(/\/assets\/app\.js\?fresh=/.test(request.url()))recovered++});
+ await recovery.goto(base+'/training/zh/02/',{waitUntil:'domcontentloaded',timeout:60000});
+ await recovery.locator('#heat-guided').waitFor({timeout:30000});
+ assert.equal(blocked,1);assert.equal(recovered,1);await recovery.close();
+ console.log('HEAT_ENTRY_SCRIPT_RECOVERY_PASS');
  const desktop=await browser.newPage({viewport:{width:1440,height:900},deviceScaleFactor:1});
  desktop.on('pageerror',error=>console.log('HEAT_PAGE_ERROR',String(error)));
  desktop.on('console',message=>{if(message.type()==='error')console.log('HEAT_CONSOLE_ERROR',message.text())});
@@ -71,6 +79,16 @@ try{
  await desktop.locator('#heat-guided-reset').click();
  assert.ok(await desktop.locator('#scene-arrival').isVisible());
  console.log('HEAT_GUIDED_LESSON_PASS');
+ for(const lang of ['zh','en'])for(const slug of ['02','03','04','05','06','07','08','09','10','11']){
+  await desktop.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
+  await desktop.locator('#heat-guided').waitFor();
+  await desktop.locator('[data-heat-decision]:visible').first().click();
+  assert.ok(await desktop.locator('.heat-choice-feedback:visible').first().isVisible());
+  await desktop.locator('.heat-scene-nav [data-heat-stage="1"]').click();
+  assert.equal(await desktop.locator('.heat-scene:visible').count(),1);
+  await desktop.locator('#heat-guided-reset').click();
+ }
+ console.log('HEAT_ALL_GUIDED_MODULES_PASS');
  // Exercise the published assessment and search, independently of unrelated site pages.
  await desktop.goto(base+'/training/zh/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('#heat-search').waitFor();
@@ -95,12 +113,12 @@ try{
  await desktop.locator('.heat-question').first().waitFor();assert.equal(await desktop.locator('.heat-question').count(),50);
  console.log('HEAT_LIVE_ASSESSMENT_PASS');
  const phone=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
- for(const lang of ['zh','en']){
-  await phone.goto(base+'/training/'+lang+'/01/',{waitUntil:'domcontentloaded',timeout:60000});
+ for(const lang of ['zh','en'])for(const slug of ['01','02','05','08','09','11']){
+  await phone.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
   await phone.locator('#heat-guided').waitFor();
   assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Guided lesson fits mobile '+lang);
-  await phone.locator('[data-heat-decision="verify"][data-choice="0"]').click();
-  assert.ok(await phone.locator('#decision-feedback-verify').isVisible());
+  await phone.locator('[data-heat-decision]:visible').first().click();
+  assert.ok(await phone.locator('.heat-choice-feedback:visible').first().isVisible());
  }
 
  for(const lang of ['zh','en']){

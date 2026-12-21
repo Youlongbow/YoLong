@@ -26,6 +26,25 @@ const search=document.querySelector('#heat-search');search.value='失联';search
 w=mount(zh,'02');assert.equal(document.querySelector('[data-heat-studied]'),null);const note=document.querySelector('[data-heat-note]');note.value='Fictional exercise details';note.dispatchEvent(new w.Event('input',{bubbles:true}));let saved=snapshot();
 w=mount(en,'02','',saved);assert.equal(document.querySelector('[data-heat-studied]'),null);assert.equal(document.querySelector('[data-heat-note]').value,'Fictional exercise details');
 const closed=[...document.querySelectorAll('.heat-lesson:not([open])')];w.dispatchEvent(new w.Event('beforeprint'));assert.equal(document.querySelectorAll('.heat-lesson:not([open])').length,0);assert.ok(document.querySelector('.heat-print-note'));w.dispatchEvent(new w.Event('afterprint'));assert.equal(document.querySelectorAll('.heat-lesson:not([open])').length,closed.length);
+// Every module has a usable independent case; state is isolated between modules.
+let courseSaved={};
+for(const module of zh.modules){
+ w=mount(zh,module.slug,'',courseSaved);
+ assert.equal(document.querySelectorAll('.heat-scene').length,module.guided.stages.length);
+ const d=module.guided.stages[0].decisions[0],wrong=d.options.findIndex(o=>!o.supported);
+ document.querySelector('[data-heat-decision="'+d.id+'"][data-choice="'+wrong+'"]').click();
+ assert.ok(document.querySelector('#decision-feedback-'+d.id).textContent.includes(d.options[wrong].feedback));
+ document.querySelector('.heat-scene-nav [data-heat-stage="1"]').click();
+ courseSaved=snapshot();
+ w=mount(en,module.slug,'',courseSaved);
+ assert.equal(document.querySelector('.heat-scene-nav [aria-current]').dataset.heatStage,'1');
+ const ed=en.modules.find(m=>m.slug===module.slug).guided.stages[0].decisions[0];
+ assert.ok(document.querySelector('#decision-feedback-'+d.id).textContent.includes(ed.options[wrong].feedback));
+ if(module.slug==='11')assert.ok(document.querySelector('.heat-method-link').getAttribute('href').startsWith('/training/en/02/'));
+}
+w=mount(zh,'02','',courseSaved);document.querySelector('#heat-guided-reset').click();courseSaved=snapshot();
+w=mount(zh,'01','',courseSaved);assert.equal(document.querySelector('.heat-scene-nav [aria-current]').dataset.heatStage,'1');
+w=mount(zh,'02','',courseSaved);assert.equal(document.querySelector('.heat-scene-nav [aria-current]').dataset.heatStage,'0');
 // The guided case supports revision, multiple reasonable actions and language continuity.
 w=mount(zh,'01');assert.equal(document.querySelectorAll('.heat-scene').length,3);
 assert.equal(document.querySelectorAll('.heat-evidence article').length,9);
@@ -56,6 +75,12 @@ document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit'
 saved=snapshot();w=mount(en,'01','practice',saved);assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));document.querySelector('#heat-review').click();assert.equal([...document.querySelectorAll('.heat-question')].filter(q=>!q.hidden).length,0);document.querySelector('#heat-retake').click();assert.equal(document.querySelector('#heat-result'),null);assert.equal(document.querySelectorAll('input:checked').length,0);
 w=mount(en,'11','exam');assert.equal(document.querySelector('[data-heat-explain]'),null);const exam=en.questions.filter(q=>q.mode==='exam');for(const q of exam){const a=q.module==='01'&&Number(q.id.split('-')[1])<=13?(q.answer+1)%q.options.length:q.answer;document.querySelector('input[name="q-'+q.id+'"][value="'+a+'"]').click()}
 document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('94%'));assert.ok(document.querySelector('#heat-result').textContent.includes('Review the feedback'));
+// Selected-option feedback follows its canonical option after shuffling.
+w=mount(zh,'02','practice');
+const feedbackQuestion=zh.questions.find(q=>q.id==='02-S3');
+document.querySelector('input[name="q-02-S3"][value="1"]').click();
+document.querySelector('[data-heat-explain="02-S3"]').click();
+assert.ok(document.querySelector('#feedback-02-S3').textContent.includes(feedbackQuestion.feedback[1]));
 // A blocked storage policy does not prevent learning or answering.
 w=mount(zh,'03','practice');const proto=Object.getPrototypeOf(localStorage),original=proto.setItem;proto.setItem=()=>{throw Error('blocked')};document.querySelector('.heat-question input').click();assert.ok(document.querySelector('#heat-storage').textContent.includes('未允许保存'));proto.setItem=original;
 // Complete application boot with filesystem-backed fetch; no network resources are loaded.

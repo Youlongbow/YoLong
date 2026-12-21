@@ -1,20 +1,31 @@
 # HEAT teaching revision — 21 December 2026
 
-Release: `2026-12-21.1`. This release completes a bilingual teaching sample for module 01 and updates the shared learning interaction. Modules 02–11 retain their existing subject explanations and facilitator exercises; they have not been rebuilt to the sample's instructional depth.
+Release: `2026-12-21.2`. The bilingual revision extends the worked-case teaching from module 01 through all ten subject modules and the integrated module. It serves travel, study, business trips, overseas living and everyday activities.
 
-## Completed
+## Teaching delivered
 
-- Remove the repeated independent task and self-declared “studied” checkbox from all 80 units, including the progress counter and task text in source bodies.
-- Remove the unvalidated 30-hour course claim from the public introduction. Record actual delivery time when the selected teaching, discussion and practice are delivered.
-- Module 01 provides three evolving scenes, nine evidence documents, a location schematic, spoken-message demonstrations and six decisions with feedback for every option. Two decisions accept more than one justified choice. The teaching states which alternative the subsequent demonstration follows.
-- Expand all eight module-01 method explanations, retain stable skill anchors, and provide an immediately useful takeaway card. Supplies, diagrams and booking messages are provided within the lesson; learners need no partner or invented personal itinerary.
-- Put facilitator notes and optional personal reference records in separate disclosures. Ordinary learners can complete the guided case independently.
-- Replace module 01's 20 questions (15 practice, five assessment), including five rigid sequence items, with condition-based questions. Independent tasks can be performed in parallel. The overall bilingual bank remains 200 questions: 105 scenario practice questions, 45 sequence practice questions and 50 transfer assessment questions.
-- All practice modules now offer per-question explanations before the end-of-round summary. Changing a choice clears stale feedback. Assessment explanations remain hidden until submission.
-- Persist scene choices and the current chapter locally across language changes. A reset clears only the sample's choices. These are navigation and reflection records, not a claim of competence.
+- All 11 modules now include supplied records, explanatory teaching, dialogue demonstrations and choice-specific feedback: 24 scenes, 72 evidence cards and 27 decisions in each language. Multiple supported choices are retained where the stated conditions permit them. Transitions identify the illustrative continuation or a separate comparison situation.
+- Different subjects use relevant materials: equipment access, place layouts, conversation excerpts, whole-day timelines, evacuation access, escape/protection comparisons, source-labelled messages, first-response roles and named reception records.
+- Expand the remaining 72 method explanations with conditions, reasons and concrete applications, completing all 80 units. Keep stable skill anchors and module routes. The integrated case links to the appropriate subject module.
+- Remove independent task blocks and self-declared “studied” checkboxes throughout. Optional reference notes and facilitator observation remain in disclosures. No fixed 30-hour course duration is claimed; record actual delivery and practice time.
+- Rebuild the integrated facilitator material around pickup, location/accountability, communication and first-aid stations, with materials, role allocation, changes, observable evidence, feedback and repetition. Practical first-aid techniques use suitable equipment and qualified instruction.
 
-## Validation and limits
+## Assessment and interaction
 
-Schema and DOM checks cover bilingual alignment, removed homework/checklists, complete evidence and feedback, multiple supported choices, corrupt stored state, local storage failure, changing an answer, practice/assessment separation, printing and application boot. The existing live HEAT workflow checks the public bilingual course, guided choices, state restoration and mobile layout after deployment.
+The bank retains 150 practice items and 50 assessment items. The previous release rewrote all 20 module-01 questions. This release replaces the remaining 45 rigid sequence questions with contextual decisions; all 200 are now single-choice judgements, with shuffled display order. Several tasks explicitly work in parallel. New question records contain the information needed to answer independently, plus feedback for each selected option. The remaining 135 items outside module 01 and the converted sequence set retain their existing wording; future item changes should follow learner evidence rather than count alone.
 
-Automated tests establish software behaviour and content structure. They do not establish learning effectiveness. The sample needs representative learner trials to check comprehension, points requiring prompting, decisions in a new scenario and retention. Remaining modules should use teaching media appropriate to each skill rather than mechanically copying this sample's layout. Practical medical skills retain qualified instruction and supervised practice.
+Practice offers explanations before the round ends; assessment feedback follows submission. Changing a practice choice clears stale feedback. Knowledge thresholds remain 80% overall and at least 3/5 in each domain; practical observation is recorded separately. Guided records are scoped per module and persist across language changes. Resetting one case preserves another.
+
+## Deployment repair
+
+A previous live check saw an old HTML document request an app fingerprint removed during deployment, leaving only fallback text. The HTML entry script now loads the stable app with a fresh query if its fingerprinted request fails. The live test deliberately blocks the fingerprinted entry script and verifies a single fallback request and a working lesson. This covers entry-script failure; it is not a general guarantee against every network or chunk failure.
+
+## Verification
+
+Local schema, table and DOM checks cover bilingual alignment, all supplied cases, cross-module links, independent case state, selected-option feedback after shuffling, storage failure, print handling, quiz restoration, thresholds and full application boot. The live workflow checks all guided modules in both languages, selected desktop/mobile layouts, practice, assessment, rendered tables and entry-script recovery. Confirm the workflow result for the published commit before treating deployment as verified.
+
+Technical verification establishes content structure and software behaviour. Educational validation still needs representative learners: comprehension of wording, independent decisions in unfamiliar situations, observed handover, delayed retention and instructor-observed practical skills. No accreditation or completed learner trial is claimed.
+
+## Reference checks
+
+Medical and legal updates were checked against current official material on 21 December 2026: British/American Red Cross first aid, CDC heat illness, ProtectUK public response and FCDO detention assistance. Country-specific emergency numbers and nationality-specific consular scope are not universalised. Reference links remain available in the course. The scenarios and dialogue are original teaching material.
