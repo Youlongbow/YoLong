@@ -1,23 +1,29 @@
 {
-  "startedAt": "2026-12-20T17:13:00.387729+00:00",
+  "startedAt": "2026-12-21T05:16:19.401279+00:00",
   "downloads": [
+    {
+      "file": "ledger",
+      "url": "https://droneincidents.com/api/v1/incidents.json",
+      "bytes": 8732742,
+      "sha256": "76960640bf27728a910d3411967610fe54c1a123bf653cf14c0a2c4e8b12d683"
+    },
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 10960050,
-      "sha256": "e51691318b117ff7f902304d77ee4cc0d9d68b75aca2e326efc7fe8cf35b49d4"
+      "bytes": 10933781,
+      "sha256": "bf3c006e4fb8db8a22e4619e194b8a18b4661d6c34022b1d78572485668cc71a"
     },
     {
       "file": "eodi-unlocated",
       "url": "https://droneobservatory.eu/datos/incidentes_sin_ubicacion.json",
-      "bytes": 1326865,
-      "sha256": "4bb362f1e931f2476856df40d1193d78b1c6353d48e295c2f893adebab4af129"
+      "bytes": 1331612,
+      "sha256": "da1fe06365daf5c5eccf24d59ca76a96361b9aeeebd66ca0dd47abb85eca849f"
     },
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38223261,
-      "sha256": "e1a6a17a6d1bacf69d1ef6e8531076267e4ddb8731cbff7475b765eb7fe31f7c"
+      "bytes": 38228468,
+      "sha256": "ae2e878c7e89e72fdd839dca579fc5eb510d49fc7ab0ab5f600283e465bd645e"
     },
     {
       "file": "asrs.pdf",
@@ -27,17 +33,23 @@
     }
   ],
   "sources": {
+    "DroneLedger": {
+      "downloadedRows": 972,
+      "parsedRecords": 967,
+      "retainedRecords": 971,
+      "newRecords": 16
+    },
     "EODI": {
-      "downloadedRows": 448,
-      "parsedRecords": 448,
+      "downloadedRows": 447,
+      "parsedRecords": 447,
       "retainedRecords": 449,
-      "newRecords": 2
+      "newRecords": 0
     },
     "EODI conflict reports": {
-      "downloadedRows": 4825,
-      "parsedRecords": 4825,
-      "retainedRecords": 4825,
-      "newRecords": 2
+      "downloadedRows": 4826,
+      "parsedRecords": 4826,
+      "retainedRecords": 4826,
+      "newRecords": 1
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -60,20 +72,42 @@
     {
       "source": "load_faa",
       "error": "https://www.faa.gov/uas/resources/public_records/uas_sightings_report: 403 Client Error: Forbidden for url: https://www.faa.gov/uas/resources/public_records/uas_sightings_report"
-    },
-    {
-      "source": "load_ledger",
-      "error": "https://droneincidents.com/api/v1/incidents.json: HTTPSConnectionPool(host='droneincidents.com', port=443): Max retries exceeded with url: /api/v1/incidents.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='droneincidents.com', port=443) at 0x7fdd4ddb34d0>, 'Connection to droneincidents.com timed out. (connect timeout=20)'))"
     }
   ],
   "duplicates": [],
-  "excluded": [],
-  "completedAt": "2026-12-20T17:14:11.420387+00:00",
-  "downloadedRows": 5323,
-  "parsedRecords": 18441,
+  "excluded": [
+    {
+      "source": "DroneLedger",
+      "id": "magic-seas-drone-boats-red-sea-2025-07-06",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "cordelia-moon-drone-boat-red-sea-2024-10-01",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "chios-lion-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "bentley-i-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "tutor-drone-boat-red-sea-2024-06-12",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    }
+  ],
+  "completedAt": "2026-12-21T05:16:30.328127+00:00",
+  "downloadedRows": 6295,
+  "parsedRecords": 19408,
   "duplicateCount": 0,
-  "newRecords": 4,
-  "totalRecords": 19414,
+  "newRecords": 17,
+  "totalRecords": 19431,
   "countryCodes": [
     "AE",
     "AF",
@@ -159,8 +193,8 @@
     "2026"
   ],
   "recordKinds": {
-    "aggregate": 4825,
-    "event": 14470,
-    "report": 119
+    "aggregate": 4826,
+    "event": 14483,
+    "report": 122
   }
 }
