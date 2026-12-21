@@ -29,3 +29,7 @@ Technical verification establishes content structure and software behaviour. Edu
 ## Reference checks
 
 Medical and legal updates were checked against current official material on 21 December 2026: British/American Red Cross first aid, CDC heat illness, ProtectUK public response and FCDO detention assistance. Country-specific emergency numbers and nationality-specific consular scope are not universalised. Reference links remain available in the course. The scenarios and dialogue are original teaching material.
+
+## Self-paced correction — release 2026-12-21.3
+
+User clarified that this is self-paced learning. Remove facilitator delivery options, module practical instructions, observation rubrics and observer fields from both languages and print/SEO bodies. Replace the integrated facilitator section with independent case guidance and self-check navigation. Retain the 80 methods, 24 scenes and 200 questions. Practical first-aid learning is described as a separate optional course rather than a required station in this online course. Keep the existing storage namespace so this presentation correction does not discard choices, answers or personal notes. Automated checks now assert that instructor forms are absent; generic table-parser coverage remains for other site content.

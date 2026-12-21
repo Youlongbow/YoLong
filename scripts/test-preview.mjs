@@ -323,7 +323,7 @@ try{
  assert(await desktop.locator('.heat-action-card textarea').count()>0,'Learners can complete an action card');
  await desktop.goto(base+'/training/zh/11/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('.heat-learning').waitFor();
- assert(await desktop.locator('.course-data-table tbody tr').count()===3,'Integrated exercises include the three-level practical observation scale');
+ assert(await desktop.locator('.heat-facilitator,#heat-observer,.course-data-table').count()===0,'Self-paced integrated case has no facilitator observation form');
  await desktop.goto(base+'/training/zh/01/?view=practice',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('.heat-question').first().waitFor();
  assert(await desktop.locator('.heat-question').count()===15,'Module practice is integrated into the site');

@@ -92,7 +92,7 @@ for(const data of [zh,en])for(const slug of ['01','10','11']){
  w=mount(data,slug);Object.defineProperty(globalThis,'navigator',{value:w.navigator,configurable:true});
  await import('../assets/app.js?heat-dom-check-'+data.lang+'-'+slug);
  assert.ok(!document.body.textContent.includes('Content unavailable'),data.lang+'/'+slug+' full application boot');
- assert.equal(document.querySelectorAll('.article-content .course-data-table').length,1,data.lang+'/'+slug+' observable criteria table');
+ assert.equal(document.querySelectorAll('.article-content .course-data-table').length,0,data.lang+'/'+slug+' has no instructor observation table');
 }
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');

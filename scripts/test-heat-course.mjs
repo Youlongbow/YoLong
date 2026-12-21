@@ -3,12 +3,12 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,restoreGuided,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-21.2');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-21.3');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));
  for(const m of c.modules.slice(0,10)){
-  assert.equal(m.lessons.length,8);assert.equal(m.criteria.length,4);assert.ok(m.practical.length>40);assert.ok(m.fieldCard.length>=6);
+  assert.equal(m.lessons.length,8);assert.ok(!m.criteria&&!m.practical);assert.ok(m.fieldCard.length>=6);
   assert.equal(c.questions.filter(q=>q.module===m.slug&&q.mode==='practice').length,15);
   assert.equal(c.questions.filter(q=>q.module===m.slug&&q.mode==='exam').length,5);
   for(const l of m.lessons){assert.ok(l.text.length>70&&!Object.hasOwn(l,'task')&&l.workedExample?.action);assert.ok(c.questions.some(q=>q.lessonId===l.id))}
@@ -38,7 +38,7 @@ for(const c of courses){
  for(const module of c.modules){
  const g=module.guided;assert.ok(g&&g.stages.length>=2);assert.ok(g.mapLabels||g.presentation?.items.length===3);
  for(const stage of g.stages){assert.equal(stage.documents.length,3);assert.ok(stage.teaching.length>=2&&stage.dialogue.length>=2);for(const d of stage.decisions){assert.ok(lessons.has(d.lessonId));assert.ok(d.options.length>=3&&d.options.some(o=>o.supported));assert.ok(d.options.every(o=>o.feedback.length>=15));}}
- const page=renderHeat({data:c,lang:c.lang,slug:module.slug,richBody:s=>s});assert.ok(!/data-heat-studied|heat-task/.test(page))}
+ const page=renderHeat({data:c,lang:c.lang,slug:module.slug,richBody:s=>s});assert.ok(!/data-heat-studied|heat-task|heat-facilitator|heat-observer/.test(page))}
 
  const quiz=renderHeat({data:c,lang:c.lang,slug:'11',view:'exam',richBody:s=>s});assert.ok(quiz.includes('data-mode="exam"'));
  const xss=structuredClone(c);xss.modules[0].lessons[0].text='<img src=x onerror=alert(1)>';assert.ok(!renderHeat({data:xss,lang:c.lang,slug:'01',richBody:s=>s}).includes('<img src=x'));
@@ -49,3 +49,5 @@ const src=readFileSync('assets/app.js','utf8');assert.ok(src.includes('initHeat(
 console.log('HEAT_COURSE_PASS: bilingual 80 skills, 150 practice, 50 exam; grading thresholds, module minimums, incomplete attempts, shuffling, restoration, escaping and skill links verified.');
 
 for(let i=0;i<11;i++)assert.deepEqual(courses[0].modules[i].guided.stages.map(s=>[s.id,s.decisions.map(d=>[d.id,d.lessonId,d.options.map(o=>o.supported)])]),courses[1].modules[i].guided.stages.map(s=>[s.id,s.decisions.map(d=>[d.id,d.lessonId,d.options.map(o=>o.supported)])]));
+
+for(const c of courses){assert.equal(c.storageVersion,'2026-12-21.2');assert.ok(!/教员带练|Instructor-led practice/.test(renderHeat({data:c,lang:c.lang,richBody:s=>s})));}
