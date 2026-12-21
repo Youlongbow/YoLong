@@ -3,11 +3,51 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-21T00:22:43.004102+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-21T00:26:51.975Z",
+  "generated": "2026-12-21T00:33:28.085Z",
   "cohort": "backlog",
   "page": 260,
-  "pages": 1785,
+  "pages": 1786,
   "queue": [
+    {
+      "id": "8ffc0627ecd3622d0acee5e3",
+      "title": "2 killed as Karachi witnesses first spell of winter rainfall",
+      "discoveryUrl": "https://www.dawn.com/news/2049190/2-killed-as-karachi-witnesses-first-spell-of-winter-rainfall",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2049190/2-killed-as-karachi-witnesses-first-spell-of-winter-rainfall",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T11:50:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
     {
       "id": "d848eaf2f79f9be81163c845",
       "title": "West Bank Christian town celebrates Christmas despite settler attacks",
@@ -786,7 +826,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.385777430555555,
+        "timeliness": 10.376566527777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -828,7 +868,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.26073113425926,
+        "timeliness": 10.25152023148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -870,7 +910,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 10.187513541666666,
+        "timeliness": 10.178302638888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -912,7 +952,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.800684837962963,
+        "timeliness": 9.791473935185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -954,55 +994,13 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 9.698346875,
+        "timeliness": 9.689135972222223,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "industry",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "b194c98c0874bc6cdab5a232",
-      "title": "Drone hits Pure Point tanker near Iraq’s Basra oil terminal - Antigua News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXFHZWE0SzRzUEhpR1NMX1NIYTBZZGhzMVFCb2JLTnJ0M1NVQU5QdWo0a2JuM1ExR0xGUUVBWDJ4aWxJeXpsNDVUS1dXNmNTSXdndjFSY0Rvb2RuNlk4aVJvU0R6dGZHa1M0LU0xZEhBdE42eDlFdTFSeG5rMzBfQzlMMEFJX24z?oc=5",
-      "source": "Antigua News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXFHZWE0SzRzUEhpR1NMX1NIYTBZZGhzMVFCb2JLTnJ0M1NVQU5QdWo0a2JuM1ExR0xGUUVBWDJ4aWxJeXpsNDVUS1dXNmNTSXdndjFSY0Rvb2RuNlk4aVJvU0R6dGZHa1M0LU0xZEhBdE42eDlFdTFSeG5rMzBfQzlMMEFJX24z?oc=5"
-      },
-      "published": "2026-12-15T19:05:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 9.554180208333333,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry",
-        "drone-attack-lead"
       ]
     }
   ]

@@ -3,48 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-21T00:22:43.004102+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-21T00:26:51.975Z",
+  "generated": "2026-12-21T00:33:28.085Z",
   "cohort": "backlog",
   "page": 155,
-  "pages": 1785,
+  "pages": 1786,
   "queue": [
-    {
-      "id": "6cdc238025692e79ae69a699",
-      "title": "Russian drones strike Kyiv in daytime, killing 1, injuring 5 - The Kyiv Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONi0wOV9TR2pER3JidHJEcHY1aGRkTUNjQmtXZ1VyNXZxeGpFUXEyalhFZnNuQ05SQmhhWnRNb3VQcGNXWDRibFRWVnRfY094bVRmYWhjMjRXVTB5Wm5LeXZjSzZvZzFfU1VZSXlFaF9ZY1FvZHQtQ3FucTBQMGZSTEx6cFE2NmhQN0ZFYWk5Zk1FWjhTX1MtUTZDSllGYjB5QmdlQmZMdGdXVE8yNzRWeDJ5NWU?oc=5",
-      "source": "The Kyiv Independent",
-      "sourceHome": "https://kyivindependent.com",
-      "published": "2026-11-28T14:21:30+00:00",
-      "query": "Ukraine infrastructure disruption",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "kyivindependent.com",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "55057f0f78c4f7318a46f3a7",
       "title": "US Military Disables Another Merchant Ship Attempting To Evade Iranian Port Blockade - Arise News",
@@ -374,6 +337,50 @@
       ]
     },
     {
+      "id": "f0ad7fb135ffa74a4b2a58b0",
+      "title": "Canada Urges Citizens to Prepare for AI Cyberattacks - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kTmdFVWNPQU5NSGUxRnBpUWRhMGhlTzBnZFNYOVdIUllBeDJab0hkZGd5TGtPSHJUVnBIZkc1VTNTVEFUZ1pGOGs5dXdXb0Zzb2pKZWFiVDBuYkpNSm5kR2d2Um1KWG5I?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kTmdFVWNPQU5NSGUxRnBpUWRhMGhlTzBnZFNYOVdIUllBeDJab0hkZGd5TGtPSHJUVnBIZkc1VTNTVEFUZ1pGOGs5dXdXb0Zzb2pKZWFiVDBuYkpNSm5kR2d2Um1KWG5I?oc=5"
+      },
+      "published": "2026-12-18T00:31:07.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.99790912037037,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "similarHeadlineIds": [
+        "c7d7fcbde3300e1674417777"
+      ]
+    },
+    {
       "id": "1f2bf584c12a3f04952baf96",
       "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
       "discoveryUrl": "https://www.courthousenews.com/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai/",
@@ -405,7 +412,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.979342245370372,
+        "timeliness": 13.970131342592591,
         "focus": 0,
         "sourceReliability": null
       },
@@ -446,7 +453,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.973045949074073,
+        "timeliness": 13.963835046296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -559,7 +566,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.948439467592593,
+        "timeliness": 13.939228564814815,
         "focus": 0,
         "sourceReliability": null
       },
@@ -600,7 +607,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.925013541666665,
+        "timeliness": 13.915802638888888,
         "focus": 0,
         "sourceReliability": null
       },
@@ -640,7 +647,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.919643171296297,
+        "timeliness": 13.91043226851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -681,7 +688,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.893069097222224,
+        "timeliness": 13.883858194444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -722,7 +729,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.87385613425926,
+        "timeliness": 13.864645231481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -767,7 +774,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.867675578703704,
+        "timeliness": 13.858464675925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -808,7 +815,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.836379282407407,
+        "timeliness": 13.82716837962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -849,7 +856,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.832027430555556,
+        "timeliness": 13.822816527777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -890,7 +897,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.829735763888888,
+        "timeliness": 13.82052486111111,
         "focus": 0,
         "sourceReliability": null
       },
@@ -934,7 +941,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.829735763888888,
+        "timeliness": 13.82052486111111,
         "focus": 0,
         "sourceReliability": null
       },
