@@ -42,7 +42,7 @@ export function renderHeat({data,lang,slug='',view='',richBody}){
  if(quiz)return '<section class="heat-shell shell" data-heat-page="quiz">'+heading+'<p>'+t[view==='exam'?'examIntro':'questionsIntro']+'</p><div id="heat-quiz" data-mode="'+view+'"></div><p id="heat-storage" role="status"></p></section>';
  const lessons=(m.lessons||[]).map((l,i)=>'<details class="heat-lesson" id="'+anchor(l.id)+'"'+(i===0?' open':'')+'><summary><span>'+esc(l.id)+'</span><h2>'+esc(l.title)+'</h2></summary><div class="heat-lesson-body">'+paragraphs(l.text)+(l.workedExample?'<aside class="heat-example"><h3>'+t.example+'</h3><p>'+esc(l.workedExample.situation)+'</p><p><strong>'+esc(l.workedExample.action)+'</strong></p><p class="heat-reason">'+esc(l.workedExample.reason)+'</p></aside>':'')+'</div></details>').join('');
  const card=m.fieldCard?'<section class="heat-action-card"><h2>'+t.card+'</h2><p>'+t.cardHelp+'</p>'+m.fieldCard.map((f,i)=>'<label class="heat-label" for="heat-card-'+i+'">'+esc(f)+'</label><textarea id="heat-card-'+i+'" data-heat-note="card-'+slug+'-'+i+'" rows="2" maxlength="1500"></textarea>').join('')+'</section>':'';
- const content=m.lessons?(m.guided?renderGuided(m.guided,lang,slug):'')+(m.guided?'':'<section class="heat-scenario"><h2>'+t.scenario+'</h2><p>'+esc(m.scenario)+'</p></section>')+'<h2>'+t.outcomes+'</h2><ol class="heat-toc">'+m.lessons.map(l=>'<li>'+link('#'+anchor(l.id),l.title)+'</li>').join('')+'</ol>'+lessons+'<details class="heat-personal"><summary>'+(z?'个人参考记录（可选）':'Personal reference notes (optional)')+'</summary>'+card+'</details>':(m.guided?renderGuided(m.guided,lang,slug):'')+richBody(m.body);
+ const content=renderFoundation(m.foundation,lang)+(m.lessons?(m.guided?renderGuided(m.guided,lang,slug):'')+(m.guided?'':'<section class="heat-scenario"><h2>'+t.scenario+'</h2><p>'+esc(m.scenario)+'</p></section>')+'<h2>'+t.outcomes+'</h2><ol class="heat-toc">'+m.lessons.map(l=>'<li>'+link('#'+anchor(l.id),l.title)+'</li>').join('')+'</ol>'+lessons+'<details class="heat-personal"><summary>'+(z?'个人参考记录（可选）':'Personal reference notes (optional)')+'</summary>'+card+'</details>':(m.guided?renderGuided(m.guided,lang,slug):'')+richBody(m.body));
  return '<section class="heat-shell shell" data-heat-page="module">'+heading+'<div class="article-content heat-learning">'+content+'<p id="heat-storage" role="status"></p>'+nav(data,lang,slug,t)+'</div>'+sources(data,t)+'</section>';
 }
 export function initHeat({data,lang,slug='',view='',root=document}){
@@ -128,4 +128,9 @@ function initGuided({guided:g,lang,root,get,set,moduleId}){
 function renderPresentation(p){
  if(!p)return '';
  return '<section class="heat-presentation heat-presentation-'+esc(p.kind)+'"><h3>'+esc(p.title)+'</h3><div class="heat-material-cards">'+p.items.map((item,i)=>'<article><span>'+String(i+1).padStart(2,'0')+'</span><h4>'+esc(item.title)+'</h4>'+paragraphs(item.body)+'</article>').join('')+'</div></section>';
+}
+
+function renderFoundation(f,lang){
+ if(!f)return '';
+ return '<section class="heat-foundation" aria-labelledby="heat-foundation-heading"><h2 id="heat-foundation-heading">'+esc(f.title)+'</h2><div class="heat-material-cards">'+f.items.map(i=>'<article><h3>'+esc(i.term)+'</h3>'+paragraphs(i.meaning)+'<p class="heat-foundation-example"><strong>'+(lang==='zh'?'例如：':'For example: ')+'</strong>'+esc(i.example)+'</p></article>').join('')+'</div></section>';
 }

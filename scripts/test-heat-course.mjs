@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,restoreGuided,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-21.3');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-21.4');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));
@@ -51,3 +51,13 @@ console.log('HEAT_COURSE_PASS: bilingual 80 skills, 150 practice, 50 exam; gradi
 for(let i=0;i<11;i++)assert.deepEqual(courses[0].modules[i].guided.stages.map(s=>[s.id,s.decisions.map(d=>[d.id,d.lessonId,d.options.map(o=>o.supported)])]),courses[1].modules[i].guided.stages.map(s=>[s.id,s.decisions.map(d=>[d.id,d.lessonId,d.options.map(o=>o.supported)])]));
 
 for(const c of courses){assert.equal(c.storageVersion,'2026-12-21.2');assert.ok(!/教员带练|Instructor-led practice/.test(renderHeat({data:c,lang:c.lang,richBody:s=>s})));}
+
+for(const c of courses){
+ for(const m of c.modules){
+  assert.equal(m.foundation.items.length,2);
+  assert.ok(m.foundation.items.every(i=>i.term&&i.meaning&&i.example));
+  const html=renderHeat({data:c,lang:c.lang,slug:m.slug,richBody:s=>s});
+  assert.ok(html.indexOf('class="heat-foundation"')<html.indexOf('id="heat-guided"'),'Explain before asking for a decision');
+ }
+ assert.ok(!/改变暴露位置|外部暴露|完整接收链路|整条链路|first change your exposure|complete receiving chain/.test(JSON.stringify(c)));
+}

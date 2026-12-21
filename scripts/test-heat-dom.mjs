@@ -31,6 +31,8 @@ let courseSaved={};
 for(const module of zh.modules){
  w=mount(zh,module.slug,'',courseSaved);
  assert.equal(document.querySelectorAll('.heat-scene').length,module.guided.stages.length);
+ assert.equal(document.querySelectorAll('.heat-foundation article').length,2);
+ assert.ok(document.querySelector('.heat-foundation').compareDocumentPosition(document.querySelector('#heat-guided')) & w.Node.DOCUMENT_POSITION_FOLLOWING);
  const d=module.guided.stages[0].decisions[0],wrong=d.options.findIndex(o=>!o.supported);
  document.querySelector('[data-heat-decision="'+d.id+'"][data-choice="'+wrong+'"]').click();
  assert.ok(document.querySelector('#decision-feedback-'+d.id).textContent.includes(d.options[wrong].feedback));

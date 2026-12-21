@@ -9,7 +9,7 @@ for(let i=1;i<=48;i++){
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-21.3';
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-21.4';
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -50,6 +50,7 @@ try{
   await desktop.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
   await desktop.locator('#heat-guided').waitFor();
   assert.equal(await desktop.locator('.heat-facilitator,#heat-observer,.course-data-table').count(),0);
+  assert.equal(await desktop.locator('.heat-foundation article').count(),2);
   await desktop.locator('[data-heat-decision]:visible').first().click();
   assert.ok(await desktop.locator('.heat-choice-feedback:visible').first().isVisible());
   await desktop.locator('.heat-scene-nav [data-heat-stage="1"]').click();
