@@ -1,24 +1,25 @@
 {
-  "collectionRunId": "50676292349",
+  "collectionRunId": "50700129129",
   "trialId": null,
-  "collectionObservedAt": "2026-12-20T20:34:11.900686+00:00",
+  "collectionObservedAt": "2026-12-21T00:22:43.004102+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-20T20:47:27.056Z",
+  "generated": "2026-12-21T00:26:51.975Z",
   "cohort": "backlog",
   "page": 116,
-  "pages": 1773,
+  "pages": 1785,
   "queue": [
     {
-      "id": "f330a140f84bf03ad0fea16b",
-      "title": "At least two killed, eight injured in IED explosion outside Khairpur police station",
-      "discoveryUrl": "https://www.dawn.com/news/2051388/at-least-two-killed-eight-injured-in-ied-explosion-outside-khairpur-police-station",
-      "source": "DAWN",
+      "id": "afdef1cf22fa7661a816cdea",
+      "title": "Drone attack kills 6 Colombian soldiers in northeast - A News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTldFZzgwMVBMNUd6NVRrXzItMzBUd2M1ckloQWh5aXEtU0x6a2ZGUlB4OGNtSUVjZThtbHNKWUU2a2JPYVRVLTY2X3BVV1lSd19zYVB2djB0WVRlQWNiS0ZSZmg2YU5yNzlsT3RWX1p4bHY5M2RaeGR1cFdsMG5jc1ZDeEZRVUhnQXljR25KVW51N01NN3czcFJ3?oc=5",
+      "source": "A News",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051388/at-least-two-killed-eight-injured-in-ied-explosion-outside-khairpur-police-station",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTldFZzgwMVBMNUd6NVRrXzItMzBUd2M1ckloQWh5aXEtU0x6a2ZGUlB4OGNtSUVjZThtbHNKWUU2a2JPYVRVLTY2X3BVV1lSd19zYVB2djB0WVRlQWNiS0ZSZmg2YU5yNzlsT3RWX1p4bHY5M2RaeGR1cFdsMG5jc1ZDeEZRVUhnQXljR25KVW51N01NN3czcFJ3?oc=5"
       },
-      "published": "2026-12-15T08:52:16.000Z",
+      "published": "2026-12-13T16:27:44.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 40,
@@ -27,38 +28,42 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 9.007866666666667,
-        "focus": 0,
-        "sourceReliability": 6
+        "timeliness": 5.335754282407407,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "27754c0de7ee75cb1c669b6f"
       ]
     },
     {
-      "id": "65eab017408d64f50a93b047",
-      "title": "UN chief says Ukraine, Iran attacks broke international law",
-      "discoveryUrl": "https://www.dawn.com/news/2051324/un-chief-says-ukraine-iran-attacks-broke-international-law",
-      "source": "DAWN",
+      "id": "5d7c459f9d7087a9fb2bb8ae",
+      "title": "BLA Releases Video of ‘Economic Blockade’ on Trade Routes",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/bla-releases-video-of-economic-blockade-on-trade-routes/",
+      "source": "TBP",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2051324/un-chief-says-ukraine-iran-attacks-broke-international-law",
+        "url": "https://thebalochistanpost.net/2026/12/bla-releases-video-of-economic-blockade-on-trade-routes/",
         "method": "direct",
         "verified": false
       },
-      "published": "2026-12-15T03:35:22.000Z",
+      "published": "2026-12-13T16:25:01.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 40,
@@ -68,9 +73,9 @@
       "relevance": "review",
       "sourceGrade": {
         "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -78,72 +83,281 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 8.567727777777778,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 5.331981134259259,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": 5
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "d770edb88dd30d659f5afb53",
+      "title": "Separate drone attacks in Colombia kill 6 soldiers and wound 9 others - AP News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHpjMDlKY1o0NGExLVl0bTVUSzJPRE5RR2tPUXYyTUJjVlZRaWFLT051OUd4ckpnZGJrVmlsRHlrY1JEeHNnYXdWaHRYTTRiZ1Y2bG1zREEzS2hTRWlYdk1mN3E1VU0xZ25VdVBHSE5QUUk4cFhLOUpzNFdVSVFubFdXX2lhR21saXcySnNGMVp3S19OOWNr?oc=5",
+      "source": "AP News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHpjMDlKY1o0NGExLVl0bTVUSzJPRE5RR2tPUXYyTUJjVlZRaWFLT051OUd4ckpnZGJrVmlsRHlrY1JEeHNnYXdWaHRYTTRiZ1Y2bG1zREEzS2hTRWlYdk1mN3E1VU0xZ25VdVBHSE5QUUk4cFhLOUpzNFdVSVFubFdXX2lhR21saXcySnNGMVp3S19OOWNr?oc=5"
+      },
+      "published": "2026-12-13T16:01:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.299180208333333,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ],
-      "crossLanguageReviewIds": [
-        "3c05904b6ddc65cef9866efb",
-        "6296b66ea08c60e6e8b0bcd3",
-        "59bc79e9ea154543b8e74623",
-        "505874482f7679bc1a9b8fba",
-        "0d3da6136ad1191144cfbcc9",
-        "a5aa3be023252b04203458fd",
-        "a99d6f9c2bd6980468ee0fc5",
-        "f8c1b7565e480c8957982bef",
-        "705cf2736c05c26ab8b9ced6",
-        "d3716ff34299e62c3619dfe1",
-        "eb521e5f65c0109d343b7d77",
-        "c2886508baff04bb949f9b02",
-        "82d721a165805eb990c593cb",
-        "80903f66af106c19d09e4a00",
-        "2e53ccf73a2d1a3626b65984",
-        "005d71086e4a152c0c34e4fc",
-        "48ab7c1ec10301415166e111",
-        "73450ccf091ce34198c50e58",
-        "ccd6b30a15927580e9d9c6a9",
-        "79097ee5d5537c71b09b123f",
-        "22deee8f6e82a517fe6695cb",
-        "54c3442aed9c39e5282c45f9",
-        "9b6c1f4ed1bdbb3afe8b605d",
-        "697bc0590d052216ecd92fe4",
-        "efe585841b13cf39444228c0",
-        "0d86c8289dbe2f3e84dfa214",
-        "a8eaa33826192147a838dbcc",
-        "133eb69f280e8aa23bc804ee",
-        "88d10a7ca51853c9e37fe04a",
-        "0b1950c04e0d3e95bbb4b967",
-        "9b3c7f09deec9a2d3f5bd7fa",
-        "6ead2a25c2617cc171ba7944",
-        "6696f16e8f1d93437c4f197d",
-        "92fdf86fde6318e3c21610e0",
-        "8e57d59ab9c286ab6cb26886",
-        "107a19a53e94da2c4336bd30",
-        "9cead5f5d98f32521e3b6b51",
-        "51cef01ce71dcba14662f220",
-        "3bf575d8ae82cf1bfbe2bfad",
-        "60e828d8224350292b00b123",
-        "55e592b3aa05443ce4d4dd49",
-        "cff8f601707e2afcaa960c08",
-        "cbc28df2698c486f26f0a701",
-        "072948c813f0e94e72087c51",
-        "59faa76eef7af6096a5cf18b",
-        "7fe5645ae371318848e4b46d",
-        "63f8b48161481bef1c13a208",
-        "8bffa1f7d3ff6bd2eaa065fb",
-        "46eb8d24c77c9e668dc45f21",
-        "b4b7cbb1cfeca947288e6152",
-        "ac8e8313945cb826555be267",
-        "c34ced55d9b736bc0ecc62e8",
-        "7fd6fcee8b45cda2dd2e5597",
-        "0c31889fdf647558d3e59069",
-        "31580690ac7dbb4425a3a4ee",
-        "fa9354222b68864ecbf87f98"
+      "similarHeadlineIds": [
+        "88cfc4256d3dc6663fa0dcab"
+      ]
+    },
+    {
+      "id": "0b8932f5e2803d98571ccacc",
+      "title": "2 killed, 16 injured in Ukrainian drone attack on Belgorod region - A News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDRSdVBDLXRFb1RMcXF1LWRwNkgyZkd3U0djcDZ1VnJTWXBybm4zUkFyS1NyRk9kNVRuajdTQWtZUHprVEFGbGFuOWFGdWdERXFIdndGOHBReVltalhCa2d5bXFQVHltWEFZWWFYTTBkRktkcm4tdkhXZmE5bDRBa281TXREbVZoV1BPaVhWQnROaUh3clhoRzA1eWc0MlRmZUpfdEJrMjFVUQ?oc=5",
+      "source": "A News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDRSdVBDLXRFb1RMcXF1LWRwNkgyZkd3U0djcDZ1VnJTWXBybm4zUkFyS1NyRk9kNVRuajdTQWtZUHprVEFGbGFuOWFGdWdERXFIdndGOHBReVltalhCa2d5bXFQVHltWEFZWWFYTTBkRktkcm4tdkhXZmE5bDRBa281TXREbVZoV1BPaVhWQnROaUh3clhoRzA1eWc0MlRmZUpfdEJrMjFVUQ?oc=5"
+      },
+      "published": "2026-12-13T15:47:49.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.280314467592591,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "3d72de3210e0b1e2ede16669"
+      ],
+      "similarHeadlineIds": [
+        "3d72de3210e0b1e2ede16669"
+      ]
+    },
+    {
+      "id": "3d72de3210e0b1e2ede16669",
+      "title": "2 killed, 16 injured in Ukrainian drone attack on Belgorod region - A News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1BPVHRTbUlsVS1qekFqNDNPVGJZdXJRLTVwTmJXck5ySHZSUUpEaFNlTV9raXVzdzlJUExFaTlXMzJHbjBWeFF1b095UDRNUEhzSlN2d05kSnVMNmhDQzJIMmtVQW80LURCZG85YVZzZGlLaHhHOTU4ekJSMS02RC1EZjFVZEhtLVdyd0JNQ3h2ZGhKVjFlRF91UkQwVXpTb0JpZWJqRlJSeHhGQWtB?oc=5",
+      "source": "A News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1BPVHRTbUlsVS1qekFqNDNPVGJZdXJRLTVwTmJXck5ySHZSUUpEaFNlTV9raXVzdzlJUExFaTlXMzJHbjBWeFF1b095UDRNUEhzSlN2d05kSnVMNmhDQzJIMmtVQW80LURCZG85YVZzZGlLaHhHOTU4ekJSMS02RC1EZjFVZEhtLVdyd0JNQ3h2ZGhKVjFlRF91UkQwVXpTb0JpZWJqRlJSeHhGQWtB?oc=5"
+      },
+      "published": "2026-12-13T15:47:49.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.280314467592591,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "0b8932f5e2803d98571ccacc"
+      ],
+      "similarHeadlineIds": [
+        "0b8932f5e2803d98571ccacc"
+      ]
+    },
+    {
+      "id": "e72d2c46c0aac38a87d84b23",
+      "title": "哥伦比亚东北部无人机袭击致6名军人死亡 - 凤凰网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQXZQQkZRUDRHR2tBSzJKWlFOUHpfWWl4UDhqOHZJN0V3QlAxcHNoc0lITHFzMzRmN2cyS1BfMlU0c2h1U2RWWWo4eEk?oc=5",
+      "source": "凤凰网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vQXZQQkZRUDRHR2tBSzJKWlFOUHpfWWl4UDhqOHZJN0V3QlAxcHNoc0lITHFzMzRmN2cyS1BfMlU0c2h1U2RWWWo4eEk?oc=5"
+      },
+      "published": "2026-12-13T15:11:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.229990393518518,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "d53bf39ce3c6f1a28d01e288",
+      "title": "Drone attack in Colombia kills six soldiers — Anadolu Agency - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNOanBneWtBTEl6SnF5d2c5ZzNWTXkwckFKZVoybzM4VDZwOFVBZWN0emVYUG1hem9yRWM0UDhOUzgtZHRFalpFdHc1WlhFTnlZY2pzMWlLV1ZzY1Q2S3g3bTlNMmE3UnU5SVdiVV9NT2JlaWtKdkZIaDR2WWhiVUNrUU1NUjFxVEhRajc0RUVNbUw1RlhsWHl0dmVCZDRxV2VuNXRhd0RzT0E?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNOanBneWtBTEl6SnF5d2c5ZzNWTXkwckFKZVoybzM4VDZwOFVBZWN0emVYUG1hem9yRWM0UDhOUzgtZHRFalpFdHc1WlhFTnlZY2pzMWlLV1ZzY1Q2S3g3bTlNMmE3UnU5SVdiVV9NT2JlaWtKdkZIaDR2WWhiVUNrUU1NUjFxVEhRajc0RUVNbUw1RlhsWHl0dmVCZDRxV2VuNXRhd0RzT0E?oc=5"
+      },
+      "published": "2026-12-13T14:58:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.211772800925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8ad0f7c76f42537286ba5ef2",
+      "title": "Drone attack kills 6 Colombian soldiers in northeast - Anadolu Ajansı",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGtpMFhrOVlHQkpkSWMyVkJoNXg2V280bEdDd2xQa280dUlsZHZPZHlCTXRObkx3VjRWakhlYTJqX0kwMFhmd18yb000dmVFNDVoVG9ZcmpBMTdFUzh1eGI1amYwUzVwUllUN1Ffb0N1aGdZNFF2dXZKR3dvMHpDMW1NYS1Ha1FOOW1tYTFBLTNjSkFnbUluTGF3?oc=5",
+      "source": "Anadolu Ajansı",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGtpMFhrOVlHQkpkSWMyVkJoNXg2V280bEdDd2xQa280dUlsZHZPZHlCTXRObkx3VjRWakhlYTJqX0kwMFhmd18yb000dmVFNDVoVG9ZcmpBMTdFUzh1eGI1amYwUzVwUllUN1Ffb0N1aGdZNFF2dXZKR3dvMHpDMW1NYS1Ha1FOOW1tYTFBLTNjSkFnbUluTGF3?oc=5"
+      },
+      "published": "2026-12-13T14:50:25.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 5.2005922453703715,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
@@ -179,7 +393,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.482496296296297,
+        "timeliness": 5.177791319444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -221,7 +435,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.426825000000001,
+        "timeliness": 5.122120023148149,
         "focus": 10,
         "sourceReliability": null
       },
@@ -263,7 +477,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.421385185185185,
+        "timeliness": 5.116680208333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -305,7 +519,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.414625925925925,
+        "timeliness": 5.109920949074073,
         "focus": 10,
         "sourceReliability": null
       },
@@ -347,7 +561,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.413329629629629,
+        "timeliness": 5.108624652777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -389,7 +603,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.411292592592593,
+        "timeliness": 5.106587615740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -434,7 +648,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.409649074074075,
+        "timeliness": 5.104944097222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -476,7 +690,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.375158333333333,
+        "timeliness": 5.070453356481481,
         "focus": 10,
         "sourceReliability": null
       },
@@ -518,7 +732,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.356107407407407,
+        "timeliness": 5.051402430555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -560,7 +774,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.350482407407407,
+        "timeliness": 5.045777430555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -602,7 +816,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.314440740740741,
+        "timeliness": 5.009735763888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -644,7 +858,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 5.306385185185185,
+        "timeliness": 5.001680208333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -659,292 +873,6 @@
       "similarHeadlineIds": [
         "933a6b03d124cbcd114bdd3b",
         "1ee6e06ea170f6e9079db51b"
-      ]
-    },
-    {
-      "id": "933a6b03d124cbcd114bdd3b",
-      "title": "2 killed, 16 injured in Ukrainian drone attack on Belgorod region - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUNWMi01eDhEa1FpN3ByUDF1ZlI4YzVMeDNEZjBCa1lCaTZEOVl6ZzNsZVQ0MnNXZU9IZ050cHd3R0VLY1hsZG1HcUx5Z0RucUJvRF9xMkFJdDB4Q1QxeHgwaVhGelBuWEVhTG1jc1BldVpfcFd1bUY3b3VCdkNrWGcwWndicC1XMGplYkxhNmtqMktyckNXSVV0REJUOE1CcHU4Q0N0NTBEcXByQTlUbkd0ZVFOZ2c?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUNWMi01eDhEa1FpN3ByUDF1ZlI4YzVMeDNEZjBCa1lCaTZEOVl6ZzNsZVQ0MnNXZU9IZ050cHd3R0VLY1hsZG1HcUx5Z0RucUJvRF9xMkFJdDB4Q1QxeHgwaVhGelBuWEVhTG1jc1BldVpfcFd1bUY3b3VCdkNrWGcwWndicC1XMGplYkxhNmtqMktyckNXSVV0REJUOE1CcHU4Q0N0NTBEcXByQTlUbkd0ZVFOZ2c?oc=5"
-      },
-      "published": "2026-12-13T12:27:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.306385185185185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "877f9aecdb2b5875c9fdb14b",
-        "1ee6e06ea170f6e9079db51b"
-      ],
-      "similarHeadlineIds": [
-        "877f9aecdb2b5875c9fdb14b",
-        "1ee6e06ea170f6e9079db51b"
-      ]
-    },
-    {
-      "id": "1ee6e06ea170f6e9079db51b",
-      "title": "2 killed, 16 injured in Ukrainian drone attack on Belgorod region - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRi1jR3V0Xzk2LTFoVnVvNE1uMVRqVGJEYVZwS2JjVXEzYjJVS2Y3TG5IaU1HRk44MVVQSmt6U0RUQ0ZDRWpEcHp2WmxQQVctNmhma3FlMXNfSWFubE1QWkhJbEtmdWZYSmtKQlBBRnptTnI3eDBBYTlNcV9qME9wdmZ6Vzd1X0ZSa3hsdEpVVlFWeW1DVUxISkZUOWRDN1VvVVlQdEl3?oc=5",
-      "source": "Anadolu Ajansı",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRi1jR3V0Xzk2LTFoVnVvNE1uMVRqVGJEYVZwS2JjVXEzYjJVS2Y3TG5IaU1HRk44MVVQSmt6U0RUQ0ZDRWpEcHp2WmxQQVctNmhma3FlMXNfSWFubE1QWkhJbEtmdWZYSmtKQlBBRnptTnI3eDBBYTlNcV9qME9wdmZ6Vzd1X0ZSa3hsdEpVVlFWeW1DVUxISkZUOWRDN1VvVVlQdEl3?oc=5"
-      },
-      "published": "2026-12-13T12:26:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.305852777777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "877f9aecdb2b5875c9fdb14b",
-        "933a6b03d124cbcd114bdd3b"
-      ],
-      "similarHeadlineIds": [
-        "877f9aecdb2b5875c9fdb14b",
-        "933a6b03d124cbcd114bdd3b"
-      ]
-    },
-    {
-      "id": "cdf59798d1637fd9c0113c0f",
-      "title": "Six dead soldiers and four wounded in an attack with explosive drones in Colombia - Demócrata",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkhoeTg1cmp6MEhsemRtMHRHamtKQ0lURlBwZTNOS1ZUN2xmME1HT3hnSDR5M2J1SXVhOUNVbmdvRXJyQWNUdzJRSUZQRy1udTFJMnBvUUZ3TFozbEJJZHV1Z3RnU2pmWU5FQUgtZ05YemRjU0phN2xRYmQtTjVvZEhOODdqNEEzMUdDRGlRWU83ZDE3VFJ5bHFaQnJBY3dtdzI1RURmNWlFNnozNk5GcUJQN0hRX2ZCOHR4LU9pWWFkZ9IBxwFBVV95cUxNd1JOOU02TF9BN1FSZVMtX2QtamhjdEdOVWpubUNTUF9qMVVRYkdPLWtqT0FKeEtuWUgwWWplZk9qelc0S29GckVPd3hPUF9RRW53NFY3a2w4QVR3b2g0aFh2Z3lqd0V0VWgwYVpPbHF5YklRcE9IYkxFSEE3UW5FS3VwckNxNGVlYWFWanBabXljSDc0QXZnWHRKNmxJME10NmgydGYzNGdmb3lwQ3laTkJXS1VEby1ZMExyaGI1bHVUbVRtdVdN?oc=5",
-      "source": "Demócrata",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkhoeTg1cmp6MEhsemRtMHRHamtKQ0lURlBwZTNOS1ZUN2xmME1HT3hnSDR5M2J1SXVhOUNVbmdvRXJyQWNUdzJRSUZQRy1udTFJMnBvUUZ3TFozbEJJZHV1Z3RnU2pmWU5FQUgtZ05YemRjU0phN2xRYmQtTjVvZEhOODdqNEEzMUdDRGlRWU83ZDE3VFJ5bHFaQnJBY3dtdzI1RURmNWlFNnozNk5GcUJQN0hRX2ZCOHR4LU9pWWFkZ9IBxwFBVV95cUxNd1JOOU02TF9BN1FSZVMtX2QtamhjdEdOVWpubUNTUF9qMVVRYkdPLWtqT0FKeEtuWUgwWWplZk9qelc0S29GckVPd3hPUF9RRW53NFY3a2w4QVR3b2g0aFh2Z3lqd0V0VWgwYVpPbHF5YklRcE9IYkxFSEE3UW5FS3VwckNxNGVlYWFWanBabXljSDc0QXZnWHRKNmxJME10NmgydGYzNGdmb3lwQ3laTkJXS1VEby1ZMExyaGI1bHVUbVRtdVdN?oc=5"
-      },
-      "published": "2026-12-13T12:16:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.291431481481482,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "ef0de913e8e61f9864a0734a"
-      ],
-      "similarHeadlineIds": [
-        "ef0de913e8e61f9864a0734a"
-      ]
-    },
-    {
-      "id": "ef0de913e8e61f9864a0734a",
-      "title": "Six dead soldiers and four wounded in an attack with explosive drones in Colombia - Demócrata",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1JOOU02TF9BN1FSZVMtX2QtamhjdEdOVWpubUNTUF9qMVVRYkdPLWtqT0FKeEtuWUgwWWplZk9qelc0S29GckVPd3hPUF9RRW53NFY3a2w4QVR3b2g0aFh2Z3lqd0V0VWgwYVpPbHF5YklRcE9IYkxFSEE3UW5FS3VwckNxNGVlYWFWanBabXljSDc0QXZnWHRKNmxJME10NmgydGYzNGdmb3lwQ3laTkJXS1VEby1ZMExyaGI1bHVUbVRtdVdN0gHHAUFVX3lxTE13Uk45TTZMX0E3UVJlUy1fZC1qaGN0R05Vam5tQ1NQX2oxVVFiR08ta2pPQUp4S25ZSDBZamVmT2p6VzRLb0ZyRU93eE9QX1FFbnc0VjdrbDhBVHdvaDRoWHZneWp3RXRVaDBhWk9scXliSVFwT0hiTEVIQTdRbkVLdXByQ3E0ZWVhYVZqcFpteWNINzRBdmdYdEo2bEkwTXQ2aDJ0ZjM0Z2ZveXBDeVpOQldLVURvLVkwTHJoYjVsdVRtVG11V00?oc=5",
-      "source": "Demócrata",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1JOOU02TF9BN1FSZVMtX2QtamhjdEdOVWpubUNTUF9qMVVRYkdPLWtqT0FKeEtuWUgwWWplZk9qelc0S29GckVPd3hPUF9RRW53NFY3a2w4QVR3b2g0aFh2Z3lqd0V0VWgwYVpPbHF5YklRcE9IYkxFSEE3UW5FS3VwckNxNGVlYWFWanBabXljSDc0QXZnWHRKNmxJME10NmgydGYzNGdmb3lwQ3laTkJXS1VEby1ZMExyaGI1bHVUbVRtdVdN0gHHAUFVX3lxTE13Uk45TTZMX0E3UVJlUy1fZC1qaGN0R05Vam5tQ1NQX2oxVVFiR08ta2pPQUp4S25ZSDBZamVmT2p6VzRLb0ZyRU93eE9QX1FFbnc0VjdrbDhBVHdvaDRoWHZneWp3RXRVaDBhWk9scXliSVFwT0hiTEVIQTdRbkVLdXByQ3E0ZWVhYVZqcFpteWNINzRBdmdYdEo2bEkwTXQ2aDJ0ZjM0Z2ZveXBDeVpOQldLVURvLVkwTHJoYjVsdVRtVG11V00?oc=5"
-      },
-      "published": "2026-12-13T12:16:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 5.291431481481482,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "cdf59798d1637fd9c0113c0f"
-      ],
-      "similarHeadlineIds": [
-        "cdf59798d1637fd9c0113c0f"
-      ]
-    },
-    {
-      "id": "86737294d69edae717695107",
-      "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port - The Express Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFpDYldKd0pBeWk3c2lRWktJSXZIU3E3SkNPelJOaXI0NkkwZ0U1TjFLcWRnZTFwVU9hQndWRE44VElBVjZRWmZWUkM5LWVZcktCbDA5UENfbHpJNFJ4RnRGNUtwaUsyQWhwSUNDQWc2SmVLQW1RY01hRTJZMHQwRE1scDlEWDJuaVRmbFdGZ0VJanlSdkJZU2JzNlUtZGt6UmRVcUtSZmlCdEd0aVFnR3B5aWdrRDVPdVE?oc=5",
-      "source": "The Express Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFpDYldKd0pBeWk3c2lRWktJSXZIU3E3SkNPelJOaXI0NkkwZ0U1TjFLcWRnZTFwVU9hQndWRE44VElBVjZRWmZWUkM5LWVZcktCbDA5UENfbHpJNFJ4RnRGNUtwaUsyQWhwSUNDQWc2SmVLQW1RY01hRTJZMHQwRE1scDlEWDJuaVRmbFdGZ0VJanlSdkJZU2JzNlUtZGt6UmRVcUtSZmlCdEd0aVFnR3B5aWdrRDVPdVE?oc=5"
-      },
-      "published": "2026-12-13T11:17:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 5.209741666666666,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "eea579bb9d5e8e060c43a5e4"
-      ],
-      "similarHeadlineIds": [
-        "eea579bb9d5e8e060c43a5e4"
-      ]
-    },
-    {
-      "id": "2196db527be380642de29655",
-      "title": "Houthis Claim Five Attacks on Saudi Pipeline, Jeddah Port, Riyadh - The Defense Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOW8xRWxBdjJwbjQwbnVwOEtNLVFSaVFOTDVTNTRaV19UYWRVOFc0eFZTYzNtQkxIZ2JqdFpTbm5VWWV6QXlkN01RYVgzanVsSkg2eWdrVmtLOVhqY3pEQTV3Mnp6T3lEZjhvV2U2Z1ItbXJpUjBFQWhMem1GaXFuVHRTWF9rbTA2YW5MMjdkaV8tZ3ZpWklnMnRyN3VPMjQ2bkJoMA?oc=5",
-      "source": "The Defense Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOW8xRWxBdjJwbjQwbnVwOEtNLVFSaVFOTDVTNTRaV19UYWRVOFc0eFZTYzNtQkxIZ2JqdFpTbm5VWWV6QXlkN01RYVgzanVsSkg2eWdrVmtLOVhqY3pEQTV3Mnp6T3lEZjhvV2U2Z1ItbXJpUjBFQWhMem1GaXFuVHRTWF9rbTA2YW5MMjdkaV8tZ3ZpWklnMnRyN3VPMjQ2bkJoMA?oc=5"
-      },
-      "published": "2026-12-13T11:14:02.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 5.204764814814816,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]

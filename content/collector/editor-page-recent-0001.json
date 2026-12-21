@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "50676292349",
+  "collectionRunId": "50700129129",
   "trialId": null,
-  "collectionObservedAt": "2026-12-20T20:34:11.900686+00:00",
+  "collectionObservedAt": "2026-12-21T00:22:43.004102+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-20T20:47:27.056Z",
+  "generated": "2026-12-21T00:26:51.975Z",
   "cohort": "recent",
   "page": 1,
-  "pages": 48,
+  "pages": 52,
   "queue": [
     {
       "id": "669a1b0f686219e42cdb0884",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 18.884741666666667,
+        "timeliness": 18.580036689814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,13 +83,109 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.363098148148147,
+        "timeliness": 18.058393171296295,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "2ab667498903b199d8a455a9",
+      "title": "Houthis strike Saudi LPG facility, claim attacks on Jeddah port, oil pipeline - The News Pakistan",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVBDM3dFdEhEZ2JPWmVKZHdIYm1UOUpLV1JrUl9QaDdzSGVXVTVDd0FsNVlUSmNsamxpczJnMVVtVDVXakEtc3psNGE2ZzEzN2NLazhSWThaUk52Tnk4WXMwaDNDNFVPQXlOSnVKQS1xempDYWtCM2xka19ObmFzeFlSOHFXdFQ4YWFXOVZIZWFsOVVhQlVqRU5IcUNnN3Q2cmthSTNXbmYtRVBya0J4dm53?oc=5",
+      "source": "The News Pakistan",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVBDM3dFdEhEZ2JPWmVKZHdIYm1UOUpLV1JrUl9QaDdzSGVXVTVDd0FsNVlUSmNsamxpczJnMVVtVDVXakEtc3psNGE2ZzEzN2NLazhSWThaUk52Tnk4WXMwaDNDNFVPQXlOSnVKQS1xempDYWtCM2xka19ObmFzeFlSOHFXdFQ4YWFXOVZIZWFsOVVhQlVqRU5IcUNnN3Q2cmthSTNXbmYtRVBya0J4dm53?oc=5"
+      },
+      "published": "2026-12-20T23:28:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 19.920569097222224,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "f9819c1fd480e1f5dd8d0953",
+        "bba5ca2acff3e6bcf4c62512",
+        "257ed83f1f0b5148c45874ee",
+        "12bd3f847adaff3c8995abad",
+        "8c4b5f452bf6a86667d9aba8",
+        "495dcdf83a856b2c9cc4d842",
+        "1d224332bb58ea7421cb7166",
+        "5028159b61a72c3a643cf33c"
+      ]
+    },
+    {
+      "id": "fe9532fedd64307ff588b0d3",
+      "title": "Palestinian killed, three injured in Israeli drone strike on grocery store in central Gaza - WAFA Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XS0VYc3N4LWxrUjJBdmRPR0V5U0dSdEF2dkdHenFxdHVJXzhCTThLR0t0RFJobU5QYi1Zb3VIR1daOVh4UlZ0WGpIU05yOUhwWEk1aG1WSQ?oc=5",
+      "source": "WAFA Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XS0VYc3N4LWxrUjJBdmRPR0V5U0dSdEF2dkdHenFxdHVJXzhCTThLR0t0RFJobU5QYi1Zb3VIR1daOVh4UlZ0WGpIU05yOUhwWEk1aG1WSQ?oc=5"
+      },
+      "published": "2026-12-20T20:34:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.677907060185184,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -125,7 +221,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.939487037037036,
+        "timeliness": 19.634782060185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -168,7 +264,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.85779722222222,
+        "timeliness": 19.55309224537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -192,7 +288,7 @@
       "published": "2026-12-20T18:04:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -211,7 +307,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.774903703703703,
+        "timeliness": 19.47019872685185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -238,7 +334,7 @@
       "published": "2026-12-20T18:04:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -257,7 +353,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.774903703703703,
+        "timeliness": 19.47019872685185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -284,7 +380,7 @@
       "published": "2026-12-20T18:04:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -303,7 +399,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.774903703703703,
+        "timeliness": 19.47019872685185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -327,7 +423,7 @@
       "published": "2026-12-20T17:59:33.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -346,7 +442,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.76798240740741,
+        "timeliness": 19.463277430555557,
         "focus": 10,
         "sourceReliability": null
       },
@@ -370,7 +466,7 @@
       "published": "2026-12-20T16:48:23.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -389,7 +485,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.669139814814816,
+        "timeliness": 19.364434837962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -413,7 +509,7 @@
       "published": "2026-12-20T15:25:28.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -432,7 +528,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.553977777777778,
+        "timeliness": 19.249272800925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -475,7 +571,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.49395462962963,
+        "timeliness": 19.18924965277778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -491,6 +587,7 @@
         "bb1159dbf119d6670ad45162",
         "22068f4bb1251fdb85f1b053",
         "5e5d81dbef67085ba3d66a2b",
+        "00b8f9122dbc8c1c19ec8d40",
         "624f0fdb1929bfb810307767",
         "6e28051c2964a00c8b715f7e",
         "801eafa8b6f672090ecf04c0",
@@ -540,7 +637,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.45034351851852,
+        "timeliness": 19.145638541666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -556,6 +653,7 @@
         "a5aa36e306783c1b009710d1",
         "22068f4bb1251fdb85f1b053",
         "5e5d81dbef67085ba3d66a2b",
+        "00b8f9122dbc8c1c19ec8d40",
         "624f0fdb1929bfb810307767",
         "6e28051c2964a00c8b715f7e",
         "801eafa8b6f672090ecf04c0",
@@ -605,7 +703,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.41471851851852,
+        "timeliness": 19.110013541666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -618,6 +716,7 @@
         "a5aa36e306783c1b009710d1",
         "bb1159dbf119d6670ad45162",
         "5e5d81dbef67085ba3d66a2b",
+        "00b8f9122dbc8c1c19ec8d40",
         "624f0fdb1929bfb810307767",
         "6e28051c2964a00c8b715f7e",
         "801eafa8b6f672090ecf04c0",
@@ -667,7 +766,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.288653703703705,
+        "timeliness": 18.983948726851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -710,7 +809,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.221593518518517,
+        "timeliness": 18.916888541666665,
         "focus": 10,
         "sourceReliability": null
       },
@@ -753,7 +852,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.098607407407407,
+        "timeliness": 18.793902430555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -796,7 +895,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.953769444444443,
+        "timeliness": 18.64906446759259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -809,6 +908,7 @@
         "a5aa36e306783c1b009710d1",
         "bb1159dbf119d6670ad45162",
         "22068f4bb1251fdb85f1b053",
+        "00b8f9122dbc8c1c19ec8d40",
         "624f0fdb1929bfb810307767",
         "6e28051c2964a00c8b715f7e",
         "801eafa8b6f672090ecf04c0",
@@ -858,7 +958,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.905875925925926,
+        "timeliness": 18.601170949074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -872,98 +972,6 @@
       ],
       "similarHeadlineIds": [
         "9c554faafc863f6db6e598cf"
-      ]
-    },
-    {
-      "id": "9c554faafc863f6db6e598cf",
-      "title": "Houthi drone strikes Khazeen gas facility in Jeddah as Saudi Arabia vows firm response - Business Upturn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM25OenNJZ1ZCSHh2RjJyRTFGRy1XWXpvWTI0OUNxc2UxX2FxWEE5WWJ4dGRhRC1NMXVxWHBXWGo4ZVNCeEFGRFd4cmVnRV9DZUNscjJSUmwtdF9SeHczWV83eWhDN2p3eXhoR0tNSndET081ZVVBX2huSG9LUTNpMjRtLWhHQW95SzRnMjZBLVB4ZWFaaG9vNFJ5TXh0cUF6VV9DcG8xOGlyYjd0eWhzVHdGRUZmZU44WFRicWlKZ2g0Z1EzRm1zb0NOMHRkb1F4Q1VqQ1hhbmM1QQ?oc=5",
-      "source": "Business Upturn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM25OenNJZ1ZCSHh2RjJyRTFGRy1XWXpvWTI0OUNxc2UxX2FxWEE5WWJ4dGRhRC1NMXVxWHBXWGo4ZVNCeEFGRFd4cmVnRV9DZUNscjJSUmwtdF9SeHczWV83eWhDN2p3eXhoR0tNSndET081ZVVBX2huSG9LUTNpMjRtLWhHQW95SzRnMjZBLVB4ZWFaaG9vNFJ5TXh0cUF6VV9DcG8xOGlyYjd0eWhzVHdGRUZmZU44WFRicWlKZ2g0Z1EzRm1zb0NOMHRkb1F4Q1VqQ1hhbmM1QQ?oc=5"
-      },
-      "published": "2026-12-20T07:38:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 69,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 18.905875925925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "4f7cbb556b3e1ebf47742abe"
-      ],
-      "similarHeadlineIds": [
-        "4f7cbb556b3e1ebf47742abe"
-      ]
-    },
-    {
-      "id": "32cec7df7a5dc367102d13ab",
-      "title": "Israeli drone strike kills two in southern Lebanon amid escalating attacks - ABNA English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTB5d0VKMHdfUU90WXVGOGdOS0gtY2h3WERUZTl2LXZwSGZvb0Q5eXdiS2QtRWVGX1RwRzVTaHAtQVczZzNSNWZ5b2tpQTNvSGl0MjVCb1ZTd3l4OGRsX1h1LTlacTRWb3JZdjFHZTdfTGQ1VkxTRDRfYm1OMDZ5OXg5WGgzM05EMW16Y29kZFEtU0s3bkwybkhmQ1JlQTFhSUJ3?oc=5",
-      "source": "ABNA English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTB5d0VKMHdfUU90WXVGOGdOS0gtY2h3WERUZTl2LXZwSGZvb0Q5eXdiS2QtRWVGX1RwRzVTaHAtQVczZzNSNWZ5b2tpQTNvSGl0MjVCb1ZTd3l4OGRsX1h1LTlacTRWb3JZdjFHZTdfTGQ1VkxTRDRfYm1OMDZ5OXg5WGgzM05EMW16Y29kZFEtU0s3bkwybkhmQ1JlQTFhSUJ3?oc=5"
-      },
-      "published": "2026-12-20T07:18:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 69,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 18.87694074074074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]
