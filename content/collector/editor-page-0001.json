@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "51000331463",
+  "collectionRunId": "51099697506",
   "trialId": null,
-  "collectionObservedAt": "2026-12-22T07:30:10.859223+00:00",
+  "collectionObservedAt": "2026-12-22T15:47:45.303180+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T11:25:11.226Z",
+  "generated": "2026-12-22T15:53:14.197Z",
   "page": 1,
-  "pages": 2157,
+  "pages": 2201,
   "queue": [
     {
       "id": "f9819c1fd480e1f5dd8d0953",
@@ -21,7 +21,7 @@
       "published": "2026-12-19T08:00:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 84,
+      "score": 83,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 13.716138796296296,
+        "timeliness": 13.343967384259258,
         "focus": 15,
         "sourceReliability": null
       },
@@ -62,8 +62,8 @@
         "6ed6d6ee2b1ab127081f00df",
         "a4e9d2d57d61731e5b1c518a",
         "1eb09dbb405bbf7658e82ba0",
-        "257ed83f1f0b5148c45874ee",
         "12bd3f847adaff3c8995abad",
+        "257ed83f1f0b5148c45874ee",
         "baf67b7990d4864548f78e24",
         "be26fcce6b2f687628644672",
         "bc0a8317d53a943206edcc34",
@@ -109,7 +109,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.95535175925926,
+        "timeliness": 16.58318034722222,
         "focus": 15,
         "sourceReliability": null
       },
@@ -120,12 +120,14 @@
       ],
       "crossLanguageReviewIds": [
         "f9819c1fd480e1f5dd8d0953",
+        "cfd049332542356cb2d31780",
         "6ac0004e68a8954fa23c233b",
         "a920cd8746d3d38197ccde23",
         "f7675141e571a616c170cbc3",
         "085eeeb6a0ecefbd930a9478",
         "1d89219527f4df5b722dffc0",
         "d7d880b31334a8fec04d2495",
+        "dbf4f136898d07881dc81282",
         "faba4f20d57f39d7485985c7",
         "7e41f8e6b9d5dddd36363a39",
         "b0a787fbdd9410133ace1703",
@@ -140,12 +142,15 @@
         "bba5ca2acff3e6bcf4c62512",
         "d93dd58dd6c425de29668246",
         "94f435d8ccf0a2b555e847ca",
+        "09bb8d45fbc6b0ec440818a5",
         "b61d3561b2acc10d445e8ea4",
         "158c250196d8335b585077b7",
         "a057452211d6ca957312453e",
         "f6bdb9733e8f537a69827468",
         "ff3ca80b27bc16cdf4f336c5",
         "2ab667498903b199d8a455a9",
+        "5010e939e8ab294092414a86",
+        "fa16e300c8f365b72252ad8a",
         "368828b4d17defce8199caeb",
         "fae96f4cb56024d666dc9377",
         "f7741a4f6fe089de3af367ca",
@@ -160,8 +165,9 @@
         "a4e9d2d57d61731e5b1c518a",
         "24a896ad1859b336f89f4df5",
         "1eb09dbb405bbf7658e82ba0",
-        "257ed83f1f0b5148c45874ee",
         "12bd3f847adaff3c8995abad",
+        "257ed83f1f0b5148c45874ee",
+        "424e8d287511489c15795715",
         "b1298f3f0ea5cf30184101c1",
         "83fbc22c853ba9b3c092bd9b",
         "1d224332bb58ea7421cb7166",
@@ -201,7 +207,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 12.360722129629629,
+        "timeliness": 11.988550717592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -225,49 +231,6 @@
       "published": "2026-12-18T07:53:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 77,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 11.707157314814815,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "f384a6254bd50883e678b53c",
-      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - The Week",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWdIB4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWQ?oc=5",
-      "source": "The Week",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWdIB4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWQ?oc=5"
-      },
-      "published": "2026-12-17T20:15:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
       "score": 76,
       "priority": "P0",
       "priorityOverride": true,
@@ -287,7 +250,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 10.737157314814814,
+        "timeliness": 11.334985902777778,
         "focus": 10,
         "sourceReliability": null
       },
@@ -295,153 +258,6 @@
         "personnel-security",
         "industry",
         "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "f495db05716118a6f25999e1",
-        "6e13ecac7606bb9a0e52dbfa",
-        "d0136740653bae14dd3e8ffb"
-      ]
-    },
-    {
-      "id": "6e13ecac7606bb9a0e52dbfa",
-      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - Toronto Star",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX01hNEZHanFrUF9hMGxvcE53ZkRJVEJjNWRnR290aXVWX2ZVV21XdmUtNHUtMzltWEEzN3U0Q05KNEpGS2xTaFRUS0w1WXBaTlJabXVLXzgzalJLOUdhZ1ZFbUV4Y19makVtb3h0TXF1SUNURVZVcU91dFlfeGVVT3RJRENURXZQNzdWVU1TSlE1ZlJGLUxySmZpOGVRYUlDay0zNk9MamhfVkFQcnNzbjBpUEZmSlN6cW5PX2xmWGdKWnlZeG02b3MwQnVsazhqNnE0SzhDNFFFQzhVS1doc1pTTzRPb3FmdEdiWE56OGxGU1NwWnNuSF9zUTV6QQ?oc=5",
-      "source": "Toronto Star",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX01hNEZHanFrUF9hMGxvcE53ZkRJVEJjNWRnR290aXVWX2ZVV21XdmUtNHUtMzltWEEzN3U0Q05KNEpGS2xTaFRUS0w1WXBaTlJabXVLXzgzalJLOUdhZ1ZFbUV4Y19makVtb3h0TXF1SUNURVZVcU91dFlfeGVVT3RJRENURXZQNzdWVU1TSlE1ZlJGLUxySmZpOGVRYUlDay0zNk9MamhfVkFQcnNzbjBpUEZmSlN6cW5PX2xmWGdKWnlZeG02b3MwQnVsazhqNnE0SzhDNFFFQzhVS1doc1pTTzRPb3FmdEdiWE56OGxGU1NwWnNuSF9zUTV6QQ?oc=5"
-      },
-      "published": "2026-12-17T19:53:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 76,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 10.706925833333333,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "f384a6254bd50883e678b53c",
-        "d0136740653bae14dd3e8ffb"
-      ]
-    },
-    {
-      "id": "f495db05716118a6f25999e1",
-      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - Oskaloosa Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUFQ4QUx4RVloYTNRb1VzWHRlaHAyd1VXdjJpNG9Ka3lOQlpoaHV3YWk5VjltelhiUC1VZlQwS2pkUWw4WWxLMnoyZnFjNmNKYVZTYzVWUk00WVNNQmMwU2luOFJPRHFrb21Ic1B3bDUzYUhYVGZQbWVnLUdlY3pjNk1fZGdvQlphaXN6dnc1V1RMbnJNcVF6UC1faUQwclZkWXl5SVdJUVpwZnYwX0tUb0swV25fWjVON0FxeWpzajZvUEhEekpNbGVxVlhXVlZ6NnZWU042T296VE4zOTBlREZaaEdHRG1kbndSTXhZbGFpSFpWSFN5dFA2Q2NEeHBuZ1E?oc=5",
-      "source": "Oskaloosa Herald",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUFQ4QUx4RVloYTNRb1VzWHRlaHAyd1VXdjJpNG9Ka3lOQlpoaHV3YWk5VjltelhiUC1VZlQwS2pkUWw4WWxLMnoyZnFjNmNKYVZTYzVWUk00WVNNQmMwU2luOFJPRHFrb21Ic1B3bDUzYUhYVGZQbWVnLUdlY3pjNk1fZGdvQlphaXN6dnc1V1RMbnJNcVF6UC1faUQwclZkWXl5SVdJUVpwZnYwX0tUb0swV25fWjVON0FxeWpzajZvUEhEekpNbGVxVlhXVlZ6NnZWU042T296VE4zOTBlREZaaEdHRG1kbndSTXhZbGFpSFpWSFN5dFA2Q2NEeHBuZ1E?oc=5"
-      },
-      "published": "2026-12-17T19:52:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 76,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 10.705768425925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "f384a6254bd50883e678b53c",
-        "d0136740653bae14dd3e8ffb"
-      ]
-    },
-    {
-      "id": "d0136740653bae14dd3e8ffb",
-      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - AP News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGFTVndhWk02ZEYzR2hBc09aRlhaaUNPRWZRc2ZQYzlWVXdOQmdMT1JyR0l2RjRRakhLY282bE9haW8yT2k5cVdERm5TdmRYWnF6YWxjZ0t3T2lwSnRuNWNYOVUxUGFQV2dnRXZyRTZjTW5uaFR5anZ2d1JpMFlmUTdfNjY2V1ZXNkMwYTdTakdqTHNlZTljU1VnM25Ha0g1aXJzUA?oc=5",
-      "source": "AP News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGFTVndhWk02ZEYzR2hBc09aRlhaaUNPRWZRc2ZQYzlWVXdOQmdMT1JyR0l2RjRRakhLY282bE9haW8yT2k5cVdERm5TdmRYWnF6YWxjZ0t3T2lwSnRuNWNYOVUxUGFQV2dnRXZyRTZjTW5uaFR5anZ2d1JpMFlmUTdfNjY2V1ZXNkMwYTdTakdqTHNlZTljU1VnM25Ha0g1aXJzUA?oc=5"
-      },
-      "published": "2026-12-17T19:52:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 76,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 10.705027685185184,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "6e13ecac7606bb9a0e52dbfa",
-        "f384a6254bd50883e678b53c",
-        "f495db05716118a6f25999e1"
       ]
     },
     {
@@ -491,17 +307,17 @@
       ]
     },
     {
-      "id": "27960f5181ef0a25941d6117",
-      "title": "Algeria receives six Chinese nationals kidnapped by terrorist group in Mali - وكالة الأنباء الجزائرية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUtKSlNxZjlzeTBaa1AwN2k4bzkyREVpWldnVnJ1b1JRNVM3OFQyemlaamFqaXpseVdXQUdtdkFsSW5RelpVUGdvbGRpejd0aDNwOHlSV0lBU3ZvcGNWVzFleENNMDM4NHh6SEw5SXk2SWJhQXlqc01Iak9VdklNUFcyVFVGNlJnaHAzX2FsY1NwYUlNYkhDbm40elQ1MGtiOUpDOXUzZ0dRWDhqWmFyZVVXLWlGdk00VlRvM01DOWNmX1FDZ000?oc=5",
-      "source": "وكالة الأنباء الجزائرية",
+      "id": "1cf57c1fdf0bf657c1946802",
+      "title": "Algeria says six Chinese nationals freed after Mali kidnapping - GhanaWeb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXZadXFxSFpVdXNYdldfM1RZMFlRSnZDV0hlWUU0WFkyRGhaM2FYcDF1UXJRX1VqYmN3NnlERTQ2bGE0c3hmUGc0NVNnZDhjbUJHbDZqMG0tdE9hU25UdE42QkFnZTVPOUkwaWpjSGNRWE4yLVpPT01GVk9majRBdlZjWXZNc1pLZGE1WVpuXzhyVFZyV2xNcFFOMklvLVNuZ05zbTBiRTRhRXFUR1hfLTlqUDNlRkdxTXZ4VmZjem5HZnY2?oc=5",
+      "source": "GhanaWeb",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUtKSlNxZjlzeTBaa1AwN2k4bzkyREVpWldnVnJ1b1JRNVM3OFQyemlaamFqaXpseVdXQUdtdkFsSW5RelpVUGdvbGRpejd0aDNwOHlSV0lBU3ZvcGNWVzFleENNMDM4NHh6SEw5SXk2SWJhQXlqc01Iak9VdklNUFcyVFVGNlJnaHAzX2FsY1NwYUlNYkhDbm40elQ1MGtiOUpDOXUzZ0dRWDhqWmFyZVVXLWlGdk00VlRvM01DOWNmX1FDZ000?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXZadXFxSFpVdXNYdldfM1RZMFlRSnZDV0hlWUU0WFkyRGhaM2FYcDF1UXJRX1VqYmN3NnlERTQ2bGE0c3hmUGc0NVNnZDhjbUJHbDZqMG0tdE9hU25UdE42QkFnZTVPOUkwaWpjSGNRWE4yLVpPT01GVk9majRBdlZjWXZNc1pLZGE1WVpuXzhyVFZyV2xNcFFOMklvLVNuZ05zbTBiRTRhRXFUR1hfLTlqUDNlRkdxTXZ4VmZjem5HZnY2?oc=5"
       },
-      "published": "2026-12-22T07:05:00.000Z",
+      "published": "2026-12-22T11:22:54.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 75,
@@ -523,13 +339,252 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.639749907407406,
+        "timeliness": 19.625772939814816,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "chinese-interest"
+      ],
+      "possibleDuplicateIds": [
+        "94f8384cd9655fcb9f89d047"
+      ],
+      "similarHeadlineIds": [
+        "94f8384cd9655fcb9f89d047",
+        "51e50fe3b3c7430569a90598"
+      ]
+    },
+    {
+      "id": "7bd1d476824c7c795cdd48aa",
+      "title": "Algeria Frees Six Chinese Nationals Held Hostage for More Than a Year in Mali - Modern Ghana",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWJCUHpnY3B0SkR2aWpwUEhiRF85X280VWRUTThKZ1pMVmlDN0pNdGppcmR4dmdlV3VsUGxGQ2VpN2ZSTjQ5UmY1ZTUtVHZVZWd5azFGZGphMjNybDRfT0hUR3R2M2J3MlBneXFRLVRvbEpnTlIyNk5LZkhSNldrRllGLWUwQkVwSHZHWTVpeURwNU51TTRQVTZR0gGYAUFVX3lxTE4teE9zRXNYYkJyYWZjTWstTWcxYjJWa1k1UGJiT0hMVFNOZmdETVJjanlSUkpFdEtxQ1pKaVRkdXpiRlV0bENEMUJORXB3Vm1WNzlmMVplWTluLXZqX2pHazMyZjlkT2ZTeXQzNDFOVHZ2LVBYblZraldzNUpKM1BDR21QdFRCYUk5UG11MUVYejh4X2ZwZ0tC?oc=5",
+      "source": "Modern Ghana",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWJCUHpnY3B0SkR2aWpwUEhiRF85X280VWRUTThKZ1pMVmlDN0pNdGppcmR4dmdlV3VsUGxGQ2VpN2ZSTjQ5UmY1ZTUtVHZVZWd5azFGZGphMjNybDRfT0hUR3R2M2J3MlBneXFRLVRvbEpnTlIyNk5LZkhSNldrRllGLWUwQkVwSHZHWTVpeURwNU51TTRQVTZR0gGYAUFVX3lxTE4teE9zRXNYYkJyYWZjTWstTWcxYjJWa1k1UGJiT0hMVFNOZmdETVJjanlSUkpFdEtxQ1pKaVRkdXpiRlV0bENEMUJORXB3Vm1WNzlmMVplWTluLXZqX2pHazMyZjlkT2ZTeXQzNDFOVHZ2LVBYblZraldzNUpKM1BDR21QdFRCYUk5UG11MUVYejh4X2ZwZ0tC?oc=5"
+      },
+      "published": "2026-12-22T10:38:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 19.563411828703703,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "f384a6254bd50883e678b53c",
+      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - The Week",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWdIB4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWQ?oc=5",
+      "source": "The Week",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWdIB4AFBVV95cUxNQk53SHljQmhUcTlPUHRPNkZSb2dFZ0YtdWNVZjg2c0c3MWV6cGNvUmFFSy1rNDNoZ0xwbTFGeGRTUkx5T2lSWW16WDVScldGY3ZEcjJlSW1OQkVRREJCSHd5STNPSzF5YkVfREJ3WjRTRkpzVzdrYXRkNFJWUkFJSzIzOExOZW5wUlZ0cHExTVJ4dExncndNSDcyNXVZbTJvbzVXeHFyVDJzc3ctOHc5Zm11bEl0b3dOOGNDb3FZVXRSQ05yckw1WHNpbFNMTm1OQWlEN1FUcGw2dkxsdDNiWQ?oc=5"
+      },
+      "published": "2026-12-17T20:15:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 10.364985902777777,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "f495db05716118a6f25999e1",
+        "6e13ecac7606bb9a0e52dbfa",
+        "d0136740653bae14dd3e8ffb"
+      ]
+    },
+    {
+      "id": "6e13ecac7606bb9a0e52dbfa",
+      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - Toronto Star",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX01hNEZHanFrUF9hMGxvcE53ZkRJVEJjNWRnR290aXVWX2ZVV21XdmUtNHUtMzltWEEzN3U0Q05KNEpGS2xTaFRUS0w1WXBaTlJabXVLXzgzalJLOUdhZ1ZFbUV4Y19makVtb3h0TXF1SUNURVZVcU91dFlfeGVVT3RJRENURXZQNzdWVU1TSlE1ZlJGLUxySmZpOGVRYUlDay0zNk9MamhfVkFQcnNzbjBpUEZmSlN6cW5PX2xmWGdKWnlZeG02b3MwQnVsazhqNnE0SzhDNFFFQzhVS1doc1pTTzRPb3FmdEdiWE56OGxGU1NwWnNuSF9zUTV6QQ?oc=5",
+      "source": "Toronto Star",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX01hNEZHanFrUF9hMGxvcE53ZkRJVEJjNWRnR290aXVWX2ZVV21XdmUtNHUtMzltWEEzN3U0Q05KNEpGS2xTaFRUS0w1WXBaTlJabXVLXzgzalJLOUdhZ1ZFbUV4Y19makVtb3h0TXF1SUNURVZVcU91dFlfeGVVT3RJRENURXZQNzdWVU1TSlE1ZlJGLUxySmZpOGVRYUlDay0zNk9MamhfVkFQcnNzbjBpUEZmSlN6cW5PX2xmWGdKWnlZeG02b3MwQnVsazhqNnE0SzhDNFFFQzhVS1doc1pTTzRPb3FmdEdiWE56OGxGU1NwWnNuSF9zUTV6QQ?oc=5"
+      },
+      "published": "2026-12-17T19:53:22.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 10.334754421296296,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "f384a6254bd50883e678b53c",
+        "d0136740653bae14dd3e8ffb"
+      ]
+    },
+    {
+      "id": "f495db05716118a6f25999e1",
+      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - Oskaloosa Herald",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUFQ4QUx4RVloYTNRb1VzWHRlaHAyd1VXdjJpNG9Ka3lOQlpoaHV3YWk5VjltelhiUC1VZlQwS2pkUWw4WWxLMnoyZnFjNmNKYVZTYzVWUk00WVNNQmMwU2luOFJPRHFrb21Ic1B3bDUzYUhYVGZQbWVnLUdlY3pjNk1fZGdvQlphaXN6dnc1V1RMbnJNcVF6UC1faUQwclZkWXl5SVdJUVpwZnYwX0tUb0swV25fWjVON0FxeWpzajZvUEhEekpNbGVxVlhXVlZ6NnZWU042T296VE4zOTBlREZaaEdHRG1kbndSTXhZbGFpSFpWSFN5dFA2Q2NEeHBuZ1E?oc=5",
+      "source": "Oskaloosa Herald",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUFQ4QUx4RVloYTNRb1VzWHRlaHAyd1VXdjJpNG9Ka3lOQlpoaHV3YWk5VjltelhiUC1VZlQwS2pkUWw4WWxLMnoyZnFjNmNKYVZTYzVWUk00WVNNQmMwU2luOFJPRHFrb21Ic1B3bDUzYUhYVGZQbWVnLUdlY3pjNk1fZGdvQlphaXN6dnc1V1RMbnJNcVF6UC1faUQwclZkWXl5SVdJUVpwZnYwX0tUb0swV25fWjVON0FxeWpzajZvUEhEekpNbGVxVlhXVlZ6NnZWU042T296VE4zOTBlREZaaEdHRG1kbndSTXhZbGFpSFpWSFN5dFA2Q2NEeHBuZ1E?oc=5"
+      },
+      "published": "2026-12-17T19:52:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 10.33359701388889,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "f384a6254bd50883e678b53c",
+        "d0136740653bae14dd3e8ffb"
+      ]
+    },
+    {
+      "id": "d0136740653bae14dd3e8ffb",
+      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - AP News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGFTVndhWk02ZEYzR2hBc09aRlhaaUNPRWZRc2ZQYzlWVXdOQmdMT1JyR0l2RjRRakhLY282bE9haW8yT2k5cVdERm5TdmRYWnF6YWxjZ0t3T2lwSnRuNWNYOVUxUGFQV2dnRXZyRTZjTW5uaFR5anZ2d1JpMFlmUTdfNjY2V1ZXNkMwYTdTakdqTHNlZTljU1VnM25Ha0g1aXJzUA?oc=5",
+      "source": "AP News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGFTVndhWk02ZEYzR2hBc09aRlhaaUNPRWZRc2ZQYzlWVXdOQmdMT1JyR0l2RjRRakhLY282bE9haW8yT2k5cVdERm5TdmRYWnF6YWxjZ0t3T2lwSnRuNWNYOVUxUGFQV2dnRXZyRTZjTW5uaFR5anZ2d1JpMFlmUTdfNjY2V1ZXNkMwYTdTakdqTHNlZTljU1VnM25Ha0g1aXJzUA?oc=5"
+      },
+      "published": "2026-12-17T19:52:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 10.332856273148147,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "6e13ecac7606bb9a0e52dbfa",
+        "f384a6254bd50883e678b53c",
+        "f495db05716118a6f25999e1"
       ]
     },
     {
@@ -565,7 +620,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 10.42896287037037,
+        "timeliness": 10.056791458333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -616,7 +671,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 10.153569351851852,
+        "timeliness": 9.781397939814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -659,7 +714,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 10.089911944444443,
+        "timeliness": 9.717740532407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -710,7 +765,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 10.058569351851853,
+        "timeliness": 9.686397939814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -753,7 +808,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 9.882296203703705,
+        "timeliness": 9.510124791666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -764,103 +819,17 @@
       ]
     },
     {
-      "id": "bcdf87f51e90826909f14283",
-      "title": "Mali releases 18 Chinese citizens abducted from mining sites - UkrMedia News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VLXRRMWVuTzB2OGdUOTFad1BFQ1oteGdMaENJZEc1UkNncFFoRkZaeW51QkJyMjlrZ1h1ajFITVV4XzRNX2Q5MGJHb21TMGlKaG9SWGhOc3ZJQWhlZjQ5M2FidlRHcGN2SDZaZUQtV1JvLXoteEtCaDVodVU4Zw?oc=5",
-      "source": "UkrMedia News",
+      "id": "e564cfd335b63f6ed6bf3f92",
+      "title": "Algeria, six Chinese kidnapped in Mali taken care of before their handover to the embassy - beninwebtv.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNalNPMHRHRjBWT0RBM2NubUVTNVlfU3ZPTFdvWGg4V2gzTzF4b2RRLW1zUlYxVWFKb1p0N1YyeDJTNnI2VDZiSGNaSFBrM3NrSzYxSzBrOHpvaS1lMGVhVEhUUjNETWIzWHJkOGpQS0FPNUFkRXZISDNFSXdISm91NjlkYXBDd2hkeFVHT1VLbHpnYk9UdWZzY052ejlWSTE3VVJiZzZuWGthaHNGYk9reW1RVVVPdw?oc=5",
+      "source": "beninwebtv.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VLXRRMWVuTzB2OGdUOTFad1BFQ1oteGdMaENJZEc1UkNncFFoRkZaeW51QkJyMjlrZ1h1ajFITVV4XzRNX2Q5MGJHb21TMGlKaG9SWGhOc3ZJQWhlZjQ5M2FidlRHcGN2SDZaZUQtV1JvLXoteEtCaDVodVU4Zw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNalNPMHRHRjBWT0RBM2NubUVTNVlfU3ZPTFdvWGg4V2gzTzF4b2RRLW1zUlYxVWFKb1p0N1YyeDJTNnI2VDZiSGNaSFBrM3NrSzYxSzBrOHpvaS1lMGVhVEhUUjNETWIzWHJkOGpQS0FPNUFkRXZISDNFSXdISm91NjlkYXBDd2hkeFVHT1VLbHpnYk9UdWZzY052ejlWSTE3VVJiZzZuWGthaHNGYk9reW1RVVVPdw?oc=5"
       },
-      "published": "2026-12-17T08:29:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 75,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 9.757759166666666,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "8d7b6b04644232cc86229859",
-      "title": "Mali’s army says it freed 18 Chinese hostages abducted from mining sites - Antigua News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXBMT3lHRFVjdkRsVmowX25Pa3E4SjZicmM5Z3ZONFZ3TGs3ZTdSbC1GWllpQlNtekprR084OGd4S2NudmNndUVzcXNFd1N2OXFBYlhCODkxc19WVzBSQTBmYXBJZHFxNWJqZVdHV2pudW10Y0RzLXNCNEIwUkVJZkdmd2U2V2puM3Rn?oc=5",
-      "source": "Antigua News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXBMT3lHRFVjdkRsVmowX25Pa3E4SjZicmM5Z3ZONFZ3TGs3ZTdSbC1GWllpQlNtekprR084OGd4S2NudmNndUVzcXNFd1N2OXFBYlhCODkxc19WVzBSQTBmYXBJZHFxNWJqZVdHV2pudW10Y0RzLXNCNEIwUkVJZkdmd2U2V2puM3Rn?oc=5"
-      },
-      "published": "2026-12-17T06:02:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 75,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 9.552435092592592,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "73788c62c3ea9c15b9f55fe7",
-      "title": "Algeria Rescues Six Chinese Nationals Held Hostage by ISIS - Arab Times Kuwait News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUxEWUNfZkJWcjBLXzV4QjlRd2x2TndFWTVHT0tNcTFRMUw5V1gzTHlfUjdDdTZBbXhWeWxxek1GSWVJNENsV1hidHRFV055N1RjcHYzXzVzZkFENHNlNDdCZEx3cDg1RWRidEFrMjV6NG5xZ3E1cGVGRnc2WXo5RW9IWUFvXzM0dWZrMWJqZTZtSTdrbGdnamVMb2s?oc=5",
-      "source": "Arab Times Kuwait News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUxEWUNfZkJWcjBLXzV4QjlRd2x2TndFWTVHT0tNcTFRMUw5V1gzTHlfUjdDdTZBbXhWeWxxek1GSWVJNENsV1hidHRFV055N1RjcHYzXzVzZkFENHNlNDdCZEx3cDg1RWRidEFrMjV6NG5xZ3E1cGVGRnc2WXo5RW9IWUFvXzM0dWZrMWJqZTZtSTdrbGdnamVMb2s?oc=5"
-      },
-      "published": "2026-12-22T03:30:01.000Z",
+      "published": "2026-12-22T09:34:10.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 74,
@@ -882,7 +851,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.341161944444444,
+        "timeliness": 19.474754421296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -892,17 +861,17 @@
       ]
     },
     {
-      "id": "0c9dd1093a155e3ec110312b",
-      "title": "Algeria says 6 Chinese nationals kidnapped by ISIS-linked group in Sahel rescued - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObzhoSkd4WmVYTlFyNC1vT09LWDZaYmFMOUlEMk1qTDZSX1ZrQjY4bXZVbVc4alZYRkR0TGRqblVyZ2RBSG5fS3dFc3kyMXVGZ3Vzc250QU5hdW1DSGpYQy1qVWJZZVB3MHJINjBrQUcyQjB4em1NNklWUUpIR2ZReWxod1RhVkcwUmNqdThaNnNtS0MyT1hnaDltRUJMN2hVa0dBaTRIUThRMU93Y01CMVA1OVVDTDJoaHR5NEtB?oc=5",
-      "source": "Anadolu Ajansı",
+      "id": "94f8384cd9655fcb9f89d047",
+      "title": "Algeria says six Chinese nationals freed after Mali kidnapping - GhanaWeb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdzhoNkNQYTdhUGpsMThhUVVjOFNybWJkSjEyRDRFaTNRNmo4aU9LMTNfTllDVnhMRDMtLVh6bm1WNF82VGJEUDAyUWtfVmRyT3Qwb2VFVGxvUUMzcFdTTlgtbGxORXNxbkwxWXhFUzUxci1oVmV6OVlKLWYteU1NaF80a2dScE13Y2lLLVZaY0MtaE53aGUxcDRZTWxDTUFBMGFYQzZPOXgxZ1pVWmxRUDZ1N2RRQlU?oc=5",
+      "source": "GhanaWeb",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObzhoSkd4WmVYTlFyNC1vT09LWDZaYmFMOUlEMk1qTDZSX1ZrQjY4bXZVbVc4alZYRkR0TGRqblVyZ2RBSG5fS3dFc3kyMXVGZ3Vzc250QU5hdW1DSGpYQy1qVWJZZVB3MHJINjBrQUcyQjB4em1NNklWUUpIR2ZReWxod1RhVkcwUmNqdThaNnNtS0MyT1hnaDltRUJMN2hVa0dBaTRIUThRMU93Y01CMVA1OVVDTDJoaHR5NEtB?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdzhoNkNQYTdhUGpsMThhUVVjOFNybWJkSjEyRDRFaTNRNmo4aU9LMTNfTllDVnhMRDMtLVh6bm1WNF82VGJEUDAyUWtfVmRyT3Qwb2VFVGxvUUMzcFdTTlgtbGxORXNxbkwxWXhFUzUxci1oVmV6OVlKLWYteU1NaF80a2dScE13Y2lLLVZaY0MtaE53aGUxcDRZTWxDTUFBMGFYQzZPOXgxZ1pVWmxRUDZ1N2RRQlU?oc=5"
       },
-      "published": "2026-12-22T03:23:55.000Z",
+      "published": "2026-12-22T08:32:18.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 74,
@@ -924,7 +893,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.332689722222224,
+        "timeliness": 19.38882849537037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -932,22 +901,26 @@
         "personnel-security",
         "chinese-interest"
       ],
+      "possibleDuplicateIds": [
+        "1cf57c1fdf0bf657c1946802"
+      ],
       "similarHeadlineIds": [
-        "5d5baaab15144621bfb4de32"
+        "1cf57c1fdf0bf657c1946802",
+        "51e50fe3b3c7430569a90598"
       ]
     },
     {
-      "id": "5d5baaab15144621bfb4de32",
-      "title": "Algeria says 6 Chinese nationals kidnapped by ISIS-linked group in Sahel rescued - US Muslims",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0N6cjhYX1F2RDNTMmRleEN4d2NkbjA4dkdyVTFBS1U4SS1kX0trN1BlaWtzdG1iZXRvMDkxZFZQTm41SXdxaVcxT3NiTjdKWEMyQ1BwaXVwUUlqZHVMYUFoWG1MR1ZMV2V5cE85YkRjVDFRTXd5SEtnNzdEV3RsdjMwand6czNUV1hoUXBUdWFnWDVQanNqYTdNT2NtbVNVYk02RThDZ3ExT1lSTVhtaW1pbDgxNVVPNlHSAcoBQVVfeXFMTXlqWGh6UUstVTlEbUNZRnJhRm9ZS0p4Zk9ha2Q3VS1OMTlZLXVnV0dhNDIyWDhZWGQyMHJ2ZnFFdjZieHk4dTFyNXJGX3ZJX0RieThaZkxkdmlfZmFwR2JIbE1CNGNybFZrdUprV2MxTmFsTms5aTF5SzJ1WVVHYU5KM3JteGlEUWtpWVJUaUN3RldFbjI3NHhoM2laNkZCY0dsUjNxeXQ1R1FvdVAweXAxOEU5NkdGQ1ZwT1NYSmp0TUk4OUdrbGFCUQ?oc=5",
-      "source": "US Muslims",
+      "id": "27960f5181ef0a25941d6117",
+      "title": "Algeria receives six Chinese nationals kidnapped by terrorist group in Mali - وكالة الأنباء الجزائرية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUtKSlNxZjlzeTBaa1AwN2k4bzkyREVpWldnVnJ1b1JRNVM3OFQyemlaamFqaXpseVdXQUdtdkFsSW5RelpVUGdvbGRpejd0aDNwOHlSV0lBU3ZvcGNWVzFleENNMDM4NHh6SEw5SXk2SWJhQXlqc01Iak9VdklNUFcyVFVGNlJnaHAzX2FsY1NwYUlNYkhDbm40elQ1MGtiOUpDOXUzZ0dRWDhqWmFyZVVXLWlGdk00VlRvM01DOWNmX1FDZ000?oc=5",
+      "source": "وكالة الأنباء الجزائرية",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0N6cjhYX1F2RDNTMmRleEN4d2NkbjA4dkdyVTFBS1U4SS1kX0trN1BlaWtzdG1iZXRvMDkxZFZQTm41SXdxaVcxT3NiTjdKWEMyQ1BwaXVwUUlqZHVMYUFoWG1MR1ZMV2V5cE85YkRjVDFRTXd5SEtnNzdEV3RsdjMwand6czNUV1hoUXBUdWFnWDVQanNqYTdNT2NtbVNVYk02RThDZ3ExT1lSTVhtaW1pbDgxNVVPNlHSAcoBQVVfeXFMTXlqWGh6UUstVTlEbUNZRnJhRm9ZS0p4Zk9ha2Q3VS1OMTlZLXVnV0dhNDIyWDhZWGQyMHJ2ZnFFdjZieHk4dTFyNXJGX3ZJX0RieThaZkxkdmlfZmFwR2JIbE1CNGNybFZrdUprV2MxTmFsTms5aTF5SzJ1WVVHYU5KM3JteGlEUWtpWVJUaUN3RldFbjI3NHhoM2laNkZCY0dsUjNxeXQ1R1FvdVAweXAxOEU5NkdGQ1ZwT1NYSmp0TUk4OUdrbGFCUQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUtKSlNxZjlzeTBaa1AwN2k4bzkyREVpWldnVnJ1b1JRNVM3OFQyemlaamFqaXpseVdXQUdtdkFsSW5RelpVUGdvbGRpejd0aDNwOHlSV0lBU3ZvcGNWVzFleENNMDM4NHh6SEw5SXk2SWJhQXlqc01Iak9VdklNUFcyVFVGNlJnaHAzX2FsY1NwYUlNYkhDbm40elQ1MGtiOUpDOXUzZ0dRWDhqWmFyZVVXLWlGdk00VlRvM01DOWNmX1FDZ000?oc=5"
       },
-      "published": "2026-12-22T03:07:41.000Z",
+      "published": "2026-12-22T07:05:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 74,
@@ -969,16 +942,55 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 19.310143425925926,
+        "timeliness": 19.26757849537037,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "0c9dd1093a155e3ec110312b"
+      ]
+    },
+    {
+      "id": "e3d42bca21870b2c25c72c7b",
+      "title": "Algeria frees six Chinese nationals kidnapped by Daesh-linked group in Sahel - TRT World",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZYkhnOUZiRFdsUklPQ0QzR3VOc3I4ZUoxdkhMYVRSXzluZlRwU1dkRWU2Mm1MS2NJbnBLTjVNZDFVcW0tZWpfbE8ycXdDQXJDXzVaZ1pvdlM?oc=5",
+      "source": "TRT World",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZYkhnOUZiRFdsUklPQ0QzR3VOc3I4ZUoxdkhMYVRSXzluZlRwU1dkRWU2Mm1MS2NJbnBLTjVNZDFVcW0tZWpfbE8ycXdDQXJDXzVaZ1pvdlM?oc=5"
+      },
+      "published": "2026-12-22T05:59:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 74,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 19.176305347222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "chinese-interest"
       ]
     }
   ]
