@@ -1,11 +1,17 @@
 {
-  "startedAt": "2026-12-22T06:34:36.339906+00:00",
+  "startedAt": "2026-12-22T19:11:41.699360+00:00",
   "downloads": [
+    {
+      "file": "ledger",
+      "url": "https://droneincidents.com/api/v1/incidents.json",
+      "bytes": 8882956,
+      "sha256": "d6098e44e177b32ea7f3790ea0bf69dd5202721f6c65cd10544fe0dbc9f174a8"
+    },
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 10935356,
-      "sha256": "a205f730cc12a353c89f30eaa91bb885995a92f22b10ff8d0dcd75a4171f2070"
+      "bytes": 10935428,
+      "sha256": "c11ba0b1208c3b6f10956310daf8122f6b3c18ff9218b71b2819754faa3a44ee"
     },
     {
       "file": "eodi-unlocated",
@@ -16,21 +22,39 @@
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38257737,
-      "sha256": "428a6e12e5585159a36438f4200f76156edf485c19047b583b19104b1278002e"
+      "bytes": 38275579,
+      "sha256": "752dfceccb915931fbbc098ac69ce7ccbbe2d7ce73cd7c06952e709f2e217913"
+    },
+    {
+      "file": "asrs.pdf",
+      "url": "https://asrs.arc.nasa.gov/docs/rpsts/uas.pdf",
+      "bytes": 572011,
+      "sha256": "8e39852757af125ce99c052d776d9915cfbc03a4d459ec1f37c7f4d370b90335"
     }
   ],
   "sources": {
+    "DroneLedger": {
+      "downloadedRows": 990,
+      "parsedRecords": 985,
+      "retainedRecords": 989,
+      "newRecords": 11
+    },
     "EODI": {
       "downloadedRows": 448,
       "parsedRecords": 448,
       "retainedRecords": 450,
-      "newRecords": 1
+      "newRecords": 0
     },
     "EODI conflict reports": {
-      "downloadedRows": 4828,
-      "parsedRecords": 4828,
-      "retainedRecords": 4828,
+      "downloadedRows": 4830,
+      "parsedRecords": 4830,
+      "retainedRecords": 4830,
+      "newRecords": 2
+    },
+    "NASA ASRS": {
+      "downloadedRows": 50,
+      "parsedRecords": 50,
+      "retainedRecords": 50,
       "newRecords": 0
     },
     "FAA": {
@@ -48,24 +72,42 @@
     {
       "source": "load_faa",
       "error": "https://www.faa.gov/uas/resources/public_records/uas_sightings_report: 403 Client Error: Forbidden for url: https://www.faa.gov/uas/resources/public_records/uas_sightings_report"
-    },
-    {
-      "source": "load_ledger",
-      "error": "https://droneincidents.com/api/v1/incidents.json: HTTPSConnectionPool(host='droneincidents.com', port=443): Max retries exceeded with url: /api/v1/incidents.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='droneincidents.com', port=443) at 0x7fee421306b0>, 'Connection to droneincidents.com timed out. (connect timeout=20)'))"
-    },
-    {
-      "source": "load_asrs",
-      "error": "https://asrs.arc.nasa.gov/docs/rpsts/uas.pdf: HTTPSConnectionPool(host='asrs.arc.nasa.gov', port=443): Max retries exceeded with url: /docs/rpsts/uas.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='asrs.arc.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   ],
   "duplicates": [],
-  "excluded": [],
-  "completedAt": "2026-12-22T06:36:50.890783+00:00",
-  "downloadedRows": 5276,
-  "parsedRecords": 18394,
+  "excluded": [
+    {
+      "source": "DroneLedger",
+      "id": "magic-seas-drone-boats-red-sea-2025-07-06",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "cordelia-moon-drone-boat-red-sea-2024-10-01",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "chios-lion-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "bentley-i-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "tutor-drone-boat-red-sea-2024-06-12",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    }
+  ],
+  "completedAt": "2026-12-22T19:11:52.957477+00:00",
+  "downloadedRows": 6318,
+  "parsedRecords": 19431,
   "duplicateCount": 0,
-  "newRecords": 1,
-  "totalRecords": 19441,
+  "newRecords": 13,
+  "totalRecords": 19454,
   "countryCodes": [
     "AE",
     "AF",
@@ -151,8 +193,8 @@
     "2026"
   ],
   "recordKinds": {
-    "event": 14489,
-    "aggregate": 4828,
+    "event": 14500,
+    "aggregate": 4830,
     "report": 124
   }
 }
