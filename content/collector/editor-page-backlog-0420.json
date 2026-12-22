@@ -3,68 +3,489 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-22T07:30:10.859223+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T07:36:33.350Z",
+  "generated": "2026-12-22T11:25:11.226Z",
   "cohort": "backlog",
   "page": 420,
-  "pages": 1920,
+  "pages": 1936,
   "queue": [
     {
-      "id": "db29f31a49b1b52e7b476767",
-      "title": "U.S. Navy Supercarrier Won’t Make Planned Port Call This Month - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdXV1SnJBbVZzWEk2X2gxZTJ3Vm40WXFXSVNUQl83OWNqNXR4V25zNTJFUVBvOVRpY2NTYm1vaVNxR3loLVVCRlBtcTJEQ2pDNlVOaW94Y1RtcFlxNzd6dklVTm02ZE5PUXJsaV9FU2MxOWZvbElybzVwdmc1VGx5X1BQcXd4QQ?oc=5",
-      "source": "Yahoo",
+      "id": "ea778624d8d77cca98308813",
+      "title": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+      "discoveryUrl": "https://www.dawn.com/news/2051406/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast",
+      "source": "DAWN",
       "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdXV1SnJBbVZzWEk2X2gxZTJ3Vm40WXFXSVNUQl83OWNqNXR4V25zNTJFUVBvOVRpY2NTYm1vaVNxR3loLVVCRlBtcTJEQ2pDNlVOaW94Y1RtcFlxNzd6dklVTm02ZE5PUXJsaV9FU2MxOWZvbElybzVwdmc1VGx5X1BQcXd4QQ?oc=5"
+        "url": "https://www.dawn.com/news/2051406/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast",
+        "method": "direct",
+        "verified": false
       },
-      "published": "2026-12-17T21:55:22.000Z",
+      "published": "2026-12-15T11:22:19.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 21,
+      "score": 22,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 11.194018865740741,
+        "timeliness": 5.997134166666667,
         "focus": 0,
-        "sourceReliability": null
+        "sourceReliability": 6
       },
       "signals": [
         "industry"
       ],
       "similarHeadlineIds": [
-        "2bc3d181f33532b545ba4a5f",
-        "92a3596abf0ec05741133bc6"
+        "b7ebd9dbbd0b462d0eeeb8a5"
       ]
     },
     {
-      "id": "a5132c76f808b0459a56132a",
-      "title": "Four oil tankers hit mines near Strait of Hormuz in single day — Iran - TRT World",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzMEhNZ2pMZDlTRVNNMTVMb04zU3RGVVI3V1Q2el9FU2lKY3cwa1U5QV85c08wRVhYQVE5ZWJZQ3kxSWdLNVZXSmlrVVcwQnpFZzVMV1d6M24?oc=5",
-      "source": "TRT World",
+      "id": "6154b9dc56b1e33bd220f579",
+      "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+      "discoveryUrl": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-13T15:41:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 2.357689722222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "bd147ef80ead516305341165",
+      "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others - Al Jazeera",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUlYSVBtWVpXcE9nM3F3MHljVEY4WTJFdFEwWXhOWkFxSHZ2eG5PM0huZFdQaGxidW1nNHEzWm5tY3c1cmFHODNfTUppc2I3UWloejI3MEMzNmtPOGlMN3FXRVVfaVo3ZTYyblRid2stTWVhZkZtSlpIOGRsUU1YZHUzOEtSeVQ1cTR0NnZPaTBuUzFDRkFfSk5GTWRsUjY2aWJyNk1VcjlfWTlYTVFYWVB5VlDSAboBQVVfeXFMUGlTY3ZaOWJoV0hMTFd0MEFSTkRRMlBiVUE1U1FEWnJKSkc5UHQ4enBCY3ZWd3pxYzJDb2REcllfQWttTkxhNmxHeEtEVGtXUnlkMWV4VmJza2NsUWdPOG1OM21tSzJaZ2ZsZk5JUEhLZS10OFVIWU9GTnVfMGd6VTF3Vkx5UEw1OWtybk9zQk85Q2lrZEVHMnhUUm13SU15SjNiQ0J6a1NFX003Tm5ISlI5ZG1Bank2Yy13?oc=5",
+      "source": "Al Jazeera",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzMEhNZ2pMZDlTRVNNMTVMb04zU3RGVVI3V1Q2el9FU2lKY3cwa1U5QV85c08wRVhYQVE5ZWJZQ3kxSWdLNVZXSmlrVVcwQnpFZzVMV1d6M24?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUlYSVBtWVpXcE9nM3F3MHljVEY4WTJFdFEwWXhOWkFxSHZ2eG5PM0huZFdQaGxidW1nNHEzWm5tY3c1cmFHODNfTUppc2I3UWloejI3MEMzNmtPOGlMN3FXRVVfaVo3ZTYyblRid2stTWVhZkZtSlpIOGRsUU1YZHUzOEtSeVQ1cTR0NnZPaTBuUzFDRkFfSk5GTWRsUjY2aWJyNk1VcjlfWTlYTVFYWVB5VlDSAboBQVVfeXFMUGlTY3ZaOWJoV0hMTFd0MEFSTkRRMlBiVUE1U1FEWnJKSkc5UHQ4enBCY3ZWd3pxYzJDb2REcllfQWttTkxhNmxHeEtEVGtXUnlkMWV4VmJza2NsUWdPOG1OM21tSzJaZ2ZsZk5JUEhLZS10OFVIWU9GTnVfMGd6VTF3Vkx5UEw1OWtybk9zQk85Q2lrZEVHMnhUUm13SU15SjNiQ0J6a1NFX003Tm5ISlI5ZG1Bank2Yy13?oc=5"
       },
-      "published": "2026-12-17T21:54:26.000Z",
+      "published": "2026-12-13T10:47:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.948268425925928,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "b62e05609267576e80017cc3"
+      ]
+    },
+    {
+      "id": "b62e05609267576e80017cc3",
+      "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-13T10:42:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.9419026851851875,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ],
+      "similarHeadlineIds": [
+        "bd147ef80ead516305341165"
+      ]
+    },
+    {
+      "id": "b8829de73ba50178ea7e8dfe",
+      "title": "Sudan Participates in the High-Level Forum on China-Africa Cooperation in the Mining Sector - Sudan Horizon",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUHdqQ2J1UkRReE9SSFBsb2liMU5TRnVtNTVfMGM3d0R3bnpMMkRCaUlSeFFQdkNMbDlCU3Y0cnN3RngyVFQyUU9OaDF0NzhiZldMWHdMWXd0dEFmZm9aNExzbkFlZi1hdmU3OVlKanFLRFJzRDZvLWFacmtSYTVtSllnT1hzcjZURzdzSzRwRVVLMUQ2YmNDUE9mUmRYTXVUM2NJOFdwaHBlVWFDTElZNnNZRkFfZUdp?oc=5",
+      "source": "Sudan Horizon",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUHdqQ2J1UkRReE9SSFBsb2liMU5TRnVtNTVfMGM3d0R3bnpMMkRCaUlSeFFQdkNMbDlCU3Y0cnN3RngyVFQyUU9OaDF0NzhiZldMWHdMWXd0dEFmZm9aNExzbkFlZi1hdmU3OVlKanFLRFJzRDZvLWFacmtSYTVtSllnT1hzcjZURzdzSzRwRVVLMUQ2YmNDUE9mUmRYTXVUM2NJOFdwaHBlVWFDTElZNnNZRkFfZUdp?oc=5"
+      },
+      "published": "2026-12-13T10:41:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.9407684259259277,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "374f61d74920337fffe1ad90",
+      "title": "Chinese firms scale back Gwadar port operations amid security fears - Inshorts",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0NQY3FudzBwZzNicFVnWTFxTmw1WDJ0NW1sQlIxbExVcUxxZTZua2kycVY3VGlleDI1TVVQRGhGVlFQdzZRX1VmWkYzdGdjbGRNOUxfc3BQV3lYWnVUZ0Y0cWZEWXI1ODZQRGtDLVRqa1NXN3l2dUlSVnExTUtDUVFsUHZGODdsQ3JHbEJsMEZOQVVGSmhGRUhPS3RBOHZkdWhzQTIwWXQ4bDlOb1lB?oc=5",
+      "source": "Inshorts",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0NQY3FudzBwZzNicFVnWTFxTmw1WDJ0NW1sQlIxbExVcUxxZTZua2kycVY3VGlleDI1TVVQRGhGVlFQdzZRX1VmWkYzdGdjbGRNOUxfc3BQV3lYWnVUZ0Y0cWZEWXI1ODZQRGtDLVRqa1NXN3l2dUlSVnExTUtDUVFsUHZGODdsQ3JHbEJsMEZOQVVGSmhGRUhPS3RBOHZkdWhzQTIwWXQ4bDlOb1lB?oc=5"
+      },
+      "published": "2026-12-13T10:25:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.9180600925925937,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "689751c045e0491e3146a22b",
+      "title": "Chinese firms scale back Gwadar port operations amid security fears | Pak govt hasn't publicly confirmed the shift | Inshorts - Inshorts",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0NQY3FudzBwZzNicFVnWTFxTmw1WDJ0NW1sQlIxbExVcUxxZTZua2kycVY3VGlleDI1TVVQRGhGVlFQdzZRX1VmWkYzdGdjbGRNOUxfc3BQV3lYWnVUZ0Y0cWZEWXI1ODZQRGtDLVRqa1NXN3l2dUlSVnExTUtDUVFsUHZGODdsQ3JHbEJsMEZOQVVGSmhGRUhPS3RBOHZkdWhzQTIwWXQ4bDlOb1lB0gG0AUFVX3lxTE1YTTZMVlFqbU90bGgtZHRQbU82YmtuTjBYbG9MUElrRFdTbVJWckx2aW5nVlpiWE0zWWRaV2p4SF9vMTU2X2toSEZKZ3BqMk82X2NmX0pyNlk2ZllBbnN1eEEtYnY2dUxCMmVvcVVhYm9xZVZzT1ZzOVVFMjMwR2FxQllNWE9BZEx0ekcxMkxGX0NkTHpfajd2MnItVzlQR1BMMy1rWUZJZTFFSHBKTEIyNTREaA?oc=5",
+      "source": "Inshorts",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0NQY3FudzBwZzNicFVnWTFxTmw1WDJ0NW1sQlIxbExVcUxxZTZua2kycVY3VGlleDI1TVVQRGhGVlFQdzZRX1VmWkYzdGdjbGRNOUxfc3BQV3lYWnVUZ0Y0cWZEWXI1ODZQRGtDLVRqa1NXN3l2dUlSVnExTUtDUVFsUHZGODdsQ3JHbEJsMEZOQVVGSmhGRUhPS3RBOHZkdWhzQTIwWXQ4bDlOb1lB0gG0AUFVX3lxTE1YTTZMVlFqbU90bGgtZHRQbU82YmtuTjBYbG9MUElrRFdTbVJWckx2aW5nVlpiWE0zWWRaV2p4SF9vMTU2X2toSEZKZ3BqMk82X2NmX0pyNlk2ZllBbnN1eEEtYnY2dUxCMmVvcVVhYm9xZVZzT1ZzOVVFMjMwR2FxQllNWE9BZEx0ekcxMkxGX0NkTHpfajd2MnItVzlQR1BMMy1rWUZJZTFFSHBKTEIyNTREaA?oc=5"
+      },
+      "published": "2026-12-13T10:25:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.9180600925925937,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "841608e9855ae797f84adc2c",
+      "title": "Can Chinese-built ports be used to support PLA Navy in wartime? India must... - The Week",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXRaTXJsT2stbHdhdjBvQXZYLVMwZGszOVlkV0lDRGhEd0ZyRzQ2YkxFN0UzZXNvUW9KUlVqejI1Y0lZZWxtbVN2NEg1cWdSQkczNHVNSFl3Zm1SMUVESVRWWXZWR1BXYnBQWXp3U1JkTDcwRDBNWlRqSFZJQmZaX1d5T3lIS25mMzJ5cDJCTkhwLThvWjFTMVJCcS0wcUdtVFh2RDFCUnRlYTlVXzdNR3BsVTHSAboBQVVfeXFMTm40TG4tWnpzM1Z2OVVENjJDX2NMTEM2SXBTazhILVV4U1ExaVB3WEh0anVJbHJOOHdPRzQyOVJ5d3dkWE5TZ1VObWlBTm9sU290cjJCUUdYZmRHakU3c1hzbGVRZUt3OXFHcUhrZUhza19DeExSQWJkRkRGQlFMVDhOc24ta0RIWGRhUkUza1RfdDRsN19xb3NKNzQxb0xXZVU0cjhGaTdqM1BfUXlUdFRHblBoRG1WT25n?oc=5",
+      "source": "The Week",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXRaTXJsT2stbHdhdjBvQXZYLVMwZGszOVlkV0lDRGhEd0ZyRzQ2YkxFN0UzZXNvUW9KUlVqejI1Y0lZZWxtbVN2NEg1cWdSQkczNHVNSFl3Zm1SMUVESVRWWXZWR1BXYnBQWXp3U1JkTDcwRDBNWlRqSFZJQmZaX1d5T3lIS25mMzJ5cDJCTkhwLThvWjFTMVJCcS0wcUdtVFh2RDFCUnRlYTlVXzdNR3BsVTHSAboBQVVfeXFMTm40TG4tWnpzM1Z2OVVENjJDX2NMTEM2SXBTazhILVV4U1ExaVB3WEh0anVJbHJOOHdPRzQyOVJ5d3dkWE5TZ1VObWlBTm9sU290cjJCUUdYZmRHakU3c1hzbGVRZUt3OXFHcUhrZUhza19DeExSQWJkRkRGQlFMVDhOc24ta0RIWGRhUkUza1RfdDRsN19xb3NKNzQxb0xXZVU0cjhGaTdqM1BfUXlUdFRHblBoRG1WT25n?oc=5"
+      },
+      "published": "2026-12-13T06:58:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.6307684259259254,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "32d3ec11c8d028204954ffeb",
+      "title": "Carney Met Chinese Officials on AI and Canadian Natural Gas, Hodgson Says - Wisevoter",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlBCT1FEOGU4OGhPXy1QUk9LTjVCU01POWtNU1lKSndqQ2xkd1BfU3pfdkJXZXBmTDc5V2ZwbHlSUHJfeHI3N1o2RnA4cEZSRzFiOGRJNVlIc1lKRWxkbm9zU0trWENEYndqY3ozN0szY3ZrbUpxV0xsamJTRjFxbkFtOVlManhSYnF5cXdqVWNiMHM4?oc=5",
+      "source": "Wisevoter",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlBCT1FEOGU4OGhPXy1QUk9LTjVCU01POWtNU1lKSndqQ2xkd1BfU3pfdkJXZXBmTDc5V2ZwbHlSUHJfeHI3N1o2RnA4cEZSRzFiOGRJNVlIc1lKRWxkbm9zU0trWENEYndqY3ozN0szY3ZrbUpxV0xsamJTRjFxbkFtOVlManhSYnF5cXdqVWNiMHM4?oc=5"
+      },
+      "published": "2026-12-13T06:55:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.625861018518517,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "980603aa364adf7282f80ec6",
+      "title": "China’s Shale Oil Production Poised To Surpass 10 Million Tonnes - BusinessToday Malaysia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWm5ETTV3OWQ2aVJTdEdwdW5ZQWMyZG9hTHQ1ZkhLM3lnQ3BvejFtYjhiWU9qVUY4d01nSXRWNHVLazVkQ19uVE1MUV9BOVFQX18yRnRYRllPc3FBUXRYWDRFX1FqQVZ3UEx0NFpUYkZVR0Z4UVl6UXlQM1BZczJrSGw5NFRYXzhScDU3MG1uLW9xRFhsbTZUTVYyRVN1dWQ4cjdrYTA0d1lkanI1?oc=5",
+      "source": "BusinessToday Malaysia",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWm5ETTV3OWQ2aVJTdEdwdW5ZQWMyZG9hTHQ1ZkhLM3lnQ3BvejFtYjhiWU9qVUY4d01nSXRWNHVLazVkQ19uVE1MUV9BOVFQX18yRnRYRllPc3FBUXRYWDRFX1FqQVZ3UEx0NFpUYkZVR0Z4UVl6UXlQM1BZczJrSGw5NFRYXzhScDU3MG1uLW9xRFhsbTZUTVYyRVN1dWQ4cjdrYTA0d1lkanI1?oc=5"
+      },
+      "published": "2026-12-13T06:26:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 22,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 1.586069351851851,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "83946f18703ed4b065f11dfe",
+      "title": "Congress votes to keep Chinese cars out of US for 15 years over national security fears - MEAWW News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDRxUmMyNU9IeDRVbHpfaWZIQXJZeGdEbnhpMFRJMkR3WGlweG1OSkI5Sk1LRk9zdkhlNUlCdEFhaDZaaC0xR19XV0JQNzN4X0xyYVEwQ1RXcl93UlNjMmp2QmkyV1k3LUVuSHE2c2RtSUZZQ19GdlBLWkh3ZUdFR3NFMmFrdVg5NElsVmxYVUlOcS1uaDZxRVRzeWdpZFlDSTE0YnRPSHpVTFY0YWN3?oc=5",
+      "source": "MEAWW News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDRxUmMyNU9IeDRVbHpfaWZIQXJZeGdEbnhpMFRJMkR3WGlweG1OSkI5Sk1LRk9zdkhlNUlCdEFhaDZaaC0xR19XV0JQNzN4X0xyYVEwQ1RXcl93UlNjMmp2QmkyV1k3LUVuSHE2c2RtSUZZQ19GdlBLWkh3ZUdFR3NFMmFrdVg5NElsVmxYVUlOcS1uaDZxRVRzeWdpZFlDSTE0YnRPSHpVTFY0YWN3?oc=5"
+      },
+      "published": "2026-12-18T05:06:29.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 21,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 11.475143425925927,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "1c9a2b58af401bd4b5ae3a7b",
+      "title": "President William Samoei Ruto breaks ground for the construction of Ol Kalou University hostels. - Facebook",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMTROeHplQnJSUWlCR1N5SmE1TjJmUjZUUHlSb25yUDlpNHJvX0RhejByNVBRZ1RYem1XQ29kZDItOXdMMHdEMVFleHpYNTZlU01vRzRlVFN6Rk5VMXRpZElXY1NDbnlSQXRlSVdrdkZVd3N2bWxCcFVRaV8ySWZualhELTFRckJGajR1X0c4a09JeGFfSm1qdl91V2pGZVNCR2NaYVZiem9TV0RkamVmaUdUSHg1amVpbjVocTFEczFJZUUwNHJsZUkyaTBHM09yT211M0d1Mk80cTFfM0tuMw?oc=5",
+      "source": "Facebook",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMTROeHplQnJSUWlCR1N5SmE1TjJmUjZUUHlSb25yUDlpNHJvX0RhejByNVBRZ1RYem1XQ29kZDItOXdMMHdEMVFleHpYNTZlU01vRzRlVFN6Rk5VMXRpZElXY1NDbnlSQXRlSVdrdkZVd3N2bWxCcFVRaV8ySWZualhELTFRckJGajR1X0c4a09JeGFfSm1qdl91V2pGZVNCR2NaYVZiem9TV0RkamVmaUdUSHg1amVpbjVocTFEczFJZUUwNHJsZUkyaTBHM09yT211M0d1Mk80cTFfM0tuMw?oc=5"
+      },
+      "published": "2026-12-18T05:01:19.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 21,
@@ -86,7 +507,7 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 10,
-        "timeliness": 11.192722569444443,
+        "timeliness": 11.4679675,
         "focus": 0,
         "sourceReliability": null
       },
@@ -95,17 +516,17 @@
       ]
     },
     {
-      "id": "badd229d4f1ebe1aca17849e",
-      "title": "AFP sees China intensifying coordinated sea, air operations in 2027 - Inquirer.net",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWlZucFZZWkg1Z2x5dC0zRzBQV2w0NjllTVctd3JtaDEyUFZ4Rk5vRHo2dnhONl9TYjVlalZSaDRfS0pwaVJqc2t1TTgzTllOYU1vSW1HeVZ2VGRDeGRrbHZPY0N3akFDZENRNlk3OUtmdUcxX0xRd0F4X0RWOG05VklkWXJjdVZOSVVBUHRIZmE1Q1JyTmRsaUN1V25Ld1VJ?oc=5",
-      "source": "Inquirer.net",
+      "id": "2c8a2a966c9d4b73b4f7a7a1",
+      "title": "Family and NYC leaders will mourn Chinese chef fatally beaten in subway at funeral on Friday - Audacy",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSml4OWFVd09FQ2ZVVUdyUFZoVk9HRDNsLXU0dWNPcks4cjAySTFyMzIzZkVDaWFnZnprVXo4SUJjc1p0aThZbkVwT3NHbWdaTkthTE5vWHlBNFVEMU5HMnBPRlZFUEVtZ0Z3RS11UWZIbnV3c1dRMUNqdFdZUnhMMDhjUi1uY1phaE5HME5OTkx4YmRDaFdTb2pmSkM1eU9ucEY2TVJlUHZMLU1oNzF1Ni13?oc=5",
+      "source": "Audacy",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWlZucFZZWkg1Z2x5dC0zRzBQV2w0NjllTVctd3JtaDEyUFZ4Rk5vRHo2dnhONl9TYjVlalZSaDRfS0pwaVJqc2t1TTgzTllOYU1vSW1HeVZ2VGRDeGRrbHZPY0N3akFDZENRNlk3OUtmdUcxX0xRd0F4X0RWOG05VklkWXJjdVZOSVVBUHRIZmE1Q1JyTmRsaUN1V25Ld1VJ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSml4OWFVd09FQ2ZVVUdyUFZoVk9HRDNsLXU0dWNPcks4cjAySTFyMzIzZkVDaWFnZnprVXo4SUJjc1p0aThZbkVwT3NHbWdaTkthTE5vWHlBNFVEMU5HMnBPRlZFUEVtZ0Z3RS11UWZIbnV3c1dRMUNqdFdZUnhMMDhjUi1uY1phaE5HME5OTkx4YmRDaFdTb2pmSkM1eU9ucEY2TVJlUHZMLU1oNzF1Ni13?oc=5"
       },
-      "published": "2026-12-17T21:53:13.000Z",
+      "published": "2026-12-18T05:01:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 21,
@@ -127,152 +548,34 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 11.19103275462963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "6eaaf1b1349b6b12845a3a65",
-      "title": "US House passes bill banning Chinese vehicles through 2042, eyes on Trump's signature - 헤럴드경제",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Sa19vcnZDTnpfVHdveDVUVEF3SXhUMFFuZlpjRjNfUHY5bFVoWEF5NTZaVXVfSGZNaWJJaVRwNXlfamFNRk41dzVtQlRQNm1ET1NwdE51dw?oc=5",
-      "source": "헤럴드경제",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Sa19vcnZDTnpfVHdveDVUVEF3SXhUMFFuZlpjRjNfUHY5bFVoWEF5NTZaVXVfSGZNaWJJaVRwNXlfamFNRk41dzVtQlRQNm1ET1NwdE51dw?oc=5"
-      },
-      "published": "2026-12-17T21:44:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 11.178625347222223,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "7d8681221d2150e2abee2933",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042 - MyJoyOnline",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUdZQ1V6M2RqeFBLUkNQdW5TcFdSMWVkaS1XSkl4ZEpUWWJpSno3cm8xOE5IVU5QTm13T1NnOVh6REI4VnYzalF4TVUycTNjTk9jRU1aVF9tY3c3QjhtYllKVzVMMWROV3otLXJiT2VrZmE3RDJ1cEVJQlBZbFlmTmlDdEpOU0ZmUjRXZU82cw?oc=5",
-      "source": "MyJoyOnline",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUdZQ1V6M2RqeFBLUkNQdW5TcFdSMWVkaS1XSkl4ZEpUWWJpSno3cm8xOE5IVU5QTm13T1NnOVh6REI4VnYzalF4TVUycTNjTk9jRU1aVF9tY3c3QjhtYllKVzVMMWROV3otLXJiT2VrZmE3RDJ1cEVJQlBZbFlmTmlDdEpOU0ZmUjRXZU82cw?oc=5"
-      },
-      "published": "2026-12-17T21:40:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 11.17279201388889,
+        "timeliness": 11.467527685185186,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "chinese-interest"
       ],
+      "possibleDuplicateIds": [
+        "3d7c5038d0d53901e484aa63"
+      ],
       "similarHeadlineIds": [
-        "4624fa3d0fbe88fa48223b08"
+        "425c093bbe9edfdccde74e48",
+        "6f2706d1b6fc44941609ad60",
+        "3d7c5038d0d53901e484aa63"
       ]
     },
     {
-      "id": "9a53f85e18af4d06ab5d5bea",
-      "title": "Dept. of Energy giving UofU $5 million for mining investment - AOL.co.uk",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJcmFmY0xuVjlzdURsbVFLRkFVcGFFSUFBem9Rc1lFRVk4MV9aZldjNlhpblhFbDNIOFk5X2RJN0c2bU5fQVZ0SUpLRVF6em9DNnVLQmM2Y19ZdlJJTmQ3N1B3dFR6d3F2OGIxNXVOUms2Y0U5TGFQODRjTQ?oc=5",
-      "source": "AOL.co.uk",
+      "id": "3d7c5038d0d53901e484aa63",
+      "title": "Family and NYC leaders will mourn Chinese chef fatally beaten in subway at funeral on Friday - Audacy",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRlo5azN4LVJfQkRYay1VUTRjMlJCcER3YlNjaWRjNGxfNkJ2YWFPdXlodzhXQ0RHcWlqY1FCckQxX3diME0yWW1LUmo2TGJkVGJkS045dkJrOUFoSjktdDh2Vl92bzBQRVlBR2lpZElKa2JtbGtCVFBGeW13NUxRTS1ZRzBhWEQwVVF5TkFIeTBfUGt6Z2EtTEx4WmM0WDkyUXJFNkN3R1B6Rm1PVGxWRHlKcFJDYVlt?oc=5",
+      "source": "Audacy",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJcmFmY0xuVjlzdURsbVFLRkFVcGFFSUFBem9Rc1lFRVk4MV9aZldjNlhpblhFbDNIOFk5X2RJN0c2bU5fQVZ0SUpLRVF6em9DNnVLQmM2Y19ZdlJJTmQ3N1B3dFR6d3F2OGIxNXVOUms2Y0U5TGFQODRjTQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRlo5azN4LVJfQkRYay1VUTRjMlJCcER3YlNjaWRjNGxfNkJ2YWFPdXlodzhXQ0RHcWlqY1FCckQxX3diME0yWW1LUmo2TGJkVGJkS045dkJrOUFoSjktdDh2Vl92bzBQRVlBR2lpZElKa2JtbGtCVFBGeW13NUxRTS1ZRzBhWEQwVVF5TkFIeTBfUGt6Z2EtTEx4WmM0WDkyUXJFNkN3R1B6Rm1PVGxWRHlKcFJDYVlt?oc=5"
       },
-      "published": "2026-12-17T21:37:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.169481828703704,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "0ba9d42a4672e154220a0342",
-      "title": "Congress Passes Bill to Ban Chinese Vehicles, Sending It to Trump - NTD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZmJFYnNsNWQzNXJiYkNJdFg1OG5nVmVuM2s3aGlraU9fZGMwOUlmbjRseG5tTEJuLWdZU3VESG92SzJreHNRU0NOcnYzNVFEek9ucnRZMkNkbEdfQUk3QXc0N0lUbE9yU3pBRFp0TFBUbjlDRDc0eVBQSmtfVTFQYlJfQV9SQ2dBVFRnTlF0WGRvc3ZscFpvaDNzZFRmUQ?oc=5",
-      "source": "NTD News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZmJFYnNsNWQzNXJiYkNJdFg1OG5nVmVuM2s3aGlraU9fZGMwOUlmbjRseG5tTEJuLWdZU3VESG92SzJreHNRU0NOcnYzNVFEek9ucnRZMkNkbEdfQUk3QXc0N0lUbE9yU3pBRFp0TFBUbjlDRDc0eVBQSmtfVTFQYlJfQV9SQ2dBVFRnTlF0WGRvc3ZscFpvaDNzZFRmUQ?oc=5"
-      },
-      "published": "2026-12-17T21:36:57.000Z",
+      "published": "2026-12-18T05:01:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 21,
@@ -294,29 +597,157 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 11.168440162037037,
+        "timeliness": 11.467527685185186,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "chinese-interest"
       ],
+      "possibleDuplicateIds": [
+        "2c8a2a966c9d4b73b4f7a7a1"
+      ],
       "similarHeadlineIds": [
-        "73cb7337181cadf862901e0e"
+        "2c8a2a966c9d4b73b4f7a7a1",
+        "425c093bbe9edfdccde74e48",
+        "6f2706d1b6fc44941609ad60"
       ]
     },
     {
-      "id": "73cb7337181cadf862901e0e",
-      "title": "Congress Passes Ban on Chinese-Linked Cars, Sending Bill to Trump - NTD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3NCX1dkTlFEcUpFTVhoU0ktbG9ZdVFQLUFxbmJGN3ExNXlKZnZfS1U3aFVXZ2pHQmRZbURsanR0aFU2c09qckxWUEV6U1RkUnJWVzNZUjB0bHB6bzJPRFQxQ2hpTHMzQlhyVnFZY0tocl9QenZOTVhEMDg1UkdXS3FSRFFOUkl0N2M3Yng3bFZGWVNrM19RaVotc24wUQ?oc=5",
-      "source": "NTD News",
+      "id": "24c2706cd30ae109c211d4f0",
+      "title": "Turkmenistan’s oil and gas sector in 2026: A year in review - Trend News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGMllVc3RjQlVjMnI1bVR4ZGV6OG9JeGpEOTB0SHFYZVV6ZDVWS3FvSWpUWjBhRDZvdmZlemFKUzZuQ3JWMDlqMEx6bXIyakw1M0JZUkI1YXU5LU1XTV9Ucmln?oc=5",
+      "source": "Trend News Agency",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3NCX1dkTlFEcUpFTVhoU0ktbG9ZdVFQLUFxbmJGN3ExNXlKZnZfS1U3aFVXZ2pHQmRZbURsanR0aFU2c09qckxWUEV6U1RkUnJWVzNZUjB0bHB6bzJPRFQxQ2hpTHMzQlhyVnFZY0tocl9QenZOTVhEMDg1UkdXS3FSRFFOUkl0N2M3Yng3bFZGWVNrM19RaVotc24wUQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGMllVc3RjQlVjMnI1bVR4ZGV6OG9JeGpEOTB0SHFYZVV6ZDVWS3FvSWpUWjBhRDZvdmZlemFKUzZuQ3JWMDlqMEx6bXIyakw1M0JZUkI1YXU5LU1XTV9Ucmln?oc=5"
       },
-      "published": "2026-12-17T21:36:57.000Z",
+      "published": "2026-12-18T05:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 21,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 11.466138796296297,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "1ffd8f690d50ae2561275308",
+      "title": "克里米亚大桥受损的铁路段的卫星图像已公布 - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTldhTUJ4U1JWTy1IekFqWDBnOVJXOFBhdVljbGMwVVhBdEM4YWI3YkxaeVBUenVKQXRYWHQxNVlua2hSYkZTNE14eW02VEFwSXFaczdGdExKT08tNWNCNjZjRExlb1lrSFVsNno5X2F0X3p3QVc3MmlnMzVDbUxVV19mRzZ4OTRkbVpVNHFRM2ZmUWxpMDZ4YkFHUzdta21fd3JMdjktZWxvZVQxdVpiOF93?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTldhTUJ4U1JWTy1IekFqWDBnOVJXOFBhdVljbGMwVVhBdEM4YWI3YkxaeVBUenVKQXRYWHQxNVlua2hSYkZTNE14eW02VEFwSXFaczdGdExKT08tNWNCNjZjRExlb1lrSFVsNno5X2F0X3p3QVc3MmlnMzVDbUxVV19mRzZ4OTRkbVpVNHFRM2ZmUWxpMDZ4YkFHUzdta21fd3JMdjktZWxvZVQxdVpiOF93?oc=5"
+      },
+      "published": "2026-12-18T04:55:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 21,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 11.45919435185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "b812c6d1f8063a2843566385",
+      "title": "Iran sending a warning to US? 8 oil tankers struck in 24 hours, highest daily toll since war began - WION",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZjBjbkludGZvTGFVbnBtd2RkMFFQamtnNDRnZzlOeC01OGZ2QmRkaE9vYWVibXFtc2M2elVlNVBZa3FqN2JoV0NlYW10SHphYzNCNi0wUGN4YWNRN3B3VTREeUpDd1FVdmRiQmZlZVdxNXhVSFdmdkZpcFFhYTNRQUk1UUQ3Q20tMXg5ejc5QXRjWXpScmp3MTdYTWhxVHJFcjlOc3hBRHExaUU0MnBNbTgzd0ZwSHYtLWtJbDdDcmh3OHlvR0lvazg0T0ZWVEFSbkhvS0Jmb9IB3AFBVV95cUxNbUh0Z3dSSDI5TnM3VmxnbE5xWE1XX056bDhRWmpoNGJ4eVFaU05OMFRKLUpvM0sxcW5fNjFyVFRLUkZHaHBRSlNyeFRYVC1WNmNJVW5qT2IwZXg4Tm1UazhtVHRRVS1WWjh0bXdleUFTb2tkNEUyWDhwNkppTVlnOW1TQ3k4dkZublc4alU5X3lJSy1nWnFBOVZCOWtvSllIelczZlFkazg1bDR1czhnRlFIVVZtS19TdU5GZlFvbFZfU0NOUnBSV3YtMW1HRi1yY1hDUnhlZXBSZkdE?oc=5",
+      "source": "WION",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZjBjbkludGZvTGFVbnBtd2RkMFFQamtnNDRnZzlOeC01OGZ2QmRkaE9vYWVibXFtc2M2elVlNVBZa3FqN2JoV0NlYW10SHphYzNCNi0wUGN4YWNRN3B3VTREeUpDd1FVdmRiQmZlZVdxNXhVSFdmdkZpcFFhYTNRQUk1UUQ3Q20tMXg5ejc5QXRjWXpScmp3MTdYTWhxVHJFcjlOc3hBRHExaUU0MnBNbTgzd0ZwSHYtLWtJbDdDcmh3OHlvR0lvazg0T0ZWVEFSbkhvS0Jmb9IB3AFBVV95cUxNbUh0Z3dSSDI5TnM3VmxnbE5xWE1XX056bDhRWmpoNGJ4eVFaU05OMFRKLUpvM0sxcW5fNjFyVFRLUkZHaHBRSlNyeFRYVC1WNmNJVW5qT2IwZXg4Tm1UazhtVHRRVS1WWjh0bXdleUFTb2tkNEUyWDhwNkppTVlnOW1TQ3k4dkZublc4alU5X3lJSy1nWnFBOVZCOWtvSllIelczZlFkazg1bDR1czhnRlFIVVZtS19TdU5GZlFvbFZfU0NOUnBSV3YtMW1HRi1yY1hDUnhlZXBSZkdE?oc=5"
+      },
+      "published": "2026-12-18T04:52:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 21,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 11.455027685185184,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "industry"
+      ]
+    },
+    {
+      "id": "247c97822451910e91931acb",
+      "title": "The exit of heavy trucks to China has been restricted at the Irkeshtam checkpoint. - open.kg",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXhsV1RFemo0RThtM1pXZUNXVV83NDV6RC1EZ3BVTWFDNUNNT1lQREdlanRQY0o5NktxR3gyS0pOT0ZMT3hVS3poR0p6VGtUbUJXZTdBOHVpQ1VxcWJVd0d0LTRrSi10TUJKUWh1bHFCdVNLX2VuY0dNQ0U4eTZybVNuTjU5OEt4ZEFTNDl3MkhBVWxSbFlRSGJQOG5WLU1pWVdrYQ?oc=5",
+      "source": "open.kg",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXhsV1RFemo0RThtM1pXZUNXVV83NDV6RC1EZ3BVTWFDNUNNT1lQREdlanRQY0o5NktxR3gyS0pOT0ZMT3hVS3poR0p6VGtUbUJXZTdBOHVpQ1VxcWJVd0d0LTRrSi10TUJKUWh1bHFCdVNLX2VuY0dNQ0U4eTZybVNuTjU5OEt4ZEFTNDl3MkhBVWxSbFlRSGJQOG5WLU1pWVdrYQ?oc=5"
+      },
+      "published": "2026-12-18T04:51:14.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 21,
@@ -338,442 +769,73 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 11.168440162037037,
+        "timeliness": 11.45396287037037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "94c5349464c4f6a4efc625fc",
+      "title": "Chinese researcher chips away at web encryption with AI - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObV9FZW85cWs4Q3lNZzVseElJZGRBZDZWQ05yU2RJNTlfX1JfRnRHRHNTOU9MZ2pIcjkzUVNzMzhTd0Z6SmIwZ3pBNHc4bzZvWGlSbnlnU29BZDhQMXNGUXlpdXI3Vk1pZU9QTDZiV05iY2Mwc1VJUENyN2R5bmlmZXFBaVc1VEZfWV81VkJ5X0Q4V1FMTG8ySWo2WEk4ZjJEY1F4aEo3ZGVHV3gzQlow?oc=5",
+      "source": "The Straits Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObV9FZW85cWs4Q3lNZzVseElJZGRBZDZWQ05yU2RJNTlfX1JfRnRHRHNTOU9MZ2pIcjkzUVNzMzhTd0Z6SmIwZ3pBNHc4bzZvWGlSbnlnU29BZDhQMXNGUXlpdXI3Vk1pZU9QTDZiV05iY2Mwc1VJUENyN2R5bmlmZXFBaVc1VEZfWV81VkJ5X0Q4V1FMTG8ySWo2WEk4ZjJEY1F4aEo3ZGVHV3gzQlow?oc=5"
+      },
+      "published": "2026-12-18T04:50:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 21,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "unclassified",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 0,
+        "timeliness": 11.452249907407408,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "chinese-interest"
       ],
-      "similarHeadlineIds": [
-        "0ba9d42a4672e154220a0342"
-      ]
-    },
-    {
-      "id": "9c472cfeaac850c7d782f7b4",
-      "title": "House Passes Bill to Ban Chinese Vehicles, Sends It to Trump - NTD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR240Qi1CM24xSWpDZ0VKTDk3VmRtOERhaVFYSWR5T3JCQUdlOVRRU2t1cVI2TXVVSzBKQWlCQ0VWcURtX182VUN2R2hjbkJOOUx4enR3WFJjdlRtckdNdFVYQlRjRndXYm45V3N3NXBkNDh2YzkzSTU2THRCdFBsWHpwRHhITVlPbnFSa0VyRnZyY2Y2bEZV?oc=5",
-      "source": "NTD News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR240Qi1CM24xSWpDZ0VKTDk3VmRtOERhaVFYSWR5T3JCQUdlOVRRU2t1cVI2TXVVSzBKQWlCQ0VWcURtX182VUN2R2hjbkJOOUx4enR3WFJjdlRtckdNdFVYQlRjRndXYm45V3N3NXBkNDh2YzkzSTU2THRCdFBsWHpwRHhITVlPbnFSa0VyRnZyY2Y2bEZV?oc=5"
-      },
-      "published": "2026-12-17T21:36:57.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 11.168440162037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "93c2a889c8e3bb4ae5d26e75",
-      "title": "US-sanctioned tanker crosses Hormuz after calling at Iranian port - Iran International",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rbGQwckNxa0pLSURFVDlZSXJyZ3lNQ2s2MGlmWWUzTDlkSmxLYXpJdDRIN3RaY243LXg2d1RNbWRiS3FzYnhxOTN4X3BodlFwdGc?oc=5",
-      "source": "Iran International",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rbGQwckNxa0pLSURFVDlZSXJyZ3lNQ2s2MGlmWWUzTDlkSmxLYXpJdDRIN3RaY243LXg2d1RNbWRiS3FzYnhxOTN4X3BodlFwdGc?oc=5"
-      },
-      "published": "2026-12-17T21:32:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.162305902777778,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "0c95d7af749c1400781601a3",
-      "title": "Digital innovation in mining - remote operations of Gold Fields Salares Norte - ABB",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdDdLX0E0YTZXLU9xaEFWTHU0YjJlSzI4cHVDUDJnWWRaQjlfeHZBNGpveUdoMVdDVUd6R3htSkZKaGpMMUxuRFN4dldySTQzR2hrS3ZZVzdfVFFOXzJqb0lULUVRc3FPamtveWlvS2ZFenlZR1AtRFZLeEFIQUtraE4wUWdxcTExakNGdVhBQlVnZEtTbXY5QkNualVOT2YzaGE2TGZB?oc=5",
-      "source": "ABB",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdDdLX0E0YTZXLU9xaEFWTHU0YjJlSzI4cHVDUDJnWWRaQjlfeHZBNGpveUdoMVdDVUd6R3htSkZKaGpMMUxuRFN4dldySTQzR2hrS3ZZVzdfVFFOXzJqb0lULUVRc3FPamtveWlvS2ZFenlZR1AtRFZLeEFIQUtraE4wUWdxcTExakNGdVhBQlVnZEtTbXY5QkNualVOT2YzaGE2TGZB?oc=5"
-      },
-      "published": "2026-12-17T21:27:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.155361458333333,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "9948f73185f7e0db9973f106",
-      "title": "Saudi-Linked Oil Tanker Sinks Off Djibouti, 7 Missing - يمن مونيتور",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tU3BTSE1zcDlHQWVFbGYtSGNFbmpBSjd3OVExU3VYb3VONlc0dkNfVG1uLVpNWGZ2b0lBeGpHQXdnVDRwa0FpNnVILWhHd0ItRmFhU0Q2WW9VRXp2dnMzUk4yY0NYUXJmZXdXZ0RpWTBscWY1NHc?oc=5",
-      "source": "يمن مونيتور",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tU3BTSE1zcDlHQWVFbGYtSGNFbmpBSjd3OVExU3VYb3VONlc0dkNfVG1uLVpNWGZ2b0lBeGpHQXdnVDRwa0FpNnVILWhHd0ItRmFhU0Q2WW9VRXp2dnMzUk4yY0NYUXJmZXdXZ0RpWTBscWY1NHc?oc=5"
-      },
-      "published": "2026-12-17T21:24:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.151310532407408,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "65b4dc7214a80e66a4c9dd0e",
-      "title": "Colombia’s Ecopetrol Doubles Down on Oil and Gas in Major Strategic Reset - Yahoo Finance",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkRBOFJwZGVxbkgwdFBCUXUwOTZsM2dFTkZ1MzRQam0zdTJXRkpCa3JkOThlZzFLbkN4SWZid0JYcVBub0xzX1FVNXc2NDF3WTcza3hscTBBQW45a3Uzall5U05HQ0JMd0xkLXlsd3dBVHZIZjdNT19YNktuUVdrR1l0S0VNMk9JYURHU2VtU3lFenV0THFB?oc=5",
-      "source": "Yahoo Finance",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkRBOFJwZGVxbkgwdFBCUXUwOTZsM2dFTkZ1MzRQam0zdTJXRkpCa3JkOThlZzFLbkN4SWZid0JYcVBub0xzX1FVNXc2NDF3WTcza3hscTBBQW45a3Uzall5U05HQ0JMd0xkLXlsd3dBVHZIZjdNT19YNktuUVdrR1l0S0VNMk9JYURHU2VtU3lFenV0THFB?oc=5"
-      },
-      "published": "2026-12-17T21:21:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.147259606481482,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "f5c03be4ab2c32833a46d733",
-      "title": "Colombia's Ecopetrol Doubles Down on Oil and Gas in Major Strategic Reset - Crude Oil Prices Today | OilPrice.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2FNQ0Y1d3pPOVhxUml1WDhjZ3BMTEJTdlc5Y0dkMHhfM0xzTlYxX0ZpM0tIcFNtZlp6YTVZclBMWllvenZfZzkzeGVueW9PTElxT2FXX0xNcy1Dc2lTNGsxMlQzRXl2ODQ2QmlRMkhRMzctZ3I2Z1VTcDRWaDhkWHVCQ2c5U2tVbFlxeHQxcGlpN0F6amQ5NzZYNlIxNVZpQ0MwREFaUDVSanQyS2ppetIBtgFBVV95cUxQb2xGN3Z0Y1lJTVdZN1J4dHJ3dXdVQ3Rjdl82MnpXcE10bnlJNnAtN183OHJhbXdNSW5ISnljazVsbjFycU84VXY2WEN2UkMyZ3k0cGc1Zk1ESXBrbEtZUDQ3QkpGQVJDQlNGaDI3TkdWeUJjajUtVndQY2tyN2wxR0o4R1djcFAzVzdQUU55bTIzZFNVWjVJV04wZGFQQTN5Mmt0OVBwWGxaNzQ0UUtkaERRUk80dw?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2FNQ0Y1d3pPOVhxUml1WDhjZ3BMTEJTdlc5Y0dkMHhfM0xzTlYxX0ZpM0tIcFNtZlp6YTVZclBMWllvenZfZzkzeGVueW9PTElxT2FXX0xNcy1Dc2lTNGsxMlQzRXl2ODQ2QmlRMkhRMzctZ3I2Z1VTcDRWaDhkWHVCQ2c5U2tVbFlxeHQxcGlpN0F6amQ5NzZYNlIxNVZpQ0MwREFaUDVSanQyS2ppetIBtgFBVV95cUxQb2xGN3Z0Y1lJTVdZN1J4dHJ3dXdVQ3Rjdl82MnpXcE10bnlJNnAtN183OHJhbXdNSW5ISnljazVsbjFycU84VXY2WEN2UkMyZ3k0cGc1Zk1ESXBrbEtZUDQ3QkpGQVJDQlNGaDI3TkdWeUJjajUtVndQY2tyN2wxR0o4R1djcFAzVzdQUU55bTIzZFNVWjVJV04wZGFQQTN5Mmt0OVBwWGxaNzQ0UUtkaERRUk80dw?oc=5"
-      },
-      "published": "2026-12-17T21:21:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.147259606481482,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "ce4884e95747e92152b7e73d",
-      "title": "Iraq eyes higher oil flows via Turkey as Hormuz transit talks with Iran progress: Minister - Rudaw",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaXNMU2FvajVzc1RpNk13dDVCdTJBOE11WWdRVU5pSThSdG9iZF9HQ3ktVGx0N2xPS3ZhNldYY2JvY2w5UFR5eWh4dFVWRzZEdURKd0hPbmdJWVpvd2ZmdF9tdDdOX2lFT0htRk51VGMzUWMtRndhUmUzZDB5SFROXzJaSWg5dUNXWmhvNDdhd1ZNN0tJTlhjSFVKZ3ZSWkhPWmc4V1BKMzJXck5heWstWnJsQTRZQmk3Q3JrMEh2c1BieV9BN0Z3SXIxOVdma3E1UXRwaEMzV0tobi1OQThwdA?oc=5",
-      "source": "Rudaw",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaXNMU2FvajVzc1RpNk13dDVCdTJBOE11WWdRVU5pSThSdG9iZF9HQ3ktVGx0N2xPS3ZhNldYY2JvY2w5UFR5eWh4dFVWRzZEdURKd0hPbmdJWVpvd2ZmdF9tdDdOX2lFT0htRk51VGMzUWMtRndhUmUzZDB5SFROXzJaSWg5dUNXWmhvNDdhd1ZNN0tJTlhjSFVKZ3ZSWkhPWmc4V1BKMzJXck5heWstWnJsQTRZQmk3Q3JrMEh2c1BieV9BN0Z3SXIxOVdma3E1UXRwaEMzV0tobi1OQThwdA?oc=5"
-      },
-      "published": "2026-12-17T21:17:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.14188923611111,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "fa6ea6f2111685b981178d85",
-      "title": "Klaipėda Port to introduce new infrastructure charges and discounts for greener ships in 2027 - https://megaproject.com/",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVBQV0hUb3lEN2YwWFl4VXMwZUFUUUx6NEZ0ZWVmdEtvZWNWbzFIcGZDbjlZUTAwVDRpMWZ2aFBpSmx1eE9fMURPcTZlc3lBamR0cC13TWFPSElrejl2WTQyV2NWenJINTRBd2xvU20zN2ticS1VVkF2YXFVNnpuMUVoN3ZTNWYyVkJ3d0d5bkVMNjluTGJOMEtaM05wTjY2STJ3SVpwcVFfbldoOW5CMTVmNk9aQjl4WXIwbXpfbVdzOVUyS21nS3R3?oc=5",
-      "source": "https://megaproject.com/",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVBQV0hUb3lEN2YwWFl4VXMwZUFUUUx6NEZ0ZWVmdEtvZWNWbzFIcGZDbjlZUTAwVDRpMWZ2aFBpSmx1eE9fMURPcTZlc3lBamR0cC13TWFPSElrejl2WTQyV2NWenJINTRBd2xvU20zN2ticS1VVkF2YXFVNnpuMUVoN3ZTNWYyVkJ3d0d5bkVMNjluTGJOMEtaM05wTjY2STJ3SVpwcVFfbldoOW5CMTVmNk9aQjl4WXIwbXpfbVdzOVUyS21nS3R3?oc=5"
-      },
-      "published": "2026-12-17T21:09:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.130917013888888,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
+      "possibleDuplicateIds": [
+        "b8dcca1e951a28f580dc2a34"
       ],
       "similarHeadlineIds": [
-        "0eba27efa7d379355c653863"
+        "b8dcca1e951a28f580dc2a34"
       ]
     },
     {
-      "id": "7732113fa3a9885028d33bb3",
-      "title": "Türkiye’s gold mining debut in Niger and Sahel economics | Daily Sabah - Daily Sabah",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2dxTXFjT1IxV2RQelU4N1V1eTVEOEk1RlU2akpnak1HOXM3WEYxUU16MFc5c1VlQ1hPZU9OQ0VFWlI2LVhHcVJoeGpTM05IZzFlc2ExR3hQUFU4VHFWd1l3Z0kyTE1yZGRkS1JnVjluVm12OVNJVHQ1d1J0X3dldmtUdVJZSWl6ZkVwLTF0QUlka2xWQkowei1PMFbSAaIBQVVfeXFMT3J5QzVRWGF1NmZsUGtiTkR2cFBxbFpVbnFfREJuNVRDX3E3bmZGOVRCU3Y0enVuaVRCdzhRd0Z0b2RjeUU2cndFS3BMakhMcjQzTkJKcGk4c09JUG1KR1hoQWRVaWJLaDBXcG1LeDVndGs2STdra1lvQkU2WmRTTlJtV2U4ZFVTNmU3LXhNVFhmM21uV3d0aGNsUE4wNHBVUmpB?oc=5",
-      "source": "Daily Sabah",
+      "id": "b8dcca1e951a28f580dc2a34",
+      "title": "Chinese researcher chips away at web encryption with AI - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlY5eHR2V1JWTUxxQURBQzBfSUhMMENDS0xhVW1XS3dnWjAyVWNVY0Rxa055ZTRRUmNvT1JMbmdnMy0tZGY0MXlGeG9XSmdVSXRvUk95TVJGTkxvb0hVaGUwOEFjX2sxeHI3Ti12VzlqeVBNbmVrU254MnpsZWdrOHFPRm40d3FJQlpRTS0yX2c2R3FscWRYNDRQQ1dFem5D?oc=5",
+      "source": "The Straits Times",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2dxTXFjT1IxV2RQelU4N1V1eTVEOEk1RlU2akpnak1HOXM3WEYxUU16MFc5c1VlQ1hPZU9OQ0VFWlI2LVhHcVJoeGpTM05IZzFlc2ExR3hQUFU4VHFWd1l3Z0kyTE1yZGRkS1JnVjluVm12OVNJVHQ1d1J0X3dldmtUdVJZSWl6ZkVwLTF0QUlka2xWQkowei1PMFbSAaIBQVVfeXFMT3J5QzVRWGF1NmZsUGtiTkR2cFBxbFpVbnFfREJuNVRDX3E3bmZGOVRCU3Y0enVuaVRCdzhRd0Z0b2RjeUU2cndFS3BMakhMcjQzTkJKcGk4c09JUG1KR1hoQWRVaWJLaDBXcG1LeDVndGs2STdra1lvQkU2WmRTTlJtV2U4ZFVTNmU3LXhNVFhmM21uV3d0aGNsUE4wNHBVUmpB?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlY5eHR2V1JWTUxxQURBQzBfSUhMMENDS0xhVW1XS3dnWjAyVWNVY0Rxa055ZTRRUmNvT1JMbmdnMy0tZGY0MXlGeG9XSmdVSXRvUk95TVJGTkxvb0hVaGUwOEFjX2sxeHI3Ti12VzlqeVBNbmVrU254MnpsZWdrOHFPRm40d3FJQlpRTS0yX2c2R3FscWRYNDRQQ1dFem5D?oc=5"
       },
-      "published": "2026-12-17T21:05:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.124065162037036,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "8357fd740d8720bcded69fb0",
-      "title": "French intelligence submits new report to Lebanon over Beirut port blast investigation - İlke Haber Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOczUtSkh0ZFg0eTkzOUtPYl9DNzVFMGI1Y3VvZ2gwa2I5R0lkWTNNVWRnSEZ6WElmZDM4QVVkemxGX19TdjJRSktlekprMjlSeTltVEphUlFjdjAydDJjd3JDTUV0cVVUVWtBNDgtQ2p4TEEtYTRYQXkxTC16Z0NTMmlkQ2JhdUZjdnh3TERpV3FNUk9ZUnhoenZaZGtEVUhxTnRYa2R6SG9hWkZ3ZlFLbDhpOEhYcGJhVWtUWDZtVko4QjQ?oc=5",
-      "source": "İlke Haber Ajansı",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOczUtSkh0ZFg0eTkzOUtPYl9DNzVFMGI1Y3VvZ2gwa2I5R0lkWTNNVWRnSEZ6WElmZDM4QVVkemxGX19TdjJRSktlekprMjlSeTltVEphUlFjdjAydDJjd3JDTUV0cVVUVWtBNDgtQ2p4TEEtYTRYQXkxTC16Z0NTMmlkQ2JhdUZjdnh3TERpV3FNUk9ZUnhoenZaZGtEVUhxTnRYa2R6SG9hWkZ3ZlFLbDhpOEhYcGJhVWtUWDZtVko4QjQ?oc=5"
-      },
-      "published": "2026-12-17T21:03:46.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.122352199074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "5fa509d17b97077ec7a2bc91",
-      "title": "Engaging China, safeguarding sovereignty - Inquirer.net",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHROSUpHbHBTV3RJcTdjYk9YSDZ4c1ZfLVRoUHlTTmcwS1B3bHJGRXMzWGI5d0d6dFpxa0FlelpzNWdYcERKcXBOYUFhdG9scWFTa05DTXpUeWVzTWRweGtacVo2b1dJQlBrRjJXVzYtQ0pHc0NuUXZncG01YXpOX9IBhgFBVV95cUxQSHFrU3RZckNMSE1yQXJmVVVScTJxRjBVc29UbXNDOU93X19aZG5jNlVaRlI2dldoWWZxc1hPa2xhZUJKUWxGR283Z3B6eFVBLXcxbnVyWUlJd2I4RW9LM2RXUmpXWDhKVkx0bE1LNFJ6aFRTWjY3THFLSWx4bl9JS28wVkxnQQ?oc=5",
-      "source": "Inquirer.net",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHROSUpHbHBTV3RJcTdjYk9YSDZ4c1ZfLVRoUHlTTmcwS1B3bHJGRXMzWGI5d0d6dFpxa0FlelpzNWdYcERKcXBOYUFhdG9scWFTa05DTXpUeWVzTWRweGtacVo2b1dJQlBrRjJXVzYtQ0pHc0NuUXZncG01YXpOX9IBhgFBVV95cUxQSHFrU3RZckNMSE1yQXJmVVVScTJxRjBVc29UbXNDOU93X19aZG5jNlVaRlI2dldoWWZxc1hPa2xhZUJKUWxGR283Z3B6eFVBLXcxbnVyWUlJd2I4RW9LM2RXUmpXWDhKVkx0bE1LNFJ6aFRTWjY3THFLSWx4bl9JS28wVkxnQQ?oc=5"
-      },
-      "published": "2026-12-17T21:03:00.000Z",
+      "published": "2026-12-18T04:50:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 21,
@@ -795,53 +857,18 @@
       "scoreComponents": {
         "severity": 0,
         "impact": 0,
-        "timeliness": 11.12128738425926,
+        "timeliness": 11.452249907407408,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "f696b4d34e1ae87fb5d2adbf",
-      "title": "Ukrainian Defense Forces struck key facilities at Ryazan Oil Refinery: the \"heart\" of plant was damaged - ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQckZvdWhhVDdiN0F4UUpoRkJLMTh5OWhveHBoVlZCWWVUcFVoYTFPWF9mdWx4ekJfM1hXWUQ4ZkRibXIwU1RqV042SXZKR1pyc3h0YWJlZHZqb3lmUDRLZHBvZTg4emNzMEZ4aXhfMmdjODJZS0JDRzJqVkJiUy1KZV9ERGM4ZUZPbXF1Ul9uQVdRYzhfd1NKV3hrMzg5a2hobXRHNWhFY0tJeEg1b2k3TW5fMm8zeGJ3ZEk4RlFteHVHYXRIMVg5Qk9BOEU4UdIB0wFBVV95cUxNNnA2dFdXOS1VUFB0cXBTaGM1UG1TTk5IR3hKYnhxQUYxQU5ZRFFqQXc5VmxtUlNsMVRacWxVT0Nkb21xTjZvT3lqbmI3UWNvaHZTcE9pRjFqTlItbmZBRjZwWVI2eGhOM0xNTGpmbVFSRWNoM2l3Q2RvdU56aDc1MlJaRlVGWjdJMnlBVEJmUzFBbEFvSmxyNEhlT25IYjExVUR2UE9lT3lNbWI0RGRRdDRRVy1WTXpMd3Q2NkRhV2ZhSkk5eTFGb2hRaWdxb0RVR1hz?oc=5",
-      "source": "ukranews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQckZvdWhhVDdiN0F4UUpoRkJLMTh5OWhveHBoVlZCWWVUcFVoYTFPWF9mdWx4ekJfM1hXWUQ4ZkRibXIwU1RqV042SXZKR1pyc3h0YWJlZHZqb3lmUDRLZHBvZTg4emNzMEZ4aXhfMmdjODJZS0JDRzJqVkJiUy1KZV9ERGM4ZUZPbXF1Ul9uQVdRYzhfd1NKV3hrMzg5a2hobXRHNWhFY0tJeEg1b2k3TW5fMm8zeGJ3ZEk4RlFteHVHYXRIMVg5Qk9BOEU4UdIB0wFBVV95cUxNNnA2dFdXOS1VUFB0cXBTaGM1UG1TTk5IR3hKYnhxQUYxQU5ZRFFqQXc5VmxtUlNsMVRacWxVT0Nkb21xTjZvT3lqbmI3UWNvaHZTcE9pRjFqTlItbmZBRjZwWVI2eGhOM0xNTGpmbVFSRWNoM2l3Q2RvdU56aDc1MlJaRlVGWjdJMnlBVEJmUzFBbEFvSmxyNEhlT25IYjExVUR2UE9lT3lNbWI0RGRRdDRRVy1WTXpMd3Q2NkRhV2ZhSkk5eTFGb2hRaWdxb0RVR1hz?oc=5"
-      },
-      "published": "2026-12-17T21:01:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 21,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 11.119643865740741,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "94c5349464c4f6a4efc625fc"
+      ],
+      "similarHeadlineIds": [
+        "94c5349464c4f6a4efc625fc"
       ]
     }
   ]

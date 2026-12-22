@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-22T07:30:10.859223+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T07:36:33.350Z",
+  "generated": "2026-12-22T11:25:11.226Z",
   "page": 5,
   "pages": 2157,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.048949421296296,
+        "timeliness": 18.731300833333332,
         "focus": 15,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.910199421296298,
+        "timeliness": 18.592550833333334,
         "focus": 15,
         "sourceReliability": null
       },
@@ -195,7 +195,7 @@
       "published": "2026-12-21T13:40:34.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 69,
+      "score": 68,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "recent",
@@ -214,7 +214,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.50679664351852,
+        "timeliness": 18.189148055555556,
         "focus": 15,
         "sourceReliability": null
       },
@@ -283,7 +283,7 @@
       "published": "2026-12-21T13:39:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 69,
+      "score": 68,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "recent",
@@ -302,7 +302,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.504921643518518,
+        "timeliness": 18.187273055555554,
         "focus": 15,
         "sourceReliability": null
       },
@@ -329,7 +329,7 @@
       "score": 68,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -345,7 +345,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.202190162037038,
+        "timeliness": 17.884541574074074,
         "focus": 15,
         "sourceReliability": null
       },
@@ -417,7 +417,7 @@
       "score": 68,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -433,7 +433,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.16538460648148,
+        "timeliness": 17.847736018518518,
         "focus": 15,
         "sourceReliability": null
       },
@@ -479,7 +479,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 11.118972569444445,
+        "timeliness": 10.801323981481481,
         "focus": 10,
         "sourceReliability": null
       },
@@ -527,7 +527,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.84128738425926,
+        "timeliness": 18.523638796296297,
         "focus": 15,
         "sourceReliability": 6
       },
@@ -572,108 +572,13 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 10.001194791666666,
+        "timeliness": 9.683546203703704,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "214e674c607b53435fea411b",
-      "title": "Mali army says has freed 18 abducted Chinese - EWN",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMExLdUJwSnJ1MmptZm1PdGFvZlU1VTZCVUxiWnh5WWZ3amRNSkhBMkVrdWhqUzRySWpYTFlHSm1iTUJ4TWZ4MUhTZUkzVjU4em42UEVRQ28tdnA2U1Z5VTFwbmtnYVFFb0ZtMlRKTTRvSEpRc2RYWlFjZVZwc1NrU3Jqcw?oc=5",
-      "source": "EWN",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMExLdUJwSnJ1MmptZm1PdGFvZlU1VTZCVUxiWnh5WWZ3amRNSkhBMkVrdWhqUzRySWpYTFlHSm1iTUJ4TWZ4MUhTZUkzVjU4em42UEVRQ28tdnA2U1Z5VTFwbmtnYVFFb0ZtMlRKTTRvSEpRc2RYWlFjZVZwc1NrU3Jqcw?oc=5"
-      },
-      "published": "2026-12-17T04:53:36.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 65,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 9.77489849537037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "chinese-interest"
-      ],
-      "possibleDuplicateIds": [
-        "14be0e1c39a0344886caf059"
-      ],
-      "similarHeadlineIds": [
-        "14be0e1c39a0344886caf059",
-        "a8e3cdb333a83e051f733a43"
-      ]
-    },
-    {
-      "id": "a8e3cdb333a83e051f733a43",
-      "title": "Mali army says has freed 18 abducted Chinese - 24 News HD",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUldqQ1p6X0VwWlZueE56WksyZGJDelRZd19sVDlBU1gzMTZYM3oxVEdFV29JY2JITVUwT2JiQ191ZmN3dFIwMUoxcUdJNDNpLXFiTVlZR05LVDh0YndNVDlzYm9uS2JNNExuYy1mTnQtaHZpWmJHOWhRX21Jc3ViV2h3?oc=5",
-      "source": "24 News HD",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUldqQ1p6X0VwWlZueE56WksyZGJDelRZd19sVDlBU1gzMTZYM3oxVEdFV29JY2JITVUwT2JiQ191ZmN3dFIwMUoxcUdJNDNpLXFiTVlZR05LVDh0YndNVDlzYm9uS2JNNExuYy1mTnQtaHZpWmJHOWhRX21Jc3ViV2h3?oc=5"
-      },
-      "published": "2026-12-17T04:26:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 65,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 9.737305902777779,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "14be0e1c39a0344886caf059",
-        "214e674c607b53435fea411b"
       ]
     },
     {
@@ -1974,6 +1879,101 @@
       ],
       "similarHeadlineIds": [
         "7637ad6afa0781257c2ddc1e"
+      ]
+    },
+    {
+      "id": "7637ad6afa0781257c2ddc1e",
+      "title": "Militants take hostages in Pakistan mining camp raid, including foreigners - South China Morning Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWnZteXloRTYwVktXNHVhVXBScktodW0zSHJIQXhMVzdhbzdxa2lKWXF1YUM2VnhHU09kVURZdzBYOU1fRVRaSGlBeU90MzNhWkMxQ3EyNWxwNGNJSUQ4ZVNQNG5CNmp1Ukc0aDNUMDh1dHh1SkZMOUljTVFpRHBOOU1iWXpETjZYUUZSbThzWktNQWN2Z3VNdk5tOTdsQVhDYy1sdmxpZ2ZhcENEamhCM3hpM1VPVExHMzljZURzbzB4TDRpOVFV0gHHAUFVX3lxTE1fTEQ2VTlRTkxGWW1IanhOQy1VNDcxazYzSXBCV0FCN0xVenJFOVJSd2ZfR052bEVZeXVJREdnWHdfaUZTQXA3RmRJazM3WlR0YlF2QkpjRWVJdWVZQUtRcENQVHJxX2lVM1psRHMzRm91M0lLek5ITk5NZWxRbzJPN0tTSEEwc1N1UHE2XzY0X2JjMlYyVTI1MTQ2bWs5dlprejk0VDhqRWZ2SzdocjRDY1I1QnVoWXBmd1U3d3QteWpjXzYySjA?oc=5",
+      "source": "South China Morning Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWnZteXloRTYwVktXNHVhVXBScktodW0zSHJIQXhMVzdhbzdxa2lKWXF1YUM2VnhHU09kVURZdzBYOU1fRVRaSGlBeU90MzNhWkMxQ3EyNWxwNGNJSUQ4ZVNQNG5CNmp1Ukc0aDNUMDh1dHh1SkZMOUljTVFpRHBOOU1iWXpETjZYUUZSbThzWktNQWN2Z3VNdk5tOTdsQVhDYy1sdmxpZ2ZhcENEamhCM3hpM1VPVExHMzljZURzbzB4TDRpOVFV0gHHAUFVX3lxTE1fTEQ2VTlRTkxGWW1IanhOQy1VNDcxazYzSXBCV0FCN0xVenJFOVJSd2ZfR052bEVZeXVJREdnWHdfaUZTQXA3RmRJazM3WlR0YlF2QkpjRWVJdWVZQUtRcENQVHJxX2lVM1psRHMzRm91M0lLek5ITk5NZWxRbzJPN0tTSEEwc1N1UHE2XzY0X2JjMlYyVTI1MTQ2bWs5dlprejk0VDhqRWZ2SzdocjRDY1I1QnVoWXBmd1U3d3QteWpjXzYySjA?oc=5"
+      },
+      "published": "2026-12-05T01:07:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 65,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
+      ],
+      "possibleDuplicateIds": [
+        "2a96772bd6283e03a474176d"
+      ],
+      "similarHeadlineIds": [
+        "2a96772bd6283e03a474176d"
+      ]
+    },
+    {
+      "id": "463ce42cff9be21ff290619b",
+      "title": "Attacks Reported in Balochistan’s Kech, Kohlu and Chagai",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/attacks-reported-in-balochistans-kech-kohlu-and-chagai/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/attacks-reported-in-balochistans-kech-kohlu-and-chagai/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-21T19:44:54.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 18.695166574074072,
+        "focus": 15,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "a920cd8746d3d38197ccde23",
+        "6ffb5843756347f6559bebf0",
+        "ba955340301e9354188c2b6a"
       ]
     }
   ]
