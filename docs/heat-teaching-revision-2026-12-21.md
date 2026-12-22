@@ -55,3 +55,9 @@ Add a generated arrivals-hall illustration with an explicit fictional-image capt
 Both languages use identical geometry with localized descriptions. Images scale to the available width; diagrams retain full textual equivalents and print both states. Keep the question-bank version at 2026-12-22.5 so this visual-only update retains assessment progress. Tests check twelve bilingual states, exact lesson placement, toggle behaviour, image loading and mobile overflow.
 
 Also add a three-panel generated close-up operation illustration for 02.6: identify shared storage, move the contact card to another pocket, then retrieve it without the phone. The complete strip remains horizontally scrollable on narrow screens with a keyboard-focusable region and full text description.
+
+## Visible illustrations in every module — release 2026-12-22.7
+
+The prior release had only two concrete image assets; six other modules used diagrams inside method disclosures. Add nine distinct generated scenario images for modules 03–11, giving all eleven modules a concrete image. Each has a localized title, image description, three observation/action prompts and an explicit fictional-image label. Source images are generated teaching scenes; embedded papers and plans are illustrative, not operational documents.
+
+Place scene illustrations before the foundations and worked case, outside all disclosures. Add an image thumbnail to every directory card, a picture navigation strip in each module, and an Illustrated label on method links with diagrams. Open all six illustrated methods by default; direct picture navigation reopens them if a learner closes them. Preserve the prior contact-card operation strip and all twelve diagram states, assessment version and saved learning records. Verify eleven distinct image paths and actual image loading in every bilingual module, plus mobile layout, visibility and picture navigation.

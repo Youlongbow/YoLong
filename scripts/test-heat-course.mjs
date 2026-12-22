@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,restoreGuided,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-22.6');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-22.7');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));
@@ -82,3 +82,5 @@ for(const c of courses){
 const activityShape=a=>a.type==='branch'?[a.type,a.start,a.nodes.map(n=>[n.id,n.options.map(o=>o.next)])]:[a.type,a.items.map(i=>[i.id,i.answer,i.required]),a.categories?.length];
 assert.deepEqual(courses[0].modules.map(m=>activityShape(m.activity)),courses[1].modules.map(m=>activityShape(m.activity)));
 console.log('HEAT_ACTIVITY_CONTENT_PASS: 3 finite branching cases, 6 classifications, 2 selections; bilingual graphs, valid references and stored state checked.');
+
+for(const c of courses){assert.equal(new Set(c.modules.map(m=>m.sceneImage.src)).size,11);for(const m of c.modules){assert.ok(m.sceneImage.title&&m.sceneImage.alt&&m.sceneImage.caption&&m.sceneImage.notice);assert.equal(m.sceneImage.points.length,3);assert.ok(readFileSync('.'+m.sceneImage.src).length>1000);}}

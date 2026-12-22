@@ -153,5 +153,11 @@ for(const data of [zh,en]){
  w=mount(data,'01');assert.equal(document.querySelector('.heat-scene-photo img').getAttribute('src'),'/assets/heat/arrival-hall.webp');assert.ok(document.querySelector('.heat-scene-photo img').getAttribute('alt'));
 }
 console.log('HEAT_VISUAL_DOM_PASS: 12 bilingual diagram states, exact lesson placement, captions, toggles, unique SVG IDs and arrival illustration.');
+
+for(const data of [zh,en]){
+ w=mount(data);assert.equal(document.querySelectorAll('.heat-module-photo').length,11);
+ for(const m of data.modules){w=mount(data,m.slug);const image=document.querySelector('.heat-scene-photo img');assert.ok(image&&image.closest('details')===null);assert.equal(image.getAttribute('src'),m.sceneImage.src);assert.equal(document.querySelectorAll('.heat-look-points li').length,3);assert.ok(document.querySelector('#heat-scene-illustration').compareDocumentPosition(document.querySelector('.heat-foundation'))&w.Node.DOCUMENT_POSITION_FOLLOWING);if(m.visual){assert.ok(document.querySelector('.heat-visual').closest('details').open);document.querySelector('.heat-visual').closest('details').open=false;document.querySelector('.heat-picture-nav a[href^="#skill-"]').click();assert.ok(document.querySelector('.heat-visual').closest('details').open);}}
+}
+console.log('HEAT_IMAGE_VISIBILITY_PASS: 11 illustrated module cards, 11 expanded scene images, 6 open visual methods and direct picture navigation in both languages.');
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');

@@ -9,7 +9,7 @@ for(let i=1;i<=48;i++){
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.6';
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.7';
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -51,6 +51,8 @@ try{
   await desktop.locator('#heat-guided').waitFor();
   assert.equal(await desktop.locator('.heat-facilitator,#heat-observer,.course-data-table').count(),0);
   assert.equal(await desktop.locator('.heat-foundation article').count(),2);
+  await desktop.locator('.heat-scene-photo img').waitFor();await desktop.waitForFunction(()=>{const i=document.querySelector('.heat-scene-photo img');return i?.complete&&i.naturalWidth>0});
+  assert.equal(await desktop.locator('.heat-look-points li').count(),3);
   await desktop.locator('[data-heat-decision]:visible').first().click();
   assert.ok(await desktop.locator('.heat-choice-feedback:visible').first().isVisible());
   await desktop.locator('.heat-scene-nav [data-heat-stage="1"]').click();
@@ -76,7 +78,7 @@ try{
  // Exercise the published assessment and search, independently of unrelated site pages.
  await desktop.goto(base+'/training/zh/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('#heat-search').waitFor();
- assert.equal(await desktop.locator('.heat-module').count(),11);
+ assert.equal(await desktop.locator('.heat-module').count(),11);assert.equal(await desktop.locator('.heat-module-photo').count(),11);
  await desktop.locator('#heat-search').fill('失联');
  const matched=await desktop.locator('.heat-module:visible').count();assert.ok(matched>0&&matched<11);
  await desktop.goto(base+'/training/zh/01/?view=practice',{waitUntil:'domcontentloaded',timeout:60000});
@@ -100,6 +102,7 @@ try{
  for(const lang of ['zh','en'])for(const slug of ['01','02','05','08','09','11']){
   await phone.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
   await phone.locator('#heat-guided').waitFor();
+  await phone.waitForFunction(()=>{const i=document.querySelector('.heat-scene-photo img');return i?.complete&&i.naturalWidth>0});
   assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Guided lesson fits mobile '+lang);
   await phone.locator('[data-heat-decision]:visible').first().click();
   assert.ok(await phone.locator('.heat-choice-feedback:visible').first().isVisible());
