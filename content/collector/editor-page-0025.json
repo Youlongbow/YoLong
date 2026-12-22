@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-22T00:24:40.648812+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T00:30:50.396Z",
+  "generated": "2026-12-22T03:53:56.821Z",
   "page": 25,
   "pages": 2128,
   "queue": [
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.002457314814816,
+        "timeliness": 14.72008125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -83,56 +83,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.890767499999999,
+        "timeliness": 14.608391435185187,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "e0d127fca668ad25ef1c8b89",
-      "title": "Drones Hit Russia’s Rostvertol Helicopter Plant After Strike on Ilsky Oil Refinery - Kyiv Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZHVvd1dCQ2VveXIxUkFfaWJXRUtwNWhCb200a3dVY0lIMmlrZE83NFN2SlV4ZjJZb3p4ajlWNGRHM1BCZ2d0R3Vlaw?oc=5",
-      "source": "Kyiv Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZHVvd1dCQ2VveXIxUkFfaWJXRUtwNWhCb200a3dVY0lIMmlrZE83NFN2SlV4ZjJZb3p4ajlWNGRHM1BCZ2d0R3Vlaw?oc=5"
-      },
-      "published": "2026-12-19T07:25:59.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 65,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 14.57789712962963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
         "drone-attack-lead"
       ]
     },
@@ -169,7 +126,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 10.291809166666667,
+        "timeliness": 10.009433101851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -211,7 +168,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 0.4921100925925934,
+        "timeliness": 0.2097340277777775,
         "focus": 10,
         "sourceReliability": null
       },
@@ -233,8 +190,8 @@
         "213c74ddeef0c246c292f8aa",
         "6a9092b39079b4a6327957e1",
         "75a52ec84bfea5fe595abe50",
-        "0e372e1b80bc6e0fb5aba7ba",
         "b3a8cee4a45c6620f0d9e86b",
+        "0e372e1b80bc6e0fb5aba7ba",
         "2bf90f363b440e23f07d280d",
         "f9a4665a3b236080ddd36502",
         "f9c9a8d101c4f5b818c1f2fa",
@@ -577,7 +534,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.209170277777776,
+        "timeliness": 18.926794212962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -626,7 +583,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.208498981481483,
+        "timeliness": 18.926122916666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -643,6 +600,178 @@
       ]
     },
     {
+      "id": "e0d127fca668ad25ef1c8b89",
+      "title": "Drones Hit Russia’s Rostvertol Helicopter Plant After Strike on Ilsky Oil Refinery - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZHVvd1dCQ2VveXIxUkFfaWJXRUtwNWhCb200a3dVY0lIMmlrZE83NFN2SlV4ZjJZb3p4ajlWNGRHM1BCZ2d0R3Vlaw?oc=5",
+      "source": "Kyiv Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZHVvd1dCQ2VveXIxUkFfaWJXRUtwNWhCb200a3dVY0lIMmlrZE83NFN2SlV4ZjJZb3p4ajlWNGRHM1BCZ2d0R3Vlaw?oc=5"
+      },
+      "published": "2026-12-19T07:25:59.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 14.295521064814814,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "2bae40f372c911cd5e8a1ca5",
+      "title": "Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2RlTGJlWFlZbWpycFZKOHpEa3ludEZnVXlQVFhLN3JIajZoVnp4aWZFLUZBUlhGVXk4ZW8tOFRoRE52NUVORGU0UEZpMnAxNFRqYVpPa2I1N3JhY00yY3doaUFaazd1dTliNWlZbWtWcEFFa2RDcXgxcS13M1Zic3ZUT0VIOUtlbWhMWDhPRlU2YTFyRWVNUDZIWGhjMTIz?oc=5",
+      "source": "EnergyNow",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2RlTGJlWFlZbWpycFZKOHpEa3ludEZnVXlQVFhLN3JIajZoVnp4aWZFLUZBUlhGVXk4ZW8tOFRoRE52NUVORGU0UEZpMnAxNFRqYVpPa2I1N3JhY00yY3doaUFaazd1dTliNWlZbWtWcEFFa2RDcXgxcS13M1Zic3ZUT0VIOUtlbWhMWDhPRlU2YTFyRWVNUDZIWGhjMTIz?oc=5"
+      },
+      "published": "2026-12-19T00:10:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 13.690984027777777,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "d6db87cb2a1a92a3782b1c50",
+      "title": "Major Russian Oil Refinery Ablaze After Reported Drone Strike - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WanVVWmxZdjFBTkc4T2o1LS1LRjhucW1GcUY0R1BMRjlZeXNyMGM5WFFaNlN2QVRlWTIyRTRDbnBnYmpYYlYzN1MyMA?oc=5",
+      "source": "Kyiv Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WanVVWmxZdjFBTkc4T2o1LS1LRjhucW1GcUY0R1BMRjlZeXNyMGM5WFFaNlN2QVRlWTIyRTRDbnBnYmpYYlYzN1MyMA?oc=5"
+      },
+      "published": "2026-12-19T00:08:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 13.687928472222222,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "0e4321fb5043d298f3b84f6e",
+      "title": "Eight people killed in drone strike on monastery in Ethiopia - СПЖ",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHI3eUM4VjNDa3h0VkxOc21kemxFX0QycUxqcjdKbjc1ZHBSVEdEd2ZiYmJWNGoxRzJ1b3RxaE9zMUthZUtPTlpaLWhJdjZIUVpJaFpmNlc2Nm1qcEdLN0lLeEY5NjJkTW9DYWpodTVxRV9BLVVoT2xBQzhxUVEzcEtOT2NCTkFpdENuM2QySEgxU1I3?oc=5",
+      "source": "СПЖ",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHI3eUM4VjNDa3h0VkxOc21kemxFX0QycUxqcjdKbjc1ZHBSVEdEd2ZiYmJWNGoxRzJ1b3RxaE9zMUthZUtPTlpaLWhJdjZIUVpJaFpmNlc2Nm1qcEdLN0lLeEY5NjJkTW9DYWpodTVxRV9BLVVoT2xBQzhxUVEzcEtOT2NCTkFpdENuM2QySEgxU1I3?oc=5"
+      },
+      "published": "2026-12-18T22:18:23.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 64,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 13.534965509259258,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
       "id": "1bcda61f807c25c1cba7701f",
       "title": "前往乌克兰港口油轮ORIS SOFI号，在罗马尼亚海域遭无人机袭击 - 网易新闻客户端",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sbE9LUU5hd3JPOUp2Zk9Xb1NtazhvOXN4YU50SGY5NHgyUHlGcERFVHhQV3FWNF8yX3htU05sc08wT1JyZENaR00wRVhKZjI1NUJZ?oc=5",
@@ -656,7 +785,7 @@
       "published": "2026-12-21T08:37:14.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 63,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -675,7 +804,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.676855462962962,
+        "timeliness": 18.39447939814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -755,7 +884,7 @@
       "published": "2026-12-21T07:40:16.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 63,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -774,7 +903,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.597735092592593,
+        "timeliness": 18.315359027777777,
         "focus": 10,
         "sourceReliability": null
       },
@@ -798,7 +927,7 @@
       "published": "2026-12-21T07:07:42.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 63,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -817,7 +946,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.55250361111111,
+        "timeliness": 18.270127546296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -828,109 +957,23 @@
       ]
     },
     {
-      "id": "2bae40f372c911cd5e8a1ca5",
-      "title": "Drone Strike in Egypt Sparks Security Concerns About Suez Oil Exports - EnergyNow",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2RlTGJlWFlZbWpycFZKOHpEa3ludEZnVXlQVFhLN3JIajZoVnp4aWZFLUZBUlhGVXk4ZW8tOFRoRE52NUVORGU0UEZpMnAxNFRqYVpPa2I1N3JhY00yY3doaUFaazd1dTliNWlZbWtWcEFFa2RDcXgxcS13M1Zic3ZUT0VIOUtlbWhMWDhPRlU2YTFyRWVNUDZIWGhjMTIz?oc=5",
-      "source": "EnergyNow",
+      "id": "303f0fcf44e38a1e303f5752",
+      "title": "Iraq Drone Attack Targets Oil Tanker Carrying 21 Indians, All Sailors Confirmed Safe - theopenpress.in",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWdxQWlHdm1MZmNrTXhBNDJ0QklSYnhfYUtZUFdPd0thcDJHdWF0TXRpZ2tvVWdNWlptaEc2MWNmS0lHa2RkQ3d4clBjQ3p2OWh3UkxHNUw1UHRBV1lkN2lTZ1BBLTA2bTNMb2FoN184RlBNWEhURVY1NElzRDJwQmd1TFdJOGRRUi1J?oc=5",
+      "source": "theopenpress.in",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU2RlTGJlWFlZbWpycFZKOHpEa3ludEZnVXlQVFhLN3JIajZoVnp4aWZFLUZBUlhGVXk4ZW8tOFRoRE52NUVORGU0UEZpMnAxNFRqYVpPa2I1N3JhY00yY3doaUFaazd1dTliNWlZbWtWcEFFa2RDcXgxcS13M1Zic3ZUT0VIOUtlbWhMWDhPRlU2YTFyRWVNUDZIWGhjMTIz?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWdxQWlHdm1MZmNrTXhBNDJ0QklSYnhfYUtZUFdPd0thcDJHdWF0TXRpZ2tvVWdNWlptaEc2MWNmS0lHa2RkQ3d4clBjQ3p2OWh3UkxHNUw1UHRBV1lkN2lTZ1BBLTA2bTNMb2FoN184RlBNWEhURVY1NElzRDJwQmd1TFdJOGRRUi1J?oc=5"
       },
-      "published": "2026-12-19T00:10:43.000Z",
+      "published": "2026-12-21T06:00:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 63,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 13.973360092592593,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "d6db87cb2a1a92a3782b1c50",
-      "title": "Major Russian Oil Refinery Ablaze After Reported Drone Strike - Kyiv Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WanVVWmxZdjFBTkc4T2o1LS1LRjhucW1GcUY0R1BMRjlZeXNyMGM5WFFaNlN2QVRlWTIyRTRDbnBnYmpYYlYzN1MyMA?oc=5",
-      "source": "Kyiv Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WanVVWmxZdjFBTkc4T2o1LS1LRjhucW1GcUY0R1BMRjlZeXNyMGM5WFFaNlN2QVRlWTIyRTRDbnBnYmpYYlYzN1MyMA?oc=5"
-      },
-      "published": "2026-12-19T00:08:31.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 13.970304537037038,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0e4321fb5043d298f3b84f6e",
-      "title": "Eight people killed in drone strike on monastery in Ethiopia - СПЖ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHI3eUM4VjNDa3h0VkxOc21kemxFX0QycUxqcjdKbjc1ZHBSVEdEd2ZiYmJWNGoxRzJ1b3RxaE9zMUthZUtPTlpaLWhJdjZIUVpJaFpmNlc2Nm1qcEdLN0lLeEY5NjJkTW9DYWpodTVxRV9BLVVoT2xBQzhxUVEzcEtOT2NCTkFpdENuM2QySEgxU1I3?oc=5",
-      "source": "СПЖ",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHI3eUM4VjNDa3h0VkxOc21kemxFX0QycUxqcjdKbjc1ZHBSVEdEd2ZiYmJWNGoxRzJ1b3RxaE9zMUthZUtPTlpaLWhJdjZIUVpJaFpmNlc2Nm1qcEdLN0lLeEY5NjJkTW9DYWpodTVxRV9BLVVoT2xBQzhxUVEzcEtOT2NCTkFpdENuM2QySEgxU1I3?oc=5"
-      },
-      "published": "2026-12-18T22:18:23.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
+      "cohort": "recent",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -945,58 +988,15 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 13.817341574074074,
+        "impact": 10,
+        "timeliness": 18.17609976851852,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
+        "industry",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "09c0bcec405ab7fc95d6b959",
-      "title": "U.S. Strikes Three Iranian Oil Tankers After Missile Attacks on Navy Warships - EnergyNow",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEk5SW1ubXpkSFhnUnJxQ0txVTVFZmlWVXNmYXZGOGF1QnduZkUwNERKcERTY1g2NTdJVlJpQlJ2OG9sLUZnUDF3aktZd0hQWVdFY2prQ1pPTUFlUGRPdS0xTmtfZG5jNlhVY1hROVRYZTdydlJfRklQRjBDb0JOM2swQjRvZnlWb18zNjhnNXFnN183ektrVjEwQjd1Y2dIU2h0UlpicGIyQQ?oc=5",
-      "source": "EnergyNow",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEk5SW1ubXpkSFhnUnJxQ0txVTVFZmlWVXNmYXZGOGF1QnduZkUwNERKcERTY1g2NTdJVlJpQlJ2OG9sLUZnUDF3aktZd0hQWVdFY2prQ1pPTUFlUGRPdS0xTmtfZG5jNlhVY1hROVRYZTdydlJfRklQRjBDb0JOM2swQjRvZnlWb18zNjhnNXFnN183ektrVjEwQjd1Y2dIU2h0UlpicGIyQQ?oc=5"
-      },
-      "published": "2026-12-18T20:45:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 13.688221203703705,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
