@@ -73,10 +73,10 @@ assert.equal(document.querySelectorAll('.heat-feedback').length,0,'Changing an a
 w=mount(zh,'01','practice');document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-quiz-error').textContent);assert.equal(document.querySelector('#heat-result'),null);
 const practice=zh.questions.filter(q=>q.mode==='practice'&&q.module==='01');
 for(const q of practice)document.querySelector('input[name="q-'+q.id+'"][value="'+q.answer+'"]').click();
-document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));assert.equal(document.querySelectorAll('.heat-feedback').length,15);assert.ok([...document.querySelectorAll('.heat-question input')].every(x=>x.disabled));
+document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));assert.equal(document.querySelector('#heat-certificate-apply'),null);assert.equal(document.querySelectorAll('.heat-feedback').length,15);assert.ok([...document.querySelectorAll('.heat-question input')].every(x=>x.disabled));
 saved=snapshot();w=mount(en,'01','practice',saved);assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));document.querySelector('#heat-review').click();assert.equal([...document.querySelectorAll('.heat-question')].filter(q=>!q.hidden).length,0);document.querySelector('#heat-retake').click();assert.equal(document.querySelector('#heat-result'),null);assert.equal(document.querySelectorAll('input:checked').length,0);
 w=mount(en,'11','exam');assert.equal(document.querySelector('[data-heat-explain]'),null);const exam=en.questions.filter(q=>q.mode==='exam');for(const q of exam){const a=q.module==='01'&&Number(q.id.split('-')[1])<=13?(q.answer+1)%q.options.length:q.answer;document.querySelector('input[name="q-'+q.id+'"][value="'+a+'"]').click()}
-document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('94%'));assert.ok(document.querySelector('#heat-result').textContent.includes('Review the feedback'));
+document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('94%'));assert.ok(document.querySelector('#heat-result').textContent.includes('Review the feedback'));assert.equal(document.querySelector('#heat-certificate-apply'),null,'A high overall score with a failed module does not qualify');
 // Selected-option feedback follows its canonical option after shuffling.
 w=mount(zh,'02','practice');
 const feedbackQuestion=zh.questions.find(q=>q.id==='02-S3');
@@ -159,5 +159,21 @@ for(const data of [zh,en]){
  for(const m of data.modules){w=mount(data,m.slug);const image=document.querySelector('.heat-scene-photo img');assert.ok(image&&image.closest('details')===null);assert.equal(image.getAttribute('src'),m.sceneImage.src);assert.equal(document.querySelectorAll('.heat-look-points li').length,3);assert.ok(document.querySelector('#heat-scene-illustration').compareDocumentPosition(document.querySelector('.heat-foundation'))&w.Node.DOCUMENT_POSITION_FOLLOWING);if(m.visual){assert.ok(document.querySelector('.heat-visual').closest('details').open);document.querySelector('.heat-visual').closest('details').open=false;document.querySelector('.heat-picture-nav a[href^="#skill-"]').click();assert.ok(document.querySelector('.heat-visual').closest('details').open);}}
 }
 console.log('HEAT_IMAGE_VISIBILITY_PASS: 11 illustrated module cards, 11 expanded scene images, 6 open visual methods and direct picture navigation in both languages.');
+// Certificate applications appear only after a complete, passing final assessment.
+for(const data of [zh,en]){
+ for(const [slug,view] of [['',''],['11',''],['11','exam']]){
+  w=mount(data,slug,view);assert.ok(document.querySelector('.heat-certificate-info'));assert.equal(document.querySelector('#heat-certificate-apply'),null);
+ }
+ document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
+ assert.equal(document.querySelector('#heat-certificate-apply'),null);
+ for(const q of data.questions.filter(q=>q.mode==='exam'))document.querySelector('input[name="q-'+q.id+'"][value="'+q.answer+'"]').click();
+ document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
+ const apply=document.querySelector('#heat-certificate-apply');assert.ok(apply);
+ const mail=new URL(apply.href);assert.equal(mail.protocol,'mailto:');assert.equal(mail.pathname,'longbow.msu@gmail.com');
+ assert.ok(mail.searchParams.get('subject').includes('HEAT'));assert.ok(mail.searchParams.get('body').includes('100%'));assert.ok(mail.searchParams.get('body').includes(data.version));
+ saved=snapshot();w=mount(data.lang==='zh'?en:zh,'11','exam',saved);assert.ok(document.querySelector('#heat-certificate-apply'));
+ document.querySelector('#heat-retake').click();assert.equal(document.querySelector('#heat-certificate-apply'),null);
+}
+console.log('HEAT_CERTIFICATE_DOM_PASS: bilingual notices, passing final exam, email details, language continuity and retake; no application for practice, incomplete or failed results.');
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');

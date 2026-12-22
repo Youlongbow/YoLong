@@ -9,7 +9,8 @@ for(let i=1;i<=48;i++){
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.7';
+  const renderer=await fetch(base+'/assets/heat-course.mjs?certificate-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.text());
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.7'&&renderer.includes('heat-certificate-apply');
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -78,7 +79,7 @@ try{
  // Exercise the published assessment and search, independently of unrelated site pages.
  await desktop.goto(base+'/training/zh/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('#heat-search').waitFor();
- assert.equal(await desktop.locator('.heat-module').count(),11);assert.equal(await desktop.locator('.heat-module-photo').count(),11);
+ assert.ok(await desktop.locator('.heat-certificate-info').isVisible());assert.equal(await desktop.locator('.heat-module').count(),11);assert.equal(await desktop.locator('.heat-module-photo').count(),11);
  await desktop.locator('#heat-search').fill('失联');
  const matched=await desktop.locator('.heat-module:visible').count();assert.ok(matched>0&&matched<11);
  await desktop.goto(base+'/training/zh/01/?view=practice',{waitUntil:'domcontentloaded',timeout:60000});
@@ -97,7 +98,15 @@ try{
  await desktop.locator('#heat-retake').click();assert.equal(await desktop.locator('input:checked').count(),0);
  await desktop.goto(base+'/training/en/11/?view=exam',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('.heat-question').first().waitFor();assert.equal(await desktop.locator('.heat-question').count(),50);
- console.log('HEAT_LIVE_ASSESSMENT_PASS');
+ assert.ok(await desktop.locator('.heat-certificate-info').isVisible());assert.equal(await desktop.locator('#heat-certificate-apply').count(),0);
+ const examData=await fetch(base+'/content/training-en.json').then(r=>r.json());
+ for(const q of examData.questions.filter(q=>q.mode==='exam'))await desktop.locator('input[name="q-'+q.id+'"][value="'+q.answer+'"]').check();
+ await desktop.locator('#heat-submit').click();await desktop.locator('#heat-certificate-apply').waitFor();
+ const mail=new URL(await desktop.locator('#heat-certificate-apply').getAttribute('href'));assert.equal(mail.pathname,'longbow.msu@gmail.com');assert.ok(mail.searchParams.get('body').includes('100%'));
+ await desktop.goto(base+'/training/zh/11/?view=exam',{waitUntil:'domcontentloaded',timeout:60000});await desktop.locator('#heat-certificate-apply').waitFor();
+ assert.ok((await desktop.locator('#heat-certificate-apply').innerText()).includes('申请课程证书'));
+ await desktop.locator('#heat-retake').click();assert.equal(await desktop.locator('#heat-certificate-apply').count(),0);
+ console.log('HEAT_LIVE_ASSESSMENT_PASS');console.log('HEAT_CERTIFICATE_LIVE_PASS');
  const phone=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
  for(const lang of ['zh','en'])for(const slug of ['01','02','05','08','09','11']){
   await phone.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
