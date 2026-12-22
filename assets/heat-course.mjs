@@ -40,9 +40,9 @@ export function renderHeat({data,lang,slug='',view='',richBody}){
  const quiz=(view==='practice'&&slug!=='11')||(view==='exam'&&slug==='11');
  const heading='<header class="heat-detail-head"><div class="over">RAVEN / HEAT / '+t.module+' '+m.slug+'</div><h1>'+esc(m.title.replace(/^\d+\s*\|\s*/,''))+'</h1><div class="heat-actions">'+link(url(lang),t.directory)+link(url(lang,slug),t.back)+(slug!=='11'?link(url(lang,slug,'practice'),z?'15题模块练习':'15-question practice'):link(url(lang,slug,'exam'),z?'50题综合测评':'50-question assessment'))+'<button type="button" id="heat-print">'+t.print+'</button></div></header>';
  if(quiz)return '<section class="heat-shell shell" data-heat-page="quiz">'+heading+'<p>'+t[view==='exam'?'examIntro':'questionsIntro']+'</p><div id="heat-quiz" data-mode="'+view+'"></div><p id="heat-storage" role="status"></p></section>';
- const lessons=(m.lessons||[]).map((l,i)=>'<details class="heat-lesson" id="'+anchor(l.id)+'"'+(i===0?' open':'')+'><summary><span>'+esc(l.id)+'</span><h2>'+esc(l.title)+'</h2></summary><div class="heat-lesson-body">'+paragraphs(l.text)+(l.workedExample?'<aside class="heat-example"><h3>'+t.example+'</h3><p>'+esc(l.workedExample.situation)+'</p><p><strong>'+esc(l.workedExample.action)+'</strong></p><p class="heat-reason">'+esc(l.workedExample.reason)+'</p></aside>':'')+'</div></details>').join('');
+ const lessons=(m.lessons||[]).map((l,i)=>'<details class="heat-lesson" id="'+anchor(l.id)+'"'+(i===0?' open':'')+'><summary><span>'+esc(l.id)+'</span><h2>'+esc(l.title)+'</h2></summary><div class="heat-lesson-body">'+paragraphs(l.text)+(m.visual?.lessonId===l.id?renderVisual(m.visual,lang):'')+(l.workedExample?'<aside class="heat-example"><h3>'+t.example+'</h3><p>'+esc(l.workedExample.situation)+'</p><p><strong>'+esc(l.workedExample.action)+'</strong></p><p class="heat-reason">'+esc(l.workedExample.reason)+'</p></aside>':'')+'</div></details>').join('');
  const card=m.fieldCard?'<section class="heat-action-card"><h2>'+t.card+'</h2><p>'+t.cardHelp+'</p>'+m.fieldCard.map((f,i)=>'<label class="heat-label" for="heat-card-'+i+'">'+esc(f)+'</label><textarea id="heat-card-'+i+'" data-heat-note="card-'+slug+'-'+i+'" rows="2" maxlength="1500"></textarea>').join('')+'</section>':'';
- const content=renderFoundation(m.foundation,lang)+(m.lessons?(m.guided?renderGuided(m.guided,lang,slug):'')+(m.guided?'':'<section class="heat-scenario"><h2>'+t.scenario+'</h2><p>'+esc(m.scenario)+'</p></section>')+'<h2>'+t.outcomes+'</h2><ol class="heat-toc">'+m.lessons.map(l=>'<li>'+link('#'+anchor(l.id),l.title)+'</li>').join('')+'</ol>'+lessons+renderActivity(m.activity,lang,slug)+'<details class="heat-personal"><summary>'+(z?'个人参考记录（可选）':'Personal reference notes (optional)')+'</summary>'+card+'</details>':(m.guided?renderGuided(m.guided,lang,slug):'')+renderActivity(m.activity,lang,slug)+richBody(m.body));
+ const content=renderFoundation(m.foundation,lang)+(m.sceneImage?'<figure class="heat-scene-photo"><img src="'+esc(m.sceneImage.src)+'" alt="'+esc(m.sceneImage.alt)+'" width="1536" height="1024" loading="lazy"><figcaption>'+esc(m.sceneImage.caption)+'</figcaption></figure>':'')+(m.lessons?(m.guided?renderGuided(m.guided,lang,slug):'')+(m.guided?'':'<section class="heat-scenario"><h2>'+t.scenario+'</h2><p>'+esc(m.scenario)+'</p></section>')+'<h2>'+t.outcomes+'</h2><ol class="heat-toc">'+m.lessons.map(l=>'<li>'+link('#'+anchor(l.id),l.title)+'</li>').join('')+'</ol>'+lessons+renderActivity(m.activity,lang,slug)+'<details class="heat-personal"><summary>'+(z?'个人参考记录（可选）':'Personal reference notes (optional)')+'</summary>'+card+'</details>':(m.guided?renderGuided(m.guided,lang,slug):'')+renderActivity(m.activity,lang,slug)+richBody(m.body));
  return '<section class="heat-shell shell" data-heat-page="module">'+heading+'<div class="article-content heat-learning">'+content+'<p id="heat-storage" role="status"></p>'+nav(data,lang,slug,t)+'</div>'+sources(data,t)+'</section>';
 }
 export function initHeat({data,lang,slug='',view='',root=document}){
@@ -62,6 +62,7 @@ export function initHeat({data,lang,slug='',view='',root=document}){
  const reveal=hash=>{const id=hash.replace(/^#/,'');if(!id.startsWith('skill-'))return;const el=root.getElementById?root.getElementById(id):root.querySelector('#'+id);if(el?.tagName==='DETAILS'){el.open=true;el.scrollIntoView({block:'start'})}};
  root.querySelectorAll('.heat-toc a').forEach(a=>a.addEventListener('click',()=>reveal(new URL(a.href).hash)));
  reveal(location.hash);status();
+ root.querySelectorAll('[data-visual-target]').forEach(button=>button.addEventListener('click',()=>{const section=button.closest('.heat-visual');section.querySelectorAll('.heat-visual-frame').forEach(f=>f.hidden=f.id!==button.dataset.visualTarget);section.querySelectorAll('[data-visual-target]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)))}));
  const guided=data.modules.find(m=>m.slug===slug)?.guided;
  if(guided&&root.querySelector('#heat-guided'))initGuided({guided,lang,root,get,set,moduleId:slug});
  const activity=data.modules.find(m=>m.slug===slug)?.activity;
@@ -190,4 +191,50 @@ function initActivity({activity:a,lang,root,get,set,moduleId}){
   host.querySelector('#heat-activity-reset').addEventListener('click',()=>{state=restoreActivity(null,a);save();draw();focus(a.type==='branch'?'#heat-activity-focus':'[data-activity-item]')});
  }
  draw();
+}
+
+function visualDrawing(kind,changed,id,lang){
+ const z=lang==='zh';
+ const rect=(x,y,w,h,fill='#dce4e8',rx=6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" stroke="#455766" stroke-width="3"/>`;
+ const line=(d,color='#24748a',dash='')=>`<path d="${d}" fill="none" stroke="${color}" stroke-width="7" ${dash?'stroke-dasharray="'+dash+'"':''} stroke-linecap="round" stroke-linejoin="round"/>`;
+ const text=(x,y,t,size=24)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="#203442" font-family="system-ui,sans-serif">${esc(t)}</text>`;
+ const person=(x,y,color='#355d73',dashed=false)=>`<g transform="translate(${x} ${y})" ${dashed?'opacity=".6" stroke-dasharray="5 5"':''}><circle cx="0" cy="-30" r="13" fill="#d3ae8c" stroke="#455766" stroke-width="2"/>${line('M0 -12V28M-22 8L0 -8L22 8M0 28L-15 59M0 28L15 59',color,dashed?'5 5':'')}</g>`;
+ const badge=(x,y,n)=>`<circle cx="${x}" cy="${y}" r="19" fill="#173b50"/>`+`<text x="${x}" y="${y+8}" text-anchor="middle" fill="white" font-size="24" font-family="system-ui">${n}</text>`;
+ const arrow=d=>`<path d="${d}" fill="none" stroke="#187183" stroke-width="7" stroke-dasharray="12 7" marker-end="url(#${id}-arrow)"/>`;
+ const door=(x,y)=>rect(x,y,58,14,'#75b9ab',2)+line(`M${x} ${y}v-47l47 47`,'#455766');
+ const phone=(x,y)=>rect(x,y,58,94,'#223a50',9)+rect(x+7,y+12,44,62,changed?'#8c9ba4':'#b8d8e1',2)+text(x+29,y+56,changed?'0%':'80%',16);
+ const card=(x,y)=>rect(x,y,90,55,'#fff4cd',3)+line(`M${x+12} ${y+15}h62M${x+12} ${y+30}h42`,'#8b7d5a');
+ let s='';
+ if(kind==='kit'){
+  s=rect(50,75,280,300,'#e5c49e',24)+line('M125 75V40H255V75','#78604b')+rect(83,120,214,218,'#f6e7d4',15)+phone(110,150)+(changed?'':card(180,260))+badge(105,110,1)+badge(changed?480:280,changed?185:320,2);
+  s+=rect(410,235,275,145,'#9eb2bb',22)+line('M490 235v-50h110v50','#455766')+rect(435,280,220,65,'#c8d7dd',10)+(changed?card(475,205):'')+badge(685,270,3)+text(190,425,z?'手机袋':'Phone pouch')+text(545,425,z?'随身包的另一处':'Separate bag pocket');
+  if(changed)s+=arrow('M290 270Q350 180 445 220');
+ }else if(kind==='hall'){
+  s=rect(30,55,700,345,'#eef0e9')+rect(230,75,280,70,'#c6d6dc')+person(370,88)+text(370,185,z?'服务台':'Service desk')+door(45,400)+door(647,400)+person(360,280)+person(410,295)+(changed?'':badge(330,265,1))+badge(525,105,2);
+  s+=rect(65,90,95,95,'#dad6c8')+rect(570,90,115,95,'#dad6c8');
+  if(changed){s+=rect(545,285,100,60,'#d8ac82')+line('M555 280v-25h75v25','#455766')+person(660,225)+person(700,260)+badge(605,260,1)+arrow('M345 310H160Q90 310 75 388')+badge(130,370,3);}else{s+=arrow('M420 320H640Q675 320 675 388')+badge(700,370,3);}
+ }else if(kind==='day'){
+  s=line('M65 310H700','#728691')+rect(70,155,125,90,'#c6d8df')+line('M85 155l24-35h55l20 35','#455766')+rect(590,130,115,115,'#e1ccb1')+line('M580 130l68-50 68 50','#455766')+rect(628,195,35,50,'#94b4bb')+rect(300,105,150,140,'#c7d6cb')+rect(320,130,30,45)+rect(400,130,30,45)+rect(360,190,30,55,'#8aa8b8');
+  s+=text(130,285,'08:00')+text(375,285,changed?'10:00–16:00':'10:00–14:00')+text(650,285,changed?'18:00':'16:00')+arrow('M200 210H280')+arrow('M470 210H570')+badge(130,350,1)+badge(375,350,2)+badge(650,350,3);
+  s+=text(380,420,changed?(z?'司机服务至17:00：返程超时':'Driver ends 17:00: return too late'):(z?'图中未计休息、上下车与延误':'Allow extra time for breaks and delays'),22);
+ }else if(kind==='hotel'){
+  s=rect(40,70,680,320,'#ecebe3');for(const x of [180,320,460])s+=rect(x,80,115,120,'#d8ded6')+rect(x+12,100,50,75,'#f8f7f0')+rect(x+16,105,42,20,'#c8d8e0')+door(x+35,200);
+  s+=rect(50,250,100,125,'#bfd2d8')+rect(610,250,100,125,'#bfd2d8');for(let y=265;y<370;y+=18)s+=line(`M65 ${y}h70M625 ${y}h70`,'#748e9b');
+  s+=person(370,237)+badge(375,78,1)+badge(100,420,2)+badge(660,420,3)+text(100,235,z?'楼梯':'Stairs')+text(660,235,z?'楼梯':'Stairs');
+  if(changed)s+=line('M605 255l50 60M655 255l-50 60','#aa513b')+arrow('M350 285H165L120 310');else s+=arrow('M350 285H170')+arrow('M400 285H590');
+ }else if(kind==='aid'){
+  s=rect(30,60,700,340,'#edf0e8')+rect(65,90,210,70,'#b8cdd5')+text(170,195,z?'服务台':'Service desk')+door(620,400)+text(650,445,z?'北门':'North door');
+  s+=rect(105,275,110,45,'#c7b59e')+person(155,240,'#8d6c4d')+person(250,260)+badge(80,240,1);
+  if(changed){s+=person(400,240)+rect(416,198,18,30,'#223a50',2)+badge(450,220,2)+person(660,300)+badge(710,320,3)+arrow('M470 310H610');}else{s+=person(365,265)+person(475,265)+badge(420,215,2)+badge(675,355,3);}
+ }else if(kind==='people'){
+  s=rect(30,55,700,345,'#edf0e8')+rect(50,90,165,95,'#ccbda8')+text(130,130,z?'咖啡厅':'Café')+rect(50,265,145,65,'#b6ced4')+text(120,365,z?'西门':'West')+text(650,365,z?'东门':'East');
+  for(const x of [560,620,680])s+=person(x,260);s+=badge(620,195,1);
+  if(changed)s+=person(250,290,'#786454')+badge(220,235,3)+text(130,225,'18:10')+text(130,165,z?'旧位置':'Old location',20)+badge(225,100,2)+arrow('M230 210L230 245');else s+=person(265,155,'#786454',true)+text(130,225,'17:20')+badge(285,95,2)+badge(105,285,3);
+ }
+ return `<svg viewBox="0 0 760 470" role="img" aria-labelledby="${id}-title ${id}-desc"><title id="${id}-title">${esc(z?'环境与动作示意':'Environment and action diagram')}</title><desc id="${id}-desc">${esc(z?'数字对应下方文字说明；图中箭头仅表示本案例给定的路线或动作。':'Numbers match the descriptions below. Arrows show only the route or action specified in this case.')}</desc><defs><marker id="${id}-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#187183"/></marker></defs><rect width="760" height="470" rx="12" fill="#f7f5ef"/>${s}</svg>`;
+}
+function renderVisual(v,lang){
+ if(!v)return '';
+ const id='visual-'+v.kind;
+ return '<section class="heat-visual" id="'+id+'"><h3>'+esc(v.title)+'</h3><p>'+esc(v.notice)+'</p>'+(v.photo?'<figure class="heat-operation-photo"><div class="heat-photo-scroll" tabindex="0" role="region" aria-label="'+esc(v.photo.alt)+'"><img src="'+esc(v.photo.src)+'" alt="'+esc(v.photo.alt)+'" width="2172" height="724" loading="lazy"></div><figcaption>'+esc(v.photo.caption)+'</figcaption></figure>':'')+'<div class="heat-visual-controls" role="group" aria-label="'+esc(v.title)+'">'+v.frames.map((f,i)=>'<button type="button" data-visual-target="'+id+'-'+i+'" aria-controls="'+id+'-'+i+'" aria-pressed="'+(i===0)+'">'+esc(f.title)+'</button>').join('')+'</div>'+v.frames.map((f,i)=>'<figure class="heat-visual-frame" id="'+id+'-'+i+'"'+(i?' hidden':'')+'>'+visualDrawing(v.kind,i===1,id+'-'+i,lang)+'<figcaption><strong>'+esc(f.title)+'</strong><p>'+esc(f.caption)+'</p><ul>'+f.points.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></figcaption></figure>').join('')+'</section>';
 }

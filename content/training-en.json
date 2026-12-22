@@ -2,7 +2,7 @@
   "lang": "en",
   "total": 11,
   "curriculum": "HEAT",
-  "version": "2026-12-22.5",
+  "version": "2026-12-22.6",
   "updatedAt": "2026-12-22",
   "programme": {
     "lessonCount": 80,
@@ -535,6 +535,11 @@
         ],
         "start": "start",
         "lessonId": "01.6"
+      },
+      "sceneImage": {
+        "src": "/assets/heat/arrival-hall.webp",
+        "alt": "Fictional arrivals hall: a traveller checks a phone indoors, with staffed counters, charging seats and a separate pickup area outside glass doors.",
+        "caption": "Read the setting: you and your luggage are in the middle; staffed counters are on either side, charging seats are at the front right, and pickup is outside the glass doors. Verify the pickup indoors before choosing an exit. Generated teaching illustration, not a photograph of an actual airport."
       }
     },
     {
@@ -836,6 +841,37 @@
           }
         ],
         "lessonId": "02.6"
+      },
+      "visual": {
+        "kind": "kit",
+        "lessonId": "02.6",
+        "title": "Can you find the details without your phone?",
+        "notice": "Fictional teaching diagram. Use the buttons to compare states; numbers match the descriptions.",
+        "frames": [
+          {
+            "title": "Everything together",
+            "caption": "The phone and contact card share one pouch. Losing it removes both copies.",
+            "points": [
+              "1 Phone: digital booking",
+              "2 Card: in the phone pouch",
+              "3 Hand luggage: no separate copy"
+            ]
+          },
+          {
+            "title": "Separate and try it",
+            "caption": "Keep a card with essential numbers and addresses elsewhere in your hand luggage. Try finding the address without your phone; no particular bag is required.",
+            "points": [
+              "1 Phone remains the everyday option",
+              "2 Card kept separately",
+              "3 Open the bag and find the address"
+            ]
+          }
+        ],
+        "photo": {
+          "src": "/assets/heat/contact-card-steps.webp",
+          "alt": "Three actions: notice phone and card in one pouch; move the card to a separate bag pocket; retrieve and read it without the phone.",
+          "caption": "Left to right: spot the shared-loss problem → separate the card → retrieve it without the phone. Swipe horizontally on a phone. Grey lines stand for sample text, not personal details. Generated teaching illustration."
+        }
       }
     },
     {
@@ -1128,6 +1164,32 @@
           }
         ],
         "lessonId": "03.2"
+      },
+      "visual": {
+        "kind": "hall",
+        "lessonId": "03.3",
+        "title": "See the entrance, obstruction and help point",
+        "notice": "Fictional teaching diagram. Use the buttons to compare states; numbers match the descriptions.",
+        "frames": [
+          {
+            "title": "On arrival",
+            "caption": "You are at point 1. The right entrance is open and the desk is staffed. Identify how to reach each.",
+            "points": [
+              "1 You and your companion",
+              "2 Staffed service desk",
+              "3 Open entrance on the right"
+            ]
+          },
+          {
+            "title": "The passage changes",
+            "caption": "Trolleys and a queue obstruct the right passage. Staff have confirmed the left entrance is open in this example. Ask, then use that clear route.",
+            "points": [
+              "1 Observed obstruction: trolleys and queue",
+              "2 Check the left entrance with staff",
+              "3 Arrow: confirmed clear route in this case"
+            ]
+          }
+        ]
       }
     },
     {
@@ -1780,6 +1842,32 @@
         ],
         "start": "start",
         "lessonId": "05.1"
+      },
+      "visual": {
+        "kind": "day",
+        "lessonId": "05.1",
+        "title": "What changes when the visit runs late?",
+        "notice": "Fictional teaching diagram. Use the buttons to compare states; numbers match the descriptions.",
+        "frames": [
+          {
+            "title": "Original schedule",
+            "caption": "Depart 08:00, arrive 10:00, finish the visit 14:00, return 16:00. Breaks, boarding and delays need additional allowance.",
+            "points": [
+              "1 Two-hour outward journey",
+              "2 Four-hour visit",
+              "3 Two-hour return"
+            ]
+          },
+          {
+            "title": "Visit extended by two hours",
+            "caption": "Finishing at 16:00 moves the two-hour return to 18:00. Driver service ends at 17:00, so revise the visit or confirm alternative transport or accommodation.",
+            "points": [
+              "1 Outward journey unchanged",
+              "2 Visit extended to 16:00",
+              "3 18:00 return exceeds 17:00 driver availability"
+            ]
+          }
+        ]
       }
     },
     {
@@ -2080,6 +2168,32 @@
           }
         ],
         "lessonId": "06.1"
+      },
+      "visual": {
+        "kind": "hotel",
+        "lessonId": "06.2",
+        "title": "How does your room connect to the stairs?",
+        "notice": "Fictional teaching diagram. Use the buttons to compare states; numbers match the descriptions.",
+        "frames": [
+          {
+            "title": "Locate both ends",
+            "caption": "This is a fictional floor plan. Point 1 is your room; 2 and 3 lead to stairs at opposite ends. Check the real evacuation plan and signs when you arrive.",
+            "points": [
+              "1 Room doorway",
+              "2 Left stair entrance",
+              "3 Right stair entrance"
+            ]
+          },
+          {
+            "title": "A closure found during a routine check",
+            "caption": "During a routine check you find the right door closed. Report it and confirm the left stair and its outdoor exit are usable. This layout does not replace on-site fire instructions.",
+            "points": [
+              "1 Leave the room and check the passage",
+              "2 Verify the left stair and final exit with staff",
+              "3 Right door closed: report and update companions"
+            ]
+          }
+        ]
       }
     },
     {
@@ -2976,6 +3090,32 @@
           }
         ],
         "lessonId": "09.5"
+      },
+      "visual": {
+        "kind": "aid",
+        "lessonId": "09.5",
+        "title": "How do three people coordinate help?",
+        "notice": "Fictional teaching diagram. Use the buttons to compare states; numbers match the descriptions.",
+        "frames": [
+          {
+            "title": "Tasks are unclear",
+            "caption": "An injured person is beside the desk and three people are looking on. “Someone call” does not establish who accepted the task. This diagram teaches coordination only.",
+            "points": [
+              "1 Injured person and assistance point",
+              "2 Companions awaiting a clear task",
+              "3 North entrance for responders"
+            ]
+          },
+          {
+            "title": "Name the person, task and place",
+            "caption": "Name one person to call and describe access; another meets responders at the north entrance while help continues beside the injured person. Ask each person to acknowledge the task.",
+            "points": [
+              "1 Continue help beside the injured person",
+              "2 Call and answer dispatch questions",
+              "3 Meet and guide responders at the north entrance"
+            ]
+          }
+        ]
       }
     },
     {
@@ -3276,6 +3416,32 @@
           }
         ],
         "lessonId": "10.4"
+      },
+      "visual": {
+        "kind": "people",
+        "lessonId": "10.4",
+        "title": "Last seen or located now?",
+        "notice": "Fictional teaching diagram. Use the buttons to compare states; numbers match the descriptions.",
+        "frames": [
+          {
+            "title": "One old message",
+            "caption": "Three people are at the east entrance. Chen’s last message placed them at the café at 17:20. The dashed figure marks a past report, not a current location.",
+            "points": [
+              "1 Three people confirmed at the east entrance",
+              "2 Café: old message at 17:20",
+              "3 Contact the person or seek desk assistance"
+            ]
+          },
+          {
+            "title": "A current direct reply",
+            "caption": "At 18:10 Chen replies from the west-door desk, with ankle pain making the walk difficult. Update the location and agree pickup assistance with Chen, the driver and staff.",
+            "points": [
+              "1 Three people remain at the east entrance",
+              "2 Café report superseded",
+              "3 West door confirmed at 18:10; assistance needed"
+            ]
+          }
+        ]
       }
     },
     {

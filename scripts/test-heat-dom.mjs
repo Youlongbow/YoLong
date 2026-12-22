@@ -138,5 +138,20 @@ w=mount(zh,'01','practice',quizSaved);assert.equal(document.querySelectorAll('in
 w=mount(zh,'01');const ap=Object.getPrototypeOf(localStorage),saveItem=ap.setItem;ap.setItem=()=>{throw Error('blocked')};document.querySelector('[data-branch-choice="0"]').click();assert.equal(document.querySelector('[data-node]').dataset.node,'verified');assert.ok(document.querySelector('#heat-storage').textContent.includes('未允许保存'));ap.setItem=saveItem;
 console.log('HEAT_ACTIVITY_DOM_PASS: every bilingual activity; branching, backtracking, terminal paths, corrections, persistence, reset isolation and quiz version migration.');
 
+
+for(const data of [zh,en]){
+ for(const module of data.modules.filter(m=>m.visual)){
+  w=mount(data,module.slug);const v=module.visual;
+  assert.equal(document.querySelectorAll('.heat-visual-frame').length,2);
+  const section=document.querySelector('.heat-visual');assert.equal(section.closest('details').id,'skill-'+v.lessonId.replace('.','-'));
+  const buttons=section.querySelectorAll('[data-visual-target]');buttons[1].click();
+  assert.equal(section.querySelectorAll('.heat-visual-frame:not([hidden])').length,1);assert.equal(buttons[1].getAttribute('aria-pressed'),'true');
+  assert.ok(section.querySelector('.heat-visual-frame:not([hidden])').textContent.includes(v.frames[1].caption));
+  buttons[0].click();assert.equal(buttons[0].getAttribute('aria-pressed'),'true');
+  assert.equal(new Set([...section.querySelectorAll('[id]')].map(e=>e.id)).size,section.querySelectorAll('[id]').length);
+ }
+ w=mount(data,'01');assert.equal(document.querySelector('.heat-scene-photo img').getAttribute('src'),'/assets/heat/arrival-hall.webp');assert.ok(document.querySelector('.heat-scene-photo img').getAttribute('alt'));
+}
+console.log('HEAT_VISUAL_DOM_PASS: 12 bilingual diagram states, exact lesson placement, captions, toggles, unique SVG IDs and arrival illustration.');
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');

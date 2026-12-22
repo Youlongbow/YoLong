@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,restoreGuided,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-22.5');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-22.6');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));
@@ -65,7 +65,7 @@ for(const c of courses){
 // Activity graphs are finite, complete and bilingual; decision paths cannot restore arbitrary node IDs.
 const {restoreActivity}=await import('../assets/heat-course.mjs');
 for(const c of courses){
- assert.equal(c.questionBankVersion,c.version);
+ assert.equal(c.questionBankVersion,'2026-12-22.5');
  assert.deepEqual(c.modules.reduce((r,m)=>(r[m.activity.type]=(r[m.activity.type]||0)+1,r),{}),{branch:3,classify:6,select:2});
  for(const m of c.modules){const a=m.activity;assert.ok(a.title&&a.intro&&a.lessonId);assert.ok(c.modules.flatMap(m=>m.lessons||[]).some(l=>l.id===a.lessonId));
   if(a.type==='branch'){

@@ -9,7 +9,7 @@ for(let i=1;i<=48;i++){
   const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.5';
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.6';
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -112,6 +112,18 @@ try{
  await phone.locator('.heat-question').first().waitFor();
  assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Mobile questions fit the viewport');
  assert.equal(await phone.locator('.heat-question').count(),15);
+
+ for(const lang of ['zh','en'])for(const slug of ['02','03','05','06','09','10']){
+  await phone.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});await phone.locator('.heat-visual').waitFor({state:'attached'});
+  const lesson=phone.locator('.heat-lesson').filter({has:phone.locator('.heat-visual')});
+  if(!(await lesson.getAttribute('open'))&&await lesson.getAttribute('open')===null)await lesson.locator('summary').click();
+  await phone.locator('[data-visual-target]').nth(1).click();assert.equal(await phone.locator('.heat-visual-frame:visible').count(),1);
+  assert.equal(await phone.locator('[data-visual-target]').nth(1).getAttribute('aria-pressed'),'true');
+  assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Visual fits mobile '+lang+'/'+slug);
+ }
+ await phone.goto(base+'/training/zh/01/',{waitUntil:'domcontentloaded',timeout:60000});await phone.locator('.heat-scene-photo img').scrollIntoViewIfNeeded();
+ await phone.waitForFunction(()=>{const i=document.querySelector('.heat-scene-photo img');return i?.complete&&i.naturalWidth>0});
+ console.log('HEAT_VISUAL_LIVE_PASS');
  console.log('HEAT_SELF_PACED_BROWSER_AUDIT_PASS');
 }finally{
  await browser.close();
