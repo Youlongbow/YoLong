@@ -1,58 +1,13 @@
 {
-  "collectionRunId": "50934252267",
+  "collectionRunId": "51000331463",
   "trialId": null,
-  "collectionObservedAt": "2026-12-22T00:24:40.648812+00:00",
+  "collectionObservedAt": "2026-12-22T07:30:10.859223+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T03:53:56.821Z",
+  "generated": "2026-12-22T07:36:33.350Z",
   "cohort": "backlog",
   "page": 243,
-  "pages": 1909,
+  "pages": 1920,
   "queue": [
-    {
-      "id": "f0fdd1909f496b2387725356",
-      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-01T03:47:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "368f72081e52a3e072bcf655",
-        "50bd7eab8800ddcb77ce5bf8"
-      ]
-    },
     {
       "id": "8d76a8e25482ea2fbd834c42",
       "title": "Saudi Arabia thwarts fresh Houthi missile, drone attacks - Aaj English TV",
@@ -957,6 +912,43 @@
         "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "d00ea74dafe501c6e00eac00",
+      "title": "Suspected Iranian cyberattacks expose vulnerabilities in global energy shipping - National Security News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcW8yNG9aem91Tlk5bFJoTGthU3VaT1BoSHkxeHFzYnZOV3d4TzBsdHcxeDJBeDdZTjJQdEJBQURFT0Z2Yk01STJjTXI1bHM4M3dfRmZnMEZNVDJBeFVDNjNCcWxUTmRkZWhwczZ0Vmgtbk9sUzRVaW9zZjAyd09US3Z5TlhPTUlocVlMTnk3NHZaNXNtWi1rYmlQUG9FZDdRbTlFVFBMUy1fUy1HOGJVNFBTb0FXRGtoOUtBVUZR?oc=5",
+      "source": "National Security News",
+      "sourceHome": "https://nationalsecuritynews.com",
+      "published": "2026-11-30T17:25:13+00:00",
+      "query": "Middle East shipping security",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "nationalsecuritynews.com",
+        "declaredPublisherType": "unrated",
         "declaredPublisherScore": null,
         "provenance": "aggregated-unverified"
       },

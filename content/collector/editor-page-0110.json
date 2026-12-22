@@ -1,24 +1,24 @@
 {
-  "collectionRunId": "50934252267",
+  "collectionRunId": "51000331463",
   "trialId": null,
-  "collectionObservedAt": "2026-12-22T00:24:40.648812+00:00",
+  "collectionObservedAt": "2026-12-22T07:30:10.859223+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T03:53:56.821Z",
+  "generated": "2026-12-22T07:36:33.350Z",
   "page": 110,
-  "pages": 2128,
+  "pages": 2157,
   "queue": [
     {
-      "id": "42d96a9432ffd39b23e8fd83",
-      "title": "Saudi Arabia launches fresh strike on Yemen’s Ras Isa oil port - ABNA English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelZISGRLUzI5ZDlybGlnVHJVSENHTUpRb1dyMVNaeWlIXzd1TXZzWVlUWEFQZjgyNlRQWkc3UWxub3VYdEY1MEhjZjJvUF9STU9QZ3FKbUFKVGkwUHBhQVhuRWtWTGpucnNyVEEwVjZsaHBWMDA2bGFpRFB2aHppcHZGVEU1QVRnOE5LZUtzWGlGOGJzY1FJNWFvc2FQUQ?oc=5",
-      "source": "ABNA English",
+      "id": "e9ec0fe9fc9f0029d564b5ab",
+      "title": "Man Killed in Ukrainian Drone Attack on Car in Bryansk Region - Governor - www.nampa.org",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1objZTa2p6d01Vd1p0QTljSXBhcFlpUnFrV0hKdS0tT1FSeW93aUYzWVdrdkh3TUpEYkFwSEM2M3RBYThCanA4VmMtRQ?oc=5",
+      "source": "www.nampa.org",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelZISGRLUzI5ZDlybGlnVHJVSENHTUpRb1dyMVNaeWlIXzd1TXZzWVlUWEFQZjgyNlRQWkc3UWxub3VYdEY1MEhjZjJvUF9STU9QZ3FKbUFKVGkwUHBhQVhuRWtWTGpucnNyVEEwVjZsaHBWMDA2bGFpRFB2aHppcHZGVEU1QVRnOE5LZUtzWGlGOGJzY1FJNWFvc2FQUQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1objZTa2p6d01Vd1p0QTljSXBhcFlpUnFrV0hKdS0tT1FSeW93aUYzWVdrdkh3TUpEYkFwSEM2M3RBYThCanA4VmMtRQ?oc=5"
       },
-      "published": "2026-12-15T06:26:00.000Z",
+      "published": "2026-12-18T01:17:14.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -38,113 +38,161 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 6.21221087962963,
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 11.474389236111112,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "282b4299a11de08210885a7e"
+      ]
+    },
+    {
+      "id": "282b4299a11de08210885a7e",
+      "title": "UPDATE - Man Killed in Ukrainian Drone Attack on Car in Bryansk Region - Governor - www.nampa.org",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTklmMkxITmFiS0tSdjFqQTVRLWUtQUhCQkhkYmRDNTZPdFpDSXVQN2ZvNURIMUNjbEozYVNPZEphT09GNDFFV2xuOA?oc=5",
+      "source": "www.nampa.org",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTklmMkxITmFiS0tSdjFqQTVRLWUtQUhCQkhkYmRDNTZPdFpDSXVQN2ZvNURIMUNjbEozYVNPZEphT09GNDFFV2xuOA?oc=5"
+      },
+      "published": "2026-12-18T01:17:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 11.474319791666668,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "e9ec0fe9fc9f0029d564b5ab"
+      ]
+    },
+    {
+      "id": "4b9a507f1f67c02864a1624c",
+      "title": "胡塞武装导弹无人机袭击沙特全境 利雅得地标被击中 - 新浪网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RenVoLXJSa29GUnRhVkZjUUFBY0dKWGwzenNkWTA5TEhYbHNoUTM1WWoxWUZnVHNvRDJBR0RRMjJTRUxOTldMaUswUHd5SjBtSi1lWGtCSE1SWHJUU0NIZngtbDlOZzBuNnl3VXRlN29EMXM?oc=5",
+      "source": "新浪网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RenVoLXJSa29GUnRhVkZjUUFBY0dKWGwzenNkWTA5TEhYbHNoUTM1WWoxWUZnVHNvRDJBR0RRMjJTRUxOTldMaUswUHd5SjBtSi1lWGtCSE1SWHJUU0NIZngtbDlOZzBuNnl3VXRlN29EMXM?oc=5"
+      },
+      "published": "2026-12-18T01:12:39.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 11.46802349537037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "01f89c20da5601faace3839a",
+      "title": "Iran Escalates Tanker Attacks as Oil Holds Above 89 Dollars - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tZXlVZ19yX1ZPcTFrb09WM1JPNTE0dmVDS2tuaUJmQzR3UFRfSG0wOW9QY3hsUWV3dkJYemJMakRDazM0RkV2UjFRUGl6VWtQWTltUWY1N1hCLUVHT0c4a3F2UQ?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tZXlVZ19yX1ZPcTFrb09WM1JPNTE0dmVDS2tuaUJmQzR3UFRfSG0wOW9QY3hsUWV3dkJYemJMakRDazM0RkV2UjFRUGl6VWtQWTltUWY1N1hCLUVHT0c4a3F2UQ?oc=5"
+      },
+      "published": "2026-12-18T01:08:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.462861458333334,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
+        "violent-incident",
         "industry"
       ]
     },
     {
-      "id": "bf3c57a66c37dc1a6e3fe90d",
-      "title": "Despite the US blockade 'strangling' Iran's oil revenue, Tehran still has a way. - Vietnam.vn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTHJya0NObW1qMGZ6T2EtRW1yWFBUdTlXamJzX3JkTjU5bTB2S2RhVHprclZpbmllbG55RmpaTGcxOU9kMUdHYjZhOFFkckVUUGJXbFhNcW5aMEFfWnFoRDFkU0dtVkZFM1hvT2hGLTg2X3h0b21fQl9SU3M0V0FDSkRabUFmZVZPZzI1RjM4dERRamc5SVBLejQxSjNCZw?oc=5",
+      "id": "19186f397c47f5422a56f0d6",
+      "title": "Crude oil prices rose more than 4% as a series of oil tankers were attacked. - Vietnam.vn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDRQcjQ2QV9sblBPZkhkTW0teG5NT2ozYXQ5ZnJSTVBORGdRMGkxV0YybVBDaHFHNnNLaHRUckhpaUVaNEJ6OE04bFNsTkFLZFJNWTdtTll5UG12QlFUOWltT212TnU4U0xYXzdOQVBDTC1kWGl6U0tSTlRKelZSYWhxVllEZXNYdWdrTmFSMA?oc=5",
       "source": "Vietnam.vn",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTHJya0NObW1qMGZ6T2EtRW1yWFBUdTlXamJzX3JkTjU5bTB2S2RhVHprclZpbmllbG55RmpaTGcxOU9kMUdHYjZhOFFkckVUUGJXbFhNcW5aMEFfWnFoRDFkU0dtVkZFM1hvT2hGLTg2X3h0b21fQl9SU3M0V0FDSkRabUFmZVZPZzI1RjM4dERRamc5SVBLejQxSjNCZw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDRQcjQ2QV9sblBPZkhkTW0teG5NT2ozYXQ5ZnJSTVBORGdRMGkxV0YybVBDaHFHNnNLaHRUckhpaUVaNEJ6OE04bFNsTkFLZFJNWTdtTll5UG12QlFUOWltT212TnU4U0xYXzdOQVBDTC1kWGl6U0tSTlRKelZSYWhxVllEZXNYdWdrTmFSMA?oc=5"
       },
-      "published": "2026-12-15T05:18:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 6.119062731481483,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "ca07747988be576da1c49d24",
-      "title": "How War and Blockade will change Iran’s Oil Sales: Destination to Landing Port - Informed Comment",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVHFfRGFIMnBkSnVyNGtfNUVsWU5aUDViYmE0VDgtRTZneTRCUG9SbGNlN09reUhOeHpQbXFsOHZ4Y3dsR0VZSnlFdENyaDhWTlJZSW1hWXV6VWhMc3FobnYwdk4tbjdVbjF5Mnl2ay0ycVNH?oc=5",
-      "source": "Informed Comment",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVHFfRGFIMnBkSnVyNGtfNUVsWU5aUDViYmE0VDgtRTZneTRCUG9SbGNlN09reUhOeHpQbXFsOHZ4Y3dsR0VZSnlFdENyaDhWTlJZSW1hWXV6VWhMc3FobnYwdk4tbjdVbjF5Mnl2ay0ycVNH?oc=5"
-      },
-      "published": "2026-12-15T05:04:54.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 6.09957199074074,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "6902586e9baa8daf00dc9097",
-      "title": "Israel Strikes Hezbollah Sites in Lebanon in First Attack Under Eisenkot - Tempo.co English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTltaEt2LXl1eHlIZnh2aFNLeGRJa1h6TkJtZWVubllWUVpPZ29YdXVzUWpHSXVwcTVCS09PVXZrRWNDd1hPOWZkUGJPVVJRSWZULVhIMU9vMXBiVGF0dUduV1pQdmhnMGtudEtjWGVUc0h3UG5HYlhXRnUxYXZSM0xuZDdOcjgzRklaZXptTGxjUmdUWDFYR01CMVp4VUhaS3JLVVVtQQ?oc=5",
-      "source": "Tempo.co English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTltaEt2LXl1eHlIZnh2aFNLeGRJa1h6TkJtZWVubllWUVpPZ29YdXVzUWpHSXVwcTVCS09PVXZrRWNDd1hPOWZkUGJPVVJRSWZULVhIMU9vMXBiVGF0dUduV1pQdmhnMGtudEtjWGVUc0h3UG5HYlhXRnUxYXZSM0xuZDdOcjgzRklaZXptTGxjUmdUWDFYR01CMVp4VUhaS3JLVVVtQQ?oc=5"
-      },
-      "published": "2026-12-15T04:36:22.000Z",
+      "published": "2026-12-18T01:01:59.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -165,28 +213,28 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 6.059942361111112,
+        "impact": 10,
+        "timeliness": 11.453208680555555,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption"
+        "industry"
       ]
     },
     {
-      "id": "0e6dfa44e0f1e97b1549abb2",
-      "title": "Iran claims drone strike on US base in Kuwait - Magzter",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2dWU3lCQjRjQTV2V01fek1jNC1xRm5GNmYtaHJwdVBKdmhEWkUzLWVQSEdJMDZ4bjNqYjNORUF5endJM21RQ1d1dGZETGI0NUZKeXBIbzQ0Rl9kXzNwM0ZyTW8zR043cTNoNi1XSlUwUVRvOGxMTXNoV1BjRmZYME5WMXVUWHpRaGdlN21USEFrNm9VdXUwMkxhMkJpdUMwWmFRbGZEUF81YUtRNkJZYQ?oc=5",
-      "source": "Magzter",
+      "id": "b720226e8a72e8fbc3028075",
+      "title": "Oil Prices Rebound as Gulf Tanker Attacks Raise Supply Risks - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUZzSHEtb3ZteUVrU0R1QWxvRWd4MWRyUlFabWFuM0NrNktleDAyMi1hVDZXS2hXYXdxcXZPR2kta1ExZXNKNWRiSWFfRGdSTndRajVVd0VueUF3UFc0bUdicXJkQWZocTRoQ2lpRG0zNkctX0dCazBrbGhTLW0yUXFiMjQ5b0ZzTS1Z?oc=5",
+      "source": "cwibc.co.id",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2dWU3lCQjRjQTV2V01fek1jNC1xRm5GNmYtaHJwdVBKdmhEWkUzLWVQSEdJMDZ4bjNqYjNORUF5endJM21RQ1d1dGZETGI0NUZKeXBIbzQ0Rl9kXzNwM0ZyTW8zR043cTNoNi1XSlUwUVRvOGxMTXNoV1BjRmZYME5WMXVUWHpRaGdlN21USEFrNm9VdXUwMkxhMkJpdUMwWmFRbGZEUF81YUtRNkJZYQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUZzSHEtb3ZteUVrU0R1QWxvRWd4MWRyUlFabWFuM0NrNktleDAyMi1hVDZXS2hXYXdxcXZPR2kta1ExZXNKNWRiSWFfRGdSTndRajVVd0VueUF3UFc0bUdicXJkQWZocTRoQ2lpRG0zNkctX0dCazBrbGhTLW0yUXFiMjQ5b0ZzTS1Z?oc=5"
       },
-      "published": "2026-12-15T04:34:50.000Z",
+      "published": "2026-12-18T00:59:55.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -206,29 +254,71 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 6.057812731481482,
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.450338310185186,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "ec727eb4c83b304e5d93ca17",
+      "title": "俄罗斯用无人机袭击了尼古拉耶夫， 部分居民楼因此断供暖气 - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTBPcGpaR2F4b1BKQ1lnSm8wUHBlMUdISHJvVXUtTkRpeU1GbmpTQVpTdFk3VWZqU3ZMeHBTcUR0RzNlaHozejRqY0daSW5DSWotZlVjMmJkcURLOGVGdjAxWUltWXpxdWRPQnFKT1FsNFlDNDhjVEdWbnBkZ2xzWjRlYnlybTFIOEhPQ3FiYVpCd1dsSWFINVNpZk9udlFWWGtLUmJORGVOYjV0QldOU1dsOVNYZHB1?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTBPcGpaR2F4b1BKQ1lnSm8wUHBlMUdISHJvVXUtTkRpeU1GbmpTQVpTdFk3VWZqU3ZMeHBTcUR0RzNlaHozejRqY0daSW5DSWotZlVjMmJkcURLOGVGdjAxWUltWXpxdWRPQnFKT1FsNFlDNDhjVEdWbnBkZ2xzWjRlYnlybTFIOEhPQ3FiYVpCd1dsSWFINVNpZk9udlFWWGtLUmJORGVOYjV0QldOU1dsOVNYZHB1?oc=5"
+      },
+      "published": "2026-12-18T00:56:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 11.44489849537037,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
+        "violent-incident",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "42927ebff70e95ccf5eda8b7",
-      "title": "oil-tanker-catches-fire-near-coast-of-oman-in-strait-of-hormuz-after-unknown-projectile-strike Archives - TV ONE USA",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRldYdTZpZW5nNXhlbVJCeERMZ0pXYXVaRUFvQThzMjc0T1doeE0yRWFuaGVDSGFRZnhlbU83LTNFNldiR2N6cmM0d25fb2pLQldSYmo0ME9wR0tlVUpWc25jYmZiaEl0dlVBWlZ1TWxQal94MFJNeXNoQjBMMlNudE9KOFUweXlJWDlTVXJabWxIWE1melNsbHBvekxNcGRhWHJ1blV3NTEwY0VCYzRPRjJtTk9maW50WFlpLQ?oc=5",
-      "source": "TV ONE USA",
+      "id": "c039264e64480b5643ffedff",
+      "title": "Oil prices up more than USD3 as ME tanker attacks fan supply concerns - Business Recorder",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaHpKc2M4RGFxYklSVGstenZydU5rb1VKdGRoNVBVUTd3ZnV3RDF2YXJNUVptRnVLekZnT2tuNHJLZ2JyNmltcFBpU0xrR1VnSEcxNlBB0gFWQVVfeXFMT0FoekpzYzhEYXFiSVJUay16dnJ1TmtvVUp0ZGg1UFVRN3dmdXdEMXZhck1RWm1GdUt6RmdPa240cktnYnI2aW1wUGlTTGtHVWdIRzE2UEE?oc=5",
+      "source": "Business Recorder",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRldYdTZpZW5nNXhlbVJCeERMZ0pXYXVaRUFvQThzMjc0T1doeE0yRWFuaGVDSGFRZnhlbU83LTNFNldiR2N6cmM0d25fb2pLQldSYmo0ME9wR0tlVUpWc25jYmZiaEl0dlVBWlZ1TWxQal94MFJNeXNoQjBMMlNudE9KOFUweXlJWDlTVXJabWxIWE1melNsbHBvekxNcGRhWHJ1blV3NTEwY0VCYzRPRjJtTk9maW50WFlpLQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaHpKc2M4RGFxYklSVGstenZydU5rb1VKdGRoNVBVUTd3ZnV3RDF2YXJNUVptRnVLekZnT2tuNHJLZ2JyNmltcFBpU0xrR1VnSEcxNlBB0gFWQVVfeXFMT0FoekpzYzhEYXFiSVJUay16dnJ1TmtvVUp0ZGg1UFVRN3dmdXdEMXZhck1RWm1GdUt6RmdPa240cktnYnI2aW1wUGlTTGtHVWdIRzE2UEE?oc=5"
       },
-      "published": "2026-12-15T04:24:51.000Z",
+      "published": "2026-12-18T00:51:32.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -248,29 +338,29 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 6.043946990740741,
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.438694791666666,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
+        "violent-incident",
         "industry"
       ]
     },
     {
-      "id": "5dee4c6ed9cc39462480a018",
-      "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - Wisdom 92.1",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUjVvVWFnaWt6ZDlEU0dHOGtrbmx3bkZPRk1LXzF5aHlwckVpMjk1RTAwdE1UeVc5Vm5BQXozcmJsVk96dEFQejFJU212SjVNYnNrRXVvZUhWeTgxbTZMekdlV0xIS3ZLNUxTQWJTVE5oZUp0MGtCdExzQVBJVlpxeWZSZXNUQ3k4Wk1pWktWZ0RNc19oRndrdk1JMUNuTGxXU2d1TWlVQWVnQlVFSnMyZFlNNEJWVldGYmFHcHpn?oc=5",
-      "source": "Wisdom 92.1",
+      "id": "28630164ccc9f420d84b1d7f",
+      "title": "What do Russia’s escalating drone attacks mean for Ukraine and European security? - Latest news from Azerbaijan",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbU5obVV0TWN6NkV5VE9jREpjdFBvRTlDaGk1RVRDc3hSOU40TkhENzJxQkd5aHUwdS1HU1RlOERzZXYtNWpDRDNzYzgteEtQQ2hKYkdKY3cwRzBUU2lOLTVqc0RKT2VpZEhOdGx5cFBQRzJRSHZnR1FtdWFGZC1lYU5nOU4wbzU4NTJtQ0FDZ1lhcDZrVERCTy1zYUp4Rm94SXc?oc=5",
+      "source": "Latest news from Azerbaijan",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUjVvVWFnaWt6ZDlEU0dHOGtrbmx3bkZPRk1LXzF5aHlwckVpMjk1RTAwdE1UeVc5Vm5BQXozcmJsVk96dEFQejFJU212SjVNYnNrRXVvZUhWeTgxbTZMekdlV0xIS3ZLNUxTQWJTVE5oZUp0MGtCdExzQVBJVlpxeWZSZXNUQ3k4Wk1pWktWZ0RNc19oRndrdk1JMUNuTGxXU2d1TWlVQWVnQlVFSnMyZFlNNEJWVldGYmFHcHpn?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbU5obVV0TWN6NkV5VE9jREpjdFBvRTlDaGk1RVRDc3hSOU40TkhENzJxQkd5aHUwdS1HU1RlOERzZXYtNWpDRDNzYzgteEtQQ2hKYkdKY3cwRzBUU2lOLTVqc0RKT2VpZEhOdGx5cFBQRzJRSHZnR1FtdWFGZC1lYU5nOU4wbzU4NTJtQ0FDZ1lhcDZrVERCTy1zYUp4Rm94SXc?oc=5"
       },
-      "published": "2026-12-15T03:39:10.000Z",
+      "published": "2026-12-18T00:48:34.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -291,382 +381,103 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 5.980497916666666,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "65536e537ad4c86bd0c7b35d",
-        "3bb323e53d24e565e5eb1dde"
-      ]
-    },
-    {
-      "id": "4e9615da02063cf095f9ed9d",
-      "title": "Russia considers expanding port infrastructure as fuel imports rise amid refinery disruptions - PropNewsTime",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzQtVVlNMVM5VWZmYklhR3RNazZlbnFDcDFQcF85bS1kcEYxSmlubGUzX1ljcHFQY1o0d2V4RmR0S3R3a0RnQm5LSV9LS3p5SkhyX1JYT1F6WkxaWjhvaTFjaExyZWFteWIyTVp1LUpVQmNRRm9PU3hVTV9Fejg3TS1mUG5MUVRnS3RqUGNCYmFWU0U0WUtiQl9oNXV4SHFrTjdJVFBkQllHOWNQLWVHdU9mU3c4eVBHX1VISWNhd2x4RXV5QmZDYmktU1NuMVZUR3VGLUl6UEhnTDQ5d1E?oc=5",
-      "source": "PropNewsTime",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzQtVVlNMVM5VWZmYklhR3RNazZlbnFDcDFQcF85bS1kcEYxSmlubGUzX1ljcHFQY1o0d2V4RmR0S3R3a0RnQm5LSV9LS3p5SkhyX1JYT1F6WkxaWjhvaTFjaExyZWFteWIyTVp1LUpVQmNRRm9PU3hVTV9Fejg3TS1mUG5MUVRnS3RqUGNCYmFWU0U0WUtiQl9oNXV4SHFrTjdJVFBkQllHOWNQLWVHdU9mU3c4eVBHX1VISWNhd2x4RXV5QmZDYmktU1NuMVZUR3VGLUl6UEhnTDQ5d1E?oc=5"
-      },
-      "published": "2026-12-15T03:04:33.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 5.932419212962962,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "d02dd393cc6c465a915ec42b",
-      "title": "Chattogram Port workers announce 24-hour strike tomorrow as NCT leasing dispute deepens - New Age BD",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90ZzNpZjdnWVdrSkhuVHRFMFV1QVhKejIwa2VuTnhUZzJ6ZjJfQUhoOENUYWw3SnladHIxMmVJMkxRLXI1dVRQTVJnX0duXzc0b2hKYnkxMlZBa0hNLURlUURMVUVHa3ZCVXhlSzhacy1pZWlSY3Y4ZGpR?oc=5",
-      "source": "New Age BD",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90ZzNpZjdnWVdrSkhuVHRFMFV1QVhKejIwa2VuTnhUZzJ6ZjJfQUhoOENUYWw3SnladHIxMmVJMkxRLXI1dVRQTVJnX0duXzc0b2hKYnkxMlZBa0hNLURlUURMVUVHa3ZCVXhlSzhacy1pZWlSY3Y4ZGpR?oc=5"
-      },
-      "published": "2026-12-15T02:54:15.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 5.9181136574074085,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "b35e43ffffea6b37f38315ae"
-      ],
-      "similarHeadlineIds": [
-        "b35e43ffffea6b37f38315ae"
-      ]
-    },
-    {
-      "id": "829a13a993beecfee68528ad",
-      "title": "Israel strikes Lebanon in first attack under new Eisenkot government - Al Jazeera",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r?oc=5",
-      "source": "Al Jazeera",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r?oc=5"
-      },
-      "published": "2026-12-15T02:24:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 5.87732662037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "83b4611181c925c78068f1ae"
-      ]
-    },
-    {
-      "id": "83b4611181c925c78068f1ae",
-      "title": "Israel strikes Lebanon in first attack under new Eisenkot government - Al Jazeera",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
-      "source": "Al Jazeera",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5"
-      },
-      "published": "2026-12-15T02:24:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 5.87732662037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "829a13a993beecfee68528ad"
-      ]
-    },
-    {
-      "id": "262b8360bf4e63d84e29443a",
-      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-15T02:22:15.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 5.873669212962964,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "65536e537ad4c86bd0c7b35d",
-      "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - WFIW",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0pheGZpbldqQ1FXbkpRbjl0YzY4SU5tc3JEYlYybnFUUmFNc3pDQV9Ia3hRLWd0cENyVjhLS1huYU1mUF9jdVlxckg3allqTFpPOHRFX21KNkZISXRpTFpvbmhyaFQxYmhHT21VNkp5a2ZvVW14NTRDRjBlU2lET1Y4Z1p5Y0xhazQ5RjQ5dXpwLUN3ZDVYRW92akltWFVrTXhuS0pBSnpublRYdTF4eDRjNWhrVzhaTWktcGtNVTZvM2Fm?oc=5",
-      "source": "WFIW",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0pheGZpbldqQ1FXbkpRbjl0YzY4SU5tc3JEYlYybnFUUmFNc3pDQV9Ia3hRLWd0cENyVjhLS1huYU1mUF9jdVlxckg3allqTFpPOHRFX21KNkZISXRpTFpvbmhyaFQxYmhHT21VNkp5a2ZvVW14NTRDRjBlU2lET1Y4Z1p5Y0xhazQ5RjQ5dXpwLUN3ZDVYRW92akltWFVrTXhuS0pBSnpublRYdTF4eDRjNWhrVzhaTWktcGtNVTZvM2Fm?oc=5"
-      },
-      "published": "2026-12-15T00:41:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 5.733113657407408,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "5dee4c6ed9cc39462480a018",
-        "3bb323e53d24e565e5eb1dde"
-      ]
-    },
-    {
-      "id": "fb05d41fc60f624d1807fdce",
-      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
-      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-15T00:33:48.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 5.723044212962963,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "47eedccca0ca28d3ed48cb9c",
-      "title": "Ukrainian Drone Strikes Hit Critical Defense Hub in Taganrog - Azat TV",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5",
-      "source": "Azat TV",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDBnNE5tQUhtaHNMb2FDSnZ3eENEanljd25DR2RFVXl5d2xDLUgyVWEwT29vajI4QnpnSTg1TzJCSkdQUk85bHliTG5Hd201YmktbjJNS2tSZHNUeURoUFYzVHJ0c3ctUWQ2Y1ZMOW1CS20yR3YyckVyM3VLVHRESVJHRW9hNU0?oc=5"
-      },
-      "published": "2026-12-15T00:30:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 46,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.717766435185185,
+        "impact": 0,
+        "timeliness": 11.434574421296295,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
+        "violent-incident",
         "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "547cca9a0ecaa24c35c040fc",
+        "f68483f870c1f933a98e98de",
+        "6d9f1864b21ec7db82fd54d4",
+        "99186034a95b1209238ebae6",
+        "dda0daf0de11ab3ae8e434ed",
+        "c67271160d3db974334ebd5b",
+        "e14441aad82df33e56f61d51",
+        "52a3cc1b021bb56b655da9cf",
+        "5e88900821316a7f383483f8",
+        "a4dfb6871f9ce1352c0704cf",
+        "10b86ae2b79087b67d79bf4c",
+        "659f803ac55d7a032c3333c8",
+        "99e198faa7ba3c87e479ced4",
+        "e59e22663cd296f08df6c47c",
+        "59bc79e9ea154543b8e74623",
+        "505874482f7679bc1a9b8fba",
+        "0d3da6136ad1191144cfbcc9",
+        "69cb07a71334af40a27a06e3",
+        "6ac0c45a03dc366805296597",
+        "9bed7360e848673915732996",
+        "9ee31bdfc7d6b6a3ee1e15b7",
+        "dee2a1b6c9f56d44af63be51",
+        "ebfc949c51f8388b8f80437f",
+        "5290af30ac67121524dbd642",
+        "573a26cbaad91834f0228ea7",
+        "4ce600845c2c64032edd2c4a",
+        "9f1af5e05f3f431992d874ab",
+        "c5811d622bce3fef225cdade",
+        "c11adf333af617dc6357f011",
+        "05661b6e6ac49eedf4f1141a",
+        "c157447c971b949b607bc5f3",
+        "f7dcbcda077c000dc87b9b10",
+        "a99d6f9c2bd6980468ee0fc5",
+        "f8c1b7565e480c8957982bef",
+        "705cf2736c05c26ab8b9ced6",
+        "d3716ff34299e62c3619dfe1",
+        "c2886508baff04bb949f9b02",
+        "82d721a165805eb990c593cb",
+        "4248e645abfd73da21673bfb",
+        "86902523cc3223413fd9451a",
+        "a6ad100d6696802fc784dcbb",
+        "a3ac25edd25597c23b128199",
+        "45ec21ae1382719656fe881f",
+        "c094d31e5cfcba965e4ef577",
+        "a098117af872aa01ca1c8b41",
+        "e3319b390ba0a63df267af01",
+        "a50455a8d96bd8396cb2b538",
+        "8d1d470f8233eae3f3458aa7",
+        "47b2d19c235a61d9b4030a35",
+        "7d1a019efb6d2e1550467be9",
+        "2f55a350acc66d33a5ec8483",
+        "d25d62602bd83f8e16a26ba7",
+        "efaaa024fbc52686f131b36a",
+        "a8bd2864fde131b1eac5759d",
+        "29f0065b0f7bc7cc8956d753",
+        "f058316b5a793ee9d7e1d5f9",
+        "c74699dadf67a57feabf70ab",
+        "a4ff86dd49d6a6d1ae5df7fd",
+        "890c7143ed7acd9a4bd2dcc9",
+        "3cdec4e4e237aab462aeaed1",
+        "58bbf900771fe301f5caf06f",
+        "d11db1eba98ee7fb02597a27",
+        "1ff148ff35f20eafc756dbc1",
+        "107a19a53e94da2c4336bd30",
+        "9cead5f5d98f32521e3b6b51",
+        "51cef01ce71dcba14662f220",
+        "3bf575d8ae82cf1bfbe2bfad",
+        "60e828d8224350292b00b123",
+        "55e592b3aa05443ce4d4dd49",
+        "cff8f601707e2afcaa960c08",
+        "cbc28df2698c486f26f0a701",
+        "63ce2e44613b51cce4c68c9c",
+        "28b3c5f0746d2a25a2106974"
       ]
     },
     {
-      "id": "393b34e1e450639faf67b18f",
-      "title": "ASX Preview: Australian Shares to Fall on Oil Surplus Fears; Inghams Group Withdraws Fiscal 2027 Earnings Guidance on Woolworths Disruption - Yahoo Finance Australia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5",
-      "source": "Yahoo Finance Australia",
+      "id": "cc66f01197108f6db29efcaf",
+      "title": "Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping - Seeking Alpha",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQckdUbXpkSGNFNlNDWUdlWEI2bnIzLWcxd2dHdElUOTBtamwzRS1KZkd3X1NoRVhURlZMakZaMEJMOGRpbmVJMkJnTUt4UWV6LUpiNUZESUQwcXltaURzcGMtYTdwMXRrRDZmUERmbVd5aVRTNFF3OUJZQjVfVkowdlRLWXdxZnZjRmNPNGF5aWhQcVhFMGNGT2o3T01FYkQ3bWZxQUhobkVMa2E4WmtJVWFlR0pQY2luOFM4WlREaUVaS0hF?oc=5",
+      "source": "Seeking Alpha",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXd5TXBEenp5al9Ra3BBcVo3dGFjaG10TnNWSkVLZjM5ZmtLUTd3TklucnJEb3cyc2hwcS1QV3hTeXNCUEM3VXJ0cE9XcklScVc4MURWbnZsZ3pXbUxWTXU5QzlPZWUzY0NTQlQwNDRmMUlBM2FlZDc2X1V3R3FyMEtfekdmbWdodG9R?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQckdUbXpkSGNFNlNDWUdlWEI2bnIzLWcxd2dHdElUOTBtamwzRS1KZkd3X1NoRVhURlZMakZaMEJMOGRpbmVJMkJnTUt4UWV6LUpiNUZESUQwcXltaURzcGMtYTdwMXRrRDZmUERmbVd5aVRTNFF3OUJZQjVfVkowdlRLWXdxZnZjRmNPNGF5aWhQcVhFMGNGT2o3T01FYkQ3bWZxQUhobkVMa2E4WmtJVWFlR0pQY2luOFM4WlREaUVaS0hF?oc=5"
       },
-      "published": "2026-12-14T22:59:35.000Z",
+      "published": "2026-12-18T00:40:05.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -686,29 +497,29 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 5.592187731481481,
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.42279201388889,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
+        "violent-incident",
         "industry"
       ]
     },
     {
-      "id": "91fb328fc74a39fe43210920",
-      "title": "IRGC Destroys US Drone Communications Center at Kuwait Air Base in Retaliatory Strike - اسلام تايمز",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSnRlZ3NfWmIza3dyeTNrU2E4eXBtcDhwMUpJSFNGODROT3g3a0Jjc2JWZ1ZUdXFFUk9GcHE0WmhfcXI4TWhmYllNNWlZNVhJbXFVT1ViNDdnSVZRSVVJSEJmRVFUMHZiMHFINGJmamN3d091aHJHUUVwbXM1YjY4U2d5TnZJZXVUOUFmVDBQaXBTeTBZc2ZQVG1WdDJTd3MycVJlZUs2RDJWX0EtMUk5WlFYcy1XUDBRQk05aERrN2dKMUpDS0hr?oc=5",
-      "source": "اسلام تايمز",
+      "id": "da542aefd312b7a9395d9cdf",
+      "title": "$80.00 surpassed as WTI climbs, Iran intensifies shipping attacks and crude oil inventories fall - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVFBJMFJ6RGpXZUdEMFE0dFo4bFM4bXRFYzZXN20tWWhicThwNFVMRFN5aHhES1FkM2tnZkxpcHdyS0lrZFlJYTlid2JCT2NPbnhiZ3AzY1l6d3dHN1gyU3FzOEZ4WmlmcnlMR1ZDRFdzbVZVWjdwMlNibnF3ZVNiOUE2LWc0TEYteWQtektqTHYyNGFkNzN5Q0cyTjlMZzNvTndhM05HeG1oWFRSVms4RXF6LXNPazRuWm5WcmpZVEtYTlpjZGktOW1iNTV4azU0eHQxLUxRVzVjb1F0Mk9mQ2o1cE5xZw?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSnRlZ3NfWmIza3dyeTNrU2E4eXBtcDhwMUpJSFNGODROT3g3a0Jjc2JWZ1ZUdXFFUk9GcHE0WmhfcXI4TWhmYllNNWlZNVhJbXFVT1ViNDdnSVZRSVVJSEJmRVFUMHZiMHFINGJmamN3d091aHJHUUVwbXM1YjY4U2d5TnZJZXVUOUFmVDBQaXBTeTBZc2ZQVG1WdDJTd3MycVJlZUs2RDJWX0EtMUk5WlFYcy1XUDBRQk05aERrN2dKMUpDS0hr?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVFBJMFJ6RGpXZUdEMFE0dFo4bFM4bXRFYzZXN20tWWhicThwNFVMRFN5aHhES1FkM2tnZkxpcHdyS0lrZFlJYTlid2JCT2NPbnhiZ3AzY1l6d3dHN1gyU3FzOEZ4WmlmcnlMR1ZDRFdzbVZVWjdwMlNibnF3ZVNiOUE2LWc0TEYteWQtektqTHYyNGFkNzN5Q0cyTjlMZzNvTndhM05HeG1oWFRSVms4RXF6LXNPazRuWm5WcmpZVEtYTlpjZGktOW1iNTV4azU0eHQxLUxRVzVjb1F0Mk9mQ2o1cE5xZw?oc=5"
       },
-      "published": "2026-12-14T22:37:03.000Z",
+      "published": "2026-12-18T00:29:11.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -728,29 +539,71 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 5.5608914351851855,
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.407653125,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "7893aad99e347f700885a5f7",
+      "title": "在夜间袭击中，防空部队击落了192架俄罗斯无人机中的153 架 - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSXV0ai1fdmNuOVZnVXJaWE5qUTRwempTaVM3T1hqUzZTUHFpX1lhT0ZMUmhyeDlBREVCa0liVTNLTWJ3R1pEdnJTM1BaZG12a01NSzQ0cDNFMGk5OXRqQkE0X0hsTE40Nnd3WnZmVXVKRGdTX2tTNDJNYUtmYlJ5Q190S3pqcGdRbkoyUjJlVjF3MU5XVnlEaUcxd1hlUQ?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSXV0ai1fdmNuOVZnVXJaWE5qUTRwempTaVM3T1hqUzZTUHFpX1lhT0ZMUmhyeDlBREVCa0liVTNLTWJ3R1pEdnJTM1BaZG12a01NSzQ0cDNFMGk5OXRqQkE0X0hsTE40Nnd3WnZmVXVKRGdTX2tTNDJNYUtmYlJ5Q190S3pqcGdRbkoyUjJlVjF3MU5XVnlEaUcxd1hlUQ?oc=5"
+      },
+      "published": "2026-12-18T00:25:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 11.401842939814815,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "operational-disruption",
+        "violent-incident",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "3bb323e53d24e565e5eb1dde",
-      "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - Fox News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGtoNFplMndqOHdrcjM3bG45Njg1REcxNUJwUVVWdXRzWW1rdkNsVjRVTWtDd0RzNVktRkZpUFVoSlk0SlFIcWhLRWk0enB4VGpIbGJhcnAtc3Bob1ZPVHNHUVlxdUZzeU9jeVpZeFB2N0J0bTluMjdCcU13V2U5cy00djhadmw2SlZFWlQ2ZmE4VzZldDN1cmNzWWFZNFI50gGmAUFVX3lxTFBMYS13LTAybzRZR05jVkE5dnRvMnpVR2ZPd2ROYmp1WTRWNnRKQU45TnNuSHpjQTUyYjg1RDJwYzJxdW5UbDRyWWQ0V0h4XzlrYXN6M2hNakI2dXJxTTJHV3F5UXNMSUs2RjVjWWZMUXpmeWltNXE3cVNqRGFnYXpTVU9OeC1KZlNWRTdoN0YzZmZtUGRlNFFSaHNReWtQelVmUmVKSVE?oc=5",
-      "source": "Fox News",
+      "id": "3ab55f73fac55cedc2c4c9d4",
+      "title": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWUpBWVJFc2ZsUWc1RWVsM3BkSnQtRjNHRDAzQzVIWUtZZkhOckxYaUVzREQ2X0J2cFhYVXJCd1R3dkxBaktMdUF0bm1TU0xZVU14VjBSUEVCcGJ6LTVSdWQyNUNldkJpTkZaUjNxM2FwOTNzTjVjb20wYlMtWlp3NTFlcm9aT0RVZzNyN19ncWN4RzB0OVpoc3ltUlJPeHVoSVVPQ3NSczdVZUVaZU5QWlRMTGxhWkowMUxWU3dUcjZSaTZmanFpdkp4T1dZUFdTUXc0bHdubnpVbWdQZFpUVXZ0UElrQkVa?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGtoNFplMndqOHdrcjM3bG45Njg1REcxNUJwUVVWdXRzWW1rdkNsVjRVTWtDd0RzNVktRkZpUFVoSlk0SlFIcWhLRWk0enB4VGpIbGJhcnAtc3Bob1ZPVHNHUVlxdUZzeU9jeVpZeFB2N0J0bTluMjdCcU13V2U5cy00djhadmw2SlZFWlQ2ZmE4VzZldDN1cmNzWWFZNFI50gGmAUFVX3lxTFBMYS13LTAybzRZR05jVkE5dnRvMnpVR2ZPd2ROYmp1WTRWNnRKQU45TnNuSHpjQTUyYjg1RDJwYzJxdW5UbDRyWWQ0V0h4XzlrYXN6M2hNakI2dXJxTTJHV3F5UXNMSUs2RjVjWWZMUXpmeWltNXE3cVNqRGFnYXpTVU9OeC1KZlNWRTdoN0YzZmZtUGRlNFFSaHNReWtQelVmUmVKSVE?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWUpBWVJFc2ZsUWc1RWVsM3BkSnQtRjNHRDAzQzVIWUtZZkhOckxYaUVzREQ2X0J2cFhYVXJCd1R3dkxBaktMdUF0bm1TU0xZVU14VjBSUEVCcGJ6LTVSdWQyNUNldkJpTkZaUjNxM2FwOTNzTjVjb20wYlMtWlp3NTFlcm9aT0RVZzNyN19ncWN4RzB0OVpoc3ltUlJPeHVoSVVPQ3NSczdVZUVaZU5QWlRMTGxhWkowMUxWU3dUcjZSaTZmanFpdkp4T1dZUFdTUXc0bHdubnpVbWdQZFpUVXZ0UElrQkVa?oc=5"
       },
-      "published": "2026-12-14T22:26:54.000Z",
+      "published": "2026-12-18T00:23:17.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -771,32 +624,35 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 5.546794212962963,
+        "impact": 10,
+        "timeliness": 11.399458680555556,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption"
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "8f4e86f9f42e821c1dbd7c99"
       ],
       "similarHeadlineIds": [
-        "5dee4c6ed9cc39462480a018",
-        "65536e537ad4c86bd0c7b35d"
+        "8f4e86f9f42e821c1dbd7c99",
+        "5087962c453e59db47099736"
       ]
     },
     {
-      "id": "8199d02189a94bebee473939",
-      "title": "DSS-Arrested Kidnapper Sentenced to Life Imprisonment by Sokoto State High Court - AIT LIVE",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnl6MWlLaXJjWmlQd1F3ZHpwWXNVQ1d6T2oybUpUR2FqSm1RWTVkM1c3QkFxNWNId1RkYm55TDVNTW1CdHMyc1FIMUtjT2NBUDhRNEZfWHZFdGdBckNteVFSN1BBZktLQW1hZEdCQmJMLXVxZnNzc1FXSmRLVEl4R0g1czR1c2xDSTRKZjJobmhVSzdXd1hHWXBkck5iaFk?oc=5",
-      "source": "AIT LIVE",
+      "id": "8f4e86f9f42e821c1dbd7c99",
+      "title": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQckV2eHFNeEZQVE03SlRBNHNVenJVdWFQdlFNS0RrZzRUV3c0UTdGQUpmNFNRVVoxTldCMDlaUEVTSXBlcHZXazQ0MlZQNWNsZ1RrNC1BbjRocS14cV82VlNuT2VUVmo0Vkk3M3RYYkljNGNRYndRODF4OWI3Y0F5NGtHZHQzb05kc2xpdUNOMm9mVlZ4bk9zQjFrWjZYQkFFUzRuWHBGRllSandiMUk1ZXZCUEphS0NYZTQyZzR3d2U1UXZBTnJ1cVQ2eVBjd2pZakFMOVZCTFFjUk5vTzEwbkJRdm14ZGp1?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnl6MWlLaXJjWmlQd1F3ZHpwWXNVQ1d6T2oybUpUR2FqSm1RWTVkM1c3QkFxNWNId1RkYm55TDVNTW1CdHMyc1FIMUtjT2NBUDhRNEZfWHZFdGdBckNteVFSN1BBZktLQW1hZEdCQmJMLXVxZnNzc1FXSmRLVEl4R0g1czR1c2xDSTRKZjJobmhVSzdXd1hHWXBkck5iaFk?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQckV2eHFNeEZQVE03SlRBNHNVenJVdWFQdlFNS0RrZzRUV3c0UTdGQUpmNFNRVVoxTldCMDlaUEVTSXBlcHZXazQ0MlZQNWNsZ1RrNC1BbjRocS14cV82VlNuT2VUVmo0Vkk3M3RYYkljNGNRYndRODF4OWI3Y0F5NGtHZHQzb05kc2xpdUNOMm9mVlZ4bk9zQjFrWjZYQkFFUzRuWHBGRllSandiMUk1ZXZCUEphS0NYZTQyZzR3d2U1UXZBTnJ1cVQ2eVBjd2pZakFMOVZCTFFjUk5vTzEwbkJRdm14ZGp1?oc=5"
       },
-      "published": "2026-12-12T20:35:33.000Z",
+      "published": "2026-12-18T00:23:15.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -816,27 +672,36 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 1.3921414351851844,
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.399412384259259,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "personnel-security"
+        "violent-incident",
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "3ab55f73fac55cedc2c4c9d4"
+      ],
+      "similarHeadlineIds": [
+        "3ab55f73fac55cedc2c4c9d4",
+        "5087962c453e59db47099736"
       ]
     },
     {
-      "id": "edaef8cd2da615ca4fc479e0",
-      "title": "US says 2 killed in strike on alleged drug-smuggling vessel in Pacific",
-      "discoveryUrl": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
-      "source": "DAWN",
+      "id": "5087962c453e59db47099736",
+      "title": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop - FXStreet",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjU3dWVuOTNiT1NIN09tNWdhV3BkUFF0UmJlcURoNmF4WU14aHBaMHlWanJpbmZjcG9aSlV4SndNQ0VTVGkydzEtZ0tzaV9lSFJaeXotU2NMcVAtb2RHdjhOdWgtM3BIVWhZZWZEN0UydmQ0MURwWUZ4VzdRdDB6dkQtN2hPYldtTlItVEZNMXlvQVh4VHY3RVJUbHk3akFxemFlY3N4UEZIMVVmM2NQaFR5NDV1WDlYdHFzR1NiWGoteTBJc3c?oc=5",
+      "source": "FXStreet",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjU3dWVuOTNiT1NIN09tNWdhV3BkUFF0UmJlcURoNmF4WU14aHBaMHlWanJpbmZjcG9aSlV4SndNQ0VTVGkydzEtZ0tzaV9lSFJaeXotU2NMcVAtb2RHdjhOdWgtM3BIVWhZZWZEN0UydmQ0MURwWUZ4VzdRdDB6dkQtN2hPYldtTlItVEZNMXlvQVh4VHY3RVJUbHk3akFxemFlY3N4UEZIMVVmM2NQaFR5NDV1WDlYdHFzR1NiWGoteTBJc3c?oc=5"
       },
-      "published": "2026-12-11T16:24:53.000Z",
+      "published": "2026-12-18T00:18:53.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 46,
@@ -845,26 +710,246 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
+        "impact": 10,
+        "timeliness": 11.393347569444444,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption"
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "3ab55f73fac55cedc2c4c9d4",
+        "8f4e86f9f42e821c1dbd7c99"
+      ]
+    },
+    {
+      "id": "637e1b6222cc1bd4e33587b4",
+      "title": "Oil climbs 4% on Dec 17 after Middle East tanker attacks - Nation Thailand",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01bVUyNW1aOG5oYnJaNmE5NlBLX1Z3TENsdDhGUk9HMDkwa0pZeDdyTWN0UG9PLVMtTlZTaHVIYmZtdjBhMk83SkhXVXBDdmg0bkVNSWh0STVSczB1WHpj?oc=5",
+      "source": "Nation Thailand",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01bVUyNW1aOG5oYnJaNmE5NlBLX1Z3TENsdDhGUk9HMDkwa0pZeDdyTWN0UG9PLVMtTlZTaHVIYmZtdjBhMk83SkhXVXBDdmg0bkVNSWh0STVSczB1WHpj?oc=5"
+      },
+      "published": "2026-12-18T00:03:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.37128738425926,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "e43f4714d205f63072a125cf",
+      "title": "Russian ship explosion in Libya linked to suspected drone attack - Modern Ghana",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jMERnTk80bWtDV00ybUN4MkJuZ1JjMWtNSEZiQUZiY05abi1Ia3JaNThkRVNxWkQ5OFltMl9yaTZqRjBENmdhTnN3UnE5dlFTQUxrc1VkVzJnejRIVUlTeNIBXEFVX3lxTE12VFE2LWZ3NFpyOHZFdXdrMkVVOHFEVWo1enBuR1ZBd1lqTkNwbHFmV1FFVVE1aWVIWS14bVN5SWdISGVlWmppYWU1akFwZU5wR1h6TUlfcF9ILUlZ?oc=5",
+      "source": "Modern Ghana",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jMERnTk80bWtDV00ybUN4MkJuZ1JjMWtNSEZiQUZiY05abi1Ia3JaNThkRVNxWkQ5OFltMl9yaTZqRjBENmdhTnN3UnE5dlFTQUxrc1VkVzJnejRIVUlTeNIBXEFVX3lxTE12VFE2LWZ3NFpyOHZFdXdrMkVVOHFEVWo1enBuR1ZBd1lqTkNwbHFmV1FFVVE1aWVIWS14bVN5SWdISGVlWmppYWU1akFwZU5wR1h6TUlfcF9ILUlZ?oc=5"
+      },
+      "published": "2026-12-17T23:51:13.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 11.354921643518518,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "3a93a3b2d904700311a538ff"
+      ],
+      "similarHeadlineIds": [
+        "3a93a3b2d904700311a538ff"
+      ]
+    },
+    {
+      "id": "591b67ec9c30859da7fa26fa",
+      "title": "Oil jumps 4% as tanker attacks fuel supply fears - The Star",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkZpNDJPdy15ZkxGR012enJVM283cUh6WHFRMkYtd1pvSFFIdnZSdk9xUi1vNjhUU19iR3lWR3JkaHFYQjNPbkFya1hMbk5jd1UyeEtGNklHdU9mNzVIX3pLOXNsbTc0RGZRTlhGbFZjMF9lOTU2WXBSQ3U1ZmRRbzEtNHpYdElUQklEUGJ0RExRNjk0Mnkxb3FB?oc=5",
+      "source": "The Star",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkZpNDJPdy15ZkxGR012enJVM283cUh6WHFRMkYtd1pvSFFIdnZSdk9xUi1vNjhUU19iR3lWR3JkaHFYQjNPbkFya1hMbk5jd1UyeEtGNklHdU9mNzVIX3pLOXNsbTc0RGZRTlhGbFZjMF9lOTU2WXBSQ3U1ZmRRbzEtNHpYdElUQklEUGJ0RExRNjk0Mnkxb3FB?oc=5"
+      },
+      "published": "2026-12-17T23:28:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.322676273148149,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "329fab19a2c29d0a82e9813a",
+      "title": "Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty - Fox Business",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOHBmNFJwcTBHclZzUEpTUVprc3cyMkpYLTJQdnB5cFVjTGprRldiZmlqQ2JqLUVTdUhfSVdLd19MTG11R3lrem0xWXFxZ0MwY3BleHBQeE1NTVU?oc=5",
+      "source": "Fox Business",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOHBmNFJwcTBHclZzUEpTUVprc3cyMkpYLTJQdnB5cFVjTGprRldiZmlqQ2JqLUVTdUhfSVdLd19MTG11R3lrem0xWXFxZ0MwY3BleHBQeE1NTVU?oc=5"
+      },
+      "published": "2026-12-17T22:53:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.274875347222222,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "d1c73c21603553dec391c9de",
+      "title": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours - TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTBESlphSC1mZXB5NmZaYXVWcDY2UVpEOWdLNW9qcEhNcHMwUlBybGVXeFZBUGxqUENvUk81VGIwQjgzM0pudlBoWmQtNWRfUkVmTkRVSFhpWjhud3E4MWxET0ZsMVhva2w1bktSRlJxa3dSRmRaTllubnFramx1dlg5SWZIZnNDQmpOSGRrMERqc3FnQkd5ZV9MMEctenhxSm1LOVJ1NGs1Q05ERDVReHZtZmZkT0xFXzM2QnBORmY0eHYteGdYZ3d0SGJ6QQ?oc=5",
+      "source": "TradingView",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTBESlphSC1mZXB5NmZaYXVWcDY2UVpEOWdLNW9qcEhNcHMwUlBybGVXeFZBUGxqUENvUk81VGIwQjgzM0pudlBoWmQtNWRfUkVmTkRVSFhpWjhud3E4MWxET0ZsMVhva2w1bktSRlJxa3dSRmRaTllubnFramx1dlg5SWZIZnNDQmpOSGRrMERqc3FnQkd5ZV9MMEctenhxSm1LOVJ1NGs1Q05ERDVReHZtZmZkT0xFXzM2QnBORmY0eHYteGdYZ3d0SGJ6QQ?oc=5"
+      },
+      "published": "2026-12-17T22:21:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 46,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 11.230731828703703,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     }
   ]
