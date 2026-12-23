@@ -3,48 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-23T22:50:36.423021+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-23T22:55:46.720Z",
+  "generated": "2026-12-23T23:02:36.870Z",
   "cohort": "backlog",
   "page": 258,
   "pages": 2039,
   "queue": [
-    {
-      "id": "99287da2a47478ad891ce0b0",
-      "title": "Iran Reports Third Tanker Mine Explosion Near Oman - SuaraGarut.ID",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GMXhmSXpTd0JFSk8xYWVUNWNwcHlIOGZESTNVSENZUE93RXlQUFlURXJ1aXJBOThNUDU5bGhrNVJLSm9iYjJGWkNVVFpVVWlSTTM4ZkNva3ZfN1VKRG9CQ3lQMkF1V2xD?oc=5",
-      "source": "SuaraGarut.ID",
-      "sourceHome": "https://suaragarut.id",
-      "published": "2026-12-01T11:51:22+00:00",
-      "query": "Middle East shipping security",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": "suaragarut.id",
-        "declaredPublisherType": "unrated",
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
     {
       "id": "c2c5fb479a87ce018af6d5cc",
       "title": "路透社分析Rosaviatsiya数据:乌克兰无人机袭击致莫斯科三大机场航班起降量下降| AviNews - Avi-Go",
@@ -1645,6 +1608,48 @@
       "signals": [
         "violent-incident",
         "industry"
+      ]
+    },
+    {
+      "id": "85339a01a0ae792f78f8d160",
+      "title": "俄罗斯无人机袭击哈尔基夫3个区：八人受伤 - Mezha.net",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLURsN09Kb0F6YVp3VlczSXNuVEZBREhxdUlXM3FiN1J3SHY1ZDdwNG9lUERmdzNZcl9GYzYtRDlQclZuUm1uZ05FaUl6ZWJEQnZsVmM3Vkt0MmVIbmFRUFZyYjV4ZndOU2Y2dTRxTFREQU1Halk2bVhuRldCT2xBenJESjVDY1ZLX0ZuTTd4NHVZVXQ5SFJUNW9B?oc=5",
+      "source": "Mezha.net",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLURsN09Kb0F6YVp3VlczSXNuVEZBREhxdUlXM3FiN1J3SHY1ZDdwNG9lUERmdzNZcl9GYzYtRDlQclZuUm1uZ05FaUl6ZWJEQnZsVmM3Vkt0MmVIbmFRUFZyYjV4ZndOU2Y2dTRxTFREQU1Halk2bVhuRldCT2xBenJESjVDY1ZLX0ZuTTd4NHVZVXQ5SFJUNW9B?oc=5"
+      },
+      "published": "2026-12-01T08:18:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ]
     }
   ]

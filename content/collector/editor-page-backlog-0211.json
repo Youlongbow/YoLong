@@ -3,59 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-23T22:50:36.423021+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-23T22:55:46.720Z",
+  "generated": "2026-12-23T23:02:36.870Z",
   "cohort": "backlog",
   "page": 211,
   "pages": 2039,
   "queue": [
-    {
-      "id": "3e87d9bbb7f56c7cf69de3ab",
-      "title": "Drone attack by the Russian army on a municipal minibus in Zaporizhzhia: 20 dead, 16 injured - Haberler.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVjJVVElqTURvZVdqSUMwbTRpMzRfRmg0d09Ba1RzOUtoSDFfVmhnUzBKLWpHeThnNUZXY1hYVkFvQXJkUXJHcFRZQ1c4UFRfMzQ0Q0tUZi1Tdl9jeHV6REp4ajUxN3pRVUhENVZXZkkyVXpuUmdELTdDdllsTlM3bUVZcXduUQ?oc=5",
-      "source": "Haberler.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVjJVVElqTURvZVdqSUMwbTRpMzRfRmg0d09Ba1RzOUtoSDFfVmhnUzBKLWpHeThnNUZXY1hYVkFvQXJkUXJHcFRZQ1c4UFRfMzQ0Q0tUZi1Tdl9jeHV6REp4ajUxN3pRVUhENVZXZkkyVXpuUmdELTdDdllsTlM3bUVZcXduUQ?oc=5"
-      },
-      "published": "2026-12-11T16:05:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "ae8ccb7f346b14f72f7b8ae1"
-      ],
-      "similarHeadlineIds": [
-        "ae8ccb7f346b14f72f7b8ae1"
-      ]
-    },
     {
       "id": "ae8ccb7f346b14f72f7b8ae1",
       "title": "Drone attack by the Russian army on a municipal minibus in Zaporizhzhia: 20 dead, 16 injured - Haberler.com",
@@ -1182,6 +1134,46 @@
         "02d0503fb5dc0dec44d92aeb",
         "414c8c0c14a6cd6882dff517",
         "2e3b4b4d2569b49e63327b6c"
+      ]
+    },
+    {
+      "id": "229e0271eb06e80e19fdd126",
+      "title": "Freight Delays, Extra Costs Amid BLA’s ‘Economic Blockade’",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/freight-delays-extra-costs-amid-blas-economic-blockade/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/freight-delays-extra-costs-amid-blas-economic-blockade/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-11T13:19:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "operational-disruption"
       ]
     }
   ]
