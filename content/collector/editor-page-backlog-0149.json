@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-23T17:12:37.143162+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-23T17:18:30.271Z",
+  "generated": "2026-12-23T17:57:05.349Z",
   "cohort": "backlog",
   "page": 149,
-  "pages": 2024,
+  "pages": 2026,
   "queue": [
-    {
-      "id": "f0bf5a6872afa343c6261ae5",
-      "title": "Oil edges higher as Mideast disruptions counter supply glut concern - Newswav",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREdSbDUtMk9qTFI2YjV5WHFkTk1NSUJENzhvWGtiU2QzMWxrRWFaQ245am5uT0ZneVdZcVhyTlVsNDNRWktsT2NjYVpCRGYtSGdfQWl0V0ZFeEVIN0dURnFzYkkwb2lPYW9NZFNQTENrTFB1NzBQRDNjY3BHV085eXlXWElKczJWdnNUT3JiZ0NNcDlOc3A0eGlZNXhmQ3Z1cmtKbzJraDRhaEs1?oc=5",
-      "source": "Newswav",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREdSbDUtMk9qTFI2YjV5WHFkTk1NSUJENzhvWGtiU2QzMWxrRWFaQ245am5uT0ZneVdZcVhyTlVsNDNRWktsT2NjYVpCRGYtSGdfQWl0V0ZFeEVIN0dURnFzYkkwb2lPYW9NZFNQTENrTFB1NzBQRDNjY3BHV085eXlXWElKczJWdnNUT3JiZ0NNcDlOc3A0eGlZNXhmQ3Z1cmtKbzJraDRhaEs1?oc=5"
-      },
-      "published": "2026-12-01T02:17:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
     {
       "id": "22a0bf60922c294bdddc3355",
       "title": "Oil edges higher as Middle East disruptions counter supply glut concern - Profit by Pakistan Today",
@@ -935,6 +893,48 @@
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "707d8ff5d977f889038aeb5d",
+      "title": "Undeclared UAE drone strikes kill civilians in Somalia: report - Somalia Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMS1CWEF3c3ZXa1pROUVMVnBOemRaUlQyS1NOUzFBY2ZBd0ZSQUE2T1QxdGE0VGVHNU9wcXdNNGpYNHE4cko0SXpUdVR3OGI0c0tSRDh2U1FEeXRVUmJrMVU0c0R6V0tGMXJ5R1VkWE9QQlVNODZMU2xRMk0yTndzWjlUTkV6LWp2QWJSTDRpNnR5XzBjTGYxSG95d21TSjdhVXdkQmhCQ3JSeDQ?oc=5",
+      "source": "Somalia Today",
+      "published": "2026-11-30T16:34:20.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMS1CWEF3c3ZXa1pROUVMVnBOemRaUlQyS1NOUzFBY2ZBd0ZSQUE2T1QxdGE0VGVHNU9wcXdNNGpYNHE4cko0SXpUdVR3OGI0c0tSRDh2U1FEeXRVUmJrMVU0c0R6V0tGMXJ5R1VkWE9QQlVNODZMU2xRMk0yTndzWjlUTkV6LWp2QWJSTDRpNnR5XzBjTGYxSG95d21TSjdhVXdkQmhCQ3JSeDQ?oc=5"
+      },
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     }
   ]

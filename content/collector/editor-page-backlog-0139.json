@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-23T17:12:37.143162+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-23T17:18:30.271Z",
+  "generated": "2026-12-23T17:57:05.349Z",
   "cohort": "backlog",
   "page": 139,
-  "pages": 2024,
+  "pages": 2026,
   "queue": [
-    {
-      "id": "fb97540ce5858a5c14682ef3",
-      "title": "Unused restaurant burns down in Sofiivska Borshchahivka following Shahed drone strike - UkrMedia News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGZva1lUOVFJNTBVUUd1UzJxQzU5QVdPQlJWNDdTMVRCVjVoVHJxQ1NzZFFUQzc5X0djdDNsdzVXdDZxeUYzcXFhUGw3ZzM1M2IxVkFpT0pQMHVFc3p1OEd2Y1hEX1dEcG9BMEZmc2JudjJKZ0R3blVwc2gyZHJaVA?oc=5",
-      "source": "UkrMedia News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGZva1lUOVFJNTBVUUd1UzJxQzU5QVdPQlJWNDdTMVRCVjVoVHJxQ1NzZFFUQzc5X0djdDNsdzVXdDZxeUYzcXFhUGw3ZzM1M2IxVkFpT0pQMHVFc3p1OEd2Y1hEX1dEcG9BMEZmc2JudjJKZ0R3blVwc2gyZHJaVA?oc=5"
-      },
-      "published": "2026-12-03T12:05:16.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "94981af0fad81eddff76ff2f",
       "title": "Germany summons russian ambassador over drone strike near its embassy in Kyiv - Ukranews",
@@ -1133,6 +1091,51 @@
       "signals": [
         "violent-incident",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "db43699373e8ffd9132f91e7",
+      "title": "Attacks in Kyiv and Kharkiv kill 14 people as Russia intensifies city strikes - https://www.essexcountynews.co.uk/",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOajBGMTRrck4yM0RGUlVSWFB6djJBRjlSckFYZnZibjctRC1RVEZxc2NRUEV1ZFNoRG9sakVyendHSHA2TWVUOGpRbGxkWnVlbWdtbTBySTRGdVl6Mm1GWUdNR0loMjgwSkVsVHNQcGdhMkI1VVIyd1BoOEJfdFQtZTk4X2NzX1dIdFlnT2NITzljclpaVDIyakpyMk5RTHd6bGVRQ1p6bk9INktpOEJPSTZCOHpKS1N4a0tYUUw2TVZ2RkU?oc=5",
+      "source": "https://www.essexcountynews.co.uk/",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOajBGMTRrck4yM0RGUlVSWFB6djJBRjlSckFYZnZibjctRC1RVEZxc2NRUEV1ZFNoRG9sakVyendHSHA2TWVUOGpRbGxkWnVlbWdtbTBySTRGdVl6Mm1GWUdNR0loMjgwSkVsVHNQcGdhMkI1VVIyd1BoOEJfdFQtZTk4X2NzX1dIdFlnT2NITzljclpaVDIyakpyMk5RTHd6bGVRQ1p6bk9INktpOEJPSTZCOHpKS1N4a0tYUUw2TVZ2RkU?oc=5"
+      },
+      "published": "2026-12-03T08:51:51.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "b92a723f8bfe4148fe39f204"
       ]
     }
   ]
