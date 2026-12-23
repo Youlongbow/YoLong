@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createRequire} from 'node:module';
 import {renderHeat,initHeat} from '../assets/heat-course.mjs';
+import {certificateName,restoreCertificate,certificateSvg,certificatePdf} from '../assets/heat/certificate.mjs';
 import {renderCourseTable} from '../assets/course-tables.js';
 const require=createRequire(process.env.HEAT_TEST_MODULE_ROOT?process.env.HEAT_TEST_MODULE_ROOT+'/package.json':import.meta.url);
 const {JSDOM}=require('jsdom');
@@ -73,10 +74,10 @@ assert.equal(document.querySelectorAll('.heat-feedback').length,0,'Changing an a
 w=mount(zh,'01','practice');document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-quiz-error').textContent);assert.equal(document.querySelector('#heat-result'),null);
 const practice=zh.questions.filter(q=>q.mode==='practice'&&q.module==='01');
 for(const q of practice)document.querySelector('input[name="q-'+q.id+'"][value="'+q.answer+'"]').click();
-document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));assert.equal(document.querySelector('#heat-certificate-apply'),null);assert.equal(document.querySelectorAll('.heat-feedback').length,15);assert.ok([...document.querySelectorAll('.heat-question input')].every(x=>x.disabled));
+document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));assert.equal(document.querySelector('#heat-certificate-form'),null);assert.equal(document.querySelectorAll('.heat-feedback').length,15);assert.ok([...document.querySelectorAll('.heat-question input')].every(x=>x.disabled));
 saved=snapshot();w=mount(en,'01','practice',saved);assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));document.querySelector('#heat-review').click();assert.equal([...document.querySelectorAll('.heat-question')].filter(q=>!q.hidden).length,0);document.querySelector('#heat-retake').click();assert.equal(document.querySelector('#heat-result'),null);assert.equal(document.querySelectorAll('input:checked').length,0);
 w=mount(en,'11','exam');assert.equal(document.querySelector('[data-heat-explain]'),null);const exam=en.questions.filter(q=>q.mode==='exam');for(const q of exam){const a=q.module==='01'&&Number(q.id.split('-')[1])<=13?(q.answer+1)%q.options.length:q.answer;document.querySelector('input[name="q-'+q.id+'"][value="'+a+'"]').click()}
-document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('94%'));assert.ok(document.querySelector('#heat-result').textContent.includes('Review the feedback'));assert.equal(document.querySelector('#heat-certificate-apply'),null,'A high overall score with a failed module does not qualify');
+document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('94%'));assert.ok(document.querySelector('#heat-result').textContent.includes('Review the feedback'));assert.equal(document.querySelector('#heat-certificate-form'),null,'A high overall score with a failed module does not qualify');
 // Selected-option feedback follows its canonical option after shuffling.
 w=mount(zh,'02','practice');
 const feedbackQuestion=zh.questions.find(q=>q.id==='02-S3');
@@ -159,21 +160,30 @@ for(const data of [zh,en]){
  for(const m of data.modules){w=mount(data,m.slug);const image=document.querySelector('.heat-scene-photo img');assert.ok(image&&image.closest('details')===null);assert.equal(image.getAttribute('src'),m.sceneImage.src);assert.equal(document.querySelectorAll('.heat-look-points li').length,3);assert.ok(document.querySelector('#heat-scene-illustration').compareDocumentPosition(document.querySelector('.heat-foundation'))&w.Node.DOCUMENT_POSITION_FOLLOWING);if(m.visual){assert.ok(document.querySelector('.heat-visual').closest('details').open);document.querySelector('.heat-visual').closest('details').open=false;document.querySelector('.heat-picture-nav a[href^="#skill-"]').click();assert.ok(document.querySelector('.heat-visual').closest('details').open);}}
 }
 console.log('HEAT_IMAGE_VISIBILITY_PASS: 11 illustrated module cards, 11 expanded scene images, 6 open visual methods and direct picture navigation in both languages.');
-// Certificate applications appear only after a complete, passing final assessment.
+// Automatic certificates are available only for a complete, passing final assessment.
 for(const data of [zh,en]){
  for(const [slug,view] of [['',''],['11',''],['11','exam']]){
-  w=mount(data,slug,view);assert.ok(document.querySelector('.heat-certificate-info'));assert.equal(document.querySelector('#heat-certificate-apply'),null);
+  w=mount(data,slug,view);assert.ok(document.querySelector('.heat-certificate-info'));assert.equal(document.querySelector('#heat-certificate-form'),null);
+  assert.ok(!/Longbow|龙博闻|mailto:/.test(document.querySelector('.heat-certificate-info').innerHTML));
  }
- document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
- assert.equal(document.querySelector('#heat-certificate-apply'),null);
+ document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.equal(document.querySelector('#heat-certificate-form'),null);
  for(const q of data.questions.filter(q=>q.mode==='exam'))document.querySelector('input[name="q-'+q.id+'"][value="'+q.answer+'"]').click();
  document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
- const apply=document.querySelector('#heat-certificate-apply');assert.ok(apply);
- const mail=new URL(apply.href);assert.equal(mail.protocol,'mailto:');assert.equal(mail.pathname,'longbow.msu@gmail.com');
- assert.ok(mail.searchParams.get('subject').includes('HEAT'));assert.ok(mail.searchParams.get('body').includes('100%'));assert.ok(mail.searchParams.get('body').includes(data.version));
- saved=snapshot();w=mount(data.lang==='zh'?en:zh,'11','exam',saved);assert.ok(document.querySelector('#heat-certificate-apply'));
- document.querySelector('#heat-retake').click();assert.equal(document.querySelector('#heat-certificate-apply'),null);
+ assert.ok(document.querySelector('#heat-certificate-form'));
+ const generate=()=>document.querySelector('#heat-certificate-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
+ generate();assert.equal(document.querySelector('#heat-certificate-name').getAttribute('aria-invalid'),'true');
+ document.querySelector('#heat-certificate-name').value='X'.repeat(81);generate();assert.equal(document.querySelector('#heat-certificate-name').getAttribute('aria-invalid'),'true');
+ document.querySelector('#heat-certificate-name').value='  张 安  / Alex Chen ';generate();
+ const cert=Object.values(snapshot()).map(v=>JSON.parse(v)).find(v=>v.certificate)?.certificate;assert.equal(cert.name,'张 安 / Alex Chen');assert.ok(restoreCertificate(cert));
+ const svg=certificateSvg({...cert,name:'<img onerror="alert(1)"> & 张安'}, {percent:100,correct:50,total:50},data.version);assert.ok(svg.includes('Raven Long'));assert.ok(!svg.includes('<img'));assert.ok(svg.includes('&lt;img'));assert.ok(svg.includes(data.version));
+ saved=snapshot();w=mount(data.lang==='zh'?en:zh,'11','exam',saved);assert.equal(document.querySelector('#heat-certificate-name').value,cert.name);
+ document.querySelector('#heat-certificate-name').value='Alex Chen';generate();
+ const changed=Object.values(snapshot()).map(v=>JSON.parse(v)).find(v=>v.certificate)?.certificate;assert.equal(changed.id,cert.id);assert.equal(changed.date,cert.date);assert.equal(changed.name,'Alex Chen');
+ document.querySelector('#heat-retake').click();assert.equal(document.querySelector('#heat-certificate-form'),null);assert.equal(document.querySelector('.heat-certificate-preview'),null);
 }
-console.log('HEAT_CERTIFICATE_DOM_PASS: bilingual notices, passing final exam, email details, language continuity and retake; no application for practice, incomplete or failed results.');
+assert.equal(certificateName('  张安  Alex  '),'张安 Alex');assert.equal(restoreCertificate({name:'A',id:'bad',date:'2026-12-23'}),null);
+const pdf=certificatePdf(new Uint8Array([255,216,255,217]));const ascii=new TextDecoder().decode(pdf);assert.ok(ascii.startsWith('%PDF-1.4'));assert.ok(ascii.includes('/MediaBox [0 0 841.89 595.28]'));
+const xref=Number(ascii.match(/startxref\n(\d+)/)[1]);assert.equal(new TextDecoder().decode(pdf.slice(xref,xref+4)),'xref');
+console.log('HEAT_CERTIFICATE_DOM_PASS: bilingual automatic generation, valid names, escaped SVG, Raven Long signature, persistent date and number, eligibility and PDF byte offsets.');
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');

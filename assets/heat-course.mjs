@@ -1,3 +1,4 @@
+import {certificateForm,initCertificate,restoreCertificate} from './heat/certificate.mjs?v=20261223-1';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function shuffle(items,random=Math.random){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 export function selectQuestions(data,mode,slug,random=Math.random){
@@ -22,7 +23,8 @@ export function restoreAttempt(raw,questions){
  for(const id of raw.order){const q=byId.get(id),o=raw.options?.[id];if(!Array.isArray(o)||o.length!==q.options.length||new Set(o).size!==o.length||o.some(i=>!Number.isInteger(i)||i<0||i>=o.length))return null;options[id]=o;
   const a=raw.answers?.[id];if(Number.isInteger(a)&&a>=0&&a<q.options.length)answers[id]=a;
  }
- return {order:raw.order,options,answers,submitted:raw.submitted===true&&Object.keys(answers).length===questions.length};
+ const certificate=restoreCertificate(raw.certificate);
+ return {order:raw.order,options,answers,submitted:raw.submitted===true&&Object.keys(answers).length===questions.length,...(certificate?{certificate}:{})};
 }
 const copy={
  zh:{title:'意识 · 经验 · 技能',lead:'为旅行、留学、差旅、海外生活和现场活动做好准备。学会看见变化，判断选择，采取行动，并帮助身边的人。',units:'技能单元',practice:'模块练习',exam:'综合测评',hours:'建议混合学习',hour:'小时',start:'开始学习',search:'搜索课程或技能，例如：接送、急救、失联',path:"按自己的进度学习",solo:'独自学习',soloText:'从课内订单、消息和示意图开始，跟随示范作出选择，再比较不同做法。',group:"随时暂停与继续",groupText:"按自己的时间学习；情境选择和练习记录保存在当前浏览器，可随时回来继续。",instructor:"按反馈复习",instructorText:"查看每个选择的讲解，返回相关方法，再尝试新的情境。",programme:"自定进度学习与自测",programmeText:"十个主题模块与一个综合案例均可独立学习。你可以顺序学习，也可以选择当前需要的主题；案例、讲解、练习与反馈均在课内提供。",assessmentText:"综合自测共50题：总分达到80%，每个模块至少3/5题正确。根据反馈选择需要复习的内容。",directory:'课程目录',scenario:'从这个场景开始',outcomes:'方法讲解',method:'方法与动作',example:'结合一个例子来看',reason:'判断依据',card:'随身参考',cardHelp:'可按需要留下参考记录，供以后使用。练习时使用虚构信息，记录保存在当前浏览器。',print:'打印本课材料',question:'题',submit:'提交并查看反馈',retake:'重新练习',retryExam:'重新测评',review:'只看需要复习的题',all:'查看全部题',answered:'已作答',missing:'请先完成所有题目。已定位第一道未答题。',correct:'判断正确',incorrect:'需要复习',your:'你的选择',recommended:'参考选择',learn:'回到对应技能',result:'知识测评结果',practiceResult:'练习反馈',passed:'知识测评达标',revise:'按反馈复习后再测',skillNote:"可以随时返回对应方法，查看讲解后重新自测。",saved:'已保存在当前浏览器',notSaved:'浏览器未允许保存；本次仍可学习、答题和打印。',empty:'没有匹配的课程',sources:'延伸阅读与教学依据',sourceNote:'课程情境与练习为RAVEN原创。外部指引用于核对相关主题，课程按当地应急联系方式和个人情况应用。',version:'课程版本',continue:'进入模块',questionsIntro:'按题目给出的条件选择。选定后点击“查看本题讲解”，理解依据后可以重新选择；完成全部题目后查看本轮汇总。',examIntro:'50道独立综合题，每个主题5题。完成全部题目后查看反馈；结果用于知识自测。',back:'返回学习内容',next:'下一模块',previous:'上一模块',module:'模块',correctCount:'正确',weak:'重点复习模块',complete:"已完成本轮自测，可查看反馈或继续学习。",note:'练习记录',overall:'总分',remaining:'待完成',practicalTitle:"综合案例与自测"},
@@ -33,15 +35,9 @@ const anchor=id=>'skill-'+id.replace('.','-');
 const link=(href,label,klass='')=>'<a class="'+klass+'" href="'+esc(href)+'">'+esc(label)+'</a>';
 function sources(data,t){return '<details class="heat-sources"><summary>'+t.sources+'</summary><p>'+t.sourceNote+'</p><ul>'+data.sources.map(s=>'<li>'+link(s.url,s.title)+'</li>').join('')+'</ul></details>'}
 function nav(data,lang,slug,t){const i=data.modules.findIndex(m=>m.slug===slug);return '<nav class="course-next">'+link(i>0?url(lang,data.modules[i-1].slug):url(lang),'← '+(i>0?t.previous:t.directory))+link(i<data.modules.length-1?url(lang,data.modules[i+1].slug):url(lang),(i<data.modules.length-1?t.next:t.directory)+' →')+'</nav>'}
-function certificateInfo(lang,result=null,data=null){
- const z=lang==='zh',email='longbow.msu@gmail.com';
- const title=z?'HEAT 课程证书':'HEAT course certificate';
- const notice=z?'通过最终综合测评后，可向课程作者龙博闻（Longbow）申请 HEAT 课程证书。':'After passing the final assessment, you can apply to the course author, Longbow, for a HEAT course certificate.';
- if(!result)return '<aside class="heat-programme heat-certificate-info"><h2>'+title+'</h2><p>'+notice+'</p><p>'+ (z?'通过后，结果页会显示证书申请入口。':'The application link appears on your results page once you pass.')+'</p></aside>';
- const subject=z?'HEAT 课程证书申请':'HEAT course certificate application';
- const body=z?'您好，我已通过 HEAT 最终综合测评，希望申请课程证书。\n\n证书姓名：\n考试成绩：'+result.percent+'%（'+result.correct+'/'+result.total+'）\n课程版本：'+data.version+'\n\n附件：本次通过结果的截图。':'Hello Longbow, I have passed the final HEAT assessment and would like to apply for a course certificate.\n\nName to appear on the certificate: \nAssessment score: '+result.percent+'% ('+result.correct+'/'+result.total+')\nCourse version: '+data.version+'\n\nAttachment: a screenshot of my passing result.';
- const href='mailto:'+email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
- return '<aside class="heat-programme heat-certificate-info"><h2>'+title+'</h2><p>'+(z?'你已通过最终综合测评，可以向龙博闻（Longbow）申请 HEAT 课程证书。':'You have passed the final assessment and can apply to Longbow for a HEAT course certificate.')+'</p><p>'+(z?'请在申请邮件中填写希望印在证书上的姓名，并附上本页通过结果的截图，便于核对。':'In your email, enter the name you would like printed on your certificate and attach a screenshot of this passing result for review.')+'</p><div class="btns"><a id="heat-certificate-apply" class="btn red" href="'+esc(href)+'">'+(z?'申请课程证书':'Apply for a course certificate')+'</a></div><p>'+(z?'申请邮箱：':'Application email: ')+link('mailto:'+email,email)+'</p></aside>';
+function certificateInfo(lang,result=null){
+ if(result)return certificateForm(lang);
+ const z=lang==='zh';return '<aside class="heat-programme heat-certificate-info"><h2>'+(z?'HEAT 课程证书':'HEAT course certificate')+'</h2><p>'+(z?'通过最终综合测评后，填写证书姓名，即可自动生成并下载 HEAT 课程证书。':'After passing the final assessment, enter your name to automatically generate and download your HEAT course certificate.')+'</p></aside>';
 }
 export function renderHeat({data,lang,slug='',view='',richBody}){
  const t=copy[lang],z=lang==='zh';
@@ -82,13 +78,15 @@ export function initHeat({data,lang,slug='',view='',root=document}){
  const pool=selectQuestions(data,mode,slug),byId=new Map(pool.map(q=>[q.id,q]));
  const fresh=()=>({order:shuffle(pool.map(q=>q.id)),options:Object.fromEntries(pool.map(q=>[q.id,shuffle(q.options.map((_,i)=>i))])),answers:{},submitted:false});
  let attempt=restoreAttempt(get(key),pool)||fresh(),onlyWrong=false;
- const revealed=new Set();
+ const revealed=new Set();let certificateCleanup=()=>{};
  function draw(){
+  certificateCleanup();
   const result=gradeQuestions(pool,attempt.answers,data.programme);
   host.innerHTML=(attempt.submitted?'<section class="heat-result" tabindex="-1" id="heat-result"><div class="over">'+(mode==='exam'?t.result:t.practiceResult)+'</div><h2>'+result.percent+'% <small>'+result.correct+' / '+result.total+'</small></h2><p>'+(mode==='exam'?(result.passed?t.passed:t.revise):t.practiceResult)+'</p>'+(mode==='exam'&&result.passed?certificateInfo(lang,result,data):'')+'<p>'+t.skillNote+'</p><div class="heat-score-grid">'+Object.entries(result.modules).sort().map(([id,m])=>'<div><span>'+t.module+' '+id+'</span><strong>'+m.correct+'/'+m.total+'</strong></div>').join('')+'</div>'+(result.gaps.length?'<p>'+t.weak+'：'+result.gaps.join(', ')+'</p>':'')+'<div class="heat-actions"><button id="heat-retake" type="button">'+(mode==='exam'?t.retryExam:t.retake)+'</button><button id="heat-review" type="button">'+(onlyWrong?t.all:t.review)+'</button></div></section>':'<p id="heat-answer-count" role="status">'+result.answered+' / '+result.total+' '+t.answered+'</p>')+
   '<form id="heat-question-form" novalidate>'+attempt.order.map((id,i)=>{const q=byId.get(id),a=attempt.answers[id],correct=a===q.answer,hide=onlyWrong&&correct;
    return '<fieldset class="heat-question" id="question-'+id+'"'+(hide?' hidden':'')+'><legend><span>'+String(i+1).padStart(2,'0')+' / '+pool.length+' · '+t.module+' '+q.module+'</span>'+esc(q.prompt).replace(/\n/g,'<br>')+'</legend><div class="heat-options">'+attempt.options[id].map((option,j)=>'<label class="heat-option'+(attempt.submitted&&option===q.answer?' is-correct':'')+(attempt.submitted&&option===a&&!correct?' is-wrong':'')+'"><input type="radio" name="q-'+id+'" value="'+option+'"'+(a===option?' checked':'')+(attempt.submitted?' disabled':'')+'><span><b>'+String.fromCharCode(65+j)+'.</b> '+esc(q.options[option])+'</span></label>').join('')+'</div>'+(!attempt.submitted&&mode==='practice'?'<button class="heat-explain" type="button" data-heat-explain="'+esc(id)+'">'+(lang==='zh'?'查看本题讲解':'Explain this question')+'</button>':'')+((attempt.submitted||revealed.has(id))?'<div class="heat-feedback" tabindex="-1" id="feedback-'+esc(id)+'"><strong>'+(correct?t.correct:t.incorrect)+'</strong><p>'+t.your+'：'+esc(q.options[a])+'</p>'+(!correct?'<p>'+t.recommended+'：'+esc(q.options[q.answer])+'</p>':'')+'<p>'+esc(q.feedback?.[a]||q.explanation)+'</p>'+link(url(lang,q.module)+'#'+anchor(q.lessonId),t.learn+' '+q.lessonId)+'</div>':'')+'</fieldset>';
   }).join('')+'<p id="heat-quiz-error" role="alert"></p>'+(!attempt.submitted?'<button class="btn red" type="submit" id="heat-submit">'+t.submit+'</button>':'')+'</form>';
+  if(mode==='exam'&&attempt.submitted&&result.passed)certificateCleanup=initCertificate({host,lang,result,version:data.version,record:attempt.certificate,onSave:cert=>{attempt.certificate=cert;set(key,attempt)}});
   host.querySelector('#heat-question-form').addEventListener('change',e=>{if(attempt.submitted||!e.target.matches('input[type=radio]'))return;const id=e.target.name.slice(2),value=Number(e.target.value);if(!byId.has(id))return;attempt.answers[id]=value;set(key,attempt);host.querySelector('#heat-answer-count').textContent=Object.keys(attempt.answers).length+' / '+pool.length+' '+t.answered;host.querySelector('#heat-quiz-error').textContent='';if(revealed.has(id)){revealed.delete(id);draw();host.querySelector('#question-'+id+' input[value="'+value+'"]').focus()}});
   host.querySelectorAll('[data-heat-explain]').forEach(button=>button.addEventListener('click',()=>{
    const id=button.dataset.heatExplain;
