@@ -1,12 +1,873 @@
 {
-  "collectionRunId": "51173169554",
+  "collectionRunId": "51224553727",
   "trialId": null,
-  "collectionObservedAt": "2026-12-22T21:25:25.249005+00:00",
+  "collectionObservedAt": "2026-12-23T02:07:56.431637+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T23:36:44.831Z",
+  "generated": "2026-12-23T02:14:34.463Z",
   "page": 36,
-  "pages": 2225,
+  "pages": 2240,
   "queue": [
+    {
+      "id": "6112d25fc2ea27f01b44a3f4",
+      "title": "Drone attack hits two oil tankers in Iraq - Nacionale",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXRHdlVlbGdQWjZkOGRvS1pVZ3Zud0Y1UVd3RGpBaTBWZkhVZHRGaVRHSU1TQUVKcnZhTnV0RkNnZTZtRGpqcTN0dUV1UWJOYjhLaUJzbXVfLU9JOHMtMExJckU2clB0RC15d0EtMXlkRXN6OF9rVHh5MW5DMDB2bEhLU1ZWQQ?oc=5",
+      "source": "Nacionale",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXRHdlVlbGdQWjZkOGRvS1pVZ3Zud0Y1UVd3RGpBaTBWZkhVZHRGaVRHSU1TQUVKcnZhTnV0RkNnZTZtRGpqcTN0dUV1UWJOYjhLaUJzbXVfLU9JOHMtMExJckU2clB0RC15d0EtMXlkRXN6OF9rVHh5MW5DMDB2bEhLU1ZWQQ?oc=5"
+      },
+      "published": "2026-12-20T16:05:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 15.15505949074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "df3c8f2fb330dbf7f74865ce",
+      "title": "Drones attack two oil tankers at Iraq's Basra ports - JFeed",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2lLYXkweHpHMS0wNm5TNmFmd2N0bDdOcnRVZzJiZGRJelFJN3d3eDZNTXNhRUs3eFFOaDAyS2owR2JhbTU4eGpuNXkxV1ZiMzE2WlZvenNFR2xubzJXX05FTHNjTVMtTk1KSkRPZ2xZOUFycjdUeE5ybV9nREZGaFY5RWdOdVZ4aGdUOUVCd2xKb3ZLREE?oc=5",
+      "source": "JFeed",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2lLYXkweHpHMS0wNm5TNmFmd2N0bDdOcnRVZzJiZGRJelFJN3d3eDZNTXNhRUs3eFFOaDAyS2owR2JhbTU4eGpuNXkxV1ZiMzE2WlZvenNFR2xubzJXX05FTHNjTVMtTk1KSkRPZ2xZOUFycjdUeE5ybV9nREZGaFY5RWdOdVZ4aGdUOUVCd2xKb3ZLREE?oc=5"
+      },
+      "published": "2026-12-20T16:03:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 15.152027083333333,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "5afe9ad479169cdc9f0397f8",
+      "title": "Ukraine attacks Russian oil refinery and drone base - Qatar Tribune",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYUpzRkpLeGt4UndLWTlzNTlFLXJ6MlREZTVtWGxCeC1DS1FJQmFnSU1WemdvS3d4UkhJdkY0NmN2VE5EUXo2UDhvWExrX195Wlg2SV92bUtPcXpJNUtPYWFZa0JKRTdWLTJ2YTBDQ1ZSZEJVc1cwUXV3Y2paQUZodWp4SVk1S1ZXbHo3cmZrRnNJa2JVem1uQWJhMW85Q1RjR2trcQ?oc=5",
+      "source": "Qatar Tribune",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYUpzRkpLeGt4UndLWTlzNTlFLXJ6MlREZTVtWGxCeC1DS1FJQmFnSU1WemdvS3d4UkhJdkY0NmN2VE5EUXo2UDhvWExrX195Wlg2SV92bUtPcXpJNUtPYWFZa0JKRTdWLTJ2YTBDQ1ZSZEJVc1cwUXV3Y2paQUZodWp4SVk1S1ZXbHo3cmZrRnNJa2JVem1uQWJhMW85Q1RjR2trcQ?oc=5"
+      },
+      "published": "2026-12-20T13:24:49.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.93193449074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "547cca9a0ecaa24c35c040fc",
+        "45dbe5c360ef2942925b8116",
+        "f68483f870c1f933a98e98de",
+        "1bcda61f807c25c1cba7701f",
+        "298d2af725ac4e2b7cd2e75b",
+        "b5f6a91cd7d68d328bb759b2",
+        "9cd8dfafff6b881d097ce41e",
+        "6d9f1864b21ec7db82fd54d4",
+        "99186034a95b1209238ebae6",
+        "dda0daf0de11ab3ae8e434ed",
+        "79584b995e67bb2139785d6a",
+        "15974b7f5fcb63d6322c8c37",
+        "17877eb4c2aeac421cacc22d",
+        "5566855220d3fac87e09eb3d",
+        "f539ad723e4fbfc07c7594ea",
+        "695ac93b9dcb5d3156bb8af9",
+        "a2169f45725f4c3d0f3e01eb",
+        "a77474fb74a005a0d3926f53",
+        "61212e7006edbcae4dc0e83d",
+        "5428dbe60864d67dc962b89e",
+        "1f068f051a45d998aff7a14c",
+        "93b663a5f99b240090874165",
+        "6f15c92766f7d04ff2475a37",
+        "608f09729155745d01f25440",
+        "e0ed30769a0c2a06dac46b53",
+        "a7c860eca65ce9880a4b8f03",
+        "a9cc5dc7d57b3392101a20f5",
+        "4fe462228973dec5446747f0",
+        "1c8a0f2a526c99729fba7f53",
+        "93b6afb97c4c08add4d3c530",
+        "6965ddcb82c7297c0f08ca29",
+        "7d24fcab4a92b3f805325145",
+        "193461e6401863d16e524a6e",
+        "cf97b43ac94d028abe7d8f53",
+        "031ee40861bc2b192dfeadbc",
+        "4ee9826fc7dd6e6d0a1132ae",
+        "0f24185c431a1c44c7ff2a1e",
+        "32b29dba595297cc2f731b92",
+        "e14441aad82df33e56f61d51",
+        "52a3cc1b021bb56b655da9cf",
+        "5e88900821316a7f383483f8",
+        "a4dfb6871f9ce1352c0704cf",
+        "10b86ae2b79087b67d79bf4c",
+        "659f803ac55d7a032c3333c8",
+        "99e198faa7ba3c87e479ced4",
+        "e59e22663cd296f08df6c47c",
+        "802118d5ba7efe992b1cb113",
+        "64111293b2e09c2241993cdb",
+        "028da1c1c852575875754a92",
+        "b8d2f19215435e1b31bd74df",
+        "2848f72a08cc598b3c7f4307",
+        "4b3fc5724878404180a57154",
+        "db4de0406ba54b50d39433f8",
+        "b1797f0ef4b0f413f70c3d64",
+        "254e8eb8883ac9d2e4fa3532",
+        "cd347ab07d0ad1f0c8fb1fa9",
+        "f373d9ec9fe978cd707af12f",
+        "3497e9eb4f226bf6580475a5",
+        "c4d0df5f9514acb0a2afe8cd",
+        "f1b2cda47fd0b152016c561d",
+        "5de67cfde5114fd55da3312d",
+        "119404237f3ff2b81ce81bff",
+        "27eab56ef697ee3dd4ba8d25",
+        "7c5299079cb5315e6522ce46",
+        "9e52d1a19f92476a063c045a",
+        "4248e645abfd73da21673bfb",
+        "86902523cc3223413fd9451a",
+        "a6ad100d6696802fc784dcbb",
+        "a3ac25edd25597c23b128199",
+        "45ec21ae1382719656fe881f",
+        "c094d31e5cfcba965e4ef577",
+        "a098117af872aa01ca1c8b41",
+        "e3319b390ba0a63df267af01",
+        "a50455a8d96bd8396cb2b538",
+        "8d1d470f8233eae3f3458aa7",
+        "47b2d19c235a61d9b4030a35"
+      ]
+    },
+    {
+      "id": "39ca843300986d83bb393798",
+      "title": "Indian seafarers safe after latest drone attack on shipping in Black Sea - India Weekly",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVW90ajRKemM1U3c5YUZrWkNmUzFRSHdwUXh5R3NDZzdqbEx5ajgyV2hCMmZnMjh3QVpoejhTakdYZS1rRzdBUjhqNlg1R1Z6eFc3dF9TU1NGYnFCa0J5MkEzXy10RVdSVThQdzhudTZ2VVBOWHQ5OU1OcVVkbW9mRkFR?oc=5",
+      "source": "India Weekly",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVW90ajRKemM1U3c5YUZrWkNmUzFRSHdwUXh5R3NDZzdqbEx5ajgyV2hCMmZnMjh3QVpoejhTakdYZS1rRzdBUjhqNlg1R1Z6eFc3dF9TU1NGYnFCa0J5MkEzXy10RVdSVThQdzhudTZ2VVBOWHQ5OU1OcVVkbW9mRkFR?oc=5"
+      },
+      "published": "2026-12-20T12:21:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.844527083333332,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "36a61358d0df33953d1e2064",
+      "title": "Saudi Arabia reports Houthi drone attack on Jeddah gas facility - Madhyamam",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXA1dkcwU0gyRnhDREU3R3haVE5lXzI2TVNQWHRyT19Qd3VobVNXOUVBRzVwY2sza01aRGJaU1dlZUgyS0dzNVVOb1h4eUVIYXNIanVJV1RoMTA4N0VpRl8zcF9SVndJNXl2VW05bU1QclNyTEtfTU5zSTFuLWlpSlA5bFBpS2RvdXRNUlJZUG5fUXBzXzVGRjg2MHoxVkJZQUsxOW5Jd1PSAa4BQVVfeXFMTUpZcERBbGFuenJUVDFPRGxIX01FcWFqcGhsclVGR1o0Z0xWWDgyT2V0dFU4NVlSRmVtUU8wS2hYYVNqVFVlc3dDaEpkX28tTzNGRFBvdlAtbVVHX0xrTllTQVJaUnlSNmEwalhZWldSTkVfQUc2YWh0YVpZWkJlU3dKaDMwV29qMmN1eGNScjkzcmtyMVlqWHhTUmZxNGVneUo1ZnZMMVBpOEJCLVVB?oc=5",
+      "source": "Madhyamam",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXA1dkcwU0gyRnhDREU3R3haVE5lXzI2TVNQWHRyT19Qd3VobVNXOUVBRzVwY2sza01aRGJaU1dlZUgyS0dzNVVOb1h4eUVIYXNIanVJV1RoMTA4N0VpRl8zcF9SVndJNXl2VW05bU1QclNyTEtfTU5zSTFuLWlpSlA5bFBpS2RvdXRNUlJZUG5fUXBzXzVGRjg2MHoxVkJZQUsxOW5Jd1PSAa4BQVVfeXFMTUpZcERBbGFuenJUVDFPRGxIX01FcWFqcGhsclVGR1o0Z0xWWDgyT2V0dFU4NVlSRmVtUU8wS2hYYVNqVFVlc3dDaEpkX28tTzNGRFBvdlAtbVVHX0xrTllTQVJaUnlSNmEwalhZWldSTkVfQUc2YWh0YVpZWkJlU3dKaDMwV29qMmN1eGNScjkzcmtyMVlqWHhTUmZxNGVneUo1ZnZMMVBpOEJCLVVB?oc=5"
+      },
+      "published": "2026-12-20T11:57:54.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.81121689814815,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "c5c9fc802175783055d821cd",
+      "title": "Coalition Announces Drone Attack on Khazeen Gas Company in Jeddah - Fana News -",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmRhdFFKaHNsaEdENE9kcU1tR3N5cmlKN3VCcGt3VmhrWENUUXRRMDdEYXp4YXRIYl9IdXl4QzY2b2VHWG4yV1YzM01RMnNnLTZRMnowdnUwYnFTa3VVUzlpZ0dJSGdoaGx4LUx5UERFSlVXTmU1aUZKcFVRSUJKWl9helQ4OGZkODh6RWVzaTdiQWpTVmFNMUZfRlBDMVV3M2VUc3Jn?oc=5",
+      "source": "Fana News -",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmRhdFFKaHNsaEdENE9kcU1tR3N5cmlKN3VCcGt3VmhrWENUUXRRMDdEYXp4YXRIYl9IdXl4QzY2b2VHWG4yV1YzM01RMnNnLTZRMnowdnUwYnFTa3VVUzlpZ0dJSGdoaGx4LUx5UERFSlVXTmU1aUZKcFVRSUJKWl9helQ4OGZkODh6RWVzaTdiQWpTVmFNMUZfRlBDMVV3M2VUc3Jn?oc=5"
+      },
+      "published": "2026-12-20T10:56:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.72605486111111,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "8a407483fe1525ab1ac70cbf",
+      "title": "Houthi drone attack hits Jeddah gas firm, Saudi coalition says - Howl.link",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PS2NncWJBbWdGdTZkcllDN3NvQkdqRFEwd2hVZ3RUZTRrMG9USHNyY1dha1FvVHNVSXJV?oc=5",
+      "source": "Howl.link",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PS2NncWJBbWdGdTZkcllDN3NvQkdqRFEwd2hVZ3RUZTRrMG9USHNyY1dha1FvVHNVSXJV?oc=5"
+      },
+      "published": "2026-12-20T10:56:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.725869675925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "95c42fabfc57dcafa29cba03",
+      "title": "Saudi-led coalition vows response after Houthi drone attack on Jeddah gas firm - en.bd-pratidin.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wWTJaQmRpSzE3QVVDZFBWTHg1cWtpSWdabWlsNC1IbzloZ2tRS0FUWFpiMkk3LWkwM3JzcTExTmg4dUZUMWM0dW9rMzI2cDF0VXJjSzFDWkQ5VXpWX2ZGSWVWM3VsQ2NX?oc=5",
+      "source": "en.bd-pratidin.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wWTJaQmRpSzE3QVVDZFBWTHg1cWtpSWdabWlsNC1IbzloZ2tRS0FUWFpiMkk3LWkwM3JzcTExTmg4dUZUMWM0dW9rMzI2cDF0VXJjSzFDWkQ5VXpWX2ZGSWVWM3VsQ2NX?oc=5"
+      },
+      "published": "2026-12-20T10:30:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.690013194444443,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "9a71f94239e1ccbca7c4a157",
+      "title": "Coalition announces drone attack on Khazeen Gas company in Jeddah | Gulf Times - Gulf Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbkFKR1dVMC1YXzFVc2NuLWtnLTFrdDFQRk9oeWFwdVYzakd2NUxRSlNpVE9iOHR5LU1YcThGdzY0T3ZvSGxucHAwNjdQRFdOVHJYZ04xYWcwVlpsemhYV1hJTUxjV1JROTNXMTJzTVZDRnN6T2lzc3B5ZzBremlRVUNSR0JkcnA3NkhQcFRVazVsQlA1SUMtVFNubDVZa3QyS3Z1VU90bnJpWEhJRzZZVU55THnSAboBQVVfeXFMTWk4Yjh6S3RXa3lObDZwdXdjcHJ5SVQzaEpoVEUxeEhmSDZIU0hpc2RHeFdEeTJjWlU1S1RpaWM5MC00QUJDRXp1VzBlbDFrU0xsYXl4bTM2U2FqM0pGeFlOQ29EZ1ZRZGI4QlBzd3hZREFjXzdzTHZBbkN0V19mMDMwaVR2bkhzUmJRaG5kak9TNi1KMERUOFl6NWdudkRWQld2RHBrSmdSSHNNZzZuMGg2aWdWTnM5NFdn?oc=5",
+      "source": "Gulf Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbkFKR1dVMC1YXzFVc2NuLWtnLTFrdDFQRk9oeWFwdVYzakd2NUxRSlNpVE9iOHR5LU1YcThGdzY0T3ZvSGxucHAwNjdQRFdOVHJYZ04xYWcwVlpsemhYV1hJTUxjV1JROTNXMTJzTVZDRnN6T2lzc3B5ZzBremlRVUNSR0JkcnA3NkhQcFRVazVsQlA1SUMtVFNubDVZa3QyS3Z1VU90bnJpWEhJRzZZVU55THnSAboBQVVfeXFMTWk4Yjh6S3RXa3lObDZwdXdjcHJ5SVQzaEpoVEUxeEhmSDZIU0hpc2RHeFdEeTJjWlU1S1RpaWM5MC00QUJDRXp1VzBlbDFrU0xsYXl4bTM2U2FqM0pGeFlOQ29EZ1ZRZGI4QlBzd3hZREFjXzdzTHZBbkN0V19mMDMwaVR2bkhzUmJRaG5kak9TNi1KMERUOFl6NWdudkRWQld2RHBrSmdSSHNNZzZuMGg2aWdWTnM5NFdn?oc=5"
+      },
+      "published": "2026-12-20T10:27:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.684966898148147,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "3f810e708ba555ed504f8312",
+      "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions - The Tribune",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2dYM3hLQWtFckFzVzVjeEhkQjU4aW5pa1VHbk9kOWhZOUl5bWREZVRldjFmWjM3eGc2N3RFb2hmTWJCX1BnNlllVjkwS2tQMXp1RkE1c3ZfODZicGtNdnBacEFmdUJoem40THZTdGdiSzhJcThzYTRNbVBtNUg2QUNxLXJXQVZhV0pFWjB6R0hRbElrRDhFcU5WWlBtLUpydER3bV9DMTY2ZHJqSi1IcFI4ZW9RUmdOdVNkNWE3RlJkT1hUa2NaWjBqMWJ1T0xX0gHUAUFVX3lxTFB5UFIwOWw4YjNTNmhWdWd0ZjlSZURSTVpCRjJQaXdzUTZCa2JJemw5TFpzZzlPVmtBbGlEUWJpMjJ1aDU4UGtPaWhKcEJJMnNDVGRxUTNPQjg1Wl9aYjc4eThQQ3RoTmo4QnFlZS00R2Y4d1U5MjJ6MUpOcDg5V2ZPS0JVbGNaMEFxcU1FeFVUZG40Y2M0dFVBV0l4eTBEYnlyYjVGQkxVLVE4b3lDZ3Q0ejJLUkp1VWJVN0V3QXU1UW1xQTNXUHhOcnpBX1J6YkFySmhl?oc=5",
+      "source": "The Tribune",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2dYM3hLQWtFckFzVzVjeEhkQjU4aW5pa1VHbk9kOWhZOUl5bWREZVRldjFmWjM3eGc2N3RFb2hmTWJCX1BnNlllVjkwS2tQMXp1RkE1c3ZfODZicGtNdnBacEFmdUJoem40THZTdGdiSzhJcThzYTRNbVBtNUg2QUNxLXJXQVZhV0pFWjB6R0hRbElrRDhFcU5WWlBtLUpydER3bV9DMTY2ZHJqSi1IcFI4ZW9RUmdOdVNkNWE3RlJkT1hUa2NaWjBqMWJ1T0xX0gHUAUFVX3lxTFB5UFIwOWw4YjNTNmhWdWd0ZjlSZURSTVpCRjJQaXdzUTZCa2JJemw5TFpzZzlPVmtBbGlEUWJpMjJ1aDU4UGtPaWhKcEJJMnNDVGRxUTNPQjg1Wl9aYjc4eThQQ3RoTmo4QnFlZS00R2Y4d1U5MjJ6MUpOcDg5V2ZPS0JVbGNaMEFxcU1FeFVUZG40Y2M0dFVBV0l4eTBEYnlyYjVGQkxVLVE4b3lDZ3Q0ejJLUkp1VWJVN0V3QXU1UW1xQTNXUHhOcnpBX1J6YkFySmhl?oc=5"
+      },
+      "published": "2026-12-20T10:22:14.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.678346527777776,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "ad903a8e578a42e937f9cf16",
+        "88433c03dc2364fefcc2d7d2"
+      ]
+    },
+    {
+      "id": "ad903a8e578a42e937f9cf16",
+      "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions - ANI News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTFzZzNBR3Ixck9TRFpDcnRaaWFFQ3BoZUhNbHhZd0dvOHNSQjRtUmsycndWVjBBQUVGZWhMZDlHM0pEZGRnaTlxa0lsNi1Ra2c0TEl1QU1RNG5GMGFKREUwQVVGUWFiU21vaUJkT2hjOHR2X3lpN3g0N2ZiMjZMYmRGbXBzbVVFM29tV2VKVGNhLTNLd3VSZ0xQUXBFNlVEY3NZOWJNaVU3RWszUFhQZE95MmptcUtrZGNkV3ZkREdlM0VYckVSWXdncFdUR1FQa1BTUHZHYzdBbklpYy03SHNYYW53cnM1TUU0MFR4QQ?oc=5",
+      "source": "ANI News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTFzZzNBR3Ixck9TRFpDcnRaaWFFQ3BoZUhNbHhZd0dvOHNSQjRtUmsycndWVjBBQUVGZWhMZDlHM0pEZGRnaTlxa0lsNi1Ra2c0TEl1QU1RNG5GMGFKREUwQVVGUWFiU21vaUJkT2hjOHR2X3lpN3g0N2ZiMjZMYmRGbXBzbVVFM29tV2VKVGNhLTNLd3VSZ0xQUXBFNlVEY3NZOWJNaVU3RWszUFhQZE95MmptcUtrZGNkV3ZkREdlM0VYckVSWXdncFdUR1FQa1BTUHZHYzdBbklpYy03SHNYYW53cnM1TUU0MFR4QQ?oc=5"
+      },
+      "published": "2026-12-20T10:18:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.672466898148148,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "3f810e708ba555ed504f8312",
+        "c555ef971a5a8c80f84dbb6b"
+      ]
+    },
+    {
+      "id": "6555b0d935cd7c4673a25d8b",
+      "title": "Houthi drone attack targets gas facility in Jeddah, Saudi coalition says - سانا",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1raFJXNl9LMWVUU25BOEZlSTRReFZPYmI4MXV6UEpLTEw5ZXFkUEdSX0pVcml3dHBuX21yX3FNWEctZXZJME53eTZUZ3M1UWdTNzhZ?oc=5",
+      "source": "سانا",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1raFJXNl9LMWVUU25BOEZlSTRReFZPYmI4MXV6UEpLTEw5ZXFkUEdSX0pVcml3dHBuX21yX3FNWEctZXZJME53eTZUZ3M1UWdTNzhZ?oc=5"
+      },
+      "published": "2026-12-20T09:38:06.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.617050231481482,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "c555ef971a5a8c80f84dbb6b",
+      "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions | World News - Hindustan Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYjdLd2dOcDdPWGZ5eXpvbFFJN1ZlOVBzZV9LYnpkaDNsdHVQeldLOFFXRUNqOTZEejBlT1l3QU9pTjEtOUdRNUVwWDUyWGdOM0xvYlZkMEpWbllHN2Z4RDdjZmpBUlBfdE16ZUtrOVF3X01LT3B6UUJraEdoY2VCdzF3cGlobFJycnJTNkFMcGZXdkI1WHdBb3FOc2twcmxhWHdLSUstdXNNWXlQZjAtd3BqUjk0Zkt2MGNXYXV4WWZYX1BsNnJkSlhXWkZjR0RhZ20xQk5kRTJfUzdyclRtUFpxT0F2emtj0gHuAUFVX3lxTFB3QUtuVl9vU2pQb3cyQUcwNjRvdm9DQUx0NjJVM2ZSVlVHQkJMWTBGOTRSZ1BVN0w2UDlSWUJiTk5ZZjFKQ1ZjNW1KellFLVNRMnVObWJnb2VsNDdNa2xzeWlxckpLcV95LWhlMWdKZFc5c1lNcWZvSGt2X0dmeDRUV3RrdDlZTldoTkp0UlRQaFltaC1INHA0b09sNWpydkoxNEprSzhLdktQV1F0QnZBeWJ1YmZ4TGZjLVNyQ1VIaVl0UF9Wank2VGdsM3QyX2xfM3QyWUJMd29Lc0JIOWYwbTU5Zmpobmp2bHNsTEE?oc=5",
+      "source": "Hindustan Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYjdLd2dOcDdPWGZ5eXpvbFFJN1ZlOVBzZV9LYnpkaDNsdHVQeldLOFFXRUNqOTZEejBlT1l3QU9pTjEtOUdRNUVwWDUyWGdOM0xvYlZkMEpWbllHN2Z4RDdjZmpBUlBfdE16ZUtrOVF3X01LT3B6UUJraEdoY2VCdzF3cGlobFJycnJTNkFMcGZXdkI1WHdBb3FOc2twcmxhWHdLSUstdXNNWXlQZjAtd3BqUjk0Zkt2MGNXYXV4WWZYX1BsNnJkSlhXWkZjR0RhZ20xQk5kRTJfUzdyclRtUFpxT0F2emtj0gHuAUFVX3lxTFB3QUtuVl9vU2pQb3cyQUcwNjRvdm9DQUx0NjJVM2ZSVlVHQkJMWTBGOTRSZ1BVN0w2UDlSWUJiTk5ZZjFKQ1ZjNW1KellFLVNRMnVObWJnb2VsNDdNa2xzeWlxckpLcV95LWhlMWdKZFc5c1lNcWZvSGt2X0dmeDRUV3RrdDlZTldoTkp0UlRQaFltaC1INHA0b09sNWpydkoxNEprSzhLdktQV1F0QnZBeWJ1YmZ4TGZjLVNyQ1VIaVl0UF9Wank2VGdsM3QyX2xfM3QyWUJMd29Lc0JIOWYwbTU5Zmpobmp2bHNsTEE?oc=5"
+      },
+      "published": "2026-12-20T09:23:01.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.596101157407407,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "ad903a8e578a42e937f9cf16"
+      ]
+    },
+    {
+      "id": "7512d635fc1cd8e5181b6b86",
+      "title": "Drone attack reported at gas company in Jeddah - Operativ Məlumat Mərkəzi",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVplcmVpRTZGTE8tY1R4S2hOUFMwblhZRjBlRG5fOHo0LXdlSk5pemtfSEthenRubV9wM1JYeFBJSkU2UTI1NDZ3amMwSE13X0MwTXpXYWt2dDRtakdOdjVLSlhHdVMwZk96VXFLdjNYQ2d2VE92NGMtMlh4MEpGNFBQc1VzZHFFN1E?oc=5",
+      "source": "Operativ Məlumat Mərkəzi",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVplcmVpRTZGTE8tY1R4S2hOUFMwblhZRjBlRG5fOHo0LXdlSk5pemtfSEthenRubV9wM1JYeFBJSkU2UTI1NDZ3amMwSE13X0MwTXpXYWt2dDRtakdOdjVLSlhHdVMwZk96VXFLdjNYQ2d2VE92NGMtMlh4MEpGNFBQc1VzZHFFN1E?oc=5"
+      },
+      "published": "2026-12-20T09:00:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.564781712962962,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "cee69877d62647df0588b011",
+      "title": "Coalition announces drone attack on Khazeen Gas Company in Jeddah - The Peninsula Qatar",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGw5eW1xWjVIanJkNVJQSzRnN2hKZEM5TFoyRnVpeFdNZFVBajE1WnhWSVVmcGg1bGtXRnloVGdWZmJrSXloV21fOE55bXFXRndqcHB2OXctTTFtdzdSM3RMc1ZmelVnZ211bDJtSnYyc1ZSaUZGV01JWVU5NnpyTU4wVlQ4RjNhQ0pWaUd4cHgxT29ha0R1TW1fbE5hS3FVeFd0UGxMLU9HMW5Bem5Dc3RkMnM?oc=5",
+      "source": "The Peninsula Qatar",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGw5eW1xWjVIanJkNVJQSzRnN2hKZEM5TFoyRnVpeFdNZFVBajE1WnhWSVVmcGg1bGtXRnloVGdWZmJrSXloV21fOE55bXFXRndqcHB2OXctTTFtdzdSM3RMc1ZmelVnZ211bDJtSnYyc1ZSaUZGV01JWVU5NnpyTU4wVlQ4RjNhQ0pWaUd4cHgxT29ha0R1TW1fbE5hS3FVeFd0UGxMLU9HMW5Bem5Dc3RkMnM?oc=5"
+      },
+      "published": "2026-12-20T08:55:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.558045601851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "b5f6a91cd7d68d328bb759b2",
+      "title": "Ukraine’s Sea Drones Target Russian Warship at Libya’s Benghazi Port in Surprise Attack | #shorts #shorts #shortvideo - Hindustan",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54cjV1Z2pqc3M2Q3NqLUxHMjBneTh0T01xQUk4cTNUNnRMQXZFRTdNMmU1dVVGS2JJVUVFdzNTck1xRFdlRmQ3Rkh6ZHljV0RXRHVnbFMzdnJLa0FsaVlNRFJxak0?oc=5",
+      "source": "Hindustan",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54cjV1Z2pqc3M2Q3NqLUxHMjBneTh0T01xQUk4cTNUNnRMQXZFRTdNMmU1dVVGS2JJVUVFdzNTck1xRFdlRmQ3Rkh6ZHljV0RXRHVnbFMzdnJLa0FsaVlNRFJxak0?oc=5"
+      },
+      "published": "2026-12-20T08:28:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.520915972222223,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "547cca9a0ecaa24c35c040fc",
+        "45dbe5c360ef2942925b8116",
+        "f68483f870c1f933a98e98de",
+        "1bcda61f807c25c1cba7701f",
+        "298d2af725ac4e2b7cd2e75b",
+        "5afe9ad479169cdc9f0397f8",
+        "6d9f1864b21ec7db82fd54d4",
+        "99186034a95b1209238ebae6",
+        "dda0daf0de11ab3ae8e434ed",
+        "79584b995e67bb2139785d6a",
+        "c67271160d3db974334ebd5b",
+        "15974b7f5fcb63d6322c8c37",
+        "17877eb4c2aeac421cacc22d",
+        "5566855220d3fac87e09eb3d",
+        "f539ad723e4fbfc07c7594ea",
+        "695ac93b9dcb5d3156bb8af9",
+        "a2169f45725f4c3d0f3e01eb",
+        "a77474fb74a005a0d3926f53",
+        "61212e7006edbcae4dc0e83d",
+        "5428dbe60864d67dc962b89e",
+        "1f068f051a45d998aff7a14c",
+        "93b663a5f99b240090874165",
+        "6f15c92766f7d04ff2475a37",
+        "608f09729155745d01f25440",
+        "e0ed30769a0c2a06dac46b53",
+        "a7c860eca65ce9880a4b8f03",
+        "a9cc5dc7d57b3392101a20f5",
+        "4fe462228973dec5446747f0",
+        "1c8a0f2a526c99729fba7f53",
+        "93b6afb97c4c08add4d3c530",
+        "6965ddcb82c7297c0f08ca29",
+        "7d24fcab4a92b3f805325145",
+        "193461e6401863d16e524a6e",
+        "cf97b43ac94d028abe7d8f53",
+        "031ee40861bc2b192dfeadbc",
+        "4ee9826fc7dd6e6d0a1132ae",
+        "0f24185c431a1c44c7ff2a1e",
+        "32b29dba595297cc2f731b92",
+        "e14441aad82df33e56f61d51",
+        "52a3cc1b021bb56b655da9cf",
+        "5e88900821316a7f383483f8",
+        "a4dfb6871f9ce1352c0704cf",
+        "10b86ae2b79087b67d79bf4c",
+        "659f803ac55d7a032c3333c8",
+        "99e198faa7ba3c87e479ced4",
+        "e59e22663cd296f08df6c47c",
+        "69cb07a71334af40a27a06e3",
+        "802118d5ba7efe992b1cb113",
+        "64111293b2e09c2241993cdb",
+        "028da1c1c852575875754a92",
+        "b8d2f19215435e1b31bd74df",
+        "2848f72a08cc598b3c7f4307",
+        "4b3fc5724878404180a57154",
+        "db4de0406ba54b50d39433f8",
+        "b1797f0ef4b0f413f70c3d64",
+        "254e8eb8883ac9d2e4fa3532",
+        "cd347ab07d0ad1f0c8fb1fa9",
+        "f373d9ec9fe978cd707af12f",
+        "3497e9eb4f226bf6580475a5",
+        "c4d0df5f9514acb0a2afe8cd",
+        "f1b2cda47fd0b152016c561d",
+        "5de67cfde5114fd55da3312d",
+        "119404237f3ff2b81ce81bff",
+        "27eab56ef697ee3dd4ba8d25",
+        "7c5299079cb5315e6522ce46",
+        "9e52d1a19f92476a063c045a",
+        "4248e645abfd73da21673bfb",
+        "86902523cc3223413fd9451a",
+        "a6ad100d6696802fc784dcbb",
+        "a3ac25edd25597c23b128199",
+        "45ec21ae1382719656fe881f",
+        "c094d31e5cfcba965e4ef577",
+        "a098117af872aa01ca1c8b41",
+        "e3319b390ba0a63df267af01",
+        "a50455a8d96bd8396cb2b538",
+        "8d1d470f8233eae3f3458aa7",
+        "47b2d19c235a61d9b4030a35",
+        "7d1a019efb6d2e1550467be9",
+        "2f55a350acc66d33a5ec8483",
+        "d25d62602bd83f8e16a26ba7",
+        "efaaa024fbc52686f131b36a",
+        "a8bd2864fde131b1eac5759d"
+      ]
+    },
     {
       "id": "936048b17588d3eaf056484b",
       "title": "Saudi Arabia reports Houthi drone attack on Jeddah gas company - Latest news from Azerbaijan",
@@ -40,7 +901,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.734933773148148,
+        "timeliness": 14.51531412037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -51,23 +912,23 @@
       ]
     },
     {
-      "id": "be59ed285c9e6b64689cfed4",
-      "title": "Gas company faces drone attack in Jeddah - Oman Observer",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWYxY3hFU1l4MExxblpvTi1zcks3dmF5dVFOTFFnTVF6UHJpRHM1dkFxcEw1QTJDb3NWcC1QWWg1S196SFJVXzBiZDgwQTBxMGZIeXl5a3N0T2FrZXh0Q3RRWk01Xy14ZUdtcnU2Q1Fqc2U2RWNKTEs1U044bks1Smt0NFd3Z24tb3laa290SHE4XzhhWGxFbThwdGZOUdIBWkFVX3lxTE9MS2VmR0xuNGh0cEFsVVhrQWJqaklPb29SaFdpcHUwcmFpU3RVX1k4R013TlBhN0QzcUdxYmt5ZURnMFl1UjdnT2htbGYxOHVIam03YkVQY29ZQQ?oc=5",
-      "source": "Oman Observer",
+      "id": "e45b1f4e3fdc72792a8f80bf",
+      "title": "Three killed in reported drone strike on passenger bus in Luhansk - Apa.az",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcW54RW01NHRfcm83bGtubzZZb0Z0NU1zbjRHSC1GYjhiUTNXYXBXTXBUaU56MzRQNG1LYl9kQm5hVUdFREFjc0dEVy1OUEpfM2dZaFFnMHVRMGMxWWdvZkhmbXJlT01TeHlvTE55UWhiclA1eUlXVmlCeGlMOUl0VWFkUmtmZ1E0UUZwM2tDOUlNS3dmZmo0ZnE4UnNNdmI3RGhwbmlfWQ?oc=5",
+      "source": "Apa.az",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWYxY3hFU1l4MExxblpvTi1zcks3dmF5dVFOTFFnTVF6UHJpRHM1dkFxcEw1QTJDb3NWcC1QWWg1S196SFJVXzBiZDgwQTBxMGZIeXl5a3N0T2FrZXh0Q3RRWk01Xy14ZUdtcnU2Q1Fqc2U2RWNKTEs1U044bks1Smt0NFd3Z24tb3laa290SHE4XzhhWGxFbThwdGZOUdIBWkFVX3lxTE9MS2VmR0xuNGh0cEFsVVhrQWJqaklPb29SaFdpcHUwcmFpU3RVX1k4R013TlBhN0QzcUdxYmt5ZURnMFl1UjdnT2htbGYxOHVIam03YkVQY29ZQQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcW54RW01NHRfcm83bGtubzZZb0Z0NU1zbjRHSC1GYjhiUTNXYXBXTXBUaU56MzRQNG1LYl9kQm5hVUdFREFjc0dEVy1OUEpfM2dZaFFnMHVRMGMxWWdvZkhmbXJlT01TeHlvTE55UWhiclA1eUlXVmlCeGlMOUl0VWFkUmtmZ1E0UUZwM2tDOUlNS3dmZmo0ZnE4UnNNdmI3RGhwbmlfWQ?oc=5"
       },
-      "published": "2026-12-20T08:03:08.000Z",
+      "published": "2026-12-18T07:29:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 60,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -82,35 +943,35 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 10,
-        "timeliness": 14.704771736111113,
+        "impact": 15,
+        "timeliness": 10.437744675925925,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "industry",
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "b49a8e9c479a43265afcfa2e",
-      "title": "Saudi-led coalition vows firm response to Houthi drone attack on Jeddah gas company - 联合早报",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1HRFBRa3hybmVSQWZjOE9jV0lZbzF2Rno5aXlweEVSb2UyWEdYbUwyTGFjQUthQWlKeUpWNWt4RjZqUnB0WE16TkVoMWRjZjlwaVpxX21INGFXelYzQlluWlZMaG40NXFRR2E3bWpwMlExQWhjYlFiTTRCeVNoZlRYZ0Z5XzJxb2FFUEU1dEZBTXdCQUxfY3hsc3oyXzAteWlwVzYwRFg3YlhFckQxYmVJTXNtVWg4?oc=5",
-      "source": "联合早报",
+      "id": "d51fa0c7812fd03271a2136b",
+      "title": "Baloch Yakjehti Committee accuses Pak forces of targeting civilians as Baloch Farmer killed in drone strike - The Tribune",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUkdrME1wV1VEQkMyQloyZVRQeTZGVzFXYmRtTU9iaE0wMTBVR0JjY3lMMTMxUlM1SDR6V3dsdjFfYlFjdEg0bDhUc2NtWWJLbXhCLUlXUDQxWGFDN3JIRkk4bGtuQnFodXhzZ3o3UEhveDAzYno2MnJNYkVCZWNEbk9lYktvQk9qMmpnb2M1RF9WdHA3amdEcW42UEtDeURNVUhvOHNEbkx5VHdJckhzblY1R3Nvb1J6Q0dqOVZyb1RDOXNyY0g2X1hQNllzcWdaaTdSTWtkQ3BjYU1WT3dYaE9YV253OGM3YVRseGZtUjF4b1NlT2dGRm80eUFvanBGSHfSAYICQVVfeXFMUFJHazBNcFdVREJDMkJaMmVUUHk2RlcxV2JkbU1PYmhNMDEwVUdCY2N5TDEzMVJTNUg0eld3bHYxX2JRY3RINGw4VHNjbVliS214Qi1JV1A0MVhhQzdySEZJOGxrbkJxaHV4c2d6N1BIb3gwM2J6NjJyTWJFQmVjRG5PZWJLb0JPajJqZ29jNURfVnRwN2pnRHFuNlBLQ3lETVVIbzhzRG5MeVR3SXJIc25WNUdzb29SekNHajlWcm9UQzlzcmNINl9YUDZZc3FnWmk3Uk1rZENwY2FNVk93WGhPWFdudzhjN2FUbHhmbVIxeG9TZU9nRkZvNHlBb2pwRkh3?oc=5",
+      "source": "The Tribune",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1HRFBRa3hybmVSQWZjOE9jV0lZbzF2Rno5aXlweEVSb2UyWEdYbUwyTGFjQUthQWlKeUpWNWt4RjZqUnB0WE16TkVoMWRjZjlwaVpxX21INGFXelYzQlluWlZMaG40NXFRR2E3bWpwMlExQWhjYlFiTTRCeVNoZlRYZ0Z5XzJxb2FFUEU1dEZBTXdCQUxfY3hsc3oyXzAteWlwVzYwRFg3YlhFckQxYmVJTXNtVWg4?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUkdrME1wV1VEQkMyQloyZVRQeTZGVzFXYmRtTU9iaE0wMTBVR0JjY3lMMTMxUlM1SDR6V3dsdjFfYlFjdEg0bDhUc2NtWWJLbXhCLUlXUDQxWGFDN3JIRkk4bGtuQnFodXhzZ3o3UEhveDAzYno2MnJNYkVCZWNEbk9lYktvQk9qMmpnb2M1RF9WdHA3amdEcW42UEtDeURNVUhvOHNEbkx5VHdJckhzblY1R3Nvb1J6Q0dqOVZyb1RDOXNyY0g2X1hQNllzcWdaaTdSTWtkQ3BjYU1WT3dYaE9YV253OGM3YVRseGZtUjF4b1NlT2dGRm80eUFvanBGSHfSAYICQVVfeXFMUFJHazBNcFdVREJDMkJaMmVUUHk2RlcxV2JkbU1PYmhNMDEwVUdCY2N5TDEzMVJTNUg0eld3bHYxX2JRY3RINGw4VHNjbVliS214Qi1JV1A0MVhhQzdySEZJOGxrbkJxaHV4c2d6N1BIb3gwM2J6NjJyTWJFQmVjRG5PZWJLb0JPajJqZ29jNURfVnRwN2pnRHFuNlBLQ3lETVVIbzhzRG5MeVR3SXJIc25WNUdzb29SekNHajlWcm9UQzlzcmNINl9YUDZZc3FnWmk3Uk1rZENwY2FNVk93WGhPWFdudzhjN2FUbHhmbVIxeG9TZU9nRkZvNHlBb2pwRkh3?oc=5"
       },
-      "published": "2026-12-20T07:59:30.000Z",
+      "published": "2026-12-18T07:17:14.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 60,
       "priority": "P1",
       "priorityOverride": false,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -125,417 +986,32 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 10,
-        "timeliness": 14.699725439814815,
+        "impact": 15,
+        "timeliness": 10.421402083333334,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "808ef20fc175df8ab8b499d5",
-      "title": "胡塞武装无人机袭击沙特液化石油气公司 联军誓言强硬回应 - 8world",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3J1T2RmV0ozRDR6ZGMxUTJkZ3NFYTdTVENSQUxtXy05VVZ3aFpVZThqQ3R3QXJKSUtfMk1mMlFVMC10VmFyUjhnZ3JObWhxM3pDVXJiN2tUcFh0RTJtcllMZm9pb25OOU5HSUlXd0QyTGJpMmpjbnFIRXNSenNxNk9HZFFzaDdyYWFLLUtzV2h1WDViNDdodA?oc=5",
-      "source": "8world",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3J1T2RmV0ozRDR6ZGMxUTJkZ3NFYTdTVENSQUxtXy05VVZ3aFpVZThqQ3R3QXJKSUtfMk1mMlFVMC10VmFyUjhnZ3JObWhxM3pDVXJiN2tUcFh0RTJtcllMZm9pb25OOU5HSUlXd0QyTGJpMmpjbnFIRXNSenNxNk9HZFFzaDdyYWFLLUtzV2h1WDViNDdodA?oc=5"
-      },
-      "published": "2026-12-20T07:55:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.694285625,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "1182f49ae85afcd2c7e0f181",
-      "title": "Saudi Arabia reports Houthi drone attack on Jeddah gas facility - The Siasat Daily",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1Bxbkx6OHhUc2UxV3Q5by1qeFB4UjYzM2tXcFlCZDVmUnI5Yk5QZGZTSDg1OU1xRkExcXVGRWNqS0JaSDJvaXljREJjUTlwOFJsdGdLZEw3LVpTU1U4V0Z3anNSamtjQkxIWFNHYWVIVGVLVHd3VEQ4RUpOMU9wOTVRQVlWNUNrTkd6UlRIX3NDaHNaWWlIeFJWTdIBoAFBVV95cUxOVTZrV3JEUjNidXVNWV9hTXRZTHVLYTZzMExLNWNzLWUzWTRqUk55b1lnOHhTSlRHNWs5THlJVFhfQ0hGOUFUcC14b1RQUHREWlFPZjhkX2ZfT1ZYclliLW1zaXFJd3N4UmV5TllBVzZIQjFhazBxVlRaRFVrbVROZ0dHbW1XbXZVTVpBWlJOQnhJZVQ4TFJjNm1zb0VkNXN3?oc=5",
-      "source": "The Siasat Daily",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1Bxbkx6OHhUc2UxV3Q5by1qeFB4UjYzM2tXcFlCZDVmUnI5Yk5QZGZTSDg1OU1xRkExcXVGRWNqS0JaSDJvaXljREJjUTlwOFJsdGdLZEw3LVpTU1U4V0Z3anNSamtjQkxIWFNHYWVIVGVLVHd3VEQ4RUpOMU9wOTVRQVlWNUNrTkd6UlRIX3NDaHNaWWlIeFJWTdIBoAFBVV95cUxOVTZrV3JEUjNidXVNWV9hTXRZTHVLYTZzMExLNWNzLWUzWTRqUk55b1lnOHhTSlRHNWs5THlJVFhfQ0hGOUFUcC14b1RQUHREWlFPZjhkX2ZfT1ZYclliLW1zaXFJd3N4UmV5TllBVzZIQjFhazBxVlRaRFVrbVROZ0dHbW1XbXZVTVpBWlJOQnhJZVQ4TFJjNm1zb0VkNXN3?oc=5"
-      },
-      "published": "2026-12-20T07:54:46.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.69315136574074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "9d2d8bd74899cf0ce365ed54",
-      "title": "Coalition: Houthi Drone Attack Targets Gas Company in Jeddah - ASHARQ AL-AWSAT English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjY2ZUVFeGpTc2tlNjdIejVtYVlCbndPNWlqS3VxSjVYMGh0SjZrM2VwWnRpOGM0dzk3ZnZEQ0tFclJ0Q1BYVy00dURIM25wczk2ZEJpQmREeE5MQXROOWZjam1EXzdfV2xlTVE1c1RtdHA2Zmd6WE5sb3pKcXJZV0pYMjlucE5WWDdmOG1GUUtqV25DZDQ4UXd5VnI?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjY2ZUVFeGpTc2tlNjdIejVtYVlCbndPNWlqS3VxSjVYMGh0SjZrM2VwWnRpOGM0dzk3ZnZEQ0tFclJ0Q1BYVy00dURIM25wczk2ZEJpQmREeE5MQXROOWZjam1EXzdfV2xlTVE1c1RtdHA2Zmd6WE5sb3pKcXJZV0pYMjlucE5WWDdmOG1GUUtqV25DZDQ4UXd5VnI?oc=5"
-      },
-      "published": "2026-12-20T07:27:52.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.655790254629629,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "1d7666a241a1e83659d379cd",
-      "title": "Houthi drone attack targets gas company in Saudi Arabia’s Jeddah, coalition says - Al Arabiya English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR1hsdGpTY0Rrd2ZDWXZIMEd5S3JjRk5jVlkwRnAwemhmWS1qNERpb0htS0xYQmxzNFVWVTJKeXg1ZksyUUNPTkxoR1IyRUZoTmEwMXMwYjBod2RPQ0s0UG1uNUE4RlZoSG5fRGI4ajl3U2ktcFlWTWhkU2NIdER4UENmdUtUSnZIT1NfdFNmSFNTODk3TWljYnNGekRSMGJrbjBEeFB4MmpuclgyUi14SUR0ZndoSjJlMGNwMGhTZ01XM000alI5UUlKa3RDUnRkWE840gHYAUFVX3lxTE10Umt4Y251a3hqQXc1TWg5SWQ0NXY5bllNUjNiaFlUTjlURXp5LUFjTnR0Mmc3dHloYl9XajRWTGNVNVNqZWpmTWdzMUNYdHdBQkNqeGZjTWhLcVFnRHNjT2x5cFdfa1g2cXZNTkVYUlFyVndsNmpIdzJVTHBDUWdZRVV3WVBfeFJNSnVtcTF6Y3Qxa2dPSnZmQXBHUVBtS0tiUUprNzhLNThKcDlxaFdsVGYyTkpuUHlOWkJUTDI2cFdZSDVUNTR2M1hkZi1hVzdxQXZCRmFlOQ?oc=5",
-      "source": "Al Arabiya English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR1hsdGpTY0Rrd2ZDWXZIMEd5S3JjRk5jVlkwRnAwemhmWS1qNERpb0htS0xYQmxzNFVWVTJKeXg1ZksyUUNPTkxoR1IyRUZoTmEwMXMwYjBod2RPQ0s0UG1uNUE4RlZoSG5fRGI4ajl3U2ktcFlWTWhkU2NIdER4UENmdUtUSnZIT1NfdFNmSFNTODk3TWljYnNGekRSMGJrbjBEeFB4MmpuclgyUi14SUR0ZndoSjJlMGNwMGhTZ01XM000alI5UUlKa3RDUnRkWE840gHYAUFVX3lxTE10Umt4Y251a3hqQXc1TWg5SWQ0NXY5bllNUjNiaFlUTjlURXp5LUFjTnR0Mmc3dHloYl9XajRWTGNVNVNqZWpmTWdzMUNYdHdBQkNqeGZjTWhLcVFnRHNjT2x5cFdfa1g2cXZNTkVYUlFyVndsNmpIdzJVTHBDUWdZRVV3WVBfeFJNSnVtcTF6Y3Qxa2dPSnZmQXBHUVBtS0tiUUprNzhLNThKcDlxaFdsVGYyTkpuUHlOWkJUTDI2cFdZSDVUNTR2M1hkZi1hVzdxQXZCRmFlOQ?oc=5"
-      },
-      "published": "2026-12-20T07:25:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.651808773148147,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "84e3c0f544e583338ac614a5",
-      "title": "Saudi Arabia reports Houthi drone attack on Jeddah gas company - Gulf News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOak12TmFjQjBRcFRjMnFYLTZTb25wMTVDemxrM0loeXZzNHVQU2JudXRlY3ptXzNpYU53dHZjNmtldU92NW1ENXlCMEJqZXlNcVB3cEZxOERhTUN2VDFZQ2RMUzNHbjhlMG9yUE5nVGM2TndUaXdRT2tJa3FPMkU3c0dhQjhYZTIzVHJDVXM1S2E2OXdjVk5NRHhnQjAyQm1rVnFJanVWYkwtc0hLV193OWdB0gHHAUFVX3lxTE42ZFVyS2k1eUVSLWFYSDlreGR5M3dQVm1yT2ZadEdYd3M5ZnE5Q2pEMDEzQ0xuS3MtdnM4aTZ3Z203NGhyUGIxLV9NRnFyVS1kNVpTSHp1eHl4dE1QeUlRd2xWQl9MVkE1OE1Na3dnRDRMVk4xbVBONm02NHpkbGM3QmtkWGFBMG1yTEg3SmtOQjcxeVpKa0IwWDltUm5mT2M0cm1lRDVwdzY4dWQ3RVNCb2FOMFlkMS02bWU4dzl3WWNQcy1NOUk?oc=5",
-      "source": "Gulf News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOak12TmFjQjBRcFRjMnFYLTZTb25wMTVDemxrM0loeXZzNHVQU2JudXRlY3ptXzNpYU53dHZjNmtldU92NW1ENXlCMEJqZXlNcVB3cEZxOERhTUN2VDFZQ2RMUzNHbjhlMG9yUE5nVGM2TndUaXdRT2tJa3FPMkU3c0dhQjhYZTIzVHJDVXM1S2E2OXdjVk5NRHhnQjAyQm1rVnFJanVWYkwtc0hLV193OWdB0gHHAUFVX3lxTE42ZFVyS2k1eUVSLWFYSDlreGR5M3dQVm1yT2ZadEdYd3M5ZnE5Q2pEMDEzQ0xuS3MtdnM4aTZ3Z203NGhyUGIxLV9NRnFyVS1kNVpTSHp1eHl4dE1QeUlRd2xWQl9MVkE1OE1Na3dnRDRMVk4xbVBONm02NHpkbGM3QmtkWGFBMG1yTEg3SmtOQjcxeVpKa0IwWDltUm5mT2M0cm1lRDVwdzY4dWQ3RVNCb2FOMFlkMS02bWU4dzl3WWNQcy1NOUk?oc=5"
-      },
-      "published": "2026-12-20T06:58:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.61528099537037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "88433c03dc2364fefcc2d7d2",
-      "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions - www.indiagazette.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLU1FTzlrdS03d1NMbGlEVm1lakI0V2t5S0ZmNGJfbkQ0Q053TlhlTW5Pd2M1Z2FvNlVLMlFJVkJVLUVFX1FTd1BOQkpIbGlOd1UtdXBITkVkVjRVd2JNS2x1am01cmk0TWphd3dfUWVVNXJKTVN3RTBiM3JQQUV4VV9BYUFrOXRnS2F2Wms0d2tVc1VEeUF1cUYxVEEzMlhZV3dIb0Y0RXFvYUZKLVhlRTVFc2g0VmJ4Y1RUT21qSUVDWGxjRk5RdXZyaENnaURUSm1pMQ?oc=5",
-      "source": "www.indiagazette.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLU1FTzlrdS03d1NMbGlEVm1lakI0V2t5S0ZmNGJfbkQ0Q053TlhlTW5Pd2M1Z2FvNlVLMlFJVkJVLUVFX1FTd1BOQkpIbGlOd1UtdXBITkVkVjRVd2JNS2x1am01cmk0TWphd3dfUWVVNXJKTVN3RTBiM3JQQUV4VV9BYUFrOXRnS2F2Wms0d2tVc1VEeUF1cUYxVEEzMlhZV3dIb0Y0RXFvYUZKLVhlRTVFc2g0VmJ4Y1RUT21qSUVDWGxjRk5RdXZyaENnaURUSm1pMQ?oc=5"
-      },
-      "published": "2026-12-20T06:37:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.58514210648148,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
+        "operational-disruption",
         "drone-attack-lead"
       ],
       "similarHeadlineIds": [
-        "3f810e708ba555ed504f8312"
+        "c0e259b8dbd99fd15a491dce"
       ]
     },
     {
-      "id": "55d8b89a678595e18a0f2734",
-      "title": "Pirates kidnap four crew from Greek boat off Togo - Yeni Safak English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYW9BV0hBU2Rtam81M055TklldHZvMWJKSnFfOUoyTS1PRDdXVTkwWF9QTmVhUktDb0hpbEtGc0loNzI2QWNsLUI3YjlkYTNlWDdQVzBuLUVpVDRCTWQ4dF9aLUlJQ29Ta3BiV1F1OEZFbGlxSEc0SEVfUjBUS3p1dmhwVHJrX2dWQTRITUpGaml4djBI?oc=5",
-      "source": "Yeni Safak English",
+      "id": "c0e259b8dbd99fd15a491dce",
+      "title": "Baloch Yakjehti Committee accuses Pak forces of targeting civilians as Baloch Farmer killed in drone strike - ANI News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcUg4NEdtQjBQWnFrSUJSWTFhMTM2cTRtMm1OZW1nbTBHMlZmYWlPbmxwVDhIZXNpMXRYTHJKdjlkeWxYVFZxRllRYU0xUjViRU40UklzcXItOVVCUmVJTXR2d09LNi1PcFY2TERTQm9fY0VqaE55VjhMLWdqZlBlb29yRENCVXRfRVBoUzhyQllOc2dTLWY1YklUMzZoZlZ2ZXFoRGh4a0JoOXY2b2ptemVkcUlhNFVrMy1QVThqTVcxTVhKYlNPczhZeXR1dTh5MmdyU0Fmd1RaTzlicnMtTWM5Y1R0RXduelNLWS0tZkFReGc?oc=5",
+      "source": "ANI News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYW9BV0hBU2Rtam81M055TklldHZvMWJKSnFfOUoyTS1PRDdXVTkwWF9QTmVhUktDb0hpbEtGc0loNzI2QWNsLUI3YjlkYTNlWDdQVzBuLUVpVDRCTWQ4dF9aLUlJQ29Ta3BiV1F1OEZFbGlxSEc0SEVfUjBUS3p1dmhwVHJrX2dWQTRITUpGaml4djBI?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcUg4NEdtQjBQWnFrSUJSWTFhMTM2cTRtMm1OZW1nbTBHMlZmYWlPbmxwVDhIZXNpMXRYTHJKdjlkeWxYVFZxRllRYU0xUjViRU40UklzcXItOVVCUmVJTXR2d09LNi1PcFY2TERTQm9fY0VqaE55VjhMLWdqZlBlb29yRENCVXRfRVBoUzhyQllOc2dTLWY1YklUMzZoZlZ2ZXFoRGh4a0JoOXY2b2ptemVkcUlhNFVrMy1QVThqTVcxTVhKYlNPczhZeXR1dTh5MmdyU0Fmd1RaTzlicnMtTWM5Y1R0RXduelNLWS0tZkFReGc?oc=5"
       },
-      "published": "2026-12-20T06:07:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 14.544517106481482,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
-      ]
-    },
-    {
-      "id": "e58b17bc0415a21bd5abe1eb",
-      "title": "Black Sea Drone Attack: 2 Indian Seafarers Aboard Panama-Flagged Oil Tanker ORIS SOFI Safe, Embassy Arranges - Free Press Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ3M4ckU1TUVOeXZOUTZkX3lNZ0liWXgtcGZ5aFhJWnVDOEFEak9JcHJ0Z3QwQ1JmUnowaFdndVUtcFNiNjVVelpRdi1GTGVYSEZqbzFCTTVkNE0zam5lLWNQZlZJWUpOMUF2Zm03aFdkbG1jZUxVaE1MbGRYX085WWVnUXI1MThGQTJWMXJ6dlFUZG5MNmRrM2Z3b084MHF1cUZEeWhXQXJSQ0dGdS1Tb3prYnFwSjRlZUFWX1ZZckdqQUVza29ydTZpYS1mVW45UldLUWtoVUhUb2dPMGprVElyM2V4RzFyWU9RMTZrMlhyWXd0bWc1RHh30gH_AUFVX3lxTE5Nc1A3R3lBQWd2Ukt0STVDWFhnSTREVFBlNmFTZG1pZzA4M2hxMkRkdFEwY1U0ckZtQjg5MnNHbDVDaV9wNm1YZl9DMXg0T2xleGNpQi05R3pWb2dUdm5qMllYRWZFWkJUVzVQZXQ2eTlxenZTRWxMNzFfSjNyVDFjUjhDeTZiV0ZoQWFYeEp4THFuMk9zZkIydnVLTDNEMldZLUR6bjQwN0RSd0c0bzlnaHJyYlBDdnl1UUI0ZEhyRE1BeS10SEdjdlkzc1RlYjdKWmVRU0VSTElSTHdpM3c2M2FQQmgxejdWOU1mbnFFN3ZjNjJkQktJeHVZN1dqRQ?oc=5",
-      "source": "Free Press Journal",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ3M4ckU1TUVOeXZOUTZkX3lNZ0liWXgtcGZ5aFhJWnVDOEFEak9JcHJ0Z3QwQ1JmUnowaFdndVUtcFNiNjVVelpRdi1GTGVYSEZqbzFCTTVkNE0zam5lLWNQZlZJWUpOMUF2Zm03aFdkbG1jZUxVaE1MbGRYX085WWVnUXI1MThGQTJWMXJ6dlFUZG5MNmRrM2Z3b084MHF1cUZEeWhXQXJSQ0dGdS1Tb3prYnFwSjRlZUFWX1ZZckdqQUVza29ydTZpYS1mVW45UldLUWtoVUhUb2dPMGprVElyM2V4RzFyWU9RMTZrMlhyWXd0bWc1RHh30gH_AUFVX3lxTE5Nc1A3R3lBQWd2Ukt0STVDWFhnSTREVFBlNmFTZG1pZzA4M2hxMkRkdFEwY1U0ckZtQjg5MnNHbDVDaV9wNm1YZl9DMXg0T2xleGNpQi05R3pWb2dUdm5qMllYRWZFWkJUVzVQZXQ2eTlxenZTRWxMNzFfSjNyVDFjUjhDeTZiV0ZoQWFYeEp4THFuMk9zZkIydnVLTDNEMldZLUR6bjQwN0RSd0c0bzlnaHJyYlBDdnl1UUI0ZEhyRE1BeS10SEdjdlkzc1RlYjdKWmVRU0VSTElSTHdpM3c2M2FQQmgxejdWOU1mbnFFN3ZjNjJkQktJeHVZN1dqRQ?oc=5"
-      },
-      "published": "2026-12-20T05:39:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.504702291666668,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "cdc90424593243c0f7ba5b86",
-      "title": "Drones strike tankers off Basra coast - Iraq Oil Report",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaThab3ltSkpTeUY5aUw4R2VrNEhjdjF1VXVDRjdaN2VrNTlXTkNCN3U0TWh1NklsbmxmQ3dhMmE5dHAxV191SmwyQWZlRlhqRW1iQl9tcXo4d3N3R2ZybXBYX3hySF9XNW1JZlhiVnBjdzJFX3Z5a0xnaGphZWIxbWtMdkRmUQ?oc=5",
-      "source": "Iraq Oil Report",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaThab3ltSkpTeUY5aUw4R2VrNEhjdjF1VXVDRjdaN2VrNTlXTkNCN3U0TWh1NklsbmxmQ3dhMmE5dHAxV191SmwyQWZlRlhqRW1iQl9tcXo4d3N3R2ZybXBYX3hySF9XNW1JZlhiVnBjdzJFX3Z5a0xnaGphZWIxbWtMdkRmUQ?oc=5"
-      },
-      "published": "2026-12-18T03:35:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 10.332642106481481,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "7feae11314f4b566ccf645f8",
-      "title": "HRW Calls for War Crimes Probe into Drone Strike That Killed 14 Civilians in Tigray’s Rama Town - Borkena",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOG9EMDU3OW5vWmNwb0ZoZGc1UEUwamMxeXNHTUd4enRLX2tCbVp5VlJHVmFrVVF0VzZqLUJFZVpnbHYxQWF2VVh5RGpwdkM5VFdYV0UyT2VqUnlDbkt3OHltZ0Q5WHRTYjNQTHNVTUcxaWdaYnI4cTBfYUVKSVNPWjhlWlNoQTBUVEgxNGh0RjhUeWItc3YyTGxzYXJpVmg3cUppVGtjQk5zRzYxQnRwcHB6ZTlsWVkzajN5NElBTVVjQQ?oc=5",
-      "source": "Borkena",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOG9EMDU3OW5vWmNwb0ZoZGc1UEUwamMxeXNHTUd4enRLX2tCbVp5VlJHVmFrVVF0VzZqLUJFZVpnbHYxQWF2VVh5RGpwdkM5VFdYV0UyT2VqUnlDbkt3OHltZ0Q5WHRTYjNQTHNVTUcxaWdaYnI4cTBfYUVKSVNPWjhlWlNoQTBUVEgxNGh0RjhUeWItc3YyTGxzYXJpVmg3cUppVGtjQk5zRzYxQnRwcHB6ZTlsWVkzajN5NElBTVVjQQ?oc=5"
-      },
-      "published": "2026-12-17T21:50:34.000Z",
+      "published": "2026-12-18T07:14:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 60,
@@ -557,7 +1033,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 9.853984699074074,
+        "timeliness": 10.416911342592593,
         "focus": 10,
         "sourceReliability": null
       },
@@ -565,301 +1041,9 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "57c1d31698b1c2298ae8aef7",
-      "title": "Iraq investigates drone strikes on oil tankers - IraqiNews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWNrNWQ3dnZsQU5aemYwX3E4U19CbFBiZ0NXY2FfZ3pQVzdERW5GNm9RbzZ5dlZDZktGU2s4Wlc2LUJ3czE3eXAzQ2tkQk5ydXpaMUdmTGlyZWZvcGZrSEF0U2FrV3ZfZVYwRGhVYmFwVDhJTlRSM08tbTBxTnlyaTNvbkc?oc=5",
-      "source": "IraqiNews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWNrNWQ3dnZsQU5aemYwX3E4U19CbFBiZ0NXY2FfZ3pQVzdERW5GNm9RbzZ5dlZDZktGU2s4Wlc2LUJ3czE3eXAzQ2tkQk5ydXpaMUdmTGlyZWZvcGZrSEF0U2FrV3ZfZVYwRGhVYmFwVDhJTlRSM08tbTBxTnlyaTNvbkc?oc=5"
-      },
-      "published": "2026-12-17T20:28:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 9.740605069444443,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "97bcf8bd20ba26aefad287d5",
-      "title": "Mauritanian source: One killed, another injured in reported strike east of the Sahara berm - HESPRESS English - Morocco News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGlRX0t3SUhNSlptTTY5VlM5cEFCNVhMSjBlWFlWSWhFOGZfWkVnblFyd1dUMld3TklxemNzQTJzSGZRNFFaUXk4M0ZzNmtuLXhaNWx1UUtqVWxqQ19ZbTRBbzQwWFVwQllkQTRqekJ0YWo5eXhvYUVEU0xpN2lodkNLbTlXVnppUmhaaHRrS3dhQ0I4UHB3Vl8zbjdHblo5WkM4LV9QeUg3aFlkdUlMdmk1SmxZT3hoUHZ5RjlhSmI0QQ?oc=5",
-      "source": "HESPRESS English - Morocco News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGlRX0t3SUhNSlptTTY5VlM5cEFCNVhMSjBlWFlWSWhFOGZfWkVnblFyd1dUMld3TklxemNzQTJzSGZRNFFaUXk4M0ZzNmtuLXhaNWx1UUtqVWxqQ19ZbTRBbzQwWFVwQllkQTRqekJ0YWo5eXhvYUVEU0xpN2lodkNLbTlXVnppUmhaaHRrS3dhQ0I4UHB3Vl8zbjdHblo5WkM4LV9QeUg3aFlkdUlMdmk1SmxZT3hoUHZ5RjlhSmI0QQ?oc=5"
-      },
-      "published": "2026-12-22T17:19:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 19.477086550925925,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "a50f9c3727e32e32abb89206",
-      "title": "Deadly Iraq Drone Strike Puts New Pressure on Prime Minister Zaidi and Kataib Hezbollah - Latin Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DWEZaYUZBdTVuNi05YmxqU0xkcjltRjc0el9uT1VVT0hKbXpLWmo2TUhacWJKWWhHc05iSHhfX0lSVnBzbWxxUGZGaV9tTlRtTE5wb0tmQzJ3QUZ2cl83ZDZxeE1CZkFFR1QtaXQwWFRjejMybWxGLVVpWFlaVms?oc=5",
-      "source": "Latin Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DWEZaYUZBdTVuNi05YmxqU0xkcjltRjc0el9uT1VVT0hKbXpLWmo2TUhacWJKWWhHc05iSHhfX0lSVnBzbWxxUGZGaV9tTlRtTE5wb0tmQzJ3QUZ2cl83ZDZxeE1CZkFFR1QtaXQwWFRjejMybWxGLVVpWFlaVms?oc=5"
-      },
-      "published": "2026-12-22T17:13:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.469632847222222,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a89f0acfc7e87c8e7c005229",
-      "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians | The Independent coverage analysed - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84VW5rS2ppZmV4Y2t5YTdYbm5iVjhGYXZsZk01OV9HRTN5VnpoWldBNWdqUkgwYm1pUHp5UUpyeV9fNzJsY0pxTE4yNldvTkQ3a0owMHI0Tm92NzNsX0ZNRWlIVmNfNWprY2Q2T01XR2g0b2tiRVpUeDR3VWI1djg?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84VW5rS2ppZmV4Y2t5YTdYbm5iVjhGYXZsZk01OV9HRTN5VnpoWldBNWdqUkgwYm1pUHp5UUpyeV9fNzJsY0pxTE4yNldvTkQ3a0owMHI0Tm92NzNsX0ZNRWlIVmNfNWprY2Q2T01XR2g0b2tiRVpUeDR3VWI1djg?oc=5"
-      },
-      "published": "2026-12-22T16:22:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.398035625,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "279b20d82c3290cbed78d8c8",
-      "title": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5bVF5UWdaejNtcnBkRFpnMDk0TjdGWjdUZWVvRDJRY2s5RE1NeUNhMW85SlYtakpEVTREc0V3MmR1QkNNeGFmc3RXcnFwYjhYZ0RtNTMtcjhPRlBHNGQ2NXdtMTF4ei1UZ0VPOFVwSTNoaWsxY0pBeFFzZjZXelk?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5bVF5UWdaejNtcnBkRFpnMDk0TjdGWjdUZWVvRDJRY2s5RE1NeUNhMW85SlYtakpEVTREc0V3MmR1QkNNeGFmc3RXcnFwYjhYZ0RtNTMtcjhPRlBHNGQ2NXdtMTF4ei1UZ0VPOFVwSTNoaWsxY0pBeFFzZjZXelk?oc=5"
-      },
-      "published": "2026-12-22T16:18:12.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.392364328703703,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0d73060a30d0f371a1879366",
-      "title": "DCCC damaged by Russian drone strike - The Architect’s Newspaper",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUxQak1kc0tlWXRsbFdCVWxaTmxpbC1IQnl5emtCa3BYbzlBd2tBS3dBdnU3X0d6RU1ITWoxX3NwakNEU3MwNFRyQUZ2RUlxYi1takQ1ektGRXFwUTl2NzhENXZHeWFySmJ5NVlJdmpLS1hsMnl3S1RCNF9IQ3BDZXlaU1JsR1hzMWc?oc=5",
-      "source": "The Architect’s Newspaper",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUxQak1kc0tlWXRsbFdCVWxaTmxpbC1IQnl5emtCa3BYbzlBd2tBS3dBdnU3X0d6RU1ITWoxX3NwakNEU3MwNFRyQUZ2RUlxYi1takQ1ektGRXFwUTl2NzhENXZHeWFySmJ5NVlJdmpLS1hsMnl3S1RCNF9IQ3BDZXlaU1JsR1hzMWc?oc=5"
-      },
-      "published": "2026-12-22T15:56:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.362086550925927,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0213b31cefa2b1b775b6ba9a",
-      "title": "Yemen targets Saudi port, energy sites in response to brutal airstrikes - thecradle.co",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd05zUTJaX2pEU3lRYUtyT2lVUUVJWlNrMmhLRWQyWG5WdDdabVF4R1A3dk5VQnRDR0w3RnQ3M2hCVGVzMFhPWHZrZWRQb1JjbFFyV2Z2b2tjUVV2MHpxRldYVVN3M3I5MUVqSWZfZ244NzY5ZXdHMThJZXVwU2tyRExyRnQtVVNWb0xUY3pBRWNNWnpTWVI0Q2dHNjNzWnpUVVE?oc=5",
-      "source": "thecradle.co",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd05zUTJaX2pEU3lRYUtyT2lVUUVJWlNrMmhLRWQyWG5WdDdabVF4R1A3dk5VQnRDR0w3RnQ3M2hCVGVzMFhPWHZrZWRQb1JjbFFyV2Z2b2tjUVV2MHpxRldYVVN3M3I5MUVqSWZfZ244NzY5ZXdHMThJZXVwU2tyRExyRnQtVVNWb0xUY3pBRWNNWnpTWVI0Q2dHNjNzWnpUVVE?oc=5"
-      },
-      "published": "2026-12-22T15:40:21.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.33979488425926,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
+      ],
+      "similarHeadlineIds": [
+        "d51fa0c7812fd03271a2136b"
       ]
     }
   ]

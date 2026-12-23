@@ -1,55 +1,13 @@
 {
-  "collectionRunId": "51173169554",
+  "collectionRunId": "51224553727",
   "trialId": null,
-  "collectionObservedAt": "2026-12-22T21:25:25.249005+00:00",
+  "collectionObservedAt": "2026-12-23T02:07:56.431637+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-22T23:36:44.831Z",
+  "generated": "2026-12-23T02:14:34.463Z",
   "cohort": "backlog",
   "page": 203,
-  "pages": 1971,
+  "pages": 1976,
   "queue": [
-    {
-      "id": "a0f97d5004e988a390ec0bad",
-      "title": "无人机袭击了位于图拉州的诺沃莫斯科夫斯克“阿佐特” 化工厂 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcE5YeWZYYW5ycGFEZ21SNGFYYjgxWExES0xDcHNlRnluRGxiVi1kdUFnRTZxakVUcDQyNURXNDZVUEhzc2dGVTJnR3ZPOHlNNnFnVXMzT2dGWGI4NDh3QnhPdTJ6WkdfZ09Pb2dkRTFSa3U0UVZUZjBvVEN0UXFNWHlGQkNQdVpiRnFldGdUMUNOUDF3bDdXeWtzb0FzaDFO?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcE5YeWZYYW5ycGFEZ21SNGFYYjgxWExES0xDcHNlRnluRGxiVi1kdUFnRTZxakVUcDQyNURXNDZVUEhzc2dGVTJnR3ZPOHlNNnFnVXMzT2dGWGI4NDh3QnhPdTJ6WkdfZ09Pb2dkRTFSa3U0UVZUZjBvVEN0UXFNWHlGQkNQdVpiRnFldGdUMUNOUDF3bDdXeWtzb0FzaDFO?oc=5"
-      },
-      "published": "2026-12-11T15:54:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "fa49d2f96d851c84065590bd",
       "title": "Casualty count increases from Iran's drone attack on US base in Kuwait that killed six - report - The Jerusalem Post",
@@ -1168,6 +1126,48 @@
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ce2475b646616ce7240a81d3",
+      "title": "Gulf Oil Exports Rise Despite Strait of Hormuz Attacks - NewzTodays",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEhyN3hta3I1a0NES0txUjVGbDNYTE5BcmM3UVcyU2R0X0JKUjEzR2JIMmh5VU9nWmJnTkJ6b3VNUUJRVmFIVzJCYmdMcWctTEhUTnJQbzgwcVVoSUNUVmVCZTlURmpDemdXby1Ra0lnWW9GS1RPc1I5WFlnMHp2cWwza2Z6NndxNGZmb1V3?oc=5",
+      "source": "NewzTodays",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEhyN3hta3I1a0NES0txUjVGbDNYTE5BcmM3UVcyU2R0X0JKUjEzR2JIMmh5VU9nWmJnTkJ6b3VNUUJRVmFIVzJCYmdMcWctTEhUTnJQbzgwcVVoSUNUVmVCZTlURmpDemdXby1Ra0lnWW9GS1RPc1I5WFlnMHp2cWwza2Z6NndxNGZmb1V3?oc=5"
+      },
+      "published": "2026-12-11T11:49:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     }
   ]
