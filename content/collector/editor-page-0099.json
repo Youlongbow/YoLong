@@ -3,53 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-24T03:10:18.533745+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-24T03:13:38.812Z",
+  "generated": "2026-12-24T03:22:09.912Z",
   "page": 99,
   "pages": 2336,
   "queue": [
-    {
-      "id": "1eb4ba2e29933c6fa80aba37",
-      "title": "Muqtada al-Sadr Urges Iran Not to Strike Iraqi Lands After Erbil Drone Attack: how 8 outlets framed it - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHlBMExUUUFYdFpsUDRFM3psXy1yeGtkRFVoNkhxTUJMTGVaSjd3SnpXN3BLa2pFcXE1SnVpSU8zckdzcXRUeVVWT1VmQmtRZTNnVUVyX1lzWkhMSmJaMjVHRncwSkx3a05XeGR2U1lLMG5EQW13c1JoelRpWExtNmZmdXZ3cFljVVEwWmtOSkt3c2F5MGUxbGhzZmJaZmltaUF3OXFGTlJEVjBlVFJlNUxWaGtTdHZVN1lQRUZrOG95eHNodU51aW41Zw?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHlBMExUUUFYdFpsUDRFM3psXy1yeGtkRFVoNkhxTUJMTGVaSjd3SnpXN3BLa2pFcXE1SnVpSU8zckdzcXRUeVVWT1VmQmtRZTNnVUVyX1lzWkhMSmJaMjVHRncwSkx3a05XeGR2U1lLMG5EQW13c1JoelRpWExtNmZmdXZ3cFljVVEwWmtOSkt3c2F5MGUxbGhzZmJaZmltaUF3OXFGTlJEVjBlVFJlNUxWaGtTdHZVN1lQRUZrOG95eHNodU51aW41Zw?oc=5"
-      },
-      "published": "2026-12-05T11:23:19.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "894558aa2775de13b81f3d97",
       "title": "Saudi-led coalition intercepts Houthi drone after ballistic missile strikes Farasan port - HUM News English",
@@ -1342,6 +1299,47 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ea811fec3b814b249311e253",
+      "title": "BLA Releases Thermal Footage of Kech Convoy Ambush",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/bla-releases-thermal-footage-of-kech-convoy-ambush/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/bla-releases-thermal-footage-of-kech-convoy-ambush/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-03T17:17:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "personnel-security",
+        "violent-incident"
       ]
     }
   ]

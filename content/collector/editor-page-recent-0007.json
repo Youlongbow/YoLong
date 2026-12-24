@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-24T03:10:18.533745+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-24T03:13:38.812Z",
+  "generated": "2026-12-24T03:22:09.912Z",
   "cohort": "recent",
   "page": 7,
   "pages": 73,
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.131789050925924,
+        "timeliness": 18.12004662037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.109381643518518,
+        "timeliness": 18.097639212962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.07748349537037,
+        "timeliness": 18.065741064814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.051812199074075,
+        "timeliness": 18.040069768518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -209,7 +209,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.02708997685185,
+        "timeliness": 18.015347546296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -251,7 +251,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.941326087962963,
+        "timeliness": 19.929583657407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -293,7 +293,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.908062199074074,
+        "timeliness": 19.89631976851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -335,7 +335,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.58236775462963,
+        "timeliness": 19.570625324074076,
         "focus": 0,
         "sourceReliability": null
       },
@@ -377,55 +377,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.53952053240741,
+        "timeliness": 19.52777810185185,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "95560d8bdd38fe18bfd61e2b",
-      "title": "Live - Multiple oil tankers attacked off Iraq as threats to shipping spread across the region - Iran International",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
-      "source": "Iran International",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5"
-      },
-      "published": "2026-12-23T21:13:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 19.50083997685185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     },
     {
@@ -460,12 +418,54 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.996534421296296,
+        "timeliness": 18.984791990740742,
         "focus": 0,
         "sourceReliability": 6
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "95560d8bdd38fe18bfd61e2b",
+      "title": "Live - Multiple oil tankers attacked off Iraq as threats to shipping spread across the region - Iran International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
+      "source": "Iran International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5"
+      },
+      "published": "2026-12-23T21:13:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 54,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 19.489097546296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -501,7 +501,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.486765902777776,
+        "timeliness": 19.475023472222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -549,7 +549,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.486765902777776,
+        "timeliness": 19.475023472222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -595,7 +595,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.486765902777776,
+        "timeliness": 19.475023472222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -641,7 +641,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.482691828703704,
+        "timeliness": 19.470949398148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -687,7 +687,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.37139553240741,
+        "timeliness": 19.35965310185185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -729,7 +729,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.370793680555554,
+        "timeliness": 19.35905125,
         "focus": 10,
         "sourceReliability": null
       },
@@ -771,7 +771,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.334520532407407,
+        "timeliness": 19.322778101851853,
         "focus": 10,
         "sourceReliability": null
       },
@@ -825,7 +825,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.32884923611111,
+        "timeliness": 19.317106805555554,
         "focus": 0,
         "sourceReliability": null
       },
@@ -867,7 +867,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.322298310185186,
+        "timeliness": 19.31055587962963,
         "focus": 10,
         "sourceReliability": null
       },
