@@ -1,24 +1,23 @@
 {
-  "collectionRunId": "51497475103",
+  "collectionRunId": "51574117707",
   "trialId": null,
-  "collectionObservedAt": "2026-12-24T03:10:18.533745+00:00",
+  "collectionObservedAt": "2026-12-24T11:24:21.549172+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-24T10:15:37.194Z",
+  "generated": "2026-12-24T11:31:41.600Z",
   "page": 90,
-  "pages": 2336,
+  "pages": 2365,
   "queue": [
     {
-      "id": "dd14f54cc9c87fec7b0b6a62",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region - BBC",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xQ2lGS0dEdkJqczZLd3RSM05ENHlOelI4bVlMOVFPeFVoTU9uYzRWbW5uRXEydkpNN2RlMVY5ZGliV2Ewd3FHSW1fOFpUTXhydkNqaEk4OFY?oc=5",
-      "source": "BBC",
+      "id": "265f613ac6fc764d1591c25c",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xQ2lGS0dEdkJqczZLd3RSM05ENHlOelI4bVlMOVFPeFVoTU9uYzRWbW5uRXEydkpNN2RlMVY5ZGliV2Ewd3FHSW1fOFpUTXhydkNqaEk4OFY?oc=5"
+        "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+        "method": "direct",
+        "verified": false
       },
-      "published": "2026-12-14T09:19:52.000Z",
+      "published": "2026-12-19T15:45:05.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -27,170 +26,43 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "aggregator",
+        "type": "unrated",
         "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
+        "provenance": "direct-url"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "f1bfa1ca665d69bc4f3fbc9f",
-      "title": "Strait Of Hormuz Latest: Tanker Ablaze After Mystery Strike As Iran Claims Mine Hits And Attacks Kuwait Base - International Business Times Australia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEE3WnBnb1gwY3hnOGEtQmJKd240Zk1OYjR6SWRORmhDSm9MYzhYOVZTeVVsRDZjQlNDN3hTMlI3UDhoaXBfTlRGc0t3eWNwQW5SY2c3aEwxZEFqMnJkWXJmWmwzazFteUI5eFNYcVNKa29kMW1VbDV4V080bWJqbWJVSUNaRGN2cE5UM1d0QUo?oc=5",
-      "source": "International Business Times Australia",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEE3WnBnb1gwY3hnOGEtQmJKd240Zk1OYjR6SWRORmhDSm9MYzhYOVZTeVVsRDZjQlNDN3hTMlI3UDhoaXBfTlRGc0t3eWNwQW5SY2c3aEwxZEFqMnJkWXJmWmwzazFteUI5eFNYcVNKa29kMW1VbDV4V080bWJqbWJVSUNaRGN2cE5UM1d0QUo?oc=5"
-      },
-      "published": "2026-12-14T09:07:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 0,
+        "timeliness": 10.353553634259258,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
-        "industry"
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "cab0327fb227cd0d7ccfaa5c"
       ]
     },
     {
-      "id": "33c3bc3ebd97551cf18986a5",
-      "title": "Six air strikes hit Yemen port following Tel Aviv attack - Maritime Gateway",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTJEZXVRWEl0Qjd2aWNZbEdsRFg5ZkNZS2FkY3NSWW96QW9ub2FPVnBaT1V5MTRXYnQ2Tnp2bXFYa0VuUHcyWk5SWFRYeEN0cmtmeXBYRTBGRmdIUVdIZ1N0SmxidEh0a1NGNFRKTURBWEdWeFB5LUNjZ2duY25lSFZYQ3E2Y1dxYVB4VVN0d2kwVWhfeTd5eA?oc=5",
-      "source": "Maritime Gateway",
+      "id": "13d31b1b5612839d225684d4",
+      "title": "Ukraine Strikes One of Russia’s Largest Oil Refineries, \"Ilsky\" - frontnews.eu",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zYzBRQXpiaC1WNFB0dmM4bkVnaWxOYjFrQnlRcXVrME5MYXV5Q3NUVDVtNDZaM3ZhZVE2Z0lIQWdHSWN1aF9IRTlJR0ZpM3BfWE50Qw?oc=5",
+      "source": "frontnews.eu",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTJEZXVRWEl0Qjd2aWNZbEdsRFg5ZkNZS2FkY3NSWW96QW9ub2FPVnBaT1V5MTRXYnQ2Tnp2bXFYa0VuUHcyWk5SWFRYeEN0cmtmeXBYRTBGRmdIUVdIZ1N0SmxidEh0a1NGNFRKTURBWEdWeFB5LUNjZ2duY25lSFZYQ3E2Y1dxYVB4VVN0d2kwVWhfeTd5eA?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zYzBRQXpiaC1WNFB0dmM4bkVnaWxOYjFrQnlRcXVrME5MYXV5Q3NUVDVtNDZaM3ZhZVE2Z0lIQWdHSWN1aF9IRTlJR0ZpM3BfWE50Qw?oc=5"
       },
-      "published": "2026-12-14T08:57:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "5a751a5d0ec88447649e541d",
-      "title": "Dubai and Middle East flight disruption: the latest airline route suspensions as Kuwait intercepts drone attacks - Condé Nast Traveller Middle East",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTElSbDZETDJuUVk4SmlPcUlWdURsdF9WenRwUlg0VTNyVFRWVkdPOGIycjJ4aHZXRnMxcUVsSnF0ZS1RTHp3QXJNclVYcWFCSXh0dTZES0hCRFFWSzA5WGpOQ1VYT2Q3RXJpdWExZUdiN0VRVTVEck8yM1A0X3RCNWNpRnN2U0tObnY4TTU2RkhDS3N0eTNDRmRWNGpVZ2JhZ3AycXdQUzZBc3dmQ3RDVTgwbzRqR2MtaDBWRjByRkhBQU1VOHFLUnBwTHFTai1xRkxPYVgzRGk5LXZPYmJHZQ?oc=5",
-      "source": "Condé Nast Traveller Middle East",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTElSbDZETDJuUVk4SmlPcUlWdURsdF9WenRwUlg0VTNyVFRWVkdPOGIycjJ4aHZXRnMxcUVsSnF0ZS1RTHp3QXJNclVYcWFCSXh0dTZES0hCRFFWSzA5WGpOQ1VYT2Q3RXJpdWExZUdiN0VRVTVEck8yM1A0X3RCNWNpRnN2U0tObnY4TTU2RkhDS3N0eTNDRmRWNGpVZ2JhZ3AycXdQUzZBc3dmQ3RDVTgwbzRqR2MtaDBWRjByRkhBQU1VOHFLUnBwTHFTai1xRkxPYVgzRGk5LXZPYmJHZQ?oc=5"
-      },
-      "published": "2026-12-14T08:17:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "9737ebbbd90aab8ce4752e50",
-      "title": "Drones Strike Nikolskoye Oil Pumping Station on Russia’s Druzhba Pipeline in Tambov Region - Мілітарний",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IZEJvN2M2WmpwNktwdVRzLUVpZm5HckxDaHRxbDBqd1dzd1hHTUxHcG1ubHdycGpFdTRNQS1tNk5RYks3UjQwb29GNk5jal91Q0JodkJfLTFUTlFFNkRKOTJnckNzNWRTZC1jT0RpNnNsdmxobS1j?oc=5",
-      "source": "Мілітарний",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IZEJvN2M2WmpwNktwdVRzLUVpZm5HckxDaHRxbDBqd1dzd1hHTUxHcG1ubHdycGpFdTRNQS1tNk5RYks3UjQwb29GNk5jal91Q0JodkJfLTFUTlFFNkRKOTJnckNzNWRTZC1jT0RpNnNsdmxobS1j?oc=5"
-      },
-      "published": "2026-12-14T08:10:44.000Z",
+      "published": "2026-12-19T15:37:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -212,28 +84,202 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 0,
-        "focus": 10,
+        "timeliness": 10.342326782407406,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
-        "industry",
-        "drone-attack-lead"
+        "industry"
       ]
     },
     {
-      "id": "c40b67e3e7336bb758743188",
-      "title": "Ukraine's drone forces strikes Druzhba oil pipeline station in Russia, fire breaks out - RBC-Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY2hwYkhZYjZXRkFxWnpjYnBLcmVHQWZLeGpjR1VMYjR3cnJRNTBSVWZmMHpMT2FqaUJBM3g0bmxRR1NqY2p5VjlSbUVFTjl6TndZR0xnTkJUYVZHbW5YZE9yTG13VUVWTDhGX19RSHBYMmR1YnJyR0ZfbDY4czh2RFRUYU55aU01WkMtekRHdEg2V3FZ?oc=5",
+      "id": "b6c8848aa7cdb5985f81686d",
+      "title": "Iran halts Strait of Hormuz shipping until Sunday as storm warnings trigger maritime shutdown - Business Upturn",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXR5TjZfRVdQX0VPS1hFRkxTa1l6RTNyZ3JoYlI2bHJfb3IzSnRFbERQaHJGZmxTUF9mSUNoTEM1R2w4VHBVMVNtQ0tRcV95djdGY2R0dU9qaktJSXkxR29KUW42TER6ams3RUtKWEZ2d1BVZl8zQWhxWkJ0TEF6aENBWXVtSkVDbkZlWlZnWEJ2TXBPUUk3amlwUlpyc3RyUUxUNlFYdFpVcUJXQmVTdWdNUlN1bTUxek9qTDB3dlJYTm9Dc1FwaTdEMWVJazRBdnh1SnhqaF9EUzM4TmRLTnRn?oc=5",
+      "source": "Business Upturn",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXR5TjZfRVdQX0VPS1hFRkxTa1l6RTNyZ3JoYlI2bHJfb3IzSnRFbERQaHJGZmxTUF9mSUNoTEM1R2w4VHBVMVNtQ0tRcV95djdGY2R0dU9qaktJSXkxR29KUW42TER6ams3RUtKWEZ2d1BVZl8zQWhxWkJ0TEF6aENBWXVtSkVDbkZlWlZnWEJ2TXBPUUk3amlwUlpyc3RyUUxUNlFYdFpVcUJXQmVTdWdNUlN1bTUxek9qTDB3dlJYTm9Dc1FwaTdEMWVJazRBdnh1SnhqaF9EUzM4TmRLTnRn?oc=5"
+      },
+      "published": "2026-12-19T15:26:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.328368449074075,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "6d93b2db493b12a315a71131",
+      "title": "Syria, Nepal seek UN-led probe into Israeli strike that killed four Nepali peacekeepers - The Kathmandu Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUxWSFlvcmtPZVNiaUt2VmFhRWFCTm5MUDRoY1hIa29DcUxDMTU0aXpnZ3R1TkxGQzRoOFd3UU1YUElSbGl5dmdJSC0wZ2g5cG9aMkhGSVhpeHZCZTlMX3doaW9xM2wwTGtBb3k1d3RTbVJGWGtYWFpJOV95YS1aYUhjVklJZUV6V01wS3Zaa0d0MkRrOGxIcDhyeHhCMFR2alZyRFhseXVHZ1c3YWFOQnJOdGw0TFpBaTFwQ0JyNjNybUJqOGtiWA?oc=5",
+      "source": "The Kathmandu Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUxWSFlvcmtPZVNiaUt2VmFhRWFCTm5MUDRoY1hIa29DcUxDMTU0aXpnZ3R1TkxGQzRoOFd3UU1YUElSbGl5dmdJSC0wZ2g5cG9aMkhGSVhpeHZCZTlMX3doaW9xM2wwTGtBb3k1d3RTbVJGWGtYWFpJOV95YS1aYUhjVklJZUV6V01wS3Zaa0d0MkRrOGxIcDhyeHhCMFR2alZyRFhseXVHZ1c3YWFOQnJOdGw0TFpBaTFwQ0JyNjNybUJqOGtiWA?oc=5"
+      },
+      "published": "2026-12-19T15:17:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 10.31454900462963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "3c93c075c53ddd92d83cb554",
+      "title": "Houthis Claim Strikes on Two Saudi Oil Refineries - Limapagi",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQzJ1U05FUUJXWjVTSFdfQUxFZ0tvbDhJU1QxTk5EN1FuNi1jN2JrU1RpMGtOdmlCYVU3d2xwazRMeDlhcGNVbjdsWVctcDlCYzZ4U2FpREkyMkVjOEViQ2lLY0pkcU11?oc=5",
+      "source": "Limapagi",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQzJ1U05FUUJXWjVTSFdfQUxFZ0tvbDhJU1QxTk5EN1FuNi1jN2JrU1RpMGtOdmlCYVU3d2xwazRMeDlhcGNVbjdsWVctcDlCYzZ4U2FpREkyMkVjOEViQ2lLY0pkcU11?oc=5"
+      },
+      "published": "2026-12-19T15:07:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.301285115740741,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "7c942f7f9b3137ec1dbb1b67",
+        "c6e5312d359e5fba0982f8b1",
+        "5369bead1018fef18a812e4a",
+        "91f857fa2ddc150c0f2b3bd5",
+        "1a631b80bba06674d8f617d4"
+      ]
+    },
+    {
+      "id": "6af67a1c17c0aa8006108762",
+      "title": "Ukraine strikes Russian airfield used to launch Shahed drones at its cities - RBC-Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3AtWksza3FmMllIZGd6NjNKOTBmTlZIc1FoSllIY2paeWExeE1weVEydjRlazliSTlmUkh0T1AtNTJRWngwei1US0h6V3R3RVBocEJBX2RMQkxfN0JaZnUyb0JLbF9mdF9pV2xnaGRDN0NGR2lPcXJyVmE5djJDTVdjdllRbWVvTExxajJnaVc5QQ?oc=5",
       "source": "RBC-Ukraine",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY2hwYkhZYjZXRkFxWnpjYnBLcmVHQWZLeGpjR1VMYjR3cnJRNTBSVWZmMHpMT2FqaUJBM3g0bmxRR1NqY2p5VjlSbUVFTjl6TndZR0xnTkJUYVZHbW5YZE9yTG13VUVWTDhGX19RSHBYMmR1YnJyR0ZfbDY4czh2RFRUYU55aU01WkMtekRHdEg2V3FZ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3AtWksza3FmMllIZGd6NjNKOTBmTlZIc1FoSllIY2paeWExeE1weVEydjRlazliSTlmUkh0T1AtNTJRWngwei1US0h6V3R3RVBocEJBX2RMQkxfN0JaZnUyb0JLbF9mdF9pV2xnaGRDN0NGR2lPcXJyVmE5djJDTVdjdllRbWVvTExxajJnaVc5QQ?oc=5"
       },
-      "published": "2026-12-14T08:00:00.000Z",
+      "published": "2026-12-19T14:50:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 10.277836041666667,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "85f21f489aa3c67a5c89a183",
+      "title": "Ukraine strikes one of Russia's largest oil refineries, sparking massive fires - RBC-Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHhLOTExdFFydUJrbjRMOTI4VnpwSEh5WmpsUnpQM0Z5MkE2Qy1IQVdGZXpDZGxJMXZLT3psb1JydVROZ2RSY3dIZEZ4WmtwZGEwcVlMdjMtTHZlUC1wZ2lCc0FhNGQzYW9CdDl4dUhzM2NDZm5ZQm1kV3VWNzY5YWk5MmFOQUJMOTVOVHFQVnN3NW4xVWc?oc=5",
+      "source": "RBC-Ukraine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHhLOTExdFFydUJrbjRMOTI4VnpwSEh5WmpsUnpQM0Z5MkE2Qy1IQVdGZXpDZGxJMXZLT3psb1JydVROZ2RSY3dIZEZ4WmtwZGEwcVlMdjMtTHZlUC1wZ2lCc0FhNGQzYW9CdDl4dUhzM2NDZm5ZQm1kV3VWNzY5YWk5MmFOQUJMOTVOVHFQVnN3NW4xVWc?oc=5"
+      },
+      "published": "2026-12-19T14:35:30.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -255,28 +301,27 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 0,
-        "focus": 10,
+        "timeliness": 10.256910115740741,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
-        "industry",
-        "drone-attack-lead"
+        "industry"
       ]
     },
     {
-      "id": "669d59a54d6d8c7eb6f6de6c",
-      "title": "Kuwait Intercepts Iranian Drone Attack, Condemns 'Criminal' Strikes - The Asian Age",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnlqUmFjaDNveHBiWDlVRllUazN1c0NBMk5UeXRUVDZreXJFN1VuYzZRTnRYYjk5WEJOdFZYVWFST3g4bUlsbkhEaWVOVS1Fb25JSkZkOVEzdDlheURSdWhiTlMyMlhtYy1sMl9GZnEwX1RKSDZXWTZiNmM3anhlLWd3emtkdnN2TEV6LWZGb0hPTDlrcjlFc2VWV1dDU2tVMDZpZUdUQ2tHVU3SAasBQVVfeXFMT055alJhY2gzb3hwYlg5VUZZVGszdXNDQTJOVHl0VFQ2a3lyRTdVbmM2UU50WGI5OVhCTnRWWFVhUk94OG1JbG5IRGllTlUtRW9uSUpGZDlRM3Q5YXlEUnVoYk5TMjJYbWMtbDJfRmZxMF9USkg2V1k2YjZjN2p4ZS1nd3prZHZzdkxFei1mRm9IT0w5a3I5RXNlVldXQ1NrVTA2aWVHVENrR1VN?oc=5",
-      "source": "The Asian Age",
+      "id": "7c942f7f9b3137ec1dbb1b67",
+      "title": "Houthis Claim Strikes on Two Saudi Oil Refineries - bsinews.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uZDJtdnNWN1lEcjFIXzNaVjI1OXFQS0FzdUlETmFJU3d3UHU4T2EwV0ZIY2VMQ1REZjJoWWRCRURkTG43VDZ6eTAya0pfOE5FVFdybFlLUXJXVTJETURIMUt3?oc=5",
+      "source": "bsinews.id",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnlqUmFjaDNveHBiWDlVRllUazN1c0NBMk5UeXRUVDZreXJFN1VuYzZRTnRYYjk5WEJOdFZYVWFST3g4bUlsbkhEaWVOVS1Fb25JSkZkOVEzdDlheURSdWhiTlMyMlhtYy1sMl9GZnEwX1RKSDZXWTZiNmM3anhlLWd3emtkdnN2TEV6LWZGb0hPTDlrcjlFc2VWV1dDU2tVMDZpZUdUQ2tHVU3SAasBQVVfeXFMT055alJhY2gzb3hwYlg5VUZZVGszdXNDQTJOVHl0VFQ2a3lyRTdVbmM2UU50WGI5OVhCTnRWWFVhUk94OG1JbG5IRGllTlUtRW9uSUpGZDlRM3Q5YXlEUnVoYk5TMjJYbWMtbDJfRmZxMF9USkg2V1k2YjZjN2p4ZS1nd3prZHZzdkxFei1mRm9IT0w5a3I5RXNlVldXQ1NrVTA2aWVHVENrR1VN?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uZDJtdnNWN1lEcjFIXzNaVjI1OXFQS0FzdUlETmFJU3d3UHU4T2EwV0ZIY2VMQ1REZjJoWWRCRURkTG43VDZ6eTAya0pfOE5FVFdybFlLUXJXVTJETURIMUt3?oc=5"
       },
-      "published": "2026-12-14T07:27:20.000Z",
+      "published": "2026-12-19T14:31:46.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -296,79 +341,36 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.251724930555556,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a9fa572c8bfec86bc1329b07",
-      "title": "Kuwait Intercepts Iranian Drone Attack, Condemns 'Criminal' Strikes - Deccan Chronicle",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTdkd1licnR0NGxobENVYzU2YWNWYkdKYW93VzdiM21kWUMyQ0FRRnZ3NVdZb3F5TF9ZSmUyZ29TS2hHQVUyWGxFZ0pnWE1Yb2VtSnBzazF0TmNEYWdKbXdMUjBaTzlVR2MxWVhHMlhwZmJmb0lMS2lRclZrOXVmZUY2V3pkb0hycllfcjl5NHkxb0ZjSldUS2w5SzRkbi00U1oyUTEzcnExY1E0ZnRV0gG0AUFVX3lxTE5iWFlNTEtsaHczdDB5ZUpncXZKZFM1aWYzUEZyN25vOWdMYVZPQnFYRXphUndQeGJia2ZiNUg3WlVLM0xPWklqREpaTGM3VExoNTIyRXJDWEFsLWN2MUQyN1RZNHlkaHppd2xhOVJxUHN2anNnd3haZmptanRHdzd6RmpMOElCR2lpd2tkZThhX2hsTVFESGpDNWQ2OHFTWnR1YnZQSno1SUhFNzZOQUNWdFpoNQ?oc=5",
-      "source": "Deccan Chronicle",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTdkd1licnR0NGxobENVYzU2YWNWYkdKYW93VzdiM21kWUMyQ0FRRnZ3NVdZb3F5TF9ZSmUyZ29TS2hHQVUyWGxFZ0pnWE1Yb2VtSnBzazF0TmNEYWdKbXdMUjBaTzlVR2MxWVhHMlhwZmJmb0lMS2lRclZrOXVmZUY2V3pkb0hycllfcjl5NHkxb0ZjSldUS2w5SzRkbi00U1oyUTEzcnExY1E0ZnRV0gG0AUFVX3lxTE5iWFlNTEtsaHczdDB5ZUpncXZKZFM1aWYzUEZyN25vOWdMYVZPQnFYRXphUndQeGJia2ZiNUg3WlVLM0xPWklqREpaTGM3VExoNTIyRXJDWEFsLWN2MUQyN1RZNHlkaHppd2xhOVJxUHN2anNnd3haZmptanRHdzd6RmpMOElCR2lpd2tkZThhX2hsTVFESGpDNWQ2OHFTWnR1YnZQSno1SUhFNzZOQUNWdFpoNQ?oc=5"
-      },
-      "published": "2026-12-14T07:27:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "de7257f76c9864c88bad56f7"
+        "industry"
       ],
       "similarHeadlineIds": [
-        "de7257f76c9864c88bad56f7"
+        "3c93c075c53ddd92d83cb554",
+        "c6e5312d359e5fba0982f8b1",
+        "91f857fa2ddc150c0f2b3bd5",
+        "5369bead1018fef18a812e4a",
+        "1a631b80bba06674d8f617d4"
       ]
     },
     {
-      "id": "de7257f76c9864c88bad56f7",
-      "title": "Kuwait Intercepts Iranian Drone Attack, Condemns 'Criminal' Strikes - Deccan Chronicle",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlhZTUxLbGh3M3QweWVKZ3F2SmRTNWlmM1BGcjdubzlnTGFWT0JxWEV6YVJ3UHhiYmtmYjVIN1pVSzNMT1pJakRKWkxjN1RMaDUyMkVyQ1hBbC1jdjFEMjdUWTR5ZGh6aXdsYTlScVBzdmpzZ3d4WmZqbWp0R3c3ekZqTDhJQkdpaXdrZGU4YV9obE1RREhqQzVkNjhxU1p0dWJ2UEp6NUlIRTc2TkFDVnRaaDXSAbQBQVVfeXFMTmJYWU1MS2xodzN0MHllSmdxdkpkUzVpZjNQRnI3bm85Z0xhVk9CcVhFemFSd1B4YmJrZmI1SDdaVUszTE9aSWpESlpMYzdUTGg1MjJFckNYQWwtY3YxRDI3VFk0eWRoeml3bGE5UnFQc3Zqc2d3eFpmam1qdEd3N3pGakw4SUJHaWl3a2RlOGFfaGxNUURIakM1ZDY4cVNadHVidlBKejVJSEU3Nk5BQ1Z0Wmg1?oc=5",
-      "source": "Deccan Chronicle",
+      "id": "5a33ab8b046a079885e288c3",
+      "title": "General Staff confirms strike on Ilsk Oil Refinery in Krasnodar Region - Ukrinform",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpzeUotY3pfMFFsM2RCRm5QUHVFWm9xM1diQmNYVmZhclhROFRWVC1hTzE3Q0dvZi1sV2l2bmNLZGtkUzUzYVZmbEJsU3lCN1gtZVRZZnY1eExYdWpGUTdOeDN0Rkg1eW1TV2xYQktiTEVTbm1saHVTQ1A4R1RyamwyVGpXeXlvNVk1S09adFZxQUVwcTlPUU9kWk95WmpKVHhaVU9QeUNyTF8wcHlXRUpFazdUYTBCMlpvONIBwgFBVV95cUxOcWpvUk41SzlPcjI2NVljbnJrNE1PZEdVcGs2Y0VORUF1S2hMRlVxQk95RVpFSGNYX29VekR5eXNxQmdid18yMTdNbEFrSHJHVWoxbE1Gak94SHd0aGtZRm5POUZEUGo5TUQ5eHcxWVFzdDBsTjQ3dHRyVGRNWG4yLTdqVXVLZGZDOW1UejNxUUoxLVZxdVNZbGs2UV9nZG5qM0szQTNBb1Jkb0JCYXJMMHA5cHhuYTVmYV9zNVVBQzQyUQ?oc=5",
+      "source": "Ukrinform",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlhZTUxLbGh3M3QweWVKZ3F2SmRTNWlmM1BGcjdubzlnTGFWT0JxWEV6YVJ3UHhiYmtmYjVIN1pVSzNMT1pJakRKWkxjN1RMaDUyMkVyQ1hBbC1jdjFEMjdUWTR5ZGh6aXdsYTlScVBzdmpzZ3d4WmZqbWp0R3c3ekZqTDhJQkdpaXdrZGU4YV9obE1RREhqQzVkNjhxU1p0dWJ2UEp6NUlIRTc2TkFDVnRaaDXSAbQBQVVfeXFMTmJYWU1MS2xodzN0MHllSmdxdkpkUzVpZjNQRnI3bm85Z0xhVk9CcVhFemFSd1B4YmJrZmI1SDdaVUszTE9aSWpESlpMYzdUTGg1MjJFckNYQWwtY3YxRDI3VFk0eWRoeml3bGE5UnFQc3Zqc2d3eFpmam1qdEd3N3pGakw4SUJHaWl3a2RlOGFfaGxNUURIakM1ZDY4cVNadHVidlBKejVJSEU3Nk5BQ1Z0Wmg1?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpzeUotY3pfMFFsM2RCRm5QUHVFWm9xM1diQmNYVmZhclhROFRWVC1hTzE3Q0dvZi1sV2l2bmNLZGtkUzUzYVZmbEJsU3lCN1gtZVRZZnY1eExYdWpGUTdOeDN0Rkg1eW1TV2xYQktiTEVTbm1saHVTQ1A4R1RyamwyVGpXeXlvNVk1S09adFZxQUVwcTlPUU9kWk95WmpKVHhaVU9QeUNyTF8wcHlXRUpFazdUYTBCMlpvONIBwgFBVV95cUxOcWpvUk41SzlPcjI2NVljbnJrNE1PZEdVcGs2Y0VORUF1S2hMRlVxQk95RVpFSGNYX29VekR5eXNxQmdid18yMTdNbEFrSHJHVWoxbE1Gak94SHd0aGtZRm5POUZEUGo5TUQ5eHcxWVFzdDBsTjQ3dHRyVGRNWG4yLTdqVXVLZGZDOW1UejNxUUoxLVZxdVNZbGs2UV9nZG5qM0szQTNBb1Jkb0JCYXJMMHA5cHhuYTVmYV9zNVVBQzQyUQ?oc=5"
       },
-      "published": "2026-12-14T07:27:20.000Z",
+      "published": "2026-12-19T14:29:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -388,337 +390,228 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.247882337962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "b38fe5ca0e42e4140e038807",
+      "title": "Ukrainian forces strike Shahed drone launch site in Primorsko-Akhtarsk - Головне в Україні",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzM2a3B2MFlpMEFGamdUS1lQVUxuZVhDbUN3UTVEU0NoRmRGV0tMbDRncmZDUS1BeVh5RjZHODRURzdWMVNvdGQ3Qnc2WHBKcUJGV01FeW9OOWZQSnBRREF3amJyVnJ4N2hIaGxyVWt4S1lYeE54dnJLUXppcmNrZFEwZzF1NkhFcF96OWg5Y1B4ekQwRW5zUXlHZ2tKNWtFZjFyeHFR0gGrAUFVX3lxTE1qbERuTmNLTlNROTQ2WWFtNExXQnhIRTJJb3d4TGh4S2QxVzNZT1dIUnhKWUFwOUlGUktYcDVLdURXMVUwUml6NTRsd2MwOV9GWWJaZmFJemxjNWtqSWs0Q3pqSUVVcUZXR1VLc1lNMk14Yml3VW9lMkN6M3VzWGtXZHFPYUNNSTNCWlN2a0dHQUJGVXhFT3pLQ3M0WjVMUGduMi16VWktZDdadw?oc=5",
+      "source": "Головне в Україні",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzM2a3B2MFlpMEFGamdUS1lQVUxuZVhDbUN3UTVEU0NoRmRGV0tMbDRncmZDUS1BeVh5RjZHODRURzdWMVNvdGQ3Qnc2WHBKcUJGV01FeW9OOWZQSnBRREF3amJyVnJ4N2hIaGxyVWt4S1lYeE54dnJLUXppcmNrZFEwZzF1NkhFcF96OWg5Y1B4ekQwRW5zUXlHZ2tKNWtFZjFyeHFR0gGrAUFVX3lxTE1qbERuTmNLTlNROTQ2WWFtNExXQnhIRTJJb3d4TGh4S2QxVzNZT1dIUnhKWUFwOUlGUktYcDVLdURXMVUwUml6NTRsd2MwOV9GWWJaZmFJemxjNWtqSWs0Q3pqSUVVcUZXR1VLc1lNMk14Yml3VW9lMkN6M3VzWGtXZHFPYUNNSTNCWlN2a0dHQUJGVXhFT3pLQ3M0WjVMUGduMi16VWktZDdadw?oc=5"
+      },
+      "published": "2026-12-19T14:29:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
         "impact": 15,
-        "timeliness": 0,
+        "timeliness": 10.247882337962963,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "a9fa572c8bfec86bc1329b07"
+      ]
+    },
+    {
+      "id": "c26b47ac11b73fc3b2743347",
+      "title": "​Ukraine Strikes russia's Ilsky Oil Refinery With Annual Capacity of 6.6 Million Tons - Defense Express",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlk3NTNXZm0yYy1pVzlUM0Y5NnlSVDZ4d3pQcV9qNkxLeVJDN3FVcG8tT3c4WE5nOHA3eXR3dlV3YVgxQXAtRGxnanh2WkRmNzJvYVh0a18wdm5MZVV0a2Z4OGhZU3FpSktEel9VNXRmYlRHcmxSaGNGdEhZOVM4bG9GOTlPd2F3MFFWZ0FRR0VhRlZ5MEk0ZkhvMjMwRGloM2JKbEZEbWExc0hpWEppQV8yTXpNMG8xWGNpRExKTmVjUQ?oc=5",
+      "source": "Defense Express",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlk3NTNXZm0yYy1pVzlUM0Y5NnlSVDZ4d3pQcV9qNkxLeVJDN3FVcG8tT3c4WE5nOHA3eXR3dlV3YVgxQXAtRGxnanh2WkRmNzJvYVh0a18wdm5MZVV0a2Z4OGhZU3FpSktEel9VNXRmYlRHcmxSaGNGdEhZOVM4bG9GOTlPd2F3MFFWZ0FRR0VhRlZ5MEk0ZkhvMjMwRGloM2JKbEZEbWExc0hpWEppQV8yTXpNMG8xWGNpRExKTmVjUQ?oc=5"
+      },
+      "published": "2026-12-19T14:25:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.243599930555556,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "d19f66f9a2edd4862b9db112",
+      "title": "Ukrainian defence forces strike drone base in Russia's Primorsko-Akhtarsk - Українська правда",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tcGhYQTlXYjJUdUNPNm5jVDhLTDlSNmYxNjZHNHAzeDdQNHVjak1zbEJpVnU1NWcyMUdUa2hFb1gxN3dJNTR4OENFVmxJXzNzcW5VUXdLRFphZUlCc1gxc2c4Y3DSAXBBVV95cUxOQU16QTY0bEFzS05reWdReFpHemVQM19NN25lLXNhWHMyRXh6dVR2b2tIMERuQXBQMU1FWE5tSmgtWFFfMncxY3dRWTZEUndUanlOMjRzOUFmbnhNYUxFSUlkVnliR2llSkM5eU9jUVMx?oc=5",
+      "source": "Українська правда",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tcGhYQTlXYjJUdUNPNm5jVDhLTDlSNmYxNjZHNHAzeDdQNHVjak1zbEJpVnU1NWcyMUdUa2hFb1gxN3dJNTR4OENFVmxJXzNzcW5VUXdLRFphZUlCc1gxc2c4Y3DSAXBBVV95cUxOQU16QTY0bEFzS05reWdReFpHemVQM19NN25lLXNhWHMyRXh6dVR2b2tIMERuQXBQMU1FWE5tSmgtWFFfMncxY3dRWTZEUndUanlOMjRzOUFmbnhNYUxFSUlkVnliR2llSkM5eU9jUVMx?oc=5"
+      },
+      "published": "2026-12-19T14:21:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 10.236771226851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "04fbf1ed43fb70c8d4945e96",
+      "title": "Ukraine's General Staff confirms strike on one of southern Russia's largest oil refineries - Українська правда",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSXZVNExsbEl2ZG9GOGRuS1dXSXhfQ3pjQTRIX2NfbE5WeUMwMkk3b1M0bi1aVU4yLWdhZDdPZmZGdFNoQkI4MWRnM2NOajZYQllZYlZWcW9TY0p6WU42Tk5LLUrSAXBBVV95cUxNQjdPYWFMTEpsMW9UZ19jUW1BVkpHMmxDN3owNDJLVGN2dWMyUy1Fb1ZRaXJjclNkRjdfVU9uU3hRRDY1WmVlcnBNVDdJZkVPVHhIcVJ2QnBvd0RBQjhpR1FMSmRiVkdWNnluZXY4QTVK?oc=5",
+      "source": "Українська правда",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSXZVNExsbEl2ZG9GOGRuS1dXSXhfQ3pjQTRIX2NfbE5WeUMwMkk3b1M0bi1aVU4yLWdhZDdPZmZGdFNoQkI4MWRnM2NOajZYQllZYlZWcW9TY0p6WU42Tk5LLUrSAXBBVV95cUxNQjdPYWFMTEpsMW9UZ19jUW1BVkpHMmxDN3owNDJLVGN2dWMyUy1Fb1ZRaXJjclNkRjdfVU9uU3hRRDY1WmVlcnBNVDdJZkVPVHhIcVJ2QnBvd0RBQjhpR1FMSmRiVkdWNnluZXY4QTVK?oc=5"
+      },
+      "published": "2026-12-19T13:53:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.197882337962962,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ],
       "similarHeadlineIds": [
-        "a9fa572c8bfec86bc1329b07"
+        "a154a9bb72849ff40738f7dc"
+      ],
+      "crossLanguageReviewIds": [
+        "45dbe5c360ef2942925b8116",
+        "8d79447429915d611eb93156",
+        "1f7a477eb93fbb7a106121ac",
+        "85cb16db53c5d07a1a9de025",
+        "b33f797b15c41fa15864d9d3",
+        "cfb54b5d22ac75dbf34298ef",
+        "79584b995e67bb2139785d6a",
+        "15974b7f5fcb63d6322c8c37",
+        "6a9ef9b1f85680b9543fd4b4",
+        "2ff24043bf748e3e393ec5ee",
+        "7823de31fcd3e13c3fc6885d",
+        "a154a9bb72849ff40738f7dc",
+        "2eee416693d8850fc04e31a3",
+        "b640bb95521acd417c4c0255",
+        "18a9da4c8e3eadd4c8e62e76",
+        "e0336aead37bf2e652c1914d",
+        "c935ea0919036819ecf1718b",
+        "de99aeacecad2b35717fd599",
+        "cae76a67ddc9954187a04f56",
+        "9cf7920dc641a8201ef8b7a7",
+        "52abed45d2916c37f50cb44c",
+        "2cde5ccfe5f4c5e7ad454633",
+        "4f3c9a3f43e1bd7bb589a579",
+        "735063c757a0c57cbf105b87",
+        "1339e589a476ea574716f073",
+        "4fd34a89d2c85c1525c54984"
       ]
     },
     {
-      "id": "a320b485bb953fe4557f13f1",
-      "title": "Israeli drone strike killed at least three Palestinians in northern Jabalia camp - ABNA English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTlwblhJQ1BqTmRFOUdabldROGo0NXZfcHB4TTBSU2p0eGlqdWtVZk9ZbTZwTUlTTV9uTHVSTEJQOTN2LURmRWVQNnhjbm5pSVYtZ2V4R0pyOWtObFpsNm5sdURjRkxmckVReUVEaW52Q1BzbGpLY1lNR0ZDdERkS1JVQjNnR2tUdG5GUlEyM01XckM5cUlNN2VlVWpvNXp4Nkl0Rg?oc=5",
-      "source": "ABNA English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTlwblhJQ1BqTmRFOUdabldROGo0NXZfcHB4TTBSU2p0eGlqdWtVZk9ZbTZwTUlTTV9uTHVSTEJQOTN2LURmRWVQNnhjbm5pSVYtZ2V4R0pyOWtObFpsNm5sdURjRkxmckVReUVEaW52Q1BzbGpLY1lNR0ZDdERkS1JVQjNnR2tUdG5GUlEyM01XckM5cUlNN2VlVWpvNXp4Nkl0Rg?oc=5"
-      },
-      "published": "2026-12-14T07:23:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "055a4771263971a0ee9dd03a",
-      "title": "Iran Claims Drone Strike on US Base in Kuwait as Oil Prices Recover - gadget.qoo10.co.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkl4cG9JYmNoTDJTMXlzc0xPZnFxUHRXZXBGTDk1NWVOdFo5WVN2TkJwb3hGbTlUckFMN2MxRGJjVDhlRVNPQzZhd25zalVmZDJyYlltUkgwVVpPVG5jcV9nY1hWbXBTTWpZc3lDWkJSckNadEN3enVKaGU1eUZnd1pYMnhTajJmUEtzdnpOOA?oc=5",
-      "source": "gadget.qoo10.co.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkl4cG9JYmNoTDJTMXlzc0xPZnFxUHRXZXBGTDk1NWVOdFo5WVN2TkJwb3hGbTlUckFMN2MxRGJjVDhlRVNPQzZhd25zalVmZDJyYlltUkgwVVpPVG5jcV9nY1hWbXBTTWpZc3lDWkJSckNadEN3enVKaGU1eUZnd1pYMnhTajJmUEtzdnpOOA?oc=5"
-      },
-      "published": "2026-12-14T06:35:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "4197bf886779ab8914c64e79",
-      "title": "Russia Claims Drone Strikes Hit Three Cargo Ships Near Odesa - Ships & Ports",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNl9SakZvbnVESzNGaVptZG5uRm5oT0EyQXVjTHVWZ1BwMlZEajJNM0VKVzh1Q1RnNl95cjNYNjFXNm9IWTZzcTJxUmh6RkNoYkY4NVQwUGQ2OGpsd2s1M0VvdDd3SlBwSXlOWDJ4U3k3Q2JEd1U4M3E4VDkzQXN2MXROd08ybU1leUN6dmcxUmM4WjBB?oc=5",
-      "source": "Ships & Ports",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNl9SakZvbnVESzNGaVptZG5uRm5oT0EyQXVjTHVWZ1BwMlZEajJNM0VKVzh1Q1RnNl95cjNYNjFXNm9IWTZzcTJxUmh6RkNoYkY4NVQwUGQ2OGpsd2s1M0VvdDd3SlBwSXlOWDJ4U3k3Q2JEd1U4M3E4VDkzQXN2MXROd08ybU1leUN6dmcxUmM4WjBB?oc=5"
-      },
-      "published": "2026-12-14T05:08:39.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b20deaee985ebecdbe583276",
-      "title": "Guji drone strike: residents say army drone killed four from one family in Oromia’s Uraga district - Mereja",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5",
-      "source": "Mereja",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5"
-      },
-      "published": "2026-12-13T21:30:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c478ee18b55f65acd0fb4b9f",
-      "title": "Ukraine strikes drone factories and an oil refinery in Russia - BurgasMedia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTlhdktEU2QwLXk4T0F0bWlobUFkWFEwRFBfMG1idVllbTJ4NDRlTTRacjUwMmt4elIzaHphLWRlcHZkbkNjMlJkV1VjbDNydXdKU0dkTm1COGNkd3hXdnFXVnZNNWRtSi1VMGxMcHFaangzZnNKVlNnTEpRZ2lLbm5FZ002Ykl1SXZTdDYtbUowNGh4cUNzWnI4b1N2Qk5UaVE3VXNsRmczX2R3M3NzeDBfbmRVVmNZM2c2WDYySdIBxAFBVV95cUxNaFdQVV9SYjBac2x0WThBejhteGVSYkhtdzYyOV9RZk01U3ZkMFgyQ0prNFdteWhjTThiN3NxaGtzUGxpdWc2Ylh6WldlcEtTR3hhZ1M1T2hfV3VWNndOdHN6WlpOZVhGM19qaFhqUHJhVmhEYlF2X01WQUdGb3VSZ2Y5d3VCU3loVG9WSnJSUUZOVUhuYmZ3U3QwOXdqUXhvbExRNnhHSlRpbnhFZkZLU2czUWk1ZjlvTS1BOWU3R1FXa3kx?oc=5",
-      "source": "BurgasMedia",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTlhdktEU2QwLXk4T0F0bWlobUFkWFEwRFBfMG1idVllbTJ4NDRlTTRacjUwMmt4elIzaHphLWRlcHZkbkNjMlJkV1VjbDNydXdKU0dkTm1COGNkd3hXdnFXVnZNNWRtSi1VMGxMcHFaangzZnNKVlNnTEpRZ2lLbm5FZ002Ykl1SXZTdDYtbUowNGh4cUNzWnI4b1N2Qk5UaVE3VXNsRmczX2R3M3NzeDBfbmRVVmNZM2c2WDYySdIBxAFBVV95cUxNaFdQVV9SYjBac2x0WThBejhteGVSYkhtdzYyOV9RZk01U3ZkMFgyQ0prNFdteWhjTThiN3NxaGtzUGxpdWc2Ylh6WldlcEtTR3hhZ1M1T2hfV3VWNndOdHN6WlpOZVhGM19qaFhqUHJhVmhEYlF2X01WQUdGb3VSZ2Y5d3VCU3loVG9WSnJSUUZOVUhuYmZ3U3QwOXdqUXhvbExRNnhHSlRpbnhFZkZLU2czUWk1ZjlvTS1BOWU3R1FXa3kx?oc=5"
-      },
-      "published": "2026-12-13T16:42:13.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "85569574d79f479a03aae3d5",
-      "title": "4 killed in drone strike on coastguard facility in Yemen's Aden - Inshorts",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczBaTncyYnZpbGRUNzhkdUFiZWVXWnFwYVVPeFV6aVR3NWkwUk9QVDVJMEplRUs0RnZ0SG1ZaEJtRTZlcm00MTc5cEg5aWJkX1hjSm9SQVUzS1pVMHNGT29tNDBrbmxvX0RfLW5QZFJ2ZmNYeDZiMng4ZUp1Z3NreEZFbFNScThFdTVsbDJ3NFozQUFUZFo1UHJrZkdielVtQ1FOMllwejRFdnFLOFBr?oc=5",
-      "source": "Inshorts",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczBaTncyYnZpbGRUNzhkdUFiZWVXWnFwYVVPeFV6aVR3NWkwUk9QVDVJMEplRUs0RnZ0SG1ZaEJtRTZlcm00MTc5cEg5aWJkX1hjSm9SQVUzS1pVMHNGT29tNDBrbmxvX0RfLW5QZFJ2ZmNYeDZiMng4ZUp1Z3NreEZFbFNScThFdTVsbDJ3NFozQUFUZFo1UHJrZkdielVtQ1FOMllwejRFdnFLOFBr?oc=5"
-      },
-      "published": "2026-12-13T15:41:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "4f5afd6af4d29b65f8f2663b",
-      "title": "Houthis claim six children killed in Saudi strike, Riyadh says it rejected drone attack - vijesti.me",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWs3Sm9iUjlRcWZTU3Y1N2RWODB1MHNWcVdiaWo2Wkc5Y2x1SEZrZ0RjTGp5OGdnNnRCWC0wanBhbGRUc1RrcUxXRzBLS1Z3cWJuVmMzZUlncnN0NDQ5c09vZFk1WU1wNWJPNmlZdVRBOERzZUxYRXRVN0JLcFBJSVJsMnYtUnJGVzlxUk5wQ1UzcnkxMzFoMWFxUEk0N1RvWU5HcGFKRkxreW5HdC10R2dOQzBDNGhCc2tJSEN5ZFU3cXE2eHIxcGlDQdIBvAFBVV95cUxQbm5qalh4M2pBT3ZxQUw2R2NkRW5jUHFqdGNuM3R2Z2FhM2JNbVZtdHg4bHBnV1o0WXdLNzJKRlFjb3RnUFpyVDk5UkFKUVNUNlF1TDd2Z0YweExGU25pT1JtYkFJa0syYUdCZjRoT195VUxMZ2haQTRucG9xT3FwYzd0WmVuc0l4NXBGS29hcUpYbl9ac3BKRUcteGFia3ZVbzYzellzOVlsaW44ZXhlaFJleGVLQ0wtaFlJQg?oc=5",
-      "source": "vijesti.me",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWs3Sm9iUjlRcWZTU3Y1N2RWODB1MHNWcVdiaWo2Wkc5Y2x1SEZrZ0RjTGp5OGdnNnRCWC0wanBhbGRUc1RrcUxXRzBLS1Z3cWJuVmMzZUlncnN0NDQ5c09vZFk1WU1wNWJPNmlZdVRBOERzZUxYRXRVN0JLcFBJSVJsMnYtUnJGVzlxUk5wQ1UzcnkxMzFoMWFxUEk0N1RvWU5HcGFKRkxreW5HdC10R2dOQzBDNGhCc2tJSEN5ZFU3cXE2eHIxcGlDQdIBvAFBVV95cUxQbm5qalh4M2pBT3ZxQUw2R2NkRW5jUHFqdGNuM3R2Z2FhM2JNbVZtdHg4bHBnV1o0WXdLNzJKRlFjb3RnUFpyVDk5UkFKUVNUNlF1TDd2Z0YweExGU25pT1JtYkFJa0syYUdCZjRoT195VUxMZ2haQTRucG9xT3FwYzd0WmVuc0l4NXBGS29hcUpYbl9ac3BKRUcteGFia3ZVbzYzellzOVlsaW44ZXhlaFJleGVLQ0wtaFlJQg?oc=5"
-      },
-      "published": "2026-12-13T12:18:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "6f2abb61f89b180baf9d5dcb",
-      "title": "Beloved musician killed in drone strike: ‘There was smoke and fire’ - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVEhkbnE3RUtvWHpVNEZOd0Z4XzBoSFdHRWtfZ3phTzRXVktqNUZIN0w2MUFjYTQxZHl0c0RSYXViWXBzazJKUlh2dXI0TFAzMnc0dHR1V3lQbkFnX3dodVNqTnZHOG5qUUlWOEpkeU5vQVJYMXlPVTZWbjFUckdKN1hMeS1LTjdmSGdEeTBTMUVjX1d5U2ZHeA?oc=5",
+      "id": "a154a9bb72849ff40738f7dc",
+      "title": "Ukraine's General Staff confirms strike on one of southern Russia's largest oil refineries - Yahoo",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmpGZW0tSy1aTlMwTWZsWlJBT0NEUjY0YnRlaE42NHJxMjFNU3dzRVlsb3NNZW1JckRJZDloRTdyVVFvbUFvUTZlRFVsYmd5V0pZUEphZ0ZiNnlOZERqSUxSVmF1UEE0VWxlVVZIRjhvRHBwci1FNU16azhiM3ZxcVhBcFo2YXZZME8zXzdXbFFxejBQRkJFeGQyYw?oc=5",
       "source": "Yahoo",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVEhkbnE3RUtvWHpVNEZOd0Z4XzBoSFdHRWtfZ3phTzRXVktqNUZIN0w2MUFjYTQxZHl0c0RSYXViWXBzazJKUlh2dXI0TFAzMnc0dHR1V3lQbkFnX3dodVNqTnZHOG5qUUlWOEpkeU5vQVJYMXlPVTZWbjFUckdKN1hMeS1LTjdmSGdEeTBTMUVjX1d5U2ZHeA?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmpGZW0tSy1aTlMwTWZsWlJBT0NEUjY0YnRlaE42NHJxMjFNU3dzRVlsb3NNZW1JckRJZDloRTdyVVFvbUFvUTZlRFVsYmd5V0pZUEphZ0ZiNnlOZERqSUxSVmF1UEE0VWxlVVZIRjhvRHBwci1FNU16azhiM3ZxcVhBcFo2YXZZME8zXzdXbFFxejBQRkJFeGQyYw?oc=5"
       },
-      "published": "2026-12-13T10:35:51.000Z",
+      "published": "2026-12-19T13:53:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -738,35 +631,60 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.197882337962962,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
+        "industry"
       ],
       "similarHeadlineIds": [
-        "b8f2367fe7efdc8383441e22",
-        "e62ed864dd600ab540d5c455",
-        "0249b9b228543efd5094ad1c"
+        "04fbf1ed43fb70c8d4945e96"
+      ],
+      "crossLanguageReviewIds": [
+        "45dbe5c360ef2942925b8116",
+        "8d79447429915d611eb93156",
+        "1f7a477eb93fbb7a106121ac",
+        "85cb16db53c5d07a1a9de025",
+        "b33f797b15c41fa15864d9d3",
+        "cfb54b5d22ac75dbf34298ef",
+        "79584b995e67bb2139785d6a",
+        "15974b7f5fcb63d6322c8c37",
+        "6a9ef9b1f85680b9543fd4b4",
+        "2ff24043bf748e3e393ec5ee",
+        "7823de31fcd3e13c3fc6885d",
+        "04fbf1ed43fb70c8d4945e96",
+        "2eee416693d8850fc04e31a3",
+        "b640bb95521acd417c4c0255",
+        "18a9da4c8e3eadd4c8e62e76",
+        "e0336aead37bf2e652c1914d",
+        "c935ea0919036819ecf1718b",
+        "de99aeacecad2b35717fd599",
+        "cae76a67ddc9954187a04f56",
+        "9cf7920dc641a8201ef8b7a7",
+        "52abed45d2916c37f50cb44c",
+        "2cde5ccfe5f4c5e7ad454633",
+        "4f3c9a3f43e1bd7bb589a579",
+        "735063c757a0c57cbf105b87",
+        "1339e589a476ea574716f073",
+        "4fd34a89d2c85c1525c54984"
       ]
     },
     {
-      "id": "0249b9b228543efd5094ad1c",
-      "title": "Beloved musician killed in Russian drone strike: ‘There was smoke and fire’ - NJ.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzA3UkREQnRQaG1hZk4wTklMRE9SY0hSUnpPZWVVbDRqN0oxYTBxRmQ2SnlZT0tfRGp4QTdmRjFmT05hREIyUEtpa1VWdGU2X3JuSTNVS2xtdi1WNXdFSjBMTVNOdExoeWNVeTZQWHJ1cGpUZnFZTEpJbVlOd25yYmdjdG1GVTNibndVUXp2d081UEJtbUN4bkVVcDVuT2k1V2lQOFRPa3ZQSGpwRzQ0?oc=5",
-      "source": "NJ.com",
+      "id": "7b9832095cf4dbd56f74e2e1",
+      "title": "General Staff Confirms Strike on Russia’s Ilsky Oil Refinery in Krasnodar Krai - Kyiv Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSnpIZGk5T0FPUE9kLUk1dmJsT0hTdWxDVzRsWUY0SlI1Sm1Zdk9GM1ZrMC0yQ0RHeHkyZDB5UEd6dnNmN2xzZU40dw?oc=5",
+      "source": "Kyiv Post",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzA3UkREQnRQaG1hZk4wTklMRE9SY0hSUnpPZWVVbDRqN0oxYTBxRmQ2SnlZT0tfRGp4QTdmRjFmT05hREIyUEtpa1VWdGU2X3JuSTNVS2xtdi1WNXdFSjBMTVNOdExoeWNVeTZQWHJ1cGpUZnFZTEpJbVlOd25yYmdjdG1GVTNibndVUXp2d081UEJtbUN4bkVVcDVuT2k1V2lQOFRPa3ZQSGpwRzQ0?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSnpIZGk5T0FPUE9kLUk1dmJsT0hTdWxDVzRsWUY0SlI1Sm1Zdk9GM1ZrMC0yQ0RHeHkyZDB5UEd6dnNmN2xzZU40dw?oc=5"
       },
-      "published": "2026-12-13T10:35:00.000Z",
+      "published": "2026-12-19T13:42:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -786,35 +704,29 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.182604560185185,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "6f2abb61f89b180baf9d5dcb",
-        "b8f2367fe7efdc8383441e22",
-        "e62ed864dd600ab540d5c455"
+        "industry"
       ]
     },
     {
-      "id": "b8f2367fe7efdc8383441e22",
-      "title": "Beloved musician killed in drone strike: ‘There was smoke and fire’ - PennLive.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTJwTEp3Y0xUU3E5ZG5wSVFrVmtCQjQ0M2wzOU9HUkxSZUtnMGdCSFV2TDRMdVM1UmswYWZSTXRNajFuZkZDTEdWd1kxWmoxWkI0WVp2UjVVbjhYaThGRUphWF9zQ1Z5RnBHSUpNV28zVWYtdDd0RUFQNV9wbk16a183ajROM3A5RWp3elBJSWpDcmNibDk4TV9TWlhQb0xhRzk2c3RiV2wwNGdVdGgyNGU3RzQ4RWPSAcsBQVVfeXFMTlhMMlYxd1R1azVsYUh1YlA3azJybjY3WEU4Rm1MSWVKdVJ2a1dWVXc3RjRnZ3oyN2FYZ09ObzNCZTFpMEhtWGp5VzNZSFdLY3BiVlNpVEVYWWJtcmhlcEI1VjRpT1R4WnllY1Z6Y2U0TGhQTXhfSVNLOVlvNEFZd09NQ05DQjY4czRHU0x4X1RWTzBRN1Y3dmpzXzUxQUtvSng5REdhUXZrYlFrMTVfalVkN1NtYnZiV0IzVjZkUEdEd2padEptTFh4dTg?oc=5",
-      "source": "PennLive.com",
+      "id": "c6e5312d359e5fba0982f8b1",
+      "title": "Houthis Claim Strikes on Two Saudi Oil Refineries - Demokratis.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5N2drUHlsSGRCdmVVU29aS1V3YzlMRWUtdF9XYTR4ZV9qQW5lSzZKUnFZOG9NdlZVNXNoS2JfZm94MDZ2Ti15RU9NNmI0ZTlkTTdiZldfTm9DTDRrQ1hQNTlzQTlJWmFYQ2c?oc=5",
+      "source": "Demokratis.co.id",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTJwTEp3Y0xUU3E5ZG5wSVFrVmtCQjQ0M2wzOU9HUkxSZUtnMGdCSFV2TDRMdVM1UmswYWZSTXRNajFuZkZDTEdWd1kxWmoxWkI0WVp2UjVVbjhYaThGRUphWF9zQ1Z5RnBHSUpNV28zVWYtdDd0RUFQNV9wbk16a183ajROM3A5RWp3elBJSWpDcmNibDk4TV9TWlhQb0xhRzk2c3RiV2wwNGdVdGgyNGU3RzQ4RWPSAcsBQVVfeXFMTlhMMlYxd1R1azVsYUh1YlA3azJybjY3WEU4Rm1MSWVKdVJ2a1dWVXc3RjRnZ3oyN2FYZ09ObzNCZTFpMEhtWGp5VzNZSFdLY3BiVlNpVEVYWWJtcmhlcEI1VjRpT1R4WnllY1Z6Y2U0TGhQTXhfSVNLOVlvNEFZd09NQ05DQjY4czRHU0x4X1RWTzBRN1Y3dmpzXzUxQUtvSng5REdhUXZrYlFrMTVfalVkN1NtYnZiV0IzVjZkUEdEd2padEptTFh4dTg?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5N2drUHlsSGRCdmVVU29aS1V3YzlMRWUtdF9XYTR4ZV9qQW5lSzZKUnFZOG9NdlZVNXNoS2JfZm94MDZ2Ti15RU9NNmI0ZTlkTTdiZldfTm9DTDRrQ1hQNTlzQTlJWmFYQ2c?oc=5"
       },
-      "published": "2026-12-13T10:35:00.000Z",
+      "published": "2026-12-19T13:39:31.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -834,35 +746,183 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.179155486111112,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
         "operational-disruption",
-        "drone-attack-lead"
+        "industry"
       ],
       "similarHeadlineIds": [
-        "6f2abb61f89b180baf9d5dcb",
-        "0249b9b228543efd5094ad1c",
-        "e62ed864dd600ab540d5c455"
+        "3c93c075c53ddd92d83cb554",
+        "7c942f7f9b3137ec1dbb1b67",
+        "5369bead1018fef18a812e4a",
+        "91f857fa2ddc150c0f2b3bd5",
+        "1a631b80bba06674d8f617d4"
       ]
     },
     {
-      "id": "e62ed864dd600ab540d5c455",
-      "title": "Beloved musician killed in drone strike: ‘There was smoke and fire’ - AL.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGxRTkl2WjVwMWU5ZGYwRDFkS2RSQk9JMHotcVVmdktNVlJZU0tScExFaExXcEQtZzlvcnNjZm54aV9tRXhkektRZmNYUmZLX2JOSl9kZENNcGpGUi1yc2I4ajVtQ0d5MktDLVBZMF9jMk9MSkUwcDFUT3VycWdyd0tQQy1jZV8xb3FmSXpRVHhlQmN2dDNfWFQxazRxNktibUpR0gG3AUFVX3lxTFBQdGFyX2oxb0VhU3Q3NDVqU282OXZ1elk0eUdhQkNpNjZQZ3VvS0tsODRvNWhqbTBFd3N4aXRZb08xZmswc0xkc0JlVm9YekZxNzQtNEJwazJBN1VjVTlMRWJQUTN3LWh6TURtZGxCbXM4NlVyTllTdF92ZXp6dURscU9oYng1MGxyUGEtQkU1b1RBcU5JX0FPMTBHWlpYR3ZsWFJ1ZHVpZWRiazBFNWhLZlZ0U1RZSQ?oc=5",
-      "source": "AL.com",
+      "id": "5369bead1018fef18a812e4a",
+      "title": "Houthis Claim Strikes on Two Saudi Oil Refineries - BeritaJejaring.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWNHFSeVVKNm1sNWxXVHFDS09pd3cyNHltdE1yb3RmTlFlX3pYaTE0dkpRZ3pQbHlXNFZ4UWFoaExjcFBORFRsZDRjTW1fbmxwejEzSmRzWWlxSnRxTTl2UFNOMHhqdUhuQWNzdGF1VQ?oc=5",
+      "source": "BeritaJejaring.co.id",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGxRTkl2WjVwMWU5ZGYwRDFkS2RSQk9JMHotcVVmdktNVlJZU0tScExFaExXcEQtZzlvcnNjZm54aV9tRXhkektRZmNYUmZLX2JOSl9kZENNcGpGUi1yc2I4ajVtQ0d5MktDLVBZMF9jMk9MSkUwcDFUT3VycWdyd0tQQy1jZV8xb3FmSXpRVHhlQmN2dDNfWFQxazRxNktibUpR0gG3AUFVX3lxTFBQdGFyX2oxb0VhU3Q3NDVqU282OXZ1elk0eUdhQkNpNjZQZ3VvS0tsODRvNWhqbTBFd3N4aXRZb08xZmswc0xkc0JlVm9YekZxNzQtNEJwazJBN1VjVTlMRWJQUTN3LWh6TURtZGxCbXM4NlVyTllTdF92ZXp6dURscU9oYng1MGxyUGEtQkU1b1RBcU5JX0FPMTBHWlpYR3ZsWFJ1ZHVpZWRiazBFNWhLZlZ0U1RZSQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWNHFSeVVKNm1sNWxXVHFDS09pd3cyNHltdE1yb3RmTlFlX3pYaTE0dkpRZ3pQbHlXNFZ4UWFoaExjcFBORFRsZDRjTW1fbmxwejEzSmRzWWlxSnRxTTl2UFNOMHhqdUhuQWNzdGF1VQ?oc=5"
       },
-      "published": "2026-12-13T10:35:00.000Z",
+      "published": "2026-12-19T13:33:02.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.170150856481483,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "3c93c075c53ddd92d83cb554",
+        "7c942f7f9b3137ec1dbb1b67",
+        "c6e5312d359e5fba0982f8b1",
+        "91f857fa2ddc150c0f2b3bd5",
+        "1a631b80bba06674d8f617d4"
+      ]
+    },
+    {
+      "id": "91f857fa2ddc150c0f2b3bd5",
+      "title": "Houthis Claim Strikes on Two Saudi Oil Refineries - Peradaban.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyQko0cFRwTU1pdEt1R0o0c3RQbWR6ZEpoV0ZBVV8yajEtNGZvXzVDYkVYTEdxek9yV2VTdkU1amxlWjN6RWpicjlNT3daYnRMWUs5eEIyUEljbjktZlhqazNZUDQ?oc=5",
+      "source": "Peradaban.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyQko0cFRwTU1pdEt1R0o0c3RQbWR6ZEpoV0ZBVV8yajEtNGZvXzVDYkVYTEdxek9yV2VTdkU1amxlWjN6RWpicjlNT3daYnRMWUs5eEIyUEljbjktZlhqazNZUDQ?oc=5"
+      },
+      "published": "2026-12-19T13:27:57.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.163090671296297,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "3c93c075c53ddd92d83cb554",
+        "7c942f7f9b3137ec1dbb1b67",
+        "5369bead1018fef18a812e4a",
+        "c6e5312d359e5fba0982f8b1",
+        "1a631b80bba06674d8f617d4"
+      ]
+    },
+    {
+      "id": "1a631b80bba06674d8f617d4",
+      "title": "Houthis Claim Strikes on Two Saudi Oil Refineries - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YX29VVlVGWDFCV2FVV0ZfNWR2SjgyMU5BUjdwUTlZR2dsdjRXOEctVkZnVV9YR2s3WjB0TDZKN0NKbnhCSlR0Z0g0Tk9XeFFQc2FxalptNjdjVU1RMXNIUGI4OA?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YX29VVlVGWDFCV2FVV0ZfNWR2SjgyMU5BUjdwUTlZR2dsdjRXOEctVkZnVV9YR2s3WjB0TDZKN0NKbnhCSlR0Z0g0Tk9XeFFQc2FxalptNjdjVU1RMXNIUGI4OA?oc=5"
+      },
+      "published": "2026-12-19T13:22:26.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 10.155428634259259,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "3c93c075c53ddd92d83cb554",
+        "7c942f7f9b3137ec1dbb1b67",
+        "c6e5312d359e5fba0982f8b1",
+        "5369bead1018fef18a812e4a",
+        "91f857fa2ddc150c0f2b3bd5"
+      ]
+    },
+    {
+      "id": "c4c38dc557d7aecb0c879cdd",
+      "title": "IDF says it killed two Hezbollah operatives in south Lebanon strike - The Times of Israel",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbmRVMmVoa2J1OFlhd2RCUUVTM3Y2dG1ielJSUzB5ZzJNallnNkNGTnRxMG5zb0xWdkxxV0RLRmVrd3RsU0xQUE1Lb2VhdmM4TE9takpRbGtTSmlxN1BlUS12cUpVU1ZERTRYT1hISTMxdDZ4UENpNlJLeFA1cm1ua055czdSSVFFc3pVZ3RGUW05RnphREV0dV9RVHctQzjSAaQBQVVfeXFMT2lZNU5NQ3JNbVowY2xkbTRSNjRYTUVHdlJ0cVN0bnJHLUxtbnRjcHU1TXgwS3I1WExOeVpGbFFVU25oWXczWENUZFhrZ0NpeFlCc3Z6aEJ1dGItcWlYY0VYempKRzlISTBiR1Q1NjdtUURLd3kyNXp6NklnTVFGSTNobE5pc09rRmJIM0JSUVBVTEtGTERELTJ1YWF0OFQ3SUtWZVo?oc=5",
+      "source": "The Times of Israel",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbmRVMmVoa2J1OFlhd2RCUUVTM3Y2dG1ielJSUzB5ZzJNallnNkNGTnRxMG5zb0xWdkxxV0RLRmVrd3RsU0xQUE1Lb2VhdmM4TE9takpRbGtTSmlxN1BlUS12cUpVU1ZERTRYT1hISTMxdDZ4UENpNlJLeFA1cm1ua055czdSSVFFc3pVZ3RGUW05RnphREV0dV9RVHctQzjSAaQBQVVfeXFMT2lZNU5NQ3JNbVowY2xkbTRSNjRYTUVHdlJ0cVN0bnJHLUxtbnRjcHU1TXgwS3I1WExOeVpGbFFVU25oWXczWENUZFhrZ0NpeFlCc3Z6aEJ1dGItcWlYY0VYempKRzlISTBiR1Q1NjdtUURLd3kyNXp6NklnTVFGSTNobE5pc09rRmJIM0JSUVBVTEtGTERELTJ1YWF0OFQ3SUtWZVo?oc=5"
+      },
+      "published": "2026-12-19T13:16:40.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 50,
@@ -884,19 +944,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
+        "timeliness": 10.147419375,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "6f2abb61f89b180baf9d5dcb",
-        "0249b9b228543efd5094ad1c",
-        "b8f2367fe7efdc8383441e22"
+        "operational-disruption"
       ]
     }
   ]
