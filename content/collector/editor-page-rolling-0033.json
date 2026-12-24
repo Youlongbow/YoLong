@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-24T11:24:21.549172+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-24T11:31:41.600Z",
+  "generated": "2026-12-24T17:31:33.465Z",
   "cohort": "rolling",
   "page": 33,
-  "pages": 205,
+  "pages": 193,
   "queue": [
     {
       "id": "4c9f7034842e3cde8fd55edc",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.09392400462963,
+        "timeliness": 14.593830185185187,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.072882337962962,
+        "timeliness": 14.572788518518518,
         "focus": 10,
         "sourceReliability": null
       },
@@ -128,7 +128,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.067488819444446,
+        "timeliness": 14.567395000000001,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,7 +170,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.050984189814816,
+        "timeliness": 14.550890370370372,
         "focus": 10,
         "sourceReliability": null
       },
@@ -212,7 +212,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.025312893518517,
+        "timeliness": 14.525219074074073,
         "focus": 0,
         "sourceReliability": null
       },
@@ -280,8 +280,8 @@
         "1e219852396fde2d4b755b90",
         "2e62d08126645a92453e08da",
         "6ed6d6ee2b1ab127081f00df",
-        "24a896ad1859b336f89f4df5",
         "a4e9d2d57d61731e5b1c518a",
+        "24a896ad1859b336f89f4df5",
         "1eb09dbb405bbf7658e82ba0",
         "257ed83f1f0b5148c45874ee",
         "efd944661df4a4f310000723",
@@ -324,7 +324,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.015683263888889,
+        "timeliness": 14.515589444444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -366,13 +366,53 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.006331412037037,
+        "timeliness": 14.506237592592594,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "e23cdc1f55c37123363817c4",
+      "title": "Suspected quadcopter attack kills two children in KP’s Hassan Khel subdivision",
+      "discoveryUrl": "https://www.dawn.com/news/2053275/suspected-quadcopter-attack-kills-two-children-in-kps-hassan-khel-subdivision",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2053275/suspected-quadcopter-attack-kills-two-children-in-kps-hassan-khel-subdivision",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-23T16:14:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 49,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.893691296296296,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident"
       ]
     },
     {
@@ -389,7 +429,7 @@
       "published": "2026-12-21T23:04:30.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -408,7 +448,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.963854560185185,
+        "timeliness": 14.463760740740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -431,7 +471,7 @@
       "published": "2026-12-21T23:02:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -450,7 +490,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.961123078703704,
+        "timeliness": 14.46102925925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -473,7 +513,7 @@
       "published": "2026-12-21T22:50:08.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -492,7 +532,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.94390085648148,
+        "timeliness": 14.443807037037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -515,7 +555,7 @@
       "published": "2026-12-21T22:49:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -534,7 +574,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.943136967592594,
+        "timeliness": 14.44304314814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -557,7 +597,7 @@
       "published": "2026-12-21T22:49:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -576,7 +616,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.943136967592594,
+        "timeliness": 14.44304314814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -599,7 +639,7 @@
       "published": "2026-12-21T22:49:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -618,7 +658,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.943136967592594,
+        "timeliness": 14.44304314814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -641,7 +681,7 @@
       "published": "2026-12-21T22:40:39.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -660,7 +700,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.930729560185185,
+        "timeliness": 14.43063574074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -683,7 +723,7 @@
       "published": "2026-12-21T22:37:24.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -702,7 +742,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.926215671296298,
+        "timeliness": 14.426121851851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -725,7 +765,7 @@
       "published": "2026-12-21T21:48:46.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -744,7 +784,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.858669375,
+        "timeliness": 14.358575555555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -812,8 +852,8 @@
         "1e219852396fde2d4b755b90",
         "2e62d08126645a92453e08da",
         "6ed6d6ee2b1ab127081f00df",
-        "24a896ad1859b336f89f4df5",
         "a4e9d2d57d61731e5b1c518a",
+        "24a896ad1859b336f89f4df5",
         "1eb09dbb405bbf7658e82ba0",
         "257ed83f1f0b5148c45874ee",
         "efd944661df4a4f310000723",
@@ -837,7 +877,7 @@
       "published": "2026-12-21T21:39:17.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -856,7 +896,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.845498078703702,
+        "timeliness": 14.345404259259258,
         "focus": 10,
         "sourceReliability": null
       },
@@ -879,7 +919,7 @@
       "published": "2026-12-21T21:35:41.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -898,7 +938,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.840498078703703,
+        "timeliness": 14.340404259259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -923,7 +963,7 @@
       "published": "2026-12-21T21:29:27.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -942,54 +982,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 14.831840671296296,
+        "timeliness": 14.33174685185185,
         "focus": 0,
         "sourceReliability": 5
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "cea73d000fe04932b6a61307",
-      "title": "Russian drone attack on Zhmerynka kills teenager and injures 18 people - Ukrinform",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUNkMVFmRE45cFMxSmR2Sl8zc09IMmx0U1ViaU12OElCT3pNQ1hMOXphMU5KM2FSQTM1ZHRNcTJfdTVjZGE0M1dxVGY1cjE0NS0xNFpkRzVJV2k4cm93bTJ2MS1qNEFtNXVPM0JCYVNxVHlmWkpOWHNYOTV2WjRrZ3R6Q0VQc3ZDeFhPLWhUX1IwZFlsc2MtVmdxby1fQ1l6bGE5bC1RRjdKNm9hSmdfTm5jTk0zSWJOb0o1YtIBwgFBVV95cUxPNVZpdFQ0N1BaRTdWbmF1ZEJUdWs4MFBaUXI4dkp2Z2lfWHdLYVFIT1NHZ3l6Nlo0ZWpYNktRRE1DbDJQRnlsNlRKVGlNXzk3VVJ5eVhDeDBXeE1PY1Q5R21zRE5RRk9EcE1BeDZRcHBMMVdZcTlKb3l5Q0wwWHRTQjM3LWowWmlDa1U3Q01YQUczWE9WZEkxekVDM0hoQ1A5YUdIcGxoQ1FGTWxxYkVfZUhzMGg1SWMzWDNYZlUyOHF1QQ?oc=5",
-      "source": "Ukrinform",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUNkMVFmRE45cFMxSmR2Sl8zc09IMmx0U1ViaU12OElCT3pNQ1hMOXphMU5KM2FSQTM1ZHRNcTJfdTVjZGE0M1dxVGY1cjE0NS0xNFpkRzVJV2k4cm93bTJ2MS1qNEFtNXVPM0JCYVNxVHlmWkpOWHNYOTV2WjRrZ3R6Q0VQc3ZDeFhPLWhUX1IwZFlsc2MtVmdxby1fQ1l6bGE5bC1RRjdKNm9hSmdfTm5jTk0zSWJOb0o1YtIBwgFBVV95cUxPNVZpdFQ0N1BaRTdWbmF1ZEJUdWs4MFBaUXI4dkp2Z2lfWHdLYVFIT1NHZ3l6Nlo0ZWpYNktRRE1DbDJQRnlsNlRKVGlNXzk3VVJ5eVhDeDBXeE1PY1Q5R21zRE5RRk9EcE1BeDZRcHBMMVdZcTlKb3l5Q0wwWHRTQjM3LWowWmlDa1U3Q01YQUczWE9WZEkxekVDM0hoQ1A5YUdIcGxoQ1FGTWxxYkVfZUhzMGg1SWMzWDNYZlUyOHF1QQ?oc=5"
-      },
-      "published": "2026-12-21T21:28:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.829826782407409,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]

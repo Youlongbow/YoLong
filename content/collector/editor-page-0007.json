@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-24T11:24:21.549172+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-24T11:31:41.600Z",
+  "generated": "2026-12-24T17:31:33.465Z",
   "page": 7,
   "pages": 2365,
   "queue": [
@@ -24,7 +24,7 @@
       "score": 64,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.178738819444444,
+        "timeliness": 13.678645,
         "focus": 15,
         "sourceReliability": null
       },
@@ -73,7 +73,7 @@
       "score": 64,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "rolling",
+      "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -89,7 +89,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.178738819444444,
+        "timeliness": 13.678645,
         "focus": 15,
         "sourceReliability": null
       },
@@ -119,7 +119,7 @@
       "published": "2026-12-21T10:01:15.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 63,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -138,7 +138,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.876007337962964,
+        "timeliness": 13.37591351851852,
         "focus": 15,
         "sourceReliability": null
       },
@@ -205,8 +205,8 @@
         "1e219852396fde2d4b755b90",
         "2e62d08126645a92453e08da",
         "6ed6d6ee2b1ab127081f00df",
-        "24a896ad1859b336f89f4df5",
         "a4e9d2d57d61731e5b1c518a",
+        "24a896ad1859b336f89f4df5",
         "1eb09dbb405bbf7658e82ba0",
         "257ed83f1f0b5148c45874ee",
         "efd944661df4a4f310000723",
@@ -231,7 +231,7 @@
       "published": "2026-12-21T09:34:45.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 63,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -250,7 +250,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 13.839201782407407,
+        "timeliness": 13.339107962962963,
         "focus": 15,
         "sourceReliability": null
       },
@@ -295,7 +295,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.397836041666665,
+        "timeliness": 15.897742222222222,
         "focus": 15,
         "sourceReliability": 6
       },
@@ -363,8 +363,8 @@
         "1e219852396fde2d4b755b90",
         "2e62d08126645a92453e08da",
         "6ed6d6ee2b1ab127081f00df",
-        "24a896ad1859b336f89f4df5",
         "a4e9d2d57d61731e5b1c518a",
+        "24a896ad1859b336f89f4df5",
         "613f8f9691c51429665ecc84",
         "74fa1d6a14a77ccbefdae2cd",
         "257ed83f1f0b5148c45874ee",
@@ -407,7 +407,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.393113819444444,
+        "timeliness": 15.89302,
         "focus": 15,
         "sourceReliability": 6
       },
@@ -433,7 +433,7 @@
       "published": "2026-12-17T21:01:20.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 62,
+      "score": 61,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -452,7 +452,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 6.792789745370371,
+        "timeliness": 6.292695925925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -481,7 +481,7 @@
       "published": "2026-12-21T17:41:24.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 61,
+      "score": 60,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -500,7 +500,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.515104560185186,
+        "timeliness": 14.015010740740742,
         "focus": 15,
         "sourceReliability": 6
       },
@@ -526,7 +526,7 @@
       "published": "2026-12-17T07:36:32.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 61,
+      "score": 60,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -545,59 +545,13 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 5.675011967592594,
+        "timeliness": 5.17491814814815,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "463ce42cff9be21ff290619b",
-      "title": "Attacks Reported in Balochistan’s Kech, Kohlu and Chagai",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/attacks-reported-in-balochistans-kech-kohlu-and-chagai/",
-      "source": "TBP",
-      "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/attacks-reported-in-balochistans-kech-kohlu-and-chagai/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-21T19:44:54.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.686632337962962,
-        "focus": 15,
-        "sourceReliability": 5
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "a920cd8746d3d38197ccde23",
-        "6ffb5843756347f6559bebf0",
-        "ba955340301e9354188c2b6a"
       ]
     },
     {
@@ -633,7 +587,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 5.448715671296297,
+        "timeliness": 4.948621851851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -682,7 +636,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 5.411123078703703,
+        "timeliness": 4.911029259259259,
         "focus": 10,
         "sourceReliability": null
       },
@@ -728,7 +682,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 5.166632337962964,
+        "timeliness": 4.66653851851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -1907,6 +1861,49 @@
         "68364a8ea61610c43efb9816",
         "ed9fb11eef65e7389949062a",
         "65382a04261d75744acc6fe9"
+      ]
+    },
+    {
+      "id": "ded589afb2200cb5be845d31",
+      "title": "Over 950 Rescued After Reko Diq Attack; 24 Hostages Still Await Safe Recovery - MM News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0tHZk9pb2ZSTUVFRndmQXdNTDQzb1hJRGdBczRZSWk1Y0RMUlVDZnp3VzF0SkVhRW5lT1ZCQWpMZWdnN2lkRXdOc0t3eXRMalFmZDN1TGxFT2VFZUF0dEZhX2NReXpoOGtBd3BPUmFLMldsY1FBRXRzTU1jT2tRR0QxOWtuTUxoVkg1LXJrX3FOc2pBUGVQS252RQ?oc=5",
+      "source": "MM News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0tHZk9pb2ZSTUVFRndmQXdNTDQzb1hJRGdBczRZSWk1Y0RMUlVDZnp3VzF0SkVhRW5lT1ZCQWpMZWdnN2lkRXdOc0t3eXRMalFmZDN1TGxFT2VFZUF0dEZhX2NReXpoOGtBd3BPUmFLMldsY1FBRXRzTU1jT2tRR0QxOWtuTUxoVkg1LXJrX3FOc2pBUGVQS252RQ?oc=5"
+      },
+      "published": "2026-12-05T10:10:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "personnel-security",
+        "violent-incident"
       ]
     }
   ]
