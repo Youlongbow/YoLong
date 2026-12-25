@@ -3,34 +3,106 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-25T19:45:23.260416+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-25T19:50:19.057Z",
+  "generated": "2026-12-25T22:22:12.992Z",
   "cohort": "backlog",
   "page": 388,
-  "pages": 2259,
+  "pages": 2267,
   "queue": [
     {
-      "id": "1948868cf74f57878936795b",
-      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T23:28:08.000Z",
-      "query": "global-127",
+      "id": "ac8dfe7266384a17323a491a",
+      "title": "Russia, Ukraine step up strikes on bridges: monitor - Sharjah24",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHZkRGJQRHFJMjA3ZEZ4UlhuRWRURE9hM0lrcEJQSmtkejlSMkNLaks0MnNtc054cXhsTW9kMjZULVdva1dGVlVnQW1oZW5RUkotU0tDN193WW9ZWVd4UGloTG9VQmtsN3Qwemtzazd4QVRBTUhjeENNTlRlMWVjUEZ2OXhSVnZpUXVlczNn?oc=5",
+      "source": "Sharjah24",
+      "sourceHome": "https://sharjah24.ae",
+      "published": "2026-11-28T16:36:24+00:00",
+      "query": "Ukraine infrastructure disruption",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "unrated",
+        "type": "aggregator",
         "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "sharjah24.ae",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "af9b52ca608fa7e19dada97c",
+      "title": "Zelensky orders restrictions on reporting infrastructure strike damage - Operativ Məlumat Mərkəzi",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzBFcjhCZklzUHQwVVZjUnNkNlUxUTRXQ2NPTmlvX1pQQUlUalVVSklZMU5SNEdPRlBRQUs2cWMtaE15VzZ6R0xVRE5IbWdYVTRQakhnZjRzNlNtZlE0MEpDWXh0UE4wZTRvTlhrUHl6MkFnV2RiSlBRdWQ3NGNCeWtZekF5VzlzMTZ4SDhCeFU3ZllJR0xjV2JLUXRFZ1lFMnMzaFBlck5vdw?oc=5",
+      "source": "Operativ Məlumat Mərkəzi",
+      "published": "2026-11-28T16:23:22.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzBFcjhCZklzUHQwVVZjUnNkNlUxUTRXQ2NPTmlvX1pQQUlUalVVSklZMU5SNEdPRlBRQUs2cWMtaE15VzZ6R0xVRE5IbWdYVTRQakhnZjRzNlNtZlE0MEpDWXh0UE4wZTRvTlhrUHl6MkFnV2RiSlBRdWQ3NGNCeWtZekF5VzlzMTZ4SDhCeFU3ZllJR0xjV2JLUXRFZ1lFMnMzaFBlck5vdw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "3a432f633067beb96e735cab",
+      "title": "Balochistan: Five Killed, Two Injured in Shootings and Road Accident",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/11/balochistan-five-killed-two-injured-in-shootings-and-road-accident/",
+      "source": "TBP",
+      "published": "2026-11-28T15:23:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -40,29 +112,59 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 4.303734675925925,
+        "timeliness": 0,
         "focus": 0,
-        "sourceReliability": null
+        "sourceReliability": 5
       },
       "signals": [
         "violent-incident"
       ]
     },
     {
-      "id": "017513bd836f1b1fe494c182",
-      "title": "视频：利佩茨克附近的一处俄罗斯空军基地在发生爆炸后起火 - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWFrdTZrUWN4bGNYdVFQcFVoOEl6aU00R3FQVVlOVXFGSTdmNkhWWHlxUVQ3RXA0OTJSaWZFSk8yOEwzTVBPeEV5eG9FaEZQdGJ6SFo0S2toSnlYSGI3MnhUTm9FV1NjREFFNkJOMGFvakpyQzY3djZTTzVoWjN4Y1JqZFI3cDljclJDZ3lId0V5aS1jRjhRWlBnWllRU0YtcFlpWXpLTjJjakE?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWFrdTZrUWN4bGNYdVFQcFVoOEl6aU00R3FQVVlOVXFGSTdmNkhWWHlxUVQ3RXA0OTJSaWZFSk8yOEwzTVBPeEV5eG9FaEZQdGJ6SFo0S2toSnlYSGI3MnhUTm9FV1NjREFFNkJOMGFvakpyQzY3djZTTzVoWjN4Y1JqZFI3cDljclJDZ3lId0V5aS1jRjhRWlBnWllRU0YtcFlpWXpLTjJjakE?oc=5"
+      "id": "b52ac8b29139b79ecc206354",
+      "title": "Somalia Says Airstrikes Kill Two Senior Al-Shabaab Commanders in Hiran Region - Horseed Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0RKRmtHeXo1aFRUelFuMV94RjhPOUdMMEFtQkhGbThwTFh2NUZuMXZ2S01wRHI3RDUybmg4clVKaFkyeG9iSGVZeXoxZ1hKZzAyOTdHMEc4UzdvdHgyV01XWHVSWUpYN1BROVRndUZqOEtoSWN6SFFfUGttQ3JhSmFQU2V2MUxjVE9KbHJsYzZrSV9OTGlYUWxIYUhDR1RxREZuck5HWjdtYm9WNzdN?oc=5",
+      "source": "Horseed Media",
+      "sourceHome": "https://horseedmedia.net",
+      "published": "2026-11-28T15:23:00+00:00",
+      "query": "Somalia security",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "horseedmedia.net",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
       },
-      "published": "2026-12-17T23:09:00.000Z",
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "ee52db0ea9f525d41fbe05cb",
+      "title": "Petrobras Halts Búzios Output After Lightning Strike as It Lines Up R$2.8 Billion Ethanol Stake - ad-hoc-news.de",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOODgtd3JSR1FjMURVbmk4V2N1SmRaTXFJYjY1LXg5NmtKSlo3b05MeFpOakRjc19INk9Zc0I4cGZQU0lXUmRUaXZtN0cwWTZZWTVHaW5yZk1JRzk3dzdfbE5LOHBkc0duQjhLendSQlZySXhfV1RIeVFNRmszOHVRaTVqeEtTZGhabFdseFBSX0RaZlNsMVZpVDJmdXVDZkVjeDdNUUk0MTdJcDJyRUYzZDZZMVpoeDZ6S3JZbVZ4eVZCcklWZ01IMDNkMkpyOEMxeWF0dWtZamU5Tk5KVjJ4RXduMmN2VkNnQVc0bGtTakllYmVTbUp6MWRyWQ?oc=5",
+      "source": "ad-hoc-news.de",
+      "published": "2026-11-28T15:03:28.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -79,31 +181,25 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.277160601851852,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "91a02f0e6709ee0c95df19b8",
-      "title": "Iran attacks most tankers in single day since start of war - Garowe Online",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWV3aWoxRTc0cVJ2V1RNbVozQWt5OFk3R3NQUXFxMEpMZGJoU3VxXzVGUUJacFlTbEs0WlhuM1dLSWYwTmlCb2htY1dRQ2F2MFI1WjVjTXNZSlM3OG5XZmFEbDFZY1lYX3JobDByMTJVTWxOWlE5aV93VFN1SDZ0RzRDeUsySDhoLW9MZ2FwUEdoTTlZSUgzMWk5b0VfYVdsTmZv?oc=5",
-      "source": "Garowe Online",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWV3aWoxRTc0cVJ2V1RNbVozQWt5OFk3R3NQUXFxMEpMZGJoU3VxXzVGUUJacFlTbEs0WlhuM1dLSWYwTmlCb2htY1dRQ2F2MFI1WjVjTXNZSlM3OG5XZmFEbDFZY1lYX3JobDByMTJVTWxOWlE5aV93VFN1SDZ0RzRDeUsySDhoLW9MZ2FwUEdoTTlZSUgzMWk5b0VfYVdsTmZv?oc=5"
-      },
-      "published": "2026-12-17T22:55:10.000Z",
+      "id": "4c420acca03e15454ee4d6fd",
+      "title": "Meloni Warns Zelenskyy Libya Strike Risks Widening War - The Eastern Herald",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjNsb2FiNkFJOFkxNzhBVmtMUmhEazAzeGE4Y1RQVFd6SjhjcVdSaTNZb0xiUHZIWkdtWDFGQS1rMTBZcVQ3R2dkQ3BGTjBCbmZBM0oyUXFXd0g4T19kUGRBb3FZZzU3RW5odnBXNzNwcmpwRE80dWVvMV9KN0Z1NmxNR0luRm9qWUtXVTg1VzFtdw?oc=5",
+      "source": "The Eastern Herald",
+      "published": "2026-11-28T14:42:21.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -120,35 +216,137 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.257947638888888,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "2f769420b7c715f09e50f145",
+      "title": "Iran War Disruption Beyond 3-4 Months Poses Systemic Risk to Global Economy, Total CEO Says - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXdETk1PQ1JuNm14X19yVzF5YlVxYVA1WTVRazJhVHNnT2paUnY1cUR6bkZQQ3N4QjN4UUZlYkpONkViS2oxY255OE9HTnNZdzAtNWs2M2hsVXZIZ2E1X1VmcnRhQTk2SDJQTmEtODI2cmhSc01sbFJRWEU1Z1JyVHEwa3MwZ21VNUJKNEZBaUllRjJTNGxXMEV3eDVTb2ZGaDRySFhacTFPQmR6c3pJTWY3WlNfSEY2VXZSN25n?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-28T14:32:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "ca177af3e76be90e4355aeae",
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls - CNBC",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4?oc=5",
+      "source": "CNBC",
+      "published": "2026-11-28T14:06:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "a8a5d53c99bcaf7526643f7d",
+      "title": "Russian strike hits critical infrastructure in Kyiv, threatening power and water disruptions - Ukrinform",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWxpMnZjamo5NVg0NjVZSzNNU3IxdHNxU20xelFlMG15S1dsa0xiQk5ka3RDc2dseHZybnVWQlk5VVoxemxtbXhDWElvU1dJb0lENGdMLVQwUFhBRVc0WHN0ZV9mU1YyWUwtLXZjNG1yTXNpZ0pDMHV0dC15UUlOdVJzanhJU1JiWl8ycHZTOGMxbExtaTRFNUh6MVlrMjRsR0pvNmpLcnc0NjVuUkluUFZsdTNTdGpvZTFpRExtbG53dzFsNGdfWVRsMlN5TnVzM2ZuWGlrakPSAd4BQVVfeXFMTnpSeDJKUHZ5NWI2MXBuZktfZ3ZjSWdGN2ZfRi1mTUNzcE1lXzh4WE85bTBoVXA2UW1yeWhIMkhVbHFyM0ItSURraXBwR2xQRjlrM0lad3RudGpaY2M0SVZjei1oY1Y5VUVScXF1Vk12eGVNLUVyWEdRbndhdTlCdy1iUlc1dDA0UFB4dVVlV3BhM0N1R2pUM2l0aDBEc3pOaHowQU56ZldnRV9KMFpTaXV0ZUI2QUZNc3BseURUbXEyU2Z0XzVCOW93SmFFcldyMUV3a1hGUUNOSkR6Njd3?oc=5",
+      "source": "Ukrinform",
+      "sourceHome": "https://www.ukrinform.net",
+      "published": "2026-11-28T13:32:00+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "www.ukrinform.net",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "possibleDuplicateIds": [
+        "a4a24e788c1a0698e0eba310"
       ],
       "similarHeadlineIds": [
-        "c11fa8b4c0b4d7b36d50688b",
-        "f356e1c18873047cb7c961ce"
+        "a4a24e788c1a0698e0eba310"
       ]
     },
     {
-      "id": "ff55bfbcd5deed848f633960",
-      "title": "Russian Energy Cyberattack Sentence: 100 Months in Prison - STL.News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZTUozME00Z2hBY1ZvV2F1ckV1TEpnWTBMdTd5cXF3WlM2UHFnbjd3UkJGdGpaeXlrZFZuZEJfVW9sRXlmV0VuckRYNGp3M2hlMzlzWHlRREFQWEpBUlVkNzI1ZFhPbjVj?oc=5",
-      "source": "STL.News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZTUozME00Z2hBY1ZvV2F1ckV1TEpnWTBMdTd5cXF3WlM2UHFnbjd3UkJGdGpaeXlrZFZuZEJfVW9sRXlmV0VuckRYNGp3M2hlMzlzWHlRREFQWEpBUlVkNzI1ZFhPbjVj?oc=5"
-      },
-      "published": "2026-12-17T22:50:43.000Z",
+      "id": "a4a24e788c1a0698e0eba310",
+      "title": "Russian strike hits critical infrastructure in Kyiv, threatening power and water disruptions - Ukrinform",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelJ4MkpQdnk1YjYxcG5mS19ndmNJZ0Y3Zl9GLWZNQ3NwTWVfOHhYTzltMGhVcDZRbXJ5aEgySFVscXIzQi1JRGtpcHBHbFBGOWszSVp3dG50alpjYzRJVmN6LWhjVjlVRVJxcXVWTXZ4ZU0tRXJYR1Fud2F1OUJ3LWJSVzV0MDRQUHh1VWVXcGEzQ3VHalQzaXRoMERzek5oejBBTnpmV2dFX0owWlNpdXRlQjZBRk1zcGx5RFRtcTJTZnRfNUI5b3dKYUVyV3IxRXdrWEZRQ05KRHo2N3fSAd4BQVVfeXFMTnpSeDJKUHZ5NWI2MXBuZktfZ3ZjSWdGN2ZfRi1mTUNzcE1lXzh4WE85bTBoVXA2UW1yeWhIMkhVbHFyM0ItSURraXBwR2xQRjlrM0lad3RudGpaY2M0SVZjei1oY1Y5VUVScXF1Vk12eGVNLUVyWEdRbndhdTlCdy1iUlc1dDA0UFB4dVVlV3BhM0N1R2pUM2l0aDBEc3pOaHowQU56ZldnRV9KMFpTaXV0ZUI2QUZNc3BseURUbXEyU2Z0XzVCOW93SmFFcldyMUV3a1hGUUNOSkR6Njd3?oc=5",
+      "source": "Ukrinform",
+      "published": "2026-11-28T13:32:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -165,157 +363,31 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.251767083333334,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "edb8e98d14057fa78e937d26",
-      "title": "Canada warns citizens about potential AI cyberattacks. Here's what to know - ABC News - Breaking News, Latest News and Videos",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUThhY1ZtckYtS3RDNUwwV0NDUHBSYVdmNW1VNUM0OExyOFFDMW4xXzJfNjZmYnlIT2dKM0Rva21XZUZHYXZzdl9CMTJqR0pDaDE5c2NVR0V0Wi05T2JUeHAzM3IyNGlsUWpNTG9RMF9US01FZDYxRFYzZ0N4Y25QM2hzeWdUckJ4dUpjSVBNTS1DN0I3aTZZRkV6a9IBoAFBVV95cUxQZGpweHJxVFFXMy1XWnlyenExa0ppZGJYMU12akdFYkJvMWdNenRKZGJiOTh0V2J4ZnFyWFJaazd4aFVfcUp2aV9oTlFXendGcHRUeXF6bFROdmFlZ0Jnd2dWaUNsclhSenlja2FWWDhRUkh6NE93NnVMWHd4ZW5lV21qLWhwTE9JM1FpMzFDdThSQk1SRFpfeW0wVlJLSWxV?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUThhY1ZtckYtS3RDNUwwV0NDUHBSYVdmNW1VNUM0OExyOFFDMW4xXzJfNjZmYnlIT2dKM0Rva21XZUZHYXZzdl9CMTJqR0pDaDE5c2NVR0V0Wi05T2JUeHAzM3IyNGlsUWpNTG9RMF9US01FZDYxRFYzZ0N4Y25QM2hzeWdUckJ4dUpjSVBNTS1DN0I3aTZZRkV6a9IBoAFBVV95cUxQZGpweHJxVFFXMy1XWnlyenExa0ppZGJYMU12akdFYkJvMWdNenRKZGJiOTh0V2J4ZnFyWFJaazd4aFVfcUp2aV9oTlFXendGcHRUeXF6bFROdmFlZ0Jnd2dWaUNsclhSenlja2FWWDhRUkh6NE93NnVMWHd4ZW5lV21qLWhwTE9JM1FpMzFDdThSQk1SRFpfeW0wVlJLSWxV?oc=5"
-      },
-      "published": "2026-12-17T22:28:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.220470787037037,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "9564974e2aaaef6a5928b8dc",
-      "title": "The New York Times. . Ebola has spread across the Democratic Republic of Congo for months, traveling west from town to town. Our reporter Declan Walsh visited the Congolese town of Bafwasende where the ebola response collapsed after a nurse was killed and the new treatment center was firebombed. - Facebook",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGVaVEdsbHkzaE4xaGpsMGh5Mk9COU5yV3k1QjZoc3JzQUNrLTJXcFpQYXhZN1FRRmxhNE5tVi1FWkgtaWg5MzFJTmdSbFg1ZUpSTk5wMnFBb1hqSl9iUWtQVzNTUmpxWHU4NVk5aGFaM2t0T2xiSGVQV2IwbVZydm1hb3VUc2EwVE5YejNOTWNobGg3VVB3SVlfeDN0R2FKc2ZOUERPVGszNTNaYUNYMEpPcw?oc=5",
-      "source": "Facebook",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGVaVEdsbHkzaE4xaGpsMGh5Mk9COU5yV3k1QjZoc3JzQUNrLTJXcFpQYXhZN1FRRmxhNE5tVi1FWkgtaWg5MzFJTmdSbFg1ZUpSTk5wMnFBb1hqSl9iUWtQVzNTUmpxWHU4NVk5aGFaM2t0T2xiSGVQV2IwbVZydm1hb3VUc2EwVE5YejNOTWNobGg3VVB3SVlfeDN0R2FKc2ZOUERPVGszNTNaYUNYMEpPcw?oc=5"
-      },
-      "published": "2026-12-17T22:25:03.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.216118935185186,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "66b8d9ea82a4c3afbd6b35fe",
-      "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks - Yahoo News Singapore",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWEk3WTJFTXowS0NhTWliSWtDYVNxN3pnem9EOEtRX1dWT2tjU0pvclAzODdiRldNbHByY3YzdmU3SGNaS29IMTM1MWZodkdVRFlLajZRQ2kwTzJGT05Fb0NrOXgwSnRrRnNZdzF0aVNoQXRoVlVWV21iblRnWVB6cHZXenJ0NWs?oc=5",
-      "source": "Yahoo News Singapore",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWEk3WTJFTXowS0NhTWliSWtDYVNxN3pnem9EOEtRX1dWT2tjU0pvclAzODdiRldNbHByY3YzdmU3SGNaS29IMTM1MWZodkdVRFlLajZRQ2kwTzJGT05Fb0NrOXgwSnRrRnNZdzF0aVNoQXRoVlVWV21iblRnWVB6cHZXenJ0NWs?oc=5"
-      },
-      "published": "2026-12-17T22:23:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.21382726851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
+        "operational-disruption"
+      ],
+      "possibleDuplicateIds": [
+        "a8a5d53c99bcaf7526643f7d"
       ],
       "similarHeadlineIds": [
-        "f379cea3da0bd4f44f050152"
+        "a8a5d53c99bcaf7526643f7d"
       ]
     },
     {
-      "id": "b690466533acac9e2f0e3972",
-      "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks - CNN",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA?oc=5",
-      "source": "CNN",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA?oc=5"
-      },
-      "published": "2026-12-17T22:23:24.000Z",
+      "id": "946b8bb3eb96862f4c1a8c38",
+      "title": "Ukraine strikes 40 Russian sites in 50 days, NYT reports - Operativ Məlumat Mərkəzi",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWVHR1VoUzc1NzA3MC1vZFRhRkY3Q1ZMNENqN2pPS1JySjNCS0ktS21jc01Oci1BemR3eEMtTTBiV2xEYklhek5HaGN2SkQ2TkU1WWo4NHpBNlM2NFE5TklxXzZqc3hwTl9pY2VnZTYxYi1DZGNPS210a09tVlRxVWZSZWcwU2xPSXJYcDJNendmQmpYakE?oc=5",
+      "source": "Operativ Məlumat Mərkəzi",
+      "published": "2026-11-28T13:13:38.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -332,31 +404,61 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.21382726851852,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "f379cea3da0bd4f44f050152",
-      "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks - Yahoo News UK",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVFuWWJwaVlrUWowOHBWb3hUUjhhRU9SR2xLY0tvMzh6TDU0SjlUY3B2V3hGQWdEMHE3REJ4RnBlOFY3eC16Q0Vfa1VCVm9TZEdiZXVhYmxWUV9SZmFqMkN1Xzg1UU5ieFVwb2U2TnlYVmx3dldYdTlaWVlDZ2R2QjNaY2k4YjQ?oc=5",
-      "source": "Yahoo News UK",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVFuWWJwaVlrUWowOHBWb3hUUjhhRU9SR2xLY0tvMzh6TDU0SjlUY3B2V3hGQWdEMHE3REJ4RnBlOFY3eC16Q0Vfa1VCVm9TZEdiZXVhYmxWUV9SZmFqMkN1Xzg1UU5ieFVwb2U2TnlYVmx3dldYdTlaWVlDZ2R2QjNaY2k4YjQ?oc=5"
+      "id": "2966add454cd50c4f89f4ac7",
+      "title": "Death toll in Russian strike on Nizhyn business rises to seven - Новини про права людини",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT05waW5hSUc4X0t2dW0wS21hUkZ0bm9TVm1ocEg0TThRRVVVSGIzRlNYZmppWUJiNHRjSkp6VlUzNU9pUEJBa2VTSnZTTmt5dy03ckJLNjdzN2locFNmYVdtZUdXb2NIWi1xY2hNMHd3UjI1VURmMkdMSFlUUFJKVTdWY3Eyc09jcWlJRVJWNF9uQ2ZmVmJ5Qg?oc=5",
+      "source": "Новини про права людини",
+      "sourceHome": "https://zmina.info",
+      "published": "2026-11-28T13:12:56+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "zmina.info",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
       },
-      "published": "2026-12-17T22:23:24.000Z",
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "421a2fa172f757ed817c065d",
+      "title": "‘Is Ghana’s internet banking system down?’ – Users report widespread bank app and digital payment service disruptions - MyJoyOnline",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXVJTGpRT3lUVExWWG1KWVZ0aXRMT0RDZHRRb2FBZGRFX3VsbnY4M2VGV05rSGcxV28xbTRnNFNFdlZLR2t5bVU4U1lqVDNJNXFYeUEyUnQ0c19jT3R0NEE1S0hxd1B6dzJCTEpYejVHUlU0bXp3NG43dXh4Ty0xbFoyTmlBNHJSUHZ6NzhWQ3R3RXN2a1hJTWh6Mm5tUVhLMnRXRTN1MjVxLVk1QS1jUFJac1RiZ09WejVKQ0ZpX0tGVzNqS24xcHRoaEZGZk1Hb2tLZ2tUcw?oc=5",
+      "source": "MyJoyOnline",
+      "published": "2026-11-28T13:10:52.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -373,34 +475,25 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.21382726851852,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "66b8d9ea82a4c3afbd6b35fe"
+        "operational-disruption"
       ]
     },
     {
-      "id": "6fae78ce544912bdae991e7b",
-      "title": "Mercor Confirms Cyberattack Prompted Customers to Pause Projects: how 7 outlets framed it - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWnZMQ0d0Sno2MmlXZnFXc2lxRXNXT0VTdEdRY2FMWnl6cFlVaDFMZ3hEdEh3Unc0R0Faa09VdmMwYS1wTGFPSkVXRkdGbW0zb0FvMFRtZGJhcy1zdlZ5WVp3RU1RTHJsZkxtRUVaY0ZCY0IzNERMTW5vWWpacnBpRUQ1YU9SVFluUHBDVFZpTVVTOHFqRXNPd24wSi1PeXFMQ0VZYjVhQVlUT29qTTB3UkNfSmtybHp0Zi1tOHdNVXZreXEyU3ROZVd0VmN5bTM5LTVmVw?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWnZMQ0d0Sno2MmlXZnFXc2lxRXNXT0VTdEdRY2FMWnl6cFlVaDFMZ3hEdEh3Unc0R0Faa09VdmMwYS1wTGFPSkVXRkdGbW0zb0FvMFRtZGJhcy1zdlZ5WVp3RU1RTHJsZkxtRUVaY0ZCY0IzNERMTW5vWWpacnBpRUQ1YU9SVFluUHBDVFZpTVVTOHFqRXNPd24wSi1PeXFMQ0VZYjVhQVlUT29qTTB3UkNfSmtybHp0Zi1tOHdNVXZreXEyU3ROZVd0VmN5bTM5LTVmVw?oc=5"
-      },
-      "published": "2026-12-17T22:21:44.000Z",
+      "id": "50af20d7424a6118412c1fd2",
+      "title": "Ukraine Strikes Force Russia to Arm Private Security Groups - Peradaban.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Q21pd1FTQ1dFTTZUazZQNGtaemtZMFRjNm01Q19rVVBJQ3I4UThuNGV2R1k2d3JDb0lheGZaY19OV0FBVnNKRDBpZnp6eGtoV2RZcFpZeXN1VTRVeVJmU2RKNFlHTmQ2VWUzSzAwT0E?oc=5",
+      "source": "Peradaban.id",
+      "published": "2026-11-28T12:50:47.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -417,31 +510,25 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.211512453703705,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "f8a2c0362e001fbf6041b216",
-      "title": "Tanker Lilac Sinks After Attack Near Djibouti Coast - Limapagi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fQXZleXZ0VDVxQ3VqZHpUbUNzaVVGS3p2WVpsN1lfR0VnN1BJcE5mYkVMVTRFdEY1M3ZKcWhQdWZDMFFHWWtPdkRGUEFRbEZzOXBzLVZWeTR4U0JLbTFtMzV3bzMyZ3JDdDlhYjdR?oc=5",
-      "source": "Limapagi",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fQXZleXZ0VDVxQ3VqZHpUbUNzaVVGS3p2WVpsN1lfR0VnN1BJcE5mYkVMVTRFdEY1M3ZKcWhQdWZDMFFHWWtPdkRGUEFRbEZzOXBzLVZWeTR4U0JLbTFtMzV3bzMyZ3JDdDlhYjdR?oc=5"
-      },
-      "published": "2026-12-17T22:06:00.000Z",
+      "id": "c8e4f9e0651f02db5d135996",
+      "title": "Ukraine Strikes Force Russia to Expand Private Defences - bsinews.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LZnJIQ3ZyQVVPTnNOU1kwbzFDekxiNkhKeHJtaF9ybS1HZnZyOUtRalEyLW9NbEJiTkZTbHdRWWVDNmxYamRlQXpBc1U2NVJubVdMbnpGYmdGcHgxa3FybnpWUmFJMDFxaWptelhR?oc=5",
+      "source": "bsinews.id",
+      "published": "2026-11-28T12:46:45.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -458,31 +545,32 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.189660601851854,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "001e5aece28896577c102d8f",
-      "title": "U.S. states declare cyber emergencies as AI attacks hit services - Ticker News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVI5NHppUU05Yi1CMWFKZ3hqZjZxRTUwRGwzMzJ3VE5PX3ktb0daWlRnZkJscHMyazdtZ2tqWF9WQ1ZJVVBrQXA4Ylc5cFkwb3RwMUZwSFVjRmcwd2ZRWUd5djJiZ2c5bGdnejhfWkRUNFRTSDM0VHF0ZFBXVENqZGxEdjR5SFZ4Q1J6eW1ocw?oc=5",
-      "source": "Ticker News",
+      "id": "5f0ddb422581cef983b152bb",
+      "title": "How a Houthi Blockade in the Red Sea Tightens Iran’s Grip on Global Energy Supplies - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5",
+      "source": "EnergyNow.com",
+      "sourceHome": "https://energynow.com",
+      "published": "2026-11-28T12:37:52+00:00",
+      "query": "global port strike disruption",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVI5NHppUU05Yi1CMWFKZ3hqZjZxRTUwRGwzMzJ3VE5PX3ktb0daWlRnZkJscHMyazdtZ2tqWF9WQ1ZJVVBrQXA4Ylc5cFkwb3RwMUZwSFVjRmcwd2ZRWUd5djJiZ2c5bGdnejhfWkRUNFRTSDM0VHF0ZFBXVENqZGxEdjR5SFZ4Q1J6eW1ocw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5"
       },
-      "published": "2026-12-17T21:17:32.000Z",
-      "query": "global-127",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -492,337 +580,33 @@
         "score": null,
         "domain": "news.google.com",
         "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
+        "declaredPublisherDomain": "energynow.com",
+        "declaredPublisherType": "unrated",
         "declaredPublisherScore": null,
         "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.122345787037036,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "0e734a422a60ad95d4901d0e",
-      "title": "Canada Just Urged Citizens To Prepare For Cyberattacks — Here’s The Emergency Checklist Americans Can Follow, Too - Yahoo News New Zealand",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObDFDMWFaTHR6MWxqM1NPV0U2eG12RXZteUlVQnljdGo3RHBHcW9Ia09ick1uNEhyXzJ1aEU1bGJRTnRsNW43cWRnNWxod3lrSUxHeS1vbWRXYUVYVnluZW45Ylk0bEtUTTlwU2lkbjlWVE9xSVRNdjNkbXVKNnBRWg?oc=5",
-      "source": "Yahoo News New Zealand",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObDFDMWFaTHR6MWxqM1NPV0U2eG12RXZteUlVQnljdGo3RHBHcW9Ia09ick1uNEhyXzJ1aEU1bGJRTnRsNW43cWRnNWxod3lrSUxHeS1vbWRXYUVYVnluZW45Ylk0bEtUTTlwU2lkbjlWVE9xSVRNdjNkbXVKNnBRWg?oc=5"
-      },
-      "published": "2026-12-17T21:00:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.099151342592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "39debea7ee6b1f43a409d4ce"
-      ]
-    },
-    {
-      "id": "39debea7ee6b1f43a409d4ce",
-      "title": "Canada Just Urged Citizens To Prepare For Cyberattacks — Here’s The Emergency Checklist Americans Can Follow, Too - Yahoo News Canada",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXI1REFEX1ZmblZrWDVaMDhzX1RjQWVSY1RINGJBalhtYVpJT2x1VzI3bXlwd1hXbEU2WmVRQmZaNXlCckR0QUdLd1dpbHZNU0RLVmJHTXc3TXpjU0NDc0hRRWpJaGdPUlRUakQ1TDdkLTRMdDAxUmpjMEtDLVFubA?oc=5",
-      "source": "Yahoo News Canada",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXI1REFEX1ZmblZrWDVaMDhzX1RjQWVSY1RINGJBalhtYVpJT2x1VzI3bXlwd1hXbEU2WmVRQmZaNXlCckR0QUdLd1dpbHZNU0RLVmJHTXc3TXpjU0NDc0hRRWpJaGdPUlRUakQ1TDdkLTRMdDAxUmpjMEtDLVFubA?oc=5"
-      },
-      "published": "2026-12-17T21:00:50.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.099151342592592,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "0e734a422a60ad95d4901d0e"
-      ]
-    },
-    {
-      "id": "7737aa3011dbbf80fa3b4f9d",
-      "title": "Britain Escalating Covert Ops. and Cyber Attacks Aimed at Destabilising Russia and Destroying Its Infrastructure - Military Watch Magazine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVhVOWJqV09EWjlZR09iY1F2VzJYN3V4VnA1Ty1fbEJpUllyUTVGR2dkbFJTckFHU1NEVy1ZS09BbGprUjduVzRKQ0RYWHdDcTRwYWE0d1EyZlVqNlNBTEpTNG1RWUZaQkFOVEhrR3FCbk9vZWQ1NkNFckwtQlc0ZFR6YV9BMnRsODlkSmtJQWtFMnJyREZWZGw0NGFGRl80eHRycm1saUVBQQ?oc=5",
-      "source": "Military Watch Magazine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVhVOWJqV09EWjlZR09iY1F2VzJYN3V4VnA1Ty1fbEJpUllyUTVGR2dkbFJTckFHU1NEVy1ZS09BbGprUjduVzRKQ0RYWHdDcTRwYWE0d1EyZlVqNlNBTEpTNG1RWUZaQkFOVEhrR3FCbk9vZWQ1NkNFckwtQlc0ZFR6YV9BMnRsODlkSmtJQWtFMnJyREZWZGw0NGFGRl80eHRycm1saUVBQQ?oc=5"
-      },
-      "published": "2026-12-17T20:46:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.078549490740741,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "efa3ed92fbd0c663908c7f07",
-      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T20:39:15.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.069174490740741,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "e499a20ef3a406092b269fc1",
-      "title": "中东地区发生一系列油轮袭击事件后，油价飙升。 - Vietnam.vn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1ZzUC1ROGJYREJxTnhoMW4xWEdxUkktWGVCeUpQRkNWNGVHdXN0NzV3bm5hbzhxRkk0N2hLTnVudzZwQ1YtVTk5UlZybmtFU2VvY25sUldtY3VHdHRFbldfdzgwNm1uODk2dzd0dXJfXzhHYVI5U0dnb1IxSEFySE5Vc19KZXlLSktVSkZ6TGRHNVpTaVFZ?oc=5",
-      "source": "Vietnam.vn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1ZzUC1ROGJYREJxTnhoMW4xWEdxUkktWGVCeUpQRkNWNGVHdXN0NzV3bm5hbzhxRkk0N2hLTnVudzZwQ1YtVTk5UlZybmtFU2VvY25sUldtY3VHdHRFbldfdzgwNm1uODk2dzd0dXJfXzhHYVI5U0dnb1IxSEFySE5Vc19KZXlLSktVSkZ6TGRHNVpTaVFZ?oc=5"
-      },
-      "published": "2026-12-17T19:56:07.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 4.009267083333334,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "c11fa8b4c0b4d7b36d50688b",
-      "title": "Iran attacks most tankers in single day since start of war - Al Jazeera",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
-      "source": "Al Jazeera",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5"
-      },
-      "published": "2026-12-17T19:48:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 3.998665231481482,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "91a02f0e6709ee0c95df19b8",
-        "f356e1c18873047cb7c961ce"
-      ]
-    },
-    {
-      "id": "f356e1c18873047cb7c961ce",
-      "title": "Iran attacks most tankers in single day since start of war",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-17T19:44:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 29,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 3.992646712962962,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "similarHeadlineIds": [
-        "91a02f0e6709ee0c95df19b8",
-        "c11fa8b4c0b4d7b36d50688b"
-      ]
-    },
-    {
-      "id": "a43f5d4ed14dc64a2ecc3ed1",
-      "title": "Tanker Sinks Off Djibouti After Attack Leaves Seven Missing - Demokratis.co.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CdWR1UmlrS3pyWldtamwyS0FRcFBaSnIwcUo1VzB1c01MdERLWnhMaWczOG1UNGlhNzdHdUtieDZobFhnYlB1SkFYT2FZeWk4RHJwbWVrQUt2OWhkTFBJQzJodmFIT2s?oc=5",
+      "id": "52fa258b4c807c87552df3d5",
+      "title": "Ukraine Strikes Kerch Bridge, Disrupting Crimea Supply Routes - Demokratis.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40Y3ZQUnZ3VUpqTVBkeWkxWVZqc0k0V1MxSkdhdWVOOWVod25FZkdjZkFCZ2MwaFN2RnF4cU04UnVDVjBpSFM2MzQ4Q2sxT21iMVUtMDBjS0hwRDRaM0h2SnNFdTRFdw?oc=5",
       "source": "Demokratis.co.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CdWR1UmlrS3pyWldtamwyS0FRcFBaSnIwcUo1VzB1c01MdERLWnhMaWczOG1UNGlhNzdHdUtieDZobFhnYlB1SkFYT2FZeWk4RHJwbWVrQUt2OWhkTFBJQzJodmFIT2s?oc=5"
-      },
-      "published": "2026-12-17T19:05:00.000Z",
-      "query": "global-127",
+      "sourceHome": "https://demokratis.co.id",
+      "published": "2026-11-28T12:25:41+00:00",
+      "query": "Ukraine infrastructure disruption",
       "aliasIds": [],
-      "score": 29,
+      "score": 30,
       "priority": "P3",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -832,21 +616,161 @@
         "score": null,
         "domain": "news.google.com",
         "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
+        "declaredPublisherDomain": "demokratis.co.id",
+        "declaredPublisherType": "unrated",
         "declaredPublisherScore": null,
         "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 3.938271712962962,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "4253bfb563d0e12a792ebee1",
+      "title": "More than 6,000 customers lose power after Russian strike on Odesa energy infrastructure - The New Voice of Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEdONzVCd054VFRlWXZtQWpYMXRfTGt1ZlZsVF9CVktDRXl4ZFBMWEx2cUg1aUQzelFiTlJHRWRWekdsSl9fcDRPUWs5enoyMXZQZnBPREVLM2dtRkcyNlg3ZDBXZUhSWWJVUFlHek5HYVFubUtaLTU0QWNpNVZpdHZ6eE9VSGh1OTBnaHVWUGxCZml4cFYyVUctaV9qNU9xSU5pQTlLdVZaRUJaQ3k4TmV5YmZvX09qVVZiUldSMmlza2PSAbgBQVVfeXFMT3IyQm1yZlQzTFNqakV2S2VVNVducUtFcnZrWjNqc1VkdDJ5b3Y5VWFsS0pJOGl1ZVlReWFGTjdxUGtELWloSTY0U2JQVU1odXd6QjgwOVFzNFFlWnVoN0ZSQk1JQk15aGd1N1JZR3I0NmpmdG9WM3JtbThYRkVYeklVVXljQmNWSi1jZ0E4NENwTTNTaUtla3dmejZHN3Nyd2xLUTBOdWhCdm9JWWFzN1p5MTlCU2hnVg?oc=5",
+      "source": "The New Voice of Ukraine",
+      "sourceHome": "https://english.nv.ua",
+      "published": "2026-11-28T12:21:00+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "english.nv.ua",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "crossLanguageReviewIds": [
+        "439f2e6e60d5a8c63b8a0f37",
+        "4007f36266595b926e6a75f8",
+        "303c4489d9a26b785c1e60e2",
+        "3f768dcf7ab991ba96cf825c",
+        "bc86702c40fb361473c8815e",
+        "1f8c40af6f8849703123a3ec",
+        "53d8ef3304ea6c7ae55c5e60",
+        "e1aef05d975cfff77799b3fd",
+        "92b694c5e8a9b551f69b72be",
+        "dd9aa19ac08732f3a94519cf",
+        "c6c405f0621d36b3f9d31bc3",
+        "1acf2efa65afae4466d0ab5c",
+        "3b04e50ca1f0ac3725268490",
+        "8f0cd012a561cb6b883779f2",
+        "0659951d37f10aa984d85614",
+        "35781133f28b7cf304e80798",
+        "e77e6c9a7c56a97c3fb3ac9e",
+        "4732e34ca7589eacbd833993",
+        "933cb7bbb31de26b1012551c",
+        "c646c6bd62385c506412b4ed",
+        "de7ef472b446c49b824746c6",
+        "4dfbacccbb6396c1c3608810",
+        "fb27de1bfe8f88b037985b57",
+        "72361c7c4979cc9bb51d9728",
+        "1818c0cbdb23932fed179fed",
+        "26dc3f026899d7089d3765a1",
+        "6f00aaff1a4b2da9c6f7f90d",
+        "66a3f07ec656d91b95ec672b",
+        "ad0fbe331ee6bb31657c1ec1",
+        "ab95b4364cb543700cb8d898"
+      ]
+    },
+    {
+      "id": "e699780e2643f54dae704068",
+      "title": "Critical infrastructure facility hit in Kyiv, mayor reports possible power and water supply disruptions - Українська правда",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ScU9FTGlNd3R0ZTZUaFVUUzdhM3N3ekphZUthN29DYjVDOXdpdldtLVF3UldsazV2UVNETFFlRjdnUW1qMVhDVjBzeUlvMnI1ZXVQZVlheGlzTVZhcl9maWhaeFPSAXBBVV95cUxPY2VHcTY1aVdCakg5bDlJYmh4Nk9Ec2V4b0M4djJRalo1SkJJVmIxelN1QXd3VU80WU9IellzNzlXUHFZZkZPWF9JNlJ1aF9waVhDSWs0SnNFYUwzWGZUV3VBdVNCY3JEWVlMdkY3d3RI?oc=5",
+      "source": "Українська правда",
+      "sourceHome": "https://www.pravda.com.ua",
+      "published": "2026-11-28T12:06:00+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "www.pravda.com.ua",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "5eefddde0fee8a82d5ac24b1",
+      "title": "Zelensky limits reporting on Russian strike damage to critical infrastructure - France 24",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU1I4ejB5QVp2LXE5RF9KVGlYQXh1LXdsV3F3NWZIMll5UjRtMFM1b3JGcmVjUjZaY2VnbkFXbkhmMFVJeWc4bDA0NGMwcTBObENVZ01ZVjJSemJKYzl5NHEtVXAzdlVvVG9hV2FSWjhoOEI0Nld3QVZ2TUFXS0RnTFhpZFBFanhBc3Zhb1RfZTJzYVdFYmtHckFvNURFeGNTZlNpRVR6Q1dnTXczY0dsTTNXZjlXVUFZTk5NaXJVOTQtQ25SMkRzb3hyQmV4YllQdjJ3?oc=5",
+      "source": "France 24",
+      "sourceHome": "https://www.france24.com",
+      "published": "2026-11-28T07:12:00+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "www.france24.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ]
     }
   ]
