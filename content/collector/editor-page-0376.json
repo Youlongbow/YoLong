@@ -1,23 +1,24 @@
 {
-  "collectionRunId": "51792629953",
+  "collectionRunId": "51838116915",
   "trialId": null,
-  "collectionObservedAt": "2026-12-25T13:33:33.118868+00:00",
+  "collectionObservedAt": "2026-12-25T19:45:23.260416+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-25T17:26:54.701Z",
+  "generated": "2026-12-25T19:50:19.057Z",
   "page": 376,
-  "pages": 2454,
+  "pages": 2473,
   "queue": [
     {
-      "id": "9fabbd8914815456bb63c859",
-      "title": "3 killed, several injured in blast on KP's Bannu-Miranshah Road",
-      "discoveryUrl": "https://www.dawn.com/news/2048545/3-killed-several-injured-in-blast-on-kps-bannu-miranshah-road",
-      "source": "DAWN",
+      "id": "9c9aece7cd4817eb88a18b45",
+      "title": "Barrick Mining Team to Visit Pakistan for Reko Diq Security Talks - Times of Islamabad",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLU9KbVA5dUgtNkdtUjJIRlZ2VjE2TFB2ZzRyRVlrZjRnRFpTTW1Yejh6THBENUREaUsxMjI1WkJFVGJNX25nbmxjV0dkblViLXFRY2o2NDJkU3NyX1BXeVRSbU5GSUc2R3dsMXk3bEwwamhiM2ZHTkNwdHVpdVo0YmwtbXNwZVZPbG4yOU5GS1BoUm50UmVvWTQ2LThCcmJHU2lRR1ZZWkRWZw?oc=5",
+      "source": "Times of Islamabad",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048545/3-killed-several-injured-in-blast-on-kps-bannu-miranshah-road",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLU9KbVA5dUgtNkdtUjJIRlZ2VjE2TFB2ZzRyRVlrZjRnRFpTTW1Yejh6THBENUREaUsxMjI1WkJFVGJNX25nbmxjV0dkblViLXFRY2o2NDJkU3NyX1BXeVRSbU5GSUc2R3dsMXk3bEwwamhiM2ZHTkNwdHVpdVo0YmwtbXNwZVZPbG4yOU5GS1BoUm50UmVvWTQ2LThCcmJHU2lRR1ZZWkRWZw?oc=5"
       },
-      "published": "2026-12-02T14:19:20.000Z",
+      "published": "2026-12-18T14:29:43.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 31,
@@ -26,38 +27,81 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 0,
+        "impact": 10,
+        "timeliness": 5.5559337499999994,
+        "focus": 15,
+        "sourceReliability": null
+      },
+      "signals": [
+        "priority-project",
+        "industry"
+      ]
+    },
+    {
+      "id": "073201c59ca43093fccdade5",
+      "title": "Iran Expands Tanker Attacks Across Strait of Hormuz - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvUWxTOUp2LWVvdU1lekxNSHkxUVctS1NEczJsNy14WFllQU9QLU52ekZzaWZLUlRvSUJLLWpfQXliYW00OHo0bkxJZ1VIVVU3eW15WHVweVc4b0VDS2s4WHdWRmMxU2VC?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvUWxTOUp2LWVvdU1lekxNSHkxUVctS1NEczJsNy14WFllQU9QLU52ekZzaWZLUlRvSUJLLWpfQXliYW00OHo0bkxJZ1VIVVU3eW15WHVweVc4b0VDS2s4WHdWRmMxU2VC?oc=5"
+      },
+      "published": "2026-12-18T14:12:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 5.531674490740741,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
         "violent-incident"
       ]
     },
     {
-      "id": "0cd5245904f02a456af16752",
-      "title": "Two children among 3 killed in IED blast on KP's Bannu-Miranshah Road",
-      "discoveryUrl": "https://www.dawn.com/news/2048545/two-children-among-3-killed-in-ied-blast-on-kps-bannu-miranshah-road",
-      "source": "DAWN",
+      "id": "4f9ff22664eace6c18d6fc11",
+      "title": "Houthi attacks threaten Saudi Arabia’s Vision 2030 economic ambitions - Daily Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVMtaWVWdEttOEpPUWFXaW5hT2d0TG5pNFRZYzMwbkVkMkQ5QURaY0h1NTdsOGZvZFVLVTBoRV92Y3FBajgxYUJJREZacHFMNTl3cHZBeXRiNzhPczItcG9TUk9HMzlSYm9KVEZjNmtJeEczb1ZsV3hSMEdDZUJHT2YzU1doZjYwR0VQV0lfMzZMMjhXbnBjNXpkUjlPbnV3dXVCMDBn?oc=5",
+      "source": "Daily Times",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048545/two-children-among-3-killed-in-ied-blast-on-kps-bannu-miranshah-road",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVMtaWVWdEttOEpPUWFXaW5hT2d0TG5pNFRZYzMwbkVkMkQ5QURaY0h1NTdsOGZvZFVLVTBoRV92Y3FBajgxYUJJREZacHFMNTl3cHZBeXRiNzhPczItcG9TUk9HMzlSYm9KVEZjNmtJeEczb1ZsV3hSMEdDZUJHT2YzU1doZjYwR0VQV0lfMzZMMjhXbnBjNXpkUjlPbnV3dXVCMDBn?oc=5"
       },
-      "published": "2026-12-02T12:08:56.000Z",
+      "published": "2026-12-18T14:07:15.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 31,
@@ -66,38 +110,39 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 5.5247300462962965,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
         "violent-incident"
       ]
     },
     {
-      "id": "3749efe2f400fd2b3995327b",
-      "title": "16 terrorists killed in multiple Balochistan IBOs over past 3 days: ISPR",
-      "discoveryUrl": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
-      "source": "DAWN",
+      "id": "25430835c468784f374f245c",
+      "title": "Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026 - ReliefWeb",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEh3d2N2Qk83RTZUTEtYWE9EMHFoWi1ZdEVoamlDMWVOSkJ3TGFDMk81OVdqRURzZWplS2V4WGxONERCTVZ6QlF6UWNwQ0pGR1EwQjNkMlQ1WnBFWHlwWEp3cnlZd2Z1elhxQUt0MGt0SUpHRXJ1NWpZbFdETlVuTEJac3pzNXVEd3FibGRDY2J2TjV4QlRWS3RMVEI?oc=5",
+      "source": "ReliefWeb",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048526/16-terrorists-killed-in-multiple-balochistan-ibos-over-past-3-days-ispr",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEh3d2N2Qk83RTZUTEtYWE9EMHFoWi1ZdEVoamlDMWVOSkJ3TGFDMk81OVdqRURzZWplS2V4WGxONERCTVZ6QlF6UWNwQ0pGR1EwQjNkMlQ1WnBFWHlwWEp3cnlZd2Z1elhxQUt0MGt0SUpHRXJ1NWpZbFdETlVuTEJac3pzNXVEd3FibGRDY2J2TjV4QlRWS3RMVEI?oc=5"
       },
-      "published": "2026-12-02T07:30:26.000Z",
+      "published": "2026-12-18T13:56:26.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 31,
@@ -106,38 +151,39 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0,
+        "timeliness": 5.509706898148147,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
         "violent-incident"
       ]
     },
     {
-      "id": "bb468fbf8015f65f442c639e",
-      "title": "UN chief calls attack on Iran ‘miscalculation’",
-      "discoveryUrl": "https://www.dawn.com/news/2048460/un-chief-calls-attack-on-iran-miscalculation",
-      "source": "DAWN",
+      "id": "7bd3ae1d49487807332b784a",
+      "title": "Iran orders military to break US naval blockade, threatens to strike American warships - World Israel News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzM1Z1BmMEl1QnJ4Y2lSNXBvWkVvY2Q2R2R5UTk1SkxsLVJPbnozX1J2SWZ1ZnhBbXVSLXAzVUIzMHZPbjZiS0gySmNRV1lKNnIxM2M0YkE5RzFSeFhwUW1YQ1Q1aU1ESW5fcmp6WXpFYlZ2N2k4Y3dXMFlZSzdCODhBS21ZSHc1ZmtOTEl1SWdZNmFfVDh2U2FJMWt6WWdKcXRvSFluTV9EeXZsUUpZRXJpWTnSAboBQVVfeXFMT3hUaktZd2xZMU1oUU9mLTlmbWt6LWswLWJUZ3F2T2ZIU3g0enZZeHFmczNNNE5ZdjZCMmJtRzNUQjJUNlJrVkFud3pqcElXdkQ5R3Zob3d2dWpJY0hMOTJWR1MzbWpoa09Ybl9CZzctNEJITEtzVDFvVkZscGNwSFk0N0NFU2p6TkIwNDhIemVyTWJQWVJxcWxPdVBqRzJNdHRfcW9TdzY5cE1raDdDTkI1dl9yNUs5NnRB?oc=5",
+      "source": "World Israel News",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048460/un-chief-calls-attack-on-iran-miscalculation",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzM1Z1BmMEl1QnJ4Y2lSNXBvWkVvY2Q2R2R5UTk1SkxsLVJPbnozX1J2SWZ1ZnhBbXVSLXAzVUIzMHZPbjZiS0gySmNRV1lKNnIxM2M0YkE5RzFSeFhwUW1YQ1Q1aU1ESW5fcmp6WXpFYlZ2N2k4Y3dXMFlZSzdCODhBS21ZSHc1ZmtOTEl1SWdZNmFfVDh2U2FJMWt6WWdKcXRvSFluTV9EeXZsUUpZRXJpWTnSAboBQVVfeXFMT3hUaktZd2xZMU1oUU9mLTlmbWt6LWswLWJUZ3F2T2ZIU3g0enZZeHFmczNNNE5ZdjZCMmJtRzNUQjJUNlJrVkFud3pqcElXdkQ5R3Zob3d2dWpJY0hMOTJWR1MzbWpoa09Ybl9CZzctNEJITEtzVDFvVkZscGNwSFk0N0NFU2p6TkIwNDhIemVyTWJQWVJxcWxPdVBqRzJNdHRfcW9TdzY5cE1raDdDTkI1dl9yNUs5NnRB?oc=5"
       },
-      "published": "2026-12-02T02:50:14.000Z",
+      "published": "2026-12-16T13:40:58.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 31,
@@ -146,38 +192,39 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.4882254166666655,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "e1982cb6c019e7ee386f1c68",
-      "title": "Six officials martyred in Washuk attack",
-      "discoveryUrl": "https://www.dawn.com/news/2048493/six-officials-martyred-in-washuk-attack",
-      "source": "DAWN",
+      "id": "2a68cf1c18abc8e3b2ac39b4",
+      "title": "Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
+      "source": "Al Jazeera",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048493/six-officials-martyred-in-washuk-attack",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5"
       },
-      "published": "2026-12-02T02:43:08.000Z",
+      "published": "2026-12-16T12:39:13.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 31,
@@ -186,85 +233,42 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.4024615277777777,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "27db213f2470fc1c1ca21a6d",
-      "title": "Israeli settler attacks on West Bank churches spark outcry",
-      "discoveryUrl": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
-      "source": "DAWN",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-02T01:44:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "possibleDuplicateIds": [
-        "275d4c68a507ffb6ca9457d8"
+        "operational-disruption"
       ],
       "similarHeadlineIds": [
-        "275d4c68a507ffb6ca9457d8"
+        "eb476a71e9ef695704d1a9b6"
       ]
     },
     {
-      "id": "150022a7141ed895152453fa",
-      "title": "Pakistan sees 12pc decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
-      "discoveryUrl": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
-      "source": "DAWN",
-      "published": "2026-12-01T12:50:48.000Z",
-      "query": "global-127",
+      "id": "eb476a71e9ef695704d1a9b6",
+      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+      "source": "ALJAZEERA",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+        "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
         "method": "direct",
         "verified": false
       },
+      "published": "2026-12-16T12:36:18.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 31,
       "priority": "P3",
@@ -272,10 +276,10 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
@@ -283,50 +287,509 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.3984106018518538,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "2a68cf1c18abc8e3b2ac39b4"
+      ]
+    },
+    {
+      "id": "fc692f1f56d830d27b312f42",
+      "title": "Israeli strikes, gunfire kill 1 Palestinian, injure 2 others in Gaza - US Muslims",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVpnc0s1QVJ2MU5MQkFESlpLa2J6UENra25kUGw1NXRMTjh1WFk0RXgtZVE4VzFTNXlCVTB0djlfMXE0OEZ0NExLa09aZHV6R1o4WG1tb29QTkZHeVVMYXJWcnZrZE1PTFFVQzVOSnpxUl9Bbk1RYTA5dEhHQkJnbXRsOVFJSGxlclVKU1RuazVjT1NrcDEtUS12aEZlbW01NThCUWdVd9IBtwFBVV95cUxNWTIyVDdleTNMZ09wRG1tOFNObmhKS2dNa1VvbEQzLVhoZ0RXbDZfSmJibnNJS2xKSkQ3NXJGWHJudThQN1NXRHgwT1ZiSEpyOXVLUEF6T0tLZ3ZWMC1zMG55ZjRHbDJreHhOUTFkUzR0emJzbHNGYU1qandsY2NsRmh2Q2Z0aWMteGx5NF9yOENMTmppV3pieS01NFdpVmkwSFVkcFlKeUVLMHlrTldZaG9RREM3ekU?oc=5",
+      "source": "US Muslims",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVpnc0s1QVJ2MU5MQkFESlpLa2J6UENra25kUGw1NXRMTjh1WFk0RXgtZVE4VzFTNXlCVTB0djlfMXE0OEZ0NExLa09aZHV6R1o4WG1tb29QTkZHeVVMYXJWcnZrZE1PTFFVQzVOSnpxUl9Bbk1RYTA5dEhHQkJnbXRsOVFJSGxlclVKU1RuazVjT1NrcDEtUS12aEZlbW01NThCUWdVd9IBtwFBVV95cUxNWTIyVDdleTNMZ09wRG1tOFNObmhKS2dNa1VvbEQzLVhoZ0RXbDZfSmJibnNJS2xKSkQ3NXJGWHJudThQN1NXRHgwT1ZiSEpyOXVLUEF6T0tLZ3ZWMC1zMG55ZjRHbDJreHhOUTFkUzR0emJzbHNGYU1qandsY2NsRmh2Q2Z0aWMteGx5NF9yOENMTmppV3pieS01NFdpVmkwSFVkcFlKeUVLMHlrTldZaG9RREM3ekU?oc=5"
+      },
+      "published": "2026-12-16T12:24:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.381674490740739,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "aa4012511a503185d5a12f87",
+      "title": "BSP monitoring bank disruptions - ABS-CBN",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRlNTMHg0aWVNTDVnX19zeUs4UmRqR0dPajZoY2Vlb2xfOEhNZjFETEk3LWR1TU9lR0d3U3BFZDJITllZSzhIMkxPYkg1LXh2clZ5YlFfMzNpVHZZZlpETDAtVU1EV2JnMFFMeDJEVmVCM3MtRnFUTWdLYWRER1hCWXRjZmdZc0NObWZfLXRB?oc=5",
+      "source": "ABS-CBN",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRlNTMHg0aWVNTDVnX19zeUs4UmRqR0dPajZoY2Vlb2xfOEhNZjFETEk3LWR1TU9lR0d3U3BFZDJITllZSzhIMkxPYkg1LXh2clZ5YlFfMzNpVHZZZlpETDAtVU1EV2JnMFFMeDJEVmVCM3MtRnFUTWdLYWRER1hCWXRjZmdZc0NObWZfLXRB?oc=5"
+      },
+      "published": "2026-12-16T12:22:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.3792439351851833,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "e1b6a0e5bd4a7a13de41f9f1",
+      "title": "Russia says strike kills one in southwest - New Age BD",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQjhZREphZzhIZjFCM3RkbXhaZzRiUjJtck1IMGxUbUI4dWV3RVcwZDVvd3RXaGRxbDBoY3N6ZEpCZVVRNHdVQXlhT2VrTUpFLTI2ZmtIZEVhZlV3WDRGTl9UaThybjhReEpBU3V0dHY1UVVjRGczRVFmcEJnbzRyRmgtR19uTFBM?oc=5",
+      "source": "New Age BD",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQjhZREphZzhIZjFCM3RkbXhaZzRiUjJtck1IMGxUbUI4dWV3RVcwZDVvd3RXaGRxbDBoY3N6ZEpCZVVRNHdVQXlhT2VrTUpFLTI2ZmtIZEVhZlV3WDRGTl9UaThybjhReEpBU3V0dHY1UVVjRGczRVFmcEJnbzRyRmgtR19uTFBM?oc=5"
+      },
+      "published": "2026-12-16T12:12:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.3646606018518526,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "b4c55250c74810a461f2641e",
+      "title": "\"The order has been given\": Iran \"breaks\" the US blockade - Trump: I will strike Pickaxe, USS Lincoln was hit by 11 missiles - Bankingnews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNX3FaLTF5bGhEV0JManlRSnU2X1ZydEhQY0U3SFR1NmRGdEVpNXNVUnVVU2RGTjNxcUwtcWdtUURMT3YxM1E2VkdtdTNvcEpaemxEcHNNRmtzUm1FaG1VUzZyd0U4bVdaM2tFTTA0Nk5TaWl3b0tZMTFNeEw0RnZZSUZXQlVpRk1sd2MzUjJZOWtMVkJDZXhHaEZiQ05fTUt2OVdVM3R1NEdaaENTRWJFakphSTZzQlgxenVoc1lLUkhHMzJaWHc0NkJwVk5LUXIxVVBBdEtZdURuY3prRUZLdEZaN1ZhMnlETHZQdFJpc0tiQTBNUF9uNVo2MU5jdU52Q04xVkdtNGF0U2syb1RHbjFSazRCcmlf?oc=5",
+      "source": "Bankingnews",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNX3FaLTF5bGhEV0JManlRSnU2X1ZydEhQY0U3SFR1NmRGdEVpNXNVUnVVU2RGTjNxcUwtcWdtUURMT3YxM1E2VkdtdTNvcEpaemxEcHNNRmtzUm1FaG1VUzZyd0U4bVdaM2tFTTA0Nk5TaWl3b0tZMTFNeEw0RnZZSUZXQlVpRk1sd2MzUjJZOWtMVkJDZXhHaEZiQ05fTUt2OVdVM3R1NEdaaENTRWJFakphSTZzQlgxenVoc1lLUkhHMzJaWHc0NkJwVk5LUXIxVVBBdEtZdURuY3prRUZLdEZaN1ZhMnlETHZQdFJpc0tiQTBNUF9uNVo2MU5jdU52Q04xVkdtNGF0U2syb1RHbjFSazRCcmlf?oc=5"
+      },
+      "published": "2026-12-16T11:42:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.3235494907407421,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "possibleDuplicateIds": [
+        "90718703f1d2253328d17578"
+      ],
+      "similarHeadlineIds": [
+        "90718703f1d2253328d17578"
+      ]
+    },
+    {
+      "id": "daf81f4ee6da7b6a7fb78b4d",
+      "title": "Manipur CM Inspects Myanmar Border Fencing Amid Kuki Shutdown Protest - Deccan Chronicle",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVk4SjluMGJTSDJJSUkyRmxQVVdrbnpqbUxLamRSWUkzSTc3N0NfVzBsaXhaWk91UHhZRU9DVGVXM0tVc01iNTdYMWxXVlBwQnBBMk5URWoxVGFkY2tiQ2pTYUZ0YzlRcU5ya1AtQ0JfQjlxQlUycDNWQVZYbTNqdDZ4eEJfUkZCRnlzVGU4OGlPcDN5Zmt6R0R5ZlNMQmtMYVNmcTR3TjdUTWhHWHpSVWFDRjhTUHI3RF9PUkhVQ3lNVE5uWTBQN05YVk3SAdIBQVVfeXFMTVFieEhodzBzbEkwRzd4d1IzSE1Ec1cyLVpYWGtVbU43bm82VzBnSXF0cTBvMzZNMVZzV0RZRjNBcE8zcVpqOEYzVWo2Ykd4SF9NUkJNTzZLcHZuVmZDWGFBNUVJMHBlelN2YWtDTnljbHBvSUpvMnlJTTM4S2hsTTd0RW16MHJEaGZ2QnVUZWowWTJTam5QU0IzaF9xLTJzVUZZeTFrdFo0dTU5WjgtQ2ZSLWFpZTRFdmZnVk5GaVVxTTNtV1kzQVl5OWFfSVdFSm9R?oc=5",
+      "source": "Deccan Chronicle",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVk4SjluMGJTSDJJSUkyRmxQVVdrbnpqbUxLamRSWUkzSTc3N0NfVzBsaXhaWk91UHhZRU9DVGVXM0tVc01iNTdYMWxXVlBwQnBBMk5URWoxVGFkY2tiQ2pTYUZ0YzlRcU5ya1AtQ0JfQjlxQlUycDNWQVZYbTNqdDZ4eEJfUkZCRnlzVGU4OGlPcDN5Zmt6R0R5ZlNMQmtMYVNmcTR3TjdUTWhHWHpSVWFDRjhTUHI3RF9PUkhVQ3lNVE5uWTBQN05YVk3SAdIBQVVfeXFMTVFieEhodzBzbEkwRzd4d1IzSE1Ec1cyLVpYWGtVbU43bm82VzBnSXF0cTBvMzZNMVZzV0RZRjNBcE8zcVpqOEYzVWo2Ykd4SF9NUkJNTzZLcHZuVmZDWGFBNUVJMHBlelN2YWtDTnljbHBvSUpvMnlJTTM4S2hsTTd0RW16MHJEaGZ2QnVUZWowWTJTam5QU0IzaF9xLTJzVUZZeTFrdFo0dTU5WjgtQ2ZSLWFpZTRFdmZnVk5GaVVxTTNtV1kzQVl5OWFfSVdFSm9R?oc=5"
+      },
+      "published": "2026-12-16T11:38:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.3180633796296313,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "2dcc0062f33e57a9eec112fd",
+      "title": "Kyiv missile strike kills seven as Zelenskiy accuses Moscow of undermining peace - Plataforma Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeTFvTWotLVRfNjd2RUdJQm44TEdheHFncWJKc2l6VENWS2tJeGpCOHJSTmNHcEsxbnpiaDk2a2lrUEFzSnUyZlp4dlI1akp4M29xOUg1a0t3UnpOYnB4eXVqUzRCRHduY1FHSkJlbG9TR2lYSEhMZjMwM0preDR1Tkx4dmxrM2wxa01IRFk5UVpuQWl5d3VJRFpnYnFLTHcta0xqUUVCU0hIdGhxcGhGdWR1eVR5SjZrdHRsTmx4VkZqTUpWaGc?oc=5",
+      "source": "Plataforma Media",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeTFvTWotLVRfNjd2RUdJQm44TEdheHFncWJKc2l6VENWS2tJeGpCOHJSTmNHcEsxbnpiaDk2a2lrUEFzSnUyZlp4dlI1akp4M29xOUg1a0t3UnpOYnB4eXVqUzRCRHduY1FHSkJlbG9TR2lYSEhMZjMwM0preDR1Tkx4dmxrM2wxa01IRFk5UVpuQWl5d3VJRFpnYnFLTHcta0xqUUVCU0hIdGhxcGhGdWR1eVR5SjZrdHRsTmx4VkZqTUpWaGc?oc=5"
+      },
+      "published": "2026-12-16T11:22:55.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.296489305555557,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "b620fed1e09370d148e4a5ec",
+      "title": "What to Know About the U.S. Blockade of Cuba - The New York Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SU2NubUtTaFFUNW9xd2hIRk5OUDhZY3pFMmR2WjZYNmQzRk55T0ZaU0J0SEQ4aGthVkJrRXNoSVNzZnFiMTZlWmJWUFVqUUNtdzZlUGwwbU5xeldBT0lJODNBc0g0dmVNT2F1czJZYXhFWkhnbEFaQUE2VQ?oc=5",
+      "source": "The New York Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SU2NubUtTaFFUNW9xd2hIRk5OUDhZY3pFMmR2WjZYNmQzRk55T0ZaU0J0SEQ4aGthVkJrRXNoSVNzZnFiMTZlWmJWUFVqUUNtdzZlUGwwbU5xeldBT0lJODNBc0g0dmVNT2F1czJZYXhFWkhnbEFaQUE2VQ?oc=5"
+      },
+      "published": "2026-12-16T11:02:19.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.267878194444446,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "f250b44dfe82e0478c799ef5",
+      "title": "Goldman Sachs Expects Energy Investment Surge After Hormuz Disruption - PrimeXBT",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2N1VHlzQm52N2ZhTVhpUmdSWUV5T2VKTk9vRnJTWW1BbGpjaXBuQ0VRbFU1OU1va3QtVjdmcm0ydjZ3VlhIR0FIMVNNbzR5blp0RU5SZkxnaHdGc1ZfT0kxYmgyWnJabDN6TzEwaDVPNEUwVWhLZVFBZGFNcFJ5T1dlZUhVbnRiWnQxWjNPdU5aQks4WWc4LUxnYjk?oc=5",
+      "source": "PrimeXBT",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2N1VHlzQm52N2ZhTVhpUmdSWUV5T2VKTk9vRnJTWW1BbGpjaXBuQ0VRbFU1OU1va3QtVjdmcm0ydjZ3VlhIR0FIMVNNbzR5blp0RU5SZkxnaHdGc1ZfT0kxYmgyWnJabDN6TzEwaDVPNEUwVWhLZVFBZGFNcFJ5T1dlZUhVbnRiWnQxWjNPdU5aQks4WWc4LUxnYjk?oc=5"
+      },
+      "published": "2026-12-16T11:02:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.267831898148149,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "9fa843ddd99df4a40a53cd61",
+      "title": "Rappler. . Youth group launches petition for swift probe into Basti Roque’s death\n\nWATCH: Akbayan Youth launches a petition calling for a swift and independent investigation into the death of alleged hazing victim Nico Sebastian “Basti” Roque, in a demonstration at the University of the Philippines Diliman on Wednesday, December 16.\n\nClaire Lopez, the group’s national vice chairperson, also says they want Congress to amend the Anti-Hazing Act of 2018 by introducing a one-strike policy for frater",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaW4yeVhJMTVSUHozVGdHTF9kUmJYZnc4eHhadkg3Z1BiUGppVHM2TlNDckFYSzA5RXU0eGsxSHVpWXhTbXVGSlZPWU02VlIzMlNkTkpBN0h4UXNlQWR0TGwtbUZCWXZlUFBLQXEyTGpMU2hBcmQ0cWRPYzlOLVA4MnEtVWdKZ1p3UndoVmZNZWtYdS1UdEV5OUhSSTlFd0t6QWY4VmdaQmRZVU1tTUdyNE95aUVPbDJhUDF3Q0N6M1RJN1JNa2dZUmgwQUxHRmd3YmtpVURpR1dRLVY1?oc=5",
+      "source": "Facebook",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaW4yeVhJMTVSUHozVGdHTF9kUmJYZnc4eHhadkg3Z1BiUGppVHM2TlNDckFYSzA5RXU0eGsxSHVpWXhTbXVGSlZPWU02VlIzMlNkTkpBN0h4UXNlQWR0TGwtbUZCWXZlUFBLQXEyTGpMU2hBcmQ0cWRPYzlOLVA4MnEtVWdKZ1p3UndoVmZNZWtYdS1UdEV5OUhSSTlFd0t6QWY4VmdaQmRZVU1tTUdyNE95aUVPbDJhUDF3Q0N6M1RJN1JNa2dZUmgwQUxHRmd3YmtpVURpR1dRLVY1?oc=5"
+      },
+      "published": "2026-12-16T10:54:49.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.257461527777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "6b0bccf67f11024c3e889673",
+      "title": "Goldman Sachs Sees Energy Investment Rising After Hormuz Disruption - www.tokenpost.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40cWthLUhmTHlnaU1QRWNkNWJUWjhiekNVQkJzbjRTYXNyYkNtalVwRVpEUjVSa3VJZ3VvWXN4Y3JxZWlLRm53aXRWRVduMFU2dXNJaW9xVjI?oc=5",
+      "source": "www.tokenpost.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40cWthLUhmTHlnaU1QRWNkNWJUWjhiekNVQkJzbjRTYXNyYkNtalVwRVpEUjVSa3VJZ3VvWXN4Y3JxZWlLRm53aXRWRVduMFU2dXNJaW9xVjI?oc=5"
+      },
+      "published": "2026-12-16T10:38:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.2349846759259258,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "e80ff29e429717f8b16cdbea",
+      "title": "Ukraine Says Kyiv Death Toll Hits Seven After Russian Ballistic Strike - The Defense Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96enRObDFOX0JRX0dQZWw2Y0VJRHk3OTMwT3lKVE83RnJ4RXluZEVpUnQtM1UwZEF2bXJubF9za3FJRUowSldXN2ZQN1h5bzV3anJsTExpcEVRcVBNWVJFWnQwemcyT1hKdzhFZGRPeE5Tb2UyUjlz?oc=5",
+      "source": "The Defense Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96enRObDFOX0JRX0dQZWw2Y0VJRHk3OTMwT3lKVE83RnJ4RXluZEVpUnQtM1UwZEF2bXJubF9za3FJRUowSldXN2ZQN1h5bzV3anJsTExpcEVRcVBNWVJFWnQwemcyT1hKdzhFZGRPeE5Tb2UyUjlz?oc=5"
+      },
+      "published": "2026-12-16T10:29:14.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 31,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.2219291203703726,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
       ],
       "crossLanguageReviewIds": [
-        "03ff2696a8451f1b1d1179e6",
-        "34287a73fd432367207375c7",
-        "3ae60a5be4f70ca46d6cfbef",
-        "038f7eba3c42f137ec3c02e5",
-        "4b33adb4e10c0ef8dde4ac47",
-        "a58278f1f5076252847b49f1",
-        "0452b8fb1a6cadd6bc18ab9d",
-        "f4eb8a2cd7186b308b9881a5",
-        "cb8933291fda0450ef29ec9c",
-        "40bb7e4e0acc8a4b8453cabb",
-        "b08271ed3d71d0a4280f74e1",
-        "0a29eff3cf836cb4d63da4ed",
-        "75fe774f8457b66d72af2129",
-        "6bf0cce7fbfb678fee3112a0",
-        "5236f3f04b6ab71d09e2327f",
-        "8ae5ac6ee9a01ea5056b7a2b",
-        "b81110acd079da80e251b5cc",
-        "eac76b505887b742c479520c",
-        "8f0c5de4fd2a7125c3b17c6c",
-        "ec506f90f26e1d8feb951f33"
+        "b33f797b15c41fa15864d9d3",
+        "0948f823bfa1cbbb499556f5",
+        "6296b66ea08c60e6e8b0bcd3",
+        "fb118185988840aebc133526",
+        "6da69877307965e44157c68b",
+        "505874482f7679bc1a9b8fba",
+        "0d3da6136ad1191144cfbcc9",
+        "4061b0d40bfc4cd3fb03e42e",
+        "fd80430646e92ba0a6b9706d",
+        "a07cf19670e6da4c02de9d20",
+        "35e6dcf59ad94da9d75e0392",
+        "ffc798e3a22e38a84cd5dcf4",
+        "eb521e5f65c0109d343b7d77",
+        "735063c757a0c57cbf105b87",
+        "1339e589a476ea574716f073",
+        "4fd34a89d2c85c1525c54984",
+        "11d8348627bf25660e58ee32",
+        "b4ba857deebc2b9357a5b2dd"
       ]
     },
     {
-      "id": "55c435ed4760f5e84bc5096a",
-      "title": "Pakistan offers condolences after Afghan school explosion, says terrorism remains 'common threat'",
-      "discoveryUrl": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
-      "source": "DAWN",
-      "published": "2026-11-30T15:32:06.000Z",
-      "query": "global-127",
+      "id": "f4d8d2ec372ac3e0a6148e17",
+      "title": "Mali Arms Its Army With New Armored Vehicles, Long-Range Strike Systems - The Defense Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNF9fVUNHM2FCMmVLSXlDQzRMY2lZT0lvYjlNb3pGZFRVS010Z2dMU05oWFZ6QVljcU8tSEluQnJzY0ROOGZhcGt2VkNEbVE2M0NhOWVzcGs3NkdPYjdTaWtGLVBaeEd3ZVd2WnJJOS1pUQ?oc=5",
+      "source": "The Defense Post",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNF9fVUNHM2FCMmVLSXlDQzRMY2lZT0lvYjlNb3pGZFRVS010Z2dMU05oWFZ6QVljcU8tSEluQnJzY0ROOGZhcGt2VkNEbVE2M0NhOWVzcGs3NkdPYjdTaWtGLVBaeEd3ZVd2WnJJOS1pUQ?oc=5"
       },
+      "published": "2026-12-16T10:28:05.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 31,
       "priority": "P3",
@@ -334,39 +797,40 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.2203318981481495,
         "focus": 0,
-        "sourceReliability": 6
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption"
       ]
     },
     {
-      "id": "0eeae6798984e17c3507bbee",
-      "title": "26 killed, 12 injured as truck overturns onto bus in India",
-      "discoveryUrl": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
-      "source": "DAWN",
-      "published": "2026-11-30T10:29:06.000Z",
-      "query": "global-127",
+      "id": "18368040790cc9ddc1871bca",
+      "title": "Russian Strikes Hit Ukraine’s Railways and Cities, Killing 12 and Injuring Over 30 - Inkorr",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWFEMVF0WGJHbG5pdUVOaERiMWtyNEVLTHVOOVpUSk8wOExGR1RuZFVxRmhITXdubEVXYW5HaVkwREE4VDlWMzdLYXBHT1NiWjV1MVdZRlhzOW5BVjBqMm8wVHdjdmdqd2Z5cy1MdEJHVlpPSE5ZVWlXZVBySC1Lcl9XOFpPTWZHSE5FS1NZZHh5TG9RejNZZHQtdDBVZkw5Zm5Jc3NrejI1dW1ZRnQyYkllZmZoLWVRN2fSAb8BQVVfeXFMT2owa01zRUJ2cVREQndieWx0Z0lZMVYzaV9CLVFvcFJUMWNrNmVVZ3YydkpZVjZhRENxTTVnOTJ2cTVTQktvYU5ERTZIR19pRGRfUVlUUEEyQmZvZGczeDVLUS1NQ2YyR0pPd1pxYlB4anJDbUNZNk5fM2lEMUhSbHdZdnJUVTRVVHRRTncxS3FiaVNGUUhVYmtyZzYxbjRKazBmS3ktQ1RUOUlzLVZzeTVqeVh2ZkN3dUVVT0dYdHM?oc=5",
+      "source": "Inkorr",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048115/26-killed-12-injured-as-truck-overturns-onto-bus-in-india",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWFEMVF0WGJHbG5pdUVOaERiMWtyNEVLTHVOOVpUSk8wOExGR1RuZFVxRmhITXdubEVXYW5HaVkwREE4VDlWMzdLYXBHT1NiWjV1MVdZRlhzOW5BVjBqMm8wVHdjdmdqd2Z5cy1MdEJHVlpPSE5ZVWlXZVBySC1Lcl9XOFpPTWZHSE5FS1NZZHh5TG9RejNZZHQtdDBVZkw5Zm5Jc3NrejI1dW1ZRnQyYkllZmZoLWVRN2fSAb8BQVVfeXFMT2owa01zRUJ2cVREQndieWx0Z0lZMVYzaV9CLVFvcFJUMWNrNmVVZ3YydkpZVjZhRENxTTVnOTJ2cTVTQktvYU5ERTZIR19pRGRfUVlUUEEyQmZvZGczeDVLUS1NQ2YyR0pPd1pxYlB4anJDbUNZNk5fM2lEMUhSbHdZdnJUVTRVVHRRTncxS3FiaVNGUUhVYmtyZzYxbjRKazBmS3ktQ1RUOUlzLVZzeTVqeVh2ZkN3dUVVT0dYdHM?oc=5"
       },
+      "published": "2026-12-16T10:04:50.000Z",
+      "query": "global-127",
       "aliasIds": [],
       "score": 31,
       "priority": "P3",
@@ -374,140 +838,6 @@
       "cohort": "backlog",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "5a8fd819cb41ba5f58de652a",
-      "title": "2 cops martyred as armed men attack police station in Balochistan's Musakhel: official",
-      "discoveryUrl": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
-      "source": "DAWN",
-      "published": "2026-11-30T09:38:47.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "afc6be61fd2efdcf623d6df9",
-        "03ff2696a8451f1b1d1179e6",
-        "34287a73fd432367207375c7",
-        "bc67cdcb47ad58d4646bb2b7",
-        "40bb7e4e0acc8a4b8453cabb",
-        "0a29eff3cf836cb4d63da4ed",
-        "8874d2b69faa0bb5d66b68d4",
-        "75fe774f8457b66d72af2129",
-        "9a12354eb6d3934d9e38b103",
-        "8ae5ac6ee9a01ea5056b7a2b",
-        "eac76b505887b742c479520c"
-      ]
-    },
-    {
-      "id": "aa5220277d7d72c204e13ac9",
-      "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
-      "discoveryUrl": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
-      "source": "DAWN",
-      "published": "2026-11-30T08:48:55.000Z",
-      "query": "global-127",
-      "sourceResolution": {
-        "url": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
-        "method": "direct",
-        "verified": false
-      },
-      "aliasIds": [],
-      "score": 31,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": 6
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "701fc7400c47766e5512dde1",
-      "title": "Kazakhstan, China establish institute to advance drone technologies - trend.az",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sMDhIeUZUYUJRWndkXzlqNTJkY21jNm9vVmVIdzBTaTZTQmNnLWFGWFpha2J3V0tJNzFZN3ZTVE9ETVg0anlLUEZibUQ4R3pFSzZGU3BDeUJBOVRJUXVr?oc=5",
-      "source": "trend.az",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sMDhIeUZUYUJRWndkXzlqNTJkY21jNm9vVmVIdzBTaTZTQmNnLWFGWFpha2J3V0tJNzFZN3ZTVE9ETVg0anlLUEZibUQ4R3pFSzZGU3BDeUJBOVRJUXVr?oc=5"
-      },
-      "published": "2026-12-25T13:12:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
-      "sourceGrade": {
         "type": "aggregator",
         "score": null,
         "domain": "news.google.com",
@@ -519,342 +849,14 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 19.64739388888889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "0f41c8f2209a4012d672e018",
-      "title": "Iran Just Got Hit with a New Problem: Its Last Big Oil Payments Could Stop by Mid-January, and the Lights Are Already Going Out - National Security Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTkdPcG03bi05S0xlV2dfYWpVRG05Z19NYXpqdGdDNnJZRGxibkltaVRMcGZpbDZZTVdQa3FUMDZLcjVwOWh1ODhRWTlYdVZmZGJwbVB6a2lFQ0dqWk5mbWZOS19iZ19wRW84Wk1iOXdOQUVTa3p1dDZwTUN6T0dDR0Q3dm9OSmQwWU9lbXdmQV9aSTQwQzVHT1N3a2lneXJleURfN0hOUUlyeHRYcTUwUUlldThLWDRQY3dCOVdMRHZGYlFGaG1LY1owZ1dVaGprQWVaanp6QS02cld1WkR5eWZQenNldVdlNjh5ak5xVlZ4OHM4?oc=5",
-      "source": "National Security Journal",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTkdPcG03bi05S0xlV2dfYWpVRG05Z19NYXpqdGdDNnJZRGxibkltaVRMcGZpbDZZTVdQa3FUMDZLcjVwOWh1ODhRWTlYdVZmZGJwbVB6a2lFQ0dqWk5mbWZOS19iZ19wRW84Wk1iOXdOQUVTa3p1dDZwTUN6T0dDR0Q3dm9OSmQwWU9lbXdmQV9aSTQwQzVHT1N3a2lneXJleURfN0hOUUlyeHRYcTUwUUlldThLWDRQY3dCOVdMRHZGYlFGaG1LY1owZ1dVaGprQWVaanp6QS02cld1WkR5eWZQenNldVdlNjh5ak5xVlZ4OHM4?oc=5"
-      },
-      "published": "2026-12-25T13:11:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.64651425925926,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 1.1880402314814837,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "7f27d7c3b2b5eb31b464f03f",
-      "title": "How to pay in China like a local: A Singaporean's guide to going cashless (2027), Lifestyle News - AsiaOne.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkhrSFA2Q0EyaERWelQ2bnpzcDVVVWRqTW1Oam5uLWRIbHFBOTJXekVvenktUmpDeXhCMzVKSjNkckp3MzU2Q2RQT2JDZ3Z0VGU1WHVxQlVwVjB0S1NJa3hrVlk1VWxWWGFndkJaaUNoWlMtM0NDdGZaelpmZW5SbGl1cEM?oc=5",
-      "source": "AsiaOne.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkhrSFA2Q0EyaERWelQ2bnpzcDVVVWRqTW1Oam5uLWRIbHFBOTJXekVvenktUmpDeXhCMzVKSjNkckp3MzU2Q2RQT2JDZ3Z0VGU1WHVxQlVwVjB0S1NJa3hrVlk1VWxWWGFndkJaaUNoWlMtM0NDdGZaelpmZW5SbGl1cEM?oc=5"
-      },
-      "published": "2026-12-25T13:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 19.630727222222223,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "8256400fa28a414948204895",
-      "title": "Vessel struck at Yemen’s Ras Isa port - Egyptian Gazette",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vUFI3OEFVUUcwWTFlb1NzYW5zSTVEQ0V5cE50OU5OOTI2b3RaczZmVnQ3enVBUmFVekNkQ1R5Z3RuR2pWbTlvR3RFbExnMzBzOWhZZUlGcTNQcUt1VHV6UWtkSkdkeFR2ZWdHX1dERUZ0bDJPaGlhS1dRT0o?oc=5",
-      "source": "Egyptian Gazette",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vUFI3OEFVUUcwWTFlb1NzYW5zSTVEQ0V5cE50OU5OOTI2b3RaczZmVnQ3enVBUmFVekNkQ1R5Z3RuR2pWbTlvR3RFbExnMzBzOWhZZUlGcTNQcUt1VHV6UWtkSkdkeFR2ZWdHX1dERUZ0bDJPaGlhS1dRT0o?oc=5"
-      },
-      "published": "2026-12-25T12:45:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.610588333333332,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "a51319fb64e7fb9c992f3d66",
-      "title": "Ethiopia’s Somali region entitled to 50% of oil revenue, President Mustafe says - Hiiraan Online",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNby1qSF8xbVVOS0Z6ZTRyV2NRX0NOZlFSMkdDdmdnQ2htRFR5MVNncy1LaF9PeVBibm5VRTUxRHBicHpIU24ycXF6YzdsQlJqaDRSVTZueTlESHQ0YUoydVROX2FaR1JUOU0xVW5IWlU4ekx4My1zUTJVbDJDU3J4OUxpNXNPNjJQMzd1T0daVndfcVlBVExOYkM3VUZLSTFONElWakhjTHBQMU1IeFFDZEo0MUE4d1otanY3emtwR1Y0S29walE?oc=5",
-      "source": "Hiiraan Online",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNby1qSF8xbVVOS0Z6ZTRyV2NRX0NOZlFSMkdDdmdnQ2htRFR5MVNncy1LaF9PeVBibm5VRTUxRHBicHpIU24ycXF6YzdsQlJqaDRSVTZueTlESHQ0YUoydVROX2FaR1JUOU0xVW5IWlU4ekx4My1zUTJVbDJDU3J4OUxpNXNPNjJQMzd1T0daVndfcVlBVExOYkM3VUZLSTFONElWakhjTHBQMU1IeFFDZEo0MUE4d1otanY3emtwR1Y0S29walE?oc=5"
-      },
-      "published": "2026-12-25T12:38:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.60139851851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "63ec1350785e19fb1a3a8c75",
-      "title": "Fubara tasks new air force commander on oil, gas assets protection - AIT LIVE",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVkE3RzA4TTdEUk1nVEJfeEVGV3lVaW40eWl1V2xYR3cwQWY3VTFTSUdpWi1raWw0M1N2OFJLM3VFX3FPLW1uM3ZNS3BsN0JEMnV6NWEwODAxa0dKZ2E2cTZrNUlFVEI5aWZxQW5hTG1zQUZtcVV3X1dxTG0tVTVSek5LLXN4SnlBZFRB?oc=5",
-      "source": "AIT LIVE",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVkE3RzA4TTdEUk1nVEJfeEVGV3lVaW40eWl1V2xYR3cwQWY3VTFTSUdpWi1raWw0M1N2OFJLM3VFX3FPLW1uM3ZNS3BsN0JEMnV6NWEwODAxa0dKZ2E2cTZrNUlFVEI5aWZxQW5hTG1zQUZtcVV3X1dxTG0tVTVSek5LLXN4SnlBZFRB?oc=5"
-      },
-      "published": "2026-12-25T12:34:59.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.595981851851853,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "bc78c193c7565d6679a1894f",
-      "title": "Ban on Chinese Cars Is Driven by Protectionism, Not National Security - Reason Magazine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVU1kX3hSVkJnYmo3Tzk5dURITWc4WnBTS3lIMk1hUlVqMllNc0I5dXNXV09wcW5mTjktUDdwMm9XZ044N2VETWJleXNta0p3T1RKdzNfcFFhNVIyVE5ncE4tYzRSd2xReHpubHVWNDRXeWtoZEE1Yi1RSEFrdGEzdFh1Tlp2ZVpYMTYtMGkzUnlaRDkxTlhTRWpZand5S0lG?oc=5",
-      "source": "Reason Magazine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVU1kX3hSVkJnYmo3Tzk5dURITWc4WnBTS3lIMk1hUlVqMllNc0I5dXNXV09wcW5mTjktUDdwMm9XZ044N2VETWJleXNta0p3T1RKdzNfcFFhNVIyVE5ncE4tYzRSd2xReHpubHVWNDRXeWtoZEE1Yi1RSEFrdGEzdFh1Tlp2ZVpYMTYtMGkzUnlaRDkxTlhTRWpZand5S0lG?oc=5"
-      },
-      "published": "2026-12-25T12:30:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "unclassified",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 0,
-        "timeliness": 19.590241111111112,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "47e5fff30b4d84bb281fe09a",
-      "title": "Vessel struck at Yemen’s Ras Isa port, military sources say - Internazionale",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPal9XSXBNS2NEWGUxMm81SXhTVU9sYlFBWHhLWEVBU1UwY2ZMcl9kTEdhOXNrd2Y0eWk4TlZHTmdpeVRtU2FiUGVyYTI4VXVpd0JaN0ZmaXhueGVCOTNGUVJwWTNfQ2VRcWZlcGlSOFJjUWl5TS1JQU9PZUl5bld1LXprRnlFV0Fwa2NWMUJ3NnZaRWJLSEFacWczUXhtT0t3R3U2eGhNNlB2T0dHLVplRjZCSy1VMDhsU0RLUnlnRQ?oc=5",
-      "source": "Internazionale",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPal9XSXBNS2NEWGUxMm81SXhTVU9sYlFBWHhLWEVBU1UwY2ZMcl9kTEdhOXNrd2Y0eWk4TlZHTmdpeVRtU2FiUGVyYTI4VXVpd0JaN0ZmaXhueGVCOTNGUVJwWTNfQ2VRcWZlcGlSOFJjUWl5TS1JQU9PZUl5bld1LXprRnlFV0Fwa2NWMUJ3NnZaRWJLSEFacWczUXhtT0t3R3U2eGhNNlB2T0dHLVplRjZCSy1VMDhsU0RLUnlnRQ?oc=5"
-      },
-      "published": "2026-12-25T12:29:36.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.588505,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
-      ]
-    },
-    {
-      "id": "055c8e0a032fa73da5667702",
-      "title": "Chattogram Port Breaks Container-Handling Record Before 2026 Ends - International Business Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNmpxZ0ozakJHSU9RSzl5Wm04c3RUMHpuYTRzQjFpc3g4cGtvVm1VSkduU1dkYTdBSUtKY2hqQWt3bC1MMzR0TlhTenZJNG1UeTZnX2RvZVFyeUVMcFR3aTl1b1JGcW1YcVlkMnlzTjB3aUE?oc=5",
-      "source": "International Business Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNmpxZ0ozakJHSU9RSzl5Wm04c3RUMHpuYTRzQjFpc3g4cGtvVm1VSkduU1dkYTdBSUtKY2hqQWt3bC1MMzR0TlhTenZJNG1UeTZnX2RvZVFyeUVMcFR3aTl1b1JGcW1YcVlkMnlzTjB3aUE?oc=5"
-      },
-      "published": "2026-12-25T12:29:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 19.587856851851853,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "industry"
+        "operational-disruption"
       ]
     }
   ]

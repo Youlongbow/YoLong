@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "51792629953",
+  "collectionRunId": "51838116915",
   "trialId": null,
-  "collectionObservedAt": "2026-12-25T13:33:33.118868+00:00",
+  "collectionObservedAt": "2026-12-25T19:45:23.260416+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-25T17:26:54.701Z",
+  "generated": "2026-12-25T19:50:19.057Z",
   "page": 1,
-  "pages": 2454,
+  "pages": 2473,
   "queue": [
     {
       "id": "21382beca2cf08d2fff02473",
@@ -21,7 +21,7 @@
       "published": "2026-12-23T13:43:52.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 81,
+      "score": 80,
       "priority": "P0",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -40,7 +40,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.691653148148148,
+        "timeliness": 15.492253194444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -59,6 +59,7 @@
         "9711f04b319b36afec653ea1",
         "402ae4476038dcde4f338332",
         "5b166d38602c29bd39a42c3d",
+        "bf0991f4484aa8a32ad0d49d",
         "d84af6e775c13f892000015f",
         "9cd8dfafff6b881d097ce41e",
         "b78cb002e8d6d49a85205d56",
@@ -94,7 +95,7 @@
       "published": "2026-12-23T12:41:33.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 81,
+      "score": 80,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -113,7 +114,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.605102222222222,
+        "timeliness": 15.405702268518517,
         "focus": 15,
         "sourceReliability": 5
       },
@@ -155,7 +156,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.200958703703705,
+        "timeliness": 15.001558750000001,
         "focus": 10,
         "sourceReliability": null
       },
@@ -166,6 +167,7 @@
       ],
       "similarHeadlineIds": [
         "70ecc4ea2b533fdddcf7dade",
+        "9602547373ad8e7cfcc116f6",
         "de099edc367a6eaad032cfcf"
       ]
     },
@@ -202,7 +204,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.200958703703705,
+        "timeliness": 15.001558750000001,
         "focus": 10,
         "sourceReliability": null
       },
@@ -248,7 +250,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.200171666666666,
+        "timeliness": 15.000771712962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -258,7 +260,55 @@
         "drone-attack-lead"
       ],
       "similarHeadlineIds": [
-        "0629b9fbfbf5aba9d8821630"
+        "0629b9fbfbf5aba9d8821630",
+        "9602547373ad8e7cfcc116f6"
+      ]
+    },
+    {
+      "id": "9602547373ad8e7cfcc116f6",
+      "title": "Footage shows Ukrainian drone strike on bridge in Russian-occupied Kherson - Yahoo News UK",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWXBlLWRIaHpxdmY1UjUxNmhsMnQ3UUtnR1RGWmliWnQ5ZFRDRk1FdUhiNHVrb1hJRkFBSWVnWUxxRzhkUU5HcEljNVNHZkt0MHBuYTVveW1mV3FuVmtPUmdfM2NmcEpYOG42T0hfVkt2dndCMTNXMFZlSjJkb3FvZk5IQQ?oc=5",
+      "source": "Yahoo News UK",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWXBlLWRIaHpxdmY1UjUxNmhsMnQ3UUtnR1RGWmliWnQ5ZFRDRk1FdUhiNHVrb1hJRkFBSWVnWUxxRzhkUU5HcEljNVNHZkt0MHBuYTVveW1mV3FuVmtPUmdfM2NmcEpYOG42T0hfVkt2dndCMTNXMFZlSjJkb3FvZk5IQQ?oc=5"
+      },
+      "published": "2026-12-23T07:50:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 80,
+      "priority": "P0",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 15.000771712962962,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "0629b9fbfbf5aba9d8821630",
+        "70ecc4ea2b533fdddcf7dade"
       ]
     },
     {
@@ -294,7 +344,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 15.200171666666666,
+        "timeliness": 15.000771712962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -341,7 +391,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 7.214060555555555,
+        "timeliness": 7.014660601851851,
         "focus": 15,
         "sourceReliability": null
       },
@@ -456,7 +506,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 16.979407777777777,
+        "timeliness": 16.780007824074076,
         "focus": 10,
         "sourceReliability": null
       },
@@ -498,7 +548,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.918296666666667,
+        "timeliness": 15.718896712962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -540,7 +590,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.850842962962963,
+        "timeliness": 15.65144300925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -582,91 +632,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.835032777777776,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "ba527c683f743e8af60e7021",
-      "title": "Algeria Receives Six Chinese Nationals Kidnapped In Mali Over A Year Ago - Arise News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkpHZjJWUEpoVFlJOVBXNkNxZ0xXWVdVekE4bDdXdG00ejdwazJtalJLaHVtY3RlUkVQYkFaUUJ5bXhKWE1DU1ltZ0Znal9NU2M1N2FUX2dNVUQ5X3QyYVJuNkhCRTZma19MdHdRMXJRazVWTFlwbmRHeDhYMVJnTkk1M2lpcDcxT3FySzVSNUNkZ1BBWGs1c2t3?oc=5",
-      "source": "Arise News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkpHZjJWUEpoVFlJOVBXNkNxZ0xXWVdVekE4bDdXdG00ejdwazJtalJLaHVtY3RlUkVQYkFaUUJ5bXhKWE1DU1ltZ0Znal9NU2M1N2FUX2dNVUQ5X3QyYVJuNkhCRTZma19MdHdRMXJRazVWTFlwbmRHeDhYMVJnTkk1M2lpcDcxT3FySzVSNUNkZ1BBWGs1c2t3?oc=5"
-      },
-      "published": "2026-12-23T13:41:15.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 71,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 15.68801888888889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "7d2708f06620f1655d4708ab",
-      "title": "Algeria Hands Over 6 Freed Chinese Hostages - www.horizons.dz",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3FqdWNVRG9lOEpfVEtLcGYtU210RlFfXy1GcTEwakRaNU1zYVcxOXljMW1uVmxESFZSeU4tRkhhOFFEdFRPRmhZeWRiekpDbGlmM0dXVkx5UUhveEs3anljUE53cnNqWU5xb0lxVmlYeEFkVjg1OFpjZ3lySTRCNDhrRkJwS3RfV19PYVRib0xFZw?oc=5",
-      "source": "www.horizons.dz",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3FqdWNVRG9lOEpfVEtLcGYtU210RlFfXy1GcTEwakRaNU1zYVcxOXljMW1uVmxESFZSeU4tRkhhOFFEdFRPRmhZeWRiekpDbGlmM0dXVkx5UUhveEs3anljUE53cnNqWU5xb0lxVmlYeEFkVjg1OFpjZ3lySTRCNDhrRkJwS3RfV19PYVRib0xFZw?oc=5"
-      },
-      "published": "2026-12-23T11:58:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 71,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 15.545171666666667,
+        "timeliness": 15.635632824074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -708,13 +674,97 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.85864388888889,
+        "timeliness": 5.659243935185186,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "ba527c683f743e8af60e7021",
+      "title": "Algeria Receives Six Chinese Nationals Kidnapped In Mali Over A Year Ago - Arise News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkpHZjJWUEpoVFlJOVBXNkNxZ0xXWVdVekE4bDdXdG00ejdwazJtalJLaHVtY3RlUkVQYkFaUUJ5bXhKWE1DU1ltZ0Znal9NU2M1N2FUX2dNVUQ5X3QyYVJuNkhCRTZma19MdHdRMXJRazVWTFlwbmRHeDhYMVJnTkk1M2lpcDcxT3FySzVSNUNkZ1BBWGs1c2t3?oc=5",
+      "source": "Arise News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkpHZjJWUEpoVFlJOVBXNkNxZ0xXWVdVekE4bDdXdG00ejdwazJtalJLaHVtY3RlUkVQYkFaUUJ5bXhKWE1DU1ltZ0Znal9NU2M1N2FUX2dNVUQ5X3QyYVJuNkhCRTZma19MdHdRMXJRazVWTFlwbmRHeDhYMVJnTkk1M2lpcDcxT3FySzVSNUNkZ1BBWGs1c2t3?oc=5"
+      },
+      "published": "2026-12-23T13:41:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 15.488618935185185,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "7d2708f06620f1655d4708ab",
+      "title": "Algeria Hands Over 6 Freed Chinese Hostages - www.horizons.dz",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3FqdWNVRG9lOEpfVEtLcGYtU210RlFfXy1GcTEwakRaNU1zYVcxOXljMW1uVmxESFZSeU4tRkhhOFFEdFRPRmhZeWRiekpDbGlmM0dXVkx5UUhveEs3anljUE53cnNqWU5xb0lxVmlYeEFkVjg1OFpjZ3lySTRCNDhrRkJwS3RfV19PYVRib0xFZw?oc=5",
+      "source": "www.horizons.dz",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3FqdWNVRG9lOEpfVEtLcGYtU210RlFfXy1GcTEwakRaNU1zYVcxOXljMW1uVmxESFZSeU4tRkhhOFFEdFRPRmhZeWRiekpDbGlmM0dXVkx5UUhveEs3anljUE53cnNqWU5xb0lxVmlYeEFkVjg1OFpjZ3lySTRCNDhrRkJwS3RfV19PYVRib0xFZw?oc=5"
+      },
+      "published": "2026-12-23T11:58:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 15.345771712962964,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
         "chinese-interest"
       ]
     },
@@ -751,7 +801,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.401560555555555,
+        "timeliness": 15.202160601851851,
         "focus": 10,
         "sourceReliability": null
       },
@@ -793,101 +843,13 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 15.165796666666665,
+        "timeliness": 14.966396712962963,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "chinese-interest"
-      ]
-    },
-    {
-      "id": "69e0f4cb94d2d9cf98d41306",
-      "title": "Military vows accountability over Reko Diq attack, warns against disruption of key projects - The Current",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTkZBdnRpZWJYWnNEOUd2eERJOHVKcWdlbUdpMWdUUDE0Q25XMUVKOTVQN2RNT0hUVlFQYlFfMWwzTzllN1NIQU9GaUhyY0ZQVlg5cUJhUWp6bExlME05bDJ5VDBSWWhCTTRHWkNneGVWb2tPVTNYMnJ5UG1FdlZPVzA2Q1JfdFpBRzY5a0oyc1pKa1dRNnE5bUNwS1VoRFdlY2ItbWU2alJpT1NpaE5fajc0Yw?oc=5",
-      "source": "The Current",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTkZBdnRpZWJYWnNEOUd2eERJOHVKcWdlbUdpMWdUUDE0Q25XMUVKOTVQN2RNT0hUVlFQYlFfMWwzTzllN1NIQU9GaUhyY0ZQVlg5cUJhUWp6bExlME05bDJ5VDBSWWhCTTRHWkNneGVWb2tPVTNYMnJ5UG1FdlZPVzA2Q1JfdFpBRzY5a0oyc1pKa1dRNnE5bUNwS1VoRFdlY2ItbWU2alJpT1NpaE5fajc0Yw?oc=5"
-      },
-      "published": "2026-12-23T00:32:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.592833703703704,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "c2eb9fdefee5f6f0d76bd382",
-      "title": "Algeria frees six Chinese nationals kidnapped by Daesh-linked group in Sahel - TRT Afrika",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WHlaTUlCQ0hDbDQteFpmaWs3TFRyeEh2MGNTY3JwVHM5dkVneENPRk5ZQXJueUJYSGxjeUdVMGNhVG4zbkVZVHZ2ZFJTSTJtMXBuUGJVRTdmTzZBOTB2ZWxBUi0?oc=5",
-      "source": "TRT Afrika",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WHlaTUlCQ0hDbDQteFpmaWs3TFRyeEh2MGNTY3JwVHM5dkVneENPRk5ZQXJueUJYSGxjeUdVMGNhVG4zbkVZVHZ2ZFJTSTJtMXBuUGJVRTdmTzZBOTB2ZWxBUi0?oc=5"
-      },
-      "published": "2026-12-23T00:20:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 14.57614388888889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "chinese-interest"
-      ],
-      "similarHeadlineIds": [
-        "e3d42bca21870b2c25c72c7b"
       ]
     },
     {
@@ -923,7 +885,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 10.453273518518518,
+        "timeliness": 10.253873564814816,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1006,6 +968,49 @@
         "83fbc22c853ba9b3c092bd9b",
         "1d224332bb58ea7421cb7166",
         "5028159b61a72c3a643cf33c"
+      ]
+    },
+    {
+      "id": "b7b0fb0fe1228379a0226584",
+      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - ABC News - Breaking News, Latest News and Videos",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd29KNVRKR19vTThDUVQ4QUZJby1nTGNEaGVtQ04wcWFrbkRUN3JXbzVRNktRM2hST0lqQXMyRHF5YzlYdFNvdW4zSG1sZzEycldZcmMwbG9QOVdzUFhCZUhSdWE5ZEdJa1RrRnFLd1JsOUF3bnA2ZC1RNUQyVWkwQUN1NWhvYkkyWjBFWUtSdHkxUGRBZzJsUm11WjZsQzRRUkJNaldzZmhyTVo30gGyAUFVX3lxTE5rSGRvdzA0OUpnYWZnaW1NVndURVpKN1JFQWRYN2hxbm83SGFlWnA1Y29uREh6MGo1UmpLeUpkNTdlR3RjNGJURC0xNUxmVDJPdjZPcWw4SXMxUlQtRlFHUmxCb2xzQ3NFRjZpaURFcHRCdHZ1WmFyYWlHaFByVUVvZFhqMFRmOGtJRTJKaFp0RTJqZC00ck9JLUVRbjNCVFRPLTZTWjdsZURXX2NubFAzYWc?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd29KNVRKR19vTThDUVQ4QUZJby1nTGNEaGVtQ04wcWFrbkRUN3JXbzVRNktRM2hST0lqQXMyRHF5YzlYdFNvdW4zSG1sZzEycldZcmMwbG9QOVdzUFhCZUhSdWE5ZEdJa1RrRnFLd1JsOUF3bnA2ZC1RNUQyVWkwQUN1NWhvYkkyWjBFWUtSdHkxUGRBZzJsUm11WjZsQzRRUkJNaldzZmhyTVo30gGyAUFVX3lxTE5rSGRvdzA0OUpnYWZnaW1NVndURVpKN1JFQWRYN2hxbm83SGFlWnA1Y29uREh6MGo1UmpLeUpkNTdlR3RjNGJURC0xNUxmVDJPdjZPcWw4SXMxUlQtRlFHUmxCb2xzQ3NFRjZpaURFcHRCdHZ1WmFyYWlHaFByVUVvZFhqMFRmOGtJRTJKaFp0RTJqZC00ck9JLUVRbjNCVFRPLTZTWjdsZURXX2NubFAzYWc?oc=5"
+      },
+      "published": "2026-12-18T07:53:32.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 5.005679120370372,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "industry",
+        "chinese-interest"
       ]
     }
   ]

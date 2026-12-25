@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "51792629953",
+  "collectionRunId": "51838116915",
   "trialId": null,
-  "collectionObservedAt": "2026-12-25T13:33:33.118868+00:00",
+  "collectionObservedAt": "2026-12-25T19:45:23.260416+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-25T17:26:54.701Z",
+  "generated": "2026-12-25T19:50:19.057Z",
   "cohort": "recent",
   "page": 1,
-  "pages": 32,
+  "pages": 39,
   "queue": [
     {
       "id": "a192d0f058980573eab0e061",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 18.331583703703703,
+        "timeliness": 18.13218375,
         "focus": 15,
         "sourceReliability": null
       },
@@ -83,13 +83,63 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.947347592592592,
+        "timeliness": 18.74794763888889,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "739349138a6a231ab9b277cc",
+      "title": "Civilians killed, wounded in drone strike against displacement camp in southeastern Sudan - Anadolu Ajansı",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd2RXLXQzNXdoaXZMOUxqanhIUTZLOGpSLXRWLXdHRjR4WWJrYVRKZm1yT0lXTkFQcVY5ZkhsYkZpSkxnM1ZCM3VHUlVpdlFOb2xYa2JTR1YtMGhIZ3ZyYlZxbzFzTGI0Z3UwVlhqTmhXUC1JNjB2Um81MkdhU2h2Y0gtbXhoXzZEeGFlUHBURG5oWEpVaU9YUjBxb3pTNkpoRXZEd0x5R0xFTEl4emxoODhpTFNCbDVXdzF6YlR0SV9hRk1fWkRxeg?oc=5",
+      "source": "Anadolu Ajansı",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd2RXLXQzNXdoaXZMOUxqanhIUTZLOGpSLXRWLXdHRjR4WWJrYVRKZm1yT0lXTkFQcVY5ZkhsYkZpSkxnM1ZCM3VHUlVpdlFOb2xYa2JTR1YtMGhIZ3ZyYlZxbzFzTGI0Z3UwVlhqTmhXUC1JNjB2Um81MkdhU2h2Y0gtbXhoXzZEeGFlUHBURG5oWEpVaU9YUjBxb3pTNkpoRXZEd0x5R0xFTEl4emxoODhpTFNCbDVXdzF6YlR0SV9hRk1fWkRxeg?oc=5"
+      },
+      "published": "2026-12-25T18:21:53.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 70,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.878387453703702,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "689c0cc2991b077b23607501",
+        "9c9f9b3db5294254607a2c0e",
+        "01d57adad8fec629b3692b5b",
+        "f1cba81512bac048397c2459",
+        "ecbbb359ea309b40df533c08"
       ]
     },
     {
@@ -125,7 +175,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 19.09753277777778,
+        "timeliness": 18.898132824074075,
         "focus": 0,
         "sourceReliability": null
       },
@@ -168,7 +218,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.287417037037038,
+        "timeliness": 18.088017083333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -184,15 +234,22 @@
         "9c9f9b3db5294254607a2c0e"
       ],
       "crossLanguageReviewIds": [
+        "739349138a6a231ab9b277cc",
         "9c9f9b3db5294254607a2c0e",
+        "01d57adad8fec629b3692b5b",
+        "f1cba81512bac048397c2459",
         "ecbbb359ea309b40df533c08",
+        "daa6a54b6e17a5a630c03a96",
         "0d3eb39aeea6a29783a54799",
         "1d7662ee5e128b6969bcfa5f",
         "5e35a90d807ad945e1850fe9",
         "6975bb76b642b7de2c46fc3f",
         "390e516ca04d007086643c8a",
+        "9e7087ec716547ea9dcc48c0",
         "7d75966ffbfce06c2817013c",
+        "1bf7e28d8f4b194f1c83688d",
         "28c282c0d7e34918aa8e768c",
+        "d32055ca074ed946e71d84a0",
         "1fe8736f75bf51b2c1e25671"
       ]
     },
@@ -229,7 +286,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.287417037037038,
+        "timeliness": 18.088017083333334,
         "focus": 10,
         "sourceReliability": null
       },
@@ -245,33 +302,40 @@
         "689c0cc2991b077b23607501"
       ],
       "crossLanguageReviewIds": [
+        "739349138a6a231ab9b277cc",
         "689c0cc2991b077b23607501",
+        "01d57adad8fec629b3692b5b",
+        "f1cba81512bac048397c2459",
         "ecbbb359ea309b40df533c08",
+        "daa6a54b6e17a5a630c03a96",
         "0d3eb39aeea6a29783a54799",
         "1d7662ee5e128b6969bcfa5f",
         "5e35a90d807ad945e1850fe9",
         "6975bb76b642b7de2c46fc3f",
         "390e516ca04d007086643c8a",
+        "9e7087ec716547ea9dcc48c0",
         "7d75966ffbfce06c2817013c",
+        "1bf7e28d8f4b194f1c83688d",
         "28c282c0d7e34918aa8e768c",
+        "d32055ca074ed946e71d84a0",
         "1fe8736f75bf51b2c1e25671"
       ]
     },
     {
-      "id": "c6b943c6f7924017c4eb6a71",
-      "title": "Five killed in drone strike on Kataeb Hezbollah vehicles in Iraq - Egyptian Gazette",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHhIR282UXdxME1aeFVrWTE4b3FXVHc2VUhjUTdvSEdGSTJLRl9PX0NoVG81aEd0QTVvTnhMOWtHeW1naWNaejNXODhaZnJFZjRjd0pnZm9CTlIzcHhpbzI2SzFSRFBGc2Y2dGgwZUxQbVp6UGpFc1V3TjBHWmxHR2lVVGJhMkh5eFdXZGw1b2hzSXVwNXBOYVZEQ3lkWlBIbEE?oc=5",
-      "source": "Egyptian Gazette",
+      "id": "01d57adad8fec629b3692b5b",
+      "title": "Drone strike hits displacement camp in southeastern Sudan - Latest news from Azerbaijan",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVFVMTJaZEtodjE4ZmZOT1ZpaVdUdEZwOVQwM0V3X3lwbmJOZjNETXQ0ZDhQYzRCeDlFUEh4NVMxVmI5UG9jcTN5ck1rWW9mM3VnWFFxOXl5aFh3QVFjbWt4emNHaTRPbWZzdzZZcUd3bEdMMGVjWkFLT3I3MXFhZHdtYWI?oc=5",
+      "source": "Latest news from Azerbaijan",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHhIR282UXdxME1aeFVrWTE4b3FXVHc2VUhjUTdvSEdGSTJLRl9PX0NoVG81aEd0QTVvTnhMOWtHeW1naWNaejNXODhaZnJFZjRjd0pnZm9CTlIzcHhpbzI2SzFSRFBGc2Y2dGgwZUxQbVp6UGpFc1V3TjBHWmxHR2lVVGJhMkh5eFdXZGw1b2hzSXVwNXBOYVZEQ3lkWlBIbEE?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVFVMTJaZEtodjE4ZmZOT1ZpaVdUdEZwOVQwM0V3X3lwbmJOZjNETXQ0ZDhQYzRCeDlFUEh4NVMxVmI5UG9jcTN5ck1rWW9mM3VnWFFxOXl5aFh3QVFjbWt4emNHaTRPbWZzdzZZcUd3bEdMMGVjWkFLT3I3MXFhZHdtYWI?oc=5"
       },
-      "published": "2026-12-24T19:34:56.000Z",
+      "published": "2026-12-25T19:38:52.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 68,
+      "score": 60,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -288,120 +352,238 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
+        "severity": 15,
         "impact": 15,
-        "timeliness": 18.17924574074074,
+        "timeliness": 19.98530875,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "bc5d69a8a6465e90f0e46adc",
-      "title": "Russian attacks kill two in Ukraine; Kyiv drones strike central Russia - DD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjhxbTJSZldUbU05eWZfdUtPWU0wX0R6d0dOVWhQdGhZS2hrdUYxT19lY1ZTRWhaWEl5R2VTeHhyanA1dFhCbzB4UEJFVzFqdERIandsVWlKYXhLLUJvMWxGUVpLQVZmQ212cGwycnpIcU5zUTZ6NjJHQkZ0bXktSzJCLXlWQnMyOWpTUTUzQ3RXRUoyaENfVUhZaw?oc=5",
-      "source": "DD News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjhxbTJSZldUbU05eWZfdUtPWU0wX0R6d0dOVWhQdGhZS2hrdUYxT19lY1ZTRWhaWEl5R2VTeHhyanA1dFhCbzB4UEJFVzFqdERIandsVWlKYXhLLUJvMWxGUVpLQVZmQ212cGwycnpIcU5zUTZ6NjJHQkZ0bXktSzJCLXlWQnMyOWpTUTUzQ3RXRUoyaENfVUhZaw?oc=5"
-      },
-      "published": "2026-12-24T18:42:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 68,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 18.10637537037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
       ],
       "crossLanguageReviewIds": [
-        "21382beca2cf08d2fff02473",
-        "2bbe94b57e9d6db6bf5f9804",
-        "63c6bf8ad1296a06db9923ce",
-        "21df01bd4a77896d0cd3fd0f",
-        "da7096b4e41fc39a3b4d3489",
-        "df9122ffd7796a26f91d670f",
-        "9d0698d61f4d9517241d46fa",
-        "fd0b4639c89fcd5af3916858",
-        "9711f04b319b36afec653ea1",
-        "402ae4476038dcde4f338332",
-        "5b166d38602c29bd39a42c3d",
-        "d84af6e775c13f892000015f",
-        "dea63a90fc9620b312fbe271",
-        "1afa4e44db33d06b26c23a32",
-        "f2d32f0f012fea63f6c0ab84",
-        "8866d0d5e851b83fd0b392aa",
-        "42b634ff2d06880492045176",
-        "5d64ed7b899fc771188e56a7",
-        "640695f4c74773e168c978bc",
-        "8f69dd3182e632d9e00c744b",
-        "2888545b902912a3140b14df",
-        "dac1a831c10127d975e77b25",
-        "0a149eda3e97822c59d2aff6",
-        "416159188925b931808c44cc",
-        "e72b88cae812fe60d6095e19",
-        "628177df1dd9b05b6c01dffb",
-        "2b9342f1ec9e4229348c84f6",
-        "ebc1caf6a4ed899e835ca160",
-        "aa612c2ab6c5ab280da8675c",
-        "8e27e34e66861f4a70345b32",
-        "e5b4536e88b73c49ad905f8f",
-        "3a58983065a98d73eadc94a3",
-        "3b6c1375bc2dfec89af06ea7",
-        "1212c97f3bfffa055b7a48f5",
-        "1bedc2e5eb1e0937a877c080",
-        "9139bffdef455788aca5f635",
-        "3a700370590d07b612108120",
-        "31009a5fae18546bd58e211c",
-        "95ac0f98a231019c9eb1d363",
-        "39fa440d00c9b79f4d8c3c4e",
-        "98340b648030913608978080",
-        "0aa39143533aa4cf69b9ed3e",
-        "5191be68d570d76acecb175f",
-        "13374d35581cebdef45c13c0",
-        "d3168f42964fc387f94f9304",
-        "fb50451ecf87da80afed6ad2",
-        "6ddea6bffa2466194111f7b5",
-        "d21144f5a806f31b03852d71",
-        "ea7c4bb5de5fd6366f31b1bd",
-        "dfecd716f44a01f7d5506ce4",
-        "839939ebfa9b397c9c28e981",
-        "91ced647cc2fedb4a01e9103",
-        "d9815e388bf1c059f6b9a59e",
-        "6130c58d0a91f88e9afab8ee",
-        "74f87fb0b60977a6233ec391",
-        "bf1379e5fa8027639a94c6cf",
-        "e1bf4b3ce5bf10d5c7ee6a48",
-        "1274984084623421a4e02a42",
-        "afd4971575a04c54525130df"
+        "739349138a6a231ab9b277cc",
+        "689c0cc2991b077b23607501",
+        "9c9f9b3db5294254607a2c0e",
+        "f1cba81512bac048397c2459",
+        "ecbbb359ea309b40df533c08"
+      ]
+    },
+    {
+      "id": "f1cba81512bac048397c2459",
+      "title": "Drone strike hits displacement camp in Sudan's Blue Nile State - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa251dldELVI5RVZUZmhva2FEc2kzb1FsTXlmVnZXdFNscG1CTzlRZmdvbExWQ1hmVHpUYWVBR2VzaGp5OEFkYmoxeXRPUGtKbl80SWZDV1hFS0NnZlR1RXlqV0pnX1VpVlV6RmxJelc0UEE2aG1RekxYbjZWN3haVnhOYTctOWZWY1FQS29ueXE5bzRjRFZtZVJkS1Q0c1RqNGE2Umd5ZVp0a3F3MDVvMFAyTQ?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa251dldELVI5RVZUZmhva2FEc2kzb1FsTXlmVnZXdFNscG1CTzlRZmdvbExWQ1hmVHpUYWVBR2VzaGp5OEFkYmoxeXRPUGtKbl80SWZDV1hFS0NnZlR1RXlqV0pnX1VpVlV6RmxJelc0UEE2aG1RekxYbjZWN3haVnhOYTctOWZWY1FQS29ueXE5bzRjRFZtZVJkS1Q0c1RqNGE2Umd5ZVp0a3F3MDVvMFAyTQ?oc=5"
+      },
+      "published": "2026-12-25T18:46:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.912855046296297,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "739349138a6a231ab9b277cc",
+        "689c0cc2991b077b23607501",
+        "9c9f9b3db5294254607a2c0e",
+        "01d57adad8fec629b3692b5b",
+        "ecbbb359ea309b40df533c08"
+      ]
+    },
+    {
+      "id": "d084d9967aa0b00fa6f56440",
+      "title": "How is Iran exporting oil despite the US naval blockade?",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-25T18:18:20.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.87345689814815,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "0ba0124a60fbf67c6df106b0",
+      "title": "Houthis report two killed in strike on Ras Isa in Yemen — Jerusalem Post - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnlzUHJkUC01MnpOMHB4QmFuVW1yclN2OGdvSjRGYXVMQWN1c0N1UEpWVklQTUg1a0xOSFAwMjh3bVpkUUM1dXhZSmdtUFlRQUhvbnM5dGxDLXgxMURjaG92eDk0NHhXdXQwYy1fZW9OUVA1ekRhbnIyb1dTMkR1WE9MUFVSUjBjc09EQUpCbU9sTEVnZll1b0xDVmZOS0ZMWXdLVFpXMi10bmc4M0EtbHB3b2FxUQ?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnlzUHJkUC01MnpOMHB4QmFuVW1yclN2OGdvSjRGYXVMQWN1c0N1UEpWVklQTUg1a0xOSFAwMjh3bVpkUUM1dXhZSmdtUFlRQUhvbnM5dGxDLXgxMURjaG92eDk0NHhXdXQwYy1fZW9OUVA1ekRhbnIyb1dTMkR1WE9MUFVSUjBjc09EQUpCbU9sTEVnZll1b0xDVmZOS0ZMWXdLVFpXMi10bmc4M0EtbHB3b2FxUQ?oc=5"
+      },
+      "published": "2026-12-25T17:48:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.831720787037035,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "66e509d1a8679a4ba01b67a1",
+      "title": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news - Midland Daily News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcC1pVEFHVUl5NWZGUnUtSVVpc2FOVGh0Y2RaY3RNWGVEODd2MFpQU3VnM2gweTNkZnRPbjI2TllVZ1B4enlZZldBLXlLSVBac1V3SDdWZldsNDhfeUREcEZvcHEtTjFyZXlieWFPaUJiRVNqZFFSMzZLWFJsaWxnUEQ4SXFyRC1QRlBRTmotY0pSbXI0ZzREOFRpTG1wdkplaGJPLUxB?oc=5",
+      "source": "Midland Daily News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcC1pVEFHVUl5NWZGUnUtSVVpc2FOVGh0Y2RaY3RNWGVEODd2MFpQU3VnM2gweTNkZnRPbjI2TllVZ1B4enlZZldBLXlLSVBac1V3SDdWZldsNDhfeUREcEZvcHEtTjFyZXlieWFPaUJiRVNqZFFSMzZLWFJsaWxnUEQ4SXFyRC1QRlBRTmotY0pSbXI0ZzREOFRpTG1wdkplaGJPLUxB?oc=5"
+      },
+      "published": "2026-12-25T17:14:16.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.784475416666666,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "897ad9915aacc635551e55bd",
+      "title": "Air strike hits fuel vessel at Yemen’s Ras Isa port - Middle East Online",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHkxQk9RWXB0MWx3ZTY2aTBoVndTMHVVMW5VaXJsNnZ4TkNHX2EyMHA4Sy1nSzNLTDI1d2dkaGJ5cW1XOWtSY05QLXZkS0hDNTlkZTF6eWJIcndiWkxCMFUtX2oxS1N6Q0p1S1hhS0UxTWx2NzRBLWcyQlNOUTM0U0dFd0JCMzB3bnlUSFhSUW1MTGZB?oc=5",
+      "source": "Middle East Online",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHkxQk9RWXB0MWx3ZTY2aTBoVndTMHVVMW5VaXJsNnZ4TkNHX2EyMHA4Sy1nSzNLTDI1d2dkaGJ5cW1XOWtSY05QLXZkS0hDNTlkZTF6eWJIcndiWkxCMFUtX2oxS1N6Q0p1S1hhS0UxTWx2NzRBLWcyQlNOUTM0U0dFd0JCMzB3bnlUSFhSUW1MTGZB?oc=5"
+      },
+      "published": "2026-12-25T14:14:21.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.53459115740741,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     },
     {
@@ -418,8 +600,8 @@
       "published": "2026-12-25T13:29:48.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -437,13 +619,103 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.672116111111112,
+        "timeliness": 19.472716157407408,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ],
+      "similarHeadlineIds": [
+        "b841c90d20e1933e4bb2e9fd"
+      ]
+    },
+    {
+      "id": "b841c90d20e1933e4bb2e9fd",
+      "title": "Yemen: Strike Hits Fuel Ship at Ras Isa Port Amid Renewed Hostilities - الخلاصة نت",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tVllYZFRfM3MyUldmYkNIQjhPc21Ma1RhQ01haWdOd0lEM281b19qYmVRVlJlWVk4aV81RHBFRGp0RWFBQzA2RWdFM2tNZG10eUE?oc=5",
+      "source": "الخلاصة نت",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tVllYZFRfM3MyUldmYkNIQjhPc21Ma1RhQ01haWdOd0lEM281b19qYmVRVlJlWVk4aV81RHBFRGp0RWFBQzA2RWdFM2tNZG10eUE?oc=5"
+      },
+      "published": "2026-12-25T13:25:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 19.467044861111113,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "6738e56f5e1a8b722e1eb12e"
+      ]
+    },
+    {
+      "id": "e36a1ef500a4f77ebd68bfa0",
+      "title": "Two injured in Russian drone strike on car in Kherson Oblast during Christmas ceasefire - Українська правда",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3OGVYSmlQeHBvTmkycExuemo0OGJGSE0yQW9TWUZET2tXZ2RubWRVSFJVNUhNUzk3NWRtN2hSZlF5Y29zZm1BYTNqaWVfNy14TVA2ZjVNblVGT01SNVdnZllPT3rSAXBBVV95cUxNRWZhLU9YZjZjWjM5YmNYYS1CbmRfeWR6dm1RNVBpdk9MakdNNGZJeEVEMFJ4UFBkUUhObkltN2sxUVlOQTM1RWl6NkRuX0tNUnVlRXpFcElUVzlJVzFFR0hUUzY4SEhNQ1ZIOWttRDdT?oc=5",
+      "source": "Українська правда",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3OGVYSmlQeHBvTmkycExuemo0OGJGSE0yQW9TWUZET2tXZ2RubWRVSFJVNUhNUzk3NWRtN2hSZlF5Y29zZm1BYTNqaWVfNy14TVA2ZjVNblVGT01SNVdnZllPT3rSAXBBVV95cUxNRWZhLU9YZjZjWjM5YmNYYS1CbmRfeWR6dm1RNVBpdk9MakdNNGZJeEVEMFJ4UFBkUUhObkltN2sxUVlOQTM1RWl6NkRuX0tNUnVlRXpFcElUVzlJVzFFR0hUUzY4SEhNQ1ZIOWttRDdT?oc=5"
+      },
+      "published": "2026-12-25T13:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.43132726851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     },
     {
@@ -460,8 +732,8 @@
       "published": "2026-12-25T12:44:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -479,7 +751,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.608505,
+        "timeliness": 19.409105046296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -508,8 +780,8 @@
       "published": "2026-12-25T12:44:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -527,7 +799,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.608505,
+        "timeliness": 19.409105046296297,
         "focus": 0,
         "sourceReliability": null
       },
@@ -556,8 +828,8 @@
       "published": "2026-12-25T12:35:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -575,7 +847,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.596005,
+        "timeliness": 19.396605046296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -617,7 +889,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.455449444444444,
+        "timeliness": 19.25604949074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -659,301 +931,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.31315777777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "1bffe7fba8bd2338f45be305",
-      "title": "Global energy disruption puts oil giants on track for higher profits - Today.Az",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EaDFwUjhNNnFOVXlfN0FFWnRKR3V5UWpnRzl3NW4wakpwbVlmRU94NFhmMEUwSWpxNUVXNEpmV0JEUmIwVmZIZldJS1BWQ2MzNndvTEN3T2g?oc=5",
-      "source": "Today.Az",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EaDFwUjhNNnFOVXlfN0FFWnRKR3V5UWpnRzl3NW4wakpwbVlmRU94NFhmMEUwSWpxNUVXNEpmV0JEUmIwVmZIZldJS1BWQ2MzNndvTEN3T2g?oc=5"
-      },
-      "published": "2026-12-25T08:26:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.250171666666667,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "30dd117020b237add6330458",
-      "title": "Palestinian critically injured in Israeli drone strike west of Gaza City - وكالة سوا الإخبارية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNREJQdklhQS1EZFo2emhwSGdOVmUtWlY2Mm9HdjR3VGlvZ0t6bHZRdlo4d0h1ODY1czNoWHcwMXRTbS1XNzJ1X2JDeHBRZGxONGU1d0Z3RklCOGhoSGpKcjZISDJmeF9JajVJQmZWOGNxVmJaa2VHLVZVNnpDT3MzQjkzRXlSTGhSdVBtWEEyaEg5dlgxcTJBOW53aHBKU1lQdEZhNG9hcE5ocFo2SzFrWmY0RnF0ZjlQTEhNODdSeTc?oc=5",
-      "source": "وكالة سوا الإخبارية",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNREJQdklhQS1EZFo2emhwSGdOVmUtWlY2Mm9HdjR3VGlvZ0t6bHZRdlo4d0h1ODY1czNoWHcwMXRTbS1XNzJ1X2JDeHBRZGxONGU1d0Z3RklCOGhoSGpKcjZISDJmeF9JajVJQmZWOGNxVmJaa2VHLVZVNnpDT3MzQjkzRXlSTGhSdVBtWEEyaEg5dlgxcTJBOW53aHBKU1lQdEZhNG9hcE5ocFo2SzFrWmY0RnF0ZjlQTEhNODdSeTc?oc=5"
-      },
-      "published": "2026-12-25T07:37:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.18237074074074,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "dbca45add5e68a23bbe9dea2",
-      "title": "Gulf of Oman: Two Indian Seafarers Missing, Three Injured in Projectile Strike Involving Oil Tanker MT Al Tarf - Pune Mirror",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVNVaDRIY3BUUWYwc2dIaVE3NVJpRWJZQk5OVi1BRGo1THhOdkxDaW5RREtlWHZWN19oQmU5aEtLQ3dWMVRxdXRHOFhJVUNYdW93Q0U1TVB4S3ZIeGlvSVB3OTNpOG85N0ZLWHJGS1lUV2ZDeXJZM2Y1UTBFb3hES3BaVmw5UEFUZmg4OUJFeUh3TWp4c0FsM0pLSHdOUjU4MVJCRUNwOTJUT0F4dUxaRw?oc=5",
-      "source": "Pune Mirror",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVNVaDRIY3BUUWYwc2dIaVE3NVJpRWJZQk5OVi1BRGo1THhOdkxDaW5RREtlWHZWN19oQmU5aEtLQ3dWMVRxdXRHOFhJVUNYdW93Q0U1TVB4S3ZIeGlvSVB3OTNpOG85N0ZLWHJGS1lUV2ZDeXJZM2Y1UTBFb3hES3BaVmw5UEFUZmg4OUJFeUh3TWp4c0FsM0pLSHdOUjU4MVJCRUNwOTJUT0F4dUxaRw?oc=5"
-      },
-      "published": "2026-12-25T07:09:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.14415314814815,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "95c260202a8675d0135a438f",
-      "title": "Apartment building catches fire in Kherson after overnight FPV drone strike amid truce - UkrMedia News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOck1adkxwQlFpT2JzWXE0YW1hNmlROTRLUi1UUllIODUteWdSTkNWc1BBNklaWDhDRUZCcWl1UG5aemRBWTlFUnVsQ3VSaG11aW9DUEYyODkzNG5ObkJJU2luV2FLOUQ2RC1BNkNsRkxPaUJFSGVOYnJPVkJldlVFSTVkVGN3TG5JZjlRWDJ3?oc=5",
-      "source": "UkrMedia News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOck1adkxwQlFpT2JzWXE0YW1hNmlROTRLUi1UUllIODUteWdSTkNWc1BBNklaWDhDRUZCcWl1UG5aemRBWTlFUnVsQ3VSaG11aW9DUEYyODkzNG5ObkJJU2luV2FLOUQ2RC1BNkNsRkxPaUJFSGVOYnJPVkJldlVFSTVkVGN3TG5JZjlRWDJ3?oc=5"
-      },
-      "published": "2026-12-25T06:21:56.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.077856851851852,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "f691339a599e4b3936590851",
-      "title": "Iran Urges UN to Condemn US Drone Strike in Iraq - Tasnim",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnNIY29RaGJJNmV4S20xcUd6bzRsdXlraFJ0WWVyZUxMNzREMTQybUtsMWNkY2gzR01Lb2xFakR2ZG5wczRYSjgyZmlLMEFOc2xWSGNzaTJIaHNJTUd6dzd2R3RRWVZlMllLT0pPV2Ffa21WY1BuMFdwLUxhSERsOVhZWFEwWndfZTRra2hRTFNYR0VfTXFtSEdtME9XUHhoRV9V0gGoAUFVX3lxTFBkc0JIOThQczV0SjlrbGp2LXRNNUJmbGNRTkZ0Z2JnN2puWFpXR2ZyQ0M0NmszV0FJendoRVdDejF5OEN3VzF2YlpnQTFBOUpSc3RySldQMVMtRmhmeHAweVo0NERGR08tcGlCSnZiVGNsWGlUS0xsanJ5U19wYi1ZMjZRcFI3RUJXX2ltOFlpT3ZfV21rWlJILUVPXzJlUWVlN1F3dnFSMg?oc=5",
-      "source": "Tasnim",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnNIY29RaGJJNmV4S20xcUd6bzRsdXlraFJ0WWVyZUxMNzREMTQybUtsMWNkY2gzR01Lb2xFakR2ZG5wczRYSjgyZmlLMEFOc2xWSGNzaTJIaHNJTUd6dzd2R3RRWVZlMllLT0pPV2Ffa21WY1BuMFdwLUxhSERsOVhZWFEwWndfZTRra2hRTFNYR0VfTXFtSEdtME9XUHhoRV9V0gGoAUFVX3lxTFBkc0JIOThQczV0SjlrbGp2LXRNNUJmbGNRTkZ0Z2JnN2puWFpXR2ZyQ0M0NmszV0FJendoRVdDejF5OEN3VzF2YlpnQTFBOUpSc3RySldQMVMtRmhmeHAweVo0NERGR08tcGlCSnZiVGNsWGlUS0xsanJ5U19wYi1ZMjZRcFI3RUJXX2ltOFlpT3ZfV21rWlJILUVPXzJlUWVlN1F3dnFSMg?oc=5"
-      },
-      "published": "2026-12-25T04:59:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.964014259259258,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3075443b355c28b45f4c8132",
-      "title": "Iraq debunks claims of drone strike by Iran-backed armed group; US denies role in incident | World News - Hindustan Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa1V6QnRwbjhxZkVPLVhrQWVFN01Ib3FPRkswTWJRN2dSNndCaHhvUmtocUpKb0pEYjRuUXViRUR5SGNfY1BTNm9kR3oxUmFWM1pGdXFBX1RSejF2UnJ4a08wR3AyemN4aHRWbkRwZklGblpZR3E0bUYtRW5uQXRGcmRfNVdWLVVuSXY4M09QblpVZjlSbjB1VFBUa0Y0aGhzS0U4SmszeWNVUS1KMTNjNjlvYkdJMWJOMFFtZ2oxSDNmVHNmTDdPbGFmYjlEaGdzZ2h0UWdJbFpyaGUzbGJfZWxfMnRvcVnSAewBQVVfeXFMUDlHd2V1TGl4eFRBV3BvQnhzelhDczVualg1T252bVJIWHFoNDNYVHp4M0VBS3hlaTEzNGtXNDBBdVpZV2x0SmU2eG1aRUJfVmpDbmNyRmgwQ0JoMm9VY0VWOFoxbkNaV3A5bzExcXRtZVNPcDNlVkZTRUlIS1JrS1BMTVBwbXFzbVZnQnFSRWVjY3ZBLWtLQXJVZU9NaDRoam9sM2JtYTJ3SkNPWktKbUpUUFlDMk95Q1pVcWNZYl9TTWRnMFQ3Wmp6N1ZKQnhVTF9vd0VOV0lIN2NiNUUtUHl0aGpTa1Z3c255Y1U?oc=5",
-      "source": "Hindustan Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa1V6QnRwbjhxZkVPLVhrQWVFN01Ib3FPRkswTWJRN2dSNndCaHhvUmtocUpKb0pEYjRuUXViRUR5SGNfY1BTNm9kR3oxUmFWM1pGdXFBX1RSejF2UnJ4a08wR3AyemN4aHRWbkRwZklGblpZR3E0bUYtRW5uQXRGcmRfNVdWLVVuSXY4M09QblpVZjlSbjB1VFBUa0Y0aGhzS0U4SmszeWNVUS1KMTNjNjlvYkdJMWJOMFFtZ2oxSDNmVHNmTDdPbGFmYjlEaGdzZ2h0UWdJbFpyaGUzbGJfZWxfMnRvcVnSAewBQVVfeXFMUDlHd2V1TGl4eFRBV3BvQnhzelhDczVualg1T252bVJIWHFoNDNYVHp4M0VBS3hlaTEzNGtXNDBBdVpZV2x0SmU2eG1aRUJfVmpDbmNyRmgwQ0JoMm9VY0VWOFoxbkNaV3A5bzExcXRtZVNPcDNlVkZTRUlIS1JrS1BMTVBwbXFzbVZnQnFSRWVjY3ZBLWtLQXJVZU9NaDRoam9sM2JtYTJ3SkNPWktKbUpUUFlDMk95Q1pVcWNZYl9TTWRnMFQ3Wmp6N1ZKQnhVTF9vd0VOV0lIN2NiNUUtUHl0aGpTa1Z3c255Y1U?oc=5"
-      },
-      "published": "2026-12-24T23:10:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.47836611111111,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "a1b8e822a85c63b77c12af6e",
-      "title": "US said to deny involvement in Iraq drone strike - Breakingthenews.net",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQck4weFRrT3FpNkhBeHhLWGREXzdZc2xyeUIteU02dnBQVzM5NjFlN3ZUU08tWmNFdWhsSjB1NGVxVURwSTlFV2pUYVhMX2pkd3FfN05pdnBuaDJXTTFhWF92cWhVNE1OV1ZOS0I3UmRrRE9nV003ZmVHdEVvQnB4SGQwajJmTU13c0VGcHEwUWRQSHo3bU90dg?oc=5",
-      "source": "Breakingthenews.net",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQck4weFRrT3FpNkhBeHhLWGREXzdZc2xyeUIteU02dnBQVzM5NjFlN3ZUU08tWmNFdWhsSjB1NGVxVURwSTlFV2pUYVhMX2pkd3FfN05pdnBuaDJXTTFhWF92cWhVNE1OV1ZOS0I3UmRrRE9nV003ZmVHdEVvQnB4SGQwajJmTU13c0VGcHEwUWRQSHo3bU90dg?oc=5"
-      },
-      "published": "2026-12-24T21:18:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.32239388888889,
+        "timeliness": 19.113757824074074,
         "focus": 10,
         "sourceReliability": null
       },
