@@ -1,28 +1,69 @@
 {
-  "collectionRunId": "51733627277",
+  "collectionRunId": "51792629953",
   "trialId": null,
-  "collectionObservedAt": "2026-12-25T05:45:09.031066+00:00",
+  "collectionObservedAt": "2026-12-25T13:33:33.118868+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-25T10:19:55.879Z",
+  "generated": "2026-12-25T13:38:24.082Z",
   "cohort": "rolling",
   "page": 6,
   "pages": 184,
   "queue": [
     {
-      "id": "ae571e7d8c33531fbe2cb8bf",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Times-Standard",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNekJUbU1GSUhSdVFQblNLV3JQOVdWdEk4aEVsV0p3VWhzZ1RjanhxSG1KMTlsTFROLVBKRVpGTndDSGJ4aUVQbmUtUXlLN0RjaDl1a2RhOUhRcHI5RlBHWkRnaTVKTVd1emJfWXEwX3NZU3JseDRB?oc=5",
-      "source": "Times-Standard",
+      "id": "ccdbf9e8d8018dc323c3004f",
+      "title": "Israeli bus drivers threaten strike after Arab colleague attacked in Haifa",
+      "discoveryUrl": "https://www.dawn.com/news/2053279/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked-in-haifa",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2053279/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked-in-haifa",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-23T16:55:44.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 62,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 16.275248680555556,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "7cc21c290754537fb8e75ad1",
+      "title": "Three Oil Tankers Hit by Drone Attacks Near Iraq’s Basra Port; One Catches Fire, Reuters Reports - UrduPoint",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUk5hUG94VFZ5ZHVXWVV3X3FpM3BLTklyeEVrR0twS2lkQmgtZi1RS0dtUlN1bnBETVE5VGUwWEczVU9VNkR2em93NFcyVHhPN2ZUdkFlUE9XN1hGbmZwYU5ybktraDNMaTJWM3lmejcyQjl1b1pOdEZGcGN4c1FqUmJZSnBrXzBMVmV2UWQ3aXN5Z2pTOHVhQ2N3?oc=5",
+      "source": "UrduPoint",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNekJUbU1GSUhSdVFQblNLV3JQOVdWdEk4aEVsV0p3VWhzZ1RjanhxSG1KMTlsTFROLVBKRVpGTndDSGJ4aUVQbmUtUXlLN0RjaDl1a2RhOUhRcHI5RlBHWkRnaTVKTVd1emJfWXEwX3NZU3JseDRB?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUk5hUG94VFZ5ZHVXWVV3X3FpM3BLTklyeEVrR0twS2lkQmgtZi1RS0dtUlN1bnBETVE5VGUwWEczVU9VNkR2em93NFcyVHhPN2ZUdkFlUE9XN1hGbmZwYU5ybktraDNMaTJWM3lmejcyQjl1b1pOdEZGcGN4c1FqUmJZSnBrXzBMVmV2UWQ3aXN5Z2pTOHVhQ2N3?oc=5"
       },
-      "published": "2026-12-22T13:18:44.000Z",
+      "published": "2026-12-23T18:06:17.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 61,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -40,32 +81,32 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 14.249678958333334,
+        "impact": 10,
+        "timeliness": 16.37323479166667,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
+        "industry",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "aacb226d52a3cd9998e2faa3",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Longmont Times-Call",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXS1VGS19tQW5VMm45MU43TzVadEFJTXBRa19rN1d2UklNVkdqM3NrYTU1NFZrbWJlOU9PMU44OUlBLUdtTjBjd0hGZU5hYVlfUzVvUzhqTk0tT01jeHNVbWl4WmN0WVQ1Qk4xOHVPbnk?oc=5",
-      "source": "Longmont Times-Call",
+      "id": "f00692e65619c717d23a1be1",
+      "title": "Suspected Russian Drone Attack Puts Serbia's Ties With Moscow at Risk - Crude Oil Prices Today | OilPrice.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzdHVktFREE4V3NyZ0JBTVpRcWtLVW1teXp1RTl1QUdnYU5KQ19xQ1g4V1VvREF2WkdSUlhrUTEwNGxOSDY1N2J5N2hVQjVsWjJ1SU9YVzYwREhRX0NtbndXSFBRamNUaExSLUduekhNZU9FSFdsSzJlcHAwR1ZBZE1mcVpabXktNmh3cHVTbzQybTBCRm9TZ1R5Q1pUeHVPbWtCcFp1SE1XYVp0YjZYNm5LMNIBuAFBVV95cUxNN3BSZ3Jjd3NzY2tpdm4xNi1iODR6SXVmMUFfeHhYWDg2TExmQWhpTWktaGNlVzcxSGpacWpEc2xsbkRjUkU1NE14RWRtOG9UQ3pJekQzLVMxcDdkYmRkN2t1d0ZCdzJZSEd5QkhHdFhIc0dscGhoRkpvajc5T1JlalRzUnQtTzFDZVRhZHJkVDBjaUtCSkh4WVdYRG1YWHE3bVFocWNQV2dRdmVHYTNmc0pPV1J3Rlk0?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXS1VGS19tQW5VMm45MU43TzVadEFJTXBRa19rN1d2UklNVkdqM3NrYTU1NFZrbWJlOU9PMU44OUlBLUdtTjBjd0hGZU5hYVlfUzVvUzhqTk0tT01jeHNVbWl4WmN0WVQ1Qk4xOHVPbnk?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzdHVktFREE4V3NyZ0JBTVpRcWtLVW1teXp1RTl1QUdnYU5KQ19xQ1g4V1VvREF2WkdSUlhrUTEwNGxOSDY1N2J5N2hVQjVsWjJ1SU9YVzYwREhRX0NtbndXSFBRamNUaExSLUduekhNZU9FSFdsSzJlcHAwR1ZBZE1mcVpabXktNmh3cHVTbzQybTBCRm9TZ1R5Q1pUeHVPbWtCcFp1SE1XYVp0YjZYNm5LMNIBuAFBVV95cUxNN3BSZ3Jjd3NzY2tpdm4xNi1iODR6SXVmMUFfeHhYWDg2TExmQWhpTWktaGNlVzcxSGpacWpEc2xsbkRjUkU1NE14RWRtOG9UQ3pJekQzLVMxcDdkYmRkN2t1d0ZCdzJZSEd5QkhHdFhIc0dscGhoRkpvajc5T1JlalRzUnQtTzFDZVRhZHJkVDBjaUtCSkh4WVdYRG1YWHE3bVFocWNQV2dRdmVHYTNmc0pPV1J3Rlk0?oc=5"
       },
-      "published": "2026-12-22T13:18:32.000Z",
+      "published": "2026-12-23T15:00:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 61,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -83,32 +124,32 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 14.249401180555555,
+        "impact": 10,
+        "timeliness": 16.114507939814814,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
+        "industry",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "dc87f71bf874524a6f3ebfce",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - The Morning Call",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwUFB3MEtuNTFuT0NsQ0dLODNKMk1IeE0xQVAteEpxYUI2SXI2NDVoNElZVzVRZ01GdXZyOXh4Smdab0VScDI0SW1WajlPT3Y4ZmpETkJ1LUZ1SzNJNERlZFpKcW9JeUFVVUN3?oc=5",
-      "source": "The Morning Call",
+      "id": "d3b0514a4094bf6278dd0fea",
+      "title": "Iraq to Send Delegation to Iran Over Drone Attacks on Its Oil Tankers - The Defense Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JRTROMEFXSnJmOWQyTkZGQngwQ0lvbS1tVTI1aFRDTWxGVTg2dUYwQ0FjLVYxbFBpbDM3aFBzV3FVOS12N0ZRYmhyWG1zZDZaRkJhQ3NHVFJFYVBSRGhHNi0wT01ncUVSd1kwWTh4SFI?oc=5",
+      "source": "The Defense Post",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwUFB3MEtuNTFuT0NsQ0dLODNKMk1IeE0xQVAteEpxYUI2SXI2NDVoNElZVzVRZ01GdXZyOXh4Smdab0VScDI0SW1WajlPT3Y4ZmpETkJ1LUZ1SzNJNERlZFpKcW9JeUFVVUN3?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JRTROMEFXSnJmOWQyTkZGQngwQ0lvbS1tVTI1aFRDTWxGVTg2dUYwQ0FjLVYxbFBpbDM3aFBzV3FVOS12N0ZRYmhyWG1zZDZaRkJhQ3NHVFJFYVBSRGhHNi0wT01ncUVSd1kwWTh4SFI?oc=5"
       },
-      "published": "2026-12-22T13:18:25.000Z",
+      "published": "2026-12-23T09:22:46.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 61,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -126,32 +167,32 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 14.249239143518519,
+        "impact": 10,
+        "timeliness": 15.646128310185185,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
+        "industry",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "2101f0cd224ebf311795cdfb",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Red Bluff Daily News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ueUE4TDFaN1BMdmVEWlZobXBMdnFuSVMySFBaTU5tY3AyMzc3bGpQYTZJMkw1RXNlTUtRWnA4QTJPZ3pVNDNYV2J1Ni1RYUJ2S1llcDhBNktPY2NLY1RfXzQzSnFLV3FQcFBCQTl2azAyNGQ5d3NFXzBuQQ?oc=5",
-      "source": "Red Bluff Daily News",
+      "id": "a1476dfc5ee2fff0d9be7376",
+      "title": "Yemen's Houthis claim attacks on Saudi gas plant, Aramco and Red Sea port - chinadailyhk",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nd3VQLXYySVZRUnZPR0JMSHM5d2oyMjF5VGRKTE9BU3V0M3pOT05fY1FfYnViR3hOcy1QamZhN2ZlNEJ4X0xROEE5bS03RUNDS1U5eklCYTE?oc=5",
+      "source": "chinadailyhk",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ueUE4TDFaN1BMdmVEWlZobXBMdnFuSVMySFBaTU5tY3AyMzc3bGpQYTZJMkw1RXNlTUtRWnA4QTJPZ3pVNDNYV2J1Ni1RYUJ2S1llcDhBNktPY2NLY1RfXzQzSnFLV3FQcFBCQTl2azAyNGQ5d3NFXzBuQQ?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nd3VQLXYySVZRUnZPR0JMSHM5d2oyMjF5VGRKTE9BU3V0M3pOT05fY1FfYnViR3hOcy1QamZhN2ZlNEJ4X0xROEE5bS03RUNDS1U5eklCYTE?oc=5"
       },
-      "published": "2026-12-22T13:18:24.000Z",
+      "published": "2026-12-23T06:24:46.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 60,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -169,32 +210,116 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 15,
-        "timeliness": 14.24921599537037,
+        "impact": 10,
+        "timeliness": 15.398906087962963,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
+        "industry",
+        "chinese-interest"
+      ]
+    },
+    {
+      "id": "d2875691e5cd9e8f47f256e1",
+      "title": "Burundi/DRC/Rwanda • Ruzizi III dam taken hostage by war - Africa Intelligence",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDlGNWFLeW1nOHMxR2V1TkZNSW5na0sxcFpKYTg5S09hS0MxNjM5M0hDU3lZZy03S1E5ZFYyelNQeG56MVBob1VSR081V2FQRG9tYmVoLXFfUWF6RDd0YXh1Rm9wWFNWY21GektqeVhWdldsSzNxZTJ4SGlMcGliN1NjUHN6UVhkcHd0V1FTMmNLUjlzM0xrZ3ZscGZNeW4yRUh3Yi11a29kRFFEOEl3?oc=5",
+      "source": "Africa Intelligence",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDlGNWFLeW1nOHMxR2V1TkZNSW5na0sxcFpKYTg5S09hS0MxNjM5M0hDU3lZZy03S1E5ZFYyelNQeG56MVBob1VSR081V2FQRG9tYmVoLXFfUWF6RDd0YXh1Rm9wWFNWY21GektqeVhWdldsSzNxZTJ4SGlMcGliN1NjUHN6UVhkcHd0V1FTMmNLUjlzM0xrZ3ZscGZNeW4yRUh3Yi11a29kRFFEOEl3?oc=5"
+      },
+      "published": "2026-12-23T05:46:08.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 15.345248680555557,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
+      ]
+    },
+    {
+      "id": "c32e0abdee626e5cf1b00d36",
+      "title": "Tanker attacks escalate off Basra as drones hit Iraq's oil shipping hub - Gulf News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM25DU3VEM2NETTZlUFNaUlhuaHFya2hWTW5OdUMzbkFZVXg0ejdYc1I0LXdxQUNrN2JhbDgxaHFXbFIyZWh3NW5zbzJwRzdJdGNxYVVWUGVERmxMX2Q2NWp6am1vYlAybWFOeW04X0dKN2hWUUczSGpLUWd5ZVEtMmNQTVc5NUdaaUxWdzZjN0dGcVFwekxwYnRSRTNmR3VyLTZjcVdvTDBTMFkyOEt2MEU5UFbSAccBQVVfeXFMUHlQcnhVMGdoT3BRakV3dWltUXpNSzZRMjhXbExnSXo5TzkyMVNkSnlQM3l5Z2gyRkRJZ0oyNDZmRnhzcnRFUUtKUzd2TnR6MXhYYnI4REJadjVOaC0xUmxNc2dUY0xOUzg3cUc5ekh6LTJRWkZBZDZpbmlFWGE2eG9JMmp0eTE5WmprYUhtVENRMzdDTHpBTXBIMFI4ZlJQRWgyS05LMmkyelVSaGdvT082NmdoMWh0enExeWpRRTJfOThYTnZBUQ?oc=5",
+      "source": "Gulf News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM25DU3VEM2NETTZlUFNaUlhuaHFya2hWTW5OdUMzbkFZVXg0ejdYc1I0LXdxQUNrN2JhbDgxaHFXbFIyZWh3NW5zbzJwRzdJdGNxYVVWUGVERmxMX2Q2NWp6am1vYlAybWFOeW04X0dKN2hWUUczSGpLUWd5ZVEtMmNQTVc5NUdaaUxWdzZjN0dGcVFwekxwYnRSRTNmR3VyLTZjcVdvTDBTMFkyOEt2MEU5UFbSAccBQVVfeXFMUHlQcnhVMGdoT3BRakV3dWltUXpNSzZRMjhXbExnSXo5TzkyMVNkSnlQM3l5Z2gyRkRJZ0oyNDZmRnhzcnRFUUtKUzd2TnR6MXhYYnI4REJadjVOaC0xUmxNc2dUY0xOUzg3cUc5ekh6LTJRWkZBZDZpbmlFWGE2eG9JMmp0eTE5WmprYUhtVENRMzdDTHpBTXBIMFI4ZlJQRWgyS05LMmkyelVSaGdvT082NmdoMWh0enExeWpRRTJfOThYTnZBUQ?oc=5"
+      },
+      "published": "2026-12-23T03:48:47.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 15.182262569444443,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "bb491730662cd13aa0d6edf2",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - thereporteronline",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sLVlkZE5WbExFVklaY1J4bG5ZdnhKU2VyakJXRDlKemZhWEl1SEIzQVBaUDJFWkZ4bDNzUEd3Q3dKRnNFanMtSUpWZ0V0TWJyZGhzLTNQbTBxSVh1aW5VUFFFSElxRVhQQW5FczNDX2FETURmTl8xbk9Rdw?oc=5",
-      "source": "thereporteronline",
+      "id": "7f6b2030a2599bad8ab91f20",
+      "title": "Newman Western Australia: Confronting footage of police officer being run down by speeding car before driver dies - Nine.com.au",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY2R4d1FnR0hZamRpOGhDajJPS1RyUVd3ZktVNWtOVi05WWtfT2NQR08xZnRza2dxSkJSVVd1VXhKWW9EWGttcG9fQmFYTlRydE43bUd4YWFudnlDRlZreVZGOHU0TlpxY25rREQxOFdpb1pFQlczeHVGcW43T29ZelJzYi1ucWo2b240eU5iajlqZEhoVmFGWUVqaVVkWHZQVEVyZ0ZZNVJ3bk5ySVU5T1lWNWQ0NVE0TDNSWHdYVmF0czJRNTJuRWRaY294NnJTUVhaYkR3?oc=5",
+      "source": "Nine.com.au",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sLVlkZE5WbExFVklaY1J4bG5ZdnhKU2VyakJXRDlKemZhWEl1SEIzQVBaUDJFWkZ4bDNzUEd3Q3dKRnNFanMtSUpWZ0V0TWJyZGhzLTNQbTBxSVh1aW5VUFFFSElxRVhQQW5FczNDX2FETURmTl8xbk9Rdw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY2R4d1FnR0hZamRpOGhDajJPS1RyUVd3ZktVNWtOVi05WWtfT2NQR08xZnRza2dxSkJSVVd1VXhKWW9EWGttcG9fQmFYTlRydE43bUd4YWFudnlDRlZreVZGOHU0TlpxY25rREQxOFdpb1pFQlczeHVGcW43T29ZelJzYi1ucWo2b240eU5iajlqZEhoVmFGWUVqaVVkWHZQVEVyZ0ZZNVJ3bk5ySVU5T1lWNWQ0NVE0TDNSWHdYVmF0czJRNTJuRWRaY294NnJTUVhaYkR3?oc=5"
       },
-      "published": "2026-12-22T13:18:16.000Z",
+      "published": "2026-12-23T02:53:42.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
+      "score": 60,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -211,34 +336,469 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
+        "severity": 30,
         "impact": 15,
-        "timeliness": 14.249030810185186,
+        "timeliness": 15.105757939814815,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security"
+      ]
+    },
+    {
+      "id": "f4ec0aded1c2fc260ffdbe93",
+      "title": "Oil tankers hit by drones, projectiles off Iraq, UAE as Gulf attacks surge - The Jerusalem Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5",
+      "source": "The Jerusalem Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbXlJUTJrZW9Da0NpZWNRcTI4SmlfTmU0WmlBX01KRDdCY1JJbFZUVUx0ZkVNaEVLSFVzLUFTWmRYUzdvdXdsRjVQMjQtdlg0MzlTUVlsYXpWYzdp?oc=5"
+      },
+      "published": "2026-12-22T14:57:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.111452384259259,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
-        "operational-disruption",
+        "industry",
         "drone-attack-lead"
       ]
     },
     {
-      "id": "24313227c0fdb18249d9305e",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Press Telegram",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xLTdibDd4WGpTdlZYeUJXVW5raGI0dFpZQVhKQ194dEk2cUYyVUZjOW9ZTkxSOVdnV190LW45V1hfSWdGTURJOEJ6aTROcE9acnIzWnRlaTRWNWdUU2FMOWN4OFN3VWVmWGVnYVJFbVQ4ZElJV1E?oc=5",
-      "source": "Press Telegram",
+      "id": "ab1374ff09d639945aa54367",
+      "title": "Another Gujarat vessel attacked by drone at Oman port: Salaya's 'Nure Ahmed' vessel engulfed in flames; 12 ... - Bhaskar English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3hSSm8zU3YyS1c2M2poci1WcFo3b21mWmNycUptRTFjN1hjbWhBdWZkZFZrd2tqd2U4NGY1WlA1X1ZnNmNLWS1YYXhaRmZlU0I5dW84OVFCZkFfU1VQNU5WQ1BRSnJYTWk0dGZqNmo4c1R4NlY4LXB5RVJJN3hwOXp6dy02aFZWcml5b3dqOFBURkpCeWhrbVdhRFZOdmx6TTZ2akJOa2JMVDNXTkFqc1NHc1loLUp5UmVSNdIBwgFBVV95cUxPRHJxUzRGcUxuU0wxQUxhNGVyeVR2dVVxRjAyT1ltRHg5d2l3NEkzNTVVNHBVWE1ld003TThRUnU5a0s2ZldIRXE1d3NLekZKNHlhQUVkVXN0ZV9wQ0d1a2tjMGVoRWNNQlJwaWw4SGVLUE1hWk1vclB1TFlfYndEM1R6TnZWOUNnSGVoY1hGbjVlWl81NW12OTY4aGlkeXg2WDhkWi1KMnpmeEV5bDJoa2FmMHdtN21oOHdRbGNkdVBUUQ?oc=5",
+      "source": "Bhaskar English",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xLTdibDd4WGpTdlZYeUJXVW5raGI0dFpZQVhKQ194dEk2cUYyVUZjOW9ZTkxSOVdnV190LW45V1hfSWdGTURJOEJ6aTROcE9acnIzWnRlaTRWNWdUU2FMOWN4OFN3VWVmWGVnYVJFbVQ4ZElJV1E?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ3hSSm8zU3YyS1c2M2poci1WcFo3b21mWmNycUptRTFjN1hjbWhBdWZkZFZrd2tqd2U4NGY1WlA1X1ZnNmNLWS1YYXhaRmZlU0I5dW84OVFCZkFfU1VQNU5WQ1BRSnJYTWk0dGZqNmo4c1R4NlY4LXB5RVJJN3hwOXp6dy02aFZWcml5b3dqOFBURkpCeWhrbVdhRFZOdmx6TTZ2akJOa2JMVDNXTkFqc1NHc1loLUp5UmVSNdIBwgFBVV95cUxPRHJxUzRGcUxuU0wxQUxhNGVyeVR2dVVxRjAyT1ltRHg5d2l3NEkzNTVVNHBVWE1ld003TThRUnU5a0s2ZldIRXE1d3NLekZKNHlhQUVkVXN0ZV9wQ0d1a2tjMGVoRWNNQlJwaWw4SGVLUE1hWk1vclB1TFlfYndEM1R6TnZWOUNnSGVoY1hGbjVlWl81NW12OTY4aGlkeXg2WDhkWi1KMnpmeEV5bDJoa2FmMHdtN21oOHdRbGNkdVBUUQ?oc=5"
       },
-      "published": "2026-12-22T13:18:04.000Z",
+      "published": "2026-12-22T14:27:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 14.06867460648148,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "63c6bf8ad1296a06db9923ce",
+      "title": "Chinese strike on drones of the Armed Forces of Ukraine: Beijing blocked the supply of micro-motors to Kiev - EADaily",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVzduTl9SU3RBNjhwcEl2eTBwbGQyNnRQMnNlRjhLU0pOTWI3UUxPMUtrMDF3S3lKUjFXMUluaXFPYWNYb0IxaWpiTS1iSjZPNG92UHlrREVqbnJ3Nl8xalczQkhMVGhyMldHQ2haR2ZQTlgyZGZ4cUktSkpFRk0yN2UweGNZNDR1X0QtRlNmWF9YWkpDNzlpSktTSlo0MGIwS2otRF9WeEZyMUgtOEI4S2hvWFRxaU1uOXVBU0xabURuanJFUmM5Yk1BY1J2dF8tN05IRlp2Vlc5MUt0V1HSAeIBQVVfeXFMT3owdTJKclFjdDVRZFZQZkRVdWcyRTJIVnJwaGhzU21DVFlheFJSLXIzQ3EyQXkyNWtpNDFVbXI2bjVfLVRFWGFSclVhaDNDUWY0R1doaGdVSjBwME5ab05aT3lTSVRGMnhsRkRLR3UxZ1lYYmdnOUtlaWZVcktibEpodWVlMEhuM0NRMzJIY2Q3bnR0a1ktc3MtMzhlZkt5V3lhQjlkQlNnUXZIcTR5bzhBV0pxemxldWNBWHdhalJzaFloanhZek9hd2c1NkRkMkp4S0hQazJDRjlfMENFRmg1Zw?oc=5",
+      "source": "EADaily",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVzduTl9SU3RBNjhwcEl2eTBwbGQyNnRQMnNlRjhLU0pOTWI3UUxPMUtrMDF3S3lKUjFXMUluaXFPYWNYb0IxaWpiTS1iSjZPNG92UHlrREVqbnJ3Nl8xalczQkhMVGhyMldHQ2haR2ZQTlgyZGZ4cUktSkpFRk0yN2UweGNZNDR1X0QtRlNmWF9YWkpDNzlpSktTSlo0MGIwS2otRF9WeEZyMUgtOEI4S2hvWFRxaU1uOXVBU0xabURuanJFUmM5Yk1BY1J2dF8tN05IRlp2Vlc5MUt0V1HSAeIBQVVfeXFMT3owdTJKclFjdDVRZFZQZkRVdWcyRTJIVnJwaGhzU21DVFlheFJSLXIzQ3EyQXkyNWtpNDFVbXI2bjVfLVRFWGFSclVhaDNDUWY0R1doaGdVSjBwME5ab05aT3lTSVRGMnhsRkRLR3UxZ1lYYmdnOUtlaWZVcktibEpodWVlMEhuM0NRMzJIY2Q3bnR0a1ktc3MtMzhlZkt5V3lhQjlkQlNnUXZIcTR5bzhBV0pxemxldWNBWHdhalJzaFloanhZek9hd2c1NkRkMkp4S0hQazJDRjlfMENFRmg1Zw?oc=5"
+      },
+      "published": "2026-12-24T13:02:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.950619050925926,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "chinese-interest",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "21382beca2cf08d2fff02473",
+        "bc5d69a8a6465e90f0e46adc",
+        "21df01bd4a77896d0cd3fd0f",
+        "da7096b4e41fc39a3b4d3489",
+        "df9122ffd7796a26f91d670f",
+        "fd0b4639c89fcd5af3916858",
+        "9711f04b319b36afec653ea1",
+        "402ae4476038dcde4f338332",
+        "5b166d38602c29bd39a42c3d",
+        "d84af6e775c13f892000015f",
+        "628177df1dd9b05b6c01dffb",
+        "2b9342f1ec9e4229348c84f6",
+        "ebc1caf6a4ed899e835ca160",
+        "aa612c2ab6c5ab280da8675c",
+        "8e27e34e66861f4a70345b32",
+        "e5b4536e88b73c49ad905f8f",
+        "ffd126be4e4fd7d6f1685d8c",
+        "01c406d299fe4350df3a2a11",
+        "9ac0b24a70bcae9e4f24e3a9"
+      ]
+    },
+    {
+      "id": "c2480ff5b8c0d1530ffd4df6",
+      "title": "Russia's oil output falls to 23-year low as Ukrainian refinery strikes leave crude with nowhere to go - IntelliNews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUDFEUWM1VUFsYXpnUlZMNmFtejdmTHdKOHBnb0UyaDFKQ0pLb0ZGcDBoNDhYTDVZSFJoQ29PTG4zaVNITjB0MTNGYTBDRl9YUGNzV2RTT2pNT3B2NnBzWkxwbDBuNkM2TU5qY0l4SDcxcEVJLVFONVpKSk5MZElITlhiVE1VcHBXb1BDR2l1cHBXUG5xOHBnZUZZRlAwSWQtTmR0eXNELUk3MEgtVVYtTmtKUzlRZENnRDVFMXdXNUUtMDhzbmxfZw?oc=5",
+      "source": "IntelliNews",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUDFEUWM1VUFsYXpnUlZMNmFtejdmTHdKOHBnb0UyaDFKQ0pLb0ZGcDBoNDhYTDVZSFJoQ29PTG4zaVNITjB0MTNGYTBDRl9YUGNzV2RTT2pNT3B2NnBzWkxwbDBuNkM2TU5qY0l4SDcxcEVJLVFONVpKSk5MZElITlhiVE1VcHBXb1BDR2l1cHBXUG5xOHBnZUZZRlAwSWQtTmR0eXNELUk3MEgtVVYtTmtKUzlRZENnRDVFMXdXNUUtMDhzbmxfZw?oc=5"
+      },
+      "published": "2026-12-24T13:01:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.949230162037036,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "4c663d15ef99184357cad2ec",
+      "title": "Two Indians Missing, Three Injured After Projectile Strikes Oil Tanker Off Oman's Shinas Coast - Times Now",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEdJNl9VS1N2TThaOVF0UHd1UTVMUEl4QXpEZ2hEZ3VZTjc1MHhRSmhpTXZwQi02cDF4Y19hTlpMbE9ka2FhRldaRXhaSHdXeHdYSWphNHdLX1dzNEJpY05Kc0JTNE0zRTlISGpMdlV5MXh3bF9fV0M0LVZyb2l4aHYxZUZjWEdfU3RDRklMX0ZJR0pqV2hhdlJHVjZkQjRWQXA5a1ZiODhzZ1hqOVhVZ0lvR3hoT0Vqam5oVGJaZFB4WTY5QXplUkZxWXZaeHVucmNCVjA5SXd2UEc1TXfSAeMBQVVfeXFMTkxRTmZWeWdOTldVQ1FsWnZtT1k0VFpQeXJuOEpmckxVeGUtSkJjUnoyUU1ielJjb196aGswRUpDRktXdlozeGxVbG1MRzNIdTBuYkVFVnFyYU9NWFc3YkY1bFl4Z2dTYmRVWXpCdmMwd21kNjhsTTBWSVQ5cHNVNmloMzZEbngtN1NHUVM4b1VVR1M0Z3RoeHdua0I5amY4NnNXSm0tai1DdTVtMktpMmhyTGlNNV92X2h4R1hzWUFfUjRpaGY2T2VkRVlvTnNvUGxyWkJrNFQzOHp3SWVIeDFMQTA?oc=5",
+      "source": "Times Now",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEdJNl9VS1N2TThaOVF0UHd1UTVMUEl4QXpEZ2hEZ3VZTjc1MHhRSmhpTXZwQi02cDF4Y19hTlpMbE9ka2FhRldaRXhaSHdXeHdYSWphNHdLX1dzNEJpY05Kc0JTNE0zRTlISGpMdlV5MXh3bF9fV0M0LVZyb2l4aHYxZUZjWEdfU3RDRklMX0ZJR0pqV2hhdlJHVjZkQjRWQXA5a1ZiODhzZ1hqOVhVZ0lvR3hoT0Vqam5oVGJaZFB4WTY5QXplUkZxWXZaeHVucmNCVjA5SXd2UEc1TXfSAeMBQVVfeXFMTkxRTmZWeWdOTldVQ1FsWnZtT1k0VFpQeXJuOEpmckxVeGUtSkJjUnoyUU1ielJjb196aGswRUpDRktXdlozeGxVbG1MRzNIdTBuYkVFVnFyYU9NWFc3YkY1bFl4Z2dTYmRVWXpCdmMwd21kNjhsTTBWSVQ5cHNVNmloMzZEbngtN1NHUVM4b1VVR1M0Z3RoeHdua0I5amY4NnNXSm0tai1DdTVtMktpMmhyTGlNNV92X2h4R1hzWUFfUjRpaGY2T2VkRVlvTnNvUGxyWkJrNFQzOHp3SWVIeDFMQTA?oc=5"
+      },
+      "published": "2026-12-24T12:55:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.94129034722222,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "21df01bd4a77896d0cd3fd0f",
+      "title": "Le Pen condemns Russian drone strike on ICRC office in Kyiv - Interfax-Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sZkx1Q1pNQ0FSeVJYNmtMYkJDTi1rN0FDLXZ4VS0xWlpNMVZGLTAwSE1FdGF0YXJBWnplNGNyNWVlYXl5MGZkU3NPNlBWNE1iMnBhUjFmUXJ2VVlMdkpzVlBR0gFnQVVfeXFMT1lzZUxobmVaS1dXZ1Eya29SYVdHUU5JVGFneUlBTnRWVTl0RGY1WUZLeFZETVd3dmtDWjdmRWFDT3dEMldjWHA4QXRFZjUybVVKNHRyS3pubzRQU09RRHk1LTVVYmp3UQ?oc=5",
+      "source": "Interfax-Ukraine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sZkx1Q1pNQ0FSeVJYNmtMYkJDTi1rN0FDLXZ4VS0xWlpNMVZGLTAwSE1FdGF0YXJBWnplNGNyNWVlYXl5MGZkU3NPNlBWNE1iMnBhUjFmUXJ2VVlMdkpzVlBR0gFnQVVfeXFMT1lzZUxobmVaS1dXZ1Eya29SYVdHUU5JVGFneUlBTnRWVTl0RGY1WUZLeFZETVd3dmtDWjdmRWFDT3dEMldjWHA4QXRFZjUybVVKNHRyS3pubzRQU09RRHk1LTVVYmp3UQ?oc=5"
+      },
+      "published": "2026-12-24T12:49:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.93256349537037,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "crossLanguageReviewIds": [
+        "21382beca2cf08d2fff02473",
+        "bc5d69a8a6465e90f0e46adc",
+        "63c6bf8ad1296a06db9923ce",
+        "da7096b4e41fc39a3b4d3489",
+        "df9122ffd7796a26f91d670f",
+        "fd0b4639c89fcd5af3916858",
+        "9711f04b319b36afec653ea1",
+        "402ae4476038dcde4f338332",
+        "5b166d38602c29bd39a42c3d",
+        "d84af6e775c13f892000015f",
+        "628177df1dd9b05b6c01dffb",
+        "2b9342f1ec9e4229348c84f6",
+        "ebc1caf6a4ed899e835ca160",
+        "aa612c2ab6c5ab280da8675c",
+        "8e27e34e66861f4a70345b32",
+        "e5b4536e88b73c49ad905f8f",
+        "ffd126be4e4fd7d6f1685d8c",
+        "01c406d299fe4350df3a2a11",
+        "9ac0b24a70bcae9e4f24e3a9",
+        "3c5620fdf8713975202cf657",
+        "0fb3c2d905ee8daaf42ce807"
+      ]
+    },
+    {
+      "id": "78b3c62022407bc91d65e469",
+      "title": "Two Indian crew missing, three injured after projectile strikes oil tanker off Oman - Gulf News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGc4TUFWaDBnOU1PS3FKWUZ4OE1ZZm5SdGZUMDg5RjNPMExObmhSWkhxOUViT2l1bENra0VueV9lZlg4bWp4Rk5JUk1DT2FsSzIzei1WX0JxNDNVTGVEVGYwb1ZDNUJvejJOWGZtQ0w4SlpVaFRqMnVYWmQ0aEtIZFhGSkh2TUw3VlhYZ0g4M3JuRWdLLXZzQ0F0dkhHNUl1V1ZnUUpIZ084b1lBSGZBSm82R2xBZzFwR3k2TGgxdER3N0pfTlZqQWFkRdIB4AFBVV95cUxPWVd5Yjh2WjBWbFpvaDMtcURDWXpvNjBZcFg1dU9ESmZwWDNoVkNfVXlZYmt6ZXFIVzJBZTY3bm5XOVpBeG9rZUhycWdUbUtCRFZFZ25CNUg5bDNYNUNSdF9tajNfVy1LZnYwbjh5VzJGT2dhaVRMbVBVREFqMUktYWJQMU9GM0hsSzZnYlAyN2JkWG10S29KaURPcVNNaFBUSmYwYkppd1hxUzZkTHNGQmdZS3d0YlZCNmlBNU9WYy11endtbUJHVTlhSV9rcU40ZU5wU3ZKWjVabUQzc1g5TQ?oc=5",
+      "source": "Gulf News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGc4TUFWaDBnOU1PS3FKWUZ4OE1ZZm5SdGZUMDg5RjNPMExObmhSWkhxOUViT2l1bENra0VueV9lZlg4bWp4Rk5JUk1DT2FsSzIzei1WX0JxNDNVTGVEVGYwb1ZDNUJvejJOWGZtQ0w4SlpVaFRqMnVYWmQ0aEtIZFhGSkh2TUw3VlhYZ0g4M3JuRWdLLXZzQ0F0dkhHNUl1V1ZnUUpIZ084b1lBSGZBSm82R2xBZzFwR3k2TGgxdER3N0pfTlZqQWFkRdIB4AFBVV95cUxPWVd5Yjh2WjBWbFpvaDMtcURDWXpvNjBZcFg1dU9ESmZwWDNoVkNfVXlZYmt6ZXFIVzJBZTY3bm5XOVpBeG9rZUhycWdUbUtCRFZFZ25CNUg5bDNYNUNSdF9tajNfVy1LZnYwbjh5VzJGT2dhaVRMbVBVREFqMUktYWJQMU9GM0hsSzZnYlAyN2JkWG10S29KaURPcVNNaFBUSmYwYkppd1hxUzZkTHNGQmdZS3d0YlZCNmlBNU9WYy11endtbUJHVTlhSV9rcU40ZU5wU3ZKWjVabUQzc1g5TQ?oc=5"
+      },
+      "published": "2026-12-24T12:39:54.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.91992460648148,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "6fc91a23e5716efd8014608e",
+      "title": "Iran claims four oil tankers caught fire after mine strike in Strait of Hormuz - Gazeta Express",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkxIb1Z6TkZ6TEtSYk9pcGZXVGNtQnN3alE5MWdsTEwwcXFsdHZ3X1NnNG5LWjFuRVBya0pLOUZZWHRoZmpRQjNjUnl6Z3RTZEJ1Tl9ZQTQ5TDNwa3Rta18wMFZyaU93UGtHcGZROEI0TU94ZTRySHlnWTdQSUtsUllFc2xUUE9TaGlSQ3ZsTUZxNUk0YnpZb1RXTmxXRnhRNHpOZUJvNWVnMU5PYVhzUXBTTlN2bHJHcGVmSnN0cXlOSTFpVW9mUURUVi1IVzVVSWszalk1VjJsVl96?oc=5",
+      "source": "Gazeta Express",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkxIb1Z6TkZ6TEtSYk9pcGZXVGNtQnN3alE5MWdsTEwwcXFsdHZ3X1NnNG5LWjFuRVBya0pLOUZZWHRoZmpRQjNjUnl6Z3RTZEJ1Tl9ZQTQ5TDNwa3Rta18wMFZyaU93UGtHcGZROEI0TU94ZTRySHlnWTdQSUtsUllFc2xUUE9TaGlSQ3ZsTUZxNUk0YnpZb1RXTmxXRnhRNHpOZUJvNWVnMU5PYVhzUXBTTlN2bHJHcGVmSnN0cXlOSTFpVW9mUURUVi1IVzVVSWszalk1VjJsVl96?oc=5"
+      },
+      "published": "2026-12-24T12:34:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.91173016203704,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "da8d8164b2b3a8c5b916be08"
+      ],
+      "similarHeadlineIds": [
+        "da8d8164b2b3a8c5b916be08"
+      ]
+    },
+    {
+      "id": "da8d8164b2b3a8c5b916be08",
+      "title": "Iran claims four oil tankers caught fire after mine strike in Strait of Hormuz - Gazeta Express",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFlmWmNQdDN3QU1PUkdhUC1HSnNCQXI0MHNHbUFUOEF2dnhPVVFfZi02X2JPZUp0UFRJWjg1eXhIS3psVmM3QTNoTlpPUVgtNzY0b2dWOHRSeHRtZ0wyRDcyd2x4aHhmUXBsMUpUSXRZb3haUWt2MEw3ODREaWlxZURoSU5UdjdBZ0I1OWlVcUVIV0FEeEtsc3hILWJzZ0xBQklVWWxaSU5ac3Q1aWdvSTVidl95YUdTMGF4SWRUV2FyMXM1cmo0S19n?oc=5",
+      "source": "Gazeta Express",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFlmWmNQdDN3QU1PUkdhUC1HSnNCQXI0MHNHbUFUOEF2dnhPVVFfZi02X2JPZUp0UFRJWjg1eXhIS3psVmM3QTNoTlpPUVgtNzY0b2dWOHRSeHRtZ0wyRDcyd2x4aHhmUXBsMUpUSXRZb3haUWt2MEw3ODREaWlxZURoSU5UdjdBZ0I1OWlVcUVIV0FEeEtsc3hILWJzZ0xBQklVWWxaSU5ac3Q1aWdvSTVidl95YUdTMGF4SWRUV2FyMXM1cmo0S19n?oc=5"
+      },
+      "published": "2026-12-24T12:34:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.91173016203704,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ],
+      "possibleDuplicateIds": [
+        "6fc91a23e5716efd8014608e"
+      ],
+      "similarHeadlineIds": [
+        "6fc91a23e5716efd8014608e"
+      ]
+    },
+    {
+      "id": "04811b58f7728116f9d01f75",
+      "title": "New Basra tanker strike as Iraq finds attacks came from abroad - The New Arab",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDFvenlaaWRrNEpMRzlDVjFaMWRlc09oTzI0MWxJR0Y3ejNlVl90U2M4b0RqUF9aNXNqdFBURGtBckVjSmVFbGNTaWlmeTdtYzZfdk53MG1kbzlMVkJLZ1JaeHZVdzlibWFxcHNnYVdQY3ZBWnJQV0lsR3JGb20xTm5yRHZPRnQza08w0gGQAUFVX3lxTFBiZW1iS3UtbV9HaUNlUElMbktWQ3hZVjBBN2U0bkZ4YTFqd3h2aGlpZ2FhN3hPLTJfMFVxZTVrSUJTeWtSNE5YQUs1UWJZVnNMUlV3Zi1ZT0h4b2JxS0xDMXFnM1RQZG1LaVpuU0hMUlgzX01oSUV0d0VPX2RtaEtFSmtTaGFmYThBNGl3TnRvUw?oc=5",
+      "source": "The New Arab",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDFvenlaaWRrNEpMRzlDVjFaMWRlc09oTzI0MWxJR0Y3ejNlVl90U2M4b0RqUF9aNXNqdFBURGtBckVjSmVFbGNTaWlmeTdtYzZfdk53MG1kbzlMVkJLZ1JaeHZVdzlibWFxcHNnYVdQY3ZBWnJQV0lsR3JGb20xTm5yRHZPRnQza08w0gGQAUFVX3lxTFBiZW1iS3UtbV9HaUNlUElMbktWQ3hZVjBBN2U0bkZ4YTFqd3h2aGlpZ2FhN3hPLTJfMFVxZTVrSUJTeWtSNE5YQUs1UWJZVnNMUlV3Zi1ZT0h4b2JxS0xDMXFnM1RQZG1LaVpuU0hMUlgzX01oSUV0d0VPX2RtaEtFSmtTaGFmYThBNGl3TnRvUw?oc=5"
+      },
+      "published": "2026-12-24T12:19:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
@@ -256,35 +816,78 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 14.248753032407407,
-        "focus": 10,
+        "timeliness": 17.892193125,
+        "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "af7419b50172b40c498cd12f",
+      "title": "Drones Strike Rostov-on-Don as Power Disruptions Hit City - Peradaban.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIbzNnek1JLXBCSVliMWtNLWhsU1VldkJ3ZHdFUlJ6Q25jM0F3Vm50c2xaN1JNQVZLNFVYcjQ4LXFfTFJNSWZLaGRIVW1Ub0FvRG9CTjE5X28wZ2Znd0o3ZGh4MUhxRTBwd3Fmd1RLTQ?oc=5",
+      "source": "Peradaban.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIbzNnek1JLXBCSVliMWtNLWhsU1VldkJ3ZHdFUlJ6Q25jM0F3Vm50c2xaN1JNQVZLNFVYcjQ4LXFfTFJNSWZLaGRIVW1Ub0FvRG9CTjE5X28wZ2Znd0o3ZGh4MUhxRTBwd3Fmd1RLTQ?oc=5"
+      },
+      "published": "2026-12-24T11:41:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.838373680555556,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
         "operational-disruption",
         "drone-attack-lead"
       ],
       "similarHeadlineIds": [
-        "6676e7c78db74be32e03f9ec"
+        "dbcf6ed6bcd7cdc368d183c5",
+        "73700c884ea3fe4ee7da5fb8",
+        "40a54be34a5a1c0531a0d9e2"
       ]
     },
     {
-      "id": "7ef7a15316c542d45dcd0a65",
-      "title": "Three Iranians killed in drone strike in Iraq - Financial Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTBCTGRrRWw0RmoyTnEzanlYZmNXQUViZWNqSTUzczNOdm1IOS1LbTNXcFdHTGJnY2dxOVo3UkhwV2toQkJ5cE02d2ZmN2M4OExITVZPejh2blR6NXZLVVBEeWVjV09xU0xGWF9PU0t2c3dsNFlpci1rTmpWcmNrcUxJUGo?oc=5",
-      "source": "Financial Times",
+      "id": "dcbca652117032c484e15e6b",
+      "title": "Sudan Condemns Drone Strikes from Ethiopia, Vows to Defend Sovereignty - Sada Elbalad English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5",
+      "source": "Sada Elbalad English",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTBCTGRrRWw0RmoyTnEzanlYZmNXQUViZWNqSTUzczNOdm1IOS1LbTNXcFdHTGJnY2dxOVo3UkhwV2toQkJ5cE02d2ZmN2M4OExITVZPejh2blR6NXZLVVBEeWVjV09xU0xGWF9PU0t2c3dsNFlpci1rTmpWcmNrcUxJUGo?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5"
       },
-      "published": "2026-12-22T13:18:02.000Z",
+      "published": "2026-12-24T11:39:27.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
+      "score": 58,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
@@ -300,591 +903,15 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
+        "severity": 15,
         "impact": 15,
-        "timeliness": 14.24870673611111,
+        "timeliness": 17.83596627314815,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "0ee5a8390d55c976c2f934b0",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - The Press Democrat",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQmlCRHJ0c0QtWWJiLUlPYzFVMzRwU0txYlU1NWRneFoydE1xaUZ1QzFqbXVMZGVqSTZOdGVrR0hNNEVfTTNObldqUDktQ29sdlY1eHlienBpR1VUNFBYaFZreTNEbkQzRXdlc3gybHpfOGV5Y2c?oc=5",
-      "source": "The Press Democrat",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQmlCRHJ0c0QtWWJiLUlPYzFVMzRwU0txYlU1NWRneFoydE1xaUZ1QzFqbXVMZGVqSTZOdGVrR0hNNEVfTTNObldqUDktQ29sdlY1eHlienBpR1VUNFBYaFZreTNEbkQzRXdlc3gybHpfOGV5Y2c?oc=5"
-      },
-      "published": "2026-12-22T13:18:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.248683587962962,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "cbdfcbc577e7b4efa256f80c"
-      ]
-    },
-    {
-      "id": "f440248e2427637cf41c9aa6",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Lowell Sun",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5a1BRS2p3RklKekNBOGswdFk3eXZYd04zT1ZHdGpRTjY5akV0UWdZTzZSMEoteUUzeGlRUVE2cmpiTlRmU0FQd1N0UDlmYlE0N09oQW1EV2xCWTgtcjhYb3JWNGZQSzY4eVdpVVlBTGM?oc=5",
-      "source": "Lowell Sun",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5a1BRS2p3RklKekNBOGswdFk3eXZYd04zT1ZHdGpRTjY5akV0UWdZTzZSMEoteUUzeGlRUVE2cmpiTlRmU0FQd1N0UDlmYlE0N09oQW1EV2xCWTgtcjhYb3JWNGZQSzY4eVdpVVlBTGM?oc=5"
-      },
-      "published": "2026-12-22T13:17:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.24835951388889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "ef9b930cd21421cdf1064c0e",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Hartford Courant",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fR01xdDIxbXlVYkQ0ejNmbThvcTFXZ0F5X3ZlVF82TGNIQWROTFFSbV9CclZJN2FRenRocFBWVEdOeGo0R2pMcnVEb2xlU2Jtb0pIUEFRMjNzZDdiMzlab1VOWlMtWHJUZW5aVXFR?oc=5",
-      "source": "Hartford Courant",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fR01xdDIxbXlVYkQ0ejNmbThvcTFXZ0F5X3ZlVF82TGNIQWROTFFSbV9CclZJN2FRenRocFBWVEdOeGo0R2pMcnVEb2xlU2Jtb0pIUEFRMjNzZDdiMzlab1VOWlMtWHJUZW5aVXFR?oc=5"
-      },
-      "published": "2026-12-22T13:17:29.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247942847222223,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "8b9cfab4c0a7d6de184ac934",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - The Press-Enterprise",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45TU5YcHBSdk54NkpVaWtxN2JnSm5yMUU0SG5qekJwa2c0blZKenNXS0RVNktPcVJUd3NYVl9UWUdiVHhBWDktdTlGTFVfclNpY2cxdlVzTi1xQlowNjFxYThLTGZ0Y2ktVFNmVEoyN1MwSUF3U2U5cg?oc=5",
-      "source": "The Press-Enterprise",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45TU5YcHBSdk54NkpVaWtxN2JnSm5yMUU0SG5qekJwa2c0blZKenNXS0RVNktPcVJUd3NYVl9UWUdiVHhBWDktdTlGTFVfclNpY2cxdlVzTi1xQlowNjFxYThLTGZ0Y2ktVFNmVEoyN1MwSUF3U2U5cg?oc=5"
-      },
-      "published": "2026-12-22T13:17:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247919699074075,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "23cb0e84ec8eb2d0699ce06e",
-        "6ef11fea11ac24bdf1231ae4"
-      ]
-    },
-    {
-      "id": "92d8154ff2b6b497473d704a",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Loveland Reporter-Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EMFMzejFMekc2SWRSVURQUkJ1bngwMEtCQjZqRTlvd3B1UU9LaHduMXlSZHNPVGxQclpvTEJKOXVyTzNQQThkR1ExbzRoNzVJVTNxbF9CVE1ab0x0MzNxUHF3Q190VzNIcGpGeHQxcnlJWkNMaDFR?oc=5",
-      "source": "Loveland Reporter-Herald",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EMFMzejFMekc2SWRSVURQUkJ1bngwMEtCQjZqRTlvd3B1UU9LaHduMXlSZHNPVGxQclpvTEJKOXVyTzNQQThkR1ExbzRoNzVJVTNxbF9CVE1ab0x0MzNxUHF3Q190VzNIcGpGeHQxcnlJWkNMaDFR?oc=5"
-      },
-      "published": "2026-12-22T13:17:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247873402777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "cb66e8f2289fa32aa7ee79bb",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - The Standard-Speaker",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SQnBwMXlSSEZxMzlTQzMtYmdnTjJ5OTEtZDBNNndPOVA2YkFiWW1IOENWeHdlVmd1QUZnRmhXWVFFbmt5X3NnbXpFMlBodUVOeVpVR0Z3dXZBT1pVcUVLekZrRW1CTUlZTlFUSzBBU2ZBMWhxWU0zMg?oc=5",
-      "source": "The Standard-Speaker",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SQnBwMXlSSEZxMzlTQzMtYmdnTjJ5OTEtZDBNNndPOVA2YkFiWW1IOENWeHdlVmd1QUZnRmhXWVFFbmt5X3NnbXpFMlBodUVOeVpVR0Z3dXZBT1pVcUVLekZrRW1CTUlZTlFUSzBBU2ZBMWhxWU0zMg?oc=5"
-      },
-      "published": "2026-12-22T13:17:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.24782710648148,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "23cb0e84ec8eb2d0699ce06e",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Chico Enterprise-Record",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94SEtRRXg5TWJGU2RDN19LOXBuYnRPeWRZM3dSMHYzWWhxVk5hSm9CVGE5VUxhQU5jakJ1Q28wenpGNl8yS1lHTVJVUklydW9vN0RCRTB0TWVUTGdZQ0REcjBBQjBKdV9zYWFYOVZn?oc=5",
-      "source": "Chico Enterprise-Record",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94SEtRRXg5TWJGU2RDN19LOXBuYnRPeWRZM3dSMHYzWWhxVk5hSm9CVGE5VUxhQU5jakJ1Q28wenpGNl8yS1lHTVJVUklydW9vN0RCRTB0TWVUTGdZQ0REcjBBQjBKdV9zYWFYOVZn?oc=5"
-      },
-      "published": "2026-12-22T13:17:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.24773451388889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "8b9cfab4c0a7d6de184ac934",
-        "6ef11fea11ac24bdf1231ae4"
-      ]
-    },
-    {
-      "id": "18d72edb457d26c4a241974e",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Greeley Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzLW5CTkxnSGFyU1ItdWRRMjQwTzZJaWM4WmplVWV0aHBsYy01eHV0WkxUNUM3V3ZhNTh5Vzc1bTQyWTUwZjYwNElGRWkwTFU0QlMyQWVJMkl4YkktTzhuRk9kUktMRlgxeHJYNWVIUUhBc1drQ2lv?oc=5",
-      "source": "Greeley Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzLW5CTkxnSGFyU1ItdWRRMjQwTzZJaWM4WmplVWV0aHBsYy01eHV0WkxUNUM3V3ZhNTh5Vzc1bTQyWTUwZjYwNElGRWkwTFU0QlMyQWVJMkl4YkktTzhuRk9kUktMRlgxeHJYNWVIUUhBc1drQ2lv?oc=5"
-      },
-      "published": "2026-12-22T13:17:18.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247688217592593,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "853a0cd5ed4b010037477f1f",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - San Diego Union-Tribune",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pN0dMVlY1MzRnbUg5ay1IRVRVSkVYWGFJOVdPa2h4NDFieFRxbklBX2M4bjlYck4tVUxPWFJ4a3RoaWFjR3RyWHlyaXc5SkFVejhBUW91SFFzRlppbU9td0ozemVxaE9Ba1QzQXFLSUVhSEhpUTRSVXhuRlpNenc?oc=5",
-      "source": "San Diego Union-Tribune",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pN0dMVlY1MzRnbUg5ay1IRVRVSkVYWGFJOVdPa2h4NDFieFRxbklBX2M4bjlYck4tVUxPWFJ4a3RoaWFjR3RyWHlyaXc5SkFVejhBUW91SFFzRlppbU9td0ozemVxaE9Ba1QzQXFLSUVhSEhpUTRSVXhuRlpNenc?oc=5"
-      },
-      "published": "2026-12-22T13:17:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247665069444444,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "11f917f661059713d05c75b2",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Morning Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vYUpDNnVuTjBxbGQyeXZZVXExRmxhWGdvQ2VGNVBPdDhKcjNJMlhBWFIyeTc2b3JSdk9DME12c2hFZlJncGdBVEM4ZjF3UHp0T25xdzBlRkdMTTBRWkhmTFFJU1dUVUwzTUEwbjJDSGxiOEhWYW0w?oc=5",
-      "source": "Morning Journal",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vYUpDNnVuTjBxbGQyeXZZVXExRmxhWGdvQ2VGNVBPdDhKcjNJMlhBWFIyeTc2b3JSdk9DME12c2hFZlJncGdBVEM4ZjF3UHp0T25xdzBlRkdMTTBRWkhmTFFJU1dUVUwzTUEwbjJDSGxiOEhWYW0w?oc=5"
-      },
-      "published": "2026-12-22T13:17:14.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247595624999999,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b571c7e4a5fec8b1ba27462e",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Daily Press",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nTTI2dlRyN0dGT2daN2pzcm5Fd2wzV1E0Z3JkQWFDcXJBLV9xMDY5VE9PSURHQXNHOGhNdnpERnJvUm50bW04YlcwckUzWG9vRWVuSE9lUTRLN1JFdXZDYURfMktNWWkzUW1fbG5zclJKQQ?oc=5",
-      "source": "Daily Press",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nTTI2dlRyN0dGT2daN2pzcm5Fd2wzV1E0Z3JkQWFDcXJBLV9xMDY5VE9PSURHQXNHOGhNdnpERnJvUm50bW04YlcwckUzWG9vRWVuSE9lUTRLN1JFdXZDYURfMktNWWkzUW1fbG5zclJKQQ?oc=5"
-      },
-      "published": "2026-12-22T13:17:13.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.24757247685185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "9ac530b2b40c9fd6c5c4fb9c",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - The Times Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PcHdIYS1OYnB0Zzk2d0RtWkZldW5qalV0NExUVkNOOVh0aXdteGs3MkYzbFJ0NWx6TzBaSTk0c2c0aHRET1liRGY0cVlmMXBWT01KczY5dlFKakUteklFUlR6UVRGRnNJZldXQ1puS0ZIVDg?oc=5",
-      "source": "The Times Herald",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PcHdIYS1OYnB0Zzk2d0RtWkZldW5qalV0NExUVkNOOVh0aXdteGs3MkYzbFJ0NWx6TzBaSTk0c2c0aHRET1liRGY0cVlmMXBWT01KczY5dlFKakUteklFUlR6UVRGRnNJZldXQ1puS0ZIVDg?oc=5"
-      },
-      "published": "2026-12-22T13:17:11.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247526180555557,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "6ef11fea11ac24bdf1231ae4",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - Sentinel and Enterprise",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXVqVzJFczFUaHRCTTM3WTJJbXpMMXNqcGdjUEF4S3ZJejZPV1c4Y1dVazdpQUxuRzBwWUUyQmtoNTRoaHJrRFJiWU5YTFEyd3dBZDFwZWtyRng3clZHbHc0TnU2UjcxWm1JNHRvSXY1ZmVsWFdDbDBqNTdPYk5TcA?oc=5",
-      "source": "Sentinel and Enterprise",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXVqVzJFczFUaHRCTTM3WTJJbXpMMXNqcGdjUEF4S3ZJejZPV1c4Y1dVazdpQUxuRzBwWUUyQmtoNTRoaHJrRFJiWU5YTFEyd3dBZDFwZWtyRng3clZHbHc0TnU2UjcxWm1JNHRvSXY1ZmVsWFdDbDBqNTdPYk5TcA?oc=5"
-      },
-      "published": "2026-12-22T13:16:59.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 64,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 14.247248402777778,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "44f0dbd04b07e8ff0716d1cb",
-        "23cb0e84ec8eb2d0699ce06e",
-        "8b9cfab4c0a7d6de184ac934"
       ]
     }
   ]
