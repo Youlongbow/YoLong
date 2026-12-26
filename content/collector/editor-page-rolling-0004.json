@@ -1,13 +1,58 @@
 {
-  "collectionRunId": "51866750700",
+  "collectionRunId": "51903906973",
   "trialId": null,
-  "collectionObservedAt": "2026-12-25T23:53:53.642408+00:00",
+  "collectionObservedAt": "2026-12-26T05:39:59.403017+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-26T02:23:12.845Z",
+  "generated": "2026-12-26T05:49:51.363Z",
   "cohort": "rolling",
   "page": 4,
   "pages": 169,
   "queue": [
+    {
+      "id": "e55ee453ed14d2bf3be1f582",
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-23T19:50:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 15.169422314814815,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "04969b9eadbf15c586b2c531"
+      ]
+    },
     {
       "id": "7cc21c290754537fb8e75ad1",
       "title": "Three Oil Tankers Hit by Drone Attacks Near Iraq’s Basra Port; One Catches Fire, Reuters Reports - UrduPoint",
@@ -41,7 +86,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.311468333333334,
+        "timeliness": 15.024445462962962,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +129,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.052741481481482,
+        "timeliness": 14.765718611111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -108,8 +153,8 @@
       "published": "2026-12-23T09:22:46.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
@@ -127,7 +172,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.584361851851853,
+        "timeliness": 14.29733898148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -170,7 +215,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.337139629629629,
+        "timeliness": 14.05011675925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -181,142 +226,17 @@
       ]
     },
     {
-      "id": "d2875691e5cd9e8f47f256e1",
-      "title": "Burundi/DRC/Rwanda • Ruzizi III dam taken hostage by war - Africa Intelligence",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDlGNWFLeW1nOHMxR2V1TkZNSW5na0sxcFpKYTg5S09hS0MxNjM5M0hDU3lZZy03S1E5ZFYyelNQeG56MVBob1VSR081V2FQRG9tYmVoLXFfUWF6RDd0YXh1Rm9wWFNWY21GektqeVhWdldsSzNxZTJ4SGlMcGliN1NjUHN6UVhkcHd0V1FTMmNLUjlzM0xrZ3ZscGZNeW4yRUh3Yi11a29kRFFEOEl3?oc=5",
-      "source": "Africa Intelligence",
+      "id": "f691339a599e4b3936590851",
+      "title": "Iran Urges UN to Condemn US Drone Strike in Iraq - Tasnim",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnNIY29RaGJJNmV4S20xcUd6bzRsdXlraFJ0WWVyZUxMNzREMTQybUtsMWNkY2gzR01Lb2xFakR2ZG5wczRYSjgyZmlLMEFOc2xWSGNzaTJIaHNJTUd6dzd2R3RRWVZlMllLT0pPV2Ffa21WY1BuMFdwLUxhSERsOVhZWFEwWndfZTRra2hRTFNYR0VfTXFtSEdtME9XUHhoRV9V0gGoAUFVX3lxTFBkc0JIOThQczV0SjlrbGp2LXRNNUJmbGNRTkZ0Z2JnN2puWFpXR2ZyQ0M0NmszV0FJendoRVdDejF5OEN3VzF2YlpnQTFBOUpSc3RySldQMVMtRmhmeHAweVo0NERGR08tcGlCSnZiVGNsWGlUS0xsanJ5U19wYi1ZMjZRcFI3RUJXX2ltOFlpT3ZfV21rWlJILUVPXzJlUWVlN1F3dnFSMg?oc=5",
+      "source": "Tasnim",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDlGNWFLeW1nOHMxR2V1TkZNSW5na0sxcFpKYTg5S09hS0MxNjM5M0hDU3lZZy03S1E5ZFYyelNQeG56MVBob1VSR081V2FQRG9tYmVoLXFfUWF6RDd0YXh1Rm9wWFNWY21GektqeVhWdldsSzNxZTJ4SGlMcGliN1NjUHN6UVhkcHd0V1FTMmNLUjlzM0xrZ3ZscGZNeW4yRUh3Yi11a29kRFFEOEl3?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnNIY29RaGJJNmV4S20xcUd6bzRsdXlraFJ0WWVyZUxMNzREMTQybUtsMWNkY2gzR01Lb2xFakR2ZG5wczRYSjgyZmlLMEFOc2xWSGNzaTJIaHNJTUd6dzd2R3RRWVZlMllLT0pPV2Ffa21WY1BuMFdwLUxhSERsOVhZWFEwWndfZTRra2hRTFNYR0VfTXFtSEdtME9XUHhoRV9V0gGoAUFVX3lxTFBkc0JIOThQczV0SjlrbGp2LXRNNUJmbGNRTkZ0Z2JnN2puWFpXR2ZyQ0M0NmszV0FJendoRVdDejF5OEN3VzF2YlpnQTFBOUpSc3RySldQMVMtRmhmeHAweVo0NERGR08tcGlCSnZiVGNsWGlUS0xsanJ5U19wYi1ZMjZRcFI3RUJXX2ltOFlpT3ZfV21rWlJILUVPXzJlUWVlN1F3dnFSMg?oc=5"
       },
-      "published": "2026-12-23T05:46:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 14.283482222222222,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
-      ]
-    },
-    {
-      "id": "c32e0abdee626e5cf1b00d36",
-      "title": "Tanker attacks escalate off Basra as drones hit Iraq's oil shipping hub - Gulf News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM25DU3VEM2NETTZlUFNaUlhuaHFya2hWTW5OdUMzbkFZVXg0ejdYc1I0LXdxQUNrN2JhbDgxaHFXbFIyZWh3NW5zbzJwRzdJdGNxYVVWUGVERmxMX2Q2NWp6am1vYlAybWFOeW04X0dKN2hWUUczSGpLUWd5ZVEtMmNQTVc5NUdaaUxWdzZjN0dGcVFwekxwYnRSRTNmR3VyLTZjcVdvTDBTMFkyOEt2MEU5UFbSAccBQVVfeXFMUHlQcnhVMGdoT3BRakV3dWltUXpNSzZRMjhXbExnSXo5TzkyMVNkSnlQM3l5Z2gyRkRJZ0oyNDZmRnhzcnRFUUtKUzd2TnR6MXhYYnI4REJadjVOaC0xUmxNc2dUY0xOUzg3cUc5ekh6LTJRWkZBZDZpbmlFWGE2eG9JMmp0eTE5WmprYUhtVENRMzdDTHpBTXBIMFI4ZlJQRWgyS05LMmkyelVSaGdvT082NmdoMWh0enExeWpRRTJfOThYTnZBUQ?oc=5",
-      "source": "Gulf News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM25DU3VEM2NETTZlUFNaUlhuaHFya2hWTW5OdUMzbkFZVXg0ejdYc1I0LXdxQUNrN2JhbDgxaHFXbFIyZWh3NW5zbzJwRzdJdGNxYVVWUGVERmxMX2Q2NWp6am1vYlAybWFOeW04X0dKN2hWUUczSGpLUWd5ZVEtMmNQTVc5NUdaaUxWdzZjN0dGcVFwekxwYnRSRTNmR3VyLTZjcVdvTDBTMFkyOEt2MEU5UFbSAccBQVVfeXFMUHlQcnhVMGdoT3BRakV3dWltUXpNSzZRMjhXbExnSXo5TzkyMVNkSnlQM3l5Z2gyRkRJZ0oyNDZmRnhzcnRFUUtKUzd2TnR6MXhYYnI4REJadjVOaC0xUmxNc2dUY0xOUzg3cUc5ekh6LTJRWkZBZDZpbmlFWGE2eG9JMmp0eTE5WmprYUhtVENRMzdDTHpBTXBIMFI4ZlJQRWgyS05LMmkyelVSaGdvT082NmdoMWh0enExeWpRRTJfOThYTnZBUQ?oc=5"
-      },
-      "published": "2026-12-23T03:48:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.120496111111112,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "7f6b2030a2599bad8ab91f20",
-      "title": "Newman Western Australia: Confronting footage of police officer being run down by speeding car before driver dies - Nine.com.au",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY2R4d1FnR0hZamRpOGhDajJPS1RyUVd3ZktVNWtOVi05WWtfT2NQR08xZnRza2dxSkJSVVd1VXhKWW9EWGttcG9fQmFYTlRydE43bUd4YWFudnlDRlZreVZGOHU0TlpxY25rREQxOFdpb1pFQlczeHVGcW43T29ZelJzYi1ucWo2b240eU5iajlqZEhoVmFGWUVqaVVkWHZQVEVyZ0ZZNVJ3bk5ySVU5T1lWNWQ0NVE0TDNSWHdYVmF0czJRNTJuRWRaY294NnJTUVhaYkR3?oc=5",
-      "source": "Nine.com.au",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY2R4d1FnR0hZamRpOGhDajJPS1RyUVd3ZktVNWtOVi05WWtfT2NQR08xZnRza2dxSkJSVVd1VXhKWW9EWGttcG9fQmFYTlRydE43bUd4YWFudnlDRlZreVZGOHU0TlpxY25rREQxOFdpb1pFQlczeHVGcW43T29ZelJzYi1ucWo2b240eU5iajlqZEhoVmFGWUVqaVVkWHZQVEVyZ0ZZNVJ3bk5ySVU5T1lWNWQ0NVE0TDNSWHdYVmF0czJRNTJuRWRaY294NnJTUVhaYkR3?oc=5"
-      },
-      "published": "2026-12-23T02:53:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 15,
-        "timeliness": 14.04399148148148,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security"
-      ]
-    },
-    {
-      "id": "3075443b355c28b45f4c8132",
-      "title": "Iraq debunks claims of drone strike by Iran-backed armed group; US denies role in incident | World News - Hindustan Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa1V6QnRwbjhxZkVPLVhrQWVFN01Ib3FPRkswTWJRN2dSNndCaHhvUmtocUpKb0pEYjRuUXViRUR5SGNfY1BTNm9kR3oxUmFWM1pGdXFBX1RSejF2UnJ4a08wR3AyemN4aHRWbkRwZklGblpZR3E0bUYtRW5uQXRGcmRfNVdWLVVuSXY4M09QblpVZjlSbjB1VFBUa0Y0aGhzS0U4SmszeWNVUS1KMTNjNjlvYkdJMWJOMFFtZ2oxSDNmVHNmTDdPbGFmYjlEaGdzZ2h0UWdJbFpyaGUzbGJfZWxfMnRvcVnSAewBQVVfeXFMUDlHd2V1TGl4eFRBV3BvQnhzelhDczVualg1T252bVJIWHFoNDNYVHp4M0VBS3hlaTEzNGtXNDBBdVpZV2x0SmU2eG1aRUJfVmpDbmNyRmgwQ0JoMm9VY0VWOFoxbkNaV3A5bzExcXRtZVNPcDNlVkZTRUlIS1JrS1BMTVBwbXFzbVZnQnFSRWVjY3ZBLWtLQXJVZU9NaDRoam9sM2JtYTJ3SkNPWktKbUpUUFlDMk95Q1pVcWNZYl9TTWRnMFQ3Wmp6N1ZKQnhVTF9vd0VOV0lIN2NiNUUtUHl0aGpTa1Z3c255Y1U?oc=5",
-      "source": "Hindustan Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa1V6QnRwbjhxZkVPLVhrQWVFN01Ib3FPRkswTWJRN2dSNndCaHhvUmtocUpKb0pEYjRuUXViRUR5SGNfY1BTNm9kR3oxUmFWM1pGdXFBX1RSejF2UnJ4a08wR3AyemN4aHRWbkRwZklGblpZR3E0bUYtRW5uQXRGcmRfNVdWLVVuSXY4M09QblpVZjlSbjB1VFBUa0Y0aGhzS0U4SmszeWNVUS1KMTNjNjlvYkdJMWJOMFFtZ2oxSDNmVHNmTDdPbGFmYjlEaGdzZ2h0UWdJbFpyaGUzbGJfZWxfMnRvcVnSAewBQVVfeXFMUDlHd2V1TGl4eFRBV3BvQnhzelhDczVualg1T252bVJIWHFoNDNYVHp4M0VBS3hlaTEzNGtXNDBBdVpZV2x0SmU2eG1aRUJfVmpDbmNyRmgwQ0JoMm9VY0VWOFoxbkNaV3A5bzExcXRtZVNPcDNlVkZTRUlIS1JrS1BMTVBwbXFzbVZnQnFSRWVjY3ZBLWtLQXJVZU9NaDRoam9sM2JtYTJ3SkNPWktKbUpUUFlDMk95Q1pVcWNZYl9TTWRnMFQ3Wmp6N1ZKQnhVTF9vd0VOV0lIN2NiNUUtUHl0aGpTa1Z3c255Y1U?oc=5"
-      },
-      "published": "2026-12-24T23:10:18.000Z",
+      "published": "2026-12-25T04:59:58.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 58,
@@ -338,7 +258,49 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.733713703703703,
+        "timeliness": 17.932338981481482,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "3075443b355c28b45f4c8132",
+      "title": "Iraq debunks claims of drone strike by Iran-backed armed group; US denies role in incident | World News - Hindustan Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa1V6QnRwbjhxZkVPLVhrQWVFN01Ib3FPRkswTWJRN2dSNndCaHhvUmtocUpKb0pEYjRuUXViRUR5SGNfY1BTNm9kR3oxUmFWM1pGdXFBX1RSejF2UnJ4a08wR3AyemN4aHRWbkRwZklGblpZR3E0bUYtRW5uQXRGcmRfNVdWLVVuSXY4M09QblpVZjlSbjB1VFBUa0Y0aGhzS0U4SmszeWNVUS1KMTNjNjlvYkdJMWJOMFFtZ2oxSDNmVHNmTDdPbGFmYjlEaGdzZ2h0UWdJbFpyaGUzbGJfZWxfMnRvcVnSAewBQVVfeXFMUDlHd2V1TGl4eFRBV3BvQnhzelhDczVualg1T252bVJIWHFoNDNYVHp4M0VBS3hlaTEzNGtXNDBBdVpZV2x0SmU2eG1aRUJfVmpDbmNyRmgwQ0JoMm9VY0VWOFoxbkNaV3A5bzExcXRtZVNPcDNlVkZTRUlIS1JrS1BMTVBwbXFzbVZnQnFSRWVjY3ZBLWtLQXJVZU9NaDRoam9sM2JtYTJ3SkNPWktKbUpUUFlDMk95Q1pVcWNZYl9TTWRnMFQ3Wmp6N1ZKQnhVTF9vd0VOV0lIN2NiNUUtUHl0aGpTa1Z3c255Y1U?oc=5",
+      "source": "Hindustan Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa1V6QnRwbjhxZkVPLVhrQWVFN01Ib3FPRkswTWJRN2dSNndCaHhvUmtocUpKb0pEYjRuUXViRUR5SGNfY1BTNm9kR3oxUmFWM1pGdXFBX1RSejF2UnJ4a08wR3AyemN4aHRWbkRwZklGblpZR3E0bUYtRW5uQXRGcmRfNVdWLVVuSXY4M09QblpVZjlSbjB1VFBUa0Y0aGhzS0U4SmszeWNVUS1KMTNjNjlvYkdJMWJOMFFtZ2oxSDNmVHNmTDdPbGFmYjlEaGdzZ2h0UWdJbFpyaGUzbGJfZWxfMnRvcVnSAewBQVVfeXFMUDlHd2V1TGl4eFRBV3BvQnhzelhDczVualg1T252bVJIWHFoNDNYVHp4M0VBS3hlaTEzNGtXNDBBdVpZV2x0SmU2eG1aRUJfVmpDbmNyRmgwQ0JoMm9VY0VWOFoxbkNaV3A5bzExcXRtZVNPcDNlVkZTRUlIS1JrS1BMTVBwbXFzbVZnQnFSRWVjY3ZBLWtLQXJVZU9NaDRoam9sM2JtYTJ3SkNPWktKbUpUUFlDMk95Q1pVcWNZYl9TTWRnMFQ3Wmp6N1ZKQnhVTF9vd0VOV0lIN2NiNUUtUHl0aGpTa1Z3c255Y1U?oc=5"
+      },
+      "published": "2026-12-24T23:10:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.446690833333335,
         "focus": 10,
         "sourceReliability": null
       },
@@ -361,7 +323,7 @@
       "published": "2026-12-24T21:18:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -380,7 +342,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.577741481481482,
+        "timeliness": 17.29071861111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -403,7 +365,7 @@
       "published": "2026-12-24T20:42:14.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -422,7 +384,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.528065555555557,
+        "timeliness": 17.241042685185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -445,7 +407,7 @@
       "published": "2026-12-24T20:40:45.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -464,7 +426,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.52600537037037,
+        "timeliness": 17.2389825,
         "focus": 0,
         "sourceReliability": null
       },
@@ -506,7 +468,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.48299611111111,
+        "timeliness": 17.19597324074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -548,7 +510,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.471306296296298,
+        "timeliness": 17.184283425925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -590,7 +552,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.444547037037037,
+        "timeliness": 17.15752416666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -632,7 +594,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.443713703703704,
+        "timeliness": 17.156690833333332,
         "focus": 0,
         "sourceReliability": null
       },
@@ -674,7 +636,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.418135,
+        "timeliness": 17.131112129629628,
         "focus": 10,
         "sourceReliability": null
       },
@@ -716,7 +678,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.40135259259259,
+        "timeliness": 17.114329722222223,
         "focus": 10,
         "sourceReliability": null
       },
@@ -758,7 +720,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.376213703703705,
+        "timeliness": 17.089190833333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -800,7 +762,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.302834074074074,
+        "timeliness": 17.015811203703706,
         "focus": 0,
         "sourceReliability": null
       },
@@ -842,13 +804,55 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.183297037037036,
+        "timeliness": 16.896274166666668,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "41ad771bdf7f0adc2f56d6d4",
+      "title": "Copper Prices Stay Elevated as Chile Mine Disruption Tightens Supply - kalkine.ca",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1VNWlGTGtSa2VVNlowbjlxMDdfUmNZS0lqTXI0RDJMWHhQcGktSnhWV3g5aU9jekdPUHdIS2lnR0w3dXZjcWpIa0dTLUVMOURENW4tU3VmaWM4Ykk2ZDRZRlUyTzJMbU5DMXI3NWpUT3FLSGhkU3ZlZ2RxVkotbmx3NW5HRkdfdzNSRWw0MXBiTk1hZGFkQ2w3eTFkM3JBYnpWaEhWYlc?oc=5",
+      "source": "kalkine.ca",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk1VNWlGTGtSa2VVNlowbjlxMDdfUmNZS0lqTXI0RDJMWHhQcGktSnhWV3g5aU9jekdPUHdIS2lnR0w3dXZjcWpIa0dTLUVMOURENW4tU3VmaWM4Ykk2ZDRZRlUyTzJMbU5DMXI3NWpUT3FLSGhkU3ZlZ2RxVkotbmx3NW5HRkdfdzNSRWw0MXBiTk1hZGFkQ2w3eTFkM3JBYnpWaEhWYlc?oc=5"
+      },
+      "published": "2026-12-24T15:34:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 16.812940833333332,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
       ]
     }
   ]
