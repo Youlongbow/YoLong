@@ -1,29 +1,23 @@
 {
-  "collectionRunId": "51986268755",
+  "collectionRunId": "52012719731",
   "trialId": null,
-  "collectionObservedAt": "2026-12-26T18:02:26.624120+00:00",
+  "collectionObservedAt": "2026-12-26T21:45:00.856800+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-26T19:46:17.795Z",
+  "generated": "2026-12-26T21:50:15.076Z",
   "cohort": "backlog",
   "page": 199,
-  "pages": 2363,
+  "pages": 2371,
   "queue": [
     {
-      "id": "4436df438bd23381b9bc7544",
-      "title": "More than a mine: Lessons from Guinea’s Simandou summit - Fastmarkets",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0E0SXo4SmhkYm1RTHRFeXRNUlJfMS1vYWdUdzFEQWRBX0hKcl9QZFl4WTA3aE5BeXh6X2RQczJBYmoxcUh2UmNuTVZfU1N1aW1TYWN2UzJxLUpQZHVFWmZJZHY1NGUzWFpFdDFLT2lRS3l5NTczU1JhYURaUFVSSDVzakFNT0Ztblc1a3RqaTFZS2lRVVE?oc=5",
-      "source": "Fastmarkets",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0E0SXo4SmhkYm1RTHRFeXRNUlJfMS1vYWdUdzFEQWRBX0hKcl9QZFl4WTA3aE5BeXh6X2RQczJBYmoxcUh2UmNuTVZfU1N1aW1TYWN2UzJxLUpQZHVFWmZJZHY1NGUzWFpFdDFLT2lRS3l5NTczU1JhYURaUFVSSDVzakFNT0Ztblc1a3RqaTFZS2lRVVE?oc=5"
-      },
-      "published": "2026-12-23T17:06:36.000Z",
+      "id": "40c60b203fce9b53eead9153",
+      "title": "Russia Claims 1,246 Drones Downed as Strike Hits Kyiv Infrastructure - DroneXL",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXpSNF8tU3JFa05GQW10ZnoyQU4xNWJUWmZTbXZ0U3NpNzhXeTZoQWJPNE10T29ucG9Mc2hDaWpkSlZDS2NiTXBSelRmWUZNN2hGWmpNdXRadWphYm5yemVvN1A5OU5fU255dGNyeFRtNEVHR0NsaDl4ZFBlUjhFcUJJdzZhdVp3Q2hIaEtxWmZZcEtMRDVQNg?oc=5",
+      "source": "DroneXL",
+      "published": "2026-11-28T15:09:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
+      "score": 40,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -39,33 +33,101 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 0,
-        "impact": 10,
-        "timeliness": 13.77948013888889,
-        "focus": 15,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "priority-project",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "6cdc238025692e79ae69a699",
+      "title": "Russian drones strike Kyiv in daytime, killing 1, injuring 5 - The Kyiv Independent",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONi0wOV9TR2pER3JidHJEcHY1aGRkTUNjQmtXZ1VyNXZxeGpFUXEyalhFZnNuQ05SQmhhWnRNb3VQcGNXWDRibFRWVnRfY094bVRmYWhjMjRXVTB5Wm5LeXZjSzZvZzFfU1VZSXlFaF9ZY1FvZHQtQ3FucTBQMGZSTEx6cFE2NmhQN0ZFYWk5Zk1FWjhTX1MtUTZDSllGYjB5QmdlQmZMdGdXVE8yNzRWeDJ5NWU?oc=5",
+      "source": "The Kyiv Independent",
+      "sourceHome": "https://kyivindependent.com",
+      "published": "2026-11-28T14:21:30+00:00",
+      "query": "Ukraine infrastructure disruption",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "kyivindependent.com",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "55057f0f78c4f7318a46f3a7",
+      "title": "US Military Disables Another Merchant Ship Attempting To Evade Iranian Port Blockade - Arise News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcmI0MDZkOHVwMjQzeExSU3FxWUFIcmR6ZGZadERkVTJoc0tYOGtmdE9JRnJPTW5kdEVUMzduN3dHWVZZVHNBemg4SHJyRW5zOXg0QzlObExiNlFLbFhxVklJQ2FLcVpkWU9sbGtmdVJUQ1JDQXNoRE5XT2d4RHFuUm92cm1CdUg4cGx1SzVOMWh6eW5YbU1vYlBFcWhqcWdCYkRFYm1aX0hJQQ?oc=5",
+      "source": "Arise News",
+      "sourceHome": "https://www.arise.tv",
+      "published": "2026-11-28T13:30:47+00:00",
+      "query": "Red Sea maritime incident",
+      "aliasIds": [],
+      "score": 40,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": "www.arise.tv",
+        "declaredPublisherType": "unrated",
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "industry"
       ]
     },
     {
-      "id": "7889c9cfdfd1ecf458594eed",
-      "title": "乌称俄军持续袭击基辅 已致6死多伤 - 凤凰网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBURHpxd3ZpVUdXUzR1WGxXVllGQmV5VXp5cVdtWXpFMk45UmtBbGxSQkJoMUMtVkpVSzh1eDZod1Y0NnJGWjluMU13ajA?oc=5",
-      "source": "凤凰网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBURHpxd3ZpVUdXUzR1WGxXVllGQmV5VXp5cVdtWXpFMk45UmtBbGxSQkJoMUMtVkpVSzh1eDZod1Y0NnJGWjluMU13ajA?oc=5"
-      },
-      "published": "2026-12-23T17:05:05.000Z",
+      "id": "92d0dc373fa9680c15683b19",
+      "title": "US military disables merchant ship trying to run blockade of Iranian ports - KBZK News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVldRbzBzcmhMZ25yekh1X21FU201LXltTE0yZnVGYWRwZGt6NFBwaE9UYVlkMXdkTUtCMmYyWXg2bktpcGdkWmNiUUNIdWtteEpZSlJrRUtVb2lqQldibFhlS0F3VmF0RVNTOUdFdUxONzlSRDNEQjV2UXltV1VUM1FPMDg5Y2kyU0tHVFZBWEhRVURhdDA1ZXdnRVNkTHdrUGpHNzdHVWpGNkhaOW85TWl3?oc=5",
+      "source": "KBZK News",
+      "published": "2026-11-28T13:16:10.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
+      "score": 40,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -81,32 +143,30 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.777373657407406,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "105138450db4b1a094ff5fe5"
       ]
     },
     {
-      "id": "54f991993b7e9322b726c9cc",
-      "title": "乌称俄军持续袭击基辅 已致6死多伤 - 搜狐网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGIzQU43QTRxX1lTNU5DcThQLUxvMmUydHZpcTlISURsWlFsbWZrLW9QR0RkalRjenA5WVlIU0psalRvUDlKTTItbGxGTnc0VEphT3hTUlZMZzhPdnZvcFVrVFVhN1o1a0EtbldUbDVFNTVYckVCVm40R0tFZXRBS3JUYU4tSkJmYmRyNA?oc=5",
-      "source": "搜狐网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGIzQU43QTRxX1lTNU5DcThQLUxvMmUydHZpcTlISURsWlFsbWZrLW9QR0RkalRjenA5WVlIU0psalRvUDlKTTItbGxGTnc0VEphT3hTUlZMZzhPdnZvcFVrVFVhN1o1a0EtbldUbDVFNTVYckVCVm40R0tFZXRBS3JUYU4tSkJmYmRyNA?oc=5"
-      },
-      "published": "2026-12-23T16:44:36.000Z",
+      "id": "105138450db4b1a094ff5fe5",
+      "title": "US military disables merchant ship trying to run blockade of Iranian ports - WTKR",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbEV0Vk5uMGY4NnM4eC1fMTFKTHZneVZYZUIyWXlLdlhLX3hKMEVkNnlZdDBIaEdpemNpTEJ1SklqZlpVMjhnamZxUEF1NVRSTmN1dUlUemtVdUJlYTlydnFDXzUzWURjSWd0Y0hxQlQwbEtHbGd3X056alNtTnBTdE84Y19fNkE1Uy1OX3BvYlJJODBWVlIxaEtsWWVrbzBaMTd5SzlEVjF0OU12cVg4RTdB?oc=5",
+      "source": "WTKR",
+      "published": "2026-11-28T13:14:48.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
+      "score": 40,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -122,32 +182,30 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.748924583333334,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "92d0dc373fa9680c15683b19"
       ]
     },
     {
-      "id": "857cbe953621df1a45bfcdd0",
-      "title": "乌称俄军持续袭击基辅 已致6死多伤 - 凤凰网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1URlFaZGx5RWctMnFtSE5BTzRUTU1VZUtHUTBXV2VRVlNtZzVsMWU0XzZjX2lEMlJPTGt4am9ad0lnMnNpSjk2Vmw3dmw?oc=5",
-      "source": "凤凰网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1URlFaZGx5RWctMnFtSE5BTzRUTU1VZUtHUTBXV2VRVlNtZzVsMWU0XzZjX2lEMlJPTGt4am9ad0lnMnNpSjk2Vmw3dmw?oc=5"
-      },
-      "published": "2026-12-23T16:44:36.000Z",
+      "id": "1de6083d84f4b84ae8f34d13",
+      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff and other Mideast news - The Week",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSGc2TXNEd2wxbmdCMUJSSXIzcWNzVm5NdGFUbTh6S0d5aDhEM0pjeW1TUncxSTJVN0tTOC1qZnNKcjhaTHlsZm91Uy0zaXR1QW1yMEVHdWhaMEt4OEVkRFprX0RFY3lMV0lKR3pnd0FyQVdQZEtBSjZncjVLeVN3Tkl5dG5jdVB5UTBRLWpUNFVvRGxZZHdwc21vZ1FNbjlhZFlvUHIxaTJUVDkwc0dWUXYtVGZIbWw1WU5pUGY0cmt6TllUSGhkWjJtWXd0a3o5S2pULTVJa3pGU0ZHdEdpOGYxMHg2a004STBKcHB1UlNWZ0hjS1Y4N9IB-AFBVV95cUxOSGc2TXNEd2wxbmdCMUJSSXIzcWNzVm5NdGFUbTh6S0d5aDhEM0pjeW1TUncxSTJVN0tTOC1qZnNKcjhaTHlsZm91Uy0zaXR1QW1yMEVHdWhaMEt4OEVkRFprX0RFY3lMV0lKR3pnd0FyQVdQZEtBSjZncjVLeVN3Tkl5dG5jdVB5UTBRLWpUNFVvRGxZZHdwc21vZ1FNbjlhZFlvUHIxaTJUVDkwc0dWUXYtVGZIbWw1WU5pUGY0cmt6TllUSGhkWjJtWXd0a3o5S2pULTVJa3pGU0ZHdEdpOGYxMHg2a004STBKcHB1UlNWZ0hjS1Y4Nw?oc=5",
+      "source": "The Week",
+      "published": "2026-11-28T13:13:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
+      "score": 40,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -164,31 +222,31 @@
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
-        "impact": 0,
-        "timeliness": 13.748924583333334,
+        "impact": 15,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "violent-incident",
+        "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "14ca47140e6ee54f276fe71f",
+        "31e13cbced56e54b9c60a389",
+        "952e1020d28fb8d5d3f3aa14"
       ]
     },
     {
-      "id": "723d56e3db3d21d20352ebc4",
-      "title": "Kuwait foils Daesh terror plot to attack religious gatherings - TRT World",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kWjJENjg0TXdEM2hlakFycXZtUVdMRFdXXzloZ0ZlLTZIR1FwZExzcGdKSmxPaWVwRGphM3JRYlUzVHlHY0ZlNEdydVBXT3FSZ19GOWxLSHc?oc=5",
-      "source": "TRT World",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kWjJENjg0TXdEM2hlakFycXZtUVdMRFdXXzloZ0ZlLTZIR1FwZExzcGdKSmxPaWVwRGphM3JRYlUzVHlHY0ZlNEdydVBXT3FSZ19GOWxLSHc?oc=5"
-      },
-      "published": "2026-12-23T16:39:08.000Z",
+      "id": "c6c405f0621d36b3f9d31bc3",
+      "title": "Libya to Demand Compensation From Ukraine for Strike on Benghazi Port - Foreign Minister - Hindusthan Samachar English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1p1STloLW5zV0VDalMtcmozYmpjdTV3VldKLUVFTXdIZVlFbkN4cFJGZFNHZGdwQnlweEpWZzFkUDg3N2pyaEhkc0kxcUFOX0NPV3JqVnYzQW9PNDlrSGE0azFWQ0ctUWJfd2FyUG5JQjIxb0x4azlUQ1kwVXhacEtjWVF5cVBpNW1WQmgxQVRLTEdwYTUyU0R4aHpKZ1NSZnhZQ1pBN1puTmhCb2c?oc=5",
+      "source": "Hindusthan Samachar English",
+      "published": "2026-11-28T13:03:55.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
+      "score": 40,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -204,32 +262,59 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.74133199074074,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "439f2e6e60d5a8c63b8a0f37",
+        "4007f36266595b926e6a75f8",
+        "303c4489d9a26b785c1e60e2",
+        "3f768dcf7ab991ba96cf825c",
+        "bc86702c40fb361473c8815e",
+        "1f8c40af6f8849703123a3ec",
+        "53d8ef3304ea6c7ae55c5e60",
+        "e1aef05d975cfff77799b3fd",
+        "92b694c5e8a9b551f69b72be",
+        "dd9aa19ac08732f3a94519cf",
+        "1acf2efa65afae4466d0ab5c",
+        "3b04e50ca1f0ac3725268490",
+        "8f0cd012a561cb6b883779f2",
+        "0659951d37f10aa984d85614",
+        "35781133f28b7cf304e80798",
+        "e77e6c9a7c56a97c3fb3ac9e",
+        "4732e34ca7589eacbd833993",
+        "933cb7bbb31de26b1012551c",
+        "c646c6bd62385c506412b4ed",
+        "de7ef472b446c49b824746c6",
+        "4dfbacccbb6396c1c3608810",
+        "fb27de1bfe8f88b037985b57",
+        "72361c7c4979cc9bb51d9728",
+        "1818c0cbdb23932fed179fed",
+        "26dc3f026899d7089d3765a1",
+        "6f00aaff1a4b2da9c6f7f90d",
+        "66a3f07ec656d91b95ec672b",
+        "4253bfb563d0e12a792ebee1",
+        "ad0fbe331ee6bb31657c1ec1",
+        "ab95b4364cb543700cb8d898"
       ]
     },
     {
-      "id": "132b40f8a423441e39315b2d",
-      "title": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues - The Kyiv Independent",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWR4YklwQ2h2T3pXRnFHYnJUZndzaVZEWklhdGdHT1plY0xrUGMwS0g2ZGpRS2JidUZTZ3R0WWdPWS03Qmwxc3J3cWVSS0daS01HbjlCOHB5Y0trT25DaWxLeW5veTZBTkxhWmlsRjRKNWE4NFh3ZkJoTDg5RV9VUXNwNDhjWWZLeTVYSVlEUklFY1pCZ1BsZ0dLdmdNRnNLejRUYTF2RTBFYXozRUVtdXJ5SQ?oc=5",
-      "source": "The Kyiv Independent",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWR4YklwQ2h2T3pXRnFHYnJUZndzaVZEWklhdGdHT1plY0xrUGMwS0g2ZGpRS2JidUZTZ3R0WWdPWS03Qmwxc3J3cWVSS0daS01HbjlCOHB5Y0trT25DaWxLeW5veTZBTkxhWmlsRjRKNWE4NFh3ZkJoTDg5RV9VUXNwNDhjWWZLeTVYSVlEUklFY1pCZ1BsZ0dLdmdNRnNLejRUYTF2RTBFYXozRUVtdXJ5SQ?oc=5"
-      },
-      "published": "2026-12-23T16:20:36.000Z",
+      "id": "1acf2efa65afae4466d0ab5c",
+      "title": "Libya To Demand Compensation From Ukraine For Strike On Benghazi Port - Foreign Minister - bernama",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RZVNPeUFOemkwNEJsdEZrS2xLSE42eGlKRDRHYWVWaWV6SHRiYWdpcFpGcFJ0OFl5MERBM0c4enB6YkVzVklPNjN4d0VnMWk2cVY5U2JxYzczVnQ3?oc=5",
+      "source": "bernama",
+      "published": "2026-11-28T12:45:01.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
+      "score": 40,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -245,32 +330,59 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.71559125,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "439f2e6e60d5a8c63b8a0f37",
+        "4007f36266595b926e6a75f8",
+        "303c4489d9a26b785c1e60e2",
+        "3f768dcf7ab991ba96cf825c",
+        "bc86702c40fb361473c8815e",
+        "1f8c40af6f8849703123a3ec",
+        "53d8ef3304ea6c7ae55c5e60",
+        "e1aef05d975cfff77799b3fd",
+        "92b694c5e8a9b551f69b72be",
+        "dd9aa19ac08732f3a94519cf",
+        "c6c405f0621d36b3f9d31bc3",
+        "3b04e50ca1f0ac3725268490",
+        "8f0cd012a561cb6b883779f2",
+        "0659951d37f10aa984d85614",
+        "35781133f28b7cf304e80798",
+        "e77e6c9a7c56a97c3fb3ac9e",
+        "4732e34ca7589eacbd833993",
+        "933cb7bbb31de26b1012551c",
+        "c646c6bd62385c506412b4ed",
+        "de7ef472b446c49b824746c6",
+        "4dfbacccbb6396c1c3608810",
+        "fb27de1bfe8f88b037985b57",
+        "72361c7c4979cc9bb51d9728",
+        "1818c0cbdb23932fed179fed",
+        "26dc3f026899d7089d3765a1",
+        "6f00aaff1a4b2da9c6f7f90d",
+        "66a3f07ec656d91b95ec672b",
+        "4253bfb563d0e12a792ebee1",
+        "ad0fbe331ee6bb31657c1ec1",
+        "ab95b4364cb543700cb8d898"
       ]
     },
     {
-      "id": "672862dcbc62cae522ec4b0c",
-      "title": "Recent Cyber Attacks and Threats (Updated December 2026) - cyfirma",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWlFtSjJxdGZBU2s3aUVQWmdRTHZJcXZLOF9NeVpwcnE3NmxiTWR4SENBWl9OWThHQ01wYW5QcVFxLTFmZG5rdUlhOWRRUmYtWjFiZGdrZ2xKTms1VWQ0TUJjX2pXTlE?oc=5",
-      "source": "cyfirma",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CWlFtSjJxdGZBU2s3aUVQWmdRTHZJcXZLOF9NeVpwcnE3NmxiTWR4SENBWl9OWThHQ01wYW5QcVFxLTFmZG5rdUlhOWRRUmYtWjFiZGdrZ2xKTms1VWQ0TUJjX2pXTlE?oc=5"
-      },
-      "published": "2026-12-23T16:18:45.000Z",
+      "id": "30f39ecfe496a8ed195dfb78",
+      "title": "Strait of Hormuz Disruption Could Push Oil Market Recovery into 2027, Aramco CEO Says - EnergyNow.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjZCVHU0cUs2NktNWlZBYnNrcVZlbXh4c2ZWYzFOTXltbGtXeVBGblNIR2RsLW9EeENoV1hZM1RUek1fUEpacEFFSndqbFpuUWhlTGs3QnNfcVhEYm9lTTlqejd1UV9EWFI1QmtfaXQ0WFZHX2hKaGh1UnNKUTRDV1ZkMkcwOElHOTNpRTAwZkl0UDFETkF3UUNWbVlkeUNiUlNMV2Ywd2dWVWE0VHowSmx2RGxzQQ?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-11-28T12:22:04.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
+      "score": 40,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
       "relevance": "review",
@@ -286,28 +398,29 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.713021805555556,
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "operational-disruption",
+        "industry"
       ]
     },
     {
-      "id": "f7499a6969802eaaa7e0a81d",
-      "title": "More than 50 organizations in Australia targeted in attacks using AI tool ARTEX — Anadolu - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmhqYzNrMDB3UTZWb1FJYWlJQ2FRSlc1OUwyTmtnMTI5NFdTZjBNaG14TkxONzAzU0hSMEpqVHpCUVRPY24xZ0ZBOGtLZWp6YjJuVmFfemFuRldUeXJwY3dDTmdaYURFRC1zd0xGWHFkazhTU0tUUWdIcmdhM04tUDNrMDRXa1BOUzFFQ1J2SktWdFlSWUxCdTNwbk1KNlRTR1daQWE1MDRyUFBZMlV1VEF5eXlEcnFYWmdmMDJB?oc=5",
-      "source": "UA.NEWS",
+      "id": "1bedc2e5eb1e0937a877c080",
+      "title": "UN Brief: Deadly Attacks in Ukraine, Afghanistan, Haiti Appeal, West Bank Violence - Mirage News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFdsWTRFbjhRV2Vwb1ZEeXA2ZU1sZGZVOGIzLXBRME1GLUJ1NmQxQ09Bc3lWNmM3MjNvUFhjQkZFdlpuVWFuNFlHV3dJVWhrUmxBbktYaGR2bEFhNTNCTUZJQ252Q0M3ZWNHOXVwQlFPX21lRlNzSFNhZGprcWVxMklfOXY2QS1ma1E?oc=5",
+      "source": "Mirage News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmhqYzNrMDB3UTZWb1FJYWlJQ2FRSlc1OUwyTmtnMTI5NFdTZjBNaG14TkxONzAzU0hSMEpqVHpCUVRPY24xZ0ZBOGtLZWp6YjJuVmFfemFuRldUeXJwY3dDTmdaYURFRC1zd0xGWHFkazhTU0tUUWdIcmdhM04tUDNrMDRXa1BOUzFFQ1J2SktWdFlSWUxCdTNwbk1KNlRTR1daQWE1MDRyUFBZMlV1VEF5eXlEcnFYWmdmMDJB?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFdsWTRFbjhRV2Vwb1ZEeXA2ZU1sZGZVOGIzLXBRME1GLUJ1NmQxQ09Bc3lWNmM3MjNvUFhjQkZFdlpuVWFuNFlHV3dJVWhrUmxBbktYaGR2bEFhNTNCTUZJQ252Q0M3ZWNHOXVwQlFPX21lRlNzSFNhZGprcWVxMklfOXY2QS1ma1E?oc=5"
       },
-      "published": "2026-12-23T16:06:37.000Z",
+      "published": "2026-12-23T21:45:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -329,89 +442,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.696169953703702,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "d365e8376323f870bcd52555",
-      "title": "Australia shuts down Government Websites amid fears of Cyberattacks - Cybersecurity Insiders",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWldJa19GYkhfRkRxMzJPNExNUVdwM2Vody1mZEcyd2lIeGM5b1Nma3drZmNmc05yRXhwSFNJTVkxUmdHcEYtRFpOOFVzZG85WlRHekVnNHhvVzZiMDF3TGJ1MkJFeUpKZ1R3LWg3WDlUMGRQT3d0RVFrYlRpUHlmbkhpcEMzNmxfUTdROUd0RWRhNUdsaWgtRml2elZSOEJuVEluY2JkSWI4ZTA?oc=5",
-      "source": "Cybersecurity Insiders",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWldJa19GYkhfRkRxMzJPNExNUVdwM2Vody1mZEcyd2lIeGM5b1Nma3drZmNmc05yRXhwSFNJTVkxUmdHcEYtRFpOOFVzZG85WlRHekVnNHhvVzZiMDF3TGJ1MkJFeUpKZ1R3LWg3WDlUMGRQT3d0RVFrYlRpUHlmbkhpcEMzNmxfUTdROUd0RWRhNUdsaWgtRml2elZSOEJuVEluY2JkSWI4ZTA?oc=5"
-      },
-      "published": "2026-12-23T15:20:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.632605138888888,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ]
-    },
-    {
-      "id": "95ac0f98a231019c9eb1d363",
-      "title": "16 people killed in Russian attack across Ukraine just before proposed Christmas ceasefire - News On AIR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2VGVU1DT3FlQmFETlJ3ZmdZWEQwY0wydVdSRlo0dWVIUmwyWHB2TkYwX1BHTURCVEcwZlNCM0UyZVFrRlZ4cEptTjJSRGEwSU1UZThRai0ydVkzZnl6dm4tbnVOMDFhZ2Q0WEcxMTJ3S0gyakJXSUdwODdmcElVZ1g5Y3JNa2gwQXZFS0hTdnRieWl0VWUycHZEUHMwSTZnMnlmaHA1ZjhnQ1lpVEQ5VXVMM1RCRkU?oc=5",
-      "source": "News On AIR",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2VGVU1DT3FlQmFETlJ3ZmdZWEQwY0wydVdSRlo0dWVIUmwyWHB2TkYwX1BHTURCVEcwZlNCM0UyZVFrRlZ4cEptTjJSRGEwSU1UZThRai0ydVkzZnl6dm4tbnVOMDFhZ2Q0WEcxMTJ3S0gyakJXSUdwODdmcElVZ1g5Y3JNa2gwQXZFS0hTdnRieWl0VWUycHZEUHMwSTZnMnlmaHA1ZjhnQ1lpVEQ5VXVMM1RCRkU?oc=5"
-      },
-      "published": "2026-12-23T15:16:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.626794953703705,
+        "timeliness": 13.994129675925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -427,6 +458,7 @@
         "e9cbd83266d7fa8c67ed026e",
         "9cd8dfafff6b881d097ce41e",
         "dea63a90fc9620b312fbe271",
+        "70877b7520e38a5d04ba0249",
         "1afa4e44db33d06b26c23a32",
         "f2d32f0f012fea63f6c0ab84",
         "8866d0d5e851b83fd0b392aa",
@@ -442,18 +474,18 @@
         "e72b88cae812fe60d6095e19",
         "18630bd323960d004155f1f3",
         "17877eb4c2aeac421cacc22d",
-        "5566855220d3fac87e09eb3d",
-        "f539ad723e4fbfc07c7594ea",
+        "a7cd001bf9946b33e3e0f1b5",
         "567116c5246b03d2a926adce",
         "2940ccb6c06004c847b0db01",
         "c3d2c7552758147411a61a48",
         "3a58983065a98d73eadc94a3",
+        "fc386c894e13451712a16478",
         "3b6c1375bc2dfec89af06ea7",
         "1212c97f3bfffa055b7a48f5",
-        "1bedc2e5eb1e0937a877c080",
         "9139bffdef455788aca5f635",
         "3a700370590d07b612108120",
         "31009a5fae18546bd58e211c",
+        "95ac0f98a231019c9eb1d363",
         "39fa440d00c9b79f4d8c3c4e",
         "98340b648030913608978080",
         "0aa39143533aa4cf69b9ed3e",
@@ -477,23 +509,21 @@
         "1274984084623421a4e02a42",
         "afd4971575a04c54525130df",
         "d5582b691b326aaab968982b",
-        "802118d5ba7efe992b1cb113",
-        "64111293b2e09c2241993cdb",
-        "913f85236b7e541bad4e71d8"
+        "802118d5ba7efe992b1cb113"
       ]
     },
     {
-      "id": "24851397bed88c783c58cdb0",
-      "title": "Iraq orders officials to Iran, implying blame for tanker attacks - The Bangladesh Today",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uWC11R0FZOW1PNlZUaGNKbi00bDUzb2VfN2hqQVNxdmljRW51Y1R5UElRTzFWZWFySl9UcVJIYkhETTRlNFFUa0tKVjh5cFNQRW5CVE52b0dqZnd2QUdmZmlPRzBERERlelhhWjF3?oc=5",
-      "source": "The Bangladesh Today",
+      "id": "ba262b3d9ddb7029e5f79514",
+      "title": "Three Egyptian sailors safe after armed attack on tanker in Gulf - Egyptian Gazette",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTB5STJLXzdRUHZZSGg2anlvcGlXQTMxdHEwTGlqYnh1U0g3bzN0QzdfTHhpT3g4RHlRZ2ZEWnZDMy1FaDNEX3JBXzZkTzh1Nk9Oa2d3MkwwX2o5MXJqd2xyMnpudVotNFY5Ym94ZDRJa3czV1JJZTJVWHVoazRvSHdYM3RpYnhEdWJSOVpxUUxUWk1YbWowNlc4U3RNT2ZqYnc?oc=5",
+      "source": "Egyptian Gazette",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uWC11R0FZOW1PNlZUaGNKbi00bDUzb2VfN2hqQVNxdmljRW51Y1R5UElRTzFWZWFySl9UcVJIYkhETTRlNFFUa0tKVjh5cFNQRW5CVE52b0dqZnd2QUdmZmlPRzBERERlelhhWjF3?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTB5STJLXzdRUHZZSGg2anlvcGlXQTMxdHEwTGlqYnh1U0g3bzN0QzdfTHhpT3g4RHlRZ2ZEWnZDMy1FaDNEX3JBXzZkTzh1Nk9Oa2d3MkwwX2o5MXJqd2xyMnpudVotNFY5Ym94ZDRJa3czV1JJZTJVWHVoazRvSHdYM3RpYnhEdWJSOVpxUUxUWk1YbWowNlc4U3RNT2ZqYnc?oc=5"
       },
-      "published": "2026-12-23T15:02:39.000Z",
+      "published": "2026-12-23T21:21:01.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -515,7 +545,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.60732736111111,
+        "timeliness": 13.96081949074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -524,17 +554,17 @@
       ]
     },
     {
-      "id": "f3ecabb668a0af3b089aa155",
-      "title": "Amnesty Int. raises the alarm over detainees’ safety after reported attack on Findlay - Zambia Monitor",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEo2WGRqQXpWUWF0bW13Q0V3MFBSbktwazMxb0lCay1OTklRWWFxc3Zuc3ByMFJwaEp1SXU1cVRDLTBSOWVDbXhVbE5VRncyc0RMVjREMTZBLUNrSjNHaW5MaklHWk5HNEdQME1XWGpJWW05UnlMdmdvdDlfNWxQVURTQXR5LWZXaUI0OHlpNHZwd3VFWjBsLU5sLS1FNk8tOHJxQ3dfOTBmaG1tTGtDMU5VT3Q?oc=5",
-      "source": "Zambia Monitor",
+      "id": "a656d21aed47f5388b244633",
+      "title": "Qatar Accuses Iran of Attacking LNG Carrier Al Shamal - UrduPoint",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXhDY192WXY5VVFCd09nVmdGbzE1a1NIV3o1TXFWUUFraVpjV3VXc182Wnltc094WHNBQTVqcWpWQ05Yc3pKSWJIUzVVLS1aaldkazExamt5WlZKblVsbzU4c0ZubG5hbm80VFRiMHBRNjNyZE5HN0xuWjFEUjZuMTJ0MGxaYlNuVTZjT1RBM011djlVZnQ5V285dw?oc=5",
+      "source": "UrduPoint",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEo2WGRqQXpWUWF0bW13Q0V3MFBSbktwazMxb0lCay1OTklRWWFxc3Zuc3ByMFJwaEp1SXU1cVRDLTBSOWVDbXhVbE5VRncyc0RMVjREMTZBLUNrSjNHaW5MaklHWk5HNEdQME1XWGpJWW05UnlMdmdvdDlfNWxQVURTQXR5LWZXaUI0OHlpNHZwd3VFWjBsLU5sLS1FNk8tOHJxQ3dfOTBmaG1tTGtDMU5VT3Q?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXhDY192WXY5VVFCd09nVmdGbzE1a1NIV3o1TXFWUUFraVpjV3VXc182Wnltc094WHNBQTVqcWpWQ05Yc3pKSWJIUzVVLS1aaldkazExamt5WlZKblVsbzU4c0ZubG5hbm80VFRiMHBRNjNyZE5HN0xuWjFEUjZuMTJ0MGxaYlNuVTZjT1RBM011djlVZnQ5V285dw?oc=5"
       },
-      "published": "2026-12-23T15:02:34.000Z",
+      "published": "2026-12-23T21:09:16.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -556,7 +586,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.607211620370371,
+        "timeliness": 13.944500046296298,
         "focus": 0,
         "sourceReliability": null
       },
@@ -565,17 +595,17 @@
       ]
     },
     {
-      "id": "39fa440d00c9b79f4d8c3c4e",
-      "title": "Russia launches massive missile attack on Ukraine hours before Christmas ceasefire, 19 killed - News9live",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVVBmdm53dEJIalJqZWpRVkFkWmRPRTZyTXBBd3FpNDRvQkxYcE9STnE0dldnbWJqWFRSdmZidEJwMHFzMXhkUGpXR0l6NmlYOXZIUDRnY0p6d2dVX3JfY1I3cXA5ZHhNTEx4R0NrUVdMLVNLTHNuWTR0V19lWGN3amFFWmVTSTVJYy1kSUFqSXJMS0VObGtuMG15M1pRclduVUdSSndRUWFQWEdzYmFSMzBZc1FZZU43SzI5cFUzdGJMMktMUXBzZUFsSFLSAdIBQVVfeXFMT0JLMFFQeC1feFprNmJ3cmhIcHlWWVRZeGVxY29kSFlETUtpYy1oYlJVMXhITm5lVVMyZ2VBQnUwSDlNeDhSOG54d1ZFSzA1ZmpDQk1IaEhKcEhSTG9LV1R2WG5NUXlTbWFwa3pnQThGZVRHMzZOXzVlU3ltWDFaWHRnTXhVSWZNVFpuRnlaYlNjWE1Ra0VLTHRqWks5MW52LU9pbVZNbnRvUnEzWEZRMTlhaWRUeXNBbjhKRjFMOUFRaW1QSkpnWFNGWlNEMFNSeXFR?oc=5",
-      "source": "News9live",
+      "id": "9139bffdef455788aca5f635",
+      "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire - Japan Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUpvZ2F6SEJwOFJfTGZaeUNJVTNEVlgxd09IZlRka09GRWctN0VFZVhiTXJ5R2lJZjl3c1R6XzR3R3hMSV9RNWVFWFFLM2VkbF9wV3dnT185T3VBeTlpYXk2Q1ZQYmg0cjlyZ1dRM0JNd1lka2FSVjdKZ051WVpBNnpGaER5U2hDcUxiVW5VdmF4VzZ0R2dIZW80Mmd5Mlc4NEd1djBnczZHRUNpWG9YR0hWLW0zQ0dOWG1LNS1oVFRQRHlhbGQySQ?oc=5",
+      "source": "Japan Today",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVVBmdm53dEJIalJqZWpRVkFkWmRPRTZyTXBBd3FpNDRvQkxYcE9STnE0dldnbWJqWFRSdmZidEJwMHFzMXhkUGpXR0l6NmlYOXZIUDRnY0p6d2dVX3JfY1I3cXA5ZHhNTEx4R0NrUVdMLVNLTHNuWTR0V19lWGN3amFFWmVTSTVJYy1kSUFqSXJMS0VObGtuMG15M1pRclduVUdSSndRUWFQWEdzYmFSMzBZc1FZZU43SzI5cFUzdGJMMktMUXBzZUFsSFLSAdIBQVVfeXFMT0JLMFFQeC1feFprNmJ3cmhIcHlWWVRZeGVxY29kSFlETUtpYy1oYlJVMXhITm5lVVMyZ2VBQnUwSDlNeDhSOG54d1ZFSzA1ZmpDQk1IaEhKcEhSTG9LV1R2WG5NUXlTbWFwa3pnQThGZVRHMzZOXzVlU3ltWDFaWHRnTXhVSWZNVFpuRnlaYlNjWE1Ra0VLTHRqWks5MW52LU9pbVZNbnRvUnEzWEZRMTlhaWRUeXNBbjhKRjFMOUFRaW1QSkpnWFNGWlNEMFNSeXFR?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUpvZ2F6SEJwOFJfTGZaeUNJVTNEVlgxd09IZlRka09GRWctN0VFZVhiTXJ5R2lJZjl3c1R6XzR3R3hMSV9RNWVFWFFLM2VkbF9wV3dnT185T3VBeTlpYXk2Q1ZQYmg0cjlyZ1dRM0JNd1lka2FSVjdKZ051WVpBNnpGaER5U2hDcUxiVW5VdmF4VzZ0R2dIZW80Mmd5Mlc4NEd1djBnczZHRUNpWG9YR0hWLW0zQ0dOWG1LNS1oVFRQRHlhbGQySQ?oc=5"
       },
-      "published": "2026-12-23T14:57:43.000Z",
+      "published": "2026-12-23T21:04:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -597,7 +627,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.600475509259258,
+        "timeliness": 13.937185231481482,
         "focus": 0,
         "sourceReliability": null
       },
@@ -613,6 +643,7 @@
         "e9cbd83266d7fa8c67ed026e",
         "9cd8dfafff6b881d097ce41e",
         "dea63a90fc9620b312fbe271",
+        "70877b7520e38a5d04ba0249",
         "1afa4e44db33d06b26c23a32",
         "f2d32f0f012fea63f6c0ab84",
         "8866d0d5e851b83fd0b392aa",
@@ -628,19 +659,19 @@
         "e72b88cae812fe60d6095e19",
         "18630bd323960d004155f1f3",
         "17877eb4c2aeac421cacc22d",
-        "5566855220d3fac87e09eb3d",
-        "f539ad723e4fbfc07c7594ea",
+        "a7cd001bf9946b33e3e0f1b5",
         "567116c5246b03d2a926adce",
         "2940ccb6c06004c847b0db01",
         "c3d2c7552758147411a61a48",
         "3a58983065a98d73eadc94a3",
+        "fc386c894e13451712a16478",
         "3b6c1375bc2dfec89af06ea7",
         "1212c97f3bfffa055b7a48f5",
         "1bedc2e5eb1e0937a877c080",
-        "9139bffdef455788aca5f635",
         "3a700370590d07b612108120",
         "31009a5fae18546bd58e211c",
         "95ac0f98a231019c9eb1d363",
+        "39fa440d00c9b79f4d8c3c4e",
         "98340b648030913608978080",
         "0aa39143533aa4cf69b9ed3e",
         "5191be68d570d76acecb175f",
@@ -663,24 +694,21 @@
         "1274984084623421a4e02a42",
         "afd4971575a04c54525130df",
         "d5582b691b326aaab968982b",
-        "802118d5ba7efe992b1cb113",
-        "64111293b2e09c2241993cdb",
-        "913f85236b7e541bad4e71d8",
-        "028da1c1c852575875754a92"
+        "802118d5ba7efe992b1cb113"
       ]
     },
     {
-      "id": "e8a2e8bb25c3fcb1f8b8146e",
-      "title": "Liberia reiterates Red Sea security measures following fatal tanker attack - safety4sea",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOazRCNGF3MkdmTmthYTZydzktNDBnejhMMnlDRVo5c0V2dXh0TTFrTUlyaS1VQl8tUVRaLV9TaFV0WXEwNTE4WG1Fc1Y0bXE4YWlVVkhMcldRU3FjX1BGRzc0S0hwSm9VcUI3bGFXQVd5emtLU1RnZUxGOGZST3dXdXlEWllvOTZId09YU251OVV0dllEVVdwakl1dWhlS0U?oc=5",
-      "source": "safety4sea",
+      "id": "b2d84345374c935fc547d8a1",
+      "title": "Palestine Condemns Attack on Qatari LNG Tanker \"Al Shamal\" and Reaffirms Solidarity with Doha - شبكة يافا الإخبارية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tX2toUjRCbFcxQTdHdDVFOVpidVU4c2JYaWE1bHpjeENEUXJvdXVqMWlwZGdNZ184OE5abVgyR3ZLUlBJSVdkT25xUWxqOWlW?oc=5",
+      "source": "شبكة يافا الإخبارية",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOazRCNGF3MkdmTmthYTZydzktNDBnejhMMnlDRVo5c0V2dXh0TTFrTUlyaS1VQl8tUVRaLV9TaFV0WXEwNTE4WG1Fc1Y0bXE4YWlVVkhMcldRU3FjX1BGRzc0S0hwSm9VcUI3bGFXQVd5emtLU1RnZUxGOGZST3dXdXlEWllvOTZId09YU251OVV0dllEVVdwakl1dWhlS0U?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tX2toUjRCbFcxQTdHdDVFOVpidVU4c2JYaWE1bHpjeENEUXJvdXVqMWlwZGdNZ184OE5abVgyR3ZLUlBJSVdkT25xUWxqOWlW?oc=5"
       },
-      "published": "2026-12-23T14:45:42.000Z",
+      "published": "2026-12-23T20:54:56.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -702,7 +730,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.583785694444444,
+        "timeliness": 13.924592638888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -711,17 +739,17 @@
       ]
     },
     {
-      "id": "cd5e0ce99bb64a5546275e65",
-      "title": "Iran is attacking ships off the coast of Iraq, Baghdad wants it to stop - The Jerusalem Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTXFuVlpDREVqdFZLcUdfZWFHbFJyQVhkb3B5cHIwemdhSXRVYUQ4ZHdDd1hoemowaXlib2Y3T3RtVG1pVnd2UDVQd1Q3YmtSWVM2LWFwbGw0dG53WE9xOEg4djdmUk5jQ1E?oc=5",
-      "source": "The Jerusalem Post",
+      "id": "a27e5d626f1c1dbc97d85507",
+      "title": "Iran claims attack on US radar system in Bahrain, CENTCOM refutes - DD News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXNHbG1IWWJRMGh4M2ZjOUQtOC1wRy1sV2FuUnVSMUdNYk5SdnVGVVptTmlHUGFTS2RobVQxMmdzX0JYenZ3NXY3OV9MbzBCLVBLZjRKeDZTMTNxNEtacEs1T3VZZGg5bUtfbV9CaUwwTFFXRFpMaGsyczdpRnR1eDc0Yk1xcW0zNnNPSWNYalVMM1dy?oc=5",
+      "source": "DD News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTXFuVlpDREVqdFZLcUdfZWFHbFJyQVhkb3B5cHIwemdhSXRVYUQ4ZHdDd1hoemowaXlib2Y3T3RtVG1pVnd2UDVQd1Q3YmtSWVM2LWFwbGw0dG53WE9xOEg4djdmUk5jQ1E?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXNHbG1IWWJRMGh4M2ZjOUQtOC1wRy1sV2FuUnVSMUdNYk5SdnVGVVptTmlHUGFTS2RobVQxMmdzX0JYenZ3NXY3OV9MbzBCLVBLZjRKeDZTMTNxNEtacEs1T3VZZGg5bUtfbV9CaUwwTFFXRFpMaGsyczdpRnR1eDc0Yk1xcW0zNnNPSWNYalVMM1dy?oc=5"
       },
-      "published": "2026-12-23T14:33:15.000Z",
+      "published": "2026-12-23T20:02:15.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -743,7 +771,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.566494027777779,
+        "timeliness": 13.851421342592591,
         "focus": 0,
         "sourceReliability": null
       },
@@ -752,17 +780,17 @@
       ]
     },
     {
-      "id": "aff6800763064c8847a6a0ee",
-      "title": "115 killed in inter-communal clashes over cattle theft in South Sudan - Operativ Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXhrcEZ6U0xRQUZhU0dnak1PYXlIdUNyb0RYRHlKUER1NVJsdGxuQTJTQUg5Ymx5Z296bTRXdXhic29kbEVNOFFfRWFiRDNXYW84RjRmWFRCMEhfbGY3eG1weXFkRFNnZzJjc0t2MjdHSURlZ0x2TlFhem1PdDQyZ1ZfYlo3YWtNYlJNeXhMRUZBUlY0REg4RzkwaUpfM0kwZWRNRy1TcjlpUWZlbGc?oc=5",
-      "source": "Operativ Media",
+      "id": "3a700370590d07b612108120",
+      "title": "【泽连斯基：提议将圣诞停火延长至明年1月8日之后】金十数据12月24日讯，乌克兰总统泽连斯基接受Axios采访时表示，他在周二与美国总统特朗普通话时，曾警告俄罗斯可能在圣诞停火前发动大规模袭击，并请求特朗普要求美方团队或情报官员向俄罗斯传递克制信息 - 金十数据",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56WDc2ZlZpRHFJQ1JTYkpIY3ktZHRpeEJPQ2dHRDl3WGdER1NqN1F2MlpVdVNxdXc2X0V4MlVjWmtUNW1zczlBLVlqTHJxbmFIa0NXMlVxdzFpM2E2MWEzYg?oc=5",
+      "source": "金十数据",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXhrcEZ6U0xRQUZhU0dnak1PYXlIdUNyb0RYRHlKUER1NVJsdGxuQTJTQUg5Ymx5Z296bTRXdXhic29kbEVNOFFfRWFiRDNXYW84RjRmWFRCMEhfbGY3eG1weXFkRFNnZzJjc0t2MjdHSURlZ0x2TlFhem1PdDQyZ1ZfYlo3YWtNYlJNeXhMRUZBUlY0REg4RzkwaUpfM0kwZWRNRy1TcjlpUWZlbGc?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56WDc2ZlZpRHFJQ1JTYkpIY3ktZHRpeEJPQ2dHRDl3WGdER1NqN1F2MlpVdVNxdXc2X0V4MlVjWmtUNW1zczlBLVlqTHJxbmFIa0NXMlVxdzFpM2E2MWEzYg?oc=5"
       },
-      "published": "2026-12-23T14:32:00.000Z",
+      "published": "2026-12-23T19:59:56.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -784,7 +812,110 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.564757916666668,
+        "timeliness": 13.84820375,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ],
+      "crossLanguageReviewIds": [
+        "2bbe94b57e9d6db6bf5f9804",
+        "bc5d69a8a6465e90f0e46adc",
+        "417d6f62f4eb03f209af6d7e",
+        "9d0698d61f4d9517241d46fa",
+        "fd0b4639c89fcd5af3916858",
+        "e9cbd83266d7fa8c67ed026e",
+        "9cd8dfafff6b881d097ce41e",
+        "dea63a90fc9620b312fbe271",
+        "70877b7520e38a5d04ba0249",
+        "1afa4e44db33d06b26c23a32",
+        "f2d32f0f012fea63f6c0ab84",
+        "8866d0d5e851b83fd0b392aa",
+        "42b634ff2d06880492045176",
+        "5d64ed7b899fc771188e56a7",
+        "640695f4c74773e168c978bc",
+        "8f69dd3182e632d9e00c744b",
+        "2888545b902912a3140b14df",
+        "dac1a831c10127d975e77b25",
+        "0a149eda3e97822c59d2aff6",
+        "416159188925b931808c44cc",
+        "8111741a789afe613f2d42fc",
+        "e72b88cae812fe60d6095e19",
+        "18630bd323960d004155f1f3",
+        "17877eb4c2aeac421cacc22d",
+        "a7cd001bf9946b33e3e0f1b5",
+        "567116c5246b03d2a926adce",
+        "2940ccb6c06004c847b0db01",
+        "c3d2c7552758147411a61a48",
+        "3a58983065a98d73eadc94a3",
+        "fc386c894e13451712a16478",
+        "3b6c1375bc2dfec89af06ea7",
+        "1212c97f3bfffa055b7a48f5",
+        "1bedc2e5eb1e0937a877c080",
+        "9139bffdef455788aca5f635",
+        "31009a5fae18546bd58e211c",
+        "95ac0f98a231019c9eb1d363",
+        "39fa440d00c9b79f4d8c3c4e",
+        "98340b648030913608978080",
+        "0aa39143533aa4cf69b9ed3e",
+        "5191be68d570d76acecb175f",
+        "13374d35581cebdef45c13c0",
+        "d3168f42964fc387f94f9304",
+        "fb50451ecf87da80afed6ad2",
+        "6ddea6bffa2466194111f7b5",
+        "f5d2a10afc68f953dff32bb7",
+        "d21144f5a806f31b03852d71",
+        "ea7c4bb5de5fd6366f31b1bd",
+        "dfecd716f44a01f7d5506ce4",
+        "839939ebfa9b397c9c28e981",
+        "91ced647cc2fedb4a01e9103",
+        "d9815e388bf1c059f6b9a59e",
+        "f14308a5fd0f560e3ae53760",
+        "6130c58d0a91f88e9afab8ee",
+        "74f87fb0b60977a6233ec391",
+        "bf1379e5fa8027639a94c6cf",
+        "e1bf4b3ce5bf10d5c7ee6a48",
+        "1274984084623421a4e02a42",
+        "afd4971575a04c54525130df",
+        "d5582b691b326aaab968982b",
+        "802118d5ba7efe992b1cb113"
+      ]
+    },
+    {
+      "id": "15a751f1d948fbca08976f2f",
+      "title": "Likud Attacks Eisenkot Over His 'Silence' on Trump's Remarks About Withdrawal from Syria - Daily Beirut",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPand0MGQ4V2Y3Z3hSSUl2MnJzbmdyZ3ZQQ280YnB4dmlPOTVTRzdXR0RYZ3JjTnZJSGtyaHRFQUx6dG1TVHl2d01FT3RrVFdyQTE5M3Zicmo5RlhHa0o2X3o3bFg0NGZJMzFZbVpabE1TajFOdmZIblpsdHJHMEVhN3h4Ui03cVFVcGJVbnYxTmVTU0pxLVg5c3Y1Z3ZrWnFBOEp6eDZOLXI3ck1JSWVPYW94MVE?oc=5",
+      "source": "Daily Beirut",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPand0MGQ4V2Y3Z3hSSUl2MnJzbmdyZ3ZQQ280YnB4dmlPOTVTRzdXR0RYZ3JjTnZJSGtyaHRFQUx6dG1TVHl2d01FT3RrVFdyQTE5M3Zicmo5RlhHa0o2X3o3bFg0NGZJMzFZbVpabE1TajFOdmZIblpsdHJHMEVhN3h4Ui03cVFVcGJVbnYxTmVTU0pxLVg5c3Y1Z3ZrWnFBOEp6eDZOLXI3ck1JSWVPYW94MVE?oc=5"
+      },
+      "published": "2026-12-23T19:59:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.847787083333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -793,17 +924,17 @@
       ]
     },
     {
-      "id": "5b86a9050214e2dcb5ec3c03",
+      "id": "a330eb5ec6f249cddc9afa25",
       "title": "Kuwait foils terror plot to attack religious gatherings, arrests ISIS suspect - Anadolu Ajansı",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzZOYzZzVVNpWFp0dUZaenNsdnVFMXVObzJFcTFZNzhKa1ZOcWJmWDFFUXhHeElBRUJWdW1ZMnVJX2xNazNtWVYxd3U5WFZNdkZDRTZ3anBJVHRHOVhkZXBhMDlnSHhkbjlqTGttU3hNaUdiRmNiUGxETjR4b1k1dTdCbU5yMmZVYlF5eXFRNDI3X1Bqb3Q4b2tCX3hxUzJrWWZXQ0Fmb2FQVkxUQy1KLWdMbnAwMy1K?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRUJPZl9ueHRjQUVxeGZBczh4QlJaRFF0VkhHbldqb050T2s4Z3hyZ3BZRmx6Q05SMXluWXJmZ0dRZnp1Q3N6Z1pCVkRTUTF5aVpqa3l1Q1VZWEdjcXN0SVQ0S1RxLU4xc254RGk4X2VyOTNMTXBFMVdSeFE2bi1Zd2EtR1E4ZHBzdzJCMW92RkpzYkp1N3lBeXJGYWZ4WHE1Qm5BcFVXZnJtbU1yNEkydm11TEw5NzVmN1BF?oc=5",
       "source": "Anadolu Ajansı",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzZOYzZzVVNpWFp0dUZaenNsdnVFMXVObzJFcTFZNzhKa1ZOcWJmWDFFUXhHeElBRUJWdW1ZMnVJX2xNazNtWVYxd3U5WFZNdkZDRTZ3anBJVHRHOVhkZXBhMDlnSHhkbjlqTGttU3hNaUdiRmNiUGxETjR4b1k1dTdCbU5yMmZVYlF5eXFRNDI3X1Bqb3Q4b2tCX3hxUzJrWWZXQ0Fmb2FQVkxUQy1KLWdMbnAwMy1K?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRUJPZl9ueHRjQUVxeGZBczh4QlJaRFF0VkhHbldqb050T2s4Z3hyZ3BZRmx6Q05SMXluWXJmZ0dRZnp1Q3N6Z1pCVkRTUTF5aVpqa3l1Q1VZWEdjcXN0SVQ0S1RxLU4xc254RGk4X2VyOTNMTXBFMVdSeFE2bi1Zd2EtR1E4ZHBzdzJCMW92RkpzYkp1N3lBeXJGYWZ4WHE1Qm5BcFVXZnJtbU1yNEkydm11TEw5NzVmN1BF?oc=5"
       },
-      "published": "2026-12-23T14:18:09.000Z",
+      "published": "2026-12-23T19:48:57.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -825,7 +956,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.545521805555556,
+        "timeliness": 13.832949120370369,
         "focus": 0,
         "sourceReliability": null
       },
@@ -833,24 +964,65 @@
         "violent-incident"
       ],
       "possibleDuplicateIds": [
-        "a330eb5ec6f249cddc9afa25"
+        "5b86a9050214e2dcb5ec3c03"
       ],
       "similarHeadlineIds": [
-        "a330eb5ec6f249cddc9afa25"
+        "5b86a9050214e2dcb5ec3c03"
       ]
     },
     {
-      "id": "6e060e3b362728fc80e7a078",
-      "title": "Explosion occurs during military exercises in Kyrgyzstan - Operativ Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2czN3VOZHhIeFJENFZzUFhFcU1TWFRNenZuamZFVGZ6Tzd4dzhIWmpQTDl3dmU3VThyeFBMbEhYaHpWQVQ1NjNhZDZDYmM1bGdDU0JMc1M2VXBmWkFhbWtfdVBmUUhxNm5nR0JLdnhPNWk3dDhtZFZkNjRPcGE5OVFOT1FLSHhEbl9EWmxZdFQ5dmY0S1VTNmdGZno?oc=5",
+      "id": "220246afc351b80b0b88e321",
+      "title": "Qatar condemns Iranian attack on Al Shamal LNG carrier, reaffirms right to protect its security - UrduPoint",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjUxdmFrYk1uUmppb0J3b2JwU25La0lCT20weUhPZlRaM0o0bmNuZTU2M1NMN3VOWjltYVp4SzU5UkRFNElFUDJrRHFLOFdpTmJpUzNYMjM2Ty1MNUlMSE14LXZONEc4Skd2YkU3d3pGQzE4UjRsTlNPYlNYS1dGTF9KN3JGT0JVY2N3QWYydU9GRXBzRjU5NjNfbThKeXpH?oc=5",
+      "source": "UrduPoint",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjUxdmFrYk1uUmppb0J3b2JwU25La0lCT20weUhPZlRaM0o0bmNuZTU2M1NMN3VOWjltYVp4SzU5UkRFNElFUDJrRHFLOFdpTmJpUzNYMjM2Ty1MNUlMSE14LXZONEc4Skd2YkU3d3pGQzE4UjRsTlNPYlNYS1dGTF9KN3JGT0JVY2N3QWYydU9GRXBzRjU5NjNfbThKeXpH?oc=5"
+      },
+      "published": "2026-12-23T19:30:05.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 39,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 13.806745416666665,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident"
+      ]
+    },
+    {
+      "id": "0f0e9ae6dc2da0eeb0c1b7d4",
+      "title": "Six killed in attacks on Kyiv - Operativ Media",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91cjMyX1hlTWhnbjV4bXJhUkZHX0dEejlBOUhzbEQyeS1pU0UtMVNONlNIaEN1bWN6VDJaSTRXdWN3LUM1cjVDQ1JnQzJUQjhtdTliRVk3bHpSWFc2OF9tbzFRSjJKQW8taFNUakhDQzF5NHBsUFdfQg?oc=5",
       "source": "Operativ Media",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2czN3VOZHhIeFJENFZzUFhFcU1TWFRNenZuamZFVGZ6Tzd4dzhIWmpQTDl3dmU3VThyeFBMbEhYaHpWQVQ1NjNhZDZDYmM1bGdDU0JMc1M2VXBmWkFhbWtfdVBmUUhxNm5nR0JLdnhPNWk3dDhtZFZkNjRPcGE5OVFOT1FLSHhEbl9EWmxZdFQ5dmY0S1VTNmdGZno?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91cjMyX1hlTWhnbjV4bXJhUkZHX0dEejlBOUhzbEQyeS1pU0UtMVNONlNIaEN1bWN6VDJaSTRXdWN3LUM1cjVDQ1JnQzJUQjhtdTliRVk3bHpSWFc2OF9tbzFRSjJKQW8taFNUakhDQzF5NHBsUFdfQg?oc=5"
       },
-      "published": "2026-12-23T14:17:00.000Z",
+      "published": "2026-12-23T19:22:00.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 39,
@@ -872,164 +1044,12 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 13.543924583333332,
+        "timeliness": 13.795518564814813,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident"
-      ]
-    },
-    {
-      "id": "98340b648030913608978080",
-      "title": "Russia Launches Six Waves of Missile Attacks in an Attempt to Cripple Ukraine’s Critical Infrastructure - UNITED24 Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMVp0bk9XdkpmT3V6Z0hJUF9Xb1dhYlpxVzlDdm5zbEZiZVg0cldNd2Jrd0hDQXNaN0YtSktpbVN3ZmJqYjhEUjhpWUlPSHh5UWQ2Wm9SR0RqeEoxRWxoZ3RXNktXMmRDTDF4Mk5FbVZiYnpvdEpkbFA0dldHN0w0QnloSU1jVml5anhXMWZ4OEJmNDJBWktWWEhNSlRDQzJRSlZaTTA0Y1AxWTFSRS1qeG9ydDQ4OG1TNmZ1OUR0b0JUN0NNN1lvbzExTnVrQWV1ajFYS0FJX2FtWk9NSjV0UHNFSQ?oc=5",
-      "source": "UNITED24 Media",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMVp0bk9XdkpmT3V6Z0hJUF9Xb1dhYlpxVzlDdm5zbEZiZVg0cldNd2Jrd0hDQXNaN0YtSktpbVN3ZmJqYjhEUjhpWUlPSHh5UWQ2Wm9SR0RqeEoxRWxoZ3RXNktXMmRDTDF4Mk5FbVZiYnpvdEpkbFA0dldHN0w0QnloSU1jVml5anhXMWZ4OEJmNDJBWktWWEhNSlRDQzJRSlZaTTA0Y1AxWTFSRS1qeG9ydDQ4OG1TNmZ1OUR0b0JUN0NNN1lvbzExTnVrQWV1ajFYS0FJX2FtWk9NSjV0UHNFSQ?oc=5"
-      },
-      "published": "2026-12-23T14:15:22.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.541656064814816,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "crossLanguageReviewIds": [
-        "2bbe94b57e9d6db6bf5f9804",
-        "bc5d69a8a6465e90f0e46adc",
-        "417d6f62f4eb03f209af6d7e",
-        "9d0698d61f4d9517241d46fa",
-        "fd0b4639c89fcd5af3916858",
-        "e9cbd83266d7fa8c67ed026e",
-        "9cd8dfafff6b881d097ce41e",
-        "dea63a90fc9620b312fbe271",
-        "1afa4e44db33d06b26c23a32",
-        "f2d32f0f012fea63f6c0ab84",
-        "8866d0d5e851b83fd0b392aa",
-        "42b634ff2d06880492045176",
-        "5d64ed7b899fc771188e56a7",
-        "640695f4c74773e168c978bc",
-        "8f69dd3182e632d9e00c744b",
-        "2888545b902912a3140b14df",
-        "dac1a831c10127d975e77b25",
-        "0a149eda3e97822c59d2aff6",
-        "416159188925b931808c44cc",
-        "8111741a789afe613f2d42fc",
-        "e72b88cae812fe60d6095e19",
-        "18630bd323960d004155f1f3",
-        "17877eb4c2aeac421cacc22d",
-        "5566855220d3fac87e09eb3d",
-        "f539ad723e4fbfc07c7594ea",
-        "567116c5246b03d2a926adce",
-        "2940ccb6c06004c847b0db01",
-        "c3d2c7552758147411a61a48",
-        "3a58983065a98d73eadc94a3",
-        "3b6c1375bc2dfec89af06ea7",
-        "1212c97f3bfffa055b7a48f5",
-        "1bedc2e5eb1e0937a877c080",
-        "9139bffdef455788aca5f635",
-        "3a700370590d07b612108120",
-        "31009a5fae18546bd58e211c",
-        "95ac0f98a231019c9eb1d363",
-        "39fa440d00c9b79f4d8c3c4e",
-        "0aa39143533aa4cf69b9ed3e",
-        "5191be68d570d76acecb175f",
-        "13374d35581cebdef45c13c0",
-        "d3168f42964fc387f94f9304",
-        "fb50451ecf87da80afed6ad2",
-        "6ddea6bffa2466194111f7b5",
-        "f5d2a10afc68f953dff32bb7",
-        "d21144f5a806f31b03852d71",
-        "ea7c4bb5de5fd6366f31b1bd",
-        "dfecd716f44a01f7d5506ce4",
-        "839939ebfa9b397c9c28e981",
-        "91ced647cc2fedb4a01e9103",
-        "d9815e388bf1c059f6b9a59e",
-        "f14308a5fd0f560e3ae53760",
-        "6130c58d0a91f88e9afab8ee",
-        "74f87fb0b60977a6233ec391",
-        "bf1379e5fa8027639a94c6cf",
-        "e1bf4b3ce5bf10d5c7ee6a48",
-        "1274984084623421a4e02a42",
-        "afd4971575a04c54525130df",
-        "d5582b691b326aaab968982b",
-        "802118d5ba7efe992b1cb113",
-        "64111293b2e09c2241993cdb",
-        "913f85236b7e541bad4e71d8",
-        "028da1c1c852575875754a92"
-      ]
-    },
-    {
-      "id": "8abad82fff7c86a2ba4329b0",
-      "title": "From AI Breakthroughs to Cyberattacks: 7 technology stories that shaped 2026 - GhanaWeb",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmd6V01TeHR6TFh1SVVTSmxJaHNYMFIzb2JhR1R0Y090UXdpSUhnZEthUkdOY2J2LWx5dVpTb0tkVWZ0TGdxZjdCNFFDN2phUHQzRHltX0dHUHpMZ1pUUjk3T1h1VkJqR205NnRtaHFuajZMaXpBSk9CZmpVOUEyeHJaWE5tNTV3VEtSREJBVWctalAyQjVJdHRtQmRvLS1FaURYVmhqd1lENXQxUlZCdmRzU01kMTNjMVdJcEI3a0NlbzNza2wySUloaw?oc=5",
-      "source": "GhanaWeb",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmd6V01TeHR6TFh1SVVTSmxJaHNYMFIzb2JhR1R0Y090UXdpSUhnZEthUkdOY2J2LWx5dVpTb0tkVWZ0TGdxZjdCNFFDN2phUHQzRHltX0dHUHpMZ1pUUjk3T1h1VkJqR205NnRtaHFuajZMaXpBSk9CZmpVOUEyeHJaWE5tNTV3VEtSREJBVWctalAyQjVJdHRtQmRvLS1FaURYVmhqd1lENXQxUlZCdmRzU01kMTNjMVdJcEI3a0NlbzNza2wySUloaw?oc=5"
-      },
-      "published": "2026-12-23T13:58:43.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 39,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 13.518531064814816,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident"
-      ],
-      "possibleDuplicateIds": [
-        "f8dcd8148aec026967769691"
-      ],
-      "similarHeadlineIds": [
-        "f8dcd8148aec026967769691"
       ]
     }
   ]

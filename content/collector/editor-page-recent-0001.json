@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "51986268755",
+  "collectionRunId": "52012719731",
   "trialId": null,
-  "collectionObservedAt": "2026-12-26T18:02:26.624120+00:00",
+  "collectionObservedAt": "2026-12-26T21:45:00.856800+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-26T19:46:17.795Z",
+  "generated": "2026-12-26T21:50:15.076Z",
   "cohort": "recent",
   "page": 1,
-  "pages": 45,
+  "pages": 50,
   "queue": [
     {
       "id": "8ab55cfe02b6b181539420fa",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.180035694444445,
+        "timeliness": 18.008018564814815,
         "focus": 15,
         "sourceReliability": null
       },
@@ -56,8 +56,10 @@
         "e8a7dc5f975470d798458a7d",
         "05c8c5c807ec363efb95cc16",
         "8dd6da846315dfae98832807",
+        "de160f43ecee03f633f31131",
         "e52a9203f7b7529687a9f97d",
         "bb7797799f444057ab5c9e9e",
+        "00880176ce90dc5c8e0d9bb3",
         "039319197984124dcd7ffaac",
         "d0fd8b2ad5f43f03fd4f25bf",
         "613f8f9691c51429665ecc84",
@@ -98,7 +100,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.820058842592594,
+        "timeliness": 19.648041712962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -141,7 +143,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.718901435185185,
+        "timeliness": 19.546884305555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -165,7 +167,7 @@
       "published": "2026-12-26T15:29:17.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -184,7 +186,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.64431810185185,
+        "timeliness": 19.47230097222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -192,6 +194,108 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "67bb2b4a86137f014c68503d",
+        "2bdd80841d1e3558e3610322"
+      ]
+    },
+    {
+      "id": "67bb2b4a86137f014c68503d",
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - ARYnews.tv",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdW9aMnU0QkJyNDJMYk52OHMwMnNDOHdiQTBXTHhDN1U5Yl9HWTZQRUIyOWFORWNETWdBeGlPUVo1cXlGQUhNcWtfa2pqTmxoYWVpVE8xVzQzOFdmUjAwTzVoak94Wmo1Y2hHT1VJNHRjV2Y1TWRJVEVtcHlhRmFsNWZtSWVUaTRTMWwyTzIySjVHMlV4ZnEtRFZyVEo4MGNuS29LS0M5azNQQQ?oc=5",
+      "source": "ARYnews.tv",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdW9aMnU0QkJyNDJMYk52OHMwMnNDOHdiQTBXTHhDN1U5Yl9HWTZQRUIyOWFORWNETWdBeGlPUVo1cXlGQUhNcWtfa2pqTmxoYWVpVE8xVzQzOFdmUjAwTzVoak94Wmo1Y2hHT1VJNHRjV2Y1TWRJVEVtcHlhRmFsNWZtSWVUaTRTMWwyTzIySjVHMlV4ZnEtRFZyVEo4MGNuS29LS0M5azNQQQ?oc=5"
+      },
+      "published": "2026-12-26T15:13:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 69,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.450402824074075,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "869bcca93cd703310eefdbbf",
+        "e00deb4073a8f4239d678b0b",
+        "5a1546665587b61534e556de",
+        "2bdd80841d1e3558e3610322"
+      ]
+    },
+    {
+      "id": "fa6bb461c5c341907dfc34e8",
+      "title": "Two Palestinians killed in Israeli drone strike north of Gaza City - WAFA Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpYXlVLW9QV3VqZXc2bk0tT2I1bC1yRUZsY25jeDFPZmMzVG9yTU5OdTBYUWNGU1ZWeFdtcXd6ZXpvQmdnNVpjdWdVVkNXRlJWZ1pyVXhRdXRjZ0x3YVJ6VHpvbU9CVGFRYkJJZA?oc=5",
+      "source": "WAFA Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpYXlVLW9QV3VqZXc2bk0tT2I1bC1yRUZsY25jeDFPZmMzVG9yTU5OdTBYUWNGU1ZWeFdtcXd6ZXpvQmdnNVpjdWdVVkNXRlJWZ1pyVXhRdXRjZ0x3YVJ6VHpvbU9CVGFRYkJJZA?oc=5"
+      },
+      "published": "2026-12-26T15:13:25.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 69,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.450263935185184,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "4a814e2779bc8a5fcd17bf0c"
+      ],
+      "similarHeadlineIds": [
+        "4a814e2779bc8a5fcd17bf0c"
       ]
     },
     {
@@ -208,7 +312,7 @@
       "published": "2026-12-26T14:47:43.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -227,7 +331,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.58658662037037,
+        "timeliness": 19.414569490740742,
         "focus": 10,
         "sourceReliability": null
       },
@@ -235,6 +339,10 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "67bb2b4a86137f014c68503d",
+        "2bdd80841d1e3558e3610322"
       ]
     },
     {
@@ -251,7 +359,7 @@
       "published": "2026-12-26T14:39:02.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -270,7 +378,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.574526435185184,
+        "timeliness": 19.402509305555554,
         "focus": 10,
         "sourceReliability": null
       },
@@ -294,7 +402,7 @@
       "published": "2026-12-26T14:33:37.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -313,7 +421,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.567003287037036,
+        "timeliness": 19.39498615740741,
         "focus": 10,
         "sourceReliability": null
       },
@@ -321,6 +429,59 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "67bb2b4a86137f014c68503d",
+        "2bdd80841d1e3558e3610322"
+      ]
+    },
+    {
+      "id": "2bdd80841d1e3558e3610322",
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, government says - Internazionale",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNkdHQlpGX0QyNUlsdTBHdkhfTjF4RzdHQ2NnNDRnT1B5Ykxmb0JfQjloT2NqU3ZKOHU3Q3FycGNDZVh6QkpFREczRF82LWM4S0hNTDVwTm95dnpySnM2bV9OWUlmbnltdllyalhaa1dmWlo1Y3l4ZWEyb3Z4eGFXMGEzZ2lMRGFQVGZDQTNhZVlwSUJackdQYlpmYU83RGZqaUluLXl1R195YzVveVJOU0FUVEZxRElveEpYZmR3V21ZaHNxYXE0VERSMXQ?oc=5",
+      "source": "Internazionale",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNkdHQlpGX0QyNUlsdTBHdkhfTjF4RzdHQ2NnNDRnT1B5Ykxmb0JfQjloT2NqU3ZKOHU3Q3FycGNDZVh6QkpFREczRF82LWM4S0hNTDVwTm95dnpySnM2bV9OWUlmbnltdllyalhaa1dmWlo1Y3l4ZWEyb3Z4eGFXMGEzZ2lMRGFQVGZDQTNhZVlwSUJackdQYlpmYU83RGZqaUluLXl1R195YzVveVJOU0FUVEZxRElveEpYZmR3V21ZaHNxYXE0VERSMXQ?oc=5"
+      },
+      "published": "2026-12-26T13:19:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 69,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.29206949074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "869bcca93cd703310eefdbbf",
+        "67bb2b4a86137f014c68503d",
+        "5a1546665587b61534e556de",
+        "e00deb4073a8f4239d678b0b"
       ]
     },
     {
@@ -356,7 +517,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.385151435185186,
+        "timeliness": 19.213134305555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -364,6 +525,12 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ],
+      "possibleDuplicateIds": [
+        "fa6bb461c5c341907dfc34e8"
+      ],
+      "similarHeadlineIds": [
+        "fa6bb461c5c341907dfc34e8"
       ]
     },
     {
@@ -399,7 +566,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.96360050925926,
+        "timeliness": 18.79158337962963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -442,7 +609,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.811193101851853,
+        "timeliness": 18.639175972222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -485,7 +652,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.748392175925925,
+        "timeliness": 18.576375046296295,
         "focus": 0,
         "sourceReliability": null
       },
@@ -493,6 +660,55 @@
         "violent-incident",
         "operational-disruption",
         "industry"
+      ],
+      "similarHeadlineIds": [
+        "f28a779682acd23d4991f1e2"
+      ]
+    },
+    {
+      "id": "f28a779682acd23d4991f1e2",
+      "title": "1 killed, 10 wounded in Saudi airstrikes on Yemen's Ras Issa port: Houthi media - The Hawk",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3ozNC03VFcxSDU3aHdwRVFwQU9hallKTGw4Z3k2QzF3U2NqV1RFNnRWZ3RWZ2k5QVJGNVhMaEdpNlhkekQwX19IN3BSRjVkYy15VmU1Q2VNU2dnOUhlN3FCaFlEdWlqbWlMY25FQktTenpXUDdlNTlNaHo0SUJ3RDNvaUFfWHU1czk2T2Ywdk0zUFZ2enZqOW42bEZ4ZmdSdjJVN2xZcjBXdUJCbzc5SmhMcXhnb0cyZDJTYmI5MA?oc=5",
+      "source": "The Hawk",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3ozNC03VFcxSDU3aHdwRVFwQU9hallKTGw4Z3k2QzF3U2NqV1RFNnRWZ3RWZ2k5QVJGNVhMaEdpNlhkekQwX19IN3BSRjVkYy15VmU1Q2VNU2dnOUhlN3FCaFlEdWlqbWlMY25FQktTenpXUDdlNTlNaHo0SUJ3RDNvaUFfWHU1czk2T2Ywdk0zUFZ2enZqOW42bEZ4ZmdSdjJVN2xZcjBXdUJCbzc5SmhMcXhnb0cyZDJTYmI5MA?oc=5"
+      },
+      "published": "2026-12-26T03:36:28.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 68,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 25,
+        "timeliness": 18.482277824074075,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "industry"
+      ],
+      "similarHeadlineIds": [
+        "d0f8044435cb59f19be54bee"
       ]
     },
     {
@@ -509,7 +725,7 @@
       "published": "2026-12-26T01:58:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 69,
+      "score": 68,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -528,7 +744,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.51783662037037,
+        "timeliness": 18.34581949074074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -552,7 +768,7 @@
       "published": "2026-12-26T15:25:56.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 65,
+      "score": 64,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -571,7 +787,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.639665324074073,
+        "timeliness": 19.467648194444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -614,7 +830,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.48559125,
+        "timeliness": 19.31357412037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -657,7 +873,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.298785694444444,
+        "timeliness": 18.126768564814814,
         "focus": 10,
         "sourceReliability": null
       },
@@ -668,17 +884,17 @@
       ]
     },
     {
-      "id": "812fd61b027e1fe9d592fa47",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz - inkl",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmtyUzVBLTNFVXFGdGNRVVFpM2NHU2d3dHRORGZ3TGt2X09WSVhtcmJzampUWkFNNC1aaDZPRHNVeGZZTDZ6SkgxU0E3Yk55SGNnYWplY3VSWWFualVDUlFBdm54WGozVmdlWW1fQW5ITmh4V0pQZUExSFRVNW5JOWFOQjVnLWhiUWxHbXQyNk9lcTNPcUZlQlRVWHhBRFFkQkFB?oc=5",
-      "source": "inkl",
+      "id": "60f4df0c08d694125611fc45",
+      "title": "Drone Strike Kills Three In Gedaref, Medical Source Says: 37 outlets compared - NewsCord",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpzeWZ4ZktSZDhrZkZpNzJjQUJ1aGRqZ0FxcUZrYTB5cUdvYkxWWTUxX1IxYlltTjBoampWMjJwSjZXRUtxeGZVcTdBalpwR3UtR25kOC1Pd3pvbjBOUng2TVFtdVUybnEtRmVhUDllWkE2S0NFLTN5bFM0OGQzeE9Tbzd3Szg1OWVmSnk5NU9ESkYwWTJpbXNBZUdjSk95Q0UzdUtkRHZpamNhRmc?oc=5",
+      "source": "NewsCord",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmtyUzVBLTNFVXFGdGNRVVFpM2NHU2d3dHRORGZ3TGt2X09WSVhtcmJzampUWkFNNC1aaDZPRHNVeGZZTDZ6SkgxU0E3Yk55SGNnYWplY3VSWWFualVDUlFBdm54WGozVmdlWW1fQW5ITmh4V0pQZUExSFRVNW5JOWFOQjVnLWhiUWxHbXQyNk9lcTNPcUZlQlRVWHhBRFFkQkFB?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpzeWZ4ZktSZDhrZkZpNzJjQUJ1aGRqZ0FxcUZrYTB5cUdvYkxWWTUxX1IxYlltTjBoampWMjJwSjZXRUtxeGZVcTdBalpwR3UtR25kOC1Pd3pvbjBOUng2TVFtdVUybnEtRmVhUDllWkE2S0NFLTN5bFM0OGQzeE9Tbzd3Szg1OWVmSnk5NU9ESkYwWTJpbXNBZUdjSk95Q0UzdUtkRHZpamNhRmc?oc=5"
       },
-      "published": "2026-12-26T16:23:08.000Z",
+      "published": "2026-12-26T20:42:11.000Z",
       "query": "global-127",
       "aliasIds": [],
       "score": 60,
@@ -700,182 +916,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.719109768518518,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "66257d2f782b897310f403a4"
-      ]
-    },
-    {
-      "id": "66257d2f782b897310f403a4",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz - The Guardian",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5",
-      "source": "The Guardian",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkVoSEp3V1VoSjBMSktILWJBNVpZSC1OZVI1dnhyeGpVVS1BVmdvMzk2N2pBcHZkbzhEc0NPMWU1NEJsd2JXSGdrMXZrUlhnb3RReXltSlBrMXNpZjZrS3hzaHhlbkN2UWJySjFmUUdUNWdyb0NiTi1SWjRvbFh4SjIwYmxhWWVvWVcwWllUZU92MjZsdUkzaEpEWGcxU01hRERFWWl2VVY1dzNmbl9KMERyd2tSUnNTTUl3c2pn?oc=5"
-      },
-      "published": "2026-12-26T16:22:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.717535694444443,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "812fd61b027e1fe9d592fa47"
-      ]
-    },
-    {
-      "id": "d4f3764dfca4c4b7f1a49240",
-      "title": "Russian drone strikes civilian car in Kharkiv as police document war crime - UkrMedia News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeU5yRGpaSzlvb05waDBkQ1RIQWlvTEFIazdRWXd3RDJBR2J0cmJBTjNaclRxZHM0ZFg4UUROQ1ZuNEJ6dGwxVDFUMGhmeFRUV1pWVE9pSTRZdjE4VVJHb2FzU0d0NjNoWWZRcHdLNWVpaTRFY2EzRHJCRC1ESGplZ2NNWTdfbGZoWmE4?oc=5",
-      "source": "UkrMedia News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeU5yRGpaSzlvb05waDBkQ1RIQWlvTEFIazdRWXd3RDJBR2J0cmJBTjNaclRxZHM0ZFg4UUROQ1ZuNEJ6dGwxVDFUMGhmeFRUV1pWVE9pSTRZdjE4VVJHb2FzU0d0NjNoWWZRcHdLNWVpaTRFY2EzRHJCRC1ESGplZ2NNWTdfbGZoWmE4?oc=5"
-      },
-      "published": "2026-12-26T15:42:48.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.66309125,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "376857e55b8b6e0b591ba268",
-      "title": "Houthi drone strike on Yemen school kills 7, wounds 60 - South China Morning Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3pBWm9rSHpQUXBzRi1iU0VQVXBlZFFCTzhPemxqTGRBc0prRHBmcDlsZE9iQmFqd1lrZFd2enM5WWFySEQ4dHBISWFEVUJHaGtmU0VmNlFXZE80bS1HSnAwUnprZ2xWMDhBQWk3T3Ztd1kyMFRLcW9aNmxCWlJjQmpFTTB0UllTaVlCMjNFWG9oTGtFMGRmZE92Y3ZWX0gzRTljUTBsUTZUay1EV1M00gGvAUFVX3lxTE9mUzRVMk9Ga2VKTTZXcGFpZ3pCdVRmaHlRVFZlVHIzR1FYV3ctVVNFb1FhcG9ubm5CcHBST2V3RWg1NGcwSlhOTGY1Zld0YnpQSldUWDZ4REl3ZW5oejhKSHBDNGlMbWtwUHE1OEpDV0o5cXJvTzI4NnZ2cHIteW5vTXVKTUpHemtsVXo1U1NXYVllSEZWQWN3bTZaanB2ZTZrV182bDJFZ0lDcG1sMDA?oc=5",
-      "source": "South China Morning Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3pBWm9rSHpQUXBzRi1iU0VQVXBlZFFCTzhPemxqTGRBc0prRHBmcDlsZE9iQmFqd1lrZFd2enM5WWFySEQ4dHBISWFEVUJHaGtmU0VmNlFXZE80bS1HSnAwUnprZ2xWMDhBQWk3T3Ztd1kyMFRLcW9aNmxCWlJjQmpFTTB0UllTaVlCMjNFWG9oTGtFMGRmZE92Y3ZWX0gzRTljUTBsUTZUay1EV1M00gGvAUFVX3lxTE9mUzRVMk9Ga2VKTTZXcGFpZ3pCdVRmaHlRVFZlVHIzR1FYV3ctVVNFb1FhcG9ubm5CcHBST2V3RWg1NGcwSlhOTGY1Zld0YnpQSldUWDZ4REl3ZW5oejhKSHBDNGlMbWtwUHE1OEpDV0o5cXJvTzI4NnZ2cHIteW5vTXVKTUpHemtsVXo1U1NXYVllSEZWQWN3bTZaanB2ZTZrV182bDJFZ0lDcG1sMDA?oc=5"
-      },
-      "published": "2026-12-26T15:32:26.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.64869310185185,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "chinese-interest",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c8b65b6ab675e50294d6bbf6",
-      "title": "Houthi drone strike on school kills seven, injures 60, Yemen government says - 联合早报",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3E5SVBSaEZkbDZyWFkzQmswLWhwT3VtR0g2VDRXN2s5Sk5mUjFWR2VtRG9Bbjh6MlFKeG43bUNFQjROM2VPTzZheUZQWGFhblFZYzNLR0I1cXAxOThad3B1MldJb2hBeEc1bDMtSUd5dnlqUVpXaFV4Nml5UklUbEowOENhYzBfMjZVLTZUakgwa3JLTjEzTG9jUkltMmEwZ2J2SjZsN0ZxclpyQ082dw?oc=5",
-      "source": "联合早报",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3E5SVBSaEZkbDZyWFkzQmswLWhwT3VtR0g2VDRXN2s5Sk5mUjFWR2VtRG9Bbjh6MlFKeG43bUNFQjROM2VPTzZheUZQWGFhblFZYzNLR0I1cXAxOThad3B1MldJb2hBeEc1bDMtSUd5dnlqUVpXaFV4Nml5UklUbEowOENhYzBfMjZVLTZUakgwa3JLTjEzTG9jUkltMmEwZ2J2SjZsN0ZxclpyQ082dw?oc=5"
-      },
-      "published": "2026-12-26T15:12:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.621169953703703,
+        "timeliness": 19.906884305555554,
         "focus": 10,
         "sourceReliability": null
       },
