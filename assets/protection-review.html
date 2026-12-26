@@ -14,9 +14,16 @@ summary{padding:16px 0;border-top:1px solid var(--line);cursor:pointer}#guide{ma
 @media(max-width:600px){#quick .grid{grid-template-columns:1fr}#quick td,#quick th{padding:6px;font-size:13px;overflow-wrap:anywhere}}
 @media print{body.sheet main>*:not(#guide),body.sheet #guide>*:not(#quick){display:none}#quick thead{color:white;print-color-adjust:exact}#quick input{padding:4px}#quick .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 #quick output{display:none}@media print{#quick input{display:none}#quick output{display:block;overflow-wrap:anywhere;border-bottom:1px solid #777;min-height:24px;color:black}#quick th,#quick td{font-size:11pt}}
+.duo{display:grid;grid-template-columns:1fr 1.2fr;gap:28px}#bounds{grid-template-columns:1fr 1fr}#sim input{width:100%;min-width:0;padding:5px}#sim label{min-width:0}#rings svg{width:100%;max-height:320px}#rings{min-height:120px;display:grid;place-items:center}#groups .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}#groups article{margin-bottom:14px}#groups progress{width:100%;accent-color:#73cdbd;height:10px}#clock{align-self:center}#method{font-size:13px;margin-bottom:0}#sim{overflow-wrap:anywhere}@media(max-width:780px){.duo{grid-template-columns:1fr}#sim{padding:12px}#groups label{font-size:12px}}
 </style></head><body><main><header><strong>RAVEN / PROTECTION REVIEW</strong><div class="actions"><a id="back" href="/lab/zh/">安防实验室</a><button id="lang" type="button">English</button></div></header><section id="guide">
 <h1 id="headline"></h1><p id="lead" class="muted"></p>
 
+<section class="panel" id="sim">
+<div class="bar"><h2 id="st"></h2><button id="unit">m ⇄ ft</button></div>
+<div class="duo"><div><div class="grid" id="bounds"></div><div id="rings"></div><small id="legend"></small></div>
+<div><div id="groups"></div><div class="actions"><button id="play" class="primary"></button><button id="rewind">↺</button><b id="clock"></b></div><input type="range" min="0" value="0" id="seek" style="width:100%"><div id="result" aria-live="polite"></div></div></div>
+<p id="method" class="muted"></p>
+</section>
 <div class="bar"><div class="actions" id="modes"></div><a href="#quick" id="jump"></a></div>
 <div class="panel" id="scene" aria-live="polite"></div>
 <h2 id="compare"></h2><div id="matrix"></div>
@@ -87,9 +94,7 @@ const proof=pick([
 ['Sign-off for ceilings, lights and finishes','Laminated glass build-up, edge restraint and retention test','Glass specifications and fixing schedule for cabinets and lining'],
 ['Compartment plans and alarm and lighting test dates','Where required, fire test and size limits for the assembly','Core reaction-to-fire class, panel fire resistance and exit checks']
 ])
-$('headline').textContent=pick('ECP 周边建筑防护图解','Building protection at entry control points')
 document.title='RAVEN | '+$('headline').textContent
-$('lead').textContent=pick('选择一种爆炸效应，对照门岗办公楼、整窗和集装箱房屋可能出现的情况。金色标出本项讨论的构件。','Select an effect to compare an office building, window assembly and container unit. Gold highlights the components discussed.')
 $('compare').textContent=pick('工程复核依据对照表','Engineering evidence by effect')
 $('scope').textContent=pick('图示用于防护审查。项目评估须将实装型号、尺寸和连接方式与检测样品逐项核对。图中未设定安全距离、损伤等级或现场通行许可。','For protective review. Match installed models, dimensions and connections to tested specimens. These illustrations establish no clearance distance, damage rating or permission to enter.')
 $('glass').textContent=pick('窗系统防护','Glazing protection')
@@ -111,4 +116,64 @@ draw()
 function render(){guide();const t=T[lang];references();document.documentElement.lang=lang==='zh'?'zh-CN':'en';for(const [id,key] of Object.entries({title:'title',intro:'intro',notice:'notice',summary:'summary',assetsTitle:'assets',add:'add',handover:'handover',notesLabel:'notes',export:'export',print:'print',reset:'reset',back:'back'}))$(id).textContent=t[key];$('back').href='/lab/'+lang+'/';$('lang').textContent=lang==='zh'?'English':'中文';$('assets').replaceChildren(...records.map(r=>{const box=node('article',undefined,'item'),head=node('h3',t.types[r.type]),del=node('button',t.remove);del.type='button';del.addEventListener('click',()=>{records=records.filter(x=>x.id!==r.id);render()});const kind=select(t.types,r.type,v=>{r.type=v;head.textContent=t.types[v]});kind.setAttribute('aria-label',t.types[r.type]);box.append(head,kind,field(t.name,textField(r.name,v=>r.name=v)),field(t.condition,select(t.statuses,r.status,v=>{if(v===3&&!r.tech[4].trim()){$('message').textContent=TECH[lang].auth;render();return}r.status=v;metrics()})),field(t.evidence,textField(r.evidence,v=>r.evidence=v,true)),field(t.action,textField(r.action,v=>r.action=v,true)),...technicalFields(r),del);return box}));metrics();}
 function report(){const t=T[lang];return [t.report,t.date+': '+new Date().toISOString(),t.notice,'',...records.flatMap((r,i)=>[(i+1)+'. '+t.types[r.type]+' / '+(r.name||'—'),t.condition+': '+t.statuses[r.status],t.evidence+': '+(r.evidence||'—'),t.action+': '+(r.action||'—'),...TECH[lang].fields.map((label,j)=>label+': '+(r.tech[j]||'—')),TECH[lang].pass+': '+(r.tech[5]!==''&&r.tech[6]!==''&&Number(r.tech[5])>0&&Number(r.tech[6])<=Number(r.tech[5])?(100*Number(r.tech[6])/Number(r.tech[5])).toFixed(1)+'%':'—'),'']),t.notes+': '+$('notes').value,'',TECH[lang].title,...TECH[lang].refs.map(x=>x.join(' | ')),TECH[lang].basis].join('\n');}
 $('lang').addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';$('message').textContent='';render()});$('add').addEventListener('click',()=>{add();render()});$('reset').addEventListener('click',()=>{if(confirm(T[lang].confirm)){seed();$('notes').value='';$('message').textContent='';render()}});$('print').addEventListener('click',()=>window.print());$('export').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([report()],{type:'text/plain;charset=utf-8'}));const a=node('a');a.href=url;a.download='raven-protection-review.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('message').textContent=T[lang].done;});seed();render();
+function simulator(){
+let ft=false,timer=0,time=0,total=0,rows=[],valid=false
+const tr=(z,e)=>lang==='zh'?z:e
+const inputs=[]
+function addInput(parent,v){
+const x=node('input');x.type='number';x.min=0;x.step='any';x.value=v
+const w=field('',x);parent.append(w);inputs.push(x);return x
+}
+const radii=['',''].map(v=>addInput($('bounds'),v))
+const groups=[[24,90,1,2],[12,60,1,1],[8,120,1,2]].map(a=>{
+const box=node('article'),head=node('div'),grid=node('div',undefined,'grid'),p=node('progress')
+box.append(head,grid,p);$('groups').append(box);return {head,p,x:a.map(v=>addInput(grid,v))}
+})
+function rings(){
+const [a,b]=radii.map(x=>x.valueAsNumber),unit=ft?' ft':' m'
+const empty=radii.every(x=>x.value==='')
+if(!(a>0&&b>=a&&Number.isFinite(b))&&!empty){$('rings').textContent=tr('请填写两个正数，室外距离应大于或等于建筑疏散距离。','Enter positive distances. Outdoor distance must be at least the building distance.');return}
+const r=empty?50:112*(a/b)
+$('rings').innerHTML=`<svg viewBox="0 0 320 270" role="img" aria-label="${$('legend').textContent}"><circle cx="160" cy="135" r="112" fill="#40332b" stroke="#efbd77" stroke-width="2"/><circle cx="160" cy="135" r="${r}" fill="#652c3f" stroke="#ff91a5" stroke-width="2" stroke-dasharray="6 3"/><circle cx="160" cy="135" r="3" fill="white"/><g font-size="13" font-weight="bold" text-anchor="middle"><rect x="65" y="2" width="190" height="23" rx="4" fill="#efbd77"/><text x="160" y="18">${tr('室外','Outdoor')} · ${empty?'—':b+unit}</text><path d="M160 ${135+r}L160 245" stroke="#ff91a5" stroke-dasharray="3 3"/><rect x="65" y="245" width="190" height="23" rx="4" fill="#ff91a5"/><text x="160" y="261">${tr('建筑','Building')} · ${empty?'—':a+unit}</text></g></svg>`
+}
+function stop(){clearInterval(timer);timer=0;$('play').textContent=tr('播放 ×10','Play ×10')}
+function paint(){
+$('seek').value=time;$('clock').textContent=time+' / '+total+' s'
+let left=0
+groups.forEach(({head,p},i)=>{
+const {n,d,v,q,end}=rows[i],done=Math.min(n,Math.floor(Math.max(0,time-d/v)*q+1e-8))
+left+=n-done;p.max=n||1;p.value=done
+head.textContent=tr(['办公楼','集装箱房','室外'][i],['Office','Container','Outdoors'][i])+' · '+tr('已到达 ','Arrived ')+done+'/'+n+' · '+end+' s'
+})
+$('result').textContent=tr('途中或待出发 ','Still en route or waiting ')+left+tr(' 人　全部到达预计需 ',' · Total time ')+total+' s'
+if(time>=total)stop()
+}
+function calc(){
+stop();time=0;valid=true
+rows=groups.map(({x})=>{const [n,d,v,q]=x.map(e=>e.valueAsNumber),end=n?Math.ceil(d/v+n/q):0
+if(!(Number.isSafeInteger(n)&&n>=0&&d>=0&&v>0&&q>0&&Number.isSafeInteger(end)))valid=false
+return {n,d,v,q,end}})
+$('play').disabled=$('seek').disabled=!valid
+if(!valid){$('clock').textContent='';$('result').textContent=tr('人数填非负整数，路程填非负数，速度和通行率须大于零。','Use whole nonnegative counts, nonnegative lengths and positive speeds and flows.');groups.forEach(g=>{g.head.textContent='—';g.p.value=0});return}
+total=Math.max(...rows.map(r=>r.end));$('seek').max=total;paint()
+}
+function labels(){
+$('st').textContent=tr('疏散边界与撤离演练','Evacuation boundaries and drill')
+$('headline').textContent=tr('ECP 疏散模拟与建筑防护','ECP evacuation and building protection')
+document.title='RAVEN | '+$('headline').textContent
+$('lead').textContent=tr('按同一份指令填写两项距离，查看边界比例。再填写各组沿指定路线到集合点的实际路程，拖动时间轴查看到达人数。','Enter both distances from one directive to scale the rings. Use measured routes to assembly points and scrub the timeline to track arrivals.')
+$('legend').textContent=tr('空值时仅示意，不按比例。粉色虚线为建筑疏散边界，黄色实线为室外疏散边界。','Unscaled until entered. Dashed pink shows building evacuation and solid gold shows outdoor evacuation.')
+$('method').textContent=tr('人数与路线为虚构演练数据，可修改。各组同时出发、路线独立。用时（秒）＝路程 ÷ 步速 ＋ 人数 ÷ 通行率，向上取整。总用时取最长一组。未计预警、准备和共用出口排队。边界是直线距离，实际路程需按批准路线测量，二者独立录入。','Editable drill examples. Groups depart together along independent routes. Seconds = route length / speed + people / flow, rounded up. The slowest group sets the total. Excludes alerts, preparation and shared queues. Radial boundaries and measured walking routes are independent inputs.')
+$('seek').ariaLabel=tr('演练时间','Drill time');$('rewind').ariaLabel=tr('回到起点','Rewind')
+inputs.forEach((x,i)=>x.previousSibling.textContent=i<2?tr(['建筑疏散','室外疏散'][i],['Building','Outdoor'][i])+(ft?' (ft)':' (m)'):tr(['人数','路程 m','步速 m/s','通行 人/s'][(i-2)%4],['People','Route m','Speed m/s','Flow p/s'][(i-2)%4]))
+rings();calc()
+}
+$('unit').onclick=()=>{radii.forEach(x=>{if(x.value)x.value=+(x.valueAsNumber*(ft ? .3048:1/.3048)).toPrecision(12)});ft=!ft;labels()}
+inputs.forEach((x,i)=>x.oninput=i<2?rings:calc)
+$('play').onclick=()=>{if(timer)return stop();if(time>=total)time=0;$('play').textContent=tr('暂停','Pause');timer=setInterval(()=>{time=Math.min(total,time+1);paint()},100)}
+$('seek').oninput=()=>{stop();time=+$('seek').value;paint()}
+$('rewind').onclick=calc
+$('lang').addEventListener('click',labels);labels()
+}
+simulator()
 </script></body></html>
