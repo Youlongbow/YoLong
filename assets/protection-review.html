@@ -62,7 +62,7 @@ $('quick').innerHTML=`<div class="bar"><h2>${pick('ECP 人员防护速查表','E
 chart.forEach((r,i)=>{const tr=$('quick').querySelector(i?'tbody':'thead').insertRow();r.forEach((v,j)=>{const e=node(i&&j?'td':'th',v);if(e.tagName==='TH')e.scope=i?'row':'col';tr.append(e)})})
 pick(['指令来源 / 编号','生效时间（当地）','适用区域 / 现场指令'],['Issuing authority / ID','Effective time (local)','Area / instruction']).forEach((v,i)=>{const input=node('input');input.value=saved[i]||'';$('quick').querySelector('.grid').append(field(v,input))})
 $('sheet').onclick=()=>{document.body.classList.add('sheet');window.print()}
-window.onbeforeprint=()=>{for(const e of .querySelectorAll('input')){let o=e.parentNode.querySelector('output')||node('output');o.textContent=e.value;e.after(o)}}
+window.onbeforeprint=()=>{for(const e of $("quick").querySelectorAll('input')){let o=e.parentNode.querySelector('output')||node('output');o.textContent=e.value;e.after(o)}}
 window.onafterprint=()=>document.body.classList.remove('sheet')
 const modes=pick(['冲击波','一次碎片','二次碎片','热效应与火灾'],['Blast wave','Primary fragments','Secondary fragments','Heat and fire'])
 const info=pick([
