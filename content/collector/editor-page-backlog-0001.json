@@ -1,13 +1,54 @@
 {
-  "collectionRunId": "51903906973",
+  "collectionRunId": "51950041051",
   "trialId": null,
-  "collectionObservedAt": "2026-12-26T05:39:59.403017+00:00",
+  "collectionObservedAt": "2026-12-26T12:52:44.317883+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-26T09:05:36.669Z",
+  "generated": "2026-12-26T12:58:30.588Z",
   "cohort": "backlog",
   "page": 1,
-  "pages": 2308,
+  "pages": 2328,
   "queue": [
+    {
+      "id": "c2064550d67b24b886ef2ba4",
+      "title": "BLF Rejects Pakistan’s Findings on Reko Diq Hostage Deaths",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/blf-rejects-pakistans-findings-on-reko-diq-hostage-deaths/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/blf-rejects-pakistans-findings-on-reko-diq-hostage-deaths/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-23T12:41:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 79,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 13.977780486111111,
+        "focus": 15,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "priority-project",
+        "personnel-security"
+      ]
+    },
     {
       "id": "f9819c1fd480e1f5dd8d0953",
       "title": "Two South Africans kidnapped and killed in attack on Pakistan's Reko Diq mine - IOL",
@@ -41,7 +82,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 5.910551018518518,
+        "timeliness": 5.586738819444443,
         "focus": 15,
         "sourceReliability": null
       },
@@ -63,8 +104,8 @@
         "6ed6d6ee2b1ab127081f00df",
         "a4e9d2d57d61731e5b1c518a",
         "1eb09dbb405bbf7658e82ba0",
-        "12bd3f847adaff3c8995abad",
         "257ed83f1f0b5148c45874ee",
+        "12bd3f847adaff3c8995abad",
         "baf67b7990d4864548f78e24",
         "be26fcce6b2f687628644672",
         "bc0a8317d53a943206edcc34",
@@ -121,49 +162,6 @@
       ],
       "similarHeadlineIds": [
         "625e04aa714c7369655e7943"
-      ]
-    },
-    {
-      "id": "36726f52853a003be06bed03",
-      "title": "Malian Military Rescues 18 Abducted Chinese Mining Workers in Bougouni - The Taiwan Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmQwTFNqb3NlUFRPY0JkZUxVT3gzLWpKV0dENmRtakRYRGt5ZU5JN2hBS1o0TmpXSldPTFNHX2hDYlFyRm1XdnFNTW0wcUgyQjFBTkNHcWRGaVhPMG5vRlNaOV9XQk1RMTN3UlVZWUNSaDI0YllCbTFXY3VrRF9URVAzdjF4TV8tOE9iYnl6Zmx4NXZDZ2VxRHFTalBZcWxwX19QbksxTG16MlVx?oc=5",
-      "source": "The Taiwan Times",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmQwTFNqb3NlUFRPY0JkZUxVT3gzLWpKV0dENmRtakRYRGt5ZU5JN2hBS1o0TmpXSldPTFNHX2hDYlFyRm1XdnFNTW0wcUgyQjFBTkNHcWRGaVhPMG5vRlNaOV9XQk1RMTN3UlVZWUNSaDI0YllCbTFXY3VrRF9URVAzdjF4TV8tOE9iYnl6Zmx4NXZDZ2VxRHFTalBZcWxwX19QbksxTG16MlVx?oc=5"
-      },
-      "published": "2026-12-18T15:44:06.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 4.555134351851853,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry",
-        "chinese-interest"
       ]
     },
     {

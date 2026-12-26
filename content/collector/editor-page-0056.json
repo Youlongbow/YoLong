@@ -1,57 +1,12 @@
 {
-  "collectionRunId": "51903906973",
+  "collectionRunId": "51950041051",
   "trialId": null,
-  "collectionObservedAt": "2026-12-26T05:39:59.403017+00:00",
+  "collectionObservedAt": "2026-12-26T12:52:44.317883+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-26T09:05:36.669Z",
+  "generated": "2026-12-26T12:58:30.588Z",
   "page": 56,
-  "pages": 2497,
+  "pages": 2525,
   "queue": [
-    {
-      "id": "9d726e826a077b3384428263",
-      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-      "discoveryUrl": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-      "source": "ALJAZEERA",
-      "sourceResolution": {
-        "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-05T03:10:28.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.aljazeera.com",
-        "discoveryDomain": "www.aljazeera.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ],
-      "similarHeadlineIds": [
-        "9e7dc840ad8d186e8466fae9",
-        "b781486054d790607d985844"
-      ]
-    },
     {
       "id": "679688c1f6ed2b98eaca7650",
       "title": "Militants take hostages in Pakistan mining camp attack - Bangladesh Sangbad Sangstha (BSS)",
@@ -3160,6 +3115,48 @@
       "signals": [
         "personnel-security",
         "industry"
+      ]
+    },
+    {
+      "id": "a77c6c0801f042fad54fc4ac",
+      "title": "Russia escalates sabotage threats against critical infrastructure in Europe - 112.ua",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5",
+      "source": "112.ua",
+      "published": "2026-12-01T11:30:48.000Z",
+      "query": "global-127",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FIWWx0azgzOTE2WHJiLW1PS29EVFRBaURhS3FldnJoOE5xdkZvWE1XVDI1SVl4QUNiLS1VdVQ5U0xLd1lORjZwaGJkVjk3MjhnR1hJdDdrdWRVaElveUd2bTlCc0pCUTJJQ0JYNkxuZ1pCMGNlTHhIelR0ZUtlejZ1YzFCZzItV2x3eEhsV3E0M2pZUGdqYTBCQ1htQjByWDRiSXZkZw?oc=5"
+      },
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
       ]
     }
   ]
