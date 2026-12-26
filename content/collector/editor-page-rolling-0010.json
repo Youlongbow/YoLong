@@ -3,49 +3,93 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-26T18:02:26.624120+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-26T18:09:12.053Z",
+  "generated": "2026-12-26T19:46:17.795Z",
   "cohort": "rolling",
   "page": 10,
-  "pages": 145,
+  "pages": 140,
   "queue": [
     {
-      "id": "7c2b7a5c72c98187a568d20f",
-      "title": "Several people injured in strikes on Ukraine's Zaporizhzhia, authorities say",
-      "discoveryUrl": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
-      "source": "DAWN",
+      "id": "4402e2ad9dbfcfb207be59c2",
+      "title": "《防务新观察》 20261225 美军在伊拉克境内发动无人机袭击 美以强硬表态阻止伊朗拥核 - CCTV节目官网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QWmF1YXpuNlhxTXd3VWxXRTRVZDhHX25BcmlVV3JzVl9PMEtyaFI1SUJtYnlmbDN5em1Ld3VNUWFCSG9rVDc3VkxYRHBfUEJqX29MYkVhNGQybDdhVEczbGZ6RlV1MlFvNV9xUlN4NVFuekNUZVE?oc=5",
+      "source": "CCTV节目官网",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QWmF1YXpuNlhxTXd3VWxXRTRVZDhHX25BcmlVV3JzVl9PMEtyaFI1SUJtYnlmbDN5em1Ld3VNUWFCSG9rVDc3VkxYRHBfUEJqX29MYkVhNGQybDdhVEczbGZ6RlV1MlFvNV9xUlN4NVFuekNUZVE?oc=5"
       },
-      "published": "2026-12-25T08:59:34.000Z",
+      "published": "2026-12-25T12:51:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 53,
+      "score": 52,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 6,
-        "domain": "www.dawn.com",
-        "discoveryDomain": "www.dawn.com",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.23789923611111,
-        "focus": 0,
-        "sourceReliability": 6
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 17.42448013888889,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "operational-disruption"
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "53f52d6b41316d862639a6dd",
+      "title": "Iranian hardliners cast attacks on Iraqi oil tankers as punishment for Baghdad - Iran International",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42NE5jUmNjYXpjdzhoMGJiVW5IdEtVeUktYmYzZVdfWFlfRzhMZlV5Y2t1b1dqdUkxM2llUjQ5SzN2NVB3OVdxLUF0bUxNc1J1UHc?oc=5",
+      "source": "Iran International",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42NE5jUmNjYXpjdzhoMGJiVW5IdEtVeUktYmYzZVdfWFlfRzhMZlV5Y2t1b1dqdUkxM2llUjQ5SzN2NVB3OVdxLUF0bUxNc1J1UHc?oc=5"
+      },
+      "published": "2026-12-25T12:39:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 52,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 17.408438472222223,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     },
     {
@@ -81,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.48593164351852,
+        "timeliness": 17.351077361111113,
         "focus": 10,
         "sourceReliability": null
       },
@@ -123,7 +167,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.420445532407406,
+        "timeliness": 17.28559125,
         "focus": 0,
         "sourceReliability": null
       },
@@ -165,7 +209,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.33988997685185,
+        "timeliness": 17.205035694444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -207,7 +251,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.331209421296297,
+        "timeliness": 17.19635513888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -249,7 +293,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.28664923611111,
+        "timeliness": 17.151794953703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -291,7 +335,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.264357569444446,
+        "timeliness": 17.129503287037036,
         "focus": 10,
         "sourceReliability": null
       },
@@ -373,7 +417,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.180607569444444,
+        "timeliness": 17.045753287037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -415,7 +459,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.176001087962963,
+        "timeliness": 17.041146805555556,
         "focus": 0,
         "sourceReliability": null
       },
@@ -457,7 +501,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.165538125,
+        "timeliness": 17.030683842592595,
         "focus": 10,
         "sourceReliability": null
       },
@@ -502,7 +546,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.163987199074075,
+        "timeliness": 17.02913291666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -544,7 +588,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.15238997685185,
+        "timeliness": 17.017535694444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -589,7 +633,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 17.101834421296296,
+        "timeliness": 16.96698013888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -631,7 +675,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.06016775462963,
+        "timeliness": 16.92531347222222,
         "focus": 10,
         "sourceReliability": null
       },
@@ -673,7 +717,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.999936273148148,
+        "timeliness": 16.86508199074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -721,7 +765,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 16.999936273148148,
+        "timeliness": 16.86508199074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -769,7 +813,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.985885347222222,
+        "timeliness": 16.851031064814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -811,7 +855,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.93475108796296,
+        "timeliness": 16.799896805555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -853,7 +897,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 16.912112199074073,
+        "timeliness": 16.777257916666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -885,48 +929,6 @@
         "da430e5ca5c0d730ac905c67",
         "d32055ca074ed946e71d84a0",
         "1fe8736f75bf51b2c1e25671"
-      ]
-    },
-    {
-      "id": "bb5927b0eb0a3c17c1cad7f0",
-      "title": "Zolfaqari: Renewed attacks on Iran would cripple Middle East oil,gas production - Pajhwok Afghan News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjFGVWQ2UWdTLVQ5UGRvZ0NRUXdzWFo5cXJQLW5ITVlPYVZ1Ni1ERzdRN3RYZjhWd1dhMmZKcU5TSXEtcmtDYUNXRUs3eHVMYS00dGNWczRQV1Uyb1VQRnZ3dTltejlmZ19aQTkwQThBX2h5Vmg0NHRXM3Npb1NYRC1YTHVDSzJuQ0d2cHBFSE9YRDhNd0JNaTJwN1pZNjc2aEFubmhsaFRUQ1dXNVE?oc=5",
-      "source": "Pajhwok Afghan News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjFGVWQ2UWdTLVQ5UGRvZ0NRUXdzWFo5cXJQLW5ITVlPYVZ1Ni1ERzdRN3RYZjhWd1dhMmZKcU5TSXEtcmtDYUNXRUs3eHVMYS00dGNWczRQV1Uyb1VQRnZ3dTltejlmZ19aQTkwQThBX2h5Vmg0NHRXM3Npb1NYRC1YTHVDSzJuQ0d2cHBFSE9YRDhNd0JNaTJwN1pZNjc2aEFubmhsaFRUQ1dXNVE?oc=5"
-      },
-      "published": "2026-12-25T05:01:47.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 52,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 16.907644606481483,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
       ]
     }
   ]
