@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-25T23:53:53.642408+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-25T23:59:52.369Z",
+  "generated": "2026-12-26T02:23:12.845Z",
   "cohort": "recent",
   "page": 2,
-  "pages": 37,
+  "pages": 35,
   "queue": [
     {
       "id": "c9b2917056166324e9644162",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.90935636574074,
+        "timeliness": 18.710797037037036,
         "focus": 0,
         "sourceReliability": null
       },
@@ -83,7 +83,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.841902662037036,
+        "timeliness": 18.643343333333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +125,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.767064699074073,
+        "timeliness": 18.56850537037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -167,7 +167,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.704078587962965,
+        "timeliness": 18.50551925925926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -190,7 +190,7 @@
       "published": "2026-12-25T07:37:11.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 59,
+      "score": 58,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -209,7 +209,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.63627766203704,
+        "timeliness": 18.437718333333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -232,7 +232,7 @@
       "published": "2026-12-25T07:09:40.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 59,
+      "score": 58,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -251,7 +251,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.598060069444443,
+        "timeliness": 18.39950074074074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -274,7 +274,7 @@
       "published": "2026-12-25T06:21:56.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 59,
+      "score": 58,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -293,7 +293,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.53176377314815,
+        "timeliness": 18.333204444444444,
         "focus": 10,
         "sourceReliability": null
       },
@@ -335,7 +335,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 18.417921180555556,
+        "timeliness": 18.21936185185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -377,7 +377,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.804865625,
+        "timeliness": 19.606306296296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -419,7 +419,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.76461099537037,
+        "timeliness": 19.566051666666667,
         "focus": 10,
         "sourceReliability": null
       },
@@ -461,13 +461,93 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.764286921296296,
+        "timeliness": 19.56572759259259,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "96c4bbfb92c33a21cd374dd7",
+      "title": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
+      "discoveryUrl": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-25T14:08:13.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 18.980820185185184,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "7c2b7a5c72c98187a568d20f",
+      "title": "Several people injured in strikes on Ukraine's Zaporizhzhia, authorities say",
+      "discoveryUrl": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-25T08:59:34.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 55,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 18.55213962962963,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
       ]
     },
     {
@@ -484,7 +564,7 @@
       "published": "2026-12-25T20:04:56.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -503,7 +583,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.674819328703705,
+        "timeliness": 19.47626,
         "focus": 10,
         "sourceReliability": null
       },
@@ -526,7 +606,7 @@
       "published": "2026-12-25T19:19:51.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -545,7 +625,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.612203587962963,
+        "timeliness": 19.41364425925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -568,7 +648,7 @@
       "published": "2026-12-25T19:05:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -587,7 +667,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.591578587962964,
+        "timeliness": 19.39301925925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -610,7 +690,7 @@
       "published": "2026-12-25T19:02:14.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -629,7 +709,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.58773599537037,
+        "timeliness": 19.389176666666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -652,7 +732,7 @@
       "published": "2026-12-25T18:48:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -671,7 +751,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.56796747685185,
+        "timeliness": 19.36940814814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -694,7 +774,7 @@
       "published": "2026-12-25T18:44:56.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -713,7 +793,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.56370821759259,
+        "timeliness": 19.36514888888889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -736,7 +816,7 @@
       "published": "2026-12-25T18:07:57.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 55,
+      "score": 54,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -755,100 +835,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.512342476851853,
+        "timeliness": 19.313783148148147,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "f2f5a52f1efbdf5a84828170",
-      "title": "Air attack kills two at Yemen fuel port - Al Jazeera",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5",
-      "source": "Al Jazeera",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5"
-      },
-      "published": "2026-12-25T18:04:16.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 19.50722673611111,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
-    {
-      "id": "d5453b09f865e66c5582a5c9",
-      "title": "Kuwait condemns drone attacks from Iraq, urges Baghdad to act — Anadolu Agency - UA.NEWS",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFJlQkY4YmRldjZMbDREb2xSRExLVXRtX2VvR1BpeTVXb0NRNmhaVW1SUDFZdlJLTDExc0gtaVV4dHhXQzRMYm5SVlBNVGpsc1NaWFd1dVpfSUhxQmp5U0dSZmZKNzY2NzU5Z2hlci0tcHIzdUttcXlCVEFmWVJIcmpabFVhZzkxcy1MczBqS2t1elFXWEw1aUNhYzk1UXJpLVpmUzN5RkR2VFU2Nmc?oc=5",
-      "source": "UA.NEWS",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFJlQkY4YmRldjZMbDREb2xSRExLVXRtX2VvR1BpeTVXb0NRNmhaVW1SUDFZdlJLTDExc0gtaVV4dHhXQzRMYm5SVlBNVGpsc1NaWFd1dVpfSUhxQmp5U0dSZmZKNzY2NzU5Z2hlci0tcHIzdUttcXlCVEFmWVJIcmpabFVhZzkxcy1MczBqS2t1elFXWEw1aUNhYzk1UXJpLVpmUzN5RkR2VFU2Nmc?oc=5"
-      },
-      "published": "2026-12-25T18:02:20.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 55,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 19.504541550925925,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "90b66cdc6dc9070a9ce0482f"
       ]
     }
   ]
