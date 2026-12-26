@@ -1,13 +1,56 @@
 {
-  "collectionRunId": "51838116915",
+  "collectionRunId": "51866750700",
   "trialId": null,
-  "collectionObservedAt": "2026-12-25T19:45:23.260416+00:00",
+  "collectionObservedAt": "2026-12-25T23:53:53.642408+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-25T22:22:12.992Z",
+  "generated": "2026-12-25T23:59:52.369Z",
   "cohort": "backlog",
   "page": 62,
-  "pages": 2267,
+  "pages": 2273,
   "queue": [
+    {
+      "id": "98792242cb1e6414659f50d3",
+      "title": "Hormuz crisis: How China weathered the biggest oil disruption in history - ThinkChina",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcVFzZ09tdXVySzJKZlhJbWpBR1V1XzdGbVc3UzctWHZaY0kxZWNZSnZrRFE4VENwU1E1UHExUkVGVlJLM3ZObWdUeHRIc2NnNXlQTDRzZk5oWXJ0d3doWmFLNDdNYURlSzI1d0JKSlJ4QVlqaUhXbDdxeENyWTkxaW9iY0diOS14b1ZrTk1aYXpwVlQ2Zl9MUzlwMXNRa00?oc=5",
+      "source": "ThinkChina",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcVFzZ09tdXVySzJKZlhJbWpBR1V1XzdGbVc3UzctWHZaY0kxZWNZSnZrRFE4VENwU1E1UHExUkVGVlJLM3ZObWdUeHRIc2NnNXlQTDRzZk5oWXJ0d3doWmFLNDdNYURlSzI1d0JKSlJ4QVlqaUhXbDdxeENyWTkxaW9iY0diOS14b1ZrTk1aYXpwVlQ2Zl9MUzlwMXNRa00?oc=5"
+      },
+      "published": "2026-12-15T09:08:37.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry",
+        "chinese-interest"
+      ]
+    },
     {
       "id": "6f88bb5b189f2acca5d94933",
       "title": "U.S. forces intercept Iranian drone attacks in Kuwait after reported Hengam strike - Periskopi",
@@ -892,49 +935,6 @@
       "signals": [
         "operational-disruption",
         "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "b20deaee985ebecdbe583276",
-      "title": "Guji drone strike: residents say army drone killed four from one family in Oromia’s Uraga district - Mereja",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5",
-      "source": "Mereja",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sa0J4dXRqM0JkcFYyTDV6U3ByUnVMU2RldEl2TW02U0daX0VzMlZnYzlnLU9wWFJnTEc1VVNiZEJsbE9JU0E?oc=5"
-      },
-      "published": "2026-12-13T21:30:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
         "drone-attack-lead"
       ]
     }
