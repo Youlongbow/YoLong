@@ -1804,7 +1804,17 @@ export function initLab(lang){
 
  function assetPreview(){const d=map.get(detailKey);if(!d)return;const preview=$('#rd-asset-preview'),prev=[view,angle,zoom,panX,panY,tilt];try{const headings={front:0,right:1,back:2,left:3};view=Object.hasOwn(headings,detailView)?'elevation':detailView;angle=Object.hasOwn(headings,detailView)?headings[detailView]:detailAngle;tilt=38;const o=makeObject(detailKey,0);fitObjects([o]);preview.innerHTML=model(o);preview.dataset.assetPreviewView=detailView;root.querySelectorAll('[data-asset-view]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.assetView===detailView)))}finally{[view,angle,zoom,panX,panY,tilt]=prev}}
  function assetDetail(k){const d=map.get(k);if(!d||k==='custom_mesh')return;detailKey=k;detailView='iso';detailAngle=0;const ref=sourceNotes[k],profile=assetProfiles[k],group=libraryGroups.find(g=>g[0]===d.libraryCategory);$('#rd-asset-title').textContent=d[z?'zh':'en'];const fields=[[t('分类','Category'),t(group[1],group[2])],[t('功能','Function'),ref?ref[z?'zh':'en']:t('用于场景搭建与组件表达。','Component for scene composition.')],[t('外形特征','Appearance'),profile?t(profile[0],profile[1]):t('以模型预览为准，可从多个角度查看。','Inspect the model preview from different angles.')],[t('用途','Use'),profile?t(profile[2],profile[3]):t('组件辨识与场景表达。','Component recognition and scene representation.')],[t('默认模型尺寸','Default model dimensions'),[d.w,d.d,d.h].join(' × ')+' '+(dimensionSources[k]?t('米（默认1单位=1米）','m (default 1 unit = 1 m)'):(metricDefaults[k]||illustrativeDimensions.has(k)||['medical_stretcher','first_aid_tent','portable_toilet','wood_pallet','civilian_ambulance','forklift'].includes(k)?t('米（通用示意尺寸，1单位=1米）','m (illustrative dimensions, 1 unit = 1 m)'):t('编辑单位','editor units')))]];const dl=document.createElement('dl');for(const [k,v] of fields){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;dl.append(dt,dd)}$('#rd-asset-description').replaceChildren(dl);assetPreview();$('#rd-asset-dialog').showModal()}
- function palette(){const q=$('#rd-search').value.trim().toLowerCase(),host=$('#rd-palette'),category=$('#rd-category').value,subMenu=$('#rd-subcategory'),sections=libraryTaxonomy.find(x=>x[0]===category)?.[3]||[],previous=subMenu.dataset.category===category?subMenu.value:'';if(subMenu.dataset.category!==category){subMenu.replaceChildren(new Option(t('全部子类','All subcategories'),''));for(const [zh,en] of sections)subMenu.add(new Option(t(zh,en),zh));subMenu.dataset.category=category;subMenu.value=previous}subMenu.hidden=!category;const subcategory=subMenu.value;host.replaceChildren();let visibleCount=0;for(const [g,zh,en] of libraryGroups){if(category&&g!==category)continue;const items=catalog.filter(d=>d.libraryCategory===g&&(!subcategory||d.librarySection[0]===subcategory)&&(libraryMode==='all'||(libraryMode==='favorites'?favorites.has(d.key):recent.includes(d.key)))&&(d.zh+' '+d.en+' '+zh+' '+en+' '+d.librarySection.join(' ')+' '+(sourceNotes[d.key]?.[z?'zh':'en']||'')+' '+(assetProfiles[d.key]||[]).join(' ')).toLowerCase().includes(q));if(!items.length)continue;visibleCount+=items.length;const h=document.createElement('h4');h.textContent=t(zh,en);host.append(h);for(const section of [...new Set(items.map(d=>d.librarySection[z?0:1]))]){const sub=document.createElement('h5');sub.textContent=section;sub.style.margin='8px 0 4px';host.append(sub);const grid=document.createElement('div');grid.className='rd-palette';for(const d of items.filter(d=>d.librarySection[z?0:1]===section)){const b=document.createElement('button');b.dataset.add=d.key;b.draggable=true;b.addEventListener('dragstart',e=>{e.dataTransfer.setData('application/x-raven-model',d.key);e.dataTransfer.effectAllowed='copy'});b.style.setProperty('--swatch',d.color);const preview=document.createElementNS('http://www.w3.org/2000/svg','svg');preview.setAttribute('aria-hidden','true');preview.setAttribute('viewBox','0 0 800 520');if(!thumbnailCache.has(d.key)){const prev=[view,angle,zoom,panX,panY,tilt];try{view='iso';angle=0;tilt=38;const o=makeObject(d.key,0);fitObjects([o]);thumbnailCache.set(d.key,model(o))}finally{[view,angle,zoom,panX,panY,tilt]=prev}}preview.innerHTML=thumbnailCache.get(d.key);const title=document.createElement('span');title.textContent=d[z?'zh':'en'];b.append(preview,title);if(sourceNotes[d.key])b.title=sourceNotes[d.key][z?'zh':'en'];const card=document.createElement('div');card.className='rd-asset-card';const detail=document.createElement('button');detail.dataset.assetDetail=d.key;detail.textContent='i';detail.setAttribute('aria-label',t('查看详情：','View details: ')+d[z?'zh':'en']);const star=document.createElement('button');star.dataset.favorite=d.key;star.setAttribute('aria-pressed',String(favorites.has(d.key)));star.setAttribute('aria-label',t('收藏：','Favorite: ')+d[z?'zh':'en']);star.textContent=favorites.has(d.key)?'★':'☆';card.append(b,detail,star);grid.append(card)}host.append(grid)}}const info=$('#rd-chapter-info');info.replaceChildren();const count=document.createElement('p');count.id='rd-chapter-count';count.textContent=visibleCount+' '+t('个模型','models');info.append(count);if(!visibleCount){const empty=document.createElement('p');empty.className='rd-empty';empty.textContent=t('没有匹配的模型。','No matching models.');host.append(empty)}}
+ function renderThumb(preview,d){if(!thumbnailCache.has(d.key)){const prev=[view,angle,zoom,panX,panY,tilt];try{view='iso';angle=0;tilt=38;const o=makeObject(d.key,0);fitObjects([o]);thumbnailCache.set(d.key,model(o))}finally{[view,angle,zoom,panX,panY,tilt]=prev}}preview.innerHTML=thumbnailCache.get(d.key);}
+ // Avoid thousands of invisible SVG faces during underlay import and camera changes.
+ const previews=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+  for(const entry of entries){
+   const el=entry.target
+   if(!el.isConnected)continue
+   if(entry.isIntersecting){if(!el.firstChild)renderThumb(el,map.get(el.dataset.previewKey))}
+   else el.replaceChildren()
+  }
+ },{rootMargin:'250px'}):null
+ function palette(){previews?.disconnect();const q=$('#rd-search').value.trim().toLowerCase(),host=$('#rd-palette'),category=$('#rd-category').value,subMenu=$('#rd-subcategory'),sections=libraryTaxonomy.find(x=>x[0]===category)?.[3]||[],previous=subMenu.dataset.category===category?subMenu.value:'';if(subMenu.dataset.category!==category){subMenu.replaceChildren(new Option(t('全部子类','All subcategories'),''));for(const [zh,en] of sections)subMenu.add(new Option(t(zh,en),zh));subMenu.dataset.category=category;subMenu.value=previous}subMenu.hidden=!category;const subcategory=subMenu.value;host.replaceChildren();let visibleCount=0;for(const [g,zh,en] of libraryGroups){if(category&&g!==category)continue;const items=catalog.filter(d=>d.libraryCategory===g&&(!subcategory||d.librarySection[0]===subcategory)&&(libraryMode==='all'||(libraryMode==='favorites'?favorites.has(d.key):recent.includes(d.key)))&&(d.zh+' '+d.en+' '+zh+' '+en+' '+d.librarySection.join(' ')+' '+(sourceNotes[d.key]?.[z?'zh':'en']||'')+' '+(assetProfiles[d.key]||[]).join(' ')).toLowerCase().includes(q));if(!items.length)continue;visibleCount+=items.length;const h=document.createElement('h4');h.textContent=t(zh,en);host.append(h);for(const section of [...new Set(items.map(d=>d.librarySection[z?0:1]))]){const sub=document.createElement('h5');sub.textContent=section;sub.style.margin='8px 0 4px';host.append(sub);const grid=document.createElement('div');grid.className='rd-palette';for(const d of items.filter(d=>d.librarySection[z?0:1]===section)){const b=document.createElement('button');b.dataset.add=d.key;b.draggable=true;b.addEventListener('dragstart',e=>{e.dataTransfer.setData('application/x-raven-model',d.key);e.dataTransfer.effectAllowed='copy'});b.style.setProperty('--swatch',d.color);const preview=document.createElementNS('http://www.w3.org/2000/svg','svg');preview.setAttribute('aria-hidden','true');preview.setAttribute('viewBox','0 0 800 520');if(previews){preview.dataset.previewKey=d.key;previews.observe(preview)}else renderThumb(preview,d);const title=document.createElement('span');title.textContent=d[z?'zh':'en'];b.append(preview,title);if(sourceNotes[d.key])b.title=sourceNotes[d.key][z?'zh':'en'];const card=document.createElement('div');card.className='rd-asset-card';const detail=document.createElement('button');detail.dataset.assetDetail=d.key;detail.textContent='i';detail.setAttribute('aria-label',t('查看详情：','View details: ')+d[z?'zh':'en']);const star=document.createElement('button');star.dataset.favorite=d.key;star.setAttribute('aria-pressed',String(favorites.has(d.key)));star.setAttribute('aria-label',t('收藏：','Favorite: ')+d[z?'zh':'en']);star.textContent=favorites.has(d.key)?'★':'☆';card.append(b,detail,star);grid.append(card)}host.append(grid)}}const info=$('#rd-chapter-info');info.replaceChildren();const count=document.createElement('p');count.id='rd-chapter-count';count.textContent=visibleCount+' '+t('个模型','models');info.append(count);if(!visibleCount){const empty=document.createElement('p');empty.className='rd-empty';empty.textContent=t('没有匹配的模型。','No matching models.');host.append(empty)}}
  function personPanel(o){
   if(!personTypes.has(o.type))return '';
   const p=cleanPerson(o.person,o.type),select=(key,zh,en)=>'<label>'+t(zh,en)+'<select data-person="'+key+'">'+personChoices[key].map(([v,a,b])=>'<option value="'+v+'"'+(p[key]===v?' selected':'')+'>'+t(a,b)+'</option>').join('')+'</select></label>';
@@ -2006,10 +2016,34 @@ export function initLab(lang){
     apply.disabled=!picked.length||picked.length>space
     note.textContent=!boxes.length?t('未找到独立轮廓。试试精细模式、线稿或裁剪图片。','No shapes found. Try high detail, outline mode or cropping.'):picked.length>space?t('超出场景容量，请减少选择。','Scene capacity exceeded. Select fewer shapes.'):t('已选 ','Selected ')+picked.length+' / '+boxes.length+(boxes.length===100?t(' · 仅显示最大的 100 项',' · Largest 100 only'):'')
    }
-   function scan(){
+   let scanId=0,worker
+   function aerial(detail){
+    if(typeof Worker!=='function')return Promise.resolve(photoShapes(pixels,W,H,detail))
+    return new Promise((resolve,reject)=>{
+     let url
+     try{
+      const src=[planBoxes,photoShapes].map(f=>f.toString()).join('\n')+'\nonmessage=e=>postMessage(photoShapes(...e.data))'
+      url=URL.createObjectURL(new Blob([src],{type:'text/javascript'}))
+      const job=worker=new Worker(url)
+      job.onmessage=e=>{job.terminate();resolve(e.data)}
+      job.onerror=e=>{e.preventDefault();job.terminate();reject(Error('Worker unavailable'))}
+      job.postMessage([pixels,W,H,detail])
+     }catch(e){reject(e)}finally{if(url)URL.revokeObjectURL(url)}
+    }).catch(()=>photoShapes(pixels,W,H,detail))
+   }
+   dialog.addEventListener('close',()=>{scanId++;worker?.terminate()})
+   async function scan(){
+    const id=++scanId
+    worker?.terminate()
     const photo=q('#p-mode').value==='photo',detail=+q('#p-size').value
     q('#p-hint').textContent=photo?t('优先使用原始影像。虚线项需人工勾选。','Use original imagery. Check dashed suggestions manually.'):''
-    boxes=photo?photoShapes(pixels,W,H,detail):planBoxes(pixels,W,H,detail,q('#p-mode').value)
+    boxes=[];current=null;list.replaceChildren();q('#p-edit').hidden=true
+    canvas.style.pointerEvents='none';apply.disabled=true
+    note.textContent=t('分析底图中…','Reading plan…')
+    ctx.drawImage(img,0,0,W,H)
+    const results=photo?await aerial(detail):planBoxes(pixels,W,H,detail,q('#p-mode').value)
+    if(id!==scanId||!dialog.open)return
+    canvas.style.pointerEvents='';boxes=results
     for(const v of boxes){
      if(photo){
       v.reason=v.round?t('连续圆形边缘 · 用途待核对','Circular rim · verify use'):t('矩形边缘 · 待核对','Roof candidate · verify')
@@ -2104,7 +2138,7 @@ export function initLab(lang){
     dialog.close();fitUnderlay();refresh()
     $('#rd-status').textContent=t('已生成可编辑模型 ','Editable models created · ')+fresh.length
    }
-   scan()
+   await scan()
   }catch(err){note.textContent=t('分析失败，请更换图片重试。','Could not read this image. Try another.');console.warn('Plan analysis',err)}
  }
 
