@@ -3,7 +3,7 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-26T21:45:00.856800+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-26T21:50:15.076Z",
+  "generated": "2026-12-26T23:37:40.853Z",
   "advisory": true,
   "limit": 60,
   "urgentOverflow": [
@@ -62,7 +62,6 @@
     "6e13ecac7606bb9a0e52dbfa",
     "f495db05716118a6f25999e1",
     "d0136740653bae14dd3e8ffb",
-    "a406c79edb1b0df564b163fa",
     "9a2f72ee952187a00ee7dd13",
     "1cf57c1fdf0bf657c1946802",
     "7bd1d476824c7c795cdd48aa",
@@ -70,13 +69,14 @@
     "94f8384cd9655fcb9f89d047",
     "27960f5181ef0a25941d6117",
     "e3d42bca21870b2c25c72c7b",
-    "9d3d38e3a65697ece4739351",
+    "a406c79edb1b0df564b163fa",
     "f8116e80316c39fa982a61b8",
     "6611d64bb7555ede58313b0d",
     "fe288e754060c85a2e1acc47",
     "1a046fefe918b8c00818acb9",
     "bcdf87f51e90826909f14283",
     "8d7b6b04644232cc86229859",
+    "9d3d38e3a65697ece4739351",
     "73788c62c3ea9c15b9f55fe7",
     "0c9dd1093a155e3ec110312b",
     "9f853ea99c43e83ff3dd7bef",
@@ -89,11 +89,6 @@
     "5f70af9171bdea40a8172ec2",
     "98aa5ec0a60b24dfb88837fe",
     "794326784d5c7929806c0073",
-    "01d6fa61fe4f4a73f2ad9a24",
-    "ad77615df5853972084eebfc",
-    "797666bc22e320d7f3aebb72",
-    "68bf9835e3e51fa9abf459e4",
-    "2711c219ae8bd6dfec4e19b6",
     "33a949da3abbd407999fd003",
     "9e79bd2e181203058f42b72c",
     "c38b561e3277676f4d9a0154",
@@ -111,6 +106,11 @@
     "d8a4ceb3a439da921674d0e5",
     "2a96772bd6283e03a474176d",
     "7637ad6afa0781257c2ddc1e",
+    "01d6fa61fe4f4a73f2ad9a24",
+    "ad77615df5853972084eebfc",
+    "797666bc22e320d7f3aebb72",
+    "68bf9835e3e51fa9abf459e4",
+    "2711c219ae8bd6dfec4e19b6",
     "aa105fbb29637cf820b64e2d",
     "e8623f70fcef2eb88f0fc6d1",
     "30b807f9995143f25852cdfc",
@@ -161,11 +161,11 @@
     "14be0e1c39a0344886caf059",
     "0052e8821f28fc9a313f784d",
     "fe5b568464db3f82c44f2f97",
-    "214e674c607b53435fea411b",
-    "a8e3cdb333a83e051f733a43",
     "72e87ec9e94d13eb01405f01",
     "70e2296c3a8e97d7bc4c88c9",
     "463ce42cff9be21ff290619b",
+    "214e674c607b53435fea411b",
+    "a8e3cdb333a83e051f733a43",
     "67c32f84fdb27b0e334e6f7e",
     "43b6a9c713670de14ce2e868",
     "492ae8114a516af13c81d210",
@@ -192,8 +192,6 @@
     "70503223ea6b13d88c0b0eb5",
     "de19783ec0faf003524d3da5",
     "faba4f20d57f39d7485985c7",
-    "7e41f8e6b9d5dddd36363a39",
-    "b0a787fbdd9410133ace1703",
     "1d783d289cec3c4f33d9df94",
     "5c3024608cc32c50d20a53ac",
     "4b8a763bf56470b315946404",
@@ -257,6 +255,8 @@
     "e6d071c5f552bbb7c00e5049",
     "5b1ade4105143b2def9235f8",
     "9df2d6b35eff75aaacc7b228",
+    "7e41f8e6b9d5dddd36363a39",
+    "b0a787fbdd9410133ace1703",
     "ff87c382df2df5e5260871d0",
     "84b29e335be4e01e1f402db3",
     "f4a75b0ae3d902b09326c822",
@@ -2011,7 +2011,7 @@
       "published": "2026-12-24T05:11:03.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -2030,7 +2030,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 14.613643564814815,
+        "timeliness": 14.464416805555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2056,7 +2056,7 @@
       "score": 68,
       "priority": "P0",
       "priorityOverride": true,
-      "cohort": "recent",
+      "cohort": "rolling",
       "relevance": "review",
       "sourceGrade": {
         "type": "aggregator",
@@ -2072,7 +2072,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 18.008018564814815,
+        "timeliness": 17.858791805555555,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2112,7 +2112,7 @@
       "published": "2026-12-25T17:31:19.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "rolling",
@@ -2131,7 +2131,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 17.641791712962963,
+        "timeliness": 17.492564953703702,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2189,7 +2189,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 15.965819490740742,
+        "timeliness": 15.816592731481482,
         "focus": 15,
         "sourceReliability": null
       },
@@ -2212,7 +2212,7 @@
       "published": "2026-12-26T17:35:49.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -2231,7 +2231,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.648041712962964,
+        "timeliness": 19.498814953703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2255,7 +2255,7 @@
       "published": "2026-12-26T16:22:59.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -2274,7 +2274,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.546884305555555,
+        "timeliness": 19.397657546296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2317,7 +2317,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.47230097222222,
+        "timeliness": 19.323074212962965,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2364,7 +2364,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.450402824074075,
+        "timeliness": 19.301176064814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2413,7 +2413,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.450263935185184,
+        "timeliness": 19.301037175925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2462,7 +2462,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.414569490740742,
+        "timeliness": 19.265342731481482,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2509,7 +2509,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.402509305555554,
+        "timeliness": 19.253282546296298,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2552,7 +2552,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.39498615740741,
+        "timeliness": 19.24575939814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2599,7 +2599,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.29206949074074,
+        "timeliness": 19.14284273148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2648,7 +2648,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.213134305555556,
+        "timeliness": 19.063907546296296,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2697,7 +2697,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.34581949074074,
+        "timeliness": 18.19659273148148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2740,7 +2740,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.467648194444443,
+        "timeliness": 19.318421435185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -2783,7 +2783,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.79158337962963,
+        "timeliness": 18.64235662037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2807,7 +2807,7 @@
       "published": "2026-12-26T05:29:26.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 69,
+      "score": 68,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -2826,7 +2826,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.639175972222223,
+        "timeliness": 18.489949212962962,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2850,7 +2850,7 @@
       "published": "2026-12-26T04:44:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 69,
+      "score": 68,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -2869,7 +2869,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.576375046296295,
+        "timeliness": 18.42714828703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2915,7 +2915,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 18.482277824074075,
+        "timeliness": 18.333051064814814,
         "focus": 0,
         "sourceReliability": null
       },
@@ -2961,50 +2961,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.31357412037037,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "7a77bc6a7f37c1511707855e",
-      "title": "Egypt Successfully Repatriates Crew Members of Oil Tanker Ophelia 1 after Drone Attack in Gulf Waters - Sada Elbalad English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNklfSEtvTENjaXhscXhYekxLaVplbGNFX3pzUXkxSTBRTDJ5aFVUc0REM3k5Z1czMzdacjE5OHhzS0pFLXZMSFhaUmVDa04wbjhkdF9sNUdXWkFZaFZieE90QUM0RzFKVjA5b2cxREtBWmVVSFhldXlSR0xoVTNZRWVqTkVVVk1oWGJDemhCZzlQQk9aMkVMU3JkZ0Z3M2lhazloWXF1WHZtOGZEMEExbjZlREU1bV9LaWc?oc=5",
-      "source": "Sada Elbalad English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNklfSEtvTENjaXhscXhYekxLaVplbGNFX3pzUXkxSTBRTDJ5aFVUc0REM3k5Z1czMzdacjE5OHhzS0pFLXZMSFhaUmVDa04wbjhkdF9sNUdXWkFZaFZieE90QUM0RzFKVjA5b2cxREtBWmVVSFhldXlSR0xoVTNZRWVqTkVVVk1oWGJDemhCZzlQQk9aMkVMU3JkZ0Z3M2lhazloWXF1WHZtOGZEMEExbjZlREU1bV9LaWc?oc=5"
-      },
-      "published": "2026-12-25T23:20:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 63,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 18.126768564814814,
+        "timeliness": 19.164347361111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3047,7 +3004,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.906884305555554,
+        "timeliness": 19.757657546296297,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3089,7 +3046,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.894546342592594,
+        "timeliness": 19.745319583333334,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3131,7 +3088,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.866907453703703,
+        "timeliness": 19.717680694444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3173,7 +3130,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.82468523148148,
+        "timeliness": 19.67545847222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3215,7 +3172,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.818736157407407,
+        "timeliness": 19.669509398148147,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3238,8 +3195,8 @@
       "published": "2026-12-26T16:23:08.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -3257,7 +3214,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.547092638888888,
+        "timeliness": 19.39786587962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3283,8 +3240,8 @@
       "published": "2026-12-26T16:22:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
@@ -3302,7 +3259,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.545518564814813,
+        "timeliness": 19.396291805555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3347,7 +3304,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.49107412037037,
+        "timeliness": 19.34184736111111,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3389,7 +3346,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.47667597222222,
+        "timeliness": 19.327449212962964,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3432,7 +3389,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.449152824074073,
+        "timeliness": 19.299926064814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3474,7 +3431,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.356675972222224,
+        "timeliness": 19.207449212962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3516,7 +3473,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.31373615740741,
+        "timeliness": 19.164509398148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3558,7 +3515,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.313388935185184,
+        "timeliness": 19.164162175925927,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3603,7 +3560,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.303250046296295,
+        "timeliness": 19.154023287037038,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3645,7 +3602,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.260148194444444,
+        "timeliness": 19.110921435185187,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3687,7 +3644,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.19868986111111,
+        "timeliness": 19.049463101851853,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3729,7 +3686,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.131652824074074,
+        "timeliness": 18.982426064814813,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3771,7 +3728,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.13024078703704,
+        "timeliness": 18.98101402777778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3813,7 +3770,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.03359726851852,
+        "timeliness": 18.88437050925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -3855,7 +3812,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.953018564814816,
+        "timeliness": 18.803791805555555,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3897,7 +3854,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.952463009259258,
+        "timeliness": 18.80323625,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3939,7 +3896,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.81609726851852,
+        "timeliness": 18.666870509259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -3984,7 +3941,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.795101898148147,
+        "timeliness": 18.64587513888889,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4026,13 +3983,55 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 18.78593523148148,
+        "timeliness": 18.63670847222222,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
+      ]
+    },
+    {
+      "id": "2c7ba6c41368770ef8f54e87",
+      "title": "China Demands that the U.S. Cease Military Threats Against Cuba and Lift the Blockade - Radio Rebelde -",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWo0RGVqdnVvX2xSUHV3UUEwVDZyaVpFS1hPS0gwVHFLVXhmVkl3ZjZMWXE4dlFvUlphU3duZzVsdEd2cUp6Z1JYVzNsbXZVRkx3TklyVzVVLWZBaWFzR21YVENHaGs4bkdIcmc2ODBmMnNBM2V0LUJ1YWlhMXhDd0NrTDR1TVpEa3RCd1JBNEtqOU5iUS10ZjhZMHBOTVNXS1JqRlI4d294eHRkZTk0aXp4UVhpekVNc1R1eUJoMmZROEV0dEw5RlB3?oc=5",
+      "source": "Radio Rebelde -",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWo0RGVqdnVvX2xSUHV3UUEwVDZyaVpFS1hPS0gwVHFLVXhmVkl3ZjZMWXE4dlFvUlphU3duZzVsdEd2cUp6Z1JYVzNsbXZVRkx3TklyVzVVLWZBaWFzR21YVENHaGs4bkdIcmc2ODBmMnNBM2V0LUJ1YWlhMXhDd0NrTDR1TVpEa3RCd1JBNEtqOU5iUS10ZjhZMHBOTVNXS1JqRlI4d294eHRkZTk0aXp4UVhpekVNc1R1eUJoMmZROEV0dEw5RlB3?oc=5"
+      },
+      "published": "2026-12-26T07:09:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 59,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 18.62911587962963,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "chinese-interest"
       ]
     },
     {
@@ -4068,7 +4067,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 17.298296342592593,
+        "timeliness": 17.149069583333333,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4111,7 +4110,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.997069490740742,
+        "timeliness": 16.84784273148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4151,7 +4150,7 @@
       "published": "2026-12-25T04:47:58.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 72,
+      "score": 71,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -4170,7 +4169,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.58158337962963,
+        "timeliness": 16.43235662037037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4212,7 +4211,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 16.05246300925926,
+        "timeliness": 15.903236249999999,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4254,48 +4253,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 14.935055601851852,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "personnel-security",
-        "industry"
-      ]
-    },
-    {
-      "id": "429dc653e000abc2f66f44fd",
-      "title": "Port of Rotterdam Authority will cease making webcam footage publicly available on 31 December 2026",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/port-of-rotterdam-authority-will-cease-making-webcam-footage-publicly-available-on-31-december-2026/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/port-of-rotterdam-authority-will-cease-making-webcam-footage-publicly-available-on-31-december-2026/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-23T22:00:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 69,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 14.015773194444446,
+        "timeliness": 14.785828842592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4337,7 +4295,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.712023194444445,
+        "timeliness": 17.562796435185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -4396,7 +4354,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.712023194444445,
+        "timeliness": 17.562796435185184,
         "focus": 10,
         "sourceReliability": null
       },
@@ -4436,7 +4394,7 @@
       "published": "2026-12-25T17:31:30.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 68,
+      "score": 67,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -4455,7 +4413,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.642046342592593,
+        "timeliness": 17.492819583333333,
         "focus": 10,
         "sourceReliability": null
       },
@@ -4498,7 +4456,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 17.366282453703704,
+        "timeliness": 17.217055694444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4541,7 +4499,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.195518564814815,
+        "timeliness": 17.046291805555555,
         "focus": 10,
         "sourceReliability": null
       },
@@ -4616,7 +4574,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 16.731768564814814,
+        "timeliness": 16.582541805555557,
         "focus": 0,
         "sourceReliability": null
       },
@@ -4659,7 +4617,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.921652824074073,
+        "timeliness": 15.772426064814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -4740,7 +4698,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 15.921652824074073,
+        "timeliness": 15.772426064814816,
         "focus": 10,
         "sourceReliability": null
       },
@@ -4786,6 +4744,49 @@
         "da430e5ca5c0d730ac905c67",
         "d32055ca074ed946e71d84a0",
         "1fe8736f75bf51b2c1e25671"
+      ]
+    },
+    {
+      "id": "c6b943c6f7924017c4eb6a71",
+      "title": "Five killed in drone strike on Kataeb Hezbollah vehicles in Iraq - Egyptian Gazette",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHhIR282UXdxME1aeFVrWTE4b3FXVHc2VUhjUTdvSEdGSTJLRl9PX0NoVG81aEd0QTVvTnhMOWtHeW1naWNaejNXODhaZnJFZjRjd0pnZm9CTlIzcHhpbzI2SzFSRFBGc2Y2dGgwZUxQbVp6UGpFc1V3TjBHWmxHR2lVVGJhMkh5eFdXZGw1b2hzSXVwNXBOYVZEQ3lkWlBIbEE?oc=5",
+      "source": "Egyptian Gazette",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHhIR282UXdxME1aeFVrWTE4b3FXVHc2VUhjUTdvSEdGSTJLRl9PX0NoVG81aEd0QTVvTnhMOWtHeW1naWNaejNXODhaZnJFZjRjd0pnZm9CTlIzcHhpbzI2SzFSRFBGc2Y2dGgwZUxQbVp6UGpFc1V3TjBHWmxHR2lVVGJhMkh5eFdXZGw1b2hzSXVwNXBOYVZEQ3lkWlBIbEE?oc=5"
+      },
+      "published": "2026-12-24T19:34:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 66,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 15.664254768518518,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
       ]
     }
   ]
