@@ -915,6 +915,12 @@ function planBoxes(data,W,H,minSide=7,mode='site'){
    if(sides.some((v,i)=>v<(i<2?d:w)*.6))continue
   }
   const [red,green,blue]=means[labels[seed]]
+  best.rgb=[red,green,blue];best.fill=len/area
+  if(w/d<1.2&&best.fill>.68&&best.fill<.88){
+   let outer=0
+   for(let j=0;j<len;j++){const p=queue[j];if(Math.hypot(p%W+.5-x,Math.floor(p/W)+.5-y)>w*.52)outer++}
+   best.round=outer<len*.02
+  }
   best.type=w/d>=5?(d<minSide*1.6?'wall':'road'):green>red*1.16&&green>blue*1.12?'ground_grass':'building'
   boxes.push(best)
  }
@@ -925,12 +931,118 @@ function planBoxes(data,W,H,minSide=7,mode='site'){
  }
  return kept
 }
+// Compare high-contrast words inside a footprint with locally rendered labels.
+// Keep the matching vocabulary tied to real, instantiable catalog keys.
+function planReader(){
+ const lexicon={
+  warehouse:'仓库|库房|仓储|仓储库|WAREHOUSE|STORE|STORAGE',
+  portable_cabin:'箱房|集装箱房|活动房|板房|CABIN|PORTACABIN',
+  cargo_container:'货柜|集装箱|CONTAINER',prefab_construction_office:'办公楼|办公室|办公区|办公|OFFICE|OFFICES',
+  prefab_construction_dorm:'宿舍|宿舍楼|宿舍区|DORM|DORMITORY|ACCOMMODATION',
+  prefab_mine_workshop:'车间|维修车间|维修间|加工厂|WORKSHOP',
+  prefab_medical_clinic:'医务室|诊所|CLINIC',hospital_building:'医院|HOSPITAL',
+  guard_booth:'门卫|岗亭|门卫室|值班室|GUARD|GUARD HOUSE',
+  water_tank:'水塔|水罐|水箱|WATER TANK|TANK',
+  ground_asphalt:'停车区|停车场|PARKING|CAR PARK',ground_grass:'绿化|绿地|草地|GRASS|LAWN',
+  road:'道路|车道|公路|ROAD',wall:'墙体|围墙|WALL',fence:'围栏|栅栏|FENCE',gate:'大门|GATE',
+  car:'小车|轿车|CAR',bus:'大巴|客车|BUS',truck:'卡车|货车|TRUCK',industry_solar_panel:'光伏板|SOLAR',
+  room:'房间|ROOM',building:'建筑|BUILDING'
+ }
+ const cv=document.createElement('canvas');cv.width=440;cv.height=48
+ const ctx=cv.getContext('2d',{willReadFrequently:true}),samples=[]
+ function normalize(mask,w,h){
+  let l=w,r=-1,t=h,b=-1,n=0
+  for(let i=0;i<w*h;i++)if(mask[i]){const x=i%w,y=Math.floor(i/w);l=Math.min(l,x);r=Math.max(r,x);t=Math.min(t,y);b=Math.max(b,y);n++}
+  const dx=r-l+1,dy=b-t+1
+  if(n<14||dy<7||dx<10||dx<dy*.92||dx>dy*18||n>dx*dy*.78)return
+  const vec=new Float32Array(48*16)
+  for(let y=0;y<16;y++)for(let x=0;x<48;x++){
+   let s=0
+   for(let k=0;k<3;k++)for(let m=0;m<3;m++)s+=mask[(t+Math.floor((y+(k+.5)/3)*dy/16))*w+l+Math.floor((x+(m+.5)/3)*dx/48)]
+   vec[y*48+x]=s/9
+  }
+  let mean=0,mag=0
+  for(const x of vec)mean+=x/vec.length
+  for(let i=0;i<vec.length;i++){vec[i]-=mean;mag+=vec[i]**2}
+  if(mag<1)return
+  return {ratio:dx/dy,vec,mag:Math.sqrt(mag)}
+ }
+ function train(){
+  for(const [key,names] of Object.entries(lexicon))if(map.has(key))for(const word of names.split('|'))for(const weight of [400,700]){
+   ctx.clearRect(0,0,440,48);ctx.font=weight+' 30px Arial, "Microsoft YaHei", sans-serif'
+   ctx.fillText(word,3,36)
+   const data=ctx.getImageData(0,0,440,48).data,mask=new Uint8Array(440*48)
+   for(let j=0;j<mask.length;j++)mask[j]=data[j*4+3]>95?1:0
+   const s=normalize(mask,440,48);if(s)samples.push({...s,key,word})
+  }
+ }
+ return (pixels,W,H,v)=>{
+  if(v.d<12||v.w<22||!v.rgb)return
+  const w=Math.floor(v.w*.82),h=Math.floor(v.d*.76),a=v.r*Math.PI/180,c=Math.cos(a),s=Math.sin(a)
+  const lum=new Uint8ClampedArray(w*h),hist=new Uint32Array(16)
+  for(let j=0;j<lum.length;j++){
+   const u=j%w-w/2,f=Math.floor(j/w)-h/2,x=Math.floor(v.x+u*c-f*s),y=Math.floor(v.y+u*s+f*c)
+   if(x<0||y<0||x>=W||y>=H)return
+   const k=(y*W+x)*4
+   lum[j]=(pixels[k]+2*pixels[k+1]+pixels[k+2])/4;hist[lum[j]>>4]++
+  }
+  const bg=hist.indexOf(Math.max(...hist))*16+8,mask=new Uint8Array(lum.length)
+  let n=0
+  for(let i=0;i<lum.length;i++)if(Math.abs(lum[i]-bg)>68){mask[i]=1;n++}
+  if(n<14||n>lum.length*.42)return
+  if(!samples.length)train()
+  let score=.43,hit,runner=0
+  for(let k=0;k<4;k++){
+   const rot=new Uint8Array(mask.length)
+   for(let i=0;i<mask.length;i++){
+    const x=i%w,y=Math.floor(i/w)
+    rot[[i,x*h+h-1-y,mask.length-1-i,(w-1-x)*h+y][k]]=mask[i]
+   }
+   const test=normalize(rot,k%2?h:w,k%2?w:h);if(!test)continue
+   for(const p of samples){
+    const delta=Math.abs(Math.log(p.ratio/test.ratio));if(delta>.36)continue
+    let dot=0;for(let i=0;i<p.vec.length;i++)dot+=p.vec[i]*test.vec[i]
+    const sim=dot/(test.mag*p.mag)-.25*delta
+    if(sim>score){if(hit&&hit.key!==p.key)runner=score;hit=p;score=sim}
+    else if(hit?.key!==p.key)runner=Math.max(runner,sim)
+   }
+  }
+  return score-runner>.045?hit:null
+ }
+}
+function planMatch(v,all,metres,read,t){
+ const result=(key,why)=>{v.type=map.has(key)?key:'building';v.reason=why}
+ const word=read(v)
+ if(word){v.word=word.word;return result(word.key,t('图内标注','Label')+' · '+word.word)}
+ const [r,g,b]=v.rgb||[128,128,128],ratio=v.w/v.d,w=v.w*metres,d=v.d*metres
+ const repeats=all.filter(o=>planSimilar(o,v)).length
+ const close=(a,b,tol)=>Math.abs(a-b)<=tol
+ if(v.type==='wall'&&!v.rgb)return result('wall',t('连续墙线','Wall stroke'))
+ if(g>r*1.12&&g>b*1.09&&g-r>12)return result('ground_grass',t('绿色地块','Green area'))
+ if(v.round&&ratio<1.17)return result('water_tank',t('圆形轮廓 · 待核对','Round outline · verify'))
+ if(metres&&close(d,2.44,.34)&&(close(w,6.06,.62)||close(w,12.19,.85)))return result(w>9||r>b*1.23?'cargo_container':'portable_cabin',t('箱体尺寸 · 待核对','Container dimensions · verify'))
+ if(metres&&w>=3.55&&w<=5.45&&d>=1.45&&d<=2.19&&ratio>1.85&&ratio<3.15)return result('car',t('车辆尺寸 · 待核对','Car dimensions · verify'))
+ if(metres&&w>9&&w<14&&d>=2.2&&d<3.1&&ratio<5.5)return result('bus',t('长车尺寸 · 待核对','Long vehicle · verify'))
+ if(ratio>5&&(!metres?ratio>16&&v.d<12:d<.56))return result('wall',t('细长线段','Narrow strip'))
+ if(ratio>=5)return result('road',t('连续长条','Long strip'))
+ if(repeats>=3&&b>r*1.45&&b>g*1.18&&r<90&&ratio<2.3)return result('industry_solar_panel',t('重复深蓝矩形 · 待核对','Repeated blue panels · verify'))
+ if(repeats>=2&&ratio>2.18&&ratio<2.84&&(!metres||d<3.2))return result('portable_cabin',t('重复箱形轮廓 · 待核对','Repeated cabins · verify'))
+ if(ratio>=4.45&&r>b*1.25&&r>g*1.15)return result('cargo_container',t('长箱轮廓 · 待核对','Container shape · verify'))
+ if(metres&&w>18&&d>8&&ratio<4)return result('warehouse',t('大跨度建筑 · 待核对','Large footprint · verify'))
+ if(v.fill<.3)return result('room',t('闭合线框 · 待核对','Enclosed outline · verify'))
+ result('building',t('用途待确认','Use unknown'))
+}
+function planSimilar(a,b){
+ return Math.abs(Math.log(a.w/b.w))<.13&&Math.abs(Math.log(a.d/b.d))<.13&&a.round===b.round&&
+ (!a.rgb||!b.rgb||Math.hypot(...a.rgb.map((x,i)=>x-b.rgb[i]))<46)&&(!a.word&&!b.word||a.word===b.word)
+}
+
 function planPlace(b,v,W,H){
  const a=b.r*Math.PI/180,c=Math.cos(a),s=Math.sin(a),x=(v.x/W-.5)*b.w,z=(v.y/H-.5)*b.w*b.ratio
  return {x:b.x+x*c-z*s,z:b.z+x*s+z*c,w:v.w*b.w/W,d:v.d*b.w/W,r:((Math.round(b.r+v.r)%360)+360)%360}
 }
 
-const planTypes=new Set(['building','portable_cabin','road','wall','ground_grass','ground_concrete','room','platform','car','cargo_container'])
+const planTypes=new Set(['building','portable_cabin','road','wall','ground_grass','ground_concrete','room','platform','car','cargo_container','warehouse','ground_asphalt','water_tank','industry_solar_panel','guard_booth','truck','bus','fence','gate','hospital_building',...catalog.filter(d=>d.key.startsWith('prefab_')).map(d=>d.key)])
 export function labMarkup(lang){
  const z=lang==='zh',t=(a,b)=>z?a:b;
  return `<section class="shell raven-design"><style>
@@ -1668,10 +1780,16 @@ export function initLab(lang){
   #rd-plan-dialog .plan-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
   #rd-plan-dialog button,#rd-plan-dialog select{background:#26353e;color:#edf4fa;border:1px solid #49616d;border-radius:5px;padding:7px;cursor:pointer;font:inherit}
   #rd-plan-dialog button:disabled{opacity:.45;cursor:default}
-  #rd-plan-dialog .plan-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
+  #rd-plan-dialog .plan-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,38%);gap:14px}
   #rd-plan-dialog .plan-view{background:#091015;display:grid;place-items:center;min-height:160px}
   #rd-plan-dialog canvas{max-width:100%;max-height:49vh;cursor:crosshair}
-  #rd-plan-dialog .plan-list{height:49vh;overflow:auto}
+  #rd-plan-dialog .plan-list{height:26vh;overflow:auto}
+  #rd-plan-dialog .p-pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;text-align:center}
+  #rd-plan-dialog .p-pair>*{width:100%;max-height:102px;cursor:default;background:#0a1419}
+  #rd-plan-dialog #p-library,#rd-plan-dialog #p-search{flex:1;min-width:0;width:100px;border:1px solid #49616d;color:white;background:#1a2a34;padding:8px}
+  #rd-plan-dialog .plan-list button{flex:1;text-align:left;padding:5px}
+  #rd-plan-dialog .plan-list .p-active{background:#60452a}
+  #rd-plan-dialog #p-current{color:#ffca81;margin-bottom:6px}
   #rd-plan-dialog .plan-list>div{padding:8px;border-bottom:1px solid #374650;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
   #rd-plan-dialog input{width:auto;accent-color:#52d5b7}
   #rd-plan-dialog small{color:#b3c9d3;font-size:13px}
@@ -1679,11 +1797,16 @@ export function initLab(lang){
   @media(max-width:760px){#rd-plan-dialog .plan-grid{grid-template-columns:1fr}#rd-plan-dialog .plan-list{height:24vh}#rd-plan-dialog canvas{max-height:32vh}}
   </style>
   <div class="plan-row"><strong>${t('AI 底图建模','AI plan modelling')}</strong><button id="p-new">${t('换图','Change image')}</button><button id="p-close">${t('关闭','Close')}</button></div>
-  <small>${t('本机分析 · 适合正俯视图。颜色聚类识别独立轮廓，类别为形状推测，高度沿用模型库默认值。','Local analysis · Top views work best. Colour clustering extracts shapes. Types are estimates and heights use library defaults.')}</small>
+  <small>${t('本机分析 · 适合正俯视图。根据常见中英文标注、轮廓、颜色和已校准尺寸推荐模型。请核对用途，高度采用模型默认值。','Local analysis · Top views work best. Suggestions use common labels, shapes, colours and calibrated dimensions. Verify use. Heights use model defaults.')}</small>
   <div class="plan-row"><select id="p-mode" aria-label="${t('图纸类型','Image type')}"><option value="site">${t('彩色总平面 / 俯视图','Colour plan / aerial')}</option><option value="plan">${t('线稿 / 建筑轮廓','Outline plan')}</option><option value="walls">${t('室内墙线（横竖）','Floor plan · straight walls')}</option></select>
   <label>${t('细节','Detail')} <select id="p-size"><option value="14">${t('粗','Low')}</option><option value="7" selected>${t('标准','Normal')}</option><option value="3">${t('精细','High')}</option></select></label>
-  <button id="p-all">${t('全选','All')}</button><button id="p-none">${t('全不选','None')}</button><small>${t('点击图框可切换选择','Click a shape to toggle')}</small></div>
-  <div class="plan-grid"><div class="plan-view"><canvas></canvas></div><div class="plan-list"></div></div>
+  <button id="p-all">${t('全选','All')}</button><button id="p-none">${t('全不选','None')}</button><small>${t('点图框核对模型，勾选需要生成的项目','Click a shape to match it. Check items to generate.')}</small></div>
+  <div class="plan-grid"><div class="plan-view"><canvas></canvas></div><div>
+  <div id="p-edit"><div id="p-current"></div>
+  <div class="p-pair"><canvas width="210" height="132" id="p-crop"></canvas><span>→</span><svg viewBox="0 0 800 520" id="p-preview" role="img" aria-label="${t('模型预览','Model preview')}"></svg></div>
+  <div class="plan-row"><input type="search" id="p-search" placeholder="${t('搜索模型库 · 名称或编号','Search model library')}" aria-label="${t('搜索模型库','Search model library')}"><button id="p-use"></button></div>
+  <div class="plan-row"><select id="p-library" aria-label="${t('对应模型','Matched model')}"></select><button id="p-similar"></button></div></div>
+  <div class="plan-list"></div></div></div>
   <div class="plan-row"><small style="color:#efbd77">${b.calibrated?t('比例已校准','Scale calibrated'):t('比例待核对。可关闭后用尺子校准底图再生成。','Scale unverified. Close and calibrate with the ruler for measured dimensions.')}</small>
   <label><input id="p-replace" type="checkbox"> ${t('替换场景现有模型','Replace existing models')} (${objects.length})</label></div>
   <div class="plan-row"><span role="status" style="flex:1"></span><button id="p-apply" disabled style="background:#63d6ba;color:#08282b;font-weight:bold">${t('生成可编辑模型','Create editable models')}</button></div>`
@@ -1705,14 +1828,61 @@ export function initLab(lang){
    ctx.drawImage(img,0,0,W,H)
    const pixels=ctx.getImageData(0,0,W,H).data
    let boxes=[]
-   const types=['building','portable_cabin','road','wall','ground_grass','ground_concrete','room','platform','car','cargo_container'].filter(k=>map.has(k))
+   const types=catalog.filter(d=>d.key!=='custom_mesh').sort((a,b)=>a[z?'zh':'en'].localeCompare(b[z?'zh':'en'],z?'zh':'en'))
+   const read=planReader(),name=k=>map.get(k)[z?'zh':'en']
+   let current
+   const library=q('#p-library'),search=q('#p-search'),similar=q('#p-similar')
+   const twins=()=>boxes.filter(o=>o!==current&&planSimilar(o,current)&&!o.check.disabled)
+   function options(){
+    const term=search.value.trim().toLowerCase()
+    library.replaceChildren()
+    const matched=types.filter(d=>(d.zh+' '+d.en+' '+d.key).toLowerCase().includes(term))
+    if(term){
+     const rank=d=>Math.min(...[d.zh,d.en.toLowerCase(),d.key].map(s=>s===term?0:s.startsWith(term)?1:2))
+     matched.sort((a,b)=>rank(a)-rank(b))
+    }
+    for(const d of matched)library.add(new Option(d[z?'zh':'en'],d.key))
+    if(!term&&matched.some(d=>d.key===current.type))library.value=current.type
+    else library.selectedIndex=-1
+    q('#p-use').disabled=!term||!matched.length
+    q('#p-use').textContent=!term?t('搜索','Search'):matched.length?t('用','Use')+' '+matched[0][z?'zh':'en']:t('无匹配','No match');q('#p-use').hidden=!term
+   }
+   function update(v){
+    v.line.querySelector('button').textContent=(boxes.indexOf(v)+1)+' · '+name(v.type)
+    v.line.title=v.reason
+   }
+   function choose(v){
+    current=v
+    for(const o of boxes)o.line.classList.toggle('p-active',o===v)
+    search.value='';options()
+    q('#p-current').textContent=(boxes.indexOf(v)+1)+' · '+name(v.type)+' / '+v.reason
+    const crop=q('#p-crop'),c=crop.getContext('2d'),size=Math.min(194/v.w,116/v.d)
+    c.clearRect(0,0,210,132);c.save();c.translate(105,66);c.scale(size,size);c.rotate(-v.r*Math.PI/180);c.drawImage(img,-v.x,-v.y,W,H);c.restore()
+    const saved=[view,angle,zoom,panX,panY,tilt]
+    try{
+     view='iso';angle=0;tilt=38
+     const o=makeObject(v.type,0)
+     fitObjects([o]);q('#p-preview').innerHTML=model(o)
+    }finally{[view,angle,zoom,panX,panY,tilt]=saved}
+    similar.disabled=!twins().length;similar.textContent=t('同步相似项','Apply to similar')+' ('+twins().length+')'
+    paint()
+   }
+   function assign(key){
+    if(!current||!map.has(key)||key==='custom_mesh')return
+    current.type=key;current.reason=t('手动指定','Manual');update(current);choose(current)
+   }
+   search.oninput=options
+   search.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&search.value.trim()){e.preventDefault();assign(library.options[0]?.value)}}
+   library.onchange=()=>assign(library.value)
+   q('#p-use').onclick=()=>assign(library.options[0]?.value)
+   similar.onclick=()=>{for(const o of twins()){o.type=current.type;o.reason=t('相似项同步','Matched by example');update(o)}paint()}
    function paint(){
     ctx.drawImage(img,0,0,W,H)
     const size=Math.max(10,W/48)
     boxes.forEach((v,i)=>{
      ctx.save();ctx.translate(v.x,v.y);ctx.rotate(v.r*Math.PI/180)
      ctx.fillStyle=v.on?'#00bb9b55':'#17202b66';ctx.fillRect(-v.w/2,-v.d/2,v.w,v.d)
-     ctx.strokeStyle=v.on?'#00ffd2':'#bac7d2';ctx.lineWidth=Math.max(1,W/400);ctx.strokeRect(-v.w/2,-v.d/2,v.w,v.d);ctx.restore()
+     ctx.strokeStyle=current===v?'#ffb042':v.on?'#00ffd2':'#bac7d2';ctx.lineWidth=Math.max(1,W/(current===v?200:400));ctx.strokeRect(-v.w/2,-v.d/2,v.w,v.d);ctx.restore()
      ctx.fillStyle=v.on?'#053d38':'#333';ctx.fillRect(v.x-size,v.y-size*.65,size*2,size*1.3)
      ctx.font='bold '+size+'px system-ui';ctx.textAlign='center';ctx.fillStyle='white';ctx.fillText(i+1,v.x,v.y+size*.36)
      v.check.checked=v.on
@@ -1724,22 +1894,21 @@ export function initLab(lang){
    function scan(){
     boxes=planBoxes(pixels,W,H,+q('#p-size').value,q('#p-mode').value)
     list.replaceChildren()
+    for(const v of boxes)planMatch(v,boxes,b.calibrated?b.w*units/W:0,o=>read(pixels,W,H,o),t)
+    boxes=boxes.filter(o=>!boxes.some(v=>v!==o&&v.word&&o.w*o.d<v.w*v.d*.28&&Math.abs((o.x-v.x)*Math.cos(v.r*Math.PI/180)+(o.y-v.y)*Math.sin(v.r*Math.PI/180))<v.w*.48&&Math.abs((o.y-v.y)*Math.cos(v.r*Math.PI/180)-(o.x-v.x)*Math.sin(v.r*Math.PI/180))<v.d*.48))
     boxes.forEach((v,i)=>{
-     const p=planPlace(b,v,W,H),line=document.createElement('div'),check=document.createElement('input'),sel=document.createElement('select'),dim=document.createElement('small')
-     v.p=p;v.check=check
+     const p=planPlace(b,v,W,H),line=document.createElement('div'),check=document.createElement('input'),btn=document.createElement('button'),dim=document.createElement('small')
+     v.p=p;v.check=check;v.line=line
      check.type='checkbox';check.ariaLabel=t('选择 ','Select ')+(i+1)
-     sel.ariaLabel=t('模型类型 ','Model type ')+(i+1)
-     for(const k of types)sel.add(new Option(map.get(k)[z?'zh':'en'],k))
-     if(v.type==='building'&&b.calibrated&&Math.abs(p.w*units-6.06)<1&&Math.abs(p.d*units-2.44)<.55)v.type='portable_cabin'
-     sel.value=v.type
-     sel.onchange=()=>{v.type=sel.value}
      const valid=Math.max(Math.abs(p.x),Math.abs(p.z))<=siteSize/2&&p.w<=500&&p.d<=500&&p.w>=.08&&p.d>=.02
      check.disabled=!valid;v.on=valid
-     dim.textContent=(p.w*units).toFixed(2)+' × '+(p.d*units).toFixed(2)+' m'+(valid?'':t(' · 超出场地或尺寸限制',' · Outside scene or size limits'))
+     dim.textContent=(p.w*units).toFixed(2)+' × '+(p.d*units).toFixed(2)+' m'+(valid?'':t(' · 超出范围',' · Out of range'))
      check.onchange=()=>{v.on=check.checked;paint()}
-     line.append(check,String(i+1),sel,dim);list.append(line)
+     btn.onclick=()=>choose(v)
+     line.append(check,btn,dim);list.append(line);update(v)
     })
-    paint()
+    q('#p-edit').hidden=!boxes.length
+    if(boxes.length)choose(boxes[0]);else{current=null;paint()}
    }
    canvas.onclick=e=>{
     const rect=canvas.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height
@@ -1747,7 +1916,7 @@ export function initLab(lang){
      const a=o.r*Math.PI/180,c=Math.cos(a),s=Math.sin(a),dx=x-o.x,dy=y-o.y
      return Math.abs(dx*c+dy*s)<=o.w/2+1&&Math.abs(dy*c-dx*s)<=o.d/2+1
     })
-    if(v){v.check.click();v.check.scrollIntoView({block:'nearest'})}
+    if(v){choose(v);v.check.scrollIntoView({block:'nearest'})}
    }
    q('#p-size').onchange=q('#p-mode').onchange=scan
    q('#p-replace').onchange=paint
@@ -1758,6 +1927,10 @@ export function initLab(lang){
     snapshot();selection.clear();if(replace)objects=[]
     for(const v of chosen){
      const o={...makeObject(v.type,next++),...v.p,y:workY}
+     if(!planTypes.has(v.type)){
+      const factor=Math.min(1,resizeBounds(o,'w')[1]/o.w,resizeBounds(o,'d')[1]/o.d)
+      o.w=Math.max(.08,o.w*factor);o.d=Math.max(.02,o.d*factor)
+     }
      objects.push(o);selection.add(o.id);selected=o.id
     }
     dialog.close();fitUnderlay();refresh()
