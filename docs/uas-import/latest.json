@@ -1,23 +1,29 @@
 {
-  "startedAt": "2026-12-25T18:43:43.523999+00:00",
+  "startedAt": "2026-12-26T05:41:10.240285+00:00",
   "downloads": [
+    {
+      "file": "ledger",
+      "url": "https://droneincidents.com/api/v1/incidents.json",
+      "bytes": 9115764,
+      "sha256": "5b4db30bf807d65cd549630bc0b5d9a508d92602b92c5bc727cd0af889e95e3e"
+    },
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 10949484,
-      "sha256": "b41d351ada2e45ad5970c00c2cf0e9cb98bae2f6bc6f719f2a491a7118cd60bb"
+      "bytes": 10949732,
+      "sha256": "51c9fca599b5ea480692ca800d571955ac7306dd65e68227671aa4cbc2c0fbab"
     },
     {
       "file": "eodi-unlocated",
       "url": "https://droneobservatory.eu/datos/incidentes_sin_ubicacion.json",
-      "bytes": 1511959,
-      "sha256": "9a4d622fb2cff2b15049cb61433f0b02a8d29404d5ae402c7644669e6bf5e80e"
+      "bytes": 1522205,
+      "sha256": "81cbb72072d0f3c68eec32b9a20307d1239eea103e0fdb44a10116c621dd3187"
     },
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38329633,
-      "sha256": "c41d358384ceae139934c3f8dfb896fe43187abf16b51841f81b699cdcc9f278"
+      "bytes": 38332045,
+      "sha256": "0aee8a06a3a36f89ec5dbccfcb4903ce073be5c198d49c3be26be2ecff6f37b1"
     },
     {
       "file": "asrs.pdf",
@@ -27,6 +33,12 @@
     }
   ],
   "sources": {
+    "DroneLedger": {
+      "downloadedRows": 1013,
+      "parsedRecords": 1008,
+      "retainedRecords": 1015,
+      "newRecords": 3
+    },
     "EODI": {
       "downloadedRows": 452,
       "parsedRecords": 452,
@@ -60,20 +72,42 @@
     {
       "source": "load_faa",
       "error": "https://www.faa.gov/uas/resources/public_records/uas_sightings_report: 403 Client Error: Forbidden for url: https://www.faa.gov/uas/resources/public_records/uas_sightings_report"
-    },
-    {
-      "source": "load_ledger",
-      "error": "https://droneincidents.com/api/v1/incidents.json: HTTPSConnectionPool(host='droneincidents.com', port=443): Max retries exceeded with url: /api/v1/incidents.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='droneincidents.com', port=443) at 0x7f64c243c410>, 'Connection to droneincidents.com timed out. (connect timeout=20)'))"
     }
   ],
   "duplicates": [],
-  "excluded": [],
-  "completedAt": "2026-12-25T18:44:55.743455+00:00",
-  "downloadedRows": 5337,
-  "parsedRecords": 18455,
+  "excluded": [
+    {
+      "source": "DroneLedger",
+      "id": "magic-seas-drone-boats-red-sea-2025-07-06",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "cordelia-moon-drone-boat-red-sea-2024-10-01",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "chios-lion-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "bentley-i-drone-boat-red-sea-2024-07-15",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    },
+    {
+      "source": "DroneLedger",
+      "id": "tutor-drone-boat-red-sea-2024-06-12",
+      "reason": "Surface-vessel event, no aerial drone identified in summary"
+    }
+  ],
+  "completedAt": "2026-12-26T05:41:21.520930+00:00",
+  "downloadedRows": 6350,
+  "parsedRecords": 19463,
   "duplicateCount": 0,
-  "newRecords": 0,
-  "totalRecords": 19486,
+  "newRecords": 3,
+  "totalRecords": 19489,
   "countryCodes": [
     "AE",
     "AF",
@@ -160,8 +194,8 @@
     "2026"
   ],
   "recordKinds": {
-    "event": 14524,
-    "aggregate": 4835,
-    "report": 127
+    "report": 128,
+    "event": 14526,
+    "aggregate": 4835
   }
 }
