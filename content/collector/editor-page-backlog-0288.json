@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-27T16:02:57.032946+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-27T16:09:20.881Z",
+  "generated": "2026-12-27T16:59:46.261Z",
   "cohort": "backlog",
   "page": 288,
-  "pages": 2447,
+  "pages": 2449,
   "queue": [
-    {
-      "id": "c3c6c96a74d92a054b0ecb24",
-      "title": "Colombian president says he survived an attempted drone attack - The Washington Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNXJQaWczS2NBcS1kaE91ckNIQ2JhUWFMT2ZrNkQ2bnNXM2hqYnkwVlp3U09jdVdXQkJPcVY1VWZrOXI2X0dKZWtaX28wUS05U0c3SGp2MUMzalJwYW1JZ3ZQaFlVZEpKUGw5NlV6VnEzRnYwZkZadmhya2ZyM09sR0otaS1xekYwVzlMblh3M1F2ZHhhcThxVV9uMWtGQWNYT0FRUFVxNE9Wb1ZGWTV1bTRscjJWa09ySXRLUTlhTnlIZw?oc=5",
-      "source": "The Washington Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNXJQaWczS2NBcS1kaE91ckNIQ2JhUWFMT2ZrNkQ2bnNXM2hqYnkwVlp3U09jdVdXQkJPcVY1VWZrOXI2X0dKZWtaX28wUS05U0c3SGp2MUMzalJwYW1JZ3ZQaFlVZEpKUGw5NlV6VnEzRnYwZkZadmhya2ZyM09sR0otaS1xekYwVzlMblh3M1F2ZHhhcThxVV9uMWtGQWNYT0FRUFVxNE9Wb1ZGWTV1bTRscjJWa09ySXRLUTlhTnlIZw?oc=5"
-      },
-      "published": "2026-12-09T23:06:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ]
-    },
     {
       "id": "f9bc426612323bbbfe2ab4c7",
       "title": "Colombian president says he was targeted in drone attack that killed one person - Yahoo News UK",
@@ -1024,6 +982,48 @@
       "signals": [
         "violent-incident",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "5c4bda4f4380cc6fd5bb8c63",
+      "title": "Rising attacks outside Hormuz heap pressure on Gulf oil and gas - Jefferson City News Tribune",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUNMRlUzdUtqdmQtaWhjOGI2TVF0TlJEWmN5aWt0cy00UDltMHZWNkpUSHEyLXp6Mmp4RktSNTc1dG1zdVBuN1NYZU5TNnVsZHBTaTNEczVKVXdvMGFQUDYxdkhmMDNUNWh6Z0dqQVlYUkJSRVNFeWs4YV9vTEpGOTNzZGRIazlfM1dzSUZOOE5rMEc0RTI4?oc=5",
+      "source": "Jefferson City News Tribune",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUNMRlUzdUtqdmQtaWhjOGI2TVF0TlJEWmN5aWt0cy00UDltMHZWNkpUSHEyLXp6Mmp4RktSNTc1dG1zdVBuN1NYZU5TNnVsZHBTaTNEczVKVXdvMGFQUDYxdkhmMDNUNWh6Z0dqQVlYUkJSRVNFeWs4YV9vTEpGOTNzZGRIazlfM1dzSUZOOE5rMEc0RTI4?oc=5"
+      },
+      "published": "2026-12-09T10:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
       ]
     }
   ]
