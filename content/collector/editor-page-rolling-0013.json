@@ -3,53 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-27T01:23:49.194611+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-27T01:28:56.558Z",
+  "generated": "2026-12-27T02:51:22.823Z",
   "cohort": "rolling",
   "page": 13,
-  "pages": 135,
+  "pages": 133,
   "queue": [
-    {
-      "id": "703eb4a5aebc924f12ecbe8e",
-      "title": "Tanker attacks off Basra threaten Iraq's oil exports - energynews.pro",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WNzl2YzBEbk1UNHZaWHRRZmk0RjBWT1VWV1ByWHdIMEJLYk00c2lBd2NaaTd4bnZrWDdKekRJQlY5b01YZ0tLUHl6NmR5RzVzNXR2cTJ1OHBIWEdxMDNyRUZkeEJiXzBiRnV0MVhPejZtS0xlUFZFVmNGZlR3S0k?oc=5",
-      "source": "energynews.pro",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WNzl2YzBEbk1UNHZaWHRRZmk0RjBWT1VWV1ByWHdIMEJLYk00c2lBd2NaaTd4bnZrWDdKekRJQlY5b01YZ0tLUHl6NmR5RzVzNXR2cTJ1OHBIWEdxMDNyRUZkeEJiXzBiRnV0MVhPejZtS0xlUFZFVmNGZlR3S0k?oc=5"
-      },
-      "published": "2026-12-24T09:03:53.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 50,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 14.633240300925927,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ]
-    },
     {
       "id": "69b3a965afc0d95848142945",
       "title": "Iraq Dispatches Delegation to Iran Following Attacks on Oil Tankers - Global Arab Network",
@@ -83,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.627846782407406,
+        "timeliness": 14.51291872685185,
         "focus": 0,
         "sourceReliability": null
       },
@@ -125,7 +83,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.621874560185184,
+        "timeliness": 14.506946504629628,
         "focus": 0,
         "sourceReliability": null
       },
@@ -167,7 +125,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.619976412037037,
+        "timeliness": 14.505048356481481,
         "focus": 10,
         "sourceReliability": null
       },
@@ -202,6 +160,89 @@
       ]
     },
     {
+      "id": "891a711b881eea1accb097f0",
+      "title": "Pakistan shrugs off Afghan Taliban's 'hilarious' claims of airstrikes in North Waziristan",
+      "discoveryUrl": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-airstrikes-in-north-waziristan",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-airstrikes-in-north-waziristan",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-24T08:45:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 14.49243261574074,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "16416b060dc65b4fc67c380d",
+      "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
+      "discoveryUrl": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
+      "source": "DAWN",
+      "sourceResolution": {
+        "url": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-24T08:27:15.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 6,
+        "domain": "www.dawn.com",
+        "discoveryDomain": "www.dawn.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 14.46743261574074,
+        "focus": 0,
+        "sourceReliability": 6
+      },
+      "signals": [
+        "operational-disruption"
+      ],
+      "crossLanguageReviewIds": [
+        "03747555364678929970a64a"
+      ]
+    },
+    {
       "id": "d27a33f5d855fa4f24c37a68",
       "title": "Three oil tankers attacked off Basra port as Iraq is caught in regional tensions - The Arab Weekly",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjBUTzJpMWtWWEVEUFNldHVERU1JTnA2dk5JMk1mNEFEVkQ4V241RWlUSEJiRjZ0aFh1dVJIbm1kek5fcWpPa0FiQkExbFE0TzQ4YVBBMXN3Uk9IMW9BQWZtNFpITk83dzRqY1JTTkdadkdFUGxOdWtuNmNzYXdVYi1keHUzdkxNMWhzalVQRnNXWGc5RXppeQ?oc=5",
@@ -215,7 +256,7 @@
       "published": "2026-12-24T08:11:20.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -234,7 +275,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.560254189814813,
+        "timeliness": 14.445326134259258,
         "focus": 0,
         "sourceReliability": null
       },
@@ -257,7 +298,7 @@
       "published": "2026-12-24T08:10:05.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -276,7 +317,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.558518078703703,
+        "timeliness": 14.443590023148147,
         "focus": 10,
         "sourceReliability": null
       },
@@ -363,7 +404,7 @@
       "published": "2026-12-24T07:45:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 49,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -382,7 +423,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.523680115740742,
+        "timeliness": 14.408752060185186,
         "focus": 10,
         "sourceReliability": null
       },
@@ -430,7 +471,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.440439375,
+        "timeliness": 14.325511319444445,
         "focus": 10,
         "sourceReliability": null
       },
@@ -472,7 +513,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.414814374999999,
+        "timeliness": 14.299886319444443,
         "focus": 0,
         "sourceReliability": null
       },
@@ -514,7 +555,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.407592152777777,
+        "timeliness": 14.292664097222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -556,7 +597,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.345902337962961,
+        "timeliness": 14.230974282407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -604,7 +645,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.333240300925926,
+        "timeliness": 14.21831224537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -652,7 +693,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.333240300925926,
+        "timeliness": 14.21831224537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -700,7 +741,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.327638449074072,
+        "timeliness": 14.212710393518517,
         "focus": 0,
         "sourceReliability": null
       },
@@ -742,7 +783,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.312383819444445,
+        "timeliness": 14.19745576388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -784,7 +825,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.279235671296295,
+        "timeliness": 14.16430761574074,
         "focus": 10,
         "sourceReliability": null
       },
@@ -830,7 +871,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.269212523148148,
+        "timeliness": 14.154284467592593,
         "focus": 0,
         "sourceReliability": null
       },
@@ -872,7 +913,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.245902337962963,
+        "timeliness": 14.130974282407408,
         "focus": 10,
         "sourceReliability": null
       },
@@ -914,61 +955,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 14.19868011574074,
+        "timeliness": 14.083752060185184,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "3c5f697cf6a592a5494eebcd",
-      "title": "[新闻直播间]也门 萨那遭多架无人机袭击 报道员探访现场 - CCTV节目官网",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TDlhc0hUem1wc1VjSndvLWt5UWhpMzBuZTFJQzBQajYtQVRBZmxOeFFZWXVTbm1Nek9oR3pQT2loSWhVQXpaUlFndDhVR3BQUXJ4ZVJNYVZsa2Y5TjUzWDRiWXRvOEhoLS1qbXFvV2R6bFBhbVE?oc=5",
-      "source": "CCTV节目官网",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TDlhc0hUem1wc1VjSndvLWt5UWhpMzBuZTFJQzBQajYtQVRBZmxOeFFZWXVTbm1Nek9oR3pQT2loSWhVQXpaUlFndDhVR3BQUXJ4ZVJNYVZsa2Y5TjUzWDRiWXRvOEhoLS1qbXFvV2R6bFBhbVE?oc=5"
-      },
-      "published": "2026-12-24T03:47:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 14.193124560185186,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
-      ],
-      "possibleDuplicateIds": [
-        "ae6deec5b1d355c731d16e1a",
-        "3e6a251e0461de44d2a73460",
-        "2ef34a36d97236fde3be4886",
-        "ffdd622d7a89e465382b4c98"
       ]
     }
   ]
