@@ -11,7 +11,7 @@ for(let i=1;i<=48;i++){
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
   const renderer=await fetch(base+'/assets/heat-course.mjs?certificate-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.text());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-22.7'&&renderer.includes('initCertificate');
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-27.1'&&renderer.includes('initCertificate');
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -62,6 +62,19 @@ try{
   await desktop.locator('#heat-guided-reset').click();
  }
  console.log('HEAT_ALL_GUIDED_MODULES_PASS');
+ for(const lang of ['zh','en']){
+  const course=await fetch(base+'/content/training-'+lang+'.json').then(r=>r.json());
+  for(const m of course.modules.filter(m=>m.lessons?.some(l=>l.fieldLesson))){
+   await desktop.goto(base+'/training/'+lang+'/'+m.slug+'/',{waitUntil:'domcontentloaded',timeout:60000});await desktop.locator('.heat-field-lesson').first().waitFor();
+   for(const l of m.lessons.filter(l=>l.fieldLesson)){
+    const section=desktop.locator('[data-field-lesson="'+l.id+'"]');await section.scrollIntoViewIfNeeded();await section.locator('img').evaluate(i=>i.decode());
+    await section.locator('[data-field-choice="1"]').click();assert.equal(await section.locator('.heat-field-feedback').innerText(),l.fieldLesson.check.options[1].feedback);
+    await section.locator('[data-field-choice="0"]').click();assert.equal(await section.locator('.heat-field-feedback').innerText(),l.fieldLesson.check.options[0].feedback);
+   }
+  }
+ }
+ console.log('HEAT_URBAN_APPLICATIONS_LIVE_PASS');
+
  // Each activity type works on the deployed site and keeps its state across language changes.
  await desktop.goto(base+'/training/zh/05/',{waitUntil:'domcontentloaded',timeout:60000});
  await desktop.locator('#heat-activity-reset').waitFor();await desktop.locator('#heat-activity-reset').click();
@@ -121,6 +134,13 @@ try{
  assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Certificate fits mobile');
  await phone.locator('#heat-certificate-name').fill('张安');assert.equal(await phone.locator('#heat-certificate-output').isVisible(),false);await phone.locator('#heat-certificate-form button').click();await phone.locator('[data-certificate-download="pdf"]').waitFor();
  console.log('HEAT_AUTO_CERTIFICATE_MOBILE_PASS');
+ for(const slug of ['01','02','03','05','06','10']){
+  await phone.goto(base+'/training/zh/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});await phone.locator('.heat-field-lesson').first().waitFor();
+  for(const section of await phone.locator('.heat-field-lesson').all()){await section.scrollIntoViewIfNeeded();await section.locator('img').evaluate(i=>i.decode());await section.locator('[data-field-choice="0"]').click();assert.ok(await section.locator('.heat-field-feedback').isVisible());}
+  assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Urban diagrams fit mobile '+slug);
+ }
+ console.log('HEAT_URBAN_MOBILE_PASS');
+
  for(const lang of ['zh','en'])for(const slug of ['01','02','05','08','09','11']){
   await phone.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});
   await phone.locator('#heat-guided').waitFor();

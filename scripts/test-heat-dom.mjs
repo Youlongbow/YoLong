@@ -185,5 +185,19 @@ assert.equal(certificateName('  张安  Alex  '),'张安 Alex');assert.equal(res
 const pdf=certificatePdf(new Uint8Array([255,216,255,217]));const ascii=new TextDecoder().decode(pdf);assert.ok(ascii.startsWith('%PDF-1.4'));assert.ok(ascii.includes('/MediaBox [0 0 841.89 595.28]'));
 const xref=Number(ascii.match(/startxref\n(\d+)/)[1]);assert.equal(new TextDecoder().decode(pdf.slice(xref,xref+4)),'xref');
 console.log('HEAT_CERTIFICATE_DOM_PASS: bilingual automatic generation, valid names, escaped SVG, Raven Long signature, persistent date and number, eligibility and PDF byte offsets.');
+// Illustrated applications explain the decision and preserve a choice across languages.
+let fieldSaved={};
+for(const module of zh.modules)for(const lesson of module.lessons||[]){
+ if(!lesson.fieldLesson)continue;w=mount(zh,module.slug,'',fieldSaved);
+ const selector='[data-field-lesson="'+lesson.id+'"]',section=document.querySelector(selector);assert.ok(section.closest('details').open);assert.ok(section.querySelector('img').alt);
+ section.querySelector('[data-field-choice="1"]').click();assert.equal(section.querySelector('.heat-field-feedback').textContent,lesson.fieldLesson.check.options[1].feedback);
+ fieldSaved=snapshot();w=mount(en,module.slug,'',fieldSaved);const el=document.querySelector(selector),english=en.modules.find(m=>m.slug===module.slug).lessons.find(l=>l.id===lesson.id).fieldLesson;
+ assert.equal(el.querySelector('[data-field-choice="1"]').getAttribute('aria-pressed'),'true');assert.equal(el.querySelector('.heat-field-feedback').textContent,english.check.options[1].feedback);
+ el.querySelector('[data-field-choice="0"]').click();assert.equal(el.querySelector('.heat-field-feedback').textContent,english.check.options[0].feedback);
+ el.querySelector('.heat-field-reset').click();assert.ok(el.querySelector('.heat-field-feedback').hidden);assert.equal(el.querySelectorAll('[aria-pressed="true"]').length,0);
+ el.closest('details').open=false;document.querySelector('.heat-field-nav a[href="#skill-'+lesson.id.replace('.','-')+'"]').click();assert.ok(el.closest('details').open);
+}
+for(const data of [zh,en]){w=mount(data);assert.equal(document.querySelectorAll('.heat-learning-focus a').length,5)}
+console.log('HEAT_URBAN_DOM_PASS: 9 expanded diagrams, specific feedback, bilingual persistence, reset, navigation and overview discovery.');
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');

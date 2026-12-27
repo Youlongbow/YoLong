@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,gradeQuestions,shuffle,restoreAttempt,restoreGuided,renderHeat} from '../assets/heat-course.mjs';
 const courses=['zh','en'].map(lang=>JSON.parse(readFileSync('content/training-'+lang+'.json','utf8')));
 for(const c of courses){
- assert.equal(c.version,'2026-12-22.7');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
+ assert.equal(c.version,'2026-12-27.1');assert.equal(c.modules.length,11);assert.equal(c.modules.flatMap(m=>m.lessons||[]).length,80);
  assert.equal(c.questions.length,200);assert.equal(new Set(c.questions.map(q=>q.id)).size,200);
  assert.equal(new Set(c.questions.map(q=>q.prompt)).size,200,'No duplicate question stems');
  const lessons=new Set(c.modules.flatMap(m=>(m.lessons||[]).map(l=>l.id)));
@@ -65,7 +65,7 @@ for(const c of courses){
 // Activity graphs are finite, complete and bilingual; decision paths cannot restore arbitrary node IDs.
 const {restoreActivity}=await import('../assets/heat-course.mjs');
 for(const c of courses){
- assert.equal(c.questionBankVersion,'2026-12-22.5');
+ assert.equal(c.questionBankVersion,'2026-12-27.1');
  assert.deepEqual(c.modules.reduce((r,m)=>(r[m.activity.type]=(r[m.activity.type]||0)+1,r),{}),{branch:3,classify:6,select:2});
  for(const m of c.modules){const a=m.activity;assert.ok(a.title&&a.intro&&a.lessonId);assert.ok(c.modules.flatMap(m=>m.lessons||[]).some(l=>l.id===a.lessonId));
   if(a.type==='branch'){
@@ -84,3 +84,11 @@ assert.deepEqual(courses[0].modules.map(m=>activityShape(m.activity)),courses[1]
 console.log('HEAT_ACTIVITY_CONTENT_PASS: 3 finite branching cases, 6 classifications, 2 selections; bilingual graphs, valid references and stored state checked.');
 
 for(const c of courses){assert.equal(new Set(c.modules.map(m=>m.sceneImage.src)).size,11);for(const m of c.modules){assert.ok(m.sceneImage.title&&m.sceneImage.alt&&m.sceneImage.caption&&m.sceneImage.notice);assert.equal(m.sceneImage.points.length,3);assert.ok(readFileSync('.'+m.sceneImage.src).length>1000);}}
+
+for(const c of courses){
+ const illustrated=c.modules.flatMap(m=>m.lessons||[]).filter(l=>l.fieldLesson);assert.equal(illustrated.length,9);
+ for(const l of illustrated){const f=l.fieldLesson;assert.ok(f.title&&f.diagram.alt&&f.diagram.caption);assert.equal(f.steps.length,3);assert.equal(f.check.options.length,3);assert.ok(f.check.options.every(o=>o.text&&o.feedback));assert.ok(Number.isInteger(f.check.answer)&&f.check.options[f.check.answer]);const svg=readFileSync('.'+f.diagram.src,'utf8');assert.ok(svg.includes('<svg')&&svg.includes('<title')&&svg.includes('<desc'));assert.ok(!/<script\b|<foreignObject\b|https?:/.test(svg.replace('http://www.w3.org/2000/svg','')));}
+ assert.ok(!/UF PRO|UFpro|Kevin Estela|Luka Zoren/.test(JSON.stringify(c.modules)));
+}
+assert.deepEqual(courses[0].modules.flatMap(m=>m.lessons||[]).filter(l=>l.fieldLesson).map(l=>[l.id,l.fieldLesson.check.answer,l.fieldLesson.check.options.length]),courses[1].modules.flatMap(m=>m.lessons||[]).filter(l=>l.fieldLesson).map(l=>[l.id,l.fieldLesson.check.answer,l.fieldLesson.check.options.length]));
+console.log('HEAT_URBAN_CONTENT_PASS: 9 bilingual illustrated applications, safe SVGs, matching feedback and curriculum placement.');
