@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "52134061726",
+  "collectionRunId": "52167758538",
   "trialId": null,
-  "collectionObservedAt": "2026-12-27T16:02:57.032946+00:00",
+  "collectionObservedAt": "2026-12-27T20:38:52.248567+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-27T16:59:46.261Z",
+  "generated": "2026-12-27T20:45:07.405Z",
   "cohort": "recent",
   "page": 1,
-  "pages": 42,
+  "pages": 47,
   "queue": [
     {
       "id": "504f3cc49878efd09d4f025f",
@@ -41,13 +41,55 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 18.854973703703703,
+        "timeliness": 18.541672777777777,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "personnel-security",
         "chinese-interest"
+      ]
+    },
+    {
+      "id": "1550286db19aa59a4b7a29d5",
+      "title": "Suspected Russian Sabotage in Europe: A Campaign Against Ukraine’s Support Network? - EU Today",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmZaOWppNGNmRFJpMkNfUXY3WGRoODR2ZVp1S1NXTy1oNDRMbTB5RHU5M1FrTmZJODJNUjh2NHpmTmpnQlg1cXZFUkZmS3JiUjJSSWtzYi0zMmQ4X3paMzU3NnMyR2k3NkIyX1BzVkRPWDNYTWwyMW9OUFgyMFpYeDlfRHhqby1ZWHNPcw?oc=5",
+      "source": "EU Today",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmZaOWppNGNmRFJpMkNfUXY3WGRoODR2ZVp1S1NXTy1oNDRMbTB5RHU5M1FrTmZJODJNUjh2NHpmTmpnQlg1cXZFUkZmS3JiUjJSSWtzYi0zMmQ4X3paMzU3NnMyR2k3NkIyX1BzVkRPWDNYTWwyMW9OUFgyMFpYeDlfRHhqby1ZWHNPcw?oc=5"
+      },
+      "published": "2026-12-27T20:17:40.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 25,
+        "timeliness": 19.96306166666667,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "operational-disruption"
       ]
     },
     {
@@ -83,7 +125,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 19.387844074074074,
+        "timeliness": 19.074543148148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -124,7 +166,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.933793148148148,
+        "timeliness": 18.62049222222222,
         "focus": 0,
         "sourceReliability": null
       },
@@ -147,7 +189,7 @@
       "published": "2026-12-26T23:14:20.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 74,
+      "score": 73,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -166,7 +208,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 18.521732962962965,
+        "timeliness": 18.20843203703704,
         "focus": 0,
         "sourceReliability": null
       },
@@ -190,7 +232,7 @@
       "published": "2026-12-27T13:58:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 70,
+      "score": 69,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -209,7 +251,99 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.74904777777778,
+        "timeliness": 19.435746851851853,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "f02b739397e4af1a22aa4efe"
+      ]
+    },
+    {
+      "id": "f02b739397e4af1a22aa4efe",
+      "title": "One killed and two injured in Russian drone strike on residential building in Kyiv - Yahoo",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXY1Z2pibjNsa1FDZ0tGNXpqR20wTUlOSXFPRTQxbUNjcWc5eUR4SGRQQnpDSW9NR3dBeVA5MkJxejZVT0ZrNFExcDctV0dJODUzanpkZG1XX0VHWTZYcFJzX29UbXZzbFkzNEs2Y0NPUFZtb1d4NzRNTURJUE9heDZUajlYYVd2VTh3cmx1TkQ?oc=5",
+      "source": "Yahoo",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXY1Z2pibjNsa1FDZ0tGNXpqR20wTUlOSXFPRTQxbUNjcWc5eUR4SGRQQnpDSW9NR3dBeVA5MkJxejZVT0ZrNFExcDctV0dJODUzanpkZG1XX0VHWTZYcFJzX29UbXZzbFkzNEs2Y0NPUFZtb1d4NzRNTURJUE9heDZUajlYYVd2VTh3cmx1TkQ?oc=5"
+      },
+      "published": "2026-12-27T13:58:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 69,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.435746851851853,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "cc216f35cfe62e84607593cb"
+      ]
+    },
+    {
+      "id": "a1642522b8f364797916ba5d",
+      "title": "Woman killed and 26 injured in Russian drone strike on five-storey apartment building in Kremenchuk - Українська правда",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MQVNfeTFBbUpNX3FxN0RKTUZDMlZ6Yko4emtxemZWWlZGYVhFSk1KLUgyMEtWWGx4VkNzVEFnQUVMY2REV2xva0Itb29yc2VVUVRlTkthLU5HdXcxeTRGVjRmUkzSAXBBVV95cUxPUl9UN01ITmM2OWs5RmVmUVMyQWpQSU5FZFNULVB2ZW13UmNOQXcyVDZ4YnZJR1ppc09ZX2dfeExtTVJ0WnVhb05qVElUUEFYUTV6cEZJbUFyT2hWV0tGVURUZVJSZlViUlQwdGk3T1hs?oc=5",
+      "source": "Українська правда",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MQVNfeTFBbUpNX3FxN0RKTUZDMlZ6Yko4emtxemZWWlZGYVhFSk1KLUgyMEtWWGx4VkNzVEFnQUVMY2REV2xva0Itb29yc2VVUVRlTkthLU5HdXcxeTRGVjRmUkzSAXBBVV95cUxPUl9UN01ITmM2OWs5RmVmUVMyQWpQSU5FZFNULVB2ZW13UmNOQXcyVDZ4YnZJR1ppc09ZX2dfeExtTVJ0WnVhb05qVElUUEFYUTV6cEZJbUFyT2hWV0tGVURUZVJSZlViUlQwdGk3T1hs?oc=5"
+      },
+      "published": "2026-12-27T13:40:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 69,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.41074685185185,
         "focus": 10,
         "sourceReliability": null
       },
@@ -252,7 +386,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.88136259259259,
+        "timeliness": 18.568061666666665,
         "focus": 10,
         "sourceReliability": null
       },
@@ -276,55 +410,6 @@
       "published": "2026-12-27T00:36:59.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 69,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 18.63652462962963,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "63b1e89dd0d08900cbda9e03",
-        "67bb2b4a86137f014c68503d",
-        "b2d5fbdb54c0f9c943889111",
-        "2bdd80841d1e3558e3610322"
-      ]
-    },
-    {
-      "id": "c1933d1909e4a849780933ee",
-      "title": "Seven Killed, 60 Wounded in Houthi Drone Strike on School in Yemen’s Taiz, Govt Says - ASHARQ AL-AWSAT English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1vempfWEhJS0twRC0yUGU1LVlON3pNSDJsNHpYeW9RWkxtUlhVYzNpaWVSVFc1QnYwRndRdDZyOWJzMEFFYU1ha2h1QUJRX0hXdzJXR1NpU3R4aTdNcnRTV2VBaldGa3pfUVBvTkpfSFZfOVJHSkpnMnZkTDg0RU9MMU4taXdxejJYcTNMejktWVBvdE5UdUZDV2JUaHlWeE5iSzlsMmVZTmJyZ1g3NlVlZDRfb0tBeGVETUh3bXR4SV8xSnc?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1vempfWEhJS0twRC0yUGU1LVlON3pNSDJsNHpYeW9RWkxtUlhVYzNpaWVSVFc1QnYwRndRdDZyOWJzMEFFYU1ha2h1QUJRX0hXdzJXR1NpU3R4aTdNcnRTV2VBaldGa3pfUVBvTkpfSFZfOVJHSkpnMnZkTDg0RU9MMU4taXdxejJYcTNMejktWVBvdE5UdUZDV2JUaHlWeE5iSzlsMmVZTmJyZ1g3NlVlZDRfb0tBeGVETUh3bXR4SV8xSnc?oc=5"
-      },
-      "published": "2026-12-26T17:35:49.000Z",
-      "query": "global-127",
-      "aliasIds": [],
       "score": 68,
       "priority": "P1",
       "priorityOverride": false,
@@ -344,7 +429,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 18.051570925925926,
+        "timeliness": 18.323223703703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -352,6 +437,12 @@
         "violent-incident",
         "operational-disruption",
         "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "63b1e89dd0d08900cbda9e03",
+        "67bb2b4a86137f014c68503d",
+        "b2d5fbdb54c0f9c943889111",
+        "2bdd80841d1e3558e3610322"
       ]
     },
     {
@@ -368,7 +459,7 @@
       "published": "2026-12-27T11:05:57.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 65,
+      "score": 64,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -387,7 +478,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 19.510089444444443,
+        "timeliness": 19.196788518518517,
         "focus": 10,
         "sourceReliability": null
       },
@@ -398,20 +489,20 @@
       ]
     },
     {
-      "id": "4d9953cee924ee8095759c6e",
-      "title": "Russia attacks Ukraine’s Danube port city, Ukraine launches drones towards Moscow - DD News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUkNaRVVqV2xwd3dFS2JzRmtHejdkclRXWVFpbnNvN3hFTlZOTFRmZkpKYVdLU2xpVXBkbmpTSzFuSzZoZEptaXkySFdsRE9xSmFtZWpyZnhTc1otZnhIV2lEWTduNlh2Rk1yazZ2T3htNVVGX2tNeExmQThZUlgtOWdseEI0Nng2ODdDb3NSQkJ3RW5FcDVoVFNzYWl6SS1HZ0U0Y2hWTWo?oc=5",
-      "source": "DD News",
+      "id": "99c27d2425ea434a85b8a64f",
+      "title": "Russian drone strikes high-rise in Kyiv, child among injured - RBC-Ukraine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSllsaVhHMW13aEdyU282bzhOTDQyaEZIalAxLUlLQXN5YXRReTZfYmYySW5MTTVSaUdtWkdCVTVZSV9pNUVsWXBZdC1DSUNEcUx0OUllYlhaT2U5Zk9FMDV0QWtTWFhHX3QtMEdCMEhJUWd3OXRBZDAyaEdpQkZDTVNmRFBqeTY0UDVncGpvVm1SVTVlNFhHXw?oc=5",
+      "source": "RBC-Ukraine",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUkNaRVVqV2xwd3dFS2JzRmtHejdkclRXWVFpbnNvN3hFTlZOTFRmZkpKYVdLU2xpVXBkbmpTSzFuSzZoZEptaXkySFdsRE9xSmFtZWpyZnhTc1otZnhIV2lEWTduNlh2Rk1yazZ2T3htNVVGX2tNeExmQThZUlgtOWdseEI0Nng2ODdDb3NSQkJ3RW5FcDVoVFNzYWl6SS1HZ0U0Y2hWTWo?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSllsaVhHMW13aEdyU282bzhOTDQyaEZIalAxLUlLQXN5YXRReTZfYmYySW5MTTVSaUdtWkdCVTVZSV9pNUVsWXBZdC1DSUNEcUx0OUllYlhaT2U5Zk9FMDV0QWtTWFhHX3QtMEdCMEhJUWd3OXRBZDAyaEdpQkZDTVNmRFBqeTY0UDVncGpvVm1SVTVlNFhHXw?oc=5"
       },
-      "published": "2026-12-26T19:11:53.000Z",
+      "published": "2026-12-27T19:45:02.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 63,
+      "score": 60,
       "priority": "P1",
       "priorityOverride": false,
       "cohort": "recent",
@@ -428,35 +519,269 @@
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 18.184996851851853,
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.917737592592594,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
-        "violent-incident",
-        "industry",
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ac3c54847e47d50741dce23c",
+      "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions - The Straits Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndVY2Q0c1dFVmR0bVdjYUs2bkIzYlZ4dl9Qd002TEh3TjJCb2cwSnpKanFleDlMbU1nZEprTF8wWWZrdEdGbTd0VGpZQk4xT3U4NHFya1gzRDZkN2ViRDg5Rk5jVlJLVzNreHZJUDRuQ0xwOGxhNEZWa0tjY2FuSHRRSHlsVU94cVJyazNZM21vMDNwTkNmMnNweVl3S195cWtOMHM5WnhxMnI5dWxQdXBQM3FrdWZ0?oc=5",
+      "source": "The Straits Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndVY2Q0c1dFVmR0bVdjYUs2bkIzYlZ4dl9Qd002TEh3TjJCb2cwSnpKanFleDlMbU1nZEprTF8wWWZrdEdGbTd0VGpZQk4xT3U4NHFya1gzRDZkN2ViRDg5Rk5jVlJLVzNreHZJUDRuQ0xwOGxhNEZWa0tjY2FuSHRRSHlsVU94cVJyazNZM21vMDNwTkNmMnNweVl3S195cWtOMHM5WnhxMnI5dWxQdXBQM3FrdWZ0?oc=5"
+      },
+      "published": "2026-12-27T19:28:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.894080185185185,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "5dd06dc870dae8ad75839781",
+      "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions - Reuters",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+      "source": "Reuters",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5"
+      },
+      "published": "2026-12-27T19:27:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.89338574074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "1eee4f4ea7955b6e28b71b63",
+      "title": "Fire extinguished in Kyiv high-rise after Russian drone strike - Ukrinform",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSlduZWtseE9YS0xtbkYtcFYyVW9VVkZwR1NRMjNyVUJaVE1MelIzS09PdWJLVEhkZzNHS0ItR3dia2RYVzlnRnZ3WGhITG5rdW93ZlA5VlQxZ0lJcXZNRWwtQlJOMzA0LVRpQTA0d0FDNVJuaEZkNGVZYUlaSUpwTExEWnRGWnpxQTBaSjhFNzFTVW9QRXlDX0VERHRDbjRrNzh4aGFuZjVqN0ZoSFREVNIBtgFBVV95cUxOdzlqemdreVUwU0tyZTRuMFpwYnVlaFF6d3BCVVlkajh2OFpwRnR3empYanEzYnlzQ0tfQkZGUEktdHBCemRyS19GWjdyMW1pR2VBckZvV2ZBLUVSeURCeXJPTU05cTZqYlYydkRFWGFzb0FvY3RKRW15eUUtZGhONGFoUWFRWFUwTks5WndpbWdob0puNW5pRjBKNFNodUpab3ZuZ2dRUGtzZ0RMZ2RqUTVtSkFaQQ?oc=5",
+      "source": "Ukrinform",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSlduZWtseE9YS0xtbkYtcFYyVW9VVkZwR1NRMjNyVUJaVE1MelIzS09PdWJLVEhkZzNHS0ItR3dia2RYVzlnRnZ3WGhITG5rdW93ZlA5VlQxZ0lJcXZNRWwtQlJOMzA0LVRpQTA0d0FDNVJuaEZkNGVZYUlaSUpwTExEWnRGWnpxQTBaSjhFNzFTVW9QRXlDX0VERHRDbjRrNzh4aGFuZjVqN0ZoSFREVNIBtgFBVV95cUxOdzlqemdreVUwU0tyZTRuMFpwYnVlaFF6d3BCVVlkajh2OFpwRnR3empYanEzYnlzQ0tfQkZGUEktdHBCemRyS19GWjdyMW1pR2VBckZvV2ZBLUVSeURCeXJPTU05cTZqYlYydkRFWGFzb0FvY3RKRW15eUUtZGhONGFoUWFRWFUwTks5WndpbWdob0puNW5pRjBKNFNodUpab3ZuZ2dRUGtzZ0RMZ2RqUTVtSkFaQQ?oc=5"
+      },
+      "published": "2026-12-27T19:22:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.885746851851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ],
-      "crossLanguageReviewIds": [
-        "417d6f62f4eb03f209af6d7e",
-        "4cddf2f0f6e7b1e4bc69c76d",
-        "5126b3b16f9a9914b96226a3",
-        "3c11ea492f8e1cfe37b8ac03",
-        "e9cbd83266d7fa8c67ed026e",
-        "8d70b791e9b167253d54946c",
-        "e30c8498b3a2e042ffce0604",
-        "650d1b25eb60a209ddfc3b23",
-        "77ac72f630e0ddb3af554827",
-        "537dfa598b98b50b8a3dcc56",
-        "969bff311555821164e625d3",
-        "b2b6cd4c1bd30d3324e85042",
-        "58b5760191fb495207861123",
-        "62c6ecdd329da39c7325d5cf",
-        "a7cd001bf9946b33e3e0f1b5",
-        "567116c5246b03d2a926adce",
-        "2940ccb6c06004c847b0db01"
+      "similarHeadlineIds": [
+        "b87fbc6979ef64f71d67049b"
+      ]
+    },
+    {
+      "id": "dbd9bf6db6051aa884866968",
+      "title": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say - Middle East Eye",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQmhxc3A2empuc1lodEZ6bDdEclZPOUQxNFBVOERCNm9NV2dpY0h3ZGJBM2hlTzZBWXRETlFTTGhfSGZ2VUI1RF9Yckl1TlVaSlRtcDRSbTlFRlFSdDhXQWRfcmtJTzhfYjdIR1dtRUR4c0xsY04yUDI1bzVWbWM1RXBNWExUdGZfTFhzMmJPQTVRTG9OZ0VjV1ZCSnJXdk82NkxTeVN5R3ctc2hPQ3d5WGlXZFZqWFhkaDZMYjJtR2RhbHY3?oc=5",
+      "source": "Middle East Eye",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQmhxc3A2empuc1lodEZ6bDdEclZPOUQxNFBVOERCNm9NV2dpY0h3ZGJBM2hlTzZBWXRETlFTTGhfSGZ2VUI1RF9Yckl1TlVaSlRtcDRSbTlFRlFSdDhXQWRfcmtJTzhfYjdIR1dtRUR4c0xsY04yUDI1bzVWbWM1RXBNWExUdGZfTFhzMmJPQTVRTG9OZ0VjV1ZCSnJXdk82NkxTeVN5R3ctc2hPQ3d5WGlXZFZqWFhkaDZMYjJtR2RhbHY3?oc=5"
+      },
+      "published": "2026-12-27T18:16:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.794080185185184,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "bcf14794cb69c6590ed837dc",
+      "title": "Russian Drone Strike on Kyiv Kills One Person, Injures Four Including 13-Year-Old Child, Number of Injured in Russian Strike on Kremenchuk Rises to 26 - uatv.ua",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVkRuUktNQ1ZxdDlTSnZKd0ZEc3FEZjI1YkxBYWhreS02SUNidTdBUlhQMXQ5MlAzdnc5ekVIbzBfb2ZBQ21DcjBHZFVlVzUwWlNlVFU0empvbEt6SVlqS2ViUE4xcFhKNlBoR3JTSUhGLW9BOWZjdWJHd0pIMldSeVc0d3Fxc0ZpQ0h6M0xleUlldHRHbWlnalZ6M1VQQkUwd3dpOEM1LWVPblpkcnNORVdUcHZZVVpPLXB3R29jQzFFUjVBY0hlYkZRb0RWMXVYRm5nQUw2YVc3akg4WTVtalhNTWFNVndkWGpOdDlTQkR1MG8yYnNrc3BVYmU?oc=5",
+      "source": "uatv.ua",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVkRuUktNQ1ZxdDlTSnZKd0ZEc3FEZjI1YkxBYWhreS02SUNidTdBUlhQMXQ5MlAzdnc5ekVIbzBfb2ZBQ21DcjBHZFVlVzUwWlNlVFU0empvbEt6SVlqS2ViUE4xcFhKNlBoR3JTSUhGLW9BOWZjdWJHd0pIMldSeVc0d3Fxc0ZpQ0h6M0xleUlldHRHbWlnalZ6M1VQQkUwd3dpOEM1LWVPblpkcnNORVdUcHZZVVpPLXB3R29jQzFFUjVBY0hlYkZRb0RWMXVYRm5nQUw2YVc3akg4WTVtalhNTWFNVndkWGpOdDlTQkR1MG8yYnNrc3BVYmU?oc=5"
+      },
+      "published": "2026-12-27T17:23:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.720469074074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "a941cff7f1b4b233e79fd478",
+      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+      "discoveryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+      "source": "ALJAZEERA",
+      "sourceResolution": {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-27T16:17:30.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 60,
+      "priority": "P1",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "unrated",
+        "score": null,
+        "domain": "www.aljazeera.com",
+        "discoveryDomain": "www.aljazeera.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 19.62949685185185,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
       ]
     },
     {
@@ -492,7 +817,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 19.91613111111111,
+        "timeliness": 19.602830185185184,
         "focus": 0,
         "sourceReliability": null
       },
@@ -534,364 +859,13 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 19.886432037037036,
+        "timeliness": 19.57313111111111,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "9e9baa51ef22bbef524f5022",
-      "title": "Caribbean countries enforce US oil blockade of Cuba - Tomorrow's Affairs",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHNNZGdMd25kYmhLM3o1emNiX25sRTh5ZlctSVJfTDBDVV8tQi1YTUdvQm12QWZEc29IZDBLcnAwZnVWcnBnX1Y5bVVkVEVJT1BvZUJQTkhZc3lRUGlYaEk4T052OWoxb3hIa0tqZ0xVbnZOQmxsQm5DUXdyZWkxMjFvM0xlVzA?oc=5",
-      "source": "Tomorrow's Affairs",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHNNZGdMd25kYmhLM3o1emNiX25sRTh5ZlctSVJfTDBDVV8tQi1YTUdvQm12QWZEc29IZDBLcnAwZnVWcnBnX1Y5bVVkVEVJT1BvZUJQTkhZc3lRUGlYaEk4T052OWoxb3hIa0tqZ0xVbnZOQmxsQm5DUXdyZWkxMjFvM0xlVzA?oc=5"
-      },
-      "published": "2026-12-27T13:50:16.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.738307037037035,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "323ea394bedddd49060ed3cc",
-      "title": "Russia strikes business in Lutsk with jet-powered drones, injuring two people - The New Voice of Ukraine",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXJHZmFZQzlvRVU5bHhsLU1pYkN0bHVkQ3E4THF0WGdqUmd0clczUVlxZldwdXI0RDlIVTg4SS1kM0w4aUZkbFkyakZleDYyVmpDU3h4eEhGVFlpLTJ2NlhISnNiV014aGZwalM3RF9jZEpWNkxQOGJ6TS1xZWVzb2h4bnp3SVJHY0thdXZaMVdDTkk5SmV5QWRTMXNzdWwwMzk0RTE2azNNbGtBQzY0WnpQR2zSAbABQVVfeXFMT3I2ZV9WakdLWnVhRUFrRlNvZWNZeWItTC1oV3l6THRJR2duWkJPeW5ieHZtZWtJZ0ZpY283SGF0UkY1MllWVjdnaWVRR0tzTXViVjYyMllJRl9JRlBBMHk1UlllUk1vM21WRUpRSHpqM1I0cC1OV21qRURmZFpEUnJzV21pdFBhTVppUEVTQ3VHYzFrNF94RnM2RVlRUHRmb2F1S2hONUh5VWVJTml2X2o?oc=5",
-      "source": "The New Voice of Ukraine",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXJHZmFZQzlvRVU5bHhsLU1pYkN0bHVkQ3E4THF0WGdqUmd0clczUVlxZldwdXI0RDlIVTg4SS1kM0w4aUZkbFkyakZleDYyVmpDU3h4eEhGVFlpLTJ2NlhISnNiV014aGZwalM3RF9jZEpWNkxQOGJ6TS1xZWVzb2h4bnp3SVJHY0thdXZaMVdDTkk5SmV5QWRTMXNzdWwwMzk0RTE2azNNbGtBQzY0WnpQR2zSAbABQVVfeXFMT3I2ZV9WakdLWnVhRUFrRlNvZWNZeWItTC1oV3l6THRJR2duWkJPeW5ieHZtZWtJZ0ZpY283SGF0UkY1MllWVjdnaWVRR0tzTXViVjYyMllJRl9JRlBBMHk1UlllUk1vM21WRUpRSHpqM1I0cC1OV21qRURmZFpEUnJzV21pdFBhTVppUEVTQ3VHYzFrNF94RnM2RVlRUHRmb2F1S2hONUh5VWVJTml2X2o?oc=5"
-      },
-      "published": "2026-12-27T13:50:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.737936666666666,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "c5a0d544a07982d37f1ca6d3",
-      "title": "🇸🇩Sudan Army AKINCI drone reportedly OBLITERATES an RSF Chinese radar near Kurmuk, Sudan The JY-11B is a truck mounted low altitude 3D radar with a reported range of over 200 km. The strike hit the system in the Blue Nile border area close to Ethio - X",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wbG83Znh4UlZ4dnRhYlRtLXVRWW9KVlNKSkhKYU9RSEE4YlI5Smp1WWlRSU9oNS0wVmhsVVBpdnFzMjZJWmZCejlpWmhmRG8wbUVTQ09xOHZrZ05MbDZnU2Z6VFJVY1N5SnhfQg?oc=5",
-      "source": "X",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wbG83Znh4UlZ4dnRhYlRtLXVRWW9KVlNKSkhKYU9RSEE4YlI5Smp1WWlRSU9oNS0wVmhsVVBpdnFzMjZJWmZCejlpWmhmRG8wbUVTQ09xOHZrZ05MbDZnU2Z6VFJVY1N5SnhfQg?oc=5"
-      },
-      "published": "2026-12-27T13:40:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.724047777777777,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "chinese-interest"
-      ],
-      "crossLanguageReviewIds": [
-        "739349138a6a231ab9b277cc",
-        "e7e130a339325d730e591db4",
-        "f0d6a37a330ef3ccb4f9baad",
-        "01d57adad8fec629b3692b5b",
-        "f1cba81512bac048397c2459"
-      ]
-    },
-    {
-      "id": "40d006e4e10b446693e28492",
-      "title": "Hormuz Tanker Fires: Iran Reports Naval Mine Strikes as Oil Pollution Threatens Marine Life - Dynamite News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmIzZkRuZkxkck5qeEFmVzRIcFZKNFBBaHZKUEdKOFByRHEyZ3M3dXJCSDB1ZTlfREc5YktwT21WRjdPREttNFFPWUh4M0FlOUhuZzlQNkh6OEtSVGpad1hiQjNVWktxeEtMWGN3ckNfRnVKbFdLY25kZ0VYLXJlN2Y5c19qazRCT2doazgxc0xIbnJPWGtGa3dYY0ctb0lw0gGmAUFVX3lxTE9Tdm12MVBVemlOSDRrNUlyRW5VOExvcGNlcVZNQTZBNGJDeHBmRzdnaExSTXpqVnozamtUaWstcldaSDdJV3ZGYUZJZ0hyU2h1clJ5cmtxYTVtZnJneFN4RDBDY0V2U2l0bTd5Y2F2MTd5ZUcyYThtWXItUTZvbEpuNHVyd1Rsb09felBnVExENU5LYjhQZmZsdXlreG5TSEdPN2FpY0E?oc=5",
-      "source": "Dynamite News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmIzZkRuZkxkck5qeEFmVzRIcFZKNFBBaHZKUEdKOFByRHEyZ3M3dXJCSDB1ZTlfREc5YktwT21WRjdPREttNFFPWUh4M0FlOUhuZzlQNkh6OEtSVGpad1hiQjNVWktxeEtMWGN3ckNfRnVKbFdLY25kZ0VYLXJlN2Y5c19qazRCT2doazgxc0xIbnJPWGtGa3dYY0ctb0lw0gGmAUFVX3lxTE9Tdm12MVBVemlOSDRrNUlyRW5VOExvcGNlcVZNQTZBNGJDeHBmRzdnaExSTXpqVnozamtUaWstcldaSDdJV3ZGYUZJZ0hyU2h1clJ5cmtxYTVtZnJneFN4RDBDY0V2U2l0bTd5Y2F2MTd5ZUcyYThtWXItUTZvbEpuNHVyd1Rsb09felBnVExENU5LYjhQZmZsdXlreG5TSEdPN2FpY0E?oc=5"
-      },
-      "published": "2026-12-27T12:22:37.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.616570925925927,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "8ccc1c44983ce5921b2a19f2",
-      "title": "Senator warns of rail and port strikes in 2027 as cabinet gains new powers - Western Standard",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUo3Z1VsRDlDNW5aa3I3emJVOWMzbmQ0UWljeFkzM3V4S1VxX1JpQlU4MURIelBJYXBaNmxOa3FndU4zSGJ2LVptR2hsblhGSU5XeHVtZngzYXRHWFJKR2RIN3pGeEtZblA5QU83MllGQnA5LWRmY1U4a3k1ZTlpeXJLU2w5a1JTc3JOcGFObFJ3WTdWSWR5dllucVdwUjdOcHVUOGhjajNnWktLQThKYWpLOFMzTTcxcWc?oc=5",
-      "source": "Western Standard",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUo3Z1VsRDlDNW5aa3I3emJVOWMzbmQ0UWljeFkzM3V4S1VxX1JpQlU4MURIelBJYXBaNmxOa3FndU4zSGJ2LVptR2hsblhGSU5XeHVtZngzYXRHWFJKR2RIN3pGeEtZblA5QU83MllGQnA5LWRmY1U4a3k1ZTlpeXJLU2w5a1JTc3JOcGFObFJ3WTdWSWR5dllucVdwUjdOcHVUOGhjajNnWktLQThKYWpLOFMzTTcxcWc?oc=5"
-      },
-      "published": "2026-12-27T12:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 19.585158888888888,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "718fefbb042d6e16b2f28fb0",
-      "title": "Russian drone strike destroys local history museum in Ukraine’s Kharkiv region - Hromadske",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkZadEFCbGczekRia3ExMFo5V2JEX3Q0XzNEdXpfbkdHa3JMUUUxTGx5V05QaVBIUDB2bVBIa3dOTVl2VWQtbkFsZVJMUDQxSU4wNWRSMUxuT0R5b080ZDg0MjJqRGVvMnZ5TkFidmpLa1lRWFpkV0FqWDMtLXdNNWJxbDRoTWw4WTVUZGdXT2xlUF9oUkxsRzFHdWJYcXZpUlU0S0o2bXYxUXhzd3lUQTJB0gG3AUFVX3lxTE9TbkZ2OXNXbFpyVUZMRkpfQlBRd3YwdmJKeVExdEducXdtWW1FaFoxZnZMQ3FLNUVpMi1BeFBFV2t6RjZrMlowN1hTNHE5YlcwLXQxZW9mRUNyZlQ2ZUFZRVRwNlJSNXkzRXBPem4teEotaDEwUWlVNWRCTVduelVhMmZmb0RWUTVGOVNJZnRTZVJEblpDZzN5bkhUamNCRzhqVTlEYzRHa2JPX0F6SnR4RlVmazRqOA?oc=5",
-      "source": "Hromadske",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkZadEFCbGczekRia3ExMFo5V2JEX3Q0XzNEdXpfbkdHa3JMUUUxTGx5V05QaVBIUDB2bVBIa3dOTVl2VWQtbkFsZVJMUDQxSU4wNWRSMUxuT0R5b080ZDg0MjJqRGVvMnZ5TkFidmpLa1lRWFpkV0FqWDMtLXdNNWJxbDRoTWw4WTVUZGdXT2xlUF9oUkxsRzFHdWJYcXZpUlU0S0o2bXYxUXhzd3lUQTJB0gG3AUFVX3lxTE9TbkZ2OXNXbFpyVUZMRkpfQlBRd3YwdmJKeVExdEducXdtWW1FaFoxZnZMQ3FLNUVpMi1BeFBFV2t6RjZrMlowN1hTNHE5YlcwLXQxZW9mRUNyZlQ2ZUFZRVRwNlJSNXkzRXBPem4teEotaDEwUWlVNWRCTVduelVhMmZmb0RWUTVGOVNJZnRTZVJEblpDZzN5bkhUamNCRzhqVTlEYzRHa2JPX0F6SnR4RlVmazRqOA?oc=5"
-      },
-      "published": "2026-12-27T11:33:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.54765888888889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "crossLanguageReviewIds": [
-        "e223836d6491962e39744479",
-        "00f903b9f1e5e48bc402cd2a",
-        "e51004141e8b0d0206e7d25f",
-        "9bdb81701f34fc02ab8369f8",
-        "b635a843ec7d35e6d4d47e56",
-        "e0db533a8f4ee25c8008b08f"
-      ]
-    },
-    {
-      "id": "c3d311bf9370aecb90c48a88",
-      "title": "Hormuz Ship Attacks Hit Record as Iraq Group Claims Kuwait Strike - bsinews.id",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zQS1Dc2F3cXhtVjBLT05ZT3h4SVZlYlRFYmE0c2cyb09aWERLbGI4aTFoSXhob2ZEU0VqRnk4U1NPTlo0SzgzQ2NCS2pMN2s2blIySjdZWEdsUWNSVi0tY3FpV1U?oc=5",
-      "source": "bsinews.id",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zQS1Dc2F3cXhtVjBLT05ZT3h4SVZlYlRFYmE0c2cyb09aWERLbGI4aTFoSXhob2ZEU0VqRnk4U1NPTlo0SzgzQ2NCS2pMN2s2blIySjdZWEdsUWNSVi0tY3FpV1U?oc=5"
-      },
-      "published": "2026-12-27T10:13:41.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 19.43749685185185,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "7f0864c26646f93d3634c75f",
-      "title": "Three injured in Russian drone strike on five-storey apartment building in Kremenchuk - Yahoo",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazV4REZhXzhKSjRaamlreXh3RTZ0dXlPREd1VGZwNjFsdnUySmVOdmI4MlNXME52V2VzQjAyaDJ6VTlOM0lZNnJzckpYeWZPWVB2YzRIejUxcktZU0lNTU50endrNFVqdkJQQkFPTlc5TmJxRV9GWUhwbFlVY3FUV09IZWNEbUJfX3d5R3BPWFNBYnZCZFE?oc=5",
-      "source": "Yahoo",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazV4REZhXzhKSjRaamlreXh3RTZ0dXlPREd1VGZwNjFsdnUySmVOdmI4MlNXME52V2VzQjAyaDJ6VTlOM0lZNnJzckpYeWZPWVB2YzRIejUxcktZU0lNTU50endrNFVqdkJQQkFPTlc5TmJxRV9GWUhwbFlVY3FUV09IZWNEbUJfX3d5R3BPWFNBYnZCZFE?oc=5"
-      },
-      "published": "2026-12-27T10:10:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 59,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.432381111111113,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
       ]
     }
   ]

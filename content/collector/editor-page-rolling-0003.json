@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "52134061726",
+  "collectionRunId": "52167758538",
   "trialId": null,
-  "collectionObservedAt": "2026-12-27T16:02:57.032946+00:00",
+  "collectionObservedAt": "2026-12-27T20:38:52.248567+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-27T16:59:46.261Z",
+  "generated": "2026-12-27T20:45:07.405Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 125,
+  "pages": 122,
   "queue": [
     {
       "id": "b6edfc57ae6c584c3a08b79e",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.455992222222221,
+        "timeliness": 15.142691296296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.251825555555556,
+        "timeliness": 14.93852462962963,
         "focus": 10,
         "sourceReliability": null
       },
@@ -127,7 +127,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 15.14027462962963,
+        "timeliness": 14.826973703703704,
         "focus": 10,
         "sourceReliability": null
       },
@@ -151,8 +151,8 @@
       "published": "2026-12-25T02:43:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 60,
-      "priority": "P1",
+      "score": 59,
+      "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
       "relevance": "review",
@@ -170,7 +170,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.812357962962963,
+        "timeliness": 14.499057037037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -178,6 +178,349 @@
         "violent-incident",
         "industry",
         "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "60f4df0c08d694125611fc45",
+      "title": "Drone Strike Kills Three In Gedaref, Medical Source Says: 37 outlets compared - NewsCord",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpzeWZ4ZktSZDhrZkZpNzJjQUJ1aGRqZ0FxcUZrYTB5cUdvYkxWWTUxX1IxYlltTjBoampWMjJwSjZXRUtxeGZVcTdBalpwR3UtR25kOC1Pd3pvbjBOUng2TVFtdVUybnEtRmVhUDllWkE2S0NFLTN5bFM0OGQzeE9Tbzd3Szg1OWVmSnk5NU9ESkYwWTJpbXNBZUdjSk95Q0UzdUtkRHZpamNhRmc?oc=5",
+      "source": "NewsCord",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpzeWZ4ZktSZDhrZkZpNzJjQUJ1aGRqZ0FxcUZrYTB5cUdvYkxWWTUxX1IxYlltTjBoampWMjJwSjZXRUtxeGZVcTdBalpwR3UtR25kOC1Pd3pvbjBOUng2TVFtdVUybnEtRmVhUDllWkE2S0NFLTN5bFM0OGQzeE9Tbzd3Szg1OWVmSnk5NU9ESkYwWTJpbXNBZUdjSk95Q0UzdUtkRHZpamNhRmc?oc=5"
+      },
+      "published": "2026-12-26T20:42:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.997112592592593,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "5b8b3ff8879f822b9ee31a37",
+      "title": "Houthis threaten Saudi ports after air strike hits fuel vessel - Townpress Newspaper",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM0hiY21DUVJQWERrTGUyRTcxZjVwLU5RZUNfUzZBRGN2RkhLaW8tSGphUXIwNjBfZVlQbGF1bEpmWnFNNTY1cHA4NjVOYm5rQnF2T053anBSTDYtZ3VrczJGd2JyZWhKZzV1RnBhMXdZZ19seU0zN2FfY0U5clBHc0QtM0cta25ldTRxVEVGd2Q?oc=5",
+      "source": "Townpress Newspaper",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM0hiY21DUVJQWERrTGUyRTcxZjVwLU5RZUNfUzZBRGN2RkhLaW8tSGphUXIwNjBfZVlQbGF1bEpmWnFNNTY1cHA4NjVOYm5rQnF2T053anBSTDYtZ3VrczJGd2JyZWhKZzV1RnBhMXdZZ19seU0zN2FfY0U5clBHc0QtM0cta25ldTRxVEVGd2Q?oc=5"
+      },
+      "published": "2026-12-26T20:33:18.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.98477462962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "ffa843229d739c84c92765b2",
+      "title": "Houthi drone strike on school sheltering displaced people kills seven in Yemen's Taiz, government says - Goa Chronicle",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWGJpWVRiS0wzSzVlSGRkaUtDMllEcGdHY3dnLTNBRDZRYkdqTnQyVW9vTk15VFpjZkN2dXhqWWVIYXNyLTNHb0lWcE1VSkE4UzFBV2ZpelRBRk9mUWZVZmRtYWtrZ2pDcDRnU2xzaFpLZ3RhcEZBTTREZDg2VmhWc0d2VjdiNWhqaVRzTVhCQk5wbTFlWXkyTXNOLUVDemFsdU1LaHVkVHppR0VRem9ZWU4yNDZBckxPX3pqVGJTVXVod1dE?oc=5",
+      "source": "Goa Chronicle",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWGJpWVRiS0wzSzVlSGRkaUtDMllEcGdHY3dnLTNBRDZRYkdqTnQyVW9vTk15VFpjZkN2dXhqWWVIYXNyLTNHb0lWcE1VSkE4UzFBV2ZpelRBRk9mUWZVZmRtYWtrZ2pDcDRnU2xzaFpLZ3RhcEZBTTREZDg2VmhWc0d2VjdiNWhqaVRzTVhCQk5wbTFlWXkyTXNOLUVDemFsdU1LaHVkVHppR0VRem9ZWU4yNDZBckxPX3pqVGJTVXVod1dE?oc=5"
+      },
+      "published": "2026-12-26T20:13:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.95713574074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "97cae4a66a09041cb38882e3",
+      "title": "Drone strike toll in restive Chad gold region rises to eight: militia - Arab News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTNhWTZ4VkhRM3BHRjdsWUJKbEdrTFUwajhyaUhqODFCRXVianloNXNvNEZSMVJ3X1dSOUJESnpKZWlUZUpsNWxIU1NLbGh2TVkzYzJCanBaMHdiSEEzb1dOVmlPcGk4cDNzcEFlTUpubERJMm9XcDZNYWdrN19DU2lreWxrTmpmVkVaZUNjS0JwS085allRTGd2Zm5fV0l3Wk5uQi1LNzZaM28?oc=5",
+      "source": "Arab News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTNhWTZ4VkhRM3BHRjdsWUJKbEdrTFUwajhyaUhqODFCRXVianloNXNvNEZSMVJ3X1dSOUJESnpKZWlUZUpsNWxIU1NLbGh2TVkzYzJCanBaMHdiSEEzb1dOVmlPcGk4cDNzcEFlTUpubERJMm9XcDZNYWdrN19DU2lreWxrTmpmVkVaZUNjS0JwS085allRTGd2Zm5fV0l3Wk5uQi1LNzZaM28?oc=5"
+      },
+      "published": "2026-12-26T19:52:48.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.928524629629628,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "4263b9cb0e958c90d8ae91ab"
+      ]
+    },
+    {
+      "id": "7af99feabe56be8f6180398d",
+      "title": "Goldman Sachs Reports Resilient Middle Eastern Oil Exports Amid Strait of Hormuz Disruptions - Head Topics",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTkI5QnU5VmpwWW5zUnZlUUFWbE92UXpYeU5sS01OdFpwMWdmM0I3YXZBN0JuVEVaaFJpLXpzTHVpYlBnMlBPZnI5bUZFM0E1c2xfb2ltZFI0NGE3SHRsOWg5Q2I4eUhPdlYzbi0xcnlZSU54NlhtbEdoTG95WmxvLUM5cHhXS0oyNC10VVhRZ3VJUHJXSlhOMEhYSS1JZ0k?oc=5",
+      "source": "Head Topics",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTkI5QnU5VmpwWW5zUnZlUUFWbE92UXpYeU5sS01OdFpwMWdmM0I3YXZBN0JuVEVaaFJpLXpzTHVpYlBnMlBPZnI5bUZFM0E1c2xfb2ltZFI0NGE3SHRsOWg5Q2I4eUhPdlYzbi0xcnlZSU54NlhtbEdoTG95WmxvLUM5cHhXS0oyNC10VVhRZ3VJUHJXSlhOMEhYSS1JZ0k?oc=5"
+      },
+      "published": "2026-12-26T19:43:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.914913518518517,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "97f9136ae3fb2719bbb49f82",
+      "title": "Middle East Oil Export Resilient Despite Hormuz Disruptions- Goldman - LEADERSHIP Newspapers",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2lqUXNJUzNNMzV5TGdDZHo1YmZGbWt1c05ITHJRUG5WSDZLTF9JemNiMy02RHlaMTVITXV2UndpeWpVeS0teTlobVJiQlBia0hRbHJPcnVkWU1ZVVhSTTJDSGFEblo4cHh2MXp3X0lJb3pFXzZkMmYyanNacEJZSUtxSDlud2hiUDhoYVVYMWhqN1ky?oc=5",
+      "source": "LEADERSHIP Newspapers",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2lqUXNJUzNNMzV5TGdDZHo1YmZGbWt1c05ITHJRUG5WSDZLTF9JemNiMy02RHlaMTVITXV2UndpeWpVeS0teTlobVJiQlBia0hRbHJPcnVkWU1ZVVhSTTJDSGFEblo4cHh2MXp3X0lJb3pFXzZkMmYyanNacEJZSUtxSDlud2hiUDhoYVVYMWhqN1ky?oc=5"
+      },
+      "published": "2026-12-26T19:38:43.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.908964444444443,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "c9cca991410fc36e561213a1",
+      "title": "US Warship Off Cuba: What Two Saturday Strikes This Year Did to Oil, Stocks and Bitcoin - FinanceFeeds",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45UHA1THdkemxJNmh2cV84X2EwYWdsQlhpNlVjQXhUbHZaLV9tMC12X1Y4UlV4V3FkZU5PMWxnTjF5Y0dJMldhNlBWS0RraDBZakQtamhFRzNmQ3UyeEJyTzh3ckh1Y2pHMnhKWQ?oc=5",
+      "source": "FinanceFeeds",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45UHA1THdkemxJNmh2cV84X2EwYWdsQlhpNlVjQXhUbHZaLV9tMC12X1Y4UlV4V3FkZU5PMWxnTjF5Y0dJMldhNlBWS0RraDBZakQtamhFRzNmQ3UyeEJyTzh3ckh1Y2pHMnhKWQ?oc=5"
+      },
+      "published": "2026-12-26T18:07:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 25,
+        "timeliness": 17.782297777777778,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "industry"
+      ]
+    },
+    {
+      "id": "ce3fec47db387b826c204aae",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz - AOL.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkdwRWpUSW5QVXVTSnRQa19EUzg2VjhSLXM0SFlPblJiUGc3ODhIV1poSHh6b0kxc1kwODJhZUFMa2IwMnQ3OWN0MmtpeFdmVlIwOFNMZW1yYXdDOG1wQ09jNHJvWUdmRjQwaUlpY2tiaVZlRlVrcHBTdWIxZ1AwWkN4UFR1bGM?oc=5",
+      "source": "AOL.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkdwRWpUSW5QVXVTSnRQa19EUzg2VjhSLXM0SFlPblJiUGc3ODhIV1poSHh6b0kxc1kwODJhZUFMa2IwMnQ3OWN0MmtpeFdmVlIwOFNMZW1yYXdDOG1wQ09jNHJvWUdmRjQwaUlpY2tiaVZlRlVrcHBTdWIxZ1AwWkN4UFR1bGM?oc=5"
+      },
+      "published": "2026-12-26T16:49:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.674219074074074,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "812fd61b027e1fe9d592fa47",
+        "66257d2f782b897310f403a4"
       ]
     },
     {
@@ -213,7 +556,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.950621851851853,
+        "timeliness": 17.637320925925927,
         "focus": 10,
         "sourceReliability": null
       },
@@ -222,6 +565,7 @@
         "drone-attack-lead"
       ],
       "similarHeadlineIds": [
+        "ce3fec47db387b826c204aae",
         "66257d2f782b897310f403a4"
       ]
     },
@@ -258,7 +602,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.94904777777778,
+        "timeliness": 17.635746851851852,
         "focus": 10,
         "sourceReliability": null
       },
@@ -267,6 +611,7 @@
         "drone-attack-lead"
       ],
       "similarHeadlineIds": [
+        "ce3fec47db387b826c204aae",
         "812fd61b027e1fe9d592fa47"
       ]
     },
@@ -303,7 +648,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.894603333333333,
+        "timeliness": 17.581302407407406,
         "focus": 10,
         "sourceReliability": null
       },
@@ -345,7 +690,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.880205185185186,
+        "timeliness": 17.56690425925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -388,7 +733,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.852682037037038,
+        "timeliness": 17.539381111111112,
         "focus": 10,
         "sourceReliability": null
       },
@@ -411,7 +756,7 @@
       "published": "2026-12-26T14:06:02.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -430,7 +775,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.760205185185185,
+        "timeliness": 17.44690425925926,
         "focus": 10,
         "sourceReliability": null
       },
@@ -453,7 +798,7 @@
       "published": "2026-12-26T13:35:07.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -472,7 +817,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.71726537037037,
+        "timeliness": 17.403964444444444,
         "focus": 0,
         "sourceReliability": null
       },
@@ -495,7 +840,7 @@
       "published": "2026-12-26T13:34:52.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -514,7 +859,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.71691814814815,
+        "timeliness": 17.403617222222223,
         "focus": 0,
         "sourceReliability": null
       },
@@ -524,345 +869,6 @@
       ],
       "similarHeadlineIds": [
         "d69dbca4dd568b2e46c6766c"
-      ]
-    },
-    {
-      "id": "4263b9cb0e958c90d8ae91ab",
-      "title": "Drone strike toll in restive Chad gold region rises to eight: militia - The Hindu",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd0xHNmdoZ3ZlUi1nblRoSDhHVGpFaFNvTEZZVXlaZkd0QXhmVWJMbmcwMXE1QVZTVmVSbVFBSUlaaFQxeVFoNl9kS0hDVDRnT2trb1Q1cXFQd21YOUR4SzFLN0ZqWnl4VlEzdC00aExLUW9LR3FDbUZDeDNIOXN4d1VsTnlaLW9QNnZLMmVJLWUyc2hVa29oeUc4dGpGOXNaQWphU2EyTEtEb0R2OVFQcWFIZTFDWTVLU3E5bHFlR29jRmVqcUl2UndBMmPSAdMBQVVfeXFMTXdxcGlIZTd2dkVfZFdzbFFmNGx4ejQ5eG1ObzhIREdnOVRXZnZKekNpOENZclAwSUQtWlJnSVVNQjdrZkFWbnl2VTFvdnp6QkxNZ1NqSUJVVG9uZ0JIUW5xNU9odHhNUTZiN0k3SEZmaHh3VkxzQW53MmxKTEdRa1N5U3VvbXNjdmY5a3pieExIZHpnWWp1ODNueFhzWFJfeUdtUmhvbXJ1S01DR0ZiVkgyLWhMYlBUZEk3SFIyZmRpakRlLW1BR1JSLVBXb0hJR3BIVQ?oc=5",
-      "source": "The Hindu",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd0xHNmdoZ3ZlUi1nblRoSDhHVGpFaFNvTEZZVXlaZkd0QXhmVWJMbmcwMXE1QVZTVmVSbVFBSUlaaFQxeVFoNl9kS0hDVDRnT2trb1Q1cXFQd21YOUR4SzFLN0ZqWnl4VlEzdC00aExLUW9LR3FDbUZDeDNIOXN4d1VsTnlaLW9QNnZLMmVJLWUyc2hVa29oeUc4dGpGOXNaQWphU2EyTEtEb0R2OVFQcWFIZTFDWTVLU3E5bHFlR29jRmVqcUl2UndBMmPSAdMBQVVfeXFMTXdxcGlIZTd2dkVfZFdzbFFmNGx4ejQ5eG1ObzhIREdnOVRXZnZKekNpOENZclAwSUQtWlJnSVVNQjdrZkFWbnl2VTFvdnp6QkxNZ1NqSUJVVG9uZ0JIUW5xNU9odHhNUTZiN0k3SEZmaHh3VkxzQW53MmxKTEdRa1N5U3VvbXNjdmY5a3pieExIZHpnWWp1ODNueFhzWFJfeUdtUmhvbXJ1S01DR0ZiVkgyLWhMYlBUZEk3SFIyZmRpakRlLW1BR1JSLVBXb0hJR3BIVQ?oc=5"
-      },
-      "published": "2026-12-26T13:27:34.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.70677925925926,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "97cae4a66a09041cb38882e3"
-      ]
-    },
-    {
-      "id": "1f95231087bcea05b8d35ed4",
-      "title": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
-      "source": "Forbes Middle East",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5"
-      },
-      "published": "2026-12-26T12:56:32.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.66367740740741,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "chinese-interest"
-      ]
-    },
-    {
-      "id": "de5eef1316f42116275f657b",
-      "title": "Russia Strikes Railway Infrastructure After Christmas Truce - Kyiv Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CUjZxYlF0Y1NJVTNwUTFmbXVJUnJYa3Y4XzJqamEtRjhKeDVjbmlKZGZoT3UteXlKUzhPZE1CY1paMXg2UW5FTFdUcw?oc=5",
-      "source": "Kyiv Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CUjZxYlF0Y1NJVTNwUTFmbXVJUnJYa3Y4XzJqamEtRjhKeDVjbmlKZGZoT3UteXlKUzhPZE1CY1paMXg2UW5FTFdUcw?oc=5"
-      },
-      "published": "2026-12-26T12:12:17.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.602219074074075,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "5abc53249ff0c1085c569682",
-      "title": "Drone Strike Damages Red Cross Offices in Kyiv and Injures Staff Member - fish4news.co.uk",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sSTJaNmVfS3pqMTFReHhPYmdDT0ZaRXMzRHBwamtRYVlZN0xmLVYyT2VFbkR6OVJLaTN5ME9DS1JLNlNCbGx2dVRkaDM2cElySDJBck9qTWQ1SG9LLU1YVTFfT2d5WWlvSHY2aU9kZGZXazQ?oc=5",
-      "source": "fish4news.co.uk",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sSTJaNmVfS3pqMTFReHhPYmdDT0ZaRXMzRHBwamtRYVlZN0xmLVYyT2VFbkR6OVJLaTN5ME9DS1JLNlNCbGx2dVRkaDM2cElySDJBck9qTWQ1SG9LLU1YVTFfT2d5WWlvSHY2aU9kZGZXazQ?oc=5"
-      },
-      "published": "2026-12-26T11:24:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.535182037037035,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "4cea17b63b7be87c0097daad",
-      "title": "Russia carried out air strike on Sloviansk: one person was killed; people may be trapped under rubble. VIDEO - Цензор.НЕТ",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQekdyenl5SFNtUHd4YmNLR2U5dTJpZkh2TmNGcVNsVjYwV2tpaEFUWlE1RXR0OVA1SXRJeU9JWWtCbWRxRXFEZk9GMWFYU01CN0xsTG5YaGtLOTg4VEJBMlFORVU5Y2E4cVhLWF9sVjJCRnVHVEh4ek9qYnUyVFpQUGtBdllITjZWTFNRY0FHZllEZ1I3OEVNT0VyRm5NSFZpR1otOTQ2TGZkRExfLWRzNlhMd0lZMjItSk9SSHc4NTNSRnJNR0hDV3VjeW9odEE?oc=5",
-      "source": "Цензор.НЕТ",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQekdyenl5SFNtUHd4YmNLR2U5dTJpZkh2TmNGcVNsVjYwV2tpaEFUWlE1RXR0OVA1SXRJeU9JWWtCbWRxRXFEZk9GMWFYU01CN0xsTG5YaGtLOTg4VEJBMlFORVU5Y2E4cVhLWF9sVjJCRnVHVEh4ek9qYnUyVFpQUGtBdllITjZWTFNRY0FHZllEZ1I3OEVNT0VyRm5NSFZpR1otOTQ2TGZkRExfLWRzNlhMd0lZMjItSk9SSHc4NTNSRnJNR0hDV3VjeW9odEE?oc=5"
-      },
-      "published": "2026-12-26T11:23:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 17.53377,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "863320898d4489bb1dd68f85",
-      "title": "Iran says third tanker on fire after mine strike east of Strait of Hormuz - cedarnews.net",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTlBBeTBsRHh0S0VlRzYxdHk0ZWVfa0FXRWlwMXl0VHBQRDZvdXhRZ296cnNZTVhwbGpVdFA2aGNReHNCeVhPQnQwM3JBUnNxd3UzUENHZnVUMW5nMW1kek8xTjZtVGJFUThPdGJmd1NEMlQwNzhRZWNsb2JYaHMzNTdZT2tvN3M?oc=5",
-      "source": "cedarnews.net",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTlBBeTBsRHh0S0VlRzYxdHk0ZWVfa0FXRWlwMXl0VHBQRDZvdXhRZ296cnNZTVhwbGpVdFA2aGNReHNCeVhPQnQwM3JBUnNxd3UzUENHZnVUMW5nMW1kek8xTjZtVGJFUThPdGJmd1NEMlQwNzhRZWNsb2JYaHMzNTdZT2tvN3M?oc=5"
-      },
-      "published": "2026-12-26T11:10:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.51675611111111,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
-      ]
-    },
-    {
-      "id": "89555869ce2acbcb54d5bec4",
-      "title": "Koretskyi: the first thing the Russian Federation did after the ceasefire ended was strike heating, electricity and water with ballistic missiles and drones - Українські Національні Новини (УНН)",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVzF4R2h2LUotbU8tZlpkS0pzYl9hb1o2QmlpSTUwcTQzMTdyVHNMVFVoaTlLOGpmWDBSaC1MRF9FOU1wOVdhekdzWDJNZEtETEwxZnFCMG9hekJsLTcxem9aVzB3N3BmcG5lV3Vfd2R6ZlZ3WHZGTV9kUFBJa0hBUXJfQlgtZEhiY1NicFVHOWstd2MwSTJQbnpDc1dyYVJfTXctc2kwMURnTUVaZldFQTZFQ3hzUHBYdlN3VkpQS0JRN2l5dUZQMHpuN1Fub1UtcGRnM1k1SUNNUnNyUFdDT09HZTR0bE5yR3NPdGs1WUczRkg0RnlRbHVNY2xhbnA5RnoxdTU4OG7SAYcCQVVfeXFMUDVsU3pYU1NhUExseVJsVTI0WXFva3hrRTI0Q3FUUU95X2ZBYVBLWHd3MXFtRG1jLUd5cUkwZ1cyNHhDeWNCMUJ2bWl3d0xIWWplZGhpM3FsR2x2d0J2Sm91SWU3Y250RnNtc2NxLVdzRUlPa0N4Nm5uRjVjN3ZOQXAxVy1XNW1WYko1U1lwaXh1YVM4QWhrSlM2enpMTjZnOUMwRHJIQy1WWnZ1RnpqbU9ZMVBHNnE0RmZXODVDeHJUdHdhR3czMXh1MzBlNmFZODRpLS1ENUMza1AydV9kWUZGMXZORnhnWDlMVVBUREd5MTAwUWJmb3MteXFSQTBZcmw2S2gzbFU?oc=5",
-      "source": "Українські Національні Новини (УНН)",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVzF4R2h2LUotbU8tZlpkS0pzYl9hb1o2QmlpSTUwcTQzMTdyVHNMVFVoaTlLOGpmWDBSaC1MRF9FOU1wOVdhekdzWDJNZEtETEwxZnFCMG9hekJsLTcxem9aVzB3N3BmcG5lV3Vfd2R6ZlZ3WHZGTV9kUFBJa0hBUXJfQlgtZEhiY1NicFVHOWstd2MwSTJQbnpDc1dyYVJfTXctc2kwMURnTUVaZldFQTZFQ3hzUHBYdlN3VkpQS0JRN2l5dUZQMHpuN1Fub1UtcGRnM1k1SUNNUnNyUFdDT09HZTR0bE5yR3NPdGs1WUczRkg0RnlRbHVNY2xhbnA5RnoxdTU4OG7SAYcCQVVfeXFMUDVsU3pYU1NhUExseVJsVTI0WXFva3hrRTI0Q3FUUU95X2ZBYVBLWHd3MXFtRG1jLUd5cUkwZ1cyNHhDeWNCMUJ2bWl3d0xIWWplZGhpM3FsR2x2d0J2Sm91SWU3Y250RnNtc2NxLVdzRUlPa0N4Nm5uRjVjN3ZOQXAxVy1XNW1WYko1U1lwaXh1YVM4QWhrSlM2enpMTjZnOUMwRHJIQy1WWnZ1RnpqbU9ZMVBHNnE0RmZXODVDeHJUdHdhR3czMXh1MzBlNmFZODRpLS1ENUMza1AydV9kWUZGMXZORnhnWDlMVVBUREd5MTAwUWJmb3MteXFSQTBZcmw2S2gzbFU?oc=5"
-      },
-      "published": "2026-12-26T10:13:25.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 17.43712648148148,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "8b743b02896607676cdeec79",
-      "title": "Iran says third oil tanker catches fire after mine strike near Strait of Hormuz - Operativ Məlumat Mərkəzi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjRIeU95WGY2cldaTE9VMHZQZS1KVEo4Y0VISUhsNVN2WUc0a1F5VUdkQ3paa0psMHJWQWx2cnNLYktaWU5xbnFNcmVsRWVSWlluMTl2QzNTZ3NhY2s2cERxa1lPVFd3eUlEQnZ1QVNnbExRRW5wMWoyNXVPV0FKZ2FJZzk5dDJBMFNBUlNJaXd3bFd1b01RN3BoNlB3NjV1TlI4UzFKdVZmTHktbjBnWmwwMm9Ndw?oc=5",
-      "source": "Operativ Məlumat Mərkəzi",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjRIeU95WGY2cldaTE9VMHZQZS1KVEo4Y0VISUhsNVN2WUc0a1F5VUdkQ3paa0psMHJWQWx2cnNLYktaWU5xbnFNcmVsRWVSWlluMTl2QzNTZ3NhY2s2cERxa1lPVFd3eUlEQnZ1QVNnbExRRW5wMWoyNXVPV0FKZ2FJZzk5dDJBMFNBUlNJaXd3bFd1b01RN3BoNlB3NjV1TlI4UzFKdVZmTHktbjBnWmwwMm9Ndw?oc=5"
-      },
-      "published": "2026-12-26T09:15:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 25,
-        "timeliness": 17.356547777777777,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "industry"
       ]
     }
   ]
