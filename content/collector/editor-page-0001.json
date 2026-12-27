@@ -1,11 +1,11 @@
 {
-  "collectionRunId": "52037282707",
+  "collectionRunId": "52082390648",
   "trialId": null,
-  "collectionObservedAt": "2026-12-27T01:23:49.194611+00:00",
+  "collectionObservedAt": "2026-12-27T08:39:47.447658+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-27T02:51:22.823Z",
+  "generated": "2026-12-27T08:47:18.701Z",
   "page": 1,
-  "pages": 2568,
+  "pages": 2588,
   "queue": [
     {
       "id": "c2064550d67b24b886ef2ba4",
@@ -20,7 +20,7 @@
       "published": "2026-12-23T12:41:33.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 78,
+      "score": 77,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -39,7 +39,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 15,
-        "timeliness": 12.820627060185185,
+        "timeliness": 12.327096805555556,
         "focus": 15,
         "sourceReliability": 5
       },
@@ -95,6 +95,48 @@
       ]
     },
     {
+      "id": "504f3cc49878efd09d4f025f",
+      "title": "CCTV footage shows landslide in Indonesia on Christmas Day - South China Morning Post",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXIzQW4yMS0wSnVpaEdNRjF3M3lqdDFSSExCQ0d0TW9leTZ3Y2FUdjd0dlVnSWx0eXRDREpYakMzZ1VRVHBMRjY2MVVWTjNxVTdiMmRDblVwQjBoMVZjUVR1UFpkeUxROFVwYTd6dXRTMUJkVDRLclVpbjRFcUxOaGZaR2U2azVSTVNpSlVCS1NPX2ZLVUhyY1RZenZtX1l1cmt2ZzRmVi1uWXR0eDIteTVIcUV3eVN5NjlKMXZzRmlKVEE?oc=5",
+      "source": "South China Morning Post",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXIzQW4yMS0wSnVpaEdNRjF3M3lqdDFSSExCQ0d0TW9leTZ3Y2FUdjd0dlVnSWx0eXRDREpYakMzZ1VRVHBMRjY2MVVWTjNxVTdiMmRDblVwQjBoMVZjUVR1UFpkeUxROFVwYTd6dXRTMUJkVDRLclVpbjRFcUxOaGZaR2U2azVSTVNpSlVCS1NPX2ZLVUhyY1RZenZtX1l1cmt2ZzRmVi1uWXR0eDIteTVIcUV3eVN5NjlKMXZzRmlKVEE?oc=5"
+      },
+      "published": "2026-12-27T03:14:16.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 75,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 30,
+        "impact": 15,
+        "timeliness": 19.539203287037036,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "personnel-security",
+        "chinese-interest"
+      ]
+    },
+    {
       "id": "f9819c1fd480e1f5dd8d0953",
       "title": "Two South Africans kidnapped and killed in attack on Pakistan's Reko Diq mine - IOL",
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOUN2N2Y1eGF0QjcwSFdhdmc0Z0lxVTVLdzVCbU1zQ1kzUGxXUVZWZldkUWFrM1lvZEVzZmdxWjJpaGEyTGR1V3hlUmJxVlBpbUZ5bF9VNW1Fa3E2dUFaay1Lby10dmlGV05peGI3MXhCWTJ0bVhZS0syTFBrZWwzRDJ5Um5ReWNYU3FLa2pqTlFSdk5TSzdzYnFPUE5ZTlgwbHJmZ3JRbmhaZWJRNG8yZTlpMWtvZm9sVUN6S2lYTzlmdw?oc=5",
@@ -127,7 +169,7 @@
       "scoreComponents": {
         "severity": 30,
         "impact": 25,
-        "timeliness": 4.429585393518517,
+        "timeliness": 3.9360551388888894,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1748,53 +1790,6 @@
         "personnel-security",
         "violent-incident",
         "industry"
-      ]
-    },
-    {
-      "id": "9c6bbccd38e559345ba33923",
-      "title": "Separatist Militants Storm Pakistan’s Reko Diq Mine, Abduct Foreign Nationals In Balochistan - ABP Live English",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMGw5RG91OVJDTkI5S1kxOHVPWFd2LWNMWFl4dTZ5ZnROcXVKT0tFV1hCOVNfd0hiXy00ZkVJRkZxdUd0SmRvUUpSM2VzRWcxTDVIYzV0X24tTzF3cFpVM29vVVNBdHpJOFF1d0xkVVBiUGpDeTRBRWhNQnhZY3dBUEZ0MGRYUHFQcUJEYm43QVBPRjBBQWxrbWhtTUhrVVRYNUw4Q3BJQmtKQ3l3WWREOHFOY2R3cXY3VWdJWUdlMGdGVjB2Qmo5azRn0gHPAUFVX3lxTE9TM052dU1ab1licERPX2trb1RRbXEyMUN1UldxR015el9Telh3U1pPclE3NkdNSEJ5dDdrdmp2ZEdId3A3eW5LQW9NVmZVNmZBOXFyM1JfZ1V5V1ZHRlBVVEdwRGpMVlQwanV2WlJ1eU1qNzF3VjRKZE9JNnBybC1OaGdmLTNGMFFjU1dxYUNWY1ozU2pfbmpHSUM3cmNWSjJsbzdRTktUbDFqLTJPVWpNZXp4anlUWW42ckNUWDl1dFZMRlUyTVJPSkFUOGx6aw?oc=5",
-      "source": "ABP Live English",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMGw5RG91OVJDTkI5S1kxOHVPWFd2LWNMWFl4dTZ5ZnROcXVKT0tFV1hCOVNfd0hiXy00ZkVJRkZxdUd0SmRvUUpSM2VzRWcxTDVIYzV0X24tTzF3cFpVM29vVVNBdHpJOFF1d0xkVVBiUGpDeTRBRWhNQnhZY3dBUEZ0MGRYUHFQcUJEYm43QVBPRjBBQWxrbWhtTUhrVVRYNUw4Q3BJQmtKQ3l3WWREOHFOY2R3cXY3VWdJWUdlMGdGVjB2Qmo5azRn0gHPAUFVX3lxTE9TM052dU1ab1licERPX2trb1RRbXEyMUN1UldxR015el9Telh3U1pPclE3NkdNSEJ5dDdrdmp2ZEdId3A3eW5LQW9NVmZVNmZBOXFyM1JfZ1V5V1ZHRlBVVEdwRGpMVlQwanV2WlJ1eU1qNzF3VjRKZE9JNnBybC1OaGdmLTNGMFFjU1dxYUNWY1ozU2pfbmpHSUM3cmNWSjJsbzdRTktUbDFqLTJPVWpNZXp4anlUWW42ckNUWDl1dFZMRlUyTVJPSkFUOGx6aw?oc=5"
-      },
-      "published": "2026-12-05T07:08:45.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 70,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 30,
-        "impact": 25,
-        "timeliness": 0,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "personnel-security",
-        "industry"
-      ],
-      "crossLanguageReviewIds": [
-        "220c11bf92184f3cbb4212d1",
-        "fa5f7ad51b163cde9e41456e"
       ]
     }
   ]
