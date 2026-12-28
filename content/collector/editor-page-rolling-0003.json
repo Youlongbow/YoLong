@@ -3,10 +3,10 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-28T07:59:26.776919+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T08:06:42.119Z",
+  "generated": "2026-12-28T08:54:02.003Z",
   "cohort": "rolling",
   "page": 3,
-  "pages": 125,
+  "pages": 124,
   "queue": [
     {
       "id": "b6edfc57ae6c584c3a08b79e",
@@ -41,13 +41,97 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 10,
-        "timeliness": 14.19661550925926,
+        "timeliness": 14.130836273148148,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "f2af6744521bbfdf2285a13c",
+      "title": "Saudi attacks target civilian areas in Yemen; Yemeni forces strike strategic targets in Riyadh - Parstoday English",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFZuUV9nYjR2a3RFVmE0eTFLTHY0dDVUSEVNbW9HaFRwb0lvRVRzTC1QcTlzcnJkQjJydVAxSHVWeWpFYW8xUUtVNjR2NndGSjlwdXF6d3dlZFl3eXBVdloxdU9ieS14X3RrR3M1VF9LRzFPVnRyOVZaX2FBSzMxNGJGRE5iS2JOeDE3RUE0dW54Q3hEVkg0b0toU19RUWJiajEyS3JkakdCOGZoSFhjWDhzVGNuQy10a2xESWh3MXBmSWN3RmVUbVZUOHdZRWxBaTJCbkdSaw?oc=5",
+      "source": "Parstoday English",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFZuUV9nYjR2a3RFVmE0eTFLTHY0dDVUSEVNbW9HaFRwb0lvRVRzTC1QcTlzcnJkQjJydVAxSHVWeWpFYW8xUUtVNjR2NndGSjlwdXF6d3dlZFl3eXBVdloxdU9ieS14X3RrR3M1VF9LRzFPVnRyOVZaX2FBSzMxNGJGRE5iS2JOeDE3RUE0dW54Q3hEVkg0b0toU19RUWJiajEyS3JkakdCOGZoSFhjWDhzVGNuQy10a2xESWh3MXBmSWN3RmVUbVZUOHdZRWxBaTJCbkdSaw?oc=5"
+      },
+      "published": "2026-12-27T08:52:24.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 15,
+        "timeliness": 17.99944738425926,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "e041f0a340588fba93182046",
+      "title": "Russian drone strikes cause fires in apartment buildings across Zaporizhzhia - UkrMedia News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12TjhJdVBaMFlwQ0R2R1E1WDVfWmtKMUJNUUp2akoxX2lhT01YVE9lUEpaMVhCcWd4dnB4eVRjTlY3VEY3QkFVMGFCdFR4d3NURTBFU2ZGR29jZGFKeHV0MUtnY3hyTFJNeThrMDROUE9Ic1VNc3Y2ZQ?oc=5",
+      "source": "UkrMedia News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12TjhJdVBaMFlwQ0R2R1E1WDVfWmtKMUJNUUp2akoxX2lhT01YVE9lUEpaMVhCcWd4dnB4eVRjTlY3VEY3QkFVMGFCdFR4d3NURTBFU2ZGR29jZGFKeHV0MUtnY3hyTFJNeThrMDROUE9Ic1VNc3Y2ZQ?oc=5"
+      },
+      "published": "2026-12-27T08:28:56.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 58,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "rolling",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 17.966854791666666,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption",
         "drone-attack-lead"
       ]
     },
@@ -84,7 +168,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.95860625,
+        "timeliness": 17.89282701388889,
         "focus": 10,
         "sourceReliability": null
       },
@@ -129,7 +213,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.714995138888888,
+        "timeliness": 17.649215902777776,
         "focus": 0,
         "sourceReliability": null
       },
@@ -171,7 +255,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.702634027777776,
+        "timeliness": 17.636854791666668,
         "focus": 10,
         "sourceReliability": null
       },
@@ -213,7 +297,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.599254398148148,
+        "timeliness": 17.533475162037035,
         "focus": 0,
         "sourceReliability": null
       },
@@ -261,7 +345,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.577333101851853,
+        "timeliness": 17.51155386574074,
         "focus": 0,
         "sourceReliability": null
       },
@@ -284,7 +368,7 @@
       "published": "2026-12-27T02:31:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "rolling",
@@ -303,7 +387,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.535805324074076,
+        "timeliness": 17.470026087962964,
         "focus": 0,
         "sourceReliability": null
       },
@@ -351,7 +435,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.418745138888887,
+        "timeliness": 17.35296590277778,
         "focus": 0,
         "sourceReliability": null
       },
@@ -393,7 +477,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.285157175925924,
+        "timeliness": 17.219377939814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -435,7 +519,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.27772662037037,
+        "timeliness": 17.21194738425926,
         "focus": 0,
         "sourceReliability": null
       },
@@ -497,7 +581,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 17.184346990740742,
+        "timeliness": 17.11856775462963,
         "focus": 0,
         "sourceReliability": null
       },
@@ -539,7 +623,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.051036805555555,
+        "timeliness": 16.985257569444443,
         "focus": 10,
         "sourceReliability": null
       },
@@ -581,7 +665,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 17.03869884259259,
+        "timeliness": 16.972919606481483,
         "focus": 0,
         "sourceReliability": null
       },
@@ -623,7 +707,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 17.011059953703704,
+        "timeliness": 16.945280717592592,
         "focus": 10,
         "sourceReliability": null
       },
@@ -665,7 +749,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 16.982448842592593,
+        "timeliness": 16.91666960648148,
         "focus": 10,
         "sourceReliability": null
       },
@@ -710,7 +794,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.968837731481482,
+        "timeliness": 16.90305849537037,
         "focus": 0,
         "sourceReliability": null
       },
@@ -752,7 +836,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.962888657407408,
+        "timeliness": 16.897109421296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -794,105 +878,13 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 25,
-        "timeliness": 16.83622199074074,
+        "timeliness": 16.77044275462963,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption",
         "industry"
-      ]
-    },
-    {
-      "id": "ce3fec47db387b826c204aae",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz - AOL.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkdwRWpUSW5QVXVTSnRQa19EUzg2VjhSLXM0SFlPblJiUGc3ODhIV1poSHh6b0kxc1kwODJhZUFMa2IwMnQ3OWN0MmtpeFdmVlIwOFNMZW1yYXdDOG1wQ09jNHJvWUdmRjQwaUlpY2tiaVZlRlVrcHBTdWIxZ1AwWkN4UFR1bGM?oc=5",
-      "source": "AOL.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkdwRWpUSW5QVXVTSnRQa19EUzg2VjhSLXM0SFlPblJiUGc3ODhIV1poSHh6b0kxc1kwODJhZUFMa2IwMnQ3OWN0MmtpeFdmVlIwOFNMZW1yYXdDOG1wQ09jNHJvWUdmRjQwaUlpY2tiaVZlRlVrcHBTdWIxZ1AwWkN4UFR1bGM?oc=5"
-      },
-      "published": "2026-12-26T16:49:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 16.728143287037035,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "812fd61b027e1fe9d592fa47",
-        "66257d2f782b897310f403a4"
-      ]
-    },
-    {
-      "id": "812fd61b027e1fe9d592fa47",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz - inkl",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmtyUzVBLTNFVXFGdGNRVVFpM2NHU2d3dHRORGZ3TGt2X09WSVhtcmJzampUWkFNNC1aaDZPRHNVeGZZTDZ6SkgxU0E3Yk55SGNnYWplY3VSWWFualVDUlFBdm54WGozVmdlWW1fQW5ITmh4V0pQZUExSFRVNW5JOWFOQjVnLWhiUWxHbXQyNk9lcTNPcUZlQlRVWHhBRFFkQkFB?oc=5",
-      "source": "inkl",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmtyUzVBLTNFVXFGdGNRVVFpM2NHU2d3dHRORGZ3TGt2X09WSVhtcmJzampUWkFNNC1aaDZPRHNVeGZZTDZ6SkgxU0E3Yk55SGNnYWplY3VSWWFualVDUlFBdm54WGozVmdlWW1fQW5ITmh4V0pQZUExSFRVNW5JOWFOQjVnLWhiUWxHbXQyNk9lcTNPcUZlQlRVWHhBRFFkQkFB?oc=5"
-      },
-      "published": "2026-12-26T16:23:08.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 57,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "rolling",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 16.69124513888889,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption",
-        "drone-attack-lead"
-      ],
-      "similarHeadlineIds": [
-        "ce3fec47db387b826c204aae",
-        "66257d2f782b897310f403a4"
       ]
     }
   ]
