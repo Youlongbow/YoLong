@@ -3,60 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-28T18:57:02.638866+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T19:04:59.014Z",
+  "generated": "2026-12-28T20:04:12.598Z",
   "cohort": "backlog",
   "page": 256,
-  "pages": 2522,
+  "pages": 2524,
   "queue": [
-    {
-      "id": "d09efe16a90bc9766db50a55",
-      "title": "Petrochemical News - Saudi Arabia’s crude oil output falls over 10% in November amid escalating Houthi attacks - Polymerupdate",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRVF1RzdNX2RJeXhDZFhQUy1CZklpbE8wdDlkRkJZaFdlZTlycFhPSWlJU0VPM0J6NUItel9acnpNWWRGbks1Zzg4UUhlU1luSVdwV3hvakZBd1J3U2hj?oc=5",
-      "source": "Polymerupdate",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRVF1RzdNX2RJeXhDZFhQUy1CZklpbE8wdDlkRkJZaFdlZTlycFhPSWlJU0VPM0J6NUItel9acnpNWWRGbks1Zzg4UUhlU1luSVdwV3hvakZBd1J3U2hj?oc=5"
-      },
-      "published": "2026-12-15T12:25:01.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 10,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "61ca35f7873f11e6f9aab431"
-      ],
-      "similarHeadlineIds": [
-        "9ec54b3bf8e2cd4b9ac31461",
-        "61ca35f7873f11e6f9aab431"
-      ]
-    },
     {
       "id": "e0d8b223c28a337469aa3f7e",
       "title": "Massive drone attack kills two in Moscow - New Age BD",
@@ -1219,6 +1170,48 @@
         "7ec810eb49fe5b15b0c2901a",
         "86d2a4cb9ffcc375a1403bd0",
         "044169a517acfbd1497fdb91"
+      ]
+    },
+    {
+      "id": "e62c68fb23fd69a121199a37",
+      "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - Dallas News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFBLZ0RIOVlVVllaemZQcG5UM3Bxejd6NzVzWFZPU09ESEdiRTdGaVJCRXNmSDYzWnhpcnhrbjh6U2JTVF9GS3BIS2pDWUQ0REszVTZLTURHQ2ZNRnJpMm01NkljaWEzZGVQc250TEpvQ0NudmlUR0J6VktPcEhQQXFlbGdaZVU1cUJnUDJRNlNzTUd3d0FRYkJud2VZaHdM?oc=5",
+      "source": "Dallas News",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFBLZ0RIOVlVVllaemZQcG5UM3Bxejd6NzVzWFZPU09ESEdiRTdGaVJCRXNmSDYzWnhpcnhrbjh6U2JTVF9GS3BIS2pDWUQ0REszVTZLTURHQ2ZNRnJpMm01NkljaWEzZGVQc250TEpvQ0NudmlUR0J6VktPcEhQQXFlbGdaZVU1cUJnUDJRNlNzTUd3d0FRYkJud2VZaHdM?oc=5"
+      },
+      "published": "2026-12-15T08:59:42.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
       ]
     }
   ]
