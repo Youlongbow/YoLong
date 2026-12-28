@@ -3,52 +3,11 @@
   "trialId": null,
   "collectionObservedAt": "2026-12-28T00:56:22.260066+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T01:04:27.023Z",
+  "generated": "2026-12-28T01:43:42.508Z",
   "cohort": "backlog",
   "page": 380,
   "pages": 2471,
   "queue": [
-    {
-      "id": "659befd9ec604821b25efabb",
-      "title": "US launches airstrikes in Syria - Bota Sot",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjdocFFUd2dXNm1HRDFRdzctcUhlYUZWQVhXOUJJdU8ybE5xLXl0bzRDdU1MeFdTcWhacDRjWWlKVWZtNHFlOVpFSXlLcTUzVkhrUEFGMVlicVJxYWdyUVdSa0JmMFFvYUtLOWZBRllaWnotbEZxd2xxQWVOdmt1WHcxVXFEYzZuM0gtc2NJSQ?oc=5",
-      "source": "Bota Sot",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjdocFFUd2dXNm1HRDFRdzctcUhlYUZWQVhXOUJJdU8ybE5xLXl0bzRDdU1MeFdTcWhacDRjWWlKVWZtNHFlOVpFSXlLcTUzVkhrUEFGMVlicVJxYWdyUVdSa0JmMFFvYUtLOWZBRllaWnotbEZxd2xxQWVOdmt1WHcxVXFEYzZuM0gtc2NJSQ?oc=5"
-      },
-      "published": "2026-12-13T11:09:15.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 30,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 0,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
     {
       "id": "204b7fe60a57a909f1299777",
       "title": "Russian strike sparks warehouse fire in western Ukraine - Latest news from Azerbaijan",
@@ -856,6 +815,46 @@
       },
       "signals": [
         "operational-disruption"
+      ]
+    },
+    {
+      "id": "aca5bf453b3a45ad26079be1",
+      "title": "BLA Claims 16 Military Personnel Killed in Lasbela Attacks",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/bla-claims-16-military-personnel-killed-in-lasbela-attacks/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/bla-claims-16-military-personnel-killed-in-lasbela-attacks/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-12T16:43:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 30,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "violent-incident"
       ]
     }
   ]
