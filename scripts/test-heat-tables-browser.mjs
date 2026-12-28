@@ -11,7 +11,7 @@ for(let i=1;i<=48;i++){
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
   const renderer=await fetch(base+'/assets/heat-course.mjs?certificate-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.text());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-27.1'&&renderer.includes('initCertificate');
+  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-28.1'&&renderer.includes('initCertificate');
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
@@ -114,7 +114,8 @@ try{
  await desktop.locator('.heat-question').first().waitFor();assert.equal(await desktop.locator('.heat-question').count(),50);
  assert.ok(await desktop.locator('.heat-certificate-info').isVisible());assert.equal(await desktop.locator('#heat-certificate-form').count(),0);
  const examData=await fetch(base+'/content/training-en.json').then(r=>r.json());
- for(const q of examData.questions.filter(q=>q.mode==='exam'))await desktop.locator('input[name="q-'+q.id+'"][value="'+q.answer+'"]').check();
+ const attemptIds=await desktop.locator('.heat-question').evaluateAll(es=>es.map(e=>e.id.slice(9)));
+ for(const q of examData.questions.filter(q=>attemptIds.includes(q.id))){const field=desktop.locator('#question-'+q.id);if(q.type==='order'){for(let i=0;i<q.answer.length;i++)await field.locator('[data-rank="'+i+'"]').selectOption(String(q.answer[i]));}else for(const a of Array.isArray(q.answer)?q.answer:[q.answer])await field.locator('input[value="'+a+'"]').check();}
  await desktop.locator('#heat-submit').click();await desktop.locator('#heat-certificate-form').waitFor();
  await desktop.locator('#heat-certificate-form button').click();assert.equal(await desktop.locator('#heat-certificate-name').getAttribute('aria-invalid'),'true');
  await desktop.locator('#heat-certificate-name').fill('张安 / Alex Chen');await desktop.locator('#heat-certificate-form button').click();
@@ -127,7 +128,7 @@ try{
  }
  await desktop.goto(base+'/training/zh/11/?view=exam',{waitUntil:'domcontentloaded',timeout:60000});await desktop.locator('[data-certificate-download="pdf"]').waitFor();assert.equal(await desktop.locator('#heat-certificate-name').inputValue(),'张安 / Alex Chen');
  const certificateState=await desktop.context().storageState();
- await desktop.locator('#heat-retake').click();assert.equal(await desktop.locator('#heat-certificate-form').count(),0);
+ await desktop.locator('#heat-retake').click();assert.equal(await desktop.locator('#heat-certificate-form').count(),0);const retryIds=await desktop.locator('.heat-question').evaluateAll(es=>es.map(e=>e.id.slice(9)));assert.ok(retryIds.every(id=>!attemptIds.includes(id)));console.log('HEAT_RETAKE_NEW_QUESTIONS_PASS');
  console.log('HEAT_LIVE_ASSESSMENT_PASS');console.log('HEAT_AUTO_CERTIFICATE_LIVE_PASS');
  const phone=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true,storageState:certificateState});
  await phone.goto(base+'/training/zh/11/?view=exam',{waitUntil:'domcontentloaded',timeout:60000});await phone.locator('[data-certificate-download="pdf"]').waitFor();
@@ -140,6 +141,19 @@ try{
   assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Urban diagrams fit mobile '+slug);
  }
  console.log('HEAT_URBAN_MOBILE_PASS');
+ for(const lang of ['zh','en']){
+  const data=await fetch(base+'/content/training-'+lang+'.json').then(r=>r.json());
+  for(const m of data.modules){await phone.goto(base+'/training/'+lang+'/'+m.slug+'/',{waitUntil:'domcontentloaded',timeout:60000});await phone.locator('#heat-lab-form').waitFor();
+   for(let i=0;i<m.independentLab.tasks.length;i++){const q=m.independentLab.tasks[i];await phone.locator('[data-lab-step="'+i+'"]').click();
+    if(q.type==='order'){for(let j=0;j<q.answer.length;j++)await phone.locator('#heat-lab-form [data-rank="'+j+'"]').selectOption(String(q.answer[j]));}
+    else for(const v of Array.isArray(q.answer)?q.answer:[q.answer])await phone.locator('#heat-lab-form input[value="'+v+'"]').check();
+    await phone.locator('#heat-lab-form button[type="submit"]').click();assert.ok((await phone.locator('.heat-lab-feedback').innerText()).includes(q.explanation));
+   }
+   assert.ok(await phone.evaluate(()=>document.documentElement.scrollWidth-innerWidth<=2),'Independent task fits phone '+lang+'/'+m.slug);
+  }
+ }
+ console.log('HEAT_SIX_REVISIONS_LIVE_PASS');
+
 
  for(const lang of ['zh','en'])for(const slug of ['01','02','05','08','09','11']){
   await phone.goto(base+'/training/'+lang+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:60000});

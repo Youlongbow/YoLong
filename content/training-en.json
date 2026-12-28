@@ -2,14 +2,15 @@
   "lang": "en",
   "total": 11,
   "curriculum": "HEAT",
-  "version": "2026-12-27.1",
-  "updatedAt": "2026-12-27",
+  "version": "2026-12-28.1",
+  "updatedAt": "2026-12-28",
   "programme": {
     "lessonCount": 80,
     "practiceCount": 150,
     "examCount": 50,
     "passPercent": 80,
-    "moduleMinimumPercent": 60
+    "moduleMinimumPercent": 60,
+    "examPoolCount": 100
   },
   "sources": [
     {
@@ -580,7 +581,72 @@
           "Verify the pickup before moving to the agreed point."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Check the times before booking",
+        "goal": "Find the gap between pickup and check-in in three records",
+        "kind": "timeline",
+        "labels": [
+          "21:10 Arrival",
+          "21:40 Pickup",
+          "70-minute drive",
+          "22:30 Desk closes"
+        ],
+        "context": "Booking: reception closes at 22:30. Transport desk: departure at 21:40, journey 70 minutes. The hotel has not answered the late-arrival request.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which statements are established by the records? Select all that apply.",
+            "options": [
+              "Expected arrival is 22:50, after published reception hours",
+              "Late check-in still needs a hotel response",
+              "A confirmed car also confirms check-in"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Add 70 minutes to 21:40. Transport availability and check-in are separate confirmations.",
+            "demonstration": "Calculate arrival, then compare it with the hotel’s reception time.",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "The hotel is reachable and the car is not paid for. Put these actions in order.",
+            "options": [
+              "Ask whether 22:50 check-in is available and which entrance to use",
+              "Choose tonight’s accommodation from the reply, then confirm transport",
+              "Send the confirmed place and time to your contact"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Resolve the condition that makes the transport useful, arrange the journey, then communicate the result.",
+            "demonstration": "“I will arrive at 22:50. Can I check in? If so, please confirm the entrance and overnight contact number.”",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "Late check-in is unavailable. Airport accommodation has rooms; a faster but more expensive car is offered without an arrival estimate. What comes first?",
+            "options": [
+              "Keep the airport room option and verify whether the faster car can arrive before reception closes",
+              "Pay for the faster car to improve the chance of arriving in time",
+              "Cancel the original hotel before comparing transport costs"
+            ],
+            "answer": 0,
+            "explanation": "Price is not evidence of arrival time. Resolve the missing timing information while preserving a workable room.",
+            "demonstration": "Compare cost and convenience after establishing check-in timing; “faster” is not confirmation of arrival before closing.",
+            "change": "New message: the hotel declines late check-in."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Find the gap between pickup and check-in in three records",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "02",
@@ -684,7 +750,7 @@
         {
           "id": "02.7",
           "title": "Verify ability, not just possession",
-          "text": "Have each person demonstrate location reporting, an assistance call, medicine access, seatbelt checks and alarm actions. Pair people who need language, mobility or equipment support with an agreed buddy and practise together. Close training gaps through an observed task and carry the completed readiness checklist.\n\nAfter demonstration, let the learner complete the task independently and observe the result. A location report that guides the receiver to the right entrance tells more than asking whether they understand. Identify whether difficulty involves steps, language, sensory access or settings, then adjust instruction.",
+          "text": "Use your preparations once: open the offline address, find the booking reference, locate the help number and retrieve today’s essential supplies. Practise finding numbers on your device; use an agreed ordinary contact for a test call.\n\nThis module’s independent task supplies a failed-phone and delayed-bag scenario. Identify the information that still works, then put the recovery actions in order. Feedback identifies preparations that still depend on the main phone.\n\nFix the specific obstacle: enlarge unreadable text, add an entrance photograph and official name, or replace inaccessible account-dependent information with an independently accessible essential copy. Try again until you can complete the task yourself.",
           "workedExample": {
             "situation": "A companion carries a location device but cannot send a position. What next?",
             "action": "Demonstrate, have them send it independently and verify by readback",
@@ -694,7 +760,7 @@
         {
           "id": "02.8",
           "title": "Rehearse before departure",
-          "text": "Test the arrangements with a delayed flight, failed phone and replacement driver. For each change, state current location, contact, alternative and next update. Reconcile the roster, itinerary version and reception confirmation. Give everyone the same current version of the essential action card.\n\nA tabletop supplies bookings, times and messages for discussing a specific change: late reception, who updates the driver and when the contact hears. Observe who receives arrangements and what remains unconfirmed, then issue a new update to test the plan.",
+          "text": "Read the supplied packing locations and booking record, then handle a failed phone and a delayed bag. Link each choice to one fact: where the information is, whether it is accessible now, and whom to contact next.\n\nAfter submission, the page provides a demonstration and explanation before introducing a changed condition. Return to compare another approach. Apply the same three checks to your own trip and place missing essentials where you can actually retrieve them.",
           "workedExample": {
             "situation": "A flight delay would create a late-night road journey. What should a rehearsal test?",
             "action": "Receiver updates, travel conditions and accommodation alternatives",
@@ -958,7 +1024,72 @@
           "Right: retrieve and read them without the phone."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Recover pickup details after a phone failure",
+        "goal": "Identify independent backups and order the recovery steps",
+        "kind": "bag",
+        "labels": [
+          "Pocket card: address / number",
+          "Main phone: will not start",
+          "Cloud: phone approval required",
+          "Checked bag: tomorrow"
+        ],
+        "context": "You are at a station service desk. Your phone will not start. A pocket card has the hotel number and address. A cloud copy requires approval on the failed phone. Your checked bag arrives tomorrow.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which options can you use now?",
+            "options": [
+              "Retrieve the hotel contact from the pocket card",
+              "Ask staff to help call that number",
+              "Replace the card with the cloud copy and await phone approval"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "The card and staff assistance do not depend on the failed phone. The cloud copy exists but is inaccessible.",
+            "demonstration": "Find the number → ask staff to help contact the hotel → confirm that someone can receive you.",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "Order the steps for restoring tonight’s arrangements.",
+            "options": [
+              "Retrieve the card and locate the number and address",
+              "Contact the hotel to confirm entrance, reception and transport",
+              "Write down the reply and update your trusted contact through the agreed method"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Retrieve usable information, verify the current service, then communicate confirmed details.",
+            "demonstration": "“My phone has failed and I am at the station desk. Please confirm tonight’s entrance and how to contact the pickup person.”",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "The card is also in the delayed bag, but station staff can find the hotel’s public contact details. How do you adapt?",
+            "options": [
+              "Ask staff to use official hotel information, identify your booking and verify arrangements",
+              "Wait for the bag before arranging tonight’s accommodation",
+              "Take a bystander’s private lift and find the hotel on the way"
+            ],
+            "answer": 0,
+            "explanation": "A backup must be accessible when needed. An independently obtained official contact is usable now.",
+            "demonstration": "Next time, keep essential information separate from checked baggage and retrieve it once before departure.",
+            "change": "Changed condition: the card is not in your hand luggage."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Identify independent backups and order the recovery steps",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "03",
@@ -1022,7 +1153,7 @@
         {
           "id": "03.3",
           "title": "Choose a place with access to exits and help",
-          "text": "Wait where staff can see you, exits are usable and people are separated from moving traffic. Identify the departure direction and keep bags accessible. Agree a meeting point and contact procedure if separated. When conditions change, adjust position and grouping before attending to routine tasks.\n\nPlace yourself in the actual route: visibility of companions, obstruction, distance to help and possible movement. A quiet corner with poor exit visibility or assistance may be a poor waiting place.",
+          "text": "Wait where staff can see you, exits are usable and people are separated from moving traffic. Identify the departure direction and keep bags accessible. Agree a meeting point and contact procedure if separated. When conditions change, adjust position and grouping before attending to routine tasks.",
           "workedExample": {
             "situation": "Which is the better place to wait for pickup?",
             "action": "A staffed waiting area with usable exits, separated from traffic",
@@ -1103,7 +1234,7 @@
         {
           "id": "03.8",
           "title": "Convert routine experience into a skill",
-          "text": "At a new location, conduct a 60-second scan for entry, exit, help point, hazard and buddy position. Tell your partner two observations and one action option, then verify accuracy. Repetition improves useful observation and reveals features you repeatedly overlook, such as signs, exits or changing pedestrian flow.\n\nA useful observation exercise needs shared material and feedback. Two learners examine one layout, describe exits and assistance and choose a position, then compare with the facts. Different choices may both work; discuss their conditions instead of insisting on identical answers.",
+          "text": "Open this module’s plan and locate yourself, both doors and the service desk. Separate facts visible in the plan from matters that require an enquiry. Make your selections before opening the explanation.\n\nThe next task changes one condition. Check whether your previous position still offers a usable route and help, and identify what remains unconfirmed. Every choice has supplied evidence and feedback, so the whole exercise can be completed independently.",
           "workedExample": {
             "situation": "What should a 60-second location scan produce?",
             "action": "Two verifiable observations, an exit and an action option",
@@ -1352,7 +1483,68 @@
           "Left: confirm the route before choosing it."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Read the plan, then ask a useful question",
+        "goal": "Use route and service changes while separating observation from inference",
+        "kind": "plan",
+        "labels": [
+          "Door A: three trolleys",
+          "Door B: door closed",
+          "Desk: staff present",
+          "You and companion"
+        ],
+        "context": "The plan shows current observations. Three trolleys stand at door A. Door B is shut; whether it can open is unconfirmed. You are beside the staffed desk. The reason for the trolleys is not given.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which statements can go directly into your observation report?",
+            "options": [
+              "Three trolleys are in front of door A",
+              "Door B is currently shut",
+              "Someone has deliberately blocked every exit"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Position, count and door state are observations; intent and blockage of all exits are not established.",
+            "demonstration": "“There are three trolleys at A and B is shut. Which exit is usable?”",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "You need to meet a friend. Which question is most useful first?",
+            "options": [
+              "Can door B be used, and where can we meet without obstructing the route?",
+              "Who owns the trolleys and which shift placed them?",
+              "Is attendance higher than last week?"
+            ],
+            "answer": 0,
+            "explanation": "The first question informs where to go now; the others add context without resolving the meeting route.",
+            "demonstration": "Ask the question that changes your action before pursuing non-urgent background.",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "Staff confirm B is usable, but your friend needs a step-free route. What next?",
+            "options": [
+              "Check for steps beyond B, then confirm a meeting point both can reach",
+              "Send a photo of B and let your friend decide on arrival",
+              "Keep the original meeting point and allow more waiting time"
+            ],
+            "answer": 0,
+            "explanation": "An open exit and an accessible route are different conditions; the new need changes what must be checked.",
+            "demonstration": "“Are there steps anywhere from B to the desk? If so, which step-free route is available now?”",
+            "change": "New message: your companion needs a step-free route."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Use route and service changes while separating observation from inference",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "04",
@@ -1395,7 +1587,7 @@
         {
           "id": "04.4",
           "title": "State boundaries and commitments",
-          "text": "State what you can decide: show a booking, contact the operator or wait for verification. Ask the relevant person to confirm commitments affecting others. Use short interpreted segments and read back money and time. Set a space boundary clearly: “Please give me room; I am willing to discuss this at reception.” Record the agreement.\n\nA boundary can be calm and specific: “I can show my order; others decide their own payment.” Offer a feasible next step such as contacting the operator together. Clear scope reduces repetition and helps the other person choose how to continue.",
+          "text": "State what you can decide: show a booking, contact the operator or wait for verification. Ask the relevant person to confirm commitments affecting others. Use short interpreted segments and read back money and time. Set a space boundary clearly: “Please give me room; I am willing to discuss this at reception.” Record the agreement.",
           "workedExample": {
             "situation": "You are asked to commit another traveller to a charge. How should you respond?",
             "action": "Explain your authority and ask that person to confirm the amount",
@@ -1670,7 +1862,72 @@
           "Distinguish a promise to check from a confirmed arrangement."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Turn a disagreement into an actionable request",
+        "goal": "Build a dialogue containing a fact, a request and a response time",
+        "kind": "messages",
+        "labels": [
+          "Booking: paid",
+          "Desk: no record found",
+          "Manager: can check",
+          "You: confirmation email"
+        ],
+        "context": "The hotel desk cannot find payment. Your email shows tonight’s date and reference H308. The duty manager can check the account; translation software is available.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "What belongs in the first request?",
+            "options": [
+              "Show tonight’s date, reference H308 and payment record",
+              "Ask the manager to check and give a reply time",
+              "Require acknowledgement of staff error before checking"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Provide shared checkable facts and a next action. The source of the error is not established.",
+            "demonstration": "“Here is the payment email for H308 tonight. Could the manager check it? I will wait in the lobby; when should I ask for an update?”",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "Put these communication steps in order.",
+            "options": [
+              "Show the record and state one issue at a time",
+              "Ask specifically for the manager to check",
+              "Confirm who checks, where you wait and when to expect a reply"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Facts align the issue; a request establishes action; a recap checks shared understanding.",
+            "demonstration": "Pause for translation and a reply, then verify numbers, places and times.",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "The manager needs 20 minutes. Another desk can check for free but has a queue. You have no onward deadline. How do you choose?",
+            "options": [
+              "Compare waits and current ownership, choose one route and update the original contact",
+              "Have both desks independently recreate the booking and use the first result",
+              "Change queues solely because the other desk is closer"
+            ],
+            "answer": 0,
+            "explanation": "You can compare waiting options while keeping responsibility clear and preventing conflicting arrangements.",
+            "demonstration": "“Have you started checking? How long would the other desk take? I will confirm whether to continue here.”",
+            "change": "Changed condition: a second service channel is available."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Build a dialogue containing a fact, a request and a response time",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "05",
@@ -1713,7 +1970,7 @@
         {
           "id": "05.4",
           "title": "Plan for no signal and delays",
-          "text": "Before a coverage gap, report entry point, expected exit time and the agreed overdue action. Re-establish contact after leaving it. Update the receiver and return plan promptly when delay is foreseeable. Let the designated passenger manage communications while the driver retains attention on the road.\n\nMark expected entry and exit from a coverage gap so the receiver understands the planned absence. Check under the shared agreement if exit is overdue. Direct emergency information, such as a collision or distress call, warrants immediate assistance.",
+          "text": "Before a coverage gap, report entry point, expected exit time and the agreed overdue action. Re-establish contact after leaving it. Update the receiver and return plan promptly when delay is foreseeable. Let the designated passenger manage communications while the driver retains attention on the road.",
           "workedExample": {
             "situation": "Before a 20-minute coverage gap, what should you report?",
             "action": "Entry point, expected exit time and overdue action",
@@ -1723,7 +1980,7 @@
         {
           "id": "05.5",
           "title": "Compare access, assistance and stamina along a route",
-          "text": "A shorter line on a map may not be usable now. Confirm the start and exact destination, then check notices, opening times, lighting, weather, surfaces and help points. For narrow passages, bridges, underpasses or single-exit spaces, check access and where you can still change your choice before entering.\n\nAn alternative must differ at the point that matters. Two routes that both cross the same closed bridge do not solve the closure. Verify access from a place where stopping and choosing remain possible, using confirmed local arrangements.\n\nRecalculate when switching from a vehicle to walking. Consider each person’s walking ability, bag weight, shoes, water, rest points and daylight. Open stretches also bring sun, wind, rain and greater distances from help. Confirm the next usable rest or pickup point before setting off.\n\nUse recognisable junctions and service points to check progress. Pain, insufficient remaining water, worsening weather or closed access justify a new arrangement. Tell the receiving person the revised route, stopping point and arrival estimate, and obtain confirmation.",
+          "text": "A shorter line on a map may not be usable now. Confirm the start and exact destination, then check notices, opening times, lighting, weather, surfaces and help points. For narrow passages, bridges, underpasses or single-exit spaces, check access and where you can still change your choice before entering.\n\nAn alternative must differ at the point that matters. Two routes that both cross the same closed bridge do not solve the closure. Verify access from a place where stopping and choosing remain possible, using confirmed local arrangements.\n\nRecalculate when switching from a vehicle to walking. Consider each person’s walking ability, bag weight, shoes, water, rest points and daylight. Open stretches also bring sun, wind, rain and greater distances from help. Confirm the next usable rest or pickup point before setting off.\n\nUse recognisable junctions and service points to check progress. Pain, insufficient remaining water, worsening weather or closed access justify a new arrangement. Tell the contact the revised route, stopping point and arrival estimate, and obtain confirmation.",
           "workedExample": {
             "situation": "Route A is shorter but uses a closed underpass. Route B is longer, has an open service station and is confirmed accessible on foot.",
             "action": "Assess B against the group’s ability and supplies, arranging rest and reception; request transport assistance if walking is unsuitable.",
@@ -1746,7 +2003,7 @@
               "answer": 0,
               "options": [
                 {
-                  "text": "Rest there, arrange suitable pickup and update the receiving person",
+                  "text": "Rest there, arrange suitable pickup and update the contact",
                   "feedback": "Passable access does not guarantee that every person can finish; adapt to their condition."
                 },
                 {
@@ -1764,7 +2021,7 @@
         {
           "id": "05.6",
           "title": "Handle checkpoints predictably",
-          "text": "Prepare required documents, slow down, follow instructions and keep hands visible. Use one calm speaker and explain before reaching for documents. Request interpretation when needed. After passing, record time and conditions and update the receiver from a suitable place. Verify changes to destination or personnel through the established booking or reception channel.\n\nPrepare required documents, slow down and follow clear checkpoint instructions. Agree who explains the journey while others keep movements calm. Ask for explanation in short phrases when language is difficult. Verify local procedures, photography rules and document needs beforehand.",
+          "text": "Prepare the required documents before reaching the checkpoint. The driver slows down and follows the instructions on site. Agree on one speaker; other occupants keep movements calm. Explain where a document is and what you intend to do before reaching into a pocket or bag.\n\nFor example: “My document is in the bag on my right. May I take it out?” If you do not understand, request a short explanation or available interpretation. Establish whether the instruction concerns documents, waiting or moving position. Check local procedures and photography rules before travel.\n\nAfter passing, update your contact from a suitable location with the time, place and actual delay. If the original pickup or destination is changed, verify it through your established channel when it is safe to communicate.",
           "workedExample": {
             "situation": "At a checkpoint your documents are in a bag. How should you retrieve them?",
             "action": "Explain the movement and retrieve them predictably as directed",
@@ -1774,17 +2031,34 @@
         {
           "id": "05.7",
           "title": "Respond to breakdown or collision",
-          "text": "First assess traffic, fire or smoke, terrain and external threats; these determine whether occupants remain inside or move to a safer position. Place warnings only where safe. Account for people, assess injuries, report location and assistance needs, and coordinate recovery, replacement transport or medical help.\n\nAfter stopping, assess traffic, fire or smoke, road edge and passengers. Staying inside or moving to protection depends on road type, vehicle position and local emergency guidance. Seek operator or responder instructions and describe travel direction and landmarks.",
+          "text": "From your present position, check four things: whether the vehicle is in a live lane, which side has passing traffic, whether there is fire or smoke, and whether the ground outside has a barrier, drop or other obstruction. Use hazard lights and promptly report the location, direction of travel and occupants’ needs.\n\nWhere the vehicle is clear of traffic, an exit on the side away from traffic is usable and a protected place can be reached, follow local road guidance to leave on that side. Inspect the ground beyond a barrier and wait clear of the carriageway and the area into which a struck vehicle could move.\n\nIf the vehicle is in a live lane, leaving is unsafe and there is no immediate internal danger such as fire or smoke, keep seat belts fastened and contact local road emergency services immediately for guidance. Report new fire or smoke at once and use available escape conditions. Road layout and traffic direction affect the response.\n\nThe module diagram supplies actual traffic, door and barrier positions. Check both whether an exit is usable and whether there is somewhere suitable to wait after leaving.",
           "workedExample": {
             "situation": "A vehicle breaks down roadside. What determines whether to stay inside or exit?",
             "action": "Traffic, fire or smoke, terrain and external threats",
             "reason": "Current hazards determine positioning; similar faults can need different actions in different road conditions."
-          }
+          },
+          "operationSteps": [
+            {
+              "kind": "roadcheck",
+              "title": "Inspect beyond the door",
+              "text": "Locate passing traffic and usable ground; also check for fire, smoke and drops."
+            },
+            {
+              "kind": "roadexit",
+              "title": "Connect exit to waiting place",
+              "text": "When safe exit is established, use the side away from traffic to reach a suitable protected place."
+            },
+            {
+              "kind": "roadhelp",
+              "title": "Report a findable location",
+              "text": "Give the road, direction and marker; say where people are waiting and what assistance is needed."
+            }
+          ]
         },
         {
           "id": "05.8",
           "title": "Confirm people have arrived and report road changes",
-          "text": "Confirm arrival by name and close the journey leg with agreed contact. Hand over new road conditions, checkpoint changes, vehicle defects and fatigue concerns. Update the return plan. Repeat relevant checks after a driver or vehicle change so the return receives the same preparation as the outbound leg.\n\nAn arrival update states who is received, who needs help and who follows up. Driver feedback should identify road section, time and change. Before using it on another journey, check whether it still applies.",
+          "text": "Confirm arrival by name and close the journey leg with agreed contact. Hand over new road conditions, checkpoint changes, vehicle defects and fatigue concerns. Update the return plan. Repeat relevant checks after a driver or vehicle change so the return receives the same preparation as the outbound leg.",
           "workedExample": {
             "situation": "How do you close a journey leg after arrival?",
             "action": "Account for arrivals and notify the agreed contact",
@@ -2089,7 +2363,72 @@
           "Get a reception reply and settle the onward arrangements."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "After a breakdown, locate a place for people",
+        "goal": "Check exit direction, ground and waiting position together",
+        "kind": "road",
+        "labels": [
+          "Top: moving traffic →",
+          "Vehicle: on shoulder",
+          "Lower door: usable",
+          "Beyond barrier: flat path"
+        ],
+        "context": "The vehicle is on the shoulder beside moving traffic at the top. The lower-side door opens to a reachable flat path beyond a barrier. There is no fire or smoke. Local guidance calls for waiting clear of traffic when it is safe to leave.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which conditions jointly support leaving on the lower side?",
+            "options": [
+              "The lower door is usable and away from passing traffic",
+              "A flat waiting place beyond the barrier is reachable",
+              "The vehicle is stationary, so every door is equivalent"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Check the door and the ground beyond it together; stopping your vehicle does not stop adjacent traffic.",
+            "demonstration": "Inspect the landing area away from traffic → leave as directed → wait clear of where the vehicle could be pushed if struck.",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "For this case, where safe exit is established, order the three steps.",
+            "options": [
+              "Identify the exit side and waiting point and assist those who need help",
+              "Use the side away from traffic to reach the protected waiting place",
+              "Report road direction, marker details and occupants’ condition to arrange assistance"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "These steps apply to the stated conditions. Another person can call concurrently; help need not wait for every action to finish.",
+            "demonstration": "Report the road, direction and nearby marker, then say where the occupants are waiting.",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "In a different breakdown the vehicle is in a live lane, traffic passes on both sides, there is no fire or smoke and no safe exit route. What do you do?",
+            "options": [
+              "Keep belts and hazards on and immediately report the trapped position to road emergency services",
+              "Repeat the earlier diagram and leave immediately through the passenger door",
+              "Retrieve all luggage before deciding whether to leave"
+            ],
+            "answer": 0,
+            "explanation": "A safe exit route is missing this time. The previous action cannot be copied; new fire or smoke would require immediate reassessment.",
+            "demonstration": "“We are in a live lane with traffic on both sides. Four people cannot safely get out. Our direction and marker are…”",
+            "change": "Comparison case: the vehicle’s relationship to traffic changes."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Check exit direction, ground and waiting position together",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "06",
@@ -2122,7 +2461,7 @@
         {
           "id": "06.3",
           "title": "Manage room access and callers",
-          "text": "Verify unexpected maintenance or deliveries using a reception number you obtained independently. Request repair or another room for a defective lock. Store valuables and documents using available secure arrangements. Meet unfamiliar visitors in staffed public areas and share relevant plans with a trusted contact.\n\nFor unexpected maintenance or deliveries, verify through your known reception contact. Maintain personal space and agree access after verification. Where follow-up is needed, record the person, time and task and clarify any property handover.",
+          "text": "Verify unexpected maintenance or deliveries using a reception number you obtained independently. Request repair or another room for a defective lock. Store valuables and documents using available secure arrangements. Meet unfamiliar visitors in staffed public areas and share relevant plans with a trusted contact.",
           "workedExample": {
             "situation": "Someone knocks for maintenance you did not request. How should you verify?",
             "action": "Confirm identity and work through the known reception number",
@@ -2132,7 +2471,7 @@
         {
           "id": "06.4",
           "title": "Act on fire or smoke",
-          "text": "Raise the alarm and leave by a clear, usable escape route, closing doors behind you where possible, then report at the assembly point. If smoke blocks a route, use an available safe alternative. If trapped, close doors against smoke and fire, report the exact room and number of people to emergency services or reception, and signal your position.\n\nReassess familiar exits against current smoke and fire. Use a clear route and report at assembly when viable; if blocked, use an available alternative or separate from smoke and fire and report exact location to fire services. Responsible personnel determine re-entry.",
+          "text": "When an alarm sounds or you discover fire or smoke, follow the premises’ evacuation instructions using a currently usable escape route, closing doors behind you where possible. Use escape stairs rather than ordinary lifts during a fire. At the assembly point, report yourself and your companions to the person accounting for occupants.\n\nCheck the route for fire or smoke before proceeding. If the familiar stairway is blocked, use another escape route that can still be reached safely; do not enter a smoke- or fire-blocked passage merely to reach a particular exit. If you need assistance, use the evacuation arrangements confirmed with the premises before your stay.\n\nIf you cannot leave safely, close the door to separate yourself from fire and smoke and immediately report the building, floor, room and number of people to the fire service. Explain blocked access and assistance needs, and follow guidance for signalling. Once outside, wait for authorised confirmation before re-entering.",
           "workedExample": {
             "situation": "A fire alarm sounds and a usable stairway is clear of smoke. What next?",
             "action": "Leave by the clear escape route and report at assembly",
@@ -2142,7 +2481,7 @@
         {
           "id": "06.5",
           "title": "Plan departure when entering a venue",
-          "text": "Identify exits, staff, a meeting point and pickup location on arrival. Observe density, direction of flow and passage width; move towards less crowded space while movement remains voluntary. Agree contact and meeting arrangements if separated, including support for children or people needing assistance.\n\nAgree a meeting point and separation contact on entry, then reassess actual crowds and transport on departure. If the original pickup is blocked, confirm an accessible alternative with the operator. Ensure companions understand the same named entrance.",
+          "text": "Identify exits, staff, a meeting point and pickup location on arrival. Observe density, direction of flow and passage width; move towards less crowded space while movement remains voluntary. Agree contact and meeting arrangements if separated, including support for children or people needing assistance.",
           "workedExample": {
             "situation": "On entering a large venue, what should companions agree?",
             "action": "Exits, meeting point, separation contact and departure transport",
@@ -2157,7 +2496,24 @@
             "situation": "Dense crowd movement starts carrying you along. How do you protect yourself?",
             "action": "Keep footing, bent arms for breathing space and seek less compressed side space",
             "reason": "Balance and chest space matter immediately; retrieving items or forcing against the flow raises fall and compression risk."
-          }
+          },
+          "operationSteps": [
+            {
+              "kind": "crowdspace",
+              "title": "While you can move freely",
+              "text": "Notice bottlenecks, move early toward usable space and agree a meeting point."
+            },
+            {
+              "kind": "crowdstance",
+              "title": "If compression develops",
+              "text": "Stay upright, hold bent arms in front of your chest for breathing space and seek a feasible way out with the flow."
+            },
+            {
+              "kind": "crowdbag",
+              "title": "If belongings drop or catch",
+              "text": "Prioritise standing and breathing, release entanglements and do not bend into the crowd’s feet to retrieve an item."
+            }
+          ]
         },
         {
           "id": "06.7",
@@ -2491,7 +2847,72 @@
           "During familiarisation, check the final exit and another usable route."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Where an exit is and whether you can reach it",
+        "goal": "Use route changes to choose a route and report a trapped location",
+        "kind": "plan",
+        "labels": [
+          "Stair A: smoke",
+          "Stair B: clear access",
+          "You: room 306",
+          "Ordinary lift"
+        ],
+        "context": "The alarm sounds. You are in room 306. Smoke affects the corridor toward stair A. The route toward B is clear; exit signs point to B and staff confirm it is usable.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which facts directly affect this route choice?",
+            "options": [
+              "Smoke affects the route toward A",
+              "B is clear and confirmed usable",
+              "A is usually nearer than B"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Current smoke and access determine usability; usual proximity does not outweigh present smoke.",
+            "demonstration": "Follow the currently usable signs toward B, close doors behind you where possible and report your group at assembly.",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "With route B still clear and usable, put these actions in order.",
+            "options": [
+              "Tell companions to use stair B and start leaving",
+              "Follow the route and stairs, closing doors where possible",
+              "At assembly, report numbers and assistance needs"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Departure, movement and accounting connect in sequence. If conditions change, do not enter smoke merely to finish the original sequence.",
+            "demonstration": "The ordinary lift is not the fire escape route in this case.",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "Both corridors from another room are blocked by fire or smoke; the room is not yet affected. What should you tell the fire service?",
+            "options": [
+              "Building, floor, room, people and blocked exits, then follow instructions",
+              "Give only the hotel name and leave the desk to add the location",
+              "Ask for the arrival estimate first and give room details later"
+            ],
+            "answer": 0,
+            "explanation": "Rescue needs a precise location and access limitations. Close the door to separate smoke and fire and report the trapped location clearly.",
+            "demonstration": "“Hotel…, third floor, room 306, two people inside. Smoke blocks both corridors. We have closed the door; please advise.”",
+            "change": "Comparison case: both routes are affected."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Use route changes to choose a route and report a trapped location",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "07",
@@ -2514,7 +2935,7 @@
         {
           "id": "07.2",
           "title": "Leave by a safe route when available",
-          "text": "When a route is visibly usable and leads away from the attack, leave promptly without collecting luggage. Use a short instruction to encourage nearby people. Continue to relative safety, then contact local emergency services with the location, people affected and hazards actually known.\n\nA viable route leads away from danger and is currently passable. Prompt nearby people briefly and keep watching access. Give a fuller report from a position where contact is safe; recording and belongings should not delay a usable escape.",
+          "text": "When a route is visibly usable and leads away from the attack, leave promptly without collecting luggage. Use a short instruction to encourage nearby people. Continue to relative safety, then contact local emergency services with the location, people affected and hazards actually known.",
           "workedExample": {
             "situation": "You see a clear exit leading away from the attack. What should you do?",
             "action": "Leave promptly, encourage nearby people briefly and leave luggage",
@@ -2524,7 +2945,7 @@
         {
           "id": "07.3",
           "title": "Find temporary protection when leaving is unsafe",
-          "text": "If leaving would take you into danger, use available physical protection and a room that can be secured. Stay away from windows, entrances and direct sightlines; silence sound and vibration on the phone. Share the exact location when safe. Continue to monitor smoke, exits and reliable instructions as conditions change.\n\nTemporary protection depends on the space. A lockable door, substantial cover and distance from entrances each contribute; being out of view alone does not establish adequate protection. Keep quiet, report location when safe and follow reliable response directions.",
+          "text": "If leaving would take you into danger, use available physical protection and a room that can be secured. Stay away from windows, entrances and direct sightlines; silence sound and vibration on the phone. Share the exact location when safe. Continue to monitor smoke, exits and reliable instructions as conditions change.",
           "workedExample": {
             "situation": "The only visible exit leads into danger and a lockable room is available. What should you choose?",
             "action": "Use the protective space, secure it and stay away from doors and windows",
@@ -2554,7 +2975,7 @@
         {
           "id": "07.6",
           "title": "Seek help where mines or unexploded ammunition may remain",
-          "text": "Learn local mine and unexploded-ordnance signs and movement advice before travel. On seeing ammunition remnants, warning signs or a suspect object, stop approaching, alert companions and report your location. If you may already be in a contaminated area, stay still and obtain specialist movement guidance.\n\nConfirm local hazardous-area and known-safe-route information before travel. If you may have entered a mined or unexploded-ordnance area, both position and route can be hazardous; stop further movement and seek specialist guidance. Describe people and location and await reliable directions.",
+          "text": "Learn local mine and unexploded-ordnance signs and movement advice before travel. On seeing ammunition remnants, warning signs or a suspect object, stop approaching, alert companions and report your location. If you may already be in a contaminated area, stay still and obtain specialist movement guidance.",
           "workedExample": {
             "situation": "You may already be in an area containing unexploded ordnance. What next?",
             "action": "Stop, alert companions and obtain specialist movement guidance",
@@ -2564,7 +2985,7 @@
         {
           "id": "07.7",
           "title": "Cooperate with responding personnel",
-          "text": "Keep hands clearly visible and follow responding personnel’s instructions. Identify anyone needing help and their injuries. When safe, give concise facts about the last observed threat and unaccounted-for people. At the designated safe area, account for companions and hand over essential information.\n\nResponders first need to identify the scene and people’s status. Keep hands visible and follow movement instructions; state assistance needs briefly. From the designated position, provide known facts, unconfirmed people and urgent medical needs to support further response.",
+          "text": "Keep hands clearly visible and follow responding personnel’s instructions. Identify anyone needing help and their injuries. When safe, give concise facts about the last observed threat and unaccounted-for people. At the designated safe area, account for companions and hand over essential information.",
           "workedExample": {
             "situation": "Responders enter the scene. How should you cooperate?",
             "action": "Keep hands visible, follow instructions and identify people needing help",
@@ -2805,7 +3226,72 @@
           "Give your companion a brief direction and move away."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Read the positions before choosing movement or shelter",
+        "goal": "Explain an action with spatial evidence and adapt to change",
+        "kind": "plan",
+        "labels": [
+          "East: active violence",
+          "West door: outside",
+          "You: west desk",
+          "East corridor: toward incident"
+        ],
+        "context": "The plan shows observed positions. You are by the west desk, the west door is open and the passage outside is unobstructed. Active violence is to the east. Your bag is in the east corridor.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which two observations support using the west door now?",
+            "options": [
+              "The west door leads away from the eastern incident",
+              "The west door and passage outside are currently usable",
+              "Your bag is in the familiar east corridor"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Direction and passability jointly support the choice; luggage location does not justify returning toward danger.",
+            "demonstration": "Trace yourself → west door → outside passage and check whether that path crosses the incident.",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "Order the actions for the conditions in the plan.",
+            "options": [
+              "Tell companions briefly to use the west door and leave the bag",
+              "Continue along the passage away from the incident",
+              "From a place where communication is safe, report known facts and assistance needs"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Use the current opportunity to leave, then communicate from a suitable position; completing a report should not delay departure.",
+            "demonstration": "“Come with me through the west door.” Once clear, report the building, incident location and people with you.",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "Comparison: you are in a lockable room; the only corridor outside leads toward a visible attacker. What do you arrange now?",
+            "options": [
+              "Lock the room, move away from doors and windows, silence the phone and report your location when safe while monitoring changes",
+              "Move down the corridor toward the exit and then assess whether you have been seen",
+              "Keep the door open so rescuers can find you"
+            ],
+            "answer": 0,
+            "explanation": "The exit route now crosses direct danger, changing the choice; continue to monitor smoke, fire and reliable rescue instructions.",
+            "demonstration": "Report the floor and room, silence sound and vibration, and use a communication method suited to the circumstances.",
+            "change": "Changed position: the only corridor crosses direct danger."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Explain an action with spatial evidence and adapt to change",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "08",
@@ -2828,7 +3314,7 @@
         {
           "id": "08.2",
           "title": "Preserve life during property robbery",
-          "text": "If an armed person demands property, move predictably, keep hands visible and explain before reaching for items. Focus on keeping the encounter stable and getting clear of it. Once separated, reach a staffed place, check for injuries and contact local emergency services.\n\nUnder weapon threat, make movements understandable. Briefly explain reaching for a wallet or document and move calmly. Once separated, check yourself and companions before using safe channels for loss reporting, police contact and reception.",
+          "text": "During an armed demand for property, make your movements visible and understandable. Keep your hands visible; explain before reaching for a wallet, for example: “It is in my inside coat pocket. I will take it out slowly.” Respond to the instructions and pace of the situation with immediate personal safety in mind.\n\nAfter disengaging, reach a place where help is available, check yourself and your companions for injuries, and contact local emergency services. Then use your own account or provider channels to report lost cards, devices and documents. Record the time, place and specific behaviour you remember.\n\nA demand to enter a vehicle or move to a private place changes the conditions. The next lesson explains how to use public settings and staff when an opportunity to seek help remains.",
           "workedExample": {
             "situation": "An armed person demands your wallet from an inside pocket. How should you move?",
             "action": "Explain its location and move predictably with hands visible",
@@ -2858,7 +3344,7 @@
         {
           "id": "08.5",
           "title": "Attend to basic needs when freedom is restricted",
-          "text": "Attend to water, food, medicines, rest and hygiene and express basic needs calmly. Divide time into manageable periods, use gentle movement where possible and maintain awareness of time and personal condition. Use calm, concise communication with others to preserve energy and decision-making capacity.\n\nMaintain basic functioning through manageable actions: express water or medication needs, rest or move where permitted and communicate briefly. Conditions vary widely; adapt to what is allowed, conserve strength and notice physical changes.",
+          "text": "Attend to water, food, medicines, rest and hygiene and express basic needs calmly. Divide time into manageable periods, use gentle movement where possible and maintain awareness of time and personal condition. Use calm, concise communication with others to preserve energy and decision-making capacity.",
           "workedExample": {
             "situation": "When movement is restricted over time, what helps maintain function?",
             "action": "Attend to water, medicines and rest; structure time and state needs calmly",
@@ -2878,7 +3364,7 @@
         {
           "id": "08.7",
           "title": "State injuries and needs after rescue",
-          "text": "During rescue, keep hands visible and follow responders’ instructions. In a safe area confirm identity, injuries, medication needs and companions. Reconnect with trusted people through reliable channels and arrange medical review, rest and appropriate psychological support. Provide a factual timeline to those assisting you.\n\nMeet immediate needs in handover: identity, urgent injury, medication and desired contact. Tell receivers what has been done, then arrange a quiet setting, health care and suitable support. Record experiences at the person’s capacity and pace without repeated demands for a full account.",
+          "text": "During rescue, keep hands visible and follow responders’ instructions. In a safe area confirm identity, injuries, medication needs and companions. Reconnect with trusted people through reliable channels and arrange medical review, rest and appropriate psychological support. Provide a factual timeline to those assisting you.",
           "workedExample": {
             "situation": "After rescue into safety, what should be handed over first?",
             "action": "Identity, injuries, medication needs and companions’ status",
@@ -2888,7 +3374,7 @@
         {
           "id": "08.8",
           "title": "Regain choices and everyday routines",
-          "text": "Restore choices to the person, including whom to contact, who accompanies them for care and how rest is arranged. Adapt work or study to recovery. Offer continuing confidential support and allow the person to choose their pace for discussing the experience and resuming daily activity.\n\nOffer choices and restore control to the person. Ask who should accompany them to care or when another call suits them. Share only information needed for support and resume work or study according to actual condition.",
+          "text": "Restore choices to the person, including whom to contact, who accompanies them for care and how rest is arranged. Adapt work or study to recovery. Offer continuing confidential support and allow the person to choose their pace for discussing the experience and resuming daily activity.",
           "workedExample": {
             "situation": "What is a suitable approach to supporting recovery after an event?",
             "action": "Offer care and confidential support while restoring personal choices",
@@ -3119,7 +3605,68 @@
           "Confirm the venue and departure only after a clear reply."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Organise facts and help after an alarming message",
+        "goal": "Separate original claims, independent confirmation and the next request for help",
+        "kind": "messages",
+        "labels": [
+          "16:05 Person: at venue",
+          "16:40 New number: payment demand",
+          "Known number: no answer",
+          "Venue desk: can assist"
+        ],
+        "context": "Your friend reported being at the venue at 16:05. At 16:40 a new number claims the friend is being held and demands payment. The known number is unanswered; the venue desk can help check. The claim is unverified.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "What should the initial record preserve?",
+            "options": [
+              "The 16:05 personal update and exact 16:40 claim, separately timed and attributed",
+              "The unanswered known number and channels being contacted",
+              "Rewrite every record as “kidnapping confirmed”"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Preserving the original words supports checking; an unanswered call alone does not verify the claim.",
+            "demonstration": "Separate “last personal confirmation”, “new claim” and “checks made” so helpers can see the evidence.",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "The message includes a direct threat of harm. How should personal verification and emergency assistance be arranged?",
+            "options": [
+              "Preserve the original message, verify through known channels and report the threat to police or appropriate assistance concurrently",
+              "Wait until every timeline detail agrees before contacting assistance",
+              "Have each relative separately contact the caller to compare answers"
+            ],
+            "answer": 0,
+            "explanation": "Report an urgent threat promptly. Verification and help can proceed together, with one person consolidating updates.",
+            "demonstration": "“This threat is not independently confirmed. The exact words were… Last personal contact was… We have tried…”",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "Your friend calls through the known channel, confirms a phone problem at the venue and can leave normally. What next?",
+            "options": [
+              "Update helpers already contacted, retain the suspicious call record and follow police advice",
+              "Delete the original messages and resume plans without updates",
+              "Keep the old claim marked as confirmed confinement until the caller explains"
+            ],
+            "answer": 0,
+            "explanation": "The new confirmation changes the person’s status; services already contacted also need the update.",
+            "demonstration": "Give the confirmation time, current location and new contact plan, separating the person’s status from the suspicious call.",
+            "change": "New message: personal contact through a known channel."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Separate original claims, independent confirmation and the next request for help",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "09",
@@ -3132,7 +3679,7 @@
         {
           "id": "09.1",
           "title": "Establish safe conditions for care",
-          "text": "Check traffic, smoke, electricity and ongoing violence before approaching. Use available protective equipment and rapidly check responsiveness, normal breathing and severe bleeding. Assign a specific person to call local emergency services and another to bring supplies and guide responders, while beginning care for the condition found.\n\nScene assessment establishes safe access and who must first address danger. When aid is safe, assign calling and supplies while responding to the urgent problem. Dispatch can guide continuously; describe conditions and observed status.",
+          "text": "Check traffic, smoke, electricity and ongoing violence before approaching. Use available protective equipment and rapidly check responsiveness, normal breathing and severe bleeding. Assign a specific person to call local emergency services and another to bring supplies and guide responders, while beginning care for the condition found.",
           "workedExample": {
             "situation": "Someone is injured beside fast-moving traffic. What comes before approaching?",
             "action": "Assess hazards and establish safe access and assistance",
@@ -3147,7 +3694,24 @@
             "situation": "An arm wound is bleeding heavily. What is the immediate care action?",
             "action": "Apply continuous direct pressure while arranging emergency help",
             "reason": "Severe bleeding needs prompt control; washing or repeatedly interrupting pressure delays it."
-          }
+          },
+          "operationSteps": [
+            {
+              "kind": "dressing",
+              "title": "Locate the bleeding point",
+              "text": "When safe to approach, use available protection and cover the wound with a dressing or clean cloth. Leave embedded objects in place and press around them."
+            },
+            {
+              "kind": "pressure",
+              "title": "Maintain direct pressure",
+              "text": "Apply firm, continuous pressure over the dressing; do not repeatedly release it to inspect. The diagram explains placement; technique quality requires practical feedback."
+            },
+            {
+              "kind": "carecall",
+              "title": "Call and monitor alongside care",
+              "text": "Ask a named person to call and confirm connection. Monitor responsiveness and breathing and report when pressure began."
+            }
+          ]
         },
         {
           "id": "09.3",
@@ -3162,7 +3726,7 @@
         {
           "id": "09.4",
           "title": "Recognise heat illness and cool promptly",
-          "text": "Confusion, altered speech, collapse or seizures in heat call for an emergency heat-stroke response. Call for medical help, move to shade, remove excess outer clothing and cool promptly with water on the skin and airflow. Keep someone observing breathing. Give nothing by mouth when consciousness or swallowing is impaired.\n\nAltered mental state in heat calls for immediate emergency help and cooling; a thermometer reading is not a prerequisite. One person calls while another assists with a cooler setting and cooling, monitoring breathing. Use methods suited to conditions and emergency guidance.",
+          "text": "Confusion, altered speech, collapse or seizures in heat call for an emergency heat-stroke response. Call for medical help, move to shade, remove excess outer clothing and cool promptly with water on the skin and airflow. Keep someone observing breathing. Give nothing by mouth when consciousness or swallowing is impaired.",
           "workedExample": {
             "situation": "In heat, a companion becomes confused and speaks abnormally. What is the priority?",
             "action": "Obtain emergency help and begin prompt cooling in shade",
@@ -3182,7 +3746,7 @@
         {
           "id": "09.6",
           "title": "Arrange transport and handover",
-          "text": "Confirm destination, transport and en-route support with medical assistance or emergency dispatch. Minimise unnecessary movement when spinal injury is suspected, while acting on guidance if danger or lifesaving care requires movement. Hand over mechanism, symptoms, care, changes and times so the next responder can continue promptly.\n\n“Go to hospital” needs a receiver, transport and support en route. Emergency dispatch or medical assistance selects arrangements for the condition. Hand over observations, actions and times so the next person can continue assessment.",
+          "text": "Confirm destination, transport and en-route support with medical assistance or emergency dispatch. Minimise unnecessary movement when spinal injury is suspected, while acting on guidance if danger or lifesaving care requires movement. Hand over mechanism, symptoms, care, changes and times so the next responder can continue promptly.",
           "workedExample": {
             "situation": "A spinal injury is possible and the scene is currently safe. How should movement be handled?",
             "action": "Minimise unnecessary movement and follow emergency-dispatch guidance",
@@ -3455,7 +4019,72 @@
           "Maintain assistance beside the person while someone meets responders."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Assign care, calling and access to specific people",
+        "goal": "Extract emergency information and allocate tasks that can run together",
+        "kind": "care",
+        "labels": [
+          "You: continuous pressure",
+          "Lin: working phone",
+          "Su: knows north entrance",
+          "North desk: person responsive"
+        ],
+        "context": "You are by the north entrance desk. The scene is safe to approach. The person is responsive with severe continuing forearm bleeding and no embedded object; you are applying continuous direct pressure with a dressing. Lin has a phone; Su knows the north entrance.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which tasks suit the two helpers now?",
+            "options": [
+              "Lin calls local emergency services with the north desk location, condition and pressure already being applied",
+              "Su confirms vehicle access and arranges guidance as directed",
+              "Both look for a better-looking kit while you stop pressure and wait"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Pressure continues while named people call and arrange access. Work can run concurrently with clear ownership.",
+            "demonstration": "“Lin, call emergency services and tell me when connected. Su, confirm north entrance access and guide them as directed. I will maintain pressure.”",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "Order the location explanation requested by the dispatcher; ongoing care continues.",
+            "options": [
+              "Give the city, venue or full address",
+              "Add the north entrance desk and usable access route",
+              "Listen to the read-back and correct any wrong entrance"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Move from the venue to its precise entrance, then confirm understanding. Answer medical questions in the dispatcher’s requested order.",
+            "demonstration": "“Venue…, city…, beside the north desk. Not the south car park; use the north entrance.”",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "The dispatcher repeats “south car park”. The person remains responsive and you are maintaining pressure. What now?",
+            "options": [
+              "Have Lin correct the entrance immediately while you maintain pressure and monitor changes",
+              "Stop pressure and go personally to meet the ambulance at the south gate",
+              "Wait until the ambulance reaches the south gate before explaining"
+            ],
+            "answer": 0,
+            "explanation": "Correct the location immediately while maintaining the care already underway.",
+            "demonstration": "Apply steady direct pressure over the bleeding point rather than repeatedly lifting to inspect; use specialist techniques according to emergency guidance and your training.",
+            "change": "Changed condition: the dispatcher repeats the wrong entrance."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Extract emergency information and allocate tasks that can run together",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "10",
@@ -3478,7 +4107,7 @@
         {
           "id": "10.2",
           "title": "Agree when to check in and whom to call if overdue",
-          "text": "Agree time, time zone, grace period, fallback contact and overdue actions. The traveller reports changes and the receiver acknowledges and records the latest position. If a check-in is missed, follow the agreement to contact the person, companions and host, escalating promptly when emergency indicators justify it.\n\nWrite the agreement for traveller and receiver. One knows when to update; the other knows when to check, whom to contact and what urgent signs warrant help. Across time zones, give date and time zone and read back the shared understanding.",
+          "text": "Agree time, time zone, grace period, fallback contact and overdue actions. The traveller reports changes and the receiver acknowledges and records the latest position. If a check-in is missed, follow the agreement to contact the person, companions and host, escalating promptly when emergency indicators justify it.",
           "workedExample": {
             "situation": "You agree “eight tonight” with a contact abroad. What is missing?",
             "action": "Time zone, grace period and overdue-check actions",
@@ -3549,7 +4178,7 @@
         {
           "id": "10.6",
           "title": "Confirm route, transport and who will meet you",
-          "text": "Confirm destination, route, transport, receiver, people, essential belongings and expected arrival time. Pack medicines, documents, communications and manageable supplies, and arrange individual assistance. Account for people before departure and after arrival; update the receiver after route changes.\n\nTreat movement as linked handovers: each person reaches pickup, the driver collects named people and reception confirms them individually. Update affected people when any stage changes. Confirm mobility, medication and communication needs through arrangements the person can use.",
+          "text": "Confirm destination, route, transport, receiver, people, essential belongings and expected arrival time. Pack medicines, documents, communications and manageable supplies, and arrange individual assistance. Account for people before departure and after arrival; update the receiver after route changes.",
           "workedExample": {
             "situation": "Once relocation is chosen, what should be confirmed before departure?",
             "action": "Destination, route and transport, receiver, people and expected arrival time",
@@ -3600,7 +4229,7 @@
         {
           "id": "10.8",
           "title": "Test the full plan through an exercise",
-          "text": "Combine delay, lost contact, injury and relocation into an evolving scenario. At each change, learners state evidence, choice, action and confirmed result while updating one people-and-actions sheet. Finish with the two most consequential improvements, their owners, deadlines and next verification.\n\nIntroduce information relevant to the learning goal and allow time for judgement and explanation. Review facts available at the time, choices and actual handover results. Repeat one critical gap and verify improvement before adding complexity.",
+          "text": "Open the integrated task in module 11. Use the supplied personal updates, pickup time and venue plan to organise the journey. Distinguish current confirmation from old messages, then decide whom to collect, where and when to notify the accommodation.\n\nFor each new message, identify the action it changes. Compare your sequence with the worked response: did you treat an assumption as a fact, or commit money or depart before confirming reception? On an alternative path, identify the extra recovery actions required.",
           "workedExample": {
             "situation": "After each change in an evolving exercise, what should be updated?",
             "action": "Evidence, choice, action and people’s status",
@@ -3857,12 +4486,77 @@
           "Share the update so helpers stop relying on the old location."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "Turn personal updates into a workable plan",
+        "goal": "Distinguish current positions, old leads and confirmed reception before updating action",
+        "kind": "records",
+        "labels": [
+          "18:05 Lin: east gate",
+          "15:00 Chen: café",
+          "Hotel: reception until 19:00",
+          "Vehicle: available at 18:20"
+        ],
+        "context": "Lin personally confirms the east gate at 18:05. Chen’s last message at 15:00 said they were going to the café. The hotel confirms reception until 19:00. A vehicle can arrive at 18:20; the drive takes 40 minutes.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which statuses are supported by the records?",
+            "options": [
+              "Lin’s 18:05 position is personally confirmed",
+              "Chen’s current location is unconfirmed; the 15:00 message is a lead",
+              "All four people have already checked in tonight"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Location, time and source define the record; a reception booking does not mean people have arrived.",
+            "demonstration": "Record who, when, where, who confirmed it and what help remains needed.",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "Order Chen’s checking steps only; others can contact transport and the hotel concurrently.",
+            "options": [
+              "Contact Chen through the known number and seek desk assistance if needed",
+              "After personal or reliable on-site confirmation, check location and mobility needs",
+              "Use that information to agree pickup and update the driver and companions"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Confirm the person, then build their location and ability into pickup; other tasks can proceed concurrently.",
+            "demonstration": "“Which gate are you at now? Can you reach the east gate? What help do you need?”",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "Chen is at the west gate and has difficulty walking. The driver can collect there, but hotel arrival would be 19:10. What must be resolved?",
+            "options": [
+              "Confirm suitable boarding help and obtain agreement for 19:10 reception or alternative accommodation",
+              "Only change the driver to the west gate and retain the original reception deadline",
+              "Ask Chen to hurry independently to the east gate to preserve the original timing"
+            ],
+            "answer": 0,
+            "explanation": "Pickup and timing both change; assistance and check-in conditions must both be confirmed.",
+            "demonstration": "Give the hotel the 19:10 estimate, obtain a clear reply, then update the group.",
+            "change": "New message: pickup changes and arrival is later."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Distinguish current positions, old leads and confirmed reception before updating action",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     },
     {
       "slug": "11",
       "title": "11 | Integrated case and self-check",
-      "body": "## Work through the integrated case at your own pace\n\nThis case connects preparation, changing conditions and reception within one day. Read it continuously or take one scene at a time. Each scene supplies bookings, messages and people records available at that point. Choose an action, open its explanation and compare alternatives. All people and records are fictional.\n\n### Read the records and choose\n\nStart with pickup, individual needs and receiver availability. Consider what remains beyond payment and who a delay affects. Compare your reasoning with the explanation: did you identify meeting points, assistance and contact gaps? Follow the related method link when useful, then return to continue.\n\n### Reconsider after an update\n\nA road closure changes route, timing and the person receiving messages. Check which arrangements remain valid and which need updating. Compare the conditions each choice requires. Verified transport and late reception can support continuing after contact updates; missing essential conditions may require waiting with currently available resources.\n\n### Complete reception\n\nA vehicle arrival message does not establish reception of each person. Distinguish confirmed people from outstanding checks. Use the explanation to understand named arrivals, individual needs and contact acknowledgement. Apply the method to meeting friends, travel pickups or leaving an event.\n\n### Review the reason for a choice\n\nIf a choice needs revision, compare your reasoning with the supplied facts. Did you miss an update, rely on old information or assume an unconfirmed condition? Revisit the method and try again. If your choice works, compare other approaches to understand what they lack under these conditions. No self-declared completion form is required.\n\n### Choose your sequence\n\nStart at module one or go directly to the topic you need. Switch scenes and reopen methods whenever useful. Practice gives explanations question by question and lets you reconsider; the integrated self-check provides results after submission. You set the pace and number of attempts, with no classroom attendance or facilitated sessions.\n\n### Save and continue\n\nCase choices, answers and optional reference notes stay in this browser. Return in the same browser to continue; language changes use the same records. Resetting a case affects only that case. Clearing browser data or switching devices may make earlier records unavailable. Print reference notes you want to retain, and use fictional information for practice.\n\n### Integrated self-check\n\nThere are 50 questions, five per topic. The knowledge threshold is 80% overall and at least three correct per topic. Results identify topics to review and link to methods. Review and try again, or continue reading a topic of interest. Questions assess understanding and judgement under the stated conditions.\n\n### Apply the method elsewhere\n\nFor another changed pickup, communication failure or detour, establish available information, choose a workable next step and confirm reception. Understanding how conditions change choices helps more than remembering names or fixed answers. Return to the explanations and message demonstrations whenever needed.\n\n[Start the 50-question self-check](/training/en/11/?view=exam)\n",
+      "body": "## Check the evidence behind your decisions\n\nReview the three tasks: which facts came directly from the records and which still needed checking? Did your choice change pickup, departure time or reception? Revisit a missed step, revise it and compare the worked demonstration.\n\n## Take the integrated assessment\n\nEach attempt selects 50 of 100 questions, five per topic, using single choice, multiple selection and sequencing. With 80% overall and at least three correct per topic, enter your name to generate the course certificate automatically.\n\nAfter submission, each question explains its basis and links to the relevant method. Retakes prioritise questions not seen in the previous attempt, testing whether you can apply the method under different conditions.\n\n[Start the 50-question assessment](/training/en/11/?view=exam)",
       "sourceId": "3f93102210ef81258478f12b94fbe816",
       "sourceUrl": "",
       "guided": {
@@ -4188,7 +4882,72 @@
           "Update expected arrival and accommodation reception."
         ],
         "notice": "Generated fictional teaching scene."
-      }
+      },
+      "independentLab": {
+        "title": "New situation: arrange three people’s departure before closing",
+        "goal": "Independently combine position, time and individual needs to explain a changed plan",
+        "kind": "plan",
+        "labels": [
+          "Door A: steps",
+          "Door B: step-free",
+          "Desk: closes 18:00",
+          "Car: 17:45 at A"
+        ],
+        "context": "At 17:30 you and Lin are at the desk. Su confirms being at B with a pushchair. Pickup is 17:45 at A, which has steps; B is step-free. The driver does not yet know about the need. Accommodation receives arrivals until 20:00 and the drive takes 45 minutes.",
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Which current facts affect pickup arrangements?",
+            "options": [
+              "Su is at step-free B with a pushchair",
+              "The driver still expects A and has not confirmed a change",
+              "Reception ends at 20:00, so arrival is already impossible"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "The present gap is pickup and access needs. The stated times still leave reception margin; a deadline alone does not prove a missed arrival.",
+            "demonstration": "Use the plan’s positions and steps to explain why the pickup point needs to change.",
+            "change": ""
+          },
+          {
+            "type": "order",
+            "prompt": "Order the coordination steps.",
+            "options": [
+              "Ask Su about assistance and establish whether vehicle pickup is possible at B",
+              "Confirm B and the revised time with the driver and obtain a reply",
+              "Tell Lin and Su the agreed arrangement and report arrival afterward"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Check personal and site conditions, confirm the vehicle, then give companions the same plan.",
+            "demonstration": "“B is step-free and Su is there. Can you reach B at 17:50? Please confirm the gate name and pickup point.”",
+            "change": ""
+          },
+          {
+            "type": "single",
+            "prompt": "The driver confirms B at 17:50. The desk then reports roadworks outside B prevent vehicle access. How do you adapt?",
+            "options": [
+              "Confirm another reachable pushchair-accessible pickup point with staff and driver, then update all three",
+              "Continue to B and rely on the driver finding a stopping place on arrival",
+              "Return to A and leave Su to resolve the pushchair difficulty"
+            ],
+            "answer": 0,
+            "explanation": "A step-free entrance can still be inaccessible to vehicles. The new information requires reconnecting the walking route and vehicle position.",
+            "demonstration": "State that vehicle access has changed, retain Su’s access needs and verify another pickup point.",
+            "change": "New message: pedestrians can use the entrance, but vehicles cannot reach it."
+          }
+        ]
+      },
+      "learningGoals": [
+        "Independently combine position, time and individual needs to explain a changed plan",
+        "Complete the supplied observation, sequencing or selection tasks and explain the evidence.",
+        "Identify the action that must change when conditions change."
+      ]
     }
   ],
   "questions": [
@@ -4252,14 +5011,14 @@
       "prompt": "The last vehicle leaves at 19:00. Reaching it takes 30 minutes and boarding preparation takes 10. Reception is confirmed. How do you plan?",
       "options": [
         "Verify access and service, allow 40 minutes and leave by 18:20",
-        "Leave at 18:50 assuming the vehicle will wait",
-        "Compare transport only after the service closes"
+        "Allow the thirty-minute journey and leave at 18:30, then complete boarding checks",
+        "Leave at 18:20 without rechecking today’s route or vehicle"
       ],
       "explanation": "Both travel and boarding time matter, with access and service still checked.",
       "feedback": [
         "Both travel and boarding time matter, with access and service still checked.",
-        "No waiting commitment was confirmed, and ten minutes is insufficient.",
-        "Planning after closure removes a currently usable option."
+        "This allows travel but omits ten minutes of boarding checks.",
+        "The calculated time still depends on usable access and transport."
       ]
     },
     {
@@ -4397,14 +5156,14 @@
       "prompt": "You planned to wait at a venue. The only nearby service desk is about to close and transport ends early. What adjustment fits?",
       "options": [
         "Review staying and moving now and arrange help while it remains available",
-        "Keep the original decision indefinitely because there is no immediate danger",
-        "Leave in any direction as soon as services reduce"
+        "Keep the original waiting period and ask just before the desk closes",
+        "Choose the nearest transport stop and check reception while travelling"
       ],
       "explanation": "Waiting resources are shrinking; review while options remain available.",
       "feedback": [
         "Waiting resources are shrinking; review while options remain available.",
-        "A waiting decision also depends on services, reception and people’s needs.",
-        "Departure needs a destination and usable route, not just a direction."
+        "A shrinking service window calls for earlier adjustment.",
+        "Movement also requires workable reception arrangements."
       ]
     },
     {
@@ -4417,10 +5176,15 @@
       "prompt": "An event is cancelled. Operating public transport can take you home, or a friend has confirmed you can wait at their place. How does the method support a choice?",
       "options": [
         "Compare access, personal needs and follow-up contact, then choose a usable plan",
-        "If public transport exists, waiting or staying is always wrong",
-        "Any unexpected change requires staying exactly where you are"
+        "Take the first departure without checking arrival conditions",
+        "Choose the familiar home without comparing access"
       ],
-      "explanation": "Several options are available. Compare actual conditions instead of applying one fixed action."
+      "explanation": "Several options are available. Compare actual conditions instead of applying one fixed action.",
+      "feedback": [
+        "Several options are available. Compare actual conditions instead of applying one fixed action.",
+        "Early departure does not establish arrival or subsequent needs.",
+        "Familiarity is one factor; access still needs checking."
+      ]
     },
     {
       "id": "01-15",
@@ -4477,14 +5241,14 @@
       "prompt": "You will change transport and may not have access to checked luggage. Which packing choice helps?",
       "options": [
         "Carry medication, contact details and journey water, and practise retrieving them",
-        "Keep all essentials together in checked luggage",
-        "Photograph the numbers and discard the paper contact card"
+        "Put medicine and contacts at the top of checked baggage for retrieval on arrival",
+        "Save contacts in the phone’s offline gallery and put the paper card in checked baggage"
       ],
       "explanation": "Carrying and retrieving essentials preserves functions when large luggage is unavailable.",
       "feedback": [
         "Carrying and retrieving essentials preserves functions when large luggage is unavailable.",
-        "Central storage does not solve lack of access during the journey.",
-        "Relying entirely on one phone can remove the contact details when it fails."
+        "Near the top is still inaccessible when the checked bag is unavailable.",
+        "The gallery still depends on the phone and the paper copy remains inaccessible."
       ]
     },
     {
@@ -4547,10 +5311,15 @@
       "prompt": "A companion carries a location device but cannot send a position. What next?",
       "options": [
         "Demonstrate, have them send it independently and verify by readback",
-        "Tell them the menu name and leave practice for an emergency",
-        "Give every device to the skilled person without briefing others"
+        "Ask them to repeat menu names and finish once memorised",
+        "Save screenshots of an expert demonstration without sending independently"
       ],
-      "explanation": "Independent operation and readback demonstrate capability. Explanation alone or reliance on one person leaves a gap."
+      "explanation": "Independent operation and readback demonstrate capability. Explanation alone or reliance on one person leaves a gap.",
+      "feedback": [
+        "Independent operation and readback demonstrate capability. Explanation alone or reliance on one person leaves a gap.",
+        "Remembering names does not demonstrate sending and location confirmation.",
+        "Screenshots help, but independent sending and checked receipt are still needed."
+      ]
     },
     {
       "id": "02-08",
@@ -4562,10 +5331,15 @@
       "prompt": "A flight delay would create a late-night road journey. What should a rehearsal test?",
       "options": [
         "Receiver updates, travel conditions and accommodation alternatives",
-        "Whether the driver can recover all delay by driving faster",
-        "Ticket refund availability as the sole response"
+        "Only confirm that the driver remains willing and retain daytime route assumptions",
+        "Change the activity ticket first and check transport and accommodation after landing"
       ],
-      "explanation": "Delay changes onward travel conditions; accommodation and timing alternatives provide usable options."
+      "explanation": "Delay changes onward travel conditions; accommodation and timing alternatives provide usable options.",
+      "feedback": [
+        "Delay changes onward travel conditions; accommodation and timing alternatives provide usable options.",
+        "Driver willingness does not establish night access or reception.",
+        "The delay affects arrival now; check pickup and accommodation promptly."
+      ]
     },
     {
       "id": "02-09",
@@ -4592,10 +5366,15 @@
       "prompt": "You can carry only a small bag. Which set best supports continuity?",
       "options": [
         "Essential medicines, documents, contacts, power and environmental supplies",
-        "Souvenirs, formal clothing and all printed travel brochures",
-        "Keep valuables and leave contact details in the large case"
+        "Keep documents and power but leave today’s medication in checked baggage",
+        "Keep the phone and spare device but leave independent contacts in the large bag"
       ],
-      "explanation": "Prioritise health, identity, contact and basic environmental needs, adjusted to the individual."
+      "explanation": "Prioritise health, identity, contact and basic environmental needs, adjusted to the individual.",
+      "feedback": [
+        "Prioritise health, identity, contact and basic environmental needs, adjusted to the individual.",
+        "Today’s medication still needs to be accessible en route.",
+        "More devices do not resolve access to contacts when the main device fails."
+      ]
     },
     {
       "id": "02-11",
@@ -4667,14 +5446,14 @@
       "prompt": "Your return train is cancelled and an extra overnight stay may be needed. What preparation helps most?",
       "options": [
         "Confirm accommodation and check medication, water, contact and alternative transport",
-        "Keep only the original ticket screenshot and assume service returns tomorrow",
-        "Buy more equipment without checking whether accommodation is open"
+        "Only ask the station about restoration and contact accommodation later",
+        "Buy spare equipment before checking reception"
       ],
       "explanation": "Preparation must cover the additional night’s practical needs and journey.",
       "feedback": [
         "Preparation must cover the additional night’s practical needs and journey.",
-        "Neither service restoration nor overnight reception is confirmed.",
-        "More equipment cannot replace usable accommodation and transport."
+        "A possible overnight delay already warrants checking accommodation and essentials.",
+        "Equipment purchases do not establish tonight’s accommodation."
       ]
     },
     {
@@ -4707,14 +5486,14 @@
       "prompt": "You see the same person twice on the way to a station, without an approach or obstruction. What is the most accurate description?",
       "options": [
         "Describe times and places, keep explanations open and notice subsequent actions",
-        "Two sightings prove deliberate following",
-        "There is no reason to pay attention before a third sighting"
+        "Write “possible following” and omit times and places for brevity",
+        "Record appearance but omit behaviour and distance changes"
       ],
       "explanation": "A shared route has several explanations; concrete observations are more useful.",
       "feedback": [
         "A shared route has several explanations; concrete observations are more useful.",
-        "A fixed count alone does not establish intent.",
-        "Observation and requests for help do not require a particular count."
+        "Observed details help others check the report.",
+        "Appearance can aid identification; behaviour and spatial changes inform action."
       ]
     },
     {
@@ -4812,10 +5591,15 @@
       "prompt": "What should a 60-second location scan produce?",
       "options": [
         "Two verifiable observations, an exit and an action option",
-        "As many face descriptions as possible, without exit information",
-        "A final risk rating for the entire city"
+        "Record two suspected abnormalities without distinguishing evidence",
+        "List every exit name without checking access"
       ],
-      "explanation": "The skill turns immediate information into usable choices, rather than broad speculation or aimless recall."
+      "explanation": "The skill turns immediate information into usable choices, rather than broad speculation or aimless recall.",
+      "feedback": [
+        "The skill turns immediate information into usable choices, rather than broad speculation or aimless recall.",
+        "An observation needs specific checkable facts.",
+        "Exit names must be related to actual access and your position."
+      ]
     },
     {
       "id": "03-09",
@@ -4877,14 +5661,14 @@
       "prompt": "It is your first visit to a community centre. What best prepares you to recognise later changes?",
       "options": [
         "Identify entrances, staff, queues and passages, then compare later conditions",
-        "Memorise everyone’s clothing before looking at access",
-        "Watch only the quietest corner"
+        "Choose a quiet place and inspect exits only after an alarm",
+        "Record sign names without checking actual access"
       ],
       "explanation": "Understanding the place’s function and routine creates a useful basis for comparison.",
       "feedback": [
         "Understanding the place’s function and routine creates a useful basis for comparison.",
-        "Clothing does not replace knowledge of access and assistance.",
-        "Fixating on one area misses changing entrances and movement."
+        "You need a baseline to recognise later changes.",
+        "Signs need to be connected to actual positions and access."
       ]
     },
     {
@@ -4927,14 +5711,14 @@
       "prompt": "Someone keeps changing distance as you make ordinary stops. You have entered a staffed bookshop. Which request is most useful?",
       "options": [
         "“I saw the same person at the junction at 18:10 and outside at 18:18; they stopped when I did. Please help me contact pickup or police.”",
-        "“Two sightings prove that this person is a criminal.”",
-        "“They avoided eye contact, so they definitely intend harm.”"
+        "Say only “Someone may be following me; please help”",
+        "Describe clothing first and leave staff to infer the situation"
       ],
       "explanation": "Times, locations and actions make the concern understandable and specify the help required.",
       "feedback": [
         "Times, locations and actions make the concern understandable and specify the help required.",
-        "A sighting count alone does not establish crime or intent.",
-        "Eye contact has several explanations and cannot establish that conclusion alone."
+        "Ask for help, then add times, places and actions to support checking.",
+        "Appearance aids identification; behaviour better explains the concern."
       ]
     },
     {
@@ -5247,14 +6031,14 @@
       "prompt": "Two mapped routes both cross the same closed bridge. How do you assess them?",
       "options": [
         "Both are affected; check an alternative that avoids the closed crossing",
-        "Two route numbers guarantee one remains open",
-        "The shorter option resolves the closure"
+        "Take the navigation recommendation and check on reaching the bridge",
+        "Save both as primary and backup and switch based on travel time"
       ],
       "explanation": "An alternative must differ at the point causing the interruption.",
       "feedback": [
         "An alternative must differ at the point causing the interruption.",
-        "Different route numbers do not change the shared closure.",
-        "Distance does not resolve bridge access."
+        "A ranking does not remove the known closure shared by both routes.",
+        "The same closed point affects both routes."
       ]
     },
     {
@@ -5267,10 +6051,15 @@
       "prompt": "At a checkpoint your documents are in a bag. How should you retrieve them?",
       "options": [
         "Explain the movement and retrieve them predictably as directed",
-        "Search the bag rapidly to finish sooner",
-        "Have everyone search and explain at once"
+        "Open the bag on the seat before explaining",
+        "Have a companion reach for the bag while you keep talking"
       ],
-      "explanation": "Predictable movement and one speaker reduce misunderstanding; speed and simultaneous activity create confusion."
+      "explanation": "Predictable movement and one speaker reduce misunderstanding; speed and simultaneous activity create confusion.",
+      "feedback": [
+        "Predictable movement and one speaker reduce misunderstanding; speed and simultaneous activity create confusion.",
+        "Explaining first makes the intended movement understandable.",
+        "Changing who reaches does not remove the need to explain and follow instructions."
+      ]
     },
     {
       "id": "05-07",
@@ -5442,10 +6231,15 @@
       "prompt": "After checking in, how should you verify escape routes?",
       "options": [
         "Walk to a usable stairway, alternate exit and assembly point",
-        "Only study the door plan and remember the arrow",
-        "Apply the layout you remember from a previous hotel"
+        "Memorise the nearest stair and find the other only if needed",
+        "Ask for exit names without checking the route from your room"
       ],
-      "explanation": "A plan provides direction; walking verifies doors, stairs and actual access."
+      "explanation": "A plan provides direction; walking verifies doors, stairs and actual access.",
+      "feedback": [
+        "A plan provides direction; walking verifies doors, stairs and actual access.",
+        "Learn the alternative under normal conditions.",
+        "Names do not establish the route or current obstructions."
+      ]
     },
     {
       "id": "06-03",
@@ -5567,14 +6361,14 @@
       "prompt": "During a power cut, a companion’s medical device has limited battery time. Exits work and the provider has supplied a backup plan. What next?",
       "options": [
         "Activate the power or relocation support plan, allowing time until assistance is completed",
-        "Wait for the battery to empty before contacting support",
-        "Decide solely by whether other guests leave"
+        "Establish maximum theoretical battery life before contacting support",
+        "Confirm power at the destination but calculate travel only when the battery is lower"
       ],
       "explanation": "Contact, preparation and pickup take time; support needs to be arranged before function is lost.",
       "feedback": [
         "Contact, preparation and pickup take time; support needs to be arranged before function is lost.",
-        "Waiting for complete loss can create a gap in necessary support.",
-        "Other guests may have different needs."
+        "Support and movement take time; contact them promptly using the actual backup plan.",
+        "Power availability still requires timely arrival and reception."
       ]
     },
     {
@@ -5652,14 +6446,14 @@
       "prompt": "After a power cut the room becomes hotter and a companion needs support for powered medical equipment. Transport to an open reception point is confirmed. How do you decide?",
       "options": [
         "Use the equipment support plan, contact reception and arrange timely suitable relocation",
-        "Stay unless the room catches fire",
-        "Bring a camping stove indoors before considering other needs"
+        "Wait to judge how many other guests leave before contacting device support",
+        "Only ask whether power is available, without device needs or arrival time"
       ],
       "explanation": "Temperature and medical needs are changing and alternative reception is confirmed.",
       "feedback": [
         "Temperature and medical needs are changing and alternative reception is confirmed.",
-        "Fire is not the only condition requiring a revised arrangement.",
-        "Indoor combustion adds danger without resolving medical power needs."
+        "The device need determines support timing more directly than others’ behaviour.",
+        "Connect power availability, device needs and reception timing."
       ]
     },
     {
@@ -5722,10 +6516,15 @@
       "prompt": "While sheltering quietly, how should the phone be set?",
       "options": [
         "Silence sound and vibration and communicate when safe",
-        "Lower the ringtone but retain vibration",
-        "Use speakerphone for continuous group updates"
+        "Silence the ringtone but retain vibration for alerts",
+        "Keep a low-volume speakerphone connection"
       ],
-      "explanation": "Sound and vibration may reveal position; communication must fit the protective conditions."
+      "explanation": "Sound and vibration may reveal position; communication must fit the protective conditions.",
+      "feedback": [
+        "Sound and vibration may reveal position; communication must fit the protective conditions.",
+        "Vibration may also make noise; silence both sound and vibration.",
+        "Speakerphone still makes sound; choose communication suited to current safety conditions."
+      ]
     },
     {
       "id": "07-05",
@@ -5797,14 +6596,14 @@
       "prompt": "After leaving a street affected by violence, a companion is tired. A reception point is open nearby; an open road leads towards no confirmed destination. What next?",
       "options": [
         "Use reception to check everyone, rest and arrange onward pickup",
-        "Keep walking because farther from the city always means safer",
-        "Return to the incident area for a lost bag"
+        "Walk to a more distant street before searching for accommodation",
+        "Wait outside the reception point without checking rest or transport support"
       ],
       "explanation": "A confirmed help point connects departure to support and onward arrangements.",
       "feedback": [
         "A confirmed help point connects departure to support and onward arrangements.",
-        "Distance and open ground do not provide accommodation, water or help.",
-        "Returning re-enters conditions not confirmed safe."
+        "Distance alone does not provide help, and fatigue needs attention.",
+        "Convert an open reception point into confirmed usable services."
       ]
     },
     {
@@ -5817,10 +6616,15 @@
       "prompt": "What else must be checked when choosing a temporary protective position?",
       "options": [
         "Smoke or fire, exits and options if conditions change",
-        "Only whether you can photograph outside",
-        "Only proximity to the original meeting point"
+        "Confirm the door locks and leave other checks to staff updates",
+        "Judge wall thickness by appearance and wait until the planned time"
       ],
-      "explanation": "A protective position may develop new hazards; retain options."
+      "explanation": "A protective position may develop new hazards; retain options.",
+      "feedback": [
+        "A protective position may develop new hazards; retain options.",
+        "The lock is only one condition; smoke, fire and exits still matter.",
+        "Appearance does not establish protection and a timetable does not replace monitoring changes."
+      ]
     },
     {
       "id": "07-11",
@@ -5897,14 +6701,14 @@
       "prompt": "You have left a conflict area. A friend suggests continuing into the outskirts because “farther is safer”. What should be checked?",
       "options": [
         "The next receiving or help point, route, weather and companions’ ability",
-        "Only straight-line distance from the incident",
-        "Only whether the road looks quiet"
+        "Reach a more distant map point before checking open services",
+        "Choose the less crowded road and assess stamina and weather later"
       ],
       "explanation": "A specific next source of help makes departure a workable continuing plan.",
       "feedback": [
         "A specific next source of help makes departure a workable continuing plan.",
-        "Distance alone provides neither assistance nor route suitability.",
-        "A quiet road may also mean less accessible help."
+        "Distance does not guarantee help; identify a usable next destination.",
+        "Stamina, weather and distance affect whether you can reach it."
       ]
     },
     {
@@ -6042,10 +6846,15 @@
       "prompt": "What is a suitable approach to supporting recovery after an event?",
       "options": [
         "Offer care and confidential support while restoring personal choices",
-        "Require a detailed public retelling to demonstrate recovery",
-        "Permanently decide every contact and daily arrangement for them"
+        "Have relatives arrange all meetings first and ask preferences later",
+        "Require a detailed account before arranging support"
       ],
-      "explanation": "Practical support and restored agency aid recovery; forced disclosure or prolonged loss of choice do not."
+      "explanation": "Practical support and restored agency aid recovery; forced disclosure or prolonged loss of choice do not.",
+      "feedback": [
+        "Practical support and restored agency aid recovery; forced disclosure or prolonged loss of choice do not.",
+        "Involve the person early in choices they can make.",
+        "Practical medical and daily needs can be addressed first."
+      ]
     },
     {
       "id": "08-10",
@@ -6292,10 +7101,15 @@
       "prompt": "You answer CPR questions correctly online. How should practical ability be verified next?",
       "options": [
         "Use a separate recognised practical first-aid course to check manikin and training-AED performance",
-        "Treat the score as certification of every first-aid skill",
-        "Reread the paragraph to confirm proficiency"
+        "Use consistent scores on another online test as evidence of physical proficiency",
+        "Mentally rehearse the text and treat remembering the order as final verification"
       ],
-      "explanation": "Knowledge and movement quality are different assessments; observed practice verifies skill."
+      "explanation": "Knowledge and movement quality are different assessments; observed practice verifies skill.",
+      "feedback": [
+        "Knowledge and movement quality are different assessments; observed practice verifies skill.",
+        "Choice questions check understanding, not physical technique.",
+        "Remembering steps does not provide feedback on performance."
+      ]
     },
     {
       "id": "09-11",
@@ -6442,14 +7256,14 @@
       "prompt": "Current accommodation is suitable with water available. Roads are temporarily closed; another property has rooms but pickup is not arranged. What now?",
       "options": [
         "Organise current support and contact, check transport and set review conditions",
-        "Leave immediately and ask for pickup on the road",
-        "Stop monitoring notices because staying is possible for now"
+        "Book outside transport first and check the closure en route",
+        "Review only after an hour without monitoring exits or resources"
       ],
       "explanation": "Support the current option while completing the missing conditions of the alternative.",
       "feedback": [
         "Support the current option while completing the missing conditions of the alternative.",
-        "An unarranged journey introduces additional uncertainty.",
-        "Conditions change, so waiting still requires updates."
+        "A vehicle does not resolve the known road closure.",
+        "Important changes can require reassessment before the scheduled review."
       ]
     },
     {
@@ -6582,14 +7396,14 @@
       "prompt": "You decide to remain at suitable accommodation for two more hours. What keeps the decision workable?",
       "options": [
         "Specify supplies, a contact and review conditions for access, resources or road changes",
-        "Commit to staying for two hours regardless of changes",
-        "Switch off all communication so updates cannot interrupt rest"
+        "Set only a two-hour alarm without defining responses to changes",
+        "Share the address and check resources and roads only when leaving"
       ],
       "explanation": "Waiting needs support and review conditions to remain appropriate.",
       "feedback": [
         "Waiting needs support and review conditions to remain appropriate.",
-        "Direct danger or changed essentials may require earlier action.",
-        "Necessary contact is part of the waiting arrangement."
+        "The clock is not the only trigger.",
+        "Resources and road changes can require earlier adjustment."
       ]
     },
     {
@@ -6634,13 +7448,18 @@
       "mode": "practice",
       "type": "single",
       "answer": 0,
-      "prompt": "A daytime appointment involves only travel in both directions and the meeting place. How should you check it?",
+      "prompt": "A meeting ends at 16:00 and pickup is at the east gate at 16:05, a fifteen-minute walk away. The driver can confirm a west-gate pickup, five minutes away. What should you coordinate first?",
       "options": [
-        "Check the actual connections and address any gaps found",
-        "Always split it into five parts and name one hazard for each",
-        "Fill a page with risks before deciding whether they apply"
+        "Confirm west-gate pickup and time with the driver, then notify companions",
+        "Only send the meeting end time and retain east-gate pickup",
+        "Extend vehicle waiting first and decide the gate after the meeting"
       ],
-      "explanation": "The purpose is to identify actual connection problems. The activity determines the parts and relevant concerns."
+      "explanation": "The gap is the connection from the meeting to pickup; the available west-gate option needs explicit agreement.",
+      "feedback": [
+        "The gap is the connection from the meeting to pickup; the available west-gate option needs explicit agreement.",
+        "Sending an end time does not change the pickup point that cannot be reached on time.",
+        "Waiting costs can be compared, but a nearby pickup option is already available to confirm."
+      ]
     },
     {
       "id": "01-S2",
@@ -6697,10 +7516,15 @@
       "prompt": "You update arrival time and receive “OK.” What best checks shared understanding?",
       "options": [
         "Ask the receiver to confirm the new place, time and overdue action",
-        "Resend every old booking and screenshot",
-        "Ask the receiver to send their location every minute"
+        "Repeat the arrival time without the place or overdue action",
+        "Confirm receipt of attachments without checking the understood plan"
       ],
-      "explanation": "Confirming key details reveals misunderstandings. More messages do not establish a shared understanding."
+      "explanation": "Confirming key details reveals misunderstandings. More messages do not establish a shared understanding.",
+      "feedback": [
+        "Confirming key details reveals misunderstandings. More messages do not establish a shared understanding.",
+        "Repeating time does not check understanding of place or follow-up actions.",
+        "Receiving attachments and understanding arrangements are different."
+      ]
     },
     {
       "id": "02-S1",
@@ -7192,14 +8016,14 @@
       "prompt": "During a power cut, the torch, contact card and power bank are locked in an electric locker that will not open. What failed?",
       "options": [
         "Access depends on the failing power supply; essentials need another accessible location",
-        "Buying the items was sufficient preparation",
-        "A second identical locker solves the issue"
+        "Post an inventory on the cabinet while retaining the location",
+        "Add more backup power inside without checking access during an outage"
       ],
       "explanation": "Check retrieval under failure conditions so essentials remain accessible.",
       "feedback": [
         "Check retrieval under failure conditions so essentials remain accessible.",
-        "Possession and usable access are different.",
-        "Another power-dependent locker may fail for the same reason."
+        "An inventory does not open a powerless cabinet.",
+        "Additional items share the same access failure."
       ]
     },
     {
@@ -7392,7 +8216,7 @@
       "prompt": "A rescued person in a safe area wants a trusted relative and has medication needs. How should reception proceed?",
       "options": [
         "Confirm identity and urgent care, enable trusted contact and involve the person in next arrangements.",
-        "Require a full account separately for every receiving person first.",
+        "Require a full account separately for every contact first.",
         "Let relatives decide all arrangements without asking the person."
       ],
       "explanation": "This connects immediate needs with personal choice and continuing care.",
@@ -7592,22 +8416,1092 @@
       "prompt": "Everyone has reached the new accommodation, but tomorrow’s medication and onward transport remain unresolved. How do you close tonight’s arrangements?",
       "options": [
         "Assign contacts and update times for both, while providing rest and current essentials",
-        "Mark everything complete because arrival is finished",
-        "Keep travelling until every issue is solved"
+        "Send only arrival confirmation and leave medicine and transport for an unplanned morning discussion",
+        "Keep everyone working until every task is resolved before arranging rest"
       ],
       "explanation": "Reception must connect to the next day with specific follow-up for unresolved needs.",
       "feedback": [
         "Reception must connect to the next day with specific follow-up for unresolved needs.",
-        "Arrival does not automatically resolve medication or onward transport.",
-        "Further movement does not guarantee a solution and may prevent rest."
+        "Outstanding items need owners and update times.",
+        "Delegate unresolved items while meeting current rest needs."
+      ]
+    },
+    {
+      "id": "01-21",
+      "module": "01",
+      "lessonId": "01.6",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "The museum closes at 17:30. You arrive at 17:10; storing bags takes 15 minutes and the visit needs at least 30. Your hotel can receive you. Which adjustments are supported?",
+      "options": [
+        "Ask about admission the next day",
+        "Consider going to the confirmed hotel first",
+        "Reduce bag storage to ten minutes and retain the full thirty-minute visit"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "There is insufficient time for storage and the visit; the third option still needs forty minutes.",
+      "feedback": [
+        "There is insufficient time for storage and the visit; the third option still needs forty minutes.",
+        "There is insufficient time for storage and the visit; the third option still needs forty minutes.",
+        "There is insufficient time for storage and the visit; the third option still needs forty minutes."
+      ]
+    },
+    {
+      "id": "01-22",
+      "module": "01",
+      "lessonId": "01.2",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "A message moves your meeting to another building. The original booking desk is reachable. Order the verification steps.",
+      "options": [
+        "Open the contact channel from the original booking",
+        "Ask whether the address changed and who will receive you",
+        "Update arrival arrangements using the confirmed reply"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Establish an independent channel, confirm the change, then arrange travel.",
+      "feedback": [
+        "Establish an independent channel, confirm the change, then arrange travel.",
+        "Establish an independent channel, confirm the change, then arrange travel.",
+        "Establish an independent channel, confirm the change, then arrange travel."
+      ]
+    },
+    {
+      "id": "01-23",
+      "module": "01",
+      "lessonId": "01.4",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Boarding closes at 17:00. The pier takes twenty minutes to reach and checks take fifteen; you are ready at 16:30. What most needs checking now?",
+      "options": [
+        "Whether another sailing or transport option remains available",
+        "Whether the original ticket can be saved as a screenshot",
+        "Whether the arrival message can be written as 17:00"
+      ],
+      "answer": 0,
+      "explanation": "The stated process needs thirty-five minutes and misses boarding; changing a message does not change that timing.",
+      "feedback": [
+        "The stated process needs thirty-five minutes and misses boarding; changing a message does not change that timing.",
+        "The stated process needs thirty-five minutes and misses boarding; changing a message does not change that timing.",
+        "The stated process needs thirty-five minutes and misses boarding; changing a message does not change that timing."
+      ]
+    },
+    {
+      "id": "01-24",
+      "module": "01",
+      "lessonId": "01.7",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "You are waiting in the north hall. Your friend replies, “I will collect you at the south hall.” You have already sent a location screenshot. What should the next message emphasise?",
+      "options": [
+        "Explicitly correct the hall and ask for confirmation of the entrance sign",
+        "Resend the same screenshot without changing the wording",
+        "Have the friend start driving and correct it on approach"
+      ],
+      "answer": 0,
+      "explanation": "A specific misunderstanding has appeared; correct the hall name and landmark.",
+      "feedback": [
+        "A specific misunderstanding has appeared; correct the hall name and landmark.",
+        "A specific misunderstanding has appeared; correct the hall name and landmark.",
+        "A specific misunderstanding has appeared; correct the hall name and landmark."
+      ]
+    },
+    {
+      "id": "01-25",
+      "module": "01",
+      "lessonId": "01.8",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Last time you had an offline map but could not find the venue entrance. Which action best tests an improvement?",
+      "options": [
+        "Offline, use the entrance name and photograph to locate the drop-off point",
+        "Download the whole city map again",
+        "Put all old chat records into one folder"
+      ],
+      "answer": 0,
+      "explanation": "The test should address the failed step, rather than only add material.",
+      "feedback": [
+        "The test should address the failed step, rather than only add material.",
+        "The test should address the failed step, rather than only add material.",
+        "The test should address the failed step, rather than only add material."
+      ]
+    },
+    {
+      "id": "02-21",
+      "module": "02",
+      "lessonId": "02.6",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "Your phone may be lost. A spare payment card is in another pocket, offline contacts exist only on the main phone, and the accommodation address is on a pocket card. Which preparations remain directly usable?",
+      "options": [
+        "The separate spare card, already confirmed accepted at the destination",
+        "The address on the pocket card",
+        "The offline contact list on the lost phone"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Offline does not mean independent of the device; information inside a lost phone is still inaccessible.",
+      "feedback": [
+        "Offline does not mean independent of the device; information inside a lost phone is still inaccessible.",
+        "Offline does not mean independent of the device; information inside a lost phone is still inaccessible.",
+        "Offline does not mean independent of the device; information inside a lost phone is still inaccessible."
+      ]
+    },
+    {
+      "id": "02-22",
+      "module": "02",
+      "lessonId": "02.4",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "A new spare phone powers on. A friend has agreed to a test. Order the verification.",
+      "options": [
+        "Send an entrance-and-time message using the intended service",
+        "Ask the friend to repeat the entrance and time received",
+        "Correct any mismatch, retest and record the network dependency"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Sending, understood receipt and service dependencies need separate checks.",
+      "feedback": [
+        "Sending, understood receipt and service dependencies need separate checks.",
+        "Sending, understood receipt and service dependencies need separate checks.",
+        "Sending, understood receipt and service dependencies need separate checks."
+      ]
+    },
+    {
+      "id": "02-23",
+      "module": "02",
+      "lessonId": "02.2",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Your medicine needs particular storage conditions. The hotel only replies, “We have a refrigerator.” What should you clarify next?",
+      "options": [
+        "Establish the required conditions with appropriate medical guidance and check whether the hotel can provide them",
+        "Mark all medical preparation complete because there is a fridge",
+        "Bring twice as much medicine instead of checking storage"
+      ],
+      "answer": 0,
+      "explanation": "The presence of equipment does not establish suitability for the medicine.",
+      "feedback": [
+        "The presence of equipment does not establish suitability for the medicine.",
+        "The presence of equipment does not establish suitability for the medicine.",
+        "The presence of equipment does not establish suitability for the medicine."
+      ]
+    },
+    {
+      "id": "02-24",
+      "module": "02",
+      "lessonId": "02.3",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Your bag is heavy and you plan another device on the same network as the main phone; a paper accommodation address is missing. What comes first?",
+      "options": [
+        "Add an independently accessible essential address, then test carrying and retrieval",
+        "Add the device first and leave the address on the main phone",
+        "Judge readiness by the equipment count"
+      ],
+      "answer": 0,
+      "explanation": "Preparation should solve a specific failure and remain practical to carry and retrieve.",
+      "feedback": [
+        "Preparation should solve a specific failure and remain practical to carry and retrieve.",
+        "Preparation should solve a specific failure and remain practical to carry and retrieve.",
+        "Preparation should solve a specific failure and remain practical to carry and retrieve."
+      ]
+    },
+    {
+      "id": "02-25",
+      "module": "02",
+      "lessonId": "02.5",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "The original platform confirms a replacement driver and plate, but pickup says only “outside”. What is missing?",
+      "options": [
+        "The precise exit, waiting point and how to recognise each other",
+        "Only recheck the flight number",
+        "Have the driver search each exit on arrival"
+      ],
+      "answer": 0,
+      "explanation": "Identity is confirmed; the remaining gap is the actual meeting point.",
+      "feedback": [
+        "Identity is confirmed; the remaining gap is the actual meeting point.",
+        "Identity is confirmed; the remaining gap is the actual meeting point.",
+        "Identity is confirmed; the remaining gap is the actual meeting point."
+      ]
+    },
+    {
+      "id": "03-21",
+      "module": "03",
+      "lessonId": "03.2",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "The lobby queue grows and the east door is closed. A passer-by says the system may have failed. Which are observed facts?",
+      "options": [
+        "The queue is longer than before",
+        "The east door is currently closed",
+        "The system has definitely failed"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The third item is someone’s explanation, separate from visible facts.",
+      "feedback": [
+        "The third item is someone’s explanation, separate from visible facts.",
+        "The third item is someone’s explanation, separate from visible facts.",
+        "The third item is someone’s explanation, separate from visible facts."
+      ]
+    },
+    {
+      "id": "03-22",
+      "module": "03",
+      "lessonId": "03.6",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "You need to report a pickup entrance obstructed by trolleys. Order the information for use.",
+      "options": [
+        "State the entrance, time and observed obstruction",
+        "Say where you and your companion are and ask about an alternative pickup point",
+        "Confirm the new entrance and meeting time with the contact"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Locate the issue with facts, arrange the meeting, then check shared understanding.",
+      "feedback": [
+        "Locate the issue with facts, arrange the meeting, then check shared understanding.",
+        "Locate the issue with facts, arrange the meeting, then check shared understanding.",
+        "Locate the issue with facts, arrange the meeting, then check shared understanding."
+      ]
+    },
+    {
+      "id": "03-23",
+      "module": "03",
+      "lessonId": "03.4",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "You see the same car at two junctions and enter a staffed shop. What information is most useful to add?",
+      "options": [
+        "Times, places, changing distance and specific actions",
+        "Infer the driver’s occupation from the car’s colour",
+        "Record two sightings as confirmed criminal activity"
+      ],
+      "answer": 0,
+      "explanation": "Specific behaviour supports checking; count or appearance alone does not establish intent.",
+      "feedback": [
+        "Specific behaviour supports checking; count or appearance alone does not establish intent.",
+        "Specific behaviour supports checking; count or appearance alone does not establish intent.",
+        "Specific behaviour supports checking; count or appearance alone does not establish intent."
+      ]
+    },
+    {
+      "id": "03-24",
+      "module": "03",
+      "lessonId": "03.5",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "You refresh a cancellation while walking and enter the wrong doorway. A desk and a stopping place clear of the route are ahead. How do you recover?",
+      "options": [
+        "Stop suitably, confirm your entrance, next destination and contact, then move",
+        "Keep walking and refresh more often",
+        "Ask a companion to list every possible route before discussing"
+      ],
+      "answer": 0,
+      "explanation": "Separating messaging from movement helps restore a concrete direction.",
+      "feedback": [
+        "Separating messaging from movement helps restore a concrete direction.",
+        "Separating messaging from movement helps restore a concrete direction.",
+        "Separating messaging from movement helps restore a concrete direction."
+      ]
+    },
+    {
+      "id": "03-25",
+      "module": "03",
+      "lessonId": "03.3",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Waiting spot A is beside an exit but obstructs passage; B is visible to staff and clear of the route; C is quiet but hides the exits. Which best fits the stated conditions?",
+      "options": [
+        "B, combining help and clear passage",
+        "A, because nearest to an exit is sufficient",
+        "C, because quietness substitutes for exit access"
+      ],
+      "answer": 0,
+      "explanation": "Position choice combines access to help, clear passage and movement options.",
+      "feedback": [
+        "Position choice combines access to help, clear passage and movement options.",
+        "Position choice combines access to help, clear passage and movement options.",
+        "Position choice combines access to help, clear passage and movement options."
+      ]
+    },
+    {
+      "id": "04-21",
+      "module": "04",
+      "lessonId": "04.3",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "The desk agrees to check the booking but gives neither an owner nor a reply time. Which additions make the next step actionable?",
+      "options": [
+        "Ask which staff member will continue the check",
+        "Agree where to wait and when to ask for progress",
+        "Repeat “as soon as possible” without confirming ownership"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "A named person and update time make the wait followable.",
+      "feedback": [
+        "A named person and update time make the wait followable.",
+        "A named person and update time make the wait followable.",
+        "A named person and update time make the wait followable."
+      ]
+    },
+    {
+      "id": "04-22",
+      "module": "04",
+      "lessonId": "04.7",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "An interpreter helps check a charge. Order these actions.",
+      "options": [
+        "State the issue briefly and show the recorded amount",
+        "Write the agreed amount, time and responsible person",
+        "Have both sides repeat the agreement, correct differences and save it"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Item-by-item explanation and read-back check amounts and responsibilities.",
+      "feedback": [
+        "Item-by-item explanation and read-back check amounts and responsibilities.",
+        "Item-by-item explanation and read-back check amounts and responsibilities.",
+        "Item-by-item explanation and read-back check amounts and responsibilities."
+      ]
+    },
+    {
+      "id": "04-23",
+      "module": "04",
+      "lessonId": "04.4",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Someone asks you to commit your friend to a fee; the friend is reachable. What is the clearest response?",
+      "options": [
+        "State that you can confirm only your own costs and ask your friend to decide theirs",
+        "Agree for the friend and explain the amount later",
+        "Only negotiate a lower amount without clarifying authority"
+      ],
+      "answer": 0,
+      "explanation": "Authority to agree and the size of the amount are separate issues.",
+      "feedback": [
+        "Authority to agree and the size of the amount are separate issues.",
+        "Authority to agree and the size of the amount are separate issues.",
+        "Authority to agree and the size of the amount are separate issues."
+      ]
+    },
+    {
+      "id": "04-24",
+      "module": "04",
+      "lessonId": "04.5",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "A fee dispute remains unresolved, but the other person blocks the exit and pushes. Staff nearby can help. What takes priority?",
+      "options": [
+        "Ask staff to help disengage, then handle the fee through appropriate channels",
+        "Secure agreement on every fee term before leaving",
+        "Move closer so the explanation can be heard better"
+      ],
+      "answer": 0,
+      "explanation": "Physical contact and blocked access change the immediate task.",
+      "feedback": [
+        "Physical contact and blocked access change the immediate task.",
+        "Physical contact and blocked access change the immediate task.",
+        "Physical contact and blocked access change the immediate task."
+      ]
+    },
+    {
+      "id": "04-25",
+      "module": "04",
+      "lessonId": "04.8",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "A staff member promised an 18:00 update. At 18:10 none has arrived and you remain in the lobby. Which follow-up best continues the process?",
+      "options": [
+        "State the booking and promised time; ask for progress and the next update",
+        "Resend every message without stating the requested answer",
+        "Only say “unsatisfied” and wait for an explanation"
+      ],
+      "answer": 0,
+      "explanation": "Specify the case and desired next step so the process can continue.",
+      "feedback": [
+        "Specify the case and desired next step so the process can continue.",
+        "Specify the case and desired next step so the process can continue.",
+        "Specify the case and desired next step so the process can continue."
+      ]
+    },
+    {
+      "id": "05-21",
+      "module": "05",
+      "lessonId": "05.5",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "Two walking routes lead to the hotel. A is shorter but a passage is closed; B is confirmed open with an operating service point. A companion needs rest. Which judgements are supported?",
+      "options": [
+        "Include B’s access and rest conditions in the comparison",
+        "Recheck A’s estimated time in light of the closure",
+        "Straight-line map distance alone establishes A as better"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Passability and individual capacity determine route usability.",
+      "feedback": [
+        "Passability and individual capacity determine route usability.",
+        "Passability and individual capacity determine route usability.",
+        "Passability and individual capacity determine route usability."
+      ]
+    },
+    {
+      "id": "05-22",
+      "module": "05",
+      "lessonId": "05.4",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "The vehicle will enter a predicted twenty-minute signal gap and your contact is online. Order the actions.",
+      "options": [
+        "Give the entry location, expected contact time and overdue plan",
+        "Confirm the contact has received and understood it",
+        "Update on signal return and explain any delay"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Set expectations for the signal gap before contact is lost.",
+      "feedback": [
+        "Set expectations for the signal gap before contact is lost.",
+        "Set expectations for the signal gap before contact is lost.",
+        "Set expectations for the signal gap before contact is lost."
+      ]
+    },
+    {
+      "id": "05-23",
+      "module": "05",
+      "lessonId": "05.7",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "The vehicle is on the shoulder with an exit away from traffic, but there is a steep drop beyond the barrier. What should you assess next?",
+      "options": [
+        "Identify a reachable suitable waiting place and report the constraint for road assistance",
+        "Immediately cross the barrier because it is present",
+        "Treat the ground as irrelevant once the door faces away from traffic"
+      ],
+      "answer": 0,
+      "explanation": "A barrier does not guarantee usable space beyond it; ground conditions matter.",
+      "feedback": [
+        "A barrier does not guarantee usable space beyond it; ground conditions matter.",
+        "A barrier does not guarantee usable space beyond it; ground conditions matter.",
+        "A barrier does not guarantee usable space beyond it; ground conditions matter."
+      ]
+    },
+    {
+      "id": "05-24",
+      "module": "05",
+      "lessonId": "05.2",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "One row of seat belts cannot fasten. The operator wants to depart, but another vehicle with usable seats can be arranged. What do you do?",
+      "options": [
+        "Arrange usable seats or replacement and test fastening before departure",
+        "Have passengers brace themselves instead of using belts",
+        "Record the defect and repair it for the return journey"
+      ],
+      "answer": 0,
+      "explanation": "Verified usable protection directly affects this journey; merely recording a defect does not fix it.",
+      "feedback": [
+        "Verified usable protection directly affects this journey; merely recording a defect does not fix it.",
+        "Verified usable protection directly affects this journey; merely recording a defect does not fix it.",
+        "Verified usable protection directly affects this journey; merely recording a defect does not fix it."
+      ]
+    },
+    {
+      "id": "05-25",
+      "module": "05",
+      "lessonId": "05.1",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "The activity runs ninety minutes late. The driver can continue, but destination reception and return-road conditions are unconfirmed. How do you update the plan?",
+      "options": [
+        "Check roads and late reception, then choose return or confirmed overnight arrangements",
+        "Only change the arrival estimate and retain every original assumption",
+        "Treat driver availability as confirmation of all conditions"
+      ],
+      "answer": 0,
+      "explanation": "One available service does not confirm every other link.",
+      "feedback": [
+        "One available service does not confirm every other link.",
+        "One available service does not confirm every other link.",
+        "One available service does not confirm every other link."
+      ]
+    },
+    {
+      "id": "06-21",
+      "module": "06",
+      "lessonId": "06.2",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "The posted plan shows two stairways, but works block one. You need step-free assistance. Which checks remain necessary?",
+      "options": [
+        "Ask the premises to confirm current usable evacuation routes",
+        "Confirm assistance arrangements that you can actually use",
+        "Finish after memorising the nearest stair on the plan"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The plan, actual access and individual capability must align.",
+      "feedback": [
+        "The plan, actual access and individual capability must align.",
+        "The plan, actual access and individual capability must align.",
+        "The plan, actual access and individual capability must align."
+      ]
+    },
+    {
+      "id": "06-22",
+      "module": "06",
+      "lessonId": "06.3",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "Someone outside your room claims to be maintenance staff; you have a saved front-desk number. Order verification.",
+      "options": [
+        "Call the saved desk number to check the maintenance arrangement",
+        "Confirm the person, task and timing",
+        "Use the confirmed reply to agree whether and when entry occurs"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Make independent contact before checking the specific arrangement.",
+      "feedback": [
+        "Make independent contact before checking the specific arrangement.",
+        "Make independent contact before checking the specific arrangement.",
+        "Make independent contact before checking the specific arrangement."
+      ]
+    },
+    {
+      "id": "06-23",
+      "module": "06",
+      "lessonId": "06.6",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Crowds build after an event. You can still move freely; a narrow opening ahead repeatedly stops while an open side passage is staffed. How do you adapt?",
+      "options": [
+        "Move early toward the usable side and agree a meeting point",
+        "Enter the bottleneck and decide after compression starts",
+        "Wait in the bottleneck for everyone"
+      ],
+      "answer": 0,
+      "explanation": "While movement remains voluntary, usable space offers a better opportunity to change route.",
+      "feedback": [
+        "While movement remains voluntary, usable space offers a better opportunity to change route.",
+        "While movement remains voluntary, usable space offers a better opportunity to change route.",
+        "While movement remains voluntary, usable space offers a better opportunity to change route."
+      ]
+    },
+    {
+      "id": "06-24",
+      "module": "06",
+      "lessonId": "06.8",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "During an outage someone proposes using a camping stove in a closed room. An open service point provides water and charging. What do you arrange?",
+      "options": [
+        "Confirm access and reception at the service point and use its services",
+        "Use the stove indoors and watch for a smell",
+        "Place the stove beside the bed for supervision"
+      ],
+      "answer": 0,
+      "explanation": "Indoor combustion creates serious hazards; available water and power services address the actual needs.",
+      "feedback": [
+        "Indoor combustion creates serious hazards; available water and power services address the actual needs.",
+        "Indoor combustion creates serious hazards; available water and power services address the actual needs.",
+        "Indoor combustion creates serious hazards; available water and power services address the actual needs."
+      ]
+    },
+    {
+      "id": "06-25",
+      "module": "06",
+      "lessonId": "06.4",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "During an alarm the stairway you memorised has smoke. Another direction has clear usable stairs and staff guidance. What guides your action?",
+      "options": [
+        "Current smoke and access conditions, using the usable alternative",
+        "Only the nearest exit memorised at check-in",
+        "Wait for a friend at the original stairway before checking together"
+      ],
+      "answer": 0,
+      "explanation": "Familiarity does not substitute for present passability.",
+      "feedback": [
+        "Familiarity does not substitute for present passability.",
+        "Familiarity does not substitute for present passability.",
+        "Familiarity does not substitute for present passability."
+      ]
+    },
+    {
+      "id": "07-21",
+      "module": "07",
+      "lessonId": "07.1",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "Violence is on one side and an exit on the other is visible and clear; a nearby curtain blocks sight. Which judgements hold?",
+      "options": [
+        "The relationship between route and danger affects the choice",
+        "A curtain blocking sight does not establish protection from injury",
+        "Protection is sufficient whenever the incident is out of sight"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Blocking sight and resisting injury are different conditions.",
+      "feedback": [
+        "Blocking sight and resisting injury are different conditions.",
+        "Blocking sight and resisting injury are different conditions.",
+        "Blocking sight and resisting injury are different conditions."
+      ]
+    },
+    {
+      "id": "07-22",
+      "module": "07",
+      "lessonId": "07.8",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "You are clear of the incident in a place where communication is safe. Order follow-up arrangements.",
+      "options": [
+        "Check companions, injuries and urgent needs",
+        "Contact specific reception or medical help and confirm access",
+        "Travel as agreed and update contacts"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The next destination must match actual needs and be reachable with help available.",
+      "feedback": [
+        "The next destination must match actual needs and be reachable with help available.",
+        "The next destination must match actual needs and be reachable with help available.",
+        "The next destination must match actual needs and be reachable with help available."
+      ]
+    },
+    {
+      "id": "07-23",
+      "module": "07",
+      "lessonId": "07.3",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "You are sheltering in a locked room. Visible smoke then appears, and another exit is confirmed to lead away from the incident. What do you do?",
+      "options": [
+        "Use the usable exit to leave the new danger and update your location when safe",
+        "Wait for the original instruction without addressing smoke",
+        "Fully document the smoke source before moving"
+      ],
+      "answer": 0,
+      "explanation": "A new immediate hazard changes the conditions for shelter.",
+      "feedback": [
+        "A new immediate hazard changes the conditions for shelter.",
+        "A new immediate hazard changes the conditions for shelter.",
+        "A new immediate hazard changes the conditions for shelter."
+      ]
+    },
+    {
+      "id": "07-24",
+      "module": "07",
+      "lessonId": "07.5",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "You have moved away from a suspicious item and contacted staff but cannot remember its colour. How do you complete the report?",
+      "options": [
+        "Report the known location, shape and time and say the colour is uncertain",
+        "Return close to check the colour before reporting",
+        "Present a companion’s guess as a confirmed colour"
+      ],
+      "answer": 0,
+      "explanation": "A report can state uncertainty; filling a detail should not require approaching danger again.",
+      "feedback": [
+        "A report can state uncertainty; filling a detail should not require approaching danger again.",
+        "A report can state uncertainty; filling a detail should not require approaching danger again.",
+        "A report can state uncertainty; filling a detail should not require approaching danger again."
+      ]
+    },
+    {
+      "id": "07-25",
+      "module": "07",
+      "lessonId": "07.7",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Responders ask for visible hands and your companion needs medicine in a bag. What do you communicate?",
+      "options": [
+        "Keep hands visible, explain the need and location, and retrieve as directed",
+        "Reach for the medicine first and explain afterward",
+        "Have the companion suddenly turn to point at the bag"
+      ],
+      "answer": 0,
+      "explanation": "Explain the need and intended movement so responders can understand and assist.",
+      "feedback": [
+        "Explain the need and intended movement so responders can understand and assist.",
+        "Explain the need and intended movement so responders can understand and assist.",
+        "Explain the need and intended movement so responders can understand and assist."
+      ]
+    },
+    {
+      "id": "08-21",
+      "module": "08",
+      "lessonId": "08.6",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "Three relatives receive conflicting messages and one contact is already communicating with police. Which arrangements support checking?",
+      "options": [
+        "Retain original wording, times and sources separately",
+        "Have the agreed contact consolidate updates for police",
+        "Delete conflicting originals and keep one consistent story"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Conflicts can matter to verification; preserve the originals.",
+      "feedback": [
+        "Conflicts can matter to verification; preserve the originals.",
+        "Conflicts can matter to verification; preserve the originals.",
+        "Conflicts can matter to verification; preserve the originals."
+      ]
+    },
+    {
+      "id": "08-22",
+      "module": "08",
+      "lessonId": "08.1",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "A new number moves a public meeting to a private residence; you can still wait at the original venue. Order the steps.",
+      "options": [
+        "Contact the original host through the booking or saved number",
+        "Verify the change, who requested it and alternative meeting options",
+        "Use the confirmed arrangement to decide movement and update your contact"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The verification channel must be independent of the change message.",
+      "feedback": [
+        "The verification channel must be independent of the change message.",
+        "The verification channel must be independent of the change message.",
+        "The verification channel must be independent of the change message."
+      ]
+    },
+    {
+      "id": "08-23",
+      "module": "08",
+      "lessonId": "08.4",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "A companion is detained. You know the last location, responsible authority and medication need, but not the full sequence. How do you seek help?",
+      "options": [
+        "Provide known location, authority and health needs, mark gaps and contact applicable legal or consular assistance",
+        "Wait for a complete narrative before seeking help",
+        "Fill in the reason using friends’ guesses first"
+      ],
+      "answer": 0,
+      "explanation": "Known information can support help; identify gaps explicitly.",
+      "feedback": [
+        "Known information can support help; identify gaps explicitly.",
+        "Known information can support help; identify gaps explicitly.",
+        "Known information can support help; identify gaps explicitly."
+      ]
+    },
+    {
+      "id": "08-24",
+      "module": "08",
+      "lessonId": "08.5",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "While freedom is restricted you can request basic needs. Which expression is easiest to act on?",
+      "options": [
+        "State the water, medicine or rest needed and its urgency",
+        "Debate every long-term arrangement at once",
+        "Ask for everything to improve without naming a need"
+      ],
+      "answer": 0,
+      "explanation": "A specific understandable request supports basic physical needs.",
+      "feedback": [
+        "A specific understandable request supports basic physical needs.",
+        "A specific understandable request supports basic physical needs.",
+        "A specific understandable request supports basic physical needs."
+      ]
+    },
+    {
+      "id": "08-25",
+      "module": "08",
+      "lessonId": "08.8",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "A rescued person wants medical care but does not yet want to recount events to colleagues. How do you support them?",
+      "options": [
+        "Arrange care, ask whom they want present and let them choose what to share",
+        "Arrange a group retelling before medical care",
+        "Have colleagues decide to publish the account widely"
+      ],
+      "answer": 0,
+      "explanation": "Respect medical needs and choices about sharing separately.",
+      "feedback": [
+        "Respect medical needs and choices about sharing separately.",
+        "Respect medical needs and choices about sharing separately.",
+        "Respect medical needs and choices about sharing separately."
+      ]
+    },
+    {
+      "id": "09-21",
+      "module": "09",
+      "lessonId": "09.5",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "You report an injured person inside a venue; responding vehicles must use the west gate. Which details directly support access?",
+      "options": [
+        "City/address, venue name and west-gate sign",
+        "Floor, precise position and callback for the person guiding access",
+        "Only say “inside the large venue” and let responders search on arrival"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Specify the venue, entrance and final approach.",
+      "feedback": [
+        "Specify the venue, entrance and final approach.",
+        "Specify the venue, entrance and final approach.",
+        "Specify the venue, entrance and final approach."
+      ]
+    },
+    {
+      "id": "09-22",
+      "module": "09",
+      "lessonId": "09.6",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "Responders arrive and ask what has happened and been done. Order a short handover.",
+      "options": [
+        "State the injury event and initial observed condition",
+        "State care given and its start time",
+        "Give the latest changes and unresolved needs"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use verifiable events, actions and changes so the next person can continue care.",
+      "feedback": [
+        "Use verifiable events, actions and changes so the next person can continue care.",
+        "Use verifiable events, actions and changes so the next person can continue care.",
+        "Use verifiable events, actions and changes so the next person can continue care."
+      ]
+    },
+    {
+      "id": "09-23",
+      "module": "09",
+      "lessonId": "09.2",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "You maintain pressure on a bleeding wound. A companion has reached emergency dispatch, which asks about the condition. How do you divide tasks?",
+      "options": [
+        "Maintain pressure while the companion relays observations and instructions",
+        "Release pressure to take the phone and explain",
+        "Both search for supplies and pause pressure"
+      ],
+      "answer": 0,
+      "explanation": "Calling and continuous care can be handled by different people.",
+      "feedback": [
+        "Calling and continuous care can be handled by different people.",
+        "Calling and continuous care can be handled by different people.",
+        "Calling and continuous care can be handled by different people."
+      ]
+    },
+    {
+      "id": "09-24",
+      "module": "09",
+      "lessonId": "09.4",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "In heat, a companion is confused and cannot swallow reliably. Someone is calling emergency services. Which arrangement fits?",
+      "options": [
+        "Continue appropriate cooling and observe breathing without oral food or drink",
+        "Give water first to test recovery before continuing cooling",
+        "Wait for complete temperature readings before acting"
+      ],
+      "answer": 0,
+      "explanation": "Altered consciousness requires urgent action; oral intake is unsafe when swallowing is unreliable.",
+      "feedback": [
+        "Altered consciousness requires urgent action; oral intake is unsafe when swallowing is unreliable.",
+        "Altered consciousness requires urgent action; oral intake is unsafe when swallowing is unreliable.",
+        "Altered consciousness requires urgent action; oral intake is unsafe when swallowing is unreliable."
+      ]
+    },
+    {
+      "id": "09-25",
+      "module": "09",
+      "lessonId": "09.7",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "After an event a companion is distressed, most concerned about a child’s location and not ready to recount events. How do you help first?",
+      "options": [
+        "Help verify the child’s situation and provide a quiet place and trusted contact",
+        "Require a complete account first to assess distress",
+        "Promise the child is certainly safe for reassurance"
+      ],
+      "answer": 0,
+      "explanation": "Start with the most urgent practical need and use facts you actually know.",
+      "feedback": [
+        "Start with the most urgent practical need and use facts you actually know.",
+        "Start with the most urgent practical need and use facts you actually know.",
+        "Start with the most urgent practical need and use facts you actually know."
+      ]
+    },
+    {
+      "id": "10-21",
+      "module": "10",
+      "lessonId": "10.4",
+      "mode": "exam",
+      "type": "multi",
+      "prompt": "A personally confirms being at the hotel at 18:00; B has only a 16:00 device location; C is confirmed checked in by reception at 18:05. Who can be recorded as currently confirmed arrived?",
+      "options": [
+        "A, with the time of personal confirmation",
+        "C, with the time of reception confirmation",
+        "B, from the old device location"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Record source and time; an old device location remains a lead.",
+      "feedback": [
+        "Record source and time; an old device location remains a lead.",
+        "Record source and time; an old device location remains a lead.",
+        "Record source and time; an old device location remains a lead."
+      ]
+    },
+    {
+      "id": "10-22",
+      "module": "10",
+      "lessonId": "10.2",
+      "mode": "exam",
+      "type": "order",
+      "prompt": "You and a contact agree check-ins for a journey across time zones. Order the steps.",
+      "options": [
+        "State the date and local or agreed time zone",
+        "Agree whom to contact if overdue and the backup method",
+        "Both repeat the timing and actions, then follow the agreement"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Define time, overdue actions and shared understanding explicitly.",
+      "feedback": [
+        "Define time, overdue actions and shared understanding explicitly.",
+        "Define time, overdue actions and shared understanding explicitly.",
+        "Define time, overdue actions and shared understanding explicitly."
+      ]
+    },
+    {
+      "id": "10-23",
+      "module": "10",
+      "lessonId": "10.5",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "Your accommodation can safely support another hour; transport is unconfirmed and the destination will receive you for two hours. How do you organise the wait?",
+      "options": [
+        "Check transport and arrival time and set a review before current accommodation support ends",
+        "Treat the destination’s two-hour window as permission to wait here for two hours",
+        "Wait only for the driver and stop checking the present location"
+      ],
+      "answer": 0,
+      "explanation": "The present location and destination have different time windows; compare both.",
+      "feedback": [
+        "The present location and destination have different time windows; compare both.",
+        "The present location and destination have different time windows; compare both.",
+        "The present location and destination have different time windows; compare both."
+      ]
+    },
+    {
+      "id": "10-24",
+      "module": "10",
+      "lessonId": "10.7",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "A boil-water advisory is issued, but one container smells of fuel and intact bottled water is available. Which water do you use?",
+      "options": [
+        "Use the reliable bottled water and exclude suspected fuel contamination",
+        "Boil the fuel-smelling water longer",
+        "Filter it through cloth to remove the smell before drinking"
+      ],
+      "answer": 0,
+      "explanation": "Boiling does not make fuel-contaminated water safe, and cloth filtration does not establish safety.",
+      "feedback": [
+        "Boiling does not make fuel-contaminated water safe, and cloth filtration does not establish safety.",
+        "Boiling does not make fuel-contaminated water safe, and cloth filtration does not establish safety.",
+        "Boiling does not make fuel-contaminated water safe, and cloth filtration does not establish safety."
+      ]
+    },
+    {
+      "id": "10-25",
+      "module": "10",
+      "lessonId": "10.6",
+      "mode": "exam",
+      "type": "single",
+      "prompt": "The driver says all four arrived, but one person remains in the car park awaiting wheelchair assistance. A contact asks whether everyone is settled. What do you report?",
+      "options": [
+        "Three checked in; one awaits help in the car park, with the helper and next update named",
+        "Say all four are fully settled",
+        "Forward only the driver’s words as final confirmation"
+      ],
+      "answer": 0,
+      "explanation": "Vehicle arrival and every person being received are different states.",
+      "feedback": [
+        "Vehicle arrival and every person being received are different states.",
+        "Vehicle arrival and every person being received are different states.",
+        "Vehicle arrival and every person being received are different states."
       ]
     }
   ],
   "storageVersion": "2026-12-21.2",
-  "questionBankVersion": "2026-12-27.1",
+  "questionBankVersion": "2026-12-28.1",
   "learningFocus": {
-    "title": "Readiness and decisions in urban environments",
-    "text": "From noticing changes to choosing routes, carrying essentials and arranging water and shelter. Nine illustrated applications include immediate choice feedback.",
+    "title": "Observe first, then make your decision",
+    "text": "Every module supplies materials, independent tasks and step-by-step feedback. Make your judgement before opening the demonstration; pause and resume at your last position.",
     "links": [
       {
         "lessonId": "01.4",

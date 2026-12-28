@@ -22,6 +22,12 @@ function mount(data,slug='',view='',saved={}){
  initHeat({data,lang:data.lang,slug,view});return w;
 }
 const snapshot=()=>Object.fromEntries(Object.keys(localStorage).map(k=>[k,localStorage.getItem(k)]));
+function choose(q,answer=q.answer){const f=document.querySelector('#question-'+q.id);if(!f)return;
+ if(q.type==='order'){for(let i=0;i<answer.length;i++){const el=f.querySelector('[data-rank="'+i+'"]');el.value=String(answer[i]);el.dispatchEvent(new window.Event('change',{bubbles:true}));}}
+ else for(const value of Array.isArray(answer)?answer:[answer])f.querySelector('input[value="'+value+'"]').click();
+}
+const wrong=q=>q.type==='multi'?[2]:q.type==='order'?[...q.answer].reverse():(q.answer+1)%q.options.length;
+
 let w=mount(zh);
 const search=document.querySelector('#heat-search');search.value='失联';search.dispatchEvent(new w.Event('input',{bubbles:true}));assert.ok([...document.querySelectorAll('.heat-module')].some(e=>e.hidden));assert.ok([...document.querySelectorAll('.heat-module')].some(e=>!e.hidden));
 w=mount(zh,'02');assert.equal(document.querySelector('[data-heat-studied]'),null);const note=document.querySelector('[data-heat-note]');note.value='Fictional exercise details';note.dispatchEvent(new w.Event('input',{bubbles:true}));let saved=snapshot();
@@ -73,10 +79,10 @@ const firstId=first.id;document.querySelector('#'+firstId+' input:not(:checked)'
 assert.equal(document.querySelectorAll('.heat-feedback').length,0,'Changing an answer removes obsolete feedback');
 w=mount(zh,'01','practice');document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-quiz-error').textContent);assert.equal(document.querySelector('#heat-result'),null);
 const practice=zh.questions.filter(q=>q.mode==='practice'&&q.module==='01');
-for(const q of practice)document.querySelector('input[name="q-'+q.id+'"][value="'+q.answer+'"]').click();
+for(const q of practice)choose(q);
 document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));assert.equal(document.querySelector('#heat-certificate-form'),null);assert.equal(document.querySelectorAll('.heat-feedback').length,15);assert.ok([...document.querySelectorAll('.heat-question input')].every(x=>x.disabled));
 saved=snapshot();w=mount(en,'01','practice',saved);assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));document.querySelector('#heat-review').click();assert.equal([...document.querySelectorAll('.heat-question')].filter(q=>!q.hidden).length,0);document.querySelector('#heat-retake').click();assert.equal(document.querySelector('#heat-result'),null);assert.equal(document.querySelectorAll('input:checked').length,0);
-w=mount(en,'11','exam');assert.equal(document.querySelector('[data-heat-explain]'),null);const exam=en.questions.filter(q=>q.mode==='exam');for(const q of exam){const a=q.module==='01'&&Number(q.id.split('-')[1])<=13?(q.answer+1)%q.options.length:q.answer;document.querySelector('input[name="q-'+q.id+'"][value="'+a+'"]').click()}
+w=mount(en,'11','exam');assert.equal(document.querySelector('[data-heat-explain]'),null);const exam=en.questions.filter(q=>q.mode==='exam'&&document.querySelector('#question-'+q.id));let failures=0;for(const q of exam)choose(q,q.module==='01'&&failures++<3?wrong(q):q.answer);
 document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('94%'));assert.ok(document.querySelector('#heat-result').textContent.includes('Review the feedback'));assert.equal(document.querySelector('#heat-certificate-form'),null,'A high overall score with a failed module does not qualify');
 // Selected-option feedback follows its canonical option after shuffling.
 w=mount(zh,'02','practice');
@@ -167,7 +173,7 @@ for(const data of [zh,en]){
   assert.ok(!/Longbow|龙博闻|mailto:/.test(document.querySelector('.heat-certificate-info').innerHTML));
  }
  document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.equal(document.querySelector('#heat-certificate-form'),null);
- for(const q of data.questions.filter(q=>q.mode==='exam'))document.querySelector('input[name="q-'+q.id+'"][value="'+q.answer+'"]').click();
+ for(const q of data.questions.filter(q=>q.mode==='exam'))choose(q);
  document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
  assert.ok(document.querySelector('#heat-certificate-form'));
  const generate=()=>document.querySelector('#heat-certificate-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
@@ -199,5 +205,30 @@ for(const module of zh.modules)for(const lesson of module.lessons||[]){
 }
 for(const data of [zh,en]){w=mount(data);assert.equal(document.querySelectorAll('.heat-learning-focus a').length,5)}
 console.log('HEAT_URBAN_DOM_PASS: 9 expanded diagrams, specific feedback, bilingual persistence, reset, navigation and overview discovery.');
+
+// Tasks require the learner's own response before explaining; drafts and feedback survive language changes.
+let labSaved={};
+for(const module of zh.modules){
+ w=mount(zh,module.slug,'',labSaved);assert.ok(document.querySelector('.heat-learning-plan'));assert.equal(document.querySelector('.heat-lab-feedback'),null);
+ const a=module.independentLab;
+ for(let i=0;i<a.tasks.length;i++){
+  document.querySelector('[data-lab-step="'+i+'"]').click();const q=a.tasks[i];
+  const submit=()=>document.querySelector('#heat-lab-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
+  submit();assert.ok(document.querySelector('#heat-lab-error').textContent);
+  if(q.type==='order'){for(const el of document.querySelectorAll('[data-rank]')){el.value='0';el.dispatchEvent(new w.Event('change',{bubbles:true}))}submit();assert.ok(document.querySelector('#heat-lab-error').textContent,'Repeated sequence step rejected');
+   q.answer.forEach((v,j)=>{const el=document.querySelector('[data-rank="'+j+'"]');el.value=String(v);el.dispatchEvent(new w.Event('change',{bubbles:true}))});
+  }else for(const v of Array.isArray(q.answer)?q.answer:[q.answer])document.querySelector('#heat-lab-form input[value="'+v+'"]').click();
+  submit();assert.ok(document.querySelector('.heat-lab-feedback').textContent.includes(q.explanation));assert.equal(document.querySelector('.heat-lab-demo').open,false,'Demonstration is optional after response');
+ }
+ labSaved=snapshot();w=mount(en,module.slug,'',labSaved);assert.ok(document.querySelector('.heat-lab-feedback').textContent.includes(en.modules.find(m=>m.slug===module.slug).independentLab.tasks[2].explanation));
+ document.querySelector('[data-lab-reset]').click();assert.equal(document.querySelector('.heat-lab-feedback'),null);assert.equal(document.querySelectorAll('#heat-lab-form input:checked').length,0);
+}
+w=mount(zh,'11','exam');const before=[...document.querySelectorAll('.heat-question')].map(e=>e.id.slice(9));for(const q of zh.questions.filter(q=>q.mode==='exam'))choose(q);
+document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));
+saved=snapshot();w=mount(en,'11','exam',saved);assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));document.querySelector('#heat-retake').click();assert.ok([...document.querySelectorAll('.heat-question')].every(e=>!before.includes(e.id.slice(9))));
+for(const q of en.questions.filter(q=>q.mode==='exam'))choose(q);document.querySelector('#heat-question-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.ok(document.querySelector('#heat-result').textContent.includes('100%'));
+w=mount(zh,'05');saved=snapshot();w=mount(en,'','',saved);assert.ok(document.querySelector('#heat-resume a').getAttribute('href').includes('/05/'));
+for(const data of [zh,en])for(const slug of ['05','06','09']){w=mount(data,slug);assert.equal(document.querySelectorAll('.heat-operation-strip article').length,3);}
+console.log('HEAT_SIX_REVISIONS_DOM_PASS: 33 tasks, gated demonstrations, mixed grading, new retake questions, bilingual restoration, resume and operation diagrams.');
 current.window.close();
 console.log('HEAT_DOM_PASS: guided scenes, specific feedback, acceptable alternatives, practice explanations, search, notes persistence, language continuity, printing, incomplete-submit guard, marking, feedback, wrong-answer review, retake, per-module thresholds, storage failure and full app boot.');
