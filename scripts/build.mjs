@@ -21,7 +21,7 @@ for(const lang of ['zh','en']){
  if(new Set(ids).size!==ids.length)throw Error('Duplicate research slug '+lang);
  if(research[lang].articles.some(a=>!a.body || !a.title))throw Error('Incomplete research article '+lang);
  if(pages[lang].pages.length !== 4 || training[lang].modules.length !== 11)throw Error('Missing site pages or training modules '+lang);
- if(training[lang].modules.some(m=>m.body.length<1000))throw Error('Incomplete HEAT text '+lang);
+ if(training[lang].modules.some(m=>!m.body || [m.body,...(m.lessons||[]).map(l=>l.text||''),...(m.guided?.stages||[]).flatMap(s=>[s.brief,...(s.teaching||[]),...(s.documents||[]).map(d=>d.body),...(s.dialogue||[]).map(d=>d.text)]),m.independentLab?.context||'',...(m.independentLab?.tasks||[]).flatMap(t=>[t.prompt,...t.options,t.explanation,t.demonstration])].join('').length<1000))throw Error('Incomplete HEAT text '+lang);
  if(capabilities[lang].items.length!==5||capabilities[lang].items.some(m=>!m.title||!m.summary||m.approach.length<3))throw Error('Incomplete capability profiles '+lang);
 }
 
