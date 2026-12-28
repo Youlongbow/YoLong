@@ -84,7 +84,7 @@ jobs:
           test -s dist/training/zh/index.html
           test -s dist/training/en/01/index.html
           test -s dist/training/zh/11/index.html
-          node -e "for(const lang of ['zh','en']){const d=require('./content/training-'+lang+'.json');if(d.modules.length!==11||d.modules.some(x=>x.body.length<1000))process.exit(1)}"
+          node scripts/test-heat-course.mjs
           test -s dist/media-manifest.json
           test -s dist/assets/transition.css
           test -s dist/content/capabilities-zh.json

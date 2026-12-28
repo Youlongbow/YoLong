@@ -1,17 +1,22 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {chromium} from 'playwright';
 
 const base=process.env.HEAT_URL||'https://www.ravenlong.com';
 const expected={zh:{'01':[4],'02':[4],'05':[4],'06':[4],'10':[4],'11':[3]},en:{'01':[4],'02':[4],'05':[4],'06':[4],'10':[4],'11':[3]}};
+const digest=bytes=>createHash('sha256').update(bytes).digest('hex').slice(0,12);
+const expectedHeat='heat-course.'+digest(readFileSync('assets/heat-course.mjs'))+'.mjs';
+const expectedData=['zh','en'].map(lang=>digest(readFileSync('content/training-'+lang+'.json')));
 let ready=false;
 for(let i=1;i<=48;i++){
  try{
-  const res=await fetch(base+'/assets/app.js',{cache:'no-store',signal:AbortSignal.timeout(15000)});
+  const res=await fetch(base+'/assets/app.js?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
   const source=await res.text();
   const course=await fetch(base+'/content/training-zh.json?heat-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.json());
-  const renderer=await fetch(base+'/assets/heat-course.mjs?certificate-check='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.text());
-  ready=res.ok&&source.includes('renderHeat')&&course.version==='2026-12-28.1'&&renderer.includes('initCertificate');
+  const rendererResponse=await fetch(base+'/assets/'+expectedHeat,{cache:'no-store',signal:AbortSignal.timeout(15000)});
+  const renderer=await rendererResponse.text();
+  ready=res.ok&&source.includes(expectedHeat)&&expectedData.every(revision=>source.includes(revision))&&course.version==='2026-12-28.1'&&rendererResponse.ok&&('heat-course.'+digest(renderer)+'.mjs')===expectedHeat;
   console.log('HEAT_APP_DEPLOY_CHECK',i,ready);
   if(ready)break;
  }catch(e){console.log('HEAT_APP_DEPLOY_RETRY',i,String(e).slice(0,100));}
