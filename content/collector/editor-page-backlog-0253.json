@@ -1,13 +1,60 @@
 {
-  "collectionRunId": "52198036473",
+  "collectionRunId": "52252007906",
   "trialId": null,
-  "collectionObservedAt": "2026-12-28T00:56:22.260066+00:00",
+  "collectionObservedAt": "2026-12-28T07:59:26.776919+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T01:43:42.508Z",
+  "generated": "2026-12-28T08:06:42.119Z",
   "cohort": "backlog",
   "page": 253,
-  "pages": 2471,
+  "pages": 2487,
   "queue": [
+    {
+      "id": "af54c849e0bf114274554666",
+      "title": "Drone Attack Injures More Than 50 People in Southwest Colombia - GV Wire",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdm1YZ3pQdDhyMHBOTVdHRDhvbFVxaDFYYmU5UHo3a3piS2FGT1o3dDk3UXRDbEpYTVV6dXlFTFFYakEyT29qeDVsc2k1Y3J4VGZmbllldmdnazlOQnJWMXBnenJnbGFtNkE3NW5nRFB4N0VyQnczMlN6R3JHZEl5Nk1UU2pBX3pGc2lsblRfM041N25TYWc2Rg?oc=5",
+      "source": "GV Wire",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdm1YZ3pQdDhyMHBOTVdHRDhvbFVxaDFYYmU5UHo3a3piS2FGT1o3dDk3UXRDbEpYTVV6dXlFTFFYakEyT29qeDVsc2k1Y3J4VGZmbllldmdnazlOQnJWMXBnenJnbGFtNkE3NW5nRFB4N0VyQnczMlN6R3JHZEl5Nk1UU2pBX3pGc2lsblRfM041N25TYWc2Rg?oc=5"
+      },
+      "published": "2026-12-15T15:47:38.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ],
+      "similarHeadlineIds": [
+        "e2bb9e09a13f25ed598762e5",
+        "3632da51cebf053fbad45abf",
+        "1cdff133eeffbdb26e354e52"
+      ]
+    },
     {
       "id": "06c5bb8256a916b8600865e8",
       "title": "Tankers returning to Hormuz oil transfer hubs despite attack risks - Bloomberg - TradingView",
@@ -921,48 +968,6 @@
       "signals": [
         "violent-incident",
         "industry"
-      ]
-    },
-    {
-      "id": "32615538fb8e4efe1e79d0f8",
-      "title": "俄军导弹发射车，遭无人机袭击，士兵慌忙跳车！ - 网易新闻客户端",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DZkVMYTRpWTBLa1RfMlc1dHRpMTJnZ1ppZnFfNGhFWmxWSWQ2T1VMbHpBbXIwMnB0TXE5U250Wm9qb19rTjBHbm5yb3lTU3J2RUow?oc=5",
-      "source": "网易新闻客户端",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DZkVMYTRpWTBLa1RfMlc1dHRpMTJnZ1ppZnFfNGhFWmxWSWQ2T1VMbHpBbXIwMnB0TXE5U250Wm9qb19rTjBHbm5yb3lTU3J2RUow?oc=5"
-      },
-      "published": "2026-12-15T11:05:42.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]

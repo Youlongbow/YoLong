@@ -1,13 +1,55 @@
 {
-  "collectionRunId": "52198036473",
+  "collectionRunId": "52252007906",
   "trialId": null,
-  "collectionObservedAt": "2026-12-28T00:56:22.260066+00:00",
+  "collectionObservedAt": "2026-12-28T07:59:26.776919+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T01:43:42.508Z",
+  "generated": "2026-12-28T08:06:42.119Z",
   "cohort": "backlog",
   "page": 265,
-  "pages": 2471,
+  "pages": 2487,
   "queue": [
+    {
+      "id": "c4999c800d53ea5b2e33b82b",
+      "title": "Kuwait condemns Iranian drone attack on military base - Daily Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0x1Uzk4T2Z3ZHAxMlMwSHpJWHlPVVM0c2xHOTg5Njh6aERIcEtHQ2F2Y3JkbHpoQ2NYVnBkX0RPYWlaRnJsd2xwRmRocVI4M1lnTG0tZ1RueXZSTUlvMTJiSUd0X2liTXJLTmZ0aVJ6WGZ0b2tXM2dzYi1tUnU1RXdfVlVWQldFQlVPNWNpRk81UQ?oc=5",
+      "source": "Daily Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0x1Uzk4T2Z3ZHAxMlMwSHpJWHlPVVM0c2xHOTg5Njh6aERIcEtHQ2F2Y3JkbHpoQ2NYVnBkX0RPYWlaRnJsd2xwRmRocVI4M1lnTG0tZ1RueXZSTUlvMTJiSUd0X2liTXJLTmZ0aVJ6WGZ0b2tXM2dzYi1tUnU1RXdfVlVWQldFQlVPNWNpRk81UQ?oc=5"
+      },
+      "published": "2026-12-14T12:12:27.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
     {
       "id": "885dcc4daef036a9268593b8",
       "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - Chattanooga Times Free Press",
@@ -1028,48 +1070,6 @@
         "dbceac48fd5bbc5eeaaf46d8",
         "915aaa05c41bfde17631d1c1",
         "04dbd1ea0c9b2d98fa1b7b8c"
-      ]
-    },
-    {
-      "id": "147de407dbfe5bfdb302551a",
-      "title": "Drone Attack Injures 10 People, Including Police Officer, in Khyber Pakhtunkhwa - thekabultribune.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ocEF4Q3NQLUZieFd2bThTUXAzYmhuLW81R2E0cTh3Z0p0aVAwOGNtdHZHZ1UwbnZCWkl3c1cxTkFtel9tLUo2cThhRUhpRXc?oc=5",
-      "source": "thekabultribune.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ocEF4Q3NQLUZieFd2bThTUXAzYmhuLW81R2E0cTh3Z0p0aVAwOGNtdHZHZ1UwbnZCWkl3c1cxTkFtel9tLUo2cThhRUhpRXc?oc=5"
-      },
-      "published": "2026-12-14T11:20:44.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]

@@ -1,13 +1,55 @@
 {
-  "collectionRunId": "52198036473",
+  "collectionRunId": "52252007906",
   "trialId": null,
-  "collectionObservedAt": "2026-12-28T00:56:22.260066+00:00",
+  "collectionObservedAt": "2026-12-28T07:59:26.776919+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T01:43:42.508Z",
+  "generated": "2026-12-28T08:06:42.119Z",
   "cohort": "backlog",
   "page": 248,
-  "pages": 2471,
+  "pages": 2487,
   "queue": [
+    {
+      "id": "eb2a336ecf5c96974fc5c30d",
+      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade - Financial Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3FoOFNIU1U0VFdLbTBGanpzQ0taUk1PMnR2WW9WQmt6Mm9HbnhPemNGVndqLW0xSnRRUXJTcHhXOWlCZ2pwaElsR2k4dnJaTVpydS1VLXExaDB1Y3d4OS1pQkR1R0tneVhsRnNvV1MwbmQ4UnB4eTlNNWFZXzJCekZPYk4?oc=5",
+      "source": "Financial Times",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR3FoOFNIU1U0VFdLbTBGanpzQ0taUk1PMnR2WW9WQmt6Mm9HbnhPemNGVndqLW0xSnRRUXJTcHhXOWlCZ2pwaElsR2k4dnJaTVpydS1VLXExaDB1Y3d4OS1pQkR1R0tneVhsRnNvV1MwbmQ4UnB4eTlNNWFZXzJCekZPYk4?oc=5"
+      },
+      "published": "2026-12-16T16:36:33.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 35,
+      "priority": "P3",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 0,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
     {
       "id": "52f14346708b9eeb0118e684",
       "title": "What Went Wrong? Assessing the Iranian Drone Attack Disaster in Kuwait - The Foundation for Defense of Democracies",
@@ -887,48 +929,6 @@
       "signals": [
         "violent-incident",
         "industry"
-      ]
-    },
-    {
-      "id": "463d8c3f228a7a614fae166d",
-      "title": "Three crew missing in attack on VLCC, drone hits tanker off Basrah - Seatrade Maritime News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpJRXl2Y0UtUzgybkdJal84YzJOZC1LeWJQcFN5ZjhXVk16SHRucU5sMWtYUGZjd2pTajh4QUpBbTE0RGtXUE5vTXVGM3lFT1RXVC0tcEtlelkxT2NDWWRGczBZcmFCaFVPc0Y4aW9FVGdrcE5WNWZTck5RaHBndnN3?oc=5",
-      "source": "Seatrade Maritime News",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpJRXl2Y0UtUzgybkdJal84YzJOZC1LeWJQcFN5ZjhXVk16SHRucU5sMWtYUGZjd2pTajh4QUpBbTE0RGtXUE5vTXVGM3lFT1RXVC0tcEtlelkxT2NDWWRGczBZcmFCaFVPc0Y4aW9FVGdrcE5WNWZTck5RaHBndnN3?oc=5"
-      },
-      "published": "2026-12-16T13:53:05.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 35,
-      "priority": "P3",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "drone-attack-lead"
       ]
     }
   ]

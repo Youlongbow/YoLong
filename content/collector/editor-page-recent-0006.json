@@ -1,67 +1,220 @@
 {
-  "collectionRunId": "52198036473",
+  "collectionRunId": "52252007906",
   "trialId": null,
-  "collectionObservedAt": "2026-12-28T00:56:22.260066+00:00",
+  "collectionObservedAt": "2026-12-28T07:59:26.776919+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T01:43:42.508Z",
+  "generated": "2026-12-28T08:06:42.119Z",
   "cohort": "recent",
   "page": 6,
-  "pages": 48,
+  "pages": 55,
   "queue": [
     {
-      "id": "db2795e4e85f9fe727cfdcb0",
-      "title": "Four Men From Punjab Killed in Alleged Police ‘Encounter’ in Barkhan",
-      "discoveryUrl": "https://thebalochistanpost.net/2026/12/four-men-from-punjab-killed-in-alleged-police-encounter-in-barkhan/",
-      "source": "TBP",
+      "id": "61abdb2acd4e7181651684e5",
+      "title": "俄称一客车遭乌军无人机袭击致3死2伤 - 新浪网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ekdPWnpfaDByY1FnMlcxOXBxckZPckw1Y2wzMmZpS3Rsa0pFNmJYMW1leVowUll2LXlxWENQSlZMbTVERjlhMkUzZHhjWk44QmpmRDQ1OFlhVTJsQy1mN3dwZnBMYXZCekdFaFFLb3BRWjQ?oc=5",
+      "source": "新浪网",
       "sourceResolution": {
-        "url": "https://thebalochistanpost.net/2026/12/four-men-from-punjab-killed-in-alleged-police-encounter-in-barkhan/",
-        "method": "direct",
-        "verified": false
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ekdPWnpfaDByY1FnMlcxOXBxckZPckw1Y2wzMmZpS3Rsa0pFNmJYMW1leVowUll2LXlxWENQSlZMbTVERjlhMkUzZHhjWk44QmpmRDQ1OFlhVTJsQy1mN3dwZnBMYXZCekdFaFFLb3BRWjQ?oc=5"
       },
-      "published": "2026-12-27T20:01:36.000Z",
+      "published": "2026-12-27T11:38:07.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 53,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
       "relevance": "review",
       "sourceGrade": {
-        "type": "local-media",
-        "score": 5,
-        "domain": "thebalochistanpost.net",
-        "discoveryDomain": "thebalochistanpost.net",
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
         "declaredPublisherDomain": null,
         "declaredPublisherType": null,
         "declaredPublisherScore": null,
-        "provenance": "direct-url"
+        "provenance": "aggregated-unverified"
       },
       "lifecycle": "pending_review",
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.526592152777777,
-        "focus": 0,
-        "sourceReliability": 5
+        "timeliness": 18.295388657407408,
+        "focus": 10,
+        "sourceReliability": null
       },
       "signals": [
-        "violent-incident"
+        "violent-incident",
+        "drone-attack-lead"
       ]
     },
     {
-      "id": "0ba5979c5a52ca993108d26f",
-      "title": "3 killed, 6 injured in snow-related accidents across AJK",
-      "discoveryUrl": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
+      "id": "29eec1d28ed14253e387c369",
+      "title": "Iranian Attacks Set New Risks for Gulf Shipping - Peradaban.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VdjIyVlIySkgyZmRfcEswdGRIUXZBQzEwZy1janBaNjdicEs2Vjg5Skoxb29YZzVMbzVQaV83Q0dRbUxMSUdEM2dQY1hmRm9GbkhXdW5wOWcyZUdCVl84?oc=5",
+      "source": "Peradaban.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VdjIyVlIySkgyZmRfcEswdGRIUXZBQzEwZy1janBaNjdicEs2Vjg5Skoxb29YZzVMbzVQaV83Q0dRbUxMSUdEM2dQY1hmRm9GbkhXdW5wOWcyZUdCVl84?oc=5"
+      },
+      "published": "2026-12-27T10:29:31.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 18.20011087962963,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ]
+    },
+    {
+      "id": "d3ffef4a828d291370ac3257",
+      "title": "Russian drone attack kills man in Ivano-Frankivsk region - Ukrinform",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOW9Dc0RoU0d3QURqajVOX3NRUEctTXpkR21HT09QTjlUZFdfd3l2RmxPT1JRNTUtOGUtTWt0bUdKSGtFQU5YdEktMm9YTmI4dG1VZUtPSlZ3bVJwdVVBMHlPaE9kSzFIdHlMQ2NKU18tRjBkSWZLem45Ti1QODd6X3NtRC1NaENEb0RjQkJNN0J3VERYNTZ0QjhCLVlVdE5MRVppWEhZelDSAa4BQVVfeXFMTVhldG5RdW0xY1pZNzRUSEotZ093ekV5d2IxXzFyT2VQUWtubkNEN2tpSHJfSTU4XzA1Z0Ezd2pIODB4V1l6NE1aTGdOakoyVW9NTWg2bE1Mdms3T3F3bm9fSTFkTWMxalE2RktxemdJU2VXR1gtTWJlRVo3U2RROF9jcUJnblVJa05zSURwRlF0VUFUaFpfQTNlY1l3NXlqeUdLNHQwdlIyNGJIZmpn?oc=5",
+      "source": "Ukrinform",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOW9Dc0RoU0d3QURqajVOX3NRUEctTXpkR21HT09QTjlUZFdfd3l2RmxPT1JRNTUtOGUtTWt0bUdKSGtFQU5YdEktMm9YTmI4dG1VZUtPSlZ3bVJwdVVBMHlPaE9kSzFIdHlMQ2NKU18tRjBkSWZLem45Ti1QODd6X3NtRC1NaENEb0RjQkJNN0J3VERYNTZ0QjhCLVlVdE5MRVppWEhZelDSAa4BQVVfeXFMTVhldG5RdW0xY1pZNzRUSEotZ093ekV5d2IxXzFyT2VQUWtubkNEN2tpSHJfSTU4XzA1Z0Ezd2pIODB4V1l6NE1aTGdOakoyVW9NTWg2bE1Mdms3T3F3bm9fSTFkTWMxalE2RktxemdJU2VXR1gtTWJlRVo3U2RROF9jcUJnblVJa05zSURwRlF0VUFUaFpfQTNlY1l3NXlqeUdLNHQwdlIyNGJIZmpn?oc=5"
+      },
+      "published": "2026-12-27T09:21:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 18.10494884259259,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "4cddf2f0f6e7b1e4bc69c76d",
+      "title": "The government has assessed the risk of an oil shortage in Ukraine due to attacks on refineries - UA.NEWS",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVZiVVh6U1ZnUEo0Wko4alJKMDJSS2duX3FSZ1ducG85YWdHem5lTUFoVm9weEFMNG9pQzVVc1lHMXJ1RGFYRmxrUjdtWm5xNlVGeU83OU83akk0cUl4OEJFMmNORnk2dGRGYWNKeW53eFd2ekNueTdhM1lnSkRTalRyYnZBOW1qZy1aeWpteU10MzJuUjJXSFR4TXViNzNXQmIzaw?oc=5",
+      "source": "UA.NEWS",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVZiVVh6U1ZnUEo0Wko4alJKMDJSS2duX3FSZ1ducG85YWdHem5lTUFoVm9weEFMNG9pQzVVc1lHMXJ1RGFYRmxrUjdtWm5xNlVGeU83OU83akk0cUl4OEJFMmNORnk2dGRGYWNKeW53eFd2ekNueTdhM1lnSkRTalRyYnZBOW1qZy1aeWpteU10MzJuUjJXSFR4TXViNzNXQmIzaw?oc=5"
+      },
+      "published": "2026-12-27T08:08:17.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 53,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 18.00395347222222,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry"
+      ],
+      "crossLanguageReviewIds": [
+        "4d9953cee924ee8095759c6e",
+        "4599219871849d02ac9d7580",
+        "ce7c47062772bec98e5fc02d",
+        "c029987ccbfa1f41d407dd80",
+        "417d6f62f4eb03f209af6d7e",
+        "5126b3b16f9a9914b96226a3",
+        "3c11ea492f8e1cfe37b8ac03",
+        "e9cbd83266d7fa8c67ed026e",
+        "95d1e64cedfd986feac41c86",
+        "27addc8de982f8b7a625cb92",
+        "e93c488c45f49b02b0e50bd7",
+        "8d70b791e9b167253d54946c",
+        "e30c8498b3a2e042ffce0604",
+        "650d1b25eb60a209ddfc3b23",
+        "77ac72f630e0ddb3af554827",
+        "537dfa598b98b50b8a3dcc56",
+        "969bff311555821164e625d3",
+        "b2b6cd4c1bd30d3324e85042",
+        "58b5760191fb495207861123",
+        "62c6ecdd329da39c7325d5cf",
+        "a7cd001bf9946b33e3e0f1b5",
+        "567116c5246b03d2a926adce",
+        "2940ccb6c06004c847b0db01"
+      ]
+    },
+    {
+      "id": "ae270dcb4023842d960c96fd",
+      "title": "3 killed, over 290 rescued amid AJK snowfall",
+      "discoveryUrl": "https://www.dawn.com/news/2054292/3-killed-over-290-rescued-amid-ajk-snowfall",
       "source": "DAWN",
       "sourceResolution": {
-        "url": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
+        "url": "https://www.dawn.com/news/2054292/3-killed-over-290-rescued-amid-ajk-snowfall",
         "method": "direct",
         "verified": false
       },
-      "published": "2026-12-27T18:22:08.000Z",
+      "published": "2026-12-28T04:34:36.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 50,
+      "score": 51,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -80,7 +233,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 19.38844400462963,
+        "timeliness": 19.707171064814816,
         "focus": 0,
         "sourceReliability": 6
       },
@@ -89,20 +242,20 @@
       ]
     },
     {
-      "id": "b45f8dd3aa27689d7eebff64",
-      "title": "Rail passengers warned over severe northern disruption - Oz Arab Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQV9CWmR2VjRUQlpyZ1RaT1Q5ckp1YldsVnZLSVBFMHRjeUxoZWFSVjVEcGZLXzhlUVE1NGszUDdlalRDeXR1NjJfUC1GN083SHVIckhTLUl2bUlRWE1Dbkl4MWJTZ0RlRGEwMm5zUUxQSEZtQUJmanpCOFcxT3lJX096QjY1dWYzWU0yazI5TVpHWG0xZUdCSFZ6N1lEQTNBU1lnY04zQUoyQ2tEM01pdWxfby1qNlk0VnVTY0E5SXJWeDZDekcxcFlEbnp0d184d1NiNHNucG5RSkZZdXI2NDU1VERtb1gwVl96TmxsOFctRmJsSlRSQWR4Q21UN3B3U2N2aA?oc=5",
-      "source": "Oz Arab Media",
+      "id": "8f95dc06a30ca19b989e75dc",
+      "title": "US has launched 'precision strike against Cuba,' Pres. Trump announces on Truth Social - ABC7 Los Angeles",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckdOV1lmUjVhU0t5RXVQVnZkU00zT2IzbXpxTXhUb0VWUjhPZ1pxcnJVWVE2TktLZDJHTFk2MVp3eEF0TFpwa3p1bWFDSVY1ZDZCWk5IWGlLR0wzWG9mNVZwel9YLUFCNEZnd3BDZmwwRWUyRGY5YnVtWjhIdUM5bFQ1ekc1RzY3M3RWT0xCcGkzVlNqLWUzS2ZSRGFiVE5IZ3F0TGJlNA?oc=5",
+      "source": "ABC7 Los Angeles",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQV9CWmR2VjRUQlpyZ1RaT1Q5ckp1YldsVnZLSVBFMHRjeUxoZWFSVjVEcGZLXzhlUVE1NGszUDdlalRDeXR1NjJfUC1GN083SHVIckhTLUl2bUlRWE1Dbkl4MWJTZ0RlRGEwMm5zUUxQSEZtQUJmanpCOFcxT3lJX096QjY1dWYzWU0yazI5TVpHWG0xZUdCSFZ6N1lEQTNBU1lnY04zQUoyQ2tEM01pdWxfby1qNlk0VnVTY0E5SXJWeDZDekcxcFlEbnp0d184d1NiNHNucG5RSkZZdXI2NDU1VERtb1gwVl96TmxsOFctRmJsSlRSQWR4Q21UN3B3U2N2aA?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckdOV1lmUjVhU0t5RXVQVnZkU00zT2IzbXpxTXhUb0VWUjhPZ1pxcnJVWVE2TktLZDJHTFk2MVp3eEF0TFpwa3p1bWFDSVY1ZDZCWk5IWGlLR0wzWG9mNVZwel9YLUFCNEZnd3BDZmwwRWUyRGY5YnVtWjhIdUM5bFQ1ekc1RzY3M3RWT0xCcGkzVlNqLWUzS2ZSRGFiVE5IZ3F0TGJlNA?oc=5"
       },
-      "published": "2026-12-27T19:30:33.000Z",
+      "published": "2026-12-28T07:56:37.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -121,7 +274,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.483467152777777,
+        "timeliness": 19.98774976851852,
         "focus": 0,
         "sourceReliability": null
       },
@@ -130,20 +283,20 @@
       ]
     },
     {
-      "id": "ddd1f1f4ede8852cf3fb1dfa",
-      "title": "Chile extends Los Bronces shutdown to January 15 and presses for compensation - www.razonysaber.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWWFVY0RlODhOTmsxWmpYU1kxREp5eFFwemZIWlprc1ZfdExsNWpZUk54LUttdjJEQWxrc2F3SFBiWDlsaGJwTmRLRDQ2c0JsSkZ3d3diWU1seTQwNExjSHlHSFpKelI5RXpodUxCNG1RWnBDaU83aDJvTHBMZk1KajVUVHZjTFB3S3JCd2Z6WXJOU2doNGU1M09XUGtObUFYekY3NjF0bkdNS2hSQXhvaw?oc=5",
-      "source": "www.razonysaber.com",
+      "id": "df2a389df26bb2b34dd354ba",
+      "title": "$81.00 surpassed: WTI rallies as Trump confirms precision strike against Cuba - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc2NqOTlhV1Q2aFBvUEZZTVJjM0F6LU1zU2JiMlZ0XzYwdUE5dEJTaWpaSGxqb2hOMERvNjR5MnFGeDJaVzJxbjluTWNQVmNHRHBPTEc4S09HSk9Fel9zTkRXTFliV3ZKTXIwUGltUV9RQ0FwanpPSkJ0WmJ6Z1FyWFJrVTlCOVhnLVpmaldVb3hNV083VTZKLUltMllMeU5RdDN3UFl5X3pSR1dSNXVaTHRibFNDbXUxd0R0NE8xVVU1QWl4bjM3YXVET2RQenFFeUR4UA?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWWFVY0RlODhOTmsxWmpYU1kxREp5eFFwemZIWlprc1ZfdExsNWpZUk54LUttdjJEQWxrc2F3SFBiWDlsaGJwTmRLRDQ2c0JsSkZ3d3diWU1seTQwNExjSHlHSFpKelI5RXpodUxCNG1RWnBDaU83aDJvTHBMZk1KajVUVHZjTFB3S3JCd2Z6WXJOU2doNGU1M09XUGtObUFYekY3NjF0bkdNS2hSQXhvaw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc2NqOTlhV1Q2aFBvUEZZTVJjM0F6LU1zU2JiMlZ0XzYwdUE5dEJTaWpaSGxqb2hOMERvNjR5MnFGeDJaVzJxbjluTWNQVmNHRHBPTEc4S09HSk9Fel9zTkRXTFliV3ZKTXIwUGltUV9RQ0FwanpPSkJ0WmJ6Z1FyWFJrVTlCOVhnLVpmaldVb3hNV083VTZKLUltMllMeU5RdDN3UFl5X3pSR1dSNXVaTHRibFNDbXUxd0R0NE8xVVU1QWl4bjM3YXVET2RQenFFeUR4UA?oc=5"
       },
-      "published": "2026-12-27T19:12:21.000Z",
+      "published": "2026-12-28T07:54:56.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -162,29 +315,32 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.458189375,
+        "timeliness": 19.985411805555554,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "37f1f7da0a6996023ddc8526"
       ]
     },
     {
-      "id": "dcc977eaa387d7025f02daae",
-      "title": "Colombia strikes an alleged FARC dissident supply route—but whether it stays closed is the next test - Latin Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3STlhT1hWdmdHNFZsb2RQcHcyNjVKSndGVENfeTFWdS1UUWRUN2JJUzRuRlB2V0NXMmdLUmpmckZSV21kRUNlMjFfaV9kUWdkZ25mUU5KWHZHQl9LT0dQb3gzZHluTktJaThKS0RkRTJmVFpSc2MwVWdrVFg?oc=5",
-      "source": "Latin Times",
+      "id": "37f1f7da0a6996023ddc8526",
+      "title": "WTI rallies beyond $81.00 as Trump confirms precision strike against Cuba - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1FyLW9peXNub0lfeGZrV1BqeF9PT3lQcmQyaEF6SS1RZ0lVT1JOQ1l6SUJoWkdhLVBzNktaOF9VcDVBaGJ6MURlMjBnMEdCUXJvVkV0UElONnhjR2ZCRUdmWlBOMXBkWkdLXzVfdkRHT1Z3YWY1TWwyQ1RQaUZBbUpkNW5CQ05RX3lRd09neEVPM0xERzlUYzZuV0hockJIVlV4OUg5bC1mX0dVVUZiY09SZjBieHM1dDUxaGJXTkJNZlRMU01hdG9LcEhJQWg0NEVhWnRZbw?oc=5",
+      "source": "www.tmgm.com",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3STlhT1hWdmdHNFZsb2RQcHcyNjVKSndGVENfeTFWdS1UUWRUN2JJUzRuRlB2V0NXMmdLUmpmckZSV21kRUNlMjFfaV9kUWdkZ25mUU5KWHZHQl9LT0dQb3gzZHluTktJaThKS0RkRTJmVFpSc2MwVWdrVFg?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1FyLW9peXNub0lfeGZrV1BqeF9PT3lQcmQyaEF6SS1RZ0lVT1JOQ1l6SUJoWkdhLVBzNktaOF9VcDVBaGJ6MURlMjBnMEdCUXJvVkV0UElONnhjR2ZCRUdmWlBOMXBkWkdLXzVfdkRHT1Z3YWY1TWwyQ1RQaUZBbUpkNW5CQ05RX3lRd09neEVPM0xERzlUYzZuV0hockJIVlV4OUg5bC1mX0dVVUZiY09SZjBieHM1dDUxaGJXTkJNZlRMU01hdG9LcEhJQWg0NEVhWnRZbw?oc=5"
       },
-      "published": "2026-12-27T19:11:10.000Z",
+      "published": "2026-12-28T07:52:56.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -203,29 +359,32 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.456545856481483,
+        "timeliness": 19.982634027777777,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
+      ],
+      "similarHeadlineIds": [
+        "df2a389df26bb2b34dd354ba"
       ]
     },
     {
-      "id": "e1ffe470662a20de15d09f23",
-      "title": "MELPWU strike: Korle Bu secures approvals to appoint substantive Allied Health Director - MyJoyOnline",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0tsVGN4Y0t2N2I1VWdfVXpZbWUxc2txQ3dHUzVmU3hrcGx6UnhzZjNZUEFRdjBsVnJYeEJCdzhyZWQyclB5T1JPS3p6ZGZ5NVlaeTc2TV9Fa3VGcWdIQ3JEeUo4NkQzd2FYSWJ0dHAwZnd1UVljTEhaMlowWkZnRzRGZml2Ulo0MnFGS2U3Z2o5UU9jSG9tNzJSYWRIN0ljUXI4U2RYcXdCcUpRc2Vfd3p3TGR3Zw?oc=5",
-      "source": "MyJoyOnline",
+      "id": "a46b4e30b241bd2e888efb7d",
+      "title": "Trump says US launched 'precision' strike against Cuba - Yahoo News Singapore",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tRXgxb2hyczFWX2dCMjl0V3RSYlpxOVRJRi1CMm1BNXh4ZktUR3RfcnJoR0w3OUhpSHdhUV9sNUkxdEVacWtGNV9Wa2tYRmRSOHh4emRDMmI0cHRxOUp1a2FocHNnVmFQcXJOYmk0QWhIVFh1X20zSnBKek9qUQ?oc=5",
+      "source": "Yahoo News Singapore",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0tsVGN4Y0t2N2I1VWdfVXpZbWUxc2txQ3dHUzVmU3hrcGx6UnhzZjNZUEFRdjBsVnJYeEJCdzhyZWQyclB5T1JPS3p6ZGZ5NVlaeTc2TV9Fa3VGcWdIQ3JEeUo4NkQzd2FYSWJ0dHAwZnd1UVljTEhaMlowWkZnRzRGZml2Ulo0MnFGS2U3Z2o5UU9jSG9tNzJSYWRIN0ljUXI4U2RYcXdCcUpRc2Vfd3p3TGR3Zw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tRXgxb2hyczFWX2dCMjl0V3RSYlpxOVRJRi1CMm1BNXh4ZktUR3RfcnJoR0w3OUhpSHdhUV9sNUkxdEVacWtGNV9Wa2tYRmRSOHh4emRDMmI0cHRxOUp1a2FocHNnVmFQcXJOYmk0QWhIVFh1X20zSnBKek9qUQ?oc=5"
       },
-      "published": "2026-12-27T18:29:00.000Z",
+      "published": "2026-12-28T07:41:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -244,7 +403,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.397981041666668,
+        "timeliness": 19.966059953703702,
         "focus": 0,
         "sourceReliability": null
       },
@@ -253,60 +412,20 @@
       ]
     },
     {
-      "id": "673b70440d34a1c35ff81b61",
-      "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
-      "discoveryUrl": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
-      "source": "HELLENIC",
-      "sourceResolution": {
-        "url": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
-        "method": "direct",
-        "verified": false
-      },
-      "published": "2026-12-27T18:00:58.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "unrated",
-        "score": null,
-        "domain": "www.hellenicshippingnews.com",
-        "discoveryDomain": "www.hellenicshippingnews.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "direct-url"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.359045856481483,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "6f25d0ae24e391071725608a",
-      "title": "Russia-Ukraine war: 154 clashes reported as strikes target key infrastructure - سانا",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0TzRPbTNCYkxJM0JlWnF2TGZhUUgxVDNuWkJOQlFab2RwUm9qd1cycC1hRlppZzFWVkdqbUFBT1dVZVNqdGhTYmlQTTdsZkJDT013?oc=5",
-      "source": "سانا",
+      "id": "063f299586765061ab2492eb",
+      "title": "US military launches precision strike against Cuba, Trump says - Nikkei Asia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzgtY0ZaMUxGU29rNW5GSGZ0SW9mbVlKLUNIMTBiZW9SZmstSkFmWUh6MEtWOTVJR1Y2aWNLYmlja2hmM0UzbEcwOGZyMDd6bnI2ZnM3N0pqVElkR2FPYjNmT2d2M3NUVjdCb2FpeG9pdzc5NGl4aWoyODVRT3lGTVBld09BckFvaFZqeHA5d1pUa2JibC1BNzY0THlPQUVjR240cEIzQTRhbTRuakRjZUk0aGJrcWx5UFE?oc=5",
+      "source": "Nikkei Asia",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0TzRPbTNCYkxJM0JlWnF2TGZhUUgxVDNuWkJOQlFab2RwUm9qd1cycC1hRlppZzFWVkdqbUFBT1dVZVNqdGhTYmlQTTdsZkJDT013?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzgtY0ZaMUxGU29rNW5GSGZ0SW9mbVlKLUNIMTBiZW9SZmstSkFmWUh6MEtWOTVJR1Y2aWNLYmlja2hmM0UzbEcwOGZyMDd6bnI2ZnM3N0pqVElkR2FPYjNmT2d2M3NUVjdCb2FpeG9pdzc5NGl4aWoyODVRT3lGTVBld09BckFvaFZqeHA5d1pUa2JibC1BNzY0THlPQUVjR240cEIzQTRhbTRuakRjZUk0aGJrcWx5UFE?oc=5"
       },
-      "published": "2026-12-27T17:54:18.000Z",
+      "published": "2026-12-28T07:40:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -325,7 +444,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.349786597222224,
+        "timeliness": 19.964671064814816,
         "focus": 0,
         "sourceReliability": null
       },
@@ -334,20 +453,20 @@
       ]
     },
     {
-      "id": "20ebf723ccd238237b3a129a",
-      "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - WSVN",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GZHJlRzhQeEFVTEMzX2pCMjF3WURYaS0wX0N5enQzQk40d3B3bE9ubmFOUlFFNnlYSElhb0F6Q19nTVpvSUlwTHhacldBSWgwTVpDdEktLWJkQTFsQUdMSE1fSXRLaXdvd3B0SU9sV1hIRUk5NUNYWDhhajI?oc=5",
-      "source": "WSVN",
+      "id": "40452759d4b73c53ed18bd4a",
+      "title": "Trump says US has carried out precision strike on Cuba - Philenews",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPekRFN1o3M08wbS05cnBvSlZBaW5PVGcwSjNwQWFWekhaTDQ3MWJqZWN5bVlGUHBTMTh6OWI3V1huNmtySy00N2Ixc19SUW5nalFQbTNoRm5EekJxVTJkZHA1RjMtX2R1VjBPMEtLX1FHc0x0a2dhQUl6Z3dKc0o0NkxhWkVyWTBnR1Z6LWhJZ2RKUWxz?oc=5",
+      "source": "Philenews",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GZHJlRzhQeEFVTEMzX2pCMjF3WURYaS0wX0N5enQzQk40d3B3bE9ubmFOUlFFNnlYSElhb0F6Q19nTVpvSUlwTHhacldBSWgwTVpDdEktLWJkQTFsQUdMSE1fSXRLaXdvd3B0SU9sV1hIRUk5NUNYWDhhajI?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPekRFN1o3M08wbS05cnBvSlZBaW5PVGcwSjNwQWFWekhaTDQ3MWJqZWN5bVlGUHBTMTh6OWI3V1huNmtySy00N2Ixc19SUW5nalFQbTNoRm5EekJxVTJkZHA1RjMtX2R1VjBPMEtLX1FHc0x0a2dhQUl6Z3dKc0o0NkxhWkVyWTBnR1Z6LWhJZ2RKUWxz?oc=5"
       },
-      "published": "2026-12-27T17:48:09.000Z",
+      "published": "2026-12-28T07:39:27.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -366,7 +485,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.341244930555554,
+        "timeliness": 19.963907175925925,
         "focus": 0,
         "sourceReliability": null
       },
@@ -375,20 +494,266 @@
       ]
     },
     {
-      "id": "d33bf5835561e369c116819c",
-      "title": "Taiz Market Strike Reportedly Kills 11 in Yemen, Houthi Media Say - ClashReport",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbndZajZaaXRTWmZyRUc2SGJzQUcwRW5ZZ2tUZ0h6YkxMNmFiOFhCVGMyUUE2OVdUMDFLMWdTWXhvUHdaYmJJel93dzNQWHhob2ctSDRvTmVhWVI4b3kyNzRZb3NKQmVFckNfXzNtTVozZXpYbnBXSEpNalByZHl5US1pNnJ1WmRKUmt1RmZ6QW9xSy1CMzNVbVl0enpWUWpRQXFMZTBldVk1X1U0NUFmaV90SVZUTFlmUmgySTNSYw?oc=5",
+      "id": "8444fc68a158ff410f2d9c34",
+      "title": "Trump Says US Carries Out Military Strike on Cuba, Claims Havana Naval Shipyard Destroyed - Open Magazine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVk9pNmFHYmxfMG1kTEp2WnlVZnpOcG90OWtjZnA1QThyeTBLX21wbjFvUlJNWTkyQ2xZbGNLbTlQaW9vZDhMNndpQ2VHR2xLbXBIYXhmZy1Ua0FBWXo0NHkteFZ5UlFZYkJzYmU0NGRweWFGN3Vwd0VOcjNIdnFlRE5iRXRuUEk2cmRUMGFuc0R5WnVXZV9Dbmt6Q3BwS2s5Y3B5YnpqX2hCRXZhZGw4LXJrUzkxQ0EyOTR6NG96RQ?oc=5",
+      "source": "Open Magazine",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVk9pNmFHYmxfMG1kTEp2WnlVZnpOcG90OWtjZnA1QThyeTBLX21wbjFvUlJNWTkyQ2xZbGNLbTlQaW9vZDhMNndpQ2VHR2xLbXBIYXhmZy1Ua0FBWXo0NHkteFZ5UlFZYkJzYmU0NGRweWFGN3Vwd0VOcjNIdnFlRE5iRXRuUEk2cmRUMGFuc0R5WnVXZV9Dbmt6Q3BwS2s5Y3B5YnpqX2hCRXZhZGw4LXJrUzkxQ0EyOTR6NG96RQ?oc=5"
+      },
+      "published": "2026-12-28T07:37:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.96057384259259,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "94d296ecfa7695e08d5bbf78",
+      "title": "Trump Announces US Strike on Cuban Military Facility in Havana - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4N1BkVlZueGUxSjZwdkNFUmJrQTFoeG5OY3hyVnU4ZmhKRGpSazcwYUFKa2VSWWlxSERHTDNLcV9qeGRWaHdEdzFxdWoxeXdYQmdLdmZOdlNKSUN5RzRfdw?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4N1BkVlZueGUxSjZwdkNFUmJrQTFoeG5OY3hyVnU4ZmhKRGpSazcwYUFKa2VSWWlxSERHTDNLcV9qeGRWaHdEdzFxdWoxeXdYQmdLdmZOdlNKSUN5RzRfdw?oc=5"
+      },
+      "published": "2026-12-28T07:33:03.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.95501828703704,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "0988d7c1e2ae36321b75c47e",
+      "title": "Breaking: Cuba targeted in precision strikes by US military - www.tmgm.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWN0TFdPM1JJVkpMS2Z1ZGl4UDAzcnRDQjRFb2tvaXdsVHhzczQ2WG9zTEU4UFVFaE5IeE9hcmFkQmRaVXhCMGQzV2h4YmhWZW5iOFpkekw2MXd3dXNMYmZNRTJVMXVUNy02VDNVbFo0S0V1QnBidmVDX3MzTjNLSkt1SlFmOC01SENEQkRYR2VuMWRBbERxd0YwcWZvb2hHTzBiZ0dRVUFCTnVMRnNqRzRTNHFRSk1mUWVLS3E5U2lSb3NlcEE?oc=5",
+      "source": "www.tmgm.com",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWN0TFdPM1JJVkpMS2Z1ZGl4UDAzcnRDQjRFb2tvaXdsVHhzczQ2WG9zTEU4UFVFaE5IeE9hcmFkQmRaVXhCMGQzV2h4YmhWZW5iOFpkekw2MXd3dXNMYmZNRTJVMXVUNy02VDNVbFo0S0V1QnBidmVDX3MzTjNLSkt1SlFmOC01SENEQkRYR2VuMWRBbERxd0YwcWZvb2hHTzBiZ0dRVUFCTnVMRnNqRzRTNHFRSk1mUWVLS3E5U2lSb3NlcEE?oc=5"
+      },
+      "published": "2026-12-28T07:32:58.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.954902546296296,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "190a127b551da715ca2f445d",
+      "title": "Trump announces US strike against Cuba, claims Havana facility destroyed - Trend News Agency",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9teTY3RVFhc0RQeU9reksxbnJibzdlby15SjVrdlRpU1VCV0JsRXZVeEJRTURsV05kS3NiZkZra3NsMGtvYkR2WC1HbzJNNEQ1SHJzVg?oc=5",
+      "source": "Trend News Agency",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9teTY3RVFhc0RQeU9reksxbnJibzdlby15SjVrdlRpU1VCV0JsRXZVeEJRTURsV05kS3NiZkZra3NsMGtvYkR2WC1HbzJNNEQ1SHJzVg?oc=5"
+      },
+      "published": "2026-12-28T07:28:11.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.948259027777777,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "5a7f26506ddb7d473bfaa33c",
+      "title": "Trump Claims US Destroyed Cuban Military Facility in Strike - cwibc.co.id",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTDg5QmdWV0czXzBiQ0twTlZwLVdlYmY1c3J4aklkVWl3WG4yVENfSW9NakFPSE9vSElPWm1FcjJFR0h4VThwV3habWczZlNmOFhONEZfSndCRzc1SmU4ZlFKZw?oc=5",
+      "source": "cwibc.co.id",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTDg5QmdWV0czXzBiQ0twTlZwLVdlYmY1c3J4aklkVWl3WG4yVENfSW9NakFPSE9vSElPWm1FcjJFR0h4VThwV3habWczZlNmOFhONEZfSndCRzc1SmU4ZlFKZw?oc=5"
+      },
+      "published": "2026-12-28T07:28:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.948004398148147,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "5c636e87d644cef0093733d1",
+      "title": "Trump says US launches military strike against Cuba - The Peninsula Qatar",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHNFby1vMHhhajRmZ2RUV3RRWENkbHVySXhrYTBlX0ttS1Nqei04T1E0dC04QzdSNEU3WVNCb0thbFQ1OVVLcEhQbGhFOU5rUFBSek1wSktiMGh4aUQ1TVZvMV9HMy0ycTFoY2I2UzdaQVU1YUJ0eFZGQUQ0bjBMNENscmtNYnNTU2J2ZUJxcWxzdWFYSGlSR1pPSTlQaDVwTVE?oc=5",
+      "source": "The Peninsula Qatar",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHNFby1vMHhhajRmZ2RUV3RRWENkbHVySXhrYTBlX0ttS1Nqei04T1E0dC04QzdSNEU3WVNCb0thbFQ1OVVLcEhQbGhFOU5rUFBSek1wSktiMGh4aUQ1TVZvMV9HMy0ycTFoY2I2UzdaQVU1YUJ0eFZGQUQ0bjBMNENscmtNYnNTU2J2ZUJxcWxzdWFYSGlSR1pPSTlQaDVwTVE?oc=5"
+      },
+      "published": "2026-12-28T07:26:04.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 50,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "recent",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 15,
+        "impact": 15,
+        "timeliness": 19.945319212962964,
+        "focus": 0,
+        "sourceReliability": null
+      },
+      "signals": [
+        "operational-disruption"
+      ]
+    },
+    {
+      "id": "17ed358702b251296513bfeb",
+      "title": "Trump Announces U.S. Strike on Cuba, Claims Havana Shipyard Destroyed - ClashReport",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2plNGgxUUNNdURXWERFZkpYRnRIVTRyYkhncnRuUUZkQzc5VGVTY25HUVgtUFFaNGlBdHhIXzJSUWs4NmVON2V0MUJuWGlRempaNE14WjgyVXg0bG9pLWxsakJScWNOLVVTOGxERy10d2plWUdDc2VZcGZnTUptMFVpSVhSQVZaY0lISldiUWNTemFqbl85c24xZ1MwaW1jSVFSSHhMb3U2by0wQUQwMzFWaU9ldUVwNEY5c1p2QQ?oc=5",
       "source": "ClashReport",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbndZajZaaXRTWmZyRUc2SGJzQUcwRW5ZZ2tUZ0h6YkxMNmFiOFhCVGMyUUE2OVdUMDFLMWdTWXhvUHdaYmJJel93dzNQWHhob2ctSDRvTmVhWVI4b3kyNzRZb3NKQmVFckNfXzNtTVozZXpYbnBXSEpNalByZHl5US1pNnJ1WmRKUmt1RmZ6QW9xSy1CMzNVbVl0enpWUWpRQXFMZTBldVk1X1U0NUFmaV90SVZUTFlmUmgySTNSYw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2plNGgxUUNNdURXWERFZkpYRnRIVTRyYkhncnRuUUZkQzc5VGVTY25HUVgtUFFaNGlBdHhIXzJSUWs4NmVON2V0MUJuWGlRempaNE14WjgyVXg0bG9pLWxsakJScWNOLVVTOGxERy10d2plWUdDc2VZcGZnTUptMFVpSVhSQVZaY0lISldiUWNTemFqbl85c24xZ1MwaW1jSVFSSHhMb3U2by0wQUQwMzFWaU9ldUVwNEY5c1p2QQ?oc=5"
       },
-      "published": "2026-12-27T17:35:00.000Z",
+      "published": "2026-12-28T07:25:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -407,7 +772,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.322981041666665,
+        "timeliness": 19.94383773148148,
         "focus": 0,
         "sourceReliability": null
       },
@@ -416,20 +781,20 @@
       ]
     },
     {
-      "id": "4aded5313e22c479b96c3683",
-      "title": "Russia stockpiling missiles for massive strike in final days of year - Zelenskyy - ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd2JBQzBrYUgtdW1ScXFwVXpTYWx2NjFkNGZRaVhaWGc4bmVDUkQ3ZmRJNjBsYndEOGZRRWxaRU42dmlSOWNnNHR0YXNaMkUxUFVfdGRlTHJhV1ZSNmdsT05UTHcxYlI0d1k0bElVcG5sbFJUMzZBOGRSS2NjdERsVWhESTI3dURabkFaNFdCakM5cGd2bkVkXy15MXA2S0xZSlBQMk1EMERXc1psQjgwM1dGdkN2QdIB0wFBVV95cUxQU3hRcHNNU1ZQbGRyLTc0RHdyRXpGM0tnUnVkdkEtNGlidnV2cHBENlNoV1czalJSSm9VR1VXZ0c0XzUzM0s3NzRkRW5VcXlTNWFDY0JmaWNFTmdIUnR6cldSV2tSbVEyMzFhNTBBVjhMVTFYSmZhUy1BZUo0anY2Q1VGV2FUY3MyX0NTZjVadlRfa1RLZlY0VDdiSE5oZVFlYkpUcjExNUZhNkhVMklpbjN5S0FiOEs0aGlIcENSNkZuOERjTm5YTzFHcF8xaGtCNVlF?oc=5",
-      "source": "ukranews",
+      "id": "50920640446e4fb3e548a1b8",
+      "title": "Trump announces US has conducted ‘precision strike’ against Cuba - Stuff",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk9iZFFMWk9ITktiM19wRkdUOUNZRTJ3SDhrNkZpRVlIaWVhZ2pJSnFyMUR1LXJ4WmxpN053bXJSeW82S1BXbVk2a2xxZnNpbENHenFPakFIaF9taFZRSUk3Smhqa1Q5WjFrNnMxWm13OVhMR00xNDBGTS1UcTJnT2ZCSmJvc0pNSWFIbGp6SzAxWHdHNDQ4ZEJob0tEcGZ0MEpGQ0pIMHdUMEk?oc=5",
+      "source": "Stuff",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd2JBQzBrYUgtdW1ScXFwVXpTYWx2NjFkNGZRaVhaWGc4bmVDUkQ3ZmRJNjBsYndEOGZRRWxaRU42dmlSOWNnNHR0YXNaMkUxUFVfdGRlTHJhV1ZSNmdsT05UTHcxYlI0d1k0bElVcG5sbFJUMzZBOGRSS2NjdERsVWhESTI3dURabkFaNFdCakM5cGd2bkVkXy15MXA2S0xZSlBQMk1EMERXc1psQjgwM1dGdkN2QdIB0wFBVV95cUxQU3hRcHNNU1ZQbGRyLTc0RHdyRXpGM0tnUnVkdkEtNGlidnV2cHBENlNoV1czalJSSm9VR1VXZ0c0XzUzM0s3NzRkRW5VcXlTNWFDY0JmaWNFTmdIUnR6cldSV2tSbVEyMzFhNTBBVjhMVTFYSmZhUy1BZUo0anY2Q1VGV2FUY3MyX0NTZjVadlRfa1RLZlY0VDdiSE5oZVFlYkpUcjExNUZhNkhVMklpbjN5S0FiOEs0aGlIcENSNkZuOERjTm5YTzFHcF8xaGtCNVlF?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk9iZFFMWk9ITktiM19wRkdUOUNZRTJ3SDhrNkZpRVlIaWVhZ2pJSnFyMUR1LXJ4WmxpN053bXJSeW82S1BXbVk2a2xxZnNpbENHenFPakFIaF9taFZRSUk3Smhqa1Q5WjFrNnMxWm13OVhMR00xNDBGTS1UcTJnT2ZCSmJvc0pNSWFIbGp6SzAxWHdHNDQ4ZEJob0tEcGZ0MEpGQ0pIMHdUMEk?oc=5"
       },
-      "published": "2026-12-27T16:30:01.000Z",
+      "published": "2026-12-28T07:22:28.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -448,54 +813,7 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.23272641203704,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "af7561850736496d420d3dac"
-      ],
-      "similarHeadlineIds": [
-        "af7561850736496d420d3dac"
-      ]
-    },
-    {
-      "id": "405f8d4e83958a3b99e40e72",
-      "title": "Despite Iran war, India overcomes supply disruptions to strengthen energy security - BizzBuzz",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUldDSnVsQ1dxQl9xUlJuOVRkU3VVeTNGdFBBZkhSRWNvaFE4SVlzNW9nc1VoNFYyVGlOSVlCUjl2ZkxCc1ZvMGJsMVptcG5VY1VzT3oybGFfSU5yZ0NjaFNtVjBGUHFmdnlDZk1lUHVRSTZ4clFmbGgxREI4cFFheG1LZzV6VVJmeS0zcjdGTVJCLUlQS0RqbWVUWElqVmJqaHdqQmEyN0d3TVdkLWhmbjRKMWZBRTdtMTBnNjBBMHViMGdtWUh2dGJtWdIB0AFBVV95cUxPMEhLN2h4enRyRW1JdlVzZzktbEROdS1iRVpUR0ktaGZKN0h2V2FDc0MzWkpORi12TlluVTNRSnBvaXI3X18tSDZlMWJSdzBGbTRoWnVWTDlCUkE2Z2NybjdmMnMtRUd2X0FOMWtoZm5ib3BzR0UzTjExWk92S3FSTGdvVGZPc1M2cHRnV0RubXV0bFd1Sm1FenVGU2R6NHlOeDBfU0JBUWE1MUxfVEJ2ZDIySExxaGpMeGZlVzljSGlfZHRrcExlMlZ1ZTFEZUxv?oc=5",
-      "source": "BizzBuzz",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUldDSnVsQ1dxQl9xUlJuOVRkU3VVeTNGdFBBZkhSRWNvaFE4SVlzNW9nc1VoNFYyVGlOSVlCUjl2ZkxCc1ZvMGJsMVptcG5VY1VzT3oybGFfSU5yZ0NjaFNtVjBGUHFmdnlDZk1lUHVRSTZ4clFmbGgxREI4cFFheG1LZzV6VVJmeS0zcjdGTVJCLUlQS0RqbWVUWElqVmJqaHdqQmEyN0d3TVdkLWhmbjRKMWZBRTdtMTBnNjBBMHViMGdtWUh2dGJtWdIB0AFBVV95cUxPMEhLN2h4enRyRW1JdlVzZzktbEROdS1iRVpUR0ktaGZKN0h2V2FDc0MzWkpORi12TlluVTNRSnBvaXI3X18tSDZlMWJSdzBGbTRoWnVWTDlCUkE2Z2NybjdmMnMtRUd2X0FOMWtoZm5ib3BzR0UzTjExWk92S3FSTGdvVGZPc1M2cHRnV0RubXV0bFd1Sm1FenVGU2R6NHlOeDBfU0JBUWE1MUxfVEJ2ZDIySExxaGpMeGZlVzljSGlfZHRrcExlMlZ1ZTFEZUxv?oc=5"
-      },
-      "published": "2026-12-27T16:27:57.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.229856041666668,
+        "timeliness": 19.94031921296296,
         "focus": 0,
         "sourceReliability": null
       },
@@ -504,20 +822,20 @@
       ]
     },
     {
-      "id": "56983a0da1e300a504ece67c",
-      "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - The Economic Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMFZYRFJ3LTltOVo3d1RPbFVuMFBuRVAzampqUE9JNWdCR3VFbWtYOW9Nd1NqTlBoNkRjM0owek5ZcXc3REN6MUNBRmQ5ZkRQYlZXbHpNeDdYNmtUTE1WOTQzeUdzTDNLeEI1T1RENUtYRWNHY21iOTlGS3BGNEhxNjhpbGd4Z2VuVU0tdmszNldhLXNGbWFKWUh1QVh3eThKRmFmMzBvc2JtSlJwMmE1VVRKTDZwVjZLaVowekIzTWlfNjYxajZacUZtOVM2TkFndVdTeVh5alUwd2ctU0pCQzdR0gHnAUFVX3lxTE1SNmdZVnlJT0Y4VG02Wm1JX2FZa0NCbjU2c0Q5Y2d3WFdEQXFhMVNpZi03NWgwMHJtYkxBNVRPeGtLZVUzOExoQ2xNVFdVQTVSN3Q4SEdCVUhMRWgtbnA0NnFvNmpxenhPVVVVbEdUankzNGc4UXUwZWtocGd3X2RkUkhEOW5Hc3BzVkF0NEhPdEMweTJRc2tPQmMybG1faVJlQ21SRWotY0lsVVE4d0dpbTZQYXFnSU55RGhDNEQwcXdMdS1KR2RGR0FWWi1QcWtkek93QnZjdkVFX3EwTnFiSVhCQnNZYw?oc=5",
-      "source": "The Economic Times",
+      "id": "57f7ef25a8c217526612af0b",
+      "title": "Trump says US launches 'precision' strike against Cuba - Gulf News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3lfM0MxRGZkMEpyeXhLaWpmUlkyR2o3TUFXdHY4VzFWLVpWZExrVFZGR1QzRkdIQVZpaWxHZlZ4ZEJoMG9uNlA0bGU2NFhma3dYZlBJZVpQenNFdEV4RUVDdXhYUGJwV2Y5ODVSYlZxWlRFc1ladXRhM1FZalFzVlNRd1pocmk1SEtqa19sa1NaRjZFc3Z0WEFBWHZzY0RSTUHSAbQBQVVfeXFMTmxGNExSYk83ZzlnTUp0bEhONTB4WTllMVp4VE9ySTV2M3dEV2RRNHNQVHp3cHU5VE5LRHB6eWJSb2ZMQmgzYlVJR3Z5NjhCUGhLVHRWanRBM1RCTHZTV1kwLXY5aDlSUExWazhDcjVVbEE1QW9jemtIUHdRQnd3ZktnRE9tazNFWmRBUnkyUHZaZm1xd1k2RTVZR0lOOGp4MXMwNE9WREFrZS1mTVozZzZyR0FE?oc=5",
+      "source": "Gulf News",
       "sourceResolution": {
         "url": null,
         "method": "headline-search-required",
         "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMFZYRFJ3LTltOVo3d1RPbFVuMFBuRVAzampqUE9JNWdCR3VFbWtYOW9Nd1NqTlBoNkRjM0owek5ZcXc3REN6MUNBRmQ5ZkRQYlZXbHpNeDdYNmtUTE1WOTQzeUdzTDNLeEI1T1RENUtYRWNHY21iOTlGS3BGNEhxNjhpbGd4Z2VuVU0tdmszNldhLXNGbWFKWUh1QVh3eThKRmFmMzBvc2JtSlJwMmE1VVRKTDZwVjZLaVowekIzTWlfNjYxajZacUZtOVM2TkFndVdTeVh5alUwd2ctU0pCQzdR0gHnAUFVX3lxTE1SNmdZVnlJT0Y4VG02Wm1JX2FZa0NCbjU2c0Q5Y2d3WFdEQXFhMVNpZi03NWgwMHJtYkxBNVRPeGtLZVUzOExoQ2xNVFdVQTVSN3Q4SEdCVUhMRWgtbnA0NnFvNmpxenhPVVVVbEdUankzNGc4UXUwZWtocGd3X2RkUkhEOW5Hc3BzVkF0NEhPdEMweTJRc2tPQmMybG1faVJlQ21SRWotY0lsVVE4d0dpbTZQYXFnSU55RGhDNEQwcXdMdS1KR2RGR0FWWi1QcWtkek93QnZjdkVFX3EwTnFiSVhCQnNZYw?oc=5"
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3lfM0MxRGZkMEpyeXhLaWpmUlkyR2o3TUFXdHY4VzFWLVpWZExrVFZGR1QzRkdIQVZpaWxHZlZ4ZEJoMG9uNlA0bGU2NFhma3dYZlBJZVpQenNFdEV4RUVDdXhYUGJwV2Y5ODVSYlZxWlRFc1ladXRhM1FZalFzVlNRd1pocmk1SEtqa19sa1NaRjZFc3Z0WEFBWHZzY0RSTUHSAbQBQVVfeXFMTmxGNExSYk83ZzlnTUp0bEhONTB4WTllMVp4VE9ySTV2M3dEV2RRNHNQVHp3cHU5VE5LRHB6eWJSb2ZMQmgzYlVJR3Z5NjhCUGhLVHRWanRBM1RCTHZTV1kwLXY5aDlSUExWazhDcjVVbEE1QW9jemtIUHdRQnd3ZktnRE9tazNFWmRBUnkyUHZaZm1xd1k2RTVZR0lOOGp4MXMwNE9WREFrZS1mTVozZzZyR0FE?oc=5"
       },
-      "published": "2026-12-27T15:10:10.000Z",
+      "published": "2026-12-28T07:22:24.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 49,
+      "score": 50,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "recent",
@@ -536,313 +854,12 @@
       "scoreComponents": {
         "severity": 15,
         "impact": 15,
-        "timeliness": 19.121823634259258,
+        "timeliness": 19.94022662037037,
         "focus": 0,
         "sourceReliability": null
       },
       "signals": [
         "operational-disruption"
-      ]
-    },
-    {
-      "id": "69965739e91d1135fccac7a6",
-      "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes - The Jerusalem Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KOXNtMkVLVFRCQnhyaWxNT3hHa1hyaGRnRTF6U0dULWtCQ2NKUUt2bkZMdkJSU1NLOXdGc2lLbEdnN3FMSXl5RnBzT2NPWGRKbEQyRkRTRS02ellfdEtpQXRJWkNCTUtydFRoTzRR?oc=5",
-      "source": "The Jerusalem Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KOXNtMkVLVFRCQnhyaWxNT3hHa1hyaGRnRTF6U0dULWtCQ2NKUUt2bkZMdkJSU1NLOXdGc2lLbEdnN3FMSXl5RnBzT2NPWGRKbEQyRkRTRS02ellfdEtpQXRJWkNCTUtydFRoTzRR?oc=5"
-      },
-      "published": "2026-12-27T14:44:40.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.08640696759259,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "ce7ed8f16b62dab019ab3786",
-      "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander - NewsCord",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QeTVZUDByZlZmWlNsUldWN1hVV1I2YW5lcnlRQVNOWGY3RzN3cjNsVVUxb0FuTGRVQnRrS0lTTmI1N3lXdzZXcEVDc2hha3BrRXR5UGRjbTZFZmc2a19LOE15dDg1a0hkSGdXbWRlUzRnM0d6U095Z0VOOUtuU3c?oc=5",
-      "source": "NewsCord",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QeTVZUDByZlZmWlNsUldWN1hVV1I2YW5lcnlRQVNOWGY3RzN3cjNsVVUxb0FuTGRVQnRrS0lTTmI1N3lXdzZXcEVDc2hha3BrRXR5UGRjbTZFZmc2a19LOE15dDg1a0hkSGdXbWRlUzRnM0d6U095Z0VOOUtuU3c?oc=5"
-      },
-      "published": "2026-12-27T14:36:16.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.074740300925924,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "17dc59b29178e5f57f9ec450",
-      "title": "Israel’s New Government Strikes Lebanon, Gaza and Syria: What We Know About the Escalation - Around Prague",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVEwNEx0eUQ5WVAwdENoZG5jaEVVTFdOeWliRllFY3BWUEEtdC15S0JzQ1lPUHF5M3FwYVhkb0N3REtqVDJhR0VYa002cmZhdFdwZXI3YlZ2bGRrVl9Gb1k1eHV1Qlh4YmRmSWtuQ1Y1S2REMGhMWV9nQzM4NzgxYVAyWThONy0xQzRkSjBSSzZ3N3pKcFlSUjduek02NWVtZXUtZk1JeE5QeTNVTlFZak40eDY?oc=5",
-      "source": "Around Prague",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVEwNEx0eUQ5WVAwdENoZG5jaEVVTFdOeWliRllFY3BWUEEtdC15S0JzQ1lPUHF5M3FwYVhkb0N3REtqVDJhR0VYa002cmZhdFdwZXI3YlZ2bGRrVl9Gb1k1eHV1Qlh4YmRmSWtuQ1Y1S2REMGhMWV9nQzM4NzgxYVAyWThONy0xQzRkSjBSSzZ3N3pKcFlSUjduek02NWVtZXUtZk1JeE5QeTNVTlFZak40eDY?oc=5"
-      },
-      "published": "2026-12-27T14:30:35.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.066846782407406,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "2085243d6437e3d2757cfef0",
-      "title": "Israel kills Hezbollah’s military chief in strike near Beirut - IntelliNews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR2FNRGVjUHlYUnNlVlZsQ3d5a2Q3ckcwdlpqVUFPQUpuN29KTnBhVUlQeTROVG41b0stUEYzOHpZdm1MZldRdGhlbmZmZExoT0NOZkVyMUQ5bFdqQ2dJVEtma0pqSmhzMlEyNjZqM0d4czdnX0lTM1k0Z2VGTHEtU0pCMXAyZjBsMXVsWnFjMHk2MEU?oc=5",
-      "source": "IntelliNews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR2FNRGVjUHlYUnNlVlZsQ3d5a2Q3ckcwdlpqVUFPQUpuN29KTnBhVUlQeTROVG41b0stUEYzOHpZdm1MZldRdGhlbmZmZExoT0NOZkVyMUQ5bFdqQ2dJVEtma0pqSmhzMlEyNjZqM0d4czdnX0lTM1k0Z2VGTHEtU0pCMXAyZjBsMXVsWnFjMHk2MEU?oc=5"
-      },
-      "published": "2026-12-27T14:19:48.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 19.051869930555554,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ]
-    },
-    {
-      "id": "af7561850736496d420d3dac",
-      "title": "Russia stockpiling missiles for massive strike in final days of year - Zelenskyy - ukranews",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ0hnUVZPbEcySTBWM2VJV0lKUl8xd2h5SGVnekhYeVNJOEs2d3hjbFllb25PUjhIRXQySEZpR0F6WDNHUHZoZDZ4UlhIVjV3cjdrQUROY3Uzd2FCTHlnd05DREtNdDBkZ1JQbXh4U3B5OXljdHlHV3FkZUZDbG1KcEkyOTNtcnR2QXJkQl9QclVldTcwMXBjUlpoSnJGdS1ZamlRdi1JeWM2Q2xNb1V6TVYtb3BEY3VRTXZGMHFaMTFWRmxvdFFmZWJfLXJ3d9IB0wFBVV95cUxQU3hRcHNNU1ZQbGRyLTc0RHdyRXpGM0tnUnVkdkEtNGlidnV2cHBENlNoV1czalJSSm9VR1VXZ0c0XzUzM0s3NzRkRW5VcXlTNWFDY0JmaWNFTmdIUnR6cldSV2tSbVEyMzFhNTBBVjhMVTFYSmZhUy1BZUo0anY2Q1VGV2FUY3MyX0NTZjVadlRfa1RLZlY0VDdiSE5oZVFlYkpUcjExNUZhNkhVMklpbjN5S0FiOEs0aGlIcENSNkZuOERjTm5YTzFHcF8xaGtCNVlF?oc=5",
-      "source": "ukranews",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ0hnUVZPbEcySTBWM2VJV0lKUl8xd2h5SGVnekhYeVNJOEs2d3hjbFllb25PUjhIRXQySEZpR0F6WDNHUHZoZDZ4UlhIVjV3cjdrQUROY3Uzd2FCTHlnd05DREtNdDBkZ1JQbXh4U3B5OXljdHlHV3FkZUZDbG1KcEkyOTNtcnR2QXJkQl9QclVldTcwMXBjUlpoSnJGdS1ZamlRdi1JeWM2Q2xNb1V6TVYtb3BEY3VRTXZGMHFaMTFWRmxvdFFmZWJfLXJ3d9IB0wFBVV95cUxQU3hRcHNNU1ZQbGRyLTc0RHdyRXpGM0tnUnVkdkEtNGlidnV2cHBENlNoV1czalJSSm9VR1VXZ0c0XzUzM0s3NzRkRW5VcXlTNWFDY0JmaWNFTmdIUnR6cldSV2tSbVEyMzFhNTBBVjhMVTFYSmZhUy1BZUo0anY2Q1VGV2FUY3MyX0NTZjVadlRfa1RLZlY0VDdiSE5oZVFlYkpUcjExNUZhNkhVMklpbjN5S0FiOEs0aGlIcENSNkZuOERjTm5YTzFHcF8xaGtCNVlF?oc=5"
-      },
-      "published": "2026-12-27T13:19:30.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.968119930555556,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "possibleDuplicateIds": [
-        "4aded5313e22c479b96c3683"
-      ],
-      "similarHeadlineIds": [
-        "4aded5313e22c479b96c3683"
-      ]
-    },
-    {
-      "id": "71803841bd9cc49ceb7e6d5d",
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - The Kathmandu Post",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUmVVdXhkMENydk16UGpMVTdQYnE3NGQ5eTVIRjNMYnJuNFlxX08yeDVvbWhxWW54cC1JVkVzLVZzY2NtSnBMQ0FtVHZyNTdyMFZuaWZHQU5sb2NjVENseXpQeHoyc1prUjgzVXdUd2pmRk1CbDdmOU11MUlxQWpvbkhNYWtYYjBfVGNCQURweUx4UDM3bXJfd0VFc0pZSEEtVHFHbm40RHFoVk5Zc0NYUVFaSjRxbEJwSUNTd0l4T3hhZHdMQTNyYkpoamhPdTM4V3c?oc=5",
-      "source": "The Kathmandu Post",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUmVVdXhkMENydk16UGpMVTdQYnE3NGQ5eTVIRjNMYnJuNFlxX08yeDVvbWhxWW54cC1JVkVzLVZzY2NtSnBMQ0FtVHZyNTdyMFZuaWZHQU5sb2NjVENseXpQeHoyc1prUjgzVXdUd2pmRk1CbDdmOU11MUlxQWpvbkhNYWtYYjBfVGNCQURweUx4UDM3bXJfd0VFc0pZSEEtVHFHbm40RHFoVk5Zc0NYUVFaSjRxbEJwSUNTd0l4T3hhZHdMQTNyYkpoamhPdTM4V3c?oc=5"
-      },
-      "published": "2026-12-27T13:09:09.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.953744930555555,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "311097c3844f635ab2c2c4db",
-        "321fb427217d1a367a593bd5"
-      ]
-    },
-    {
-      "id": "9e7c5d460ecd4b9e65faea76",
-      "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "source": "Reuters",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
-      },
-      "published": "2026-12-27T12:59:24.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 49,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "recent",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 15,
-        "impact": 15,
-        "timeliness": 18.94020326388889,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "operational-disruption"
-      ],
-      "similarHeadlineIds": [
-        "cba3c5b2cde5d2de304a595c",
-        "a1c3f97440d85d90ef38daa2"
       ]
     }
   ]
