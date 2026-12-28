@@ -1,13 +1,54 @@
 {
-  "collectionRunId": "52252007906",
+  "collectionRunId": "52362486266",
   "trialId": null,
-  "collectionObservedAt": "2026-12-28T07:59:26.776919+00:00",
+  "collectionObservedAt": "2026-12-28T18:57:02.638866+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T08:54:02.003Z",
+  "generated": "2026-12-28T19:04:59.014Z",
   "cohort": "backlog",
   "page": 15,
-  "pages": 2490,
+  "pages": 2522,
   "queue": [
+    {
+      "id": "46c599988a451d907c858b2a",
+      "title": "BLF Claims Over 50 Killed, Foreigners Held at Reko Diq",
+      "discoveryUrl": "https://thebalochistanpost.net/2026/12/blf-claims-over-50-killed-foreigners-held-at-reko-diq/",
+      "source": "TBP",
+      "sourceResolution": {
+        "url": "https://thebalochistanpost.net/2026/12/blf-claims-over-50-killed-foreigners-held-at-reko-diq/",
+        "method": "direct",
+        "verified": false
+      },
+      "published": "2026-12-05T07:06:52.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 45,
+      "priority": "P0",
+      "priorityOverride": true,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "local-media",
+        "score": 5,
+        "domain": "thebalochistanpost.net",
+        "discoveryDomain": "thebalochistanpost.net",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "direct-url"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 0,
+        "timeliness": 0,
+        "focus": 15,
+        "sourceReliability": 5
+      },
+      "signals": [
+        "priority-project",
+        "violent-incident"
+      ]
+    },
     {
       "id": "bba5ca2acff3e6bcf4c62512",
       "title": "Pakistan to brief foreign missions on Reko Diq attack investigation - Pakistan Observer",
@@ -22,7 +63,7 @@
       "published": "2026-12-19T09:21:35.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 42,
+      "score": 41,
       "priority": "P0",
       "priorityOverride": true,
       "cohort": "backlog",
@@ -41,7 +82,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 2.039979791666667,
+        "timeliness": 1.1916295370370378,
         "focus": 15,
         "sourceReliability": null
       },
@@ -108,7 +149,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.2790075694444454,
+        "timeliness": 0,
         "focus": 15,
         "sourceReliability": null
       },
@@ -195,7 +236,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.21322053240740857,
+        "timeliness": 0,
         "focus": 15,
         "sourceReliability": null
       },
@@ -283,7 +324,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 0,
-        "timeliness": 0.019563125000001236,
+        "timeliness": 0,
         "focus": 15,
         "sourceReliability": null
       },
@@ -1580,48 +1621,6 @@
         "a61bb184f66c4eb2f3a303ad",
         "a93965e63347fbc36112a67e",
         "7f59ab94d2049ad72caf2e40"
-      ]
-    },
-    {
-      "id": "d4c210c20a49950ca1d9f53d",
-      "title": "Turbat residents pay tribute to Reko Diq attack victims - Dawn",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5",
-      "source": "Dawn",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wUzBIcVdZTEJIR1V5MmNMa3Qxb3JWcUVnbl80eWFTdERYaXFIME5oS0x6MWNVd1J1clZnNFRIRGZ1Q1BtUVhJQQ?oc=5"
-      },
-      "published": "2026-12-12T23:40:04.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 40,
-      "priority": "P0",
-      "priorityOverride": true,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 0,
-        "timeliness": 0,
-        "focus": 15,
-        "sourceReliability": null
-      },
-      "signals": [
-        "priority-project",
-        "violent-incident"
       ]
     }
   ]
