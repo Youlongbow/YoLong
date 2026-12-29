@@ -1,12 +1,12 @@
 {
-  "collectionRunId": "52362486266",
+  "collectionRunId": "52431891516",
   "trialId": null,
-  "collectionObservedAt": "2026-12-28T18:57:02.638866+00:00",
+  "collectionObservedAt": "2026-12-29T02:21:12.399117+00:00",
   "collectionComplete": true,
-  "generated": "2026-12-28T20:04:12.598Z",
+  "generated": "2026-12-29T02:30:41.181Z",
   "cohort": "backlog",
   "page": 26,
-  "pages": 2524,
+  "pages": 2535,
   "queue": [
     {
       "id": "ba55141aba2aaf161a15648c",
@@ -41,7 +41,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.209407060185185,
+        "timeliness": 7.672789305555556,
         "focus": 10,
         "sourceReliability": null
       },
@@ -84,7 +84,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.090495023148149,
+        "timeliness": 7.553877268518519,
         "focus": 10,
         "sourceReliability": null
       },
@@ -130,13 +130,142 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.043596875,
+        "timeliness": 7.506979120370369,
         "focus": 10,
         "sourceReliability": null
       },
       "signals": [
         "violent-incident",
         "operational-disruption",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "36e282dfc0bf67a4274629fd",
+      "title": "Iraq decries drone attacks on Saudi oil pipeline - وكالة الانباء الاردنية",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3dZSHZOX0hzV0dLV3JfRVIwNTZXdW9TZG14YWprVzBzVjllQXJDRXJQVVluaFd5SGtwaFF0eEhkM0xVNmxYWC0yNkQ0dTFGcDFpOE1wajFuSGhLdHIwcEVWUWQ5T2pSQi1zNEhia0JWUDZKdGxtODUteFZiQzRrOHF0OTBYalQ5UkhKX0VwQURzUkFGN09n?oc=5",
+      "source": "وكالة الانباء الاردنية",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3dZSHZOX0hzV0dLV3JfRVIwNTZXdW9TZG14YWprVzBzVjllQXJDRXJQVVluaFd5SGtwaFF0eEhkM0xVNmxYWC0yNkQ0dTFGcDFpOE1wajFuSGhLdHIwcEVWUWQ5T2pSQi1zNEhia0JWUDZKdGxtODUteFZiQzRrOHF0OTBYalQ5UkhKX0VwQURzUkFGN09n?oc=5"
+      },
+      "published": "2026-12-25T08:00:00.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 12.459386527777777,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "a56b7343285823cc665869f0",
+      "title": "Iraq Says Drone Attacks on Oil Tankers Caused $700 Million in Losses - Kurdistan TV",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKOWNKaVVERkNDeTBBMEFQZWF3THk3d2h2RTJnaTBaYUI5cHI4MU8welJUVURmUEJZWjRRUWFYQVYwYy0zTEM1MktDLWVXbUJxSHo1eVpkYnA4eFI2?oc=5",
+      "source": "Kurdistan TV",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKOWNKaVVERkNDeTBBMEFQZWF3THk3d2h2RTJnaTBaYUI5cHI4MU8welJUVURmUEJZWjRRUWFYQVYwYy0zTEM1MktDLWVXbUJxSHo1eVpkYnA4eFI2?oc=5"
+      },
+      "published": "2026-12-25T06:39:41.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 12.347835601851852,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
+        "drone-attack-lead"
+      ]
+    },
+    {
+      "id": "ec9d8f7ba86c854155d0e75b",
+      "title": "布良斯克铁路供电受袭，无人机袭击造成运营扰动，乌瞄俄后勤节点 - 搜狐网",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS09oM0IzRUdZY3J1MTdVRTRleWduTjYtazBxbzFKZndnOVoyblJzUTRuc2txSW9Cd0lCZW80aDVRaGZxZDVYcnF5M1BzMDRmVl9aeGlDTWllOEIyS0J3X0piZ2tsUEpUSHZOMmhNX0dEYnd2Z3dqZGxwYnp2OW5oMEZYNlU4bWhJR2xidg?oc=5",
+      "source": "搜狐网",
+      "sourceResolution": {
+        "url": null,
+        "method": "headline-search-required",
+        "verified": false,
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS09oM0IzRUdZY3J1MTdVRTRleWduTjYtazBxbzFKZndnOVoyblJzUTRuc2txSW9Cd0lCZW80aDVRaGZxZDVYcnF5M1BzMDRmVl9aeGlDTWllOEIyS0J3X0piZ2tsUEpUSHZOMmhNX0dEYnd2Z3dqZGxwYnp2OW5oMEZYNlU4bWhJR2xidg?oc=5"
+      },
+      "published": "2026-12-25T02:43:35.000Z",
+      "query": "global-127",
+      "aliasIds": [],
+      "score": 57,
+      "priority": "P2",
+      "priorityOverride": false,
+      "cohort": "backlog",
+      "relevance": "review",
+      "sourceGrade": {
+        "type": "aggregator",
+        "score": null,
+        "domain": "news.google.com",
+        "discoveryDomain": "news.google.com",
+        "declaredPublisherDomain": null,
+        "declaredPublisherType": null,
+        "declaredPublisherScore": null,
+        "provenance": "aggregated-unverified"
+      },
+      "lifecycle": "pending_review",
+      "scoreComponents": {
+        "severity": 25,
+        "impact": 10,
+        "timeliness": 12.019918935185185,
+        "focus": 10,
+        "sourceReliability": null
+      },
+      "signals": [
+        "violent-incident",
+        "industry",
         "drone-attack-lead"
       ]
     },
@@ -154,7 +283,7 @@
       "published": "2026-12-22T20:07:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -173,7 +302,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 8.00572650462963,
+        "timeliness": 7.469108749999998,
         "focus": 10,
         "sourceReliability": null
       },
@@ -200,7 +329,7 @@
       "published": "2026-12-22T19:27:13.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -219,7 +348,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.950471875,
+        "timeliness": 7.413854120370372,
         "focus": 10,
         "sourceReliability": null
       },
@@ -243,7 +372,7 @@
       "published": "2026-12-22T19:22:16.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -262,7 +391,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.943596874999999,
+        "timeliness": 7.406979120370371,
         "focus": 10,
         "sourceReliability": null
       },
@@ -286,7 +415,7 @@
       "published": "2026-12-22T18:54:08.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -305,7 +434,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.9045228009259265,
+        "timeliness": 7.367905046296295,
         "focus": 10,
         "sourceReliability": null
       },
@@ -329,7 +458,7 @@
       "published": "2026-12-22T18:39:40.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -348,7 +477,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.884430208333333,
+        "timeliness": 7.347812453703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -372,7 +501,7 @@
       "published": "2026-12-22T18:05:55.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -391,7 +520,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.837555208333333,
+        "timeliness": 7.300937453703703,
         "focus": 10,
         "sourceReliability": null
       },
@@ -415,7 +544,7 @@
       "published": "2026-12-22T17:25:00.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -434,7 +563,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 25,
-        "timeliness": 7.780726504629628,
+        "timeliness": 7.2441087500000005,
         "focus": 0,
         "sourceReliability": null
       },
@@ -458,7 +587,7 @@
       "published": "2026-12-22T16:46:33.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -477,7 +606,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.727323726851852,
+        "timeliness": 7.190705972222224,
         "focus": 10,
         "sourceReliability": null
       },
@@ -501,7 +630,7 @@
       "published": "2026-12-22T16:45:31.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -520,7 +649,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.725888541666668,
+        "timeliness": 7.189270787037037,
         "focus": 10,
         "sourceReliability": null
       },
@@ -544,7 +673,7 @@
       "published": "2026-12-22T16:29:31.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -563,7 +692,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.703666319444444,
+        "timeliness": 7.167048564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -587,7 +716,7 @@
       "published": "2026-12-22T16:29:31.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -606,7 +735,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.703666319444444,
+        "timeliness": 7.167048564814815,
         "focus": 10,
         "sourceReliability": null
       },
@@ -630,7 +759,7 @@
       "published": "2026-12-22T16:16:39.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -649,7 +778,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.685795949074075,
+        "timeliness": 7.1491781944444455,
         "focus": 10,
         "sourceReliability": null
       },
@@ -673,7 +802,7 @@
       "published": "2026-12-22T16:15:51.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -692,7 +821,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.684684837962962,
+        "timeliness": 7.148067083333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -722,7 +851,7 @@
       "published": "2026-12-22T16:15:51.000Z",
       "query": "global-127",
       "aliasIds": [],
-      "score": 58,
+      "score": 57,
       "priority": "P2",
       "priorityOverride": false,
       "cohort": "backlog",
@@ -741,7 +870,7 @@
       "scoreComponents": {
         "severity": 25,
         "impact": 15,
-        "timeliness": 7.684684837962962,
+        "timeliness": 7.148067083333332,
         "focus": 10,
         "sourceReliability": null
       },
@@ -755,147 +884,6 @@
       ],
       "similarHeadlineIds": [
         "59494e1d1ea8155465468845"
-      ]
-    },
-    {
-      "id": "c5110f114aea43992ace28da",
-      "title": "Iran blames US for rare drone strike in Iraq that killed 4 - ABC30 Fresno",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPelJSdk90Qk1fMC1ENmhad3NabzJUYmRORFk0R1hmV2NSem5PSzVSaEtwQWoxZnBlbVlYc0tSdWhqV2g1cXNhNU1OWGt3Q1c1ZVBPcWlBZG1FWDFTSDlHbEtYdU5GU3FYV0RJT1VxZUZibHpKYkNNTm8tU3hELTI3X0c5RFJaUlduRTlLQk51OEJ1dVYzNHd4MFpYQQ?oc=5",
-      "source": "ABC30 Fresno",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPelJSdk90Qk1fMC1ENmhad3NabzJUYmRORFk0R1hmV2NSem5PSzVSaEtwQWoxZnBlbVlYc0tSdWhqV2g1cXNhNU1OWGt3Q1c1ZVBPcWlBZG1FWDFTSDlHbEtYdU5GU3FYV0RJT1VxZUZibHpKYkNNTm8tU3hELTI3X0c5RFJaUlduRTlLQk51OEJ1dVYzNHd4MFpYQQ?oc=5"
-      },
-      "published": "2026-12-22T16:15:51.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 15,
-        "timeliness": 7.684684837962962,
-        "focus": 10,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "drone-attack-lead"
-      ]
-    },
-    {
-      "id": "5852be6087d77873e1bcb8a1",
-      "title": "Pinoy seafarer killed in Saudi port strike - Philstar.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBuamQ1VTFUUkhrUF9aNzZxS1BwTW9nMjFhVEltVm1SY2U2S21FRHA0TVRVR0hmT1g0ZERHa2JHU2VTNU96dWNpNDZBd1E4NGVfWnJxYmRKUTN0VFJJR1E2VFRKbk5CeWZleHY4QjFaYTRUZTNIQ2tpbEFISDVQTTl5RjREZWZUNlJIYUNtZXctb1lB0gGbAUFVX3lxTE42VjJqMGNmMlI1aTBPek5XNVhUMGZHS0lONXVrWVMxUm5DMG91ZG1xZXVUOVNUVmhaTXRQODdobG5hQWJiRmd3VEJRQ3F1aC1yWjhyelVjTHExaHE3SGxiOWRNODNnUTdzbU5kRTdRQnlfNGVjM0psMndPaXBUY0pUcTNrQWRpOG1XV0J5dWVnRU5GOHQ3R2NrWjlB?oc=5",
-      "source": "Philstar.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBuamQ1VTFUUkhrUF9aNzZxS1BwTW9nMjFhVEltVm1SY2U2S21FRHA0TVRVR0hmT1g0ZERHa2JHU2VTNU96dWNpNDZBd1E4NGVfWnJxYmRKUTN0VFJJR1E2VFRKbk5CeWZleHY4QjFaYTRUZTNIQ2tpbEFISDVQTTl5RjREZWZUNlJIYUNtZXctb1lB0gGbAUFVX3lxTE42VjJqMGNmMlI1aTBPek5XNVhUMGZHS0lONXVrWVMxUm5DMG91ZG1xZXVUOVNUVmhaTXRQODdobG5hQWJiRmd3VEJRQ3F1aC1yWjhyelVjTHExaHE3SGxiOWRNODNnUTdzbU5kRTdRQnlfNGVjM0psMndPaXBUY0pUcTNrQWRpOG1XV0J5dWVnRU5GOHQ3R2NrWjlB?oc=5"
-      },
-      "published": "2026-12-22T16:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 7.662670949074075,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "661cf753ef23aaa10eaca58c"
-      ],
-      "similarHeadlineIds": [
-        "661cf753ef23aaa10eaca58c"
-      ]
-    },
-    {
-      "id": "661cf753ef23aaa10eaca58c",
-      "title": "Pinoy seafarer killed in Saudi port strike - Philstar.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlYyajBjZjJSNWkwT3pOVzVYVDBmR0tJTjV1a1lTMVJuQzBvdWRtcWV1VDlTVFZoWk10UDg3aGxuYUFiYkZnd1RCUUNxdWgtclo4cnpVY0xxMWhxN0hsYjlkTTgzZ1E3c21OZEU3UUJ5XzRlYzNKbDJ3T2lwVGNKVHEza0FkaThtV1dCeXVlZ0VORjh0N0dja1o5QdIBmwFBVV95cUxONlYyajBjZjJSNWkwT3pOVzVYVDBmR0tJTjV1a1lTMVJuQzBvdWRtcWV1VDlTVFZoWk10UDg3aGxuYUFiYkZnd1RCUUNxdWgtclo4cnpVY0xxMWhxN0hsYjlkTTgzZ1E3c21OZEU3UUJ5XzRlYzNKbDJ3T2lwVGNKVHEza0FkaThtV1dCeXVlZ0VORjh0N0dja1o5QQ?oc=5",
-      "source": "Philstar.com",
-      "sourceResolution": {
-        "url": null,
-        "method": "headline-search-required",
-        "verified": false,
-        "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlYyajBjZjJSNWkwT3pOVzVYVDBmR0tJTjV1a1lTMVJuQzBvdWRtcWV1VDlTVFZoWk10UDg3aGxuYUFiYkZnd1RCUUNxdWgtclo4cnpVY0xxMWhxN0hsYjlkTTgzZ1E3c21OZEU3UUJ5XzRlYzNKbDJ3T2lwVGNKVHEza0FkaThtV1dCeXVlZ0VORjh0N0dja1o5QdIBmwFBVV95cUxONlYyajBjZjJSNWkwT3pOVzVYVDBmR0tJTjV1a1lTMVJuQzBvdWRtcWV1VDlTVFZoWk10UDg3aGxuYUFiYkZnd1RCUUNxdWgtclo4cnpVY0xxMWhxN0hsYjlkTTgzZ1E3c21OZEU3UUJ5XzRlYzNKbDJ3T2lwVGNKVHEza0FkaThtV1dCeXVlZ0VORjh0N0dja1o5QQ?oc=5"
-      },
-      "published": "2026-12-22T16:00:00.000Z",
-      "query": "global-127",
-      "aliasIds": [],
-      "score": 58,
-      "priority": "P2",
-      "priorityOverride": false,
-      "cohort": "backlog",
-      "relevance": "review",
-      "sourceGrade": {
-        "type": "aggregator",
-        "score": null,
-        "domain": "news.google.com",
-        "discoveryDomain": "news.google.com",
-        "declaredPublisherDomain": null,
-        "declaredPublisherType": null,
-        "declaredPublisherScore": null,
-        "provenance": "aggregated-unverified"
-      },
-      "lifecycle": "pending_review",
-      "scoreComponents": {
-        "severity": 25,
-        "impact": 25,
-        "timeliness": 7.662670949074075,
-        "focus": 0,
-        "sourceReliability": null
-      },
-      "signals": [
-        "violent-incident",
-        "operational-disruption",
-        "industry"
-      ],
-      "possibleDuplicateIds": [
-        "5852be6087d77873e1bcb8a1"
-      ],
-      "similarHeadlineIds": [
-        "5852be6087d77873e1bcb8a1"
       ]
     }
   ]
