@@ -1,29 +1,29 @@
 {
-  "startedAt": "2026-12-29T07:00:31.363962+00:00",
+  "startedAt": "2026-12-29T19:55:48.332492+00:00",
   "downloads": [
     {
       "file": "ledger",
       "url": "https://droneincidents.com/api/v1/incidents.json",
-      "bytes": 9498423,
-      "sha256": "ead7afef7d717eb29229d9e327e69258c3a60024c6a324a4e24377680ea62ee3"
+      "bytes": 9549108,
+      "sha256": "b6d759a3e15bda4bc55071a803a911996a4bf8febe5abfef7ca4e25fbfd6ff05"
     },
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 11618242,
-      "sha256": "a5da18de830ff63794c7bd72b8f7d35da2c8c8e127c06bec07d1848c165cd8d9"
+      "bytes": 11624732,
+      "sha256": "303b2812a8eac225f24349143e884fd5f3d5b1b486d4066760620ab7146a4dcb"
     },
     {
       "file": "eodi-unlocated",
       "url": "https://droneobservatory.eu/datos/incidentes_sin_ubicacion.json",
-      "bytes": 1629543,
-      "sha256": "3122b867d86c142d3d230ec77f2c5a8aa5e950f0a497e73094e9977a66619e72"
+      "bytes": 1635235,
+      "sha256": "e953cdefc22bd74dbeb4eb0166b7d1730c591d1fe68a680b00158c16c0a1f12b"
     },
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38427089,
-      "sha256": "8b24568eabf6b15d041570a55787bd7c2be58d24362d2a7c8d0ac0f2a95f9096"
+      "bytes": 38442684,
+      "sha256": "2d745e7f92d1a75d8057aa9c0f271f8b8ff6f8cf6c43f9c07d3d71a3a5002fdd"
     },
     {
       "file": "asrs.pdf",
@@ -34,22 +34,22 @@
   ],
   "sources": {
     "DroneLedger": {
-      "downloadedRows": 1061,
-      "parsedRecords": 1056,
-      "retainedRecords": 1064,
-      "newRecords": 2
+      "downloadedRows": 1069,
+      "parsedRecords": 1064,
+      "retainedRecords": 1072,
+      "newRecords": 8
     },
     "EODI": {
-      "downloadedRows": 460,
-      "parsedRecords": 460,
-      "retainedRecords": 463,
-      "newRecords": 0
+      "downloadedRows": 461,
+      "parsedRecords": 461,
+      "retainedRecords": 464,
+      "newRecords": 1
     },
     "EODI conflict reports": {
-      "downloadedRows": 4847,
-      "parsedRecords": 4847,
-      "retainedRecords": 4847,
-      "newRecords": 1
+      "downloadedRows": 4850,
+      "parsedRecords": 4850,
+      "retainedRecords": 4850,
+      "newRecords": 3
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -102,12 +102,12 @@
       "reason": "Surface-vessel event, no aerial drone identified in summary"
     }
   ],
-  "completedAt": "2026-12-29T07:00:43.001566+00:00",
-  "downloadedRows": 6418,
-  "parsedRecords": 19531,
+  "completedAt": "2026-12-29T19:55:59.229336+00:00",
+  "downloadedRows": 6430,
+  "parsedRecords": 19543,
   "duplicateCount": 0,
-  "newRecords": 3,
-  "totalRecords": 19559,
+  "newRecords": 12,
+  "totalRecords": 19571,
   "countryCodes": [
     "AE",
     "AF",
@@ -195,8 +195,8 @@
     "2026"
   ],
   "recordKinds": {
-    "aggregate": 4847,
-    "event": 14582,
-    "report": 130
+    "aggregate": 4850,
+    "event": 14589,
+    "report": 132
   }
 }
