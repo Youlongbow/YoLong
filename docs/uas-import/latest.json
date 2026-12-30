@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-12-30T06:06:17.312178+00:00",
+  "startedAt": "2026-12-30T19:27:34.763379+00:00",
   "downloads": [
     {
       "file": "ledger",
       "url": "https://droneincidents.com/api/v1/incidents.json",
-      "bytes": 9584086,
-      "sha256": "06a920b85e6810655d6525daa2e206e2981f08419e120495fc9e2882992f0bc8"
+      "bytes": 9668951,
+      "sha256": "d51e10021bad43111b7b440be385d57c0ef7b80a03c65586b4704307f5d87597"
     },
     {
       "file": "eodi",
       "url": "https://droneobservatory.eu/datos/incidentes.geojson",
-      "bytes": 11652567,
-      "sha256": "3939e6124f4b37ef161ec281e59ae0d1767f0caa7c73df9743df2d28d1531d0b"
+      "bytes": 11652587,
+      "sha256": "268b072cdfedab7bea19f900b030ad40c478d26114b0b4ce2fabb6283d516818"
     },
     {
       "file": "eodi-unlocated",
@@ -22,8 +22,8 @@
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38447277,
-      "sha256": "bbd6b89774515010b7814cb0e5f9d4035b984dedd6246d5aa36f1a6152489b49"
+      "bytes": 38470615,
+      "sha256": "aae2af0ebe620227e77782db553a6112f694400d7d4d3e82048b324b2b7f0d70"
     },
     {
       "file": "asrs.pdf",
@@ -34,10 +34,10 @@
   ],
   "sources": {
     "DroneLedger": {
-      "downloadedRows": 1074,
-      "parsedRecords": 1069,
-      "retainedRecords": 1077,
-      "newRecords": 5
+      "downloadedRows": 1085,
+      "parsedRecords": 1080,
+      "retainedRecords": 1088,
+      "newRecords": 11
     },
     "EODI": {
       "downloadedRows": 461,
@@ -46,10 +46,10 @@
       "newRecords": 0
     },
     "EODI conflict reports": {
-      "downloadedRows": 4850,
-      "parsedRecords": 4850,
-      "retainedRecords": 4850,
-      "newRecords": 0
+      "downloadedRows": 4853,
+      "parsedRecords": 4853,
+      "retainedRecords": 4853,
+      "newRecords": 3
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -102,12 +102,12 @@
       "reason": "Surface-vessel event, no aerial drone identified in summary"
     }
   ],
-  "completedAt": "2026-12-30T06:06:28.692045+00:00",
-  "downloadedRows": 6435,
-  "parsedRecords": 19548,
+  "completedAt": "2026-12-30T19:27:44.986830+00:00",
+  "downloadedRows": 6449,
+  "parsedRecords": 19562,
   "duplicateCount": 0,
-  "newRecords": 5,
-  "totalRecords": 19576,
+  "newRecords": 14,
+  "totalRecords": 19590,
   "countryCodes": [
     "AE",
     "AF",
@@ -196,8 +196,8 @@
     "2026"
   ],
   "recordKinds": {
-    "aggregate": 4850,
-    "event": 14594,
-    "report": 132
+    "report": 133,
+    "aggregate": 4853,
+    "event": 14604
   }
 }
