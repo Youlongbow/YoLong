@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-12-30T19:27:34.763379+00:00",
+  "startedAt": "2026-12-31T06:04:16.775455+00:00",
   "downloads": [
     {
       "file": "ledger",
       "url": "https://droneincidents.com/api/v1/incidents.json",
-      "bytes": 9668951,
-      "sha256": "d51e10021bad43111b7b440be385d57c0ef7b80a03c65586b4704307f5d87597"
+      "bytes": 9693242,
+      "sha256": "5fbe3974814b69ebb2f90d4caf8b9022b2e3f5d12eae24e295a341c6d9d9c1d0"
     },
     {
       "file": "eodi",
@@ -22,8 +22,8 @@
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38470615,
-      "sha256": "aae2af0ebe620227e77782db553a6112f694400d7d4d3e82048b324b2b7f0d70"
+      "bytes": 38492325,
+      "sha256": "c0c2831af1b60c76f78fc51ad2690066af60d63b1453fd14e842c79a3fc55799"
     },
     {
       "file": "asrs.pdf",
@@ -34,10 +34,10 @@
   ],
   "sources": {
     "DroneLedger": {
-      "downloadedRows": 1085,
-      "parsedRecords": 1080,
-      "retainedRecords": 1088,
-      "newRecords": 11
+      "downloadedRows": 1089,
+      "parsedRecords": 1084,
+      "retainedRecords": 1092,
+      "newRecords": 4
     },
     "EODI": {
       "downloadedRows": 461,
@@ -49,7 +49,7 @@
       "downloadedRows": 4853,
       "parsedRecords": 4853,
       "retainedRecords": 4853,
-      "newRecords": 3
+      "newRecords": 0
     },
     "NASA ASRS": {
       "downloadedRows": 50,
@@ -102,12 +102,12 @@
       "reason": "Surface-vessel event, no aerial drone identified in summary"
     }
   ],
-  "completedAt": "2026-12-30T19:27:44.986830+00:00",
-  "downloadedRows": 6449,
-  "parsedRecords": 19562,
+  "completedAt": "2026-12-31T06:04:26.801772+00:00",
+  "downloadedRows": 6453,
+  "parsedRecords": 19566,
   "duplicateCount": 0,
-  "newRecords": 14,
-  "totalRecords": 19590,
+  "newRecords": 4,
+  "totalRecords": 19594,
   "countryCodes": [
     "AE",
     "AF",
@@ -198,6 +198,6 @@
   "recordKinds": {
     "report": 133,
     "aggregate": 4853,
-    "event": 14604
+    "event": 14608
   }
 }
