@@ -24,6 +24,7 @@ function metadata(route){
  const data=records[lang];
  let title=lang==='zh'?site.sections.zh.headline:site.sections.en.headline;
  let desc=site.sections[lang].lead;
+ if(route==='zh'||route==='en'){title=lang==='zh'?'中国海外安保｜全球安全风险与专业安防研究':'Chinese Overseas Security & Global Security Risk Research';desc=lang==='zh'?'RAVEN 是面向中国企业海外运营的独立安全知识平台，涵盖海外安保、境外公共安全、矿业安全、风险评估、危机管理、全球安全情报、安防工程与HEAT培训。':'RAVEN is an independent knowledge platform for Chinese overseas security, mining security, security risk assessment, crisis management, global security intelligence, physical security and HEAT training.';}
  let article=false;
  let date='';
  const cat=parts[0];
@@ -35,14 +36,14 @@ function metadata(route){
    if(lesson){title=lesson.title||title;desc=lesson.summary||short(lesson.body,175);}
   }
  }else if(cat==='journal'){
-  title=lang==='zh'?'研究与观点':'Research & Perspectives';
+  title=lang==='zh'?'海外安保研究与观点':'Overseas Security Research & Perspectives';
   desc=site.sections[lang].researchLead;
   if(parts[2]){
    const item=data.research.find(x=>x.slug===parts[2]);
    if(item){title=item.title;desc=item.excerpt||item.summary||short(item.body,175);date=item.date||'';article=true;}
   }
  }else if(cat==='security'){
-  title=lang==='zh'?'全球安全与运营动态':'Global Security & Operational Intelligence';
+  title=lang==='zh'?'海外安全风险与全球运营动态':'Global Security & Operational Intelligence';
   desc=site.sections[lang].monitoringLead;
   if(parts[2]){
    const item=data.security.find(x=>x.slug===parts[2]);
@@ -131,8 +132,9 @@ function asHtml(route){
  const en=routeUrl(alt(route,'en'));
  const heroImage=origin+'/assets/media/brand/raven-original-4x-3240.webp';
  const ld={'@context':'https://schema.org','@type':m.article?'Article':'WebPage',headline:m.title,description:m.desc,url:target,inLanguage:m.lang==='zh'?'zh-CN':'en',publisher:{'@type':'Organization',name:'RAVEN',url:origin+'/'}};
+ if(route==='zh'||route==='en'){ld.mainEntity={'@type':'WebSite','@id':origin+'/#website',name:'RAVEN',alternateName:'Raven Long',url:origin+'/',description:m.desc,inLanguage:['zh-CN','en']};}
  if(m.article){ld.author={'@type':'Person',name:'Raven Long'};if(/^\d{4}-\d{2}-\d{2}$/.test(m.date))ld.datePublished=m.date;}
- const extra='<link rel="canonical" href="'+attr(target)+'">'+
+ const extra='<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">'+ '<link rel="canonical" href="'+attr(target)+'">'+
  '<link rel="alternate" hreflang="zh-CN" href="'+attr(zh)+'">'+
  '<link rel="alternate" hreflang="en" href="'+attr(en)+'">'+
  '<link rel="alternate" hreflang="x-default" href="'+attr(zh)+'">'+
@@ -162,5 +164,5 @@ const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n'+
 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+
  routes.map(r=>'<url><loc>'+xml(routeUrl(r))+'</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="'+xml(routeUrl(alt(r,'zh')))+'"/><xhtml:link rel="alternate" hreflang="en" href="'+xml(routeUrl(alt(r,'en')))+'"/></url>').join('\n')+'\n</urlset>\n';
 writeFileSync('dist/sitemap.xml',sitemap);
-writeFileSync('dist/robots.txt','User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n');
+writeFileSync('dist/robots.txt','User-agent: *\nAllow: /\nDisallow: /content/collector/\nSitemap: '+origin+'/sitemap.xml\n');
 console.log('SEO_READY',{routes:routes.length,sitemap:origin+'/sitemap.xml',canonicalHost:origin});
