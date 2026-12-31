@@ -756,15 +756,16 @@
       "failed_run_id": "52775641074",
       "recovery_id": "raven-52775641074-1",
       "attempt": 1,
-      "status": "submitted",
+      "status": "recovery_failed",
       "requested_at": "2026-12-30T15:37:39.864656+00:00",
       "completion_verified": false,
       "dispatch_accepted": true,
-      "error": null
+      "error": null,
+      "recovery_run_id": "52782621496"
     }
   },
-  "observed_at": "2026-12-30T15:37:39.864656+00:00",
-  "watchdog_run_id": "52781606459",
+  "observed_at": "2026-12-31T02:03:35.201774+00:00",
+  "watchdog_run_id": "52882398172",
   "observations": {
     "publish-intelligence.yml:46687727076": {
       "workflow": "publish-intelligence.yml",
@@ -3825,6 +3826,38 @@
       "failed_run_id": "52775641074",
       "recovery_id": "observed-52775641074",
       "failed_at": "2026-12-30T14:59:44Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:52882069026": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "52882069026",
+      "recovery_id": "observed-52882069026",
+      "failed_at": "2026-12-31T01:53:33Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:52849107798": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "52849107798",
+      "recovery_id": "observed-52849107798",
+      "failed_at": "2026-12-30T22:03:14Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:52841179151": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "52841179151",
+      "recovery_id": "observed-52841179151",
+      "failed_at": "2026-12-30T21:13:37Z",
+      "status": "failure_observed",
+      "completion_verified": false
+    },
+    "publish-intelligence.yml:52782621496": {
+      "workflow": "publish-intelligence.yml",
+      "failed_run_id": "52782621496",
+      "recovery_id": "observed-52782621496",
+      "failed_at": "2026-12-30T15:37:47Z",
       "status": "failure_observed",
       "completion_verified": false
     }
