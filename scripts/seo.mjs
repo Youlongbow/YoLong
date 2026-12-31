@@ -113,7 +113,15 @@ function crawlableBody(route){
    cat==='training'&&detail?d.training.find(x=>x.slug===detail):
    d.pages.find(x=>x.slug===cat);
   if(item){
-   intro.push(item.summary||item.excerpt||item.lead||'');
+   intro.push(item.summary||item.excerpt||item.presentation?.lead||item.lead||'');
+   // Capability pages store their visible copy in structured fields, not body.
+   // Publish that same substantive content in the first HTTP response.
+   if(cat==='capabilities'){
+    intro.push(item.lead,...(item.intro||[]));
+    intro.push(...(item.approach||[]).map(x=>x.title+'：'+x.text));
+    intro.push(...(item.deliverables||[]),...(item.contexts||[]));
+    refs.push(...(item.links||[]).map(x=>({url:x.href,title:x.label,desc:''})));
+   }
    const markdown=item.body||'';
    // Extract paragraphs from original published content while preserving text and attribution.
    const paragraphs=markdown.split(/\n{2,}/).map(x=>short(x,650))
