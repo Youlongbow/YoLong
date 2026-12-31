@@ -94,8 +94,8 @@ function blockTitle(sectionCopy,title){
 function homeHero(s){
  const z=lang==='zh';
  const statementTitle=z?'独立研究 · 现场实践':'Independent research. Field practice.';
- const heading=z?'安全研究、风险治理与运营实践':'Security Research, Risk Governance & Field Practice';
- const subtitle=z?'以专业研究和现场经验，支持高风险环境下的安全决策与业务运营。':'Research and operational experience supporting security decisions in demanding environments.';
+ const heading=z?'中国海外安保与安全风险研究':'Chinese Overseas Security & Security Risk Research';
+ const subtitle=z?'面向中资企业海外运营，分享矿业安保、境外公共安全、风险评估与危机管理的研究和现场经验。':'Research and field experience in mining security, overseas personnel safety, risk assessment and crisis management for Chinese enterprises operating abroad.';
  // These covers are already archived on RAVEN, and illustrate their section.
  // They are not presented as photographs of any reported incident.
  const cards=[
@@ -579,7 +579,8 @@ try{
  if(section==='home'||section==='capabilities')capabilityData=values[cursor++];
  document.documentElement.lang=lang==='zh'?'zh-CN':'en';
  const s=site.sections[lang];
- document.title='RAVEN — '+(lang==='zh'?'安全架构与风险治理':'Security Architecture & Risk Governance');
+ // Keep each route's build-time search title when the interactive page loads.
+ if(!document.querySelector('link[rel="canonical"]'))document.title='RAVEN — '+(lang==='zh'?'安全架构与风险治理':'Security Architecture & Risk Governance');
  let content='';
  if(section==='security')content=slug?securityDetail():securityList(s);
  else if(section==='journal')content=slug?researchDetail():researchList(s);

@@ -24,7 +24,7 @@ function metadata(route){
  const data=records[lang];
  let title=lang==='zh'?site.sections.zh.headline:site.sections.en.headline;
  let desc=site.sections[lang].lead;
- if(route==='zh'||route==='en'){title=lang==='zh'?'中国海外安保｜全球安全风险与专业安防研究':'Chinese Overseas Security & Global Security Risk Research';desc=lang==='zh'?'RAVEN 是面向中国企业海外运营的独立安全知识平台，涵盖海外安保、境外公共安全、矿业安全、风险评估、危机管理、全球安全情报、安防工程与HEAT培训。':'RAVEN is an independent knowledge platform for Chinese overseas security, mining security, security risk assessment, crisis management, global security intelligence, physical security and HEAT training.';}
+ if(route==='zh'||route==='en'){title=lang==='zh'?'中国海外安保与安全风险研究':'Chinese Overseas Security & Security Risk Research';desc=lang==='zh'?'RAVEN 是面向中国企业海外运营的独立安全知识平台，涵盖海外安保、境外公共安全、矿业安全、风险评估、危机管理、全球安全情报、安防工程与HEAT培训。':'RAVEN covers Chinese overseas security, mining security, risk assessment, crisis management, global security intelligence and HEAT training.';}
  let article=false;
  let date='';
  const cat=parts[0];
@@ -89,6 +89,7 @@ function crawlableBody(route){
  const intro=[];
  if(cat==='zh'||cat==='en'){
   intro.push(site.sections[lang].supporting,site.sections[lang].capabilitiesLead,site.sections[lang].researchLead,site.sections[lang].monitoringLead);
+  refs.push(...d.capabilities.map(x=>({url:'/capabilities/'+lang+'/'+x.slug+'/',title:x.title,desc:x.summary})));
   refs.push(...d.research.slice(0,5).map(x=>({url:'/journal/'+lang+'/'+x.slug,title:x.title,desc:x.summary||x.excerpt||x.body})));
   refs.push(...d.security.slice(0,5).map(x=>({url:'/security/'+lang+'/'+x.slug,title:x.title,desc:x.summary||x.body})));
  }else if(cat==='lab'){
@@ -103,6 +104,9 @@ function crawlableBody(route){
   intro.push(site.sections[lang].capabilitiesLead);
   refs.push(...d.capabilities.map(x=>({url:'/capabilities/'+lang+'/'+x.slug,title:x.title,desc:x.summary})));
  }else{
+  if(cat==='training'&&!detail){
+   refs.push(...d.training.map(x=>({url:'/training/'+lang+'/'+x.slug+'/',title:x.title,desc:x.summary||x.body})));
+  }
   const item=cat==='journal'?d.research.find(x=>x.slug===detail):
    cat==='security'?d.security.find(x=>x.slug===detail):
    cat==='capabilities'?d.capabilities.find(x=>x.slug===detail):
@@ -119,7 +123,7 @@ function crawlableBody(route){
   }
  }
  const paragraphs=intro.filter(Boolean).map(x=>'<p>'+attr(short(x,850))+'</p>').join('');
- const related=refs.map(x=>'<article><h2><a href="'+attr(x.url)+'">'+attr(short(x.title,150))+'</a></h2><p>'+attr(short(x.desc,260))+'</p></article>').join('');
+ const related=refs.map(x=>'<article><h2><a href="'+attr(x.url.replace(/\/?$/,'/'))+'">'+attr(short(x.title,150))+'</a></h2><p>'+attr(short(x.desc,260))+'</p></article>').join('');
  return '<section aria-label="'+(lang==='zh'?'页面正文':'Page content')+'">'+paragraphs+related+'</section>';
 }
 
@@ -131,9 +135,18 @@ function asHtml(route){
  const zh=routeUrl(alt(route,'zh'));
  const en=routeUrl(alt(route,'en'));
  const heroImage=origin+'/assets/media/brand/raven-original-4x-3240.webp';
- const ld={'@context':'https://schema.org','@type':m.article?'Article':'WebPage',headline:m.title,description:m.desc,url:target,inLanguage:m.lang==='zh'?'zh-CN':'en',publisher:{'@type':'Organization',name:'RAVEN',url:origin+'/'}};
- if(route==='zh'||route==='en'){ld.mainEntity={'@type':'WebSite','@id':origin+'/#website',name:'RAVEN',alternateName:'Raven Long',url:origin+'/',description:m.desc,inLanguage:['zh-CN','en']};}
- if(m.article){ld.author={'@type':'Person',name:'Raven Long'};if(/^\d{4}-\d{2}-\d{2}$/.test(m.date))ld.datePublished=m.date;}
+ const person={'@type':'Person','@id':origin+'/#author',name:'Raven Long',url:routeUrl('about/'+m.lang)};
+ const publisher={'@type':'Organization','@id':origin+'/#publisher',name:'RAVEN',url:origin+'/',logo:{'@type':'ImageObject',url:origin+'/assets/media/brand/raven-mark-light.png'}};
+ const website={'@type':'WebSite','@id':origin+'/#website',name:'RAVEN',alternateName:'Raven Long',url:origin+'/',inLanguage:['zh-CN','en'],publisher:{'@id':publisher['@id']}};
+ const page={'@type':route.startsWith('about/')?'ProfilePage':'WebPage','@id':target+'#webpage',name:m.title,description:m.desc,url:target,inLanguage:m.lang==='zh'?'zh-CN':'en',isPartOf:{'@id':website['@id']},publisher:{'@id':publisher['@id']}};
+ if(route.startsWith('about/'))page.mainEntity={'@id':person['@id']};
+ const graph=[website,publisher,person,page];
+ if(m.article){
+  const article={'@type':'Article','@id':target+'#article',headline:m.title.replace(/ \| RAVEN$/,''),description:m.desc,url:target,inLanguage:page.inLanguage,author:{'@id':person['@id']},publisher:{'@id':publisher['@id']},mainEntityOfPage:{'@id':page['@id']}};
+  if(/^\d{4}-\d{2}-\d{2}$/.test(m.date))article.datePublished=m.date;
+  page.mainEntity={'@id':article['@id']};graph.push(article);
+ }
+ const ld={'@context':'https://schema.org','@graph':graph};
  const extra='<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">'+ '<link rel="canonical" href="'+attr(target)+'">'+
  '<link rel="alternate" hreflang="zh-CN" href="'+attr(zh)+'">'+
  '<link rel="alternate" hreflang="en" href="'+attr(en)+'">'+
@@ -150,7 +163,12 @@ function asHtml(route){
  '<a href="/about/'+m.lang+'/">'+(m.lang==='zh'?'关于我':'About')+'</a> · '+
  '<a href="/experience/'+m.lang+'/">'+(m.lang==='zh'?'经历':'Experience')+'</a> · '+
  '<a href="/journal/'+m.lang+'/">'+(m.lang==='zh'?'研究与观点':'Journal')+'</a> · '+
- '<a href="/security/'+m.lang+'/">'+(m.lang==='zh'?'安全动态':'Security Intelligence')+'</a></nav>';
+ '<a href="/security/'+m.lang+'/">'+(m.lang==='zh'?'安全动态':'Security Intelligence')+'</a> · '+
+ '<a href="/training/'+m.lang+'/">'+(m.lang==='zh'?'HEAT安全培训':'HEAT Training')+'</a> · '+
+ '<a href="/capabilities/'+m.lang+'/">'+(m.lang==='zh'?'专业领域':'Expertise')+'</a> · '+
+ '<a href="/lab/'+m.lang+'/">'+(m.lang==='zh'?'安防实验室':'Design Lab')+'</a> · '+
+ '<a href="/uas/'+m.lang+'/">'+(m.lang==='zh'?'无人机安全':'UAS Security')+'</a> · '+
+ '<a href="/contact/'+m.lang+'/">'+(m.lang==='zh'?'联系':'Contact')+'</a></nav>';
  const initial='<main class="seo-first-paint" style="padding:9vh 7vw;max-width:1150px"><h1 style="font-size:clamp(28px,4vw,52px);line-height:1.3;font-weight:600">'+attr(m.title)+'</h1><p style="font-size:16px;line-height:1.8;color:#bbb">'+attr(m.desc)+'</p>'+crawlableBody(route)+nav+'</main>';
  return sourceHtml.replace('<html lang="zh">','<html lang="'+m.lang+'">')
   .replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+attr(m.desc)+'">')
