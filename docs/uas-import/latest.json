@@ -1,11 +1,11 @@
 {
-  "startedAt": "2027-01-01T06:35:34.901528+00:00",
+  "startedAt": "2027-01-01T19:50:46.823837+00:00",
   "downloads": [
     {
       "file": "ledger",
       "url": "https://droneincidents.com/api/v1/incidents.json",
-      "bytes": 9745675,
-      "sha256": "00b3604a522534116c08f81a15cb749535aa5960c90a4416f482cda8279d8392"
+      "bytes": 9787716,
+      "sha256": "3bd3bb40f95b4558d7ea66c6c01ceb669e0344a7992e06f29c7bef0f97916ae9"
     },
     {
       "file": "eodi",
@@ -16,14 +16,14 @@
     {
       "file": "eodi-unlocated",
       "url": "https://droneobservatory.eu/datos/incidentes_sin_ubicacion.json",
-      "bytes": 1680277,
-      "sha256": "57e62b62176e3f3c9ec0a035e5ca7836e92c00e0f2420b1b6ea38ef730d31d71"
+      "bytes": 1680317,
+      "sha256": "e1405a7ebc4ef7c0b2a04e0dc9639e96cce08aaad6ac4d3e1cb79b2d8109207d"
     },
     {
       "file": "eodi-ukraine",
       "url": "https://droneobservatory.eu/datos/ucrania.json",
-      "bytes": 38501467,
-      "sha256": "1bcdfa22beb850ca3faf143e961a038078459d67379c4f5bbce9b704af4ce4dd"
+      "bytes": 38502426,
+      "sha256": "cb2b11846c6bf683e7cfef027e6e3e54cb561f443263c20798ffd53e961926e4"
     },
     {
       "file": "asrs.pdf",
@@ -34,10 +34,10 @@
   ],
   "sources": {
     "DroneLedger": {
-      "downloadedRows": 1095,
-      "parsedRecords": 1090,
-      "retainedRecords": 1098,
-      "newRecords": 2
+      "downloadedRows": 1098,
+      "parsedRecords": 1093,
+      "retainedRecords": 1101,
+      "newRecords": 3
     },
     "EODI": {
       "downloadedRows": 462,
@@ -102,12 +102,12 @@
       "reason": "Surface-vessel event, no aerial drone identified in summary"
     }
   ],
-  "completedAt": "2027-01-01T06:35:46.774775+00:00",
-  "downloadedRows": 6460,
-  "parsedRecords": 19573,
+  "completedAt": "2027-01-01T19:50:58.671191+00:00",
+  "downloadedRows": 6463,
+  "parsedRecords": 19576,
   "duplicateCount": 0,
-  "newRecords": 2,
-  "totalRecords": 19601,
+  "newRecords": 3,
+  "totalRecords": 19604,
   "countryCodes": [
     "AE",
     "AF",
@@ -193,10 +193,11 @@
     "2023",
     "2024",
     "2025",
-    "2026"
+    "2026",
+    "2027"
   ],
   "recordKinds": {
-    "event": 14615,
+    "event": 14618,
     "report": 133,
     "aggregate": 4853
   }
