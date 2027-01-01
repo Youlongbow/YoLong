@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "observed_at": "2027-01-01T03:50:13.281679+00:00",
-  "window_start": "2027-01-01T02:50:13.281679+00:00",
-  "window_end": "2027-01-01T03:50:13.281679+00:00",
+  "observed_at": "2027-01-01T20:35:24.202426+00:00",
+  "window_start": "2027-01-01T19:35:24.202426+00:00",
+  "window_end": "2027-01-01T20:35:24.202426+00:00",
   "mode": "rolling-observation-not-formal-trial",
   "metric_scope": "Submissions and reviews timestamped within the last hour; separate first-live verification count.",
   "metrics": {
@@ -40,7 +40,8 @@
     "no_completed_collection_in_last_hour",
     "no_persisted_editor_verification_in_last_hour",
     "no_verified_publication_from_hourly_submission_cohort",
-    "unfinished_editor_runs"
+    "unfinished_editor_runs",
+    "workflow_failed:publish-intelligence.yml"
   ],
   "unfinished_editor_runs": [
     "editor-20261202055015343",
@@ -53,18 +54,18 @@
   ],
   "workflows": {
     "intelligence-shadow.yml": {
-      "id": 53060600889,
+      "id": 53171732041,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2027-01-01T00:14:03Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/53060600889"
+      "created_at": "2027-01-01T17:15:36Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/53171732041"
     },
     "publish-intelligence.yml": {
-      "id": 53083856523,
-      "status": "in_progress",
-      "conclusion": null,
-      "created_at": "2027-01-01T03:43:17Z",
-      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/53083856523"
+      "id": 53194488388,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2027-01-01T20:22:52Z",
+      "html_url": "https://github.com/Youlongbow/YoLong/actions/runs/53194488388"
     }
   },
   "remediation": {
@@ -72,5 +73,5 @@
     "publication_failure": "Reconcile per-run receipts and dispatch a bounded correlated retry.",
     "unknown_quality": "Require source and bilingual semantic audit before formal acceptance."
   },
-  "watchdog_run_id": "53084016005"
+  "watchdog_run_id": "53195317540"
 }
